@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-28T23:45:52+01:00",
+  "generated_at": "2026-11-29T00:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "56db82c50f43",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/jattebrand-nara-moskva",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/jattebrand-nara-moskva",
+      "published_at": "2026-11-28T23:49:40+01:00",
+      "fetched_at": "2026-11-29T00:01:14+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Jättebrand nära Moskva",
+        "summary": "Över 7 000 kvadratmeter i lågor",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Huge fire near Moscow",
+        "summary": "Over 7,000 square metres in flames"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-29T00:01:18+01:00"
+      }
+    },
     {
       "id": "ccdbd41bbc2b",
       "schema_version": 1,
@@ -5361,32 +5387,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-26T12:01:36+01:00"
-      }
-    },
-    {
-      "id": "48b40077f6cd",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/fiskebat-forliste-utanfor-island-tre-doda",
-      "guid": "https://www.expressen.se/nyheter/varlden/fiskebat-forliste-utanfor-island-tre-doda/",
-      "published_at": "2026-11-26T11:42:46+01:00",
-      "fetched_at": "2026-11-26T11:45:51+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Fiskebåt förliste utanför Island – tre döda",
-        "summary": "Tre sjömän omkom när ett fiskefartyg med en besättning på 17 personer hamnade i sjönöd utanför Islands kust på onsdagen. De övriga 14 räddades efter ett stort räddningspådrag, rapporterar isländska medier.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Fishing boat sinks off Iceland – three dead",
-        "summary": "Three sailors died when a fishing vessel with a crew of 17 got into distress off Iceland's coast on Wednesday. The other 14 were rescued after a large rescue operation, Icelandic media report."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-26T11:45:56+01:00"
       }
     }
   ]
