@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-29T00:01:20+01:00",
+  "generated_at": "2026-11-29T00:15:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4895f1326ef3",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=df76725c-13ec-48d4-88e8-e06a17ba4022",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=df76725c-13ec-48d4-88e8-e06a17ba4022",
+      "published_at": "2026-11-29T00:07:41+01:00",
+      "fetched_at": "2026-11-29T00:15:47+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Bilar i brand efter larm om höga smällar",
+        "summary": "Larm om höga smällar",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Cars on fire after reports of loud bangs",
+        "summary": "Reports of loud bangs"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-29T00:15:51+01:00"
+      }
+    },
     {
       "id": "3f5768503072",
       "schema_version": 1,
@@ -5463,33 +5489,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-24T14:31:07+01:00"
-      }
-    },
-    {
-      "id": "4e2b7cd9bfc3",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/2vGOMx/influensan-okar-en-allvarlig-sjukdom",
-      "guid": "https://www.aftonbladet.se/nyheter/a/2vGOMx/influensan-okar-en-allvarlig-sjukdom?utm_medium=rss",
-      "published_at": "2026-11-24T14:14:51+01:00",
-      "fetched_at": "2026-11-24T14:15:50+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/d53190c5-5f22-330f-98d2-9c7f3401ac22?format=auto&s=279737210bee4bbe2265f7e8e8a7d2895e2d5f57&w=1000",
-      "sv": {
-        "title": "Influensan ökar: ”En allvarlig sjukdom”",
-        "summary": "Professorn om den förväntade ökningen",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Influenza rises: ”A serious disease”",
-        "summary": "The professor on the expected increase"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-24T14:16:06+01:00"
       }
     }
   ]
