@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-11-28T22:31:00+01:00",
+  "generated_at": "2026-11-28T22:45:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ae06857dd474",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4BXCbBwGTlCJ0PJfuLAhrw/de-aer-klara-foer-final",
+      "guid": "4BXCbBwGTlCJ0PJfuLAhrw",
+      "published_at": "2026-11-28T22:40:37+01:00",
+      "fetched_at": "2026-11-28T22:45:49+01:00",
+      "category": "sports",
+      "feed_categories": [
+        "Nöje"
+      ],
+      "sv": {
+        "title": "De är klara för final",
+        "summary": "Två tvingas lämna • ”Va?”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "They are through to the final",
+        "summary": "Two forced to leave • \"Va?\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-28T22:45:52+01:00"
+      }
+    },
     {
       "id": "3efa018e0463",
       "schema_version": 1,
@@ -5625,40 +5654,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-22T17:45:48+01:00"
-      }
-    },
-    {
-      "id": "f8a6cd0f0d80",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/sport/handboll/jamina-roberts-flyttar-hem-till-savehof-igen-ar-pa-en-annan-plats.d2477989-db35-5c7f-b7c6-14132fbeff8f",
-      "guid": "d2477989-db35-5c7f-b7c6-14132fbeff8f",
-      "published_at": "2026-11-22T16:35:47+01:00",
-      "fetched_at": "2026-11-22T17:15:47+01:00",
-      "category": "sports",
-      "feed_categories": [
-        "Handboll",
-        "Tagg: Jamina Roberts",
-        "Tagg: IK Sävehof",
-        "Tagg: Handboll",
-        "Tagg: Partille"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/11b4223e-cdbc-3ed2-b1c4-47f7921f0ab3",
-      "sv": {
-        "title": "Jamina Roberts: ”Det var jobbigt – vi har lärt oss av våra misstag”",
-        "summary": "Ikonen vänder hem till Sävehof – för fjärde sejouren.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Jamina Roberts: “It was tough – we have learned from our mistakes”",
-        "summary": "The icon is returning home to Sävehof – for the fourth spell."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-22T17:15:59+01:00"
       }
     }
   ]
