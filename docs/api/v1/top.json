@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T13:16:00+01:00",
-  "count": 26,
+  "generated_at": "2026-11-29T13:28:38+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "8147b0543184",
@@ -610,7 +610,7 @@
         "di"
       ],
       "first_published_at": "2026-11-29T12:27:43+01:00",
-      "last_published_at": "2026-11-29T13:12:39+01:00",
+      "last_published_at": "2026-11-29T13:28:15+01:00",
       "lead": {
         "id": "1d737a9ac656",
         "schema_version": 1,
@@ -639,6 +639,18 @@
         }
       },
       "items": [
+        {
+          "id": "9b3809a2ba8d",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/centerns-hogerfalang-pressas-med-hot-infor-omrostningen",
+          "published_at": "2026-11-29T13:28:15+01:00",
+          "sv": {
+            "title": "Centerns högerfalang pressas med hot inför omröstningen"
+          },
+          "en": {
+            "title": "Centre right-wingers pressured with threats ahead of vote"
+          }
+        },
         {
           "id": "48fc9f760012",
           "source": "expressen",
@@ -1607,6 +1619,68 @@
           },
           "en": {
             "title": "Wants to confiscate tourist flats – and give them to Spaniards"
+          }
+        }
+      ]
+    },
+    {
+      "id": "89c70a136fe3",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-11-29T12:26:35+01:00",
+      "last_published_at": "2026-11-29T13:18:06+01:00",
+      "lead": {
+        "id": "89c70a136fe3",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/R1991O/anders-edwall-kanns-tungt-saklart",
+        "guid": "https://www.aftonbladet.se/nyheter/a/R1991O/anders-edwall-kanns-tungt-saklart?utm_medium=rss",
+        "published_at": "2026-11-29T12:26:35+01:00",
+        "fetched_at": "2026-11-29T12:45:44+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Snart inleds förtroenderådet: ”Ett ödesbeslut”",
+          "summary": "”Känns tungt såklart”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trust council to begin soon: ”A fateful decision”",
+          "summary": "”It feels heavy, of course”"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T12:45:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f6ba1e338d3f",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/uppgifter-28-mot-28-i-c-timmar-fore-odesbeslutet",
+          "published_at": "2026-11-29T13:18:06+01:00",
+          "sv": {
+            "title": "Uppgifter: 28 mot 28 i C – timmar före ödesbeslutet"
+          },
+          "en": {
+            "title": "Reports: 28 vs 28 in the Centre Party – hours before decisive decision"
+          }
+        },
+        {
+          "id": "89c70a136fe3",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R1991O/anders-edwall-kanns-tungt-saklart",
+          "published_at": "2026-11-29T12:26:35+01:00",
+          "sv": {
+            "title": "Snart inleds förtroenderådet: ”Ett ödesbeslut”"
+          },
+          "en": {
+            "title": "Trust council to begin soon: ”A fateful decision”"
           }
         }
       ]
