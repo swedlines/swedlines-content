@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-11-29T21:01:17+01:00",
+  "generated_at": "2026-11-29T21:15:47+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6ca61b741b3b",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/sWAgfZcgpXTX6KjhNCVmL/siffrorna-avsloejar-polisens-satsning-ett-misslyckande-i-hela-landet",
+      "guid": "sWAgfZcgpXTX6KjhNCVmL",
+      "published_at": "2026-11-29T21:05:58+01:00",
+      "fetched_at": "2026-11-29T21:15:41+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Brott och straff"
+      ],
+      "sv": {
+        "title": "Siffrorna avslöjar: Polisens satsning ett misslyckande – i hela landet",
+        "summary": "Lagen om självständigt förverkande infördes för två år sedan för att komma åt kriminellas tillgångar och har hyllats av rättsväsendet. För att en domstol ska döma någon måste det vara ställt ”utom rimligt tvivel” att personen har begått brottet.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Figures reveal: Police initiative a failure – across the country",
+        "summary": "The law on independent forfeiture was introduced two years ago to target criminals' assets and has been praised by the justice system. For a court to convict someone, it must be established \"beyond reasonable doubt\" that the person committed the crime."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-29T21:15:45+01:00"
+      }
+    },
     {
       "id": "e88beb676096",
       "schema_version": 1,
@@ -5370,32 +5399,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-24T16:40:52+01:00"
-      }
-    },
-    {
-      "id": "aeba3948f57f",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/16-knivskador-man-infor-ratta-efter-mordet-i-kiruna",
-      "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/16-knivskador-man-infor-ratta-efter-mordet-i-kiruna",
-      "published_at": "2026-11-24T16:23:05+01:00",
-      "fetched_at": "2026-11-24T16:31:00+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "16 knivskador – man inför rätta efter mordet i Kiruna",
-        "summary": "Efter ett blodigt bråk i Kiruna med dödlig utgång ställdes en man i 30-årsåldern under tisdagen inför rätta vid Gällivare tingsrätt. Mannen hävdar nödvärn. – Han har inte haft rätt till nödvärn i den här situationen, menar åklagare Kristin Andersson.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "16 knife wounds – man goes on trial after the murder in Kiruna",
-        "summary": "After a bloody fight in Kiruna that ended in a death, a man in his 30s appeared in Gällivare District Court on Tuesday. The man claims self-defence. – He has not had the right to self-defence in this situation, prosecutor Kristin Andersson says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-24T16:31:09+01:00"
       }
     }
   ]
