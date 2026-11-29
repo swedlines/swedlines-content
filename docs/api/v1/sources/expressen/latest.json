@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-29T18:31:03+01:00",
+  "generated_at": "2026-11-29T18:46:08+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c6ccd5f2a77e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=ee16c813-484b-4288-9087-a2c6c0109225",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=ee16c813-484b-4288-9087-a2c6c0109225",
+      "published_at": "2026-11-29T18:44:15+01:00",
+      "fetched_at": "2026-11-29T18:45:44+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Ida Gabrielssons kritik: ”Nu kan du komma fram ur garderoben Jimmie”",
+        "summary": "”Nu kan du komma fram ur garderoben Jimmie”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Ida Gabrielsson's criticism: ”Now you can come out of the closet Jimmie”",
+        "summary": "”Now you can come out of the closet Jimmie”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-29T18:45:59+01:00"
+      }
+    },
     {
       "id": "af9a224e3fc8",
       "schema_version": 1,
@@ -5173,32 +5199,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-26T09:45:55+01:00"
-      }
-    },
-    {
-      "id": "26bb70988504",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/ekonomi/tech/cyberattack-mot-popular-losenordstjanst",
-      "guid": "https://www.expressen.se/ekonomi/tech/cyberattack-mot-popular-losenordstjanst/",
-      "published_at": "2026-11-26T09:28:49+01:00",
-      "fetched_at": "2026-11-26T09:31:04+01:00",
-      "category": "science_tech",
-      "sv": {
-        "title": "Cyberattack mot populär lösenordstjänst",
-        "summary": "En hackare har lyckats komma åt kundinformation från lösenordstjänsten 1password.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Cyberattack against popular password service",
-        "summary": "A hacker has managed to access customer information from the password service 1password."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-26T09:31:12+01:00"
       }
     }
   ]
