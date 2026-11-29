@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T07:15:58+01:00",
-  "count": 15,
+  "generated_at": "2026-11-29T07:31:13+01:00",
+  "count": 16,
   "stories": [
     {
       "id": "8147b0543184",
@@ -15,7 +15,7 @@
         "aftonbladet"
       ],
       "first_published_at": "2026-11-28T09:42:09+01:00",
-      "last_published_at": "2026-11-29T01:20:05+01:00",
+      "last_published_at": "2026-11-29T07:18:49+01:00",
       "lead": {
         "id": "8147b0543184",
         "schema_version": 1,
@@ -46,6 +46,18 @@
         }
       },
       "items": [
+        {
+          "id": "dcc1473cc1de",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/bondi-hjalte-far-tapperhetsutmarkelse",
+          "published_at": "2026-11-29T07:18:49+01:00",
+          "sv": {
+            "title": "Bondi-hjälte får tapperhetsutmärkelse"
+          },
+          "en": {
+            "title": "Bondi hero receives bravery award"
+          }
+        },
         {
           "id": "f84164f714df",
           "source": "aftonbladet",
@@ -242,14 +254,15 @@
     },
     {
       "id": "4895f1326ef3",
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         "expressen",
         "svd",
-        "aftonbladet"
+        "aftonbladet",
+        "sydsvenskan"
       ],
       "first_published_at": "2026-11-29T00:07:41+01:00",
-      "last_published_at": "2026-11-29T07:04:33+01:00",
+      "last_published_at": "2026-11-29T07:17:52+01:00",
       "lead": {
         "id": "4895f1326ef3",
         "schema_version": 1,
@@ -277,6 +290,18 @@
         }
       },
       "items": [
+        {
+          "id": "27925968c7ad",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/20-tal-bilar-forstorda-i-brand-i-orebro",
+          "published_at": "2026-11-29T07:17:52+01:00",
+          "sv": {
+            "title": "20-tal bilar förstörda i brand"
+          },
+          "en": {
+            "title": "Around 20 cars destroyed in fire"
+          }
+        },
         {
           "id": "01c3cd3b4512",
           "source": "aftonbladet",
@@ -323,6 +348,106 @@
           },
           "en": {
             "title": "Cars on fire after reports of loud bangs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d917562f6316",
+      "source_count": 4,
+      "sources": [
+        "expressen",
+        "svt",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-11-29T05:17:02+01:00",
+      "last_published_at": "2026-11-29T07:15:47+01:00",
+      "lead": {
+        "id": "d917562f6316",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f32906ca-e381-49e4-ae76-423ff49e9fbc",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f32906ca-e381-49e4-ae76-423ff49e9fbc",
+        "published_at": "2026-11-29T05:17:02+01:00",
+        "fetched_at": "2026-11-29T05:30:57+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Beach Boys-medlem död",
+          "summary": "Blev 85 år",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Beach Boys member dies",
+          "summary": "Was 85 years old"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T05:31:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "df081d7753cc",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/beach-boys-stjarnan-dod",
+          "published_at": "2026-11-29T07:15:47+01:00",
+          "sv": {
+            "title": "Beach Boys-stjärnan död"
+          },
+          "en": {
+            "title": "Beach Boys star dead"
+          }
+        },
+        {
+          "id": "cb7d007c39be",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80420",
+          "published_at": "2026-11-29T06:45:48+01:00",
+          "sv": {
+            "title": "Beach boys-sångaren död"
+          },
+          "en": {
+            "title": "Beach Boys singer dead"
+          }
+        },
+        {
+          "id": "c244b194e7ed",
+          "source": "expressen",
+          "url": "https://www.expressen.se/noje/musik/beach-boys-sangaren-dod",
+          "published_at": "2026-11-29T05:44:48+01:00",
+          "sv": {
+            "title": "Beach Boys-sångaren död"
+          },
+          "en": {
+            "title": "Beach Boys singer dead"
+          }
+        },
+        {
+          "id": "04ba0a360627",
+          "source": "svt",
+          "url": "https://www.svt.se/kultur/beach-boys-sangaren-mike-love-ar-dod",
+          "published_at": "2026-11-29T05:41:05+01:00",
+          "sv": {
+            "title": "Beach Boys-sångaren Mike Love är död"
+          },
+          "en": {
+            "title": "Beach Boys singer Mike Love is dead"
+          }
+        },
+        {
+          "id": "d917562f6316",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f32906ca-e381-49e4-ae76-423ff49e9fbc",
+          "published_at": "2026-11-29T05:17:02+01:00",
+          "sv": {
+            "title": "Beach Boys-medlem död"
+          },
+          "en": {
+            "title": "Beach Boys member dies"
           }
         }
       ]
@@ -410,93 +535,6 @@
           },
           "en": {
             "title": "Saab receives billion-kronor order for reconnaissance radar from Ukraine"
-          }
-        }
-      ]
-    },
-    {
-      "id": "d917562f6316",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "svt",
-        "svd"
-      ],
-      "first_published_at": "2026-11-29T05:17:02+01:00",
-      "last_published_at": "2026-11-29T06:45:48+01:00",
-      "lead": {
-        "id": "d917562f6316",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f32906ca-e381-49e4-ae76-423ff49e9fbc",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f32906ca-e381-49e4-ae76-423ff49e9fbc",
-        "published_at": "2026-11-29T05:17:02+01:00",
-        "fetched_at": "2026-11-29T05:30:57+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "Beach Boys-medlem död",
-          "summary": "Blev 85 år",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Beach Boys member dies",
-          "summary": "Was 85 years old"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T05:31:03+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cb7d007c39be",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80420",
-          "published_at": "2026-11-29T06:45:48+01:00",
-          "sv": {
-            "title": "Beach boys-sångaren död"
-          },
-          "en": {
-            "title": "Beach Boys singer dead"
-          }
-        },
-        {
-          "id": "c244b194e7ed",
-          "source": "expressen",
-          "url": "https://www.expressen.se/noje/musik/beach-boys-sangaren-dod",
-          "published_at": "2026-11-29T05:44:48+01:00",
-          "sv": {
-            "title": "Beach Boys-sångaren död"
-          },
-          "en": {
-            "title": "Beach Boys singer dead"
-          }
-        },
-        {
-          "id": "04ba0a360627",
-          "source": "svt",
-          "url": "https://www.svt.se/kultur/beach-boys-sangaren-mike-love-ar-dod",
-          "published_at": "2026-11-29T05:41:05+01:00",
-          "sv": {
-            "title": "Beach Boys-sångaren Mike Love är död"
-          },
-          "en": {
-            "title": "Beach Boys singer Mike Love is dead"
-          }
-        },
-        {
-          "id": "d917562f6316",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f32906ca-e381-49e4-ae76-423ff49e9fbc",
-          "published_at": "2026-11-29T05:17:02+01:00",
-          "sv": {
-            "title": "Beach Boys-medlem död"
-          },
-          "en": {
-            "title": "Beach Boys member dies"
           }
         }
       ]
@@ -749,6 +787,69 @@
           },
           "en": {
             "title": "Tense ahead of fateful meeting: “Very tough situation”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8085f05964a0",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-11-28T19:54:38+01:00",
+      "last_published_at": "2026-11-29T07:18:59+01:00",
+      "lead": {
+        "id": "8085f05964a0",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/dJlO7B/parkarbetare-hittade-stor-amfetamingomma",
+        "guid": "https://www.aftonbladet.se/nyheter/a/dJlO7B/parkarbetare-hittade-stor-amfetamingomma?utm_medium=rss",
+        "published_at": "2026-11-28T19:54:38+01:00",
+        "fetched_at": "2026-11-28T20:01:12+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/5b1548b1-a3c5-3088-8c51-b7901c39e34f?format=auto&s=ad833ef206529700257e8aaac1d7da9e6c65aa12&w=1000",
+        "sv": {
+          "title": "Parkarbetare hittade stor amfetamingömma",
+          "summary": "En parkarbetare i Malmö hittade en stor mängd amfetamin av en slump. Nu ställs en ung man inför…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Park worker finds large amphetamine stash",
+          "summary": "A park worker in Malmö came across a large quantity of amphetamine by chance. Now a young man faces…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-28T20:01:19+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "16fd35ad753f",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/parkarbetare-hittade-stor-amfetamingomma-i-malmo",
+          "published_at": "2026-11-29T07:18:59+01:00",
+          "sv": {
+            "title": "Parkarbetare hittade stor amfetamingömma i Malmö"
+          },
+          "en": {
+            "title": "Park worker finds large amphetamine stash in Malmö"
+          }
+        },
+        {
+          "id": "8085f05964a0",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJlO7B/parkarbetare-hittade-stor-amfetamingomma",
+          "published_at": "2026-11-28T19:54:38+01:00",
+          "sv": {
+            "title": "Parkarbetare hittade stor amfetamingömma"
+          },
+          "en": {
+            "title": "Park worker finds large amphetamine stash"
           }
         }
       ]
