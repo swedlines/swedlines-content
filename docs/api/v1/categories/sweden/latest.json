@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-29T06:31:09+01:00",
+  "generated_at": "2026-11-29T06:45:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5a73df93fe74",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/trelleborg/lastbilsolycka-utanfor-trelleborg",
+      "guid": "6dcdaf02-6d3b-494e-8b0d-ee14ab3de438",
+      "published_at": "2026-11-29T06:40:55+01:00",
+      "fetched_at": "2026-11-29T06:45:45+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Lastbilsolycka utanför Trelleborg",
+        "summary": "Tidigt på söndagsmorgonen inträffade en singelolycka på E6 strax utanför Trelleborg.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Truck accident outside Trelleborg",
+        "summary": "Early on Sunday morning, a single-vehicle accident occurred on the E6 just outside Trelleborg."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-29T06:45:49+01:00"
+      }
+    },
     {
       "id": "dc5afd8d3854",
       "schema_version": 1,
@@ -5466,33 +5492,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-24T15:45:58+01:00"
-      }
-    },
-    {
-      "id": "42fef6ada332",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1507252",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1507252&utm_medium=rss",
-      "published_at": "2026-11-24T15:18:36+01:00",
-      "fetched_at": "2026-11-24T17:15:51+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/3a14d6b5-b43f-38d9-9bf3-944eb0610cec?format=auto&s=989d93050dd9e91f0addb2d1c15571a4a0e5fb5d&w=1000",
-      "sv": {
-        "title": "En vårdas med livshotande skador efter storbrand",
-        "summary": "Helikopter till sjukhus",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "One person treated for life-threatening injuries after major fire",
-        "summary": "Helicopter to hospital"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-24T17:15:59+01:00"
       }
     }
   ]

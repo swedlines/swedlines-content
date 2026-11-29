@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-29T06:31:09+01:00",
+  "generated_at": "2026-11-29T06:45:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "20c8f2878b41",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=a733e52c-d06e-4866-9c4a-e1e066b6abe6",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=a733e52c-d06e-4866-9c4a-e1e066b6abe6",
+      "published_at": "2026-11-29T06:33:06+01:00",
+      "fetched_at": "2026-11-29T06:45:43+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Larm om bråk",
+        "summary": "Man till sjukhus",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Alarm about fight",
+        "summary": "Man taken to hospital"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-29T06:45:49+01:00"
+      }
+    },
     {
       "id": "9c6134a7f531",
       "schema_version": 1,
@@ -5376,33 +5402,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-24T11:59:14+01:00"
-      }
-    },
-    {
-      "id": "6b4d058be6f7",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/GPGEdQ/lakare-haktad-misstankt-for-valdtakt",
-      "guid": "https://www.aftonbladet.se/nyheter/a/GPGEdQ/lakare-haktad-misstankt-for-valdtakt?utm_medium=rss",
-      "published_at": "2026-11-24T11:43:47+01:00",
-      "fetched_at": "2026-11-24T11:45:46+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/10c11994-9865-3be6-ad68-31971eb24513?format=auto&s=c9a01677934719de7ab94a28ab7a4e47c313c3a3&w=1000",
-      "sv": {
-        "title": "Läkare häktad misstänkt för våldtäkt",
-        "summary": "En läkare har häktats på sannolika skäl misstänkt för en våldtäkt som ska ha skett på sjukhuset i…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Doctor remanded in custody on suspicion of rape",
-        "summary": "A doctor has been remanded in custody on probable cause, suspected of a rape that allegedly took place at the hospital in…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-24T11:46:03+01:00"
       }
     }
   ]
