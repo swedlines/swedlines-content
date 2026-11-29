@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:31:09+01:00",
+  "generated_at": "2026-11-29T17:45:53+01:00",
   "count": 30,
   "stories": [
     {
@@ -1617,6 +1617,93 @@
       ]
     },
     {
+      "id": "ebe1b447775e",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "gp",
+        "di"
+      ],
+      "first_published_at": "2026-11-29T17:17:41+01:00",
+      "last_published_at": "2026-11-29T17:43:58+01:00",
+      "lead": {
+        "id": "ebe1b447775e",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/strax-c-haller-presstraff-",
+        "guid": "https://www.expressen.se/nyheter/sverige/strax-c-haller-presstraff-/",
+        "published_at": "2026-11-29T17:17:41+01:00",
+        "fetched_at": "2026-11-29T17:30:59+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "C röstar ja till Ulf Kristersson",
+          "summary": "Centerpartiet kommer rösta ja till en Ulf Kritstersson-ledd regering på måndag. Det har partiets förtroenderåd kommit fram till i kväll. 17.30 håller partiledare Elisabeth Thand Ringqvist en pressträff.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "C votes yes to Ulf Kristersson",
+          "summary": "The Centre Party will vote yes to a government led by Ulf Kristersson (M) on Monday. The party's trust council reached that decision this evening. At 17.30 party leader Elisabeth Thand Ringqvist holds a press conference."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T17:31:05+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4203e70400df",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/hyllningar-och-sagningar-efter-cs-besked",
+          "published_at": "2026-11-29T17:43:58+01:00",
+          "sv": {
+            "title": "Hyllningar och sågningar efter C:s besked"
+          },
+          "en": {
+            "title": "Reactions to C's decision: praise and criticism"
+          }
+        },
+        {
+          "id": "6aa4a0c7fc5c",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/c-slapper-fram-kristersson-regeringen",
+          "published_at": "2026-11-29T17:37:29+01:00",
+          "sv": {
+            "title": "C släpper fram Kristersson-regeringen"
+          },
+          "en": {
+            "title": "C lets the Kristersson government through"
+          }
+        },
+        {
+          "id": "fbd18a8276fd",
+          "source": "gp",
+          "url": "https://www.gp.se/politik/centerpartiets-rad-rostar-om-en-kristerssonregering.7b81307f-4cdd-59e0-876d-7971860e994d",
+          "published_at": "2026-11-29T17:24:41+01:00",
+          "sv": {
+            "title": "Beskedet: C kommer att rösta ja till Kristersson"
+          },
+          "en": {
+            "title": "Decision: C will vote yes to Kristersson"
+          }
+        },
+        {
+          "id": "ebe1b447775e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/strax-c-haller-presstraff-",
+          "published_at": "2026-11-29T17:17:41+01:00",
+          "sv": {
+            "title": "C röstar ja till Ulf Kristersson"
+          },
+          "en": {
+            "title": "C votes yes to Ulf Kristersson"
+          }
+        }
+      ]
+    },
+    {
       "id": "6b82bcddb1ba",
       "source_count": 3,
       "sources": [
@@ -2710,69 +2797,6 @@
           },
           "en": {
             "title": "C meets at hotel – to decide the way forward"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3246c162cd6b",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-11-29T11:00:14+01:00",
-      "last_published_at": "2026-11-29T11:00:14+01:00",
-      "lead": {
-        "id": "3246c162cd6b",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/wdeeOn/kallar-sig-miljovan-men-storsatsar-fossilt",
-        "guid": "https://www.aftonbladet.se/nyheter/a/wdeeOn/kallar-sig-miljovan-men-storsatsar-fossilt?utm_medium=rss",
-        "published_at": "2026-11-29T11:00:14+01:00",
-        "fetched_at": "2026-11-29T11:01:13+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/a2214cdb-5863-32d6-b693-d446905704d7?format=auto&s=456b1ca78ced14ed4da68c686c413b7aa49b4499&w=1000",
-        "sv": {
-          "title": "Kallar sig miljövän – men storsatsar fossilt",
-          "summary": "Flera afrikanska länder investerar stort i fossilgas. Västafrikanska Senegal blev förra året en av…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Calls itself green – but goes big on fossil fuels",
-          "summary": "Several African countries are investing heavily in fossil gas. West African Senegal became last year one of…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T11:01:20+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a5483ff140cb",
-          "source": "svd",
-          "url": "https://www.svd.se/a/KLyyzG/kallar-sig-miljovan-men-storsatsar-fossilt",
-          "published_at": "2026-11-29T11:00:14+01:00",
-          "sv": {
-            "title": "Kallar sig miljövän – men storsatsar fossilt"
-          },
-          "en": {
-            "title": "Calls itself an environmental friend – but invests heavily in fossil fuels"
-          }
-        },
-        {
-          "id": "3246c162cd6b",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/wdeeOn/kallar-sig-miljovan-men-storsatsar-fossilt",
-          "published_at": "2026-11-29T11:00:14+01:00",
-          "sv": {
-            "title": "Kallar sig miljövän – men storsatsar fossilt"
-          },
-          "en": {
-            "title": "Calls itself green – but goes big on fossil fuels"
           }
         }
       ]
