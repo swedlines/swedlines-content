@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:01:10+01:00",
+  "generated_at": "2026-11-29T15:15:53+01:00",
   "count": 28,
   "stories": [
     {
@@ -1311,6 +1311,82 @@
       ]
     },
     {
+      "id": "d2deee65a546",
+      "source_count": 3,
+      "sources": [
+        "dn",
+        "sydsvenskan",
+        "svd"
+      ],
+      "first_published_at": "2026-11-29T14:39:16+01:00",
+      "last_published_at": "2026-11-29T15:03:05+01:00",
+      "lead": {
+        "id": "d2deee65a546",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sport/folj-den-allsvenska-guldstriden-direkt",
+        "guid": "https://www.dn.se/sport/folj-den-allsvenska-guldstriden-direkt/",
+        "published_at": "2026-11-29T14:39:16+01:00",
+        "fetched_at": "2026-11-29T14:43:55+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/86870b04-c22f-4cf8-8317-f1b0e0a1aef9.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Följ den allsvenska guldstriden direkt",
+          "summary": "Nu avgörs den allsvenskan – blir det Hammarby eller Sirius som tar hem guldet? Följ matcherna här, vi startar 14.45.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Follow the Allsvenskan title race live",
+          "summary": "The Allsvenskan is decided now – will it be Hammarby or Sirius that takes the gold? Follow the matches here, we start at 14.45."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T14:44:04+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0a828a2ad00b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/R199qd/guldstriden-igang-nu-avgors-allsvenskan",
+          "published_at": "2026-11-29T15:03:05+01:00",
+          "sv": {
+            "title": "Guldstriden igång – nu avgörs allsvenskan"
+          },
+          "en": {
+            "title": "The gold race is on – now the Allsvenskan will be decided"
+          }
+        },
+        {
+          "id": "42382c0615e3",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/direktrapport-guldstriden-i-fotbollsallsvenskan",
+          "published_at": "2026-11-29T14:45:00+01:00",
+          "sv": {
+            "title": "Direktrapport allsvenskan: Vilka vinner SM-guld och vilka åker ur?"
+          },
+          "en": {
+            "title": "Live report Allsvenskan: Who wins the SM gold and who gets relegated?"
+          }
+        },
+        {
+          "id": "d2deee65a546",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/folj-den-allsvenska-guldstriden-direkt",
+          "published_at": "2026-11-29T14:39:16+01:00",
+          "sv": {
+            "title": "Följ den allsvenska guldstriden direkt"
+          },
+          "en": {
+            "title": "Follow the Allsvenskan title race live"
+          }
+        }
+      ]
+    },
+    {
       "id": "9d1d93ff7e9b",
       "source_count": 3,
       "sources": [
@@ -1879,69 +1955,6 @@
           },
           "en": {
             "title": "Wants to confiscate tourist flats – and give them to Spaniards"
-          }
-        }
-      ]
-    },
-    {
-      "id": "d2deee65a546",
-      "source_count": 2,
-      "sources": [
-        "dn",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-11-29T14:39:16+01:00",
-      "last_published_at": "2026-11-29T14:45:00+01:00",
-      "lead": {
-        "id": "d2deee65a546",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sport/folj-den-allsvenska-guldstriden-direkt",
-        "guid": "https://www.dn.se/sport/folj-den-allsvenska-guldstriden-direkt/",
-        "published_at": "2026-11-29T14:39:16+01:00",
-        "fetched_at": "2026-11-29T14:43:55+01:00",
-        "category": "sports",
-        "image_url": "https://static.bonniernews.se/ba/86870b04-c22f-4cf8-8317-f1b0e0a1aef9.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Följ den allsvenska guldstriden direkt",
-          "summary": "Nu avgörs den allsvenskan – blir det Hammarby eller Sirius som tar hem guldet? Följ matcherna här, vi startar 14.45.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Follow the Allsvenskan title race live",
-          "summary": "The Allsvenskan is decided now – will it be Hammarby or Sirius that takes the gold? Follow the matches here, we start at 14.45."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T14:44:04+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "42382c0615e3",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/direktrapport-guldstriden-i-fotbollsallsvenskan",
-          "published_at": "2026-11-29T14:45:00+01:00",
-          "sv": {
-            "title": "Direktrapport allsvenskan: Vilka vinner SM-guld och vilka åker ur?"
-          },
-          "en": {
-            "title": "Live report Allsvenskan: Who wins the SM gold and who gets relegated?"
-          }
-        },
-        {
-          "id": "d2deee65a546",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/folj-den-allsvenska-guldstriden-direkt",
-          "published_at": "2026-11-29T14:39:16+01:00",
-          "sv": {
-            "title": "Följ den allsvenska guldstriden direkt"
-          },
-          "en": {
-            "title": "Follow the Allsvenskan title race live"
           }
         }
       ]
