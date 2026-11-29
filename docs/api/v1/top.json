@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T22:01:18+01:00",
+  "generated_at": "2026-11-29T22:15:51+01:00",
   "count": 30,
   "stories": [
     {
       "id": "ebe1b447775e",
-      "source_count": 7,
+      "source_count": 8,
       "sources": [
         "expressen",
         "gp",
@@ -12,10 +12,11 @@
         "sr",
         "svd",
         "aftonbladet",
-        "sydsvenskan"
+        "sydsvenskan",
+        "svt"
       ],
       "first_published_at": "2026-11-29T17:17:41+01:00",
-      "last_published_at": "2026-11-29T21:54:05+01:00",
+      "last_published_at": "2026-11-29T22:10:12+01:00",
       "lead": {
         "id": "ebe1b447775e",
         "schema_version": 1,
@@ -43,6 +44,18 @@
         }
       },
       "items": [
+        {
+          "id": "89edab25b514",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/niels-paarup-petersen-c-darfor-rostade-jag-ja",
+          "published_at": "2026-11-29T22:10:12+01:00",
+          "sv": {
+            "title": "Niels Paarup-Petersen (C): Därför röstade jag ja"
+          },
+          "en": {
+            "title": "Niels Paarup-Petersen (C): Why I voted yes"
+          }
+        },
         {
           "id": "85640b861af9",
           "source": "expressen",
@@ -1323,184 +1336,6 @@
           },
           "en": {
             "title": "Ahead of tax hike – ”high pressure at the pump”"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9e03f0028ada",
-      "source_count": 4,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan",
-        "tv4"
-      ],
-      "first_published_at": "2026-11-29T09:00:11+01:00",
-      "last_published_at": "2026-11-29T10:11:19+01:00",
-      "lead": {
-        "id": "9e03f0028ada",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/nLAapB/nytt-e-leg-slapps-sa-fungerar-det",
-        "guid": "https://www.aftonbladet.se/nyheter/a/nLAapB/nytt-e-leg-slapps-sa-fungerar-det?utm_medium=rss",
-        "published_at": "2026-11-29T09:00:11+01:00",
-        "fetched_at": "2026-11-29T09:01:09+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/0f5ce926-fa77-3490-be0d-2160bcfa688a?format=auto&s=38a7d6cd739b8891867559e3b7faa45547890afe&w=1000",
-        "sv": {
-          "title": "Nytt e-leg släpps – så fungerar det",
-          "summary": "Den 1 december lanseras Sverige-id, en statlig e-legitimation som är ännu säkrare än Bank-id.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New e-ID launches – how it works",
-          "summary": "On 1 December, Sverige-id launches, a state-issued e-ID that is even more secure than Bank-id."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T09:01:15+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9bbb6e1cda85",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/1zQ8OSiDukfuHUROxMRfJZ/nytt-e-leg-slaepps-sa-fungerar-det",
-          "published_at": "2026-11-29T10:11:19+01:00",
-          "sv": {
-            "title": "Nytt e-leg släpps – så fungerar det"
-          },
-          "en": {
-            "title": "New e-ID launched – how it works"
-          }
-        },
-        {
-          "id": "e468f9ae3d3f",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/nytt-e-leg-slapps-sa-fungerar-det",
-          "published_at": "2026-11-29T09:17:51+01:00",
-          "sv": {
-            "title": "Nytt e-leg släpps – så fungerar det"
-          },
-          "en": {
-            "title": "New e-ID launches – here's how it works"
-          }
-        },
-        {
-          "id": "03e3ded0e8ad",
-          "source": "svd",
-          "url": "https://www.svd.se/a/PvR97e/nytt-e-leg-slapps-sa-fungerar-det",
-          "published_at": "2026-11-29T09:00:12+01:00",
-          "sv": {
-            "title": "Nytt e-leg släpps – så fungerar det"
-          },
-          "en": {
-            "title": "New e-ID to be released – here's how it works"
-          }
-        },
-        {
-          "id": "9e03f0028ada",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLAapB/nytt-e-leg-slapps-sa-fungerar-det",
-          "published_at": "2026-11-29T09:00:11+01:00",
-          "sv": {
-            "title": "Nytt e-leg släpps – så fungerar det"
-          },
-          "en": {
-            "title": "New e-ID launches – how it works"
-          }
-        }
-      ]
-    },
-    {
-      "id": "124017ac788d",
-      "source_count": 4,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "sydsvenskan",
-        "di"
-      ],
-      "first_published_at": "2026-11-29T09:50:39+01:00",
-      "last_published_at": "2026-11-29T10:04:20+01:00",
-      "lead": {
-        "id": "124017ac788d",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/6Pzzwo/glapord-mot-sanchez-nar-spanien-rostar",
-        "guid": "https://www.svd.se/a/6Pzzwo/glapord-mot-sanchez-nar-spanien-rostar?utm_medium=rss",
-        "published_at": "2026-11-29T09:50:39+01:00",
-        "fetched_at": "2026-11-29T10:01:15+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/49241dfe-8ffc-3513-a398-52be66062cd2?format=auto&s=e90d55c1b3a150a6e2efb1b089e52e5cb50c1e11&w=1000",
-        "sv": {
-          "title": "Glåpord mot Sánchez när Spanien röstar",
-          "summary": "Nyvalet i Spanien är i gång, med starka känslor mellan de politiska sidorna.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Insults hurled at Sánchez as Spain votes",
-          "summary": "The snap election in Spain is under way, with strong feelings between the political sides."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T10:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d678444748f8",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/glapord-mot-sanchez-nar-spanien-rostar",
-          "published_at": "2026-11-29T10:04:20+01:00",
-          "sv": {
-            "title": "Glåpord mot Sánchez när Spanien röstar"
-          },
-          "en": {
-            "title": "Insults aimed at Sánchez as Spain votes"
-          }
-        },
-        {
-          "id": "07d06684f452",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/glapord-mot-sanchez-nar-spanien-rostar",
-          "published_at": "2026-11-29T09:55:59+01:00",
-          "sv": {
-            "title": "Glåpord mot Sánchez när Spanien röstar"
-          },
-          "en": {
-            "title": "Insults hurled at Sánchez as Spain votes"
-          }
-        },
-        {
-          "id": "e661bf282ef1",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/R199b5/glapord-mot-sanchez-nar-spanien-rostar",
-          "published_at": "2026-11-29T09:50:39+01:00",
-          "sv": {
-            "title": "Glåpord mot Sánchez när Spanien röstar"
-          },
-          "en": {
-            "title": "Insults hurled at Sánchez as Spain votes"
-          }
-        },
-        {
-          "id": "124017ac788d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/6Pzzwo/glapord-mot-sanchez-nar-spanien-rostar",
-          "published_at": "2026-11-29T09:50:39+01:00",
-          "sv": {
-            "title": "Glåpord mot Sánchez när Spanien röstar"
-          },
-          "en": {
-            "title": "Insults hurled at Sánchez as Spain votes"
           }
         }
       ]
@@ -2798,6 +2633,132 @@
           },
           "en": {
             "title": "Donald Trump plans to ban AI"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2010f99629e5",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-11-29T12:28:08+01:00",
+      "last_published_at": "2026-11-29T12:49:18+01:00",
+      "lead": {
+        "id": "2010f99629e5",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sverige/c-mots-pa-hotell-ska-avgora-vagen-framat",
+        "guid": "67c51aae-15f9-4bc0-af5f-29e33bba4573",
+        "published_at": "2026-11-29T12:28:08+01:00",
+        "fetched_at": "2026-11-29T12:28:26+01:00",
+        "category": "politics",
+        "image_url": "https://static.bonniernews.se/ba/aab9d279-0536-494b-9eef-0b0562f84bbf.jpg?width=600",
+        "sv": {
+          "title": "C möts på hotell – ska avgöra vägen framåt",
+          "summary": "Ombuden har börjat anlända till Centerpartiets ödesmöte på ett hotell i Globenområdet i centrala Stockholm. – Jag ser fram emot att vi kommer att ha en bra debatt.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "C meets at hotel – to decide the way forward",
+          "summary": "Delegates have begun arriving at the Centre Party's make-or-break meeting at a hotel in the Globen area of central Stockholm. – I look forward to us having a good debate."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T12:28:36+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4c25e40c1d63",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/c-mots-pa-hotell-ska-avgora-vagen-framat",
+          "published_at": "2026-11-29T12:49:18+01:00",
+          "sv": {
+            "title": "C möts på hotell – ska avgöra vägen framåt"
+          },
+          "en": {
+            "title": "C meets at hotel – to decide the way forward"
+          }
+        },
+        {
+          "id": "2010f99629e5",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/c-mots-pa-hotell-ska-avgora-vagen-framat",
+          "published_at": "2026-11-29T12:28:08+01:00",
+          "sv": {
+            "title": "C möts på hotell – ska avgöra vägen framåt"
+          },
+          "en": {
+            "title": "C meets at hotel – to decide the way forward"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7e55b9cdc5cc",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-11-29T12:28:00+01:00",
+      "last_published_at": "2026-11-29T12:28:00+01:00",
+      "lead": {
+        "id": "7e55b9cdc5cc",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/j3BB3b/c-mots-pa-hotell-ska-avgora-vagen-framat",
+        "guid": "https://www.svd.se/a/j3BB3b/c-mots-pa-hotell-ska-avgora-vagen-framat?utm_medium=rss",
+        "published_at": "2026-11-29T12:28:00+01:00",
+        "fetched_at": "2026-11-29T12:31:02+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/4113ed05-a52a-305a-826c-76a3fe7618c0?format=auto&s=cbc06bfad04ba933e5b3f4080c27613945d02ede&w=1000",
+        "sv": {
+          "title": "C möts på hotell – ska avgöra vägen framåt",
+          "summary": "Ombuden har börjat anlända till Centerpartiets ödesmöte på ett hotell i Globenområdet i centrala…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "C meets at hotel – to decide the way forward",
+          "summary": "Delegates have begun arriving at the Centre Party's decisive meeting at a hotel in the Globen area in central…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T12:31:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9a107a29ace3",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/3B99BX/c-mots-pa-hotell-ska-avgora-vagen-framat",
+          "published_at": "2026-11-29T12:28:00+01:00",
+          "sv": {
+            "title": "C möts på hotell – ska avgöra vägen framåt"
+          },
+          "en": {
+            "title": "C meets at hotel – to decide the way forward"
+          }
+        },
+        {
+          "id": "7e55b9cdc5cc",
+          "source": "svd",
+          "url": "https://www.svd.se/a/j3BB3b/c-mots-pa-hotell-ska-avgora-vagen-framat",
+          "published_at": "2026-11-29T12:28:00+01:00",
+          "sv": {
+            "title": "C möts på hotell – ska avgöra vägen framåt"
+          },
+          "en": {
+            "title": "C meets at hotel – to decide the way forward"
           }
         }
       ]
