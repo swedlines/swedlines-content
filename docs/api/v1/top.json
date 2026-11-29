@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:15:59+01:00",
+  "generated_at": "2026-11-29T14:31:04+01:00",
   "count": 27,
   "stories": [
     {
@@ -263,7 +263,7 @@
         "tv4"
       ],
       "first_published_at": "2026-11-29T12:27:43+01:00",
-      "last_published_at": "2026-11-29T13:54:36+01:00",
+      "last_published_at": "2026-11-29T14:16:36+01:00",
       "lead": {
         "id": "1d737a9ac656",
         "schema_version": 1,
@@ -292,6 +292,18 @@
         }
       },
       "items": [
+        {
+          "id": "f48cc86ccbc1",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/c-i-rysarmote-ett-odesbeslut",
+          "published_at": "2026-11-29T14:16:36+01:00",
+          "sv": {
+            "title": "C i rysarmöte – ”ett ödesbeslut”"
+          },
+          "en": {
+            "title": "C in crisis meeting – \"a fateful decision\""
+          }
+        },
         {
           "id": "4005276b40c7",
           "source": "tv4",
@@ -1273,6 +1285,82 @@
       ]
     },
     {
+      "id": "c240c48a7e89",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-11-29T13:56:12+01:00",
+      "last_published_at": "2026-11-29T14:27:17+01:00",
+      "lead": {
+        "id": "c240c48a7e89",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/1vBBWl/neutrala-schweiz-ja-till-vapenexport-till-krig",
+        "guid": "https://www.aftonbladet.se/nyheter/a/1vBBWl/neutrala-schweiz-ja-till-vapenexport-till-krig?utm_medium=rss",
+        "published_at": "2026-11-29T13:56:12+01:00",
+        "fetched_at": "2026-11-29T14:01:05+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/9a876864-96ea-3d17-b648-3dd4d7d7586b?format=auto&s=aa8a4a6c5398e135645fe9215aeb3718dda94bc3&w=1000",
+        "sv": {
+          "title": "Neutrala Schweiz: Ja till vapenexport till krig",
+          "summary": "Väljarna i det neutrala Schweiz har röstat ja till lättnader i landets vapenexport, enligt…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Neutral Switzerland: Yes to arms exports for war",
+          "summary": "Voters in neutral Switzerland have voted yes to easing the country's arms exports, according to…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T14:01:14+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "575da4bc19a0",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/neutrala-schweiz-ja-till-vapenexport-till-krig",
+          "published_at": "2026-11-29T14:27:17+01:00",
+          "sv": {
+            "title": "Neutrala Schweiz: Ja till vapenexport till krig"
+          },
+          "en": {
+            "title": "Neutral Switzerland: Yes to arms exports to war"
+          }
+        },
+        {
+          "id": "5029f0fbc100",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/neutrala-schweiz-ja-till-vapenexport-till-krig",
+          "published_at": "2026-11-29T14:14:07+01:00",
+          "sv": {
+            "title": "Neutrala Schweiz: Ja till vapenexport till krig"
+          },
+          "en": {
+            "title": "Neutral Switzerland: Yes to arms exports to war"
+          }
+        },
+        {
+          "id": "c240c48a7e89",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/1vBBWl/neutrala-schweiz-ja-till-vapenexport-till-krig",
+          "published_at": "2026-11-29T13:56:12+01:00",
+          "sv": {
+            "title": "Neutrala Schweiz: Ja till vapenexport till krig"
+          },
+          "en": {
+            "title": "Neutral Switzerland: Yes to arms exports for war"
+          }
+        }
+      ]
+    },
+    {
       "id": "9d1d93ff7e9b",
       "source_count": 3,
       "sources": [
@@ -1753,69 +1841,6 @@
           },
           "en": {
             "title": "Wants to confiscate tourist flats – and give them to Spaniards"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c240c48a7e89",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-11-29T13:56:12+01:00",
-      "last_published_at": "2026-11-29T14:14:07+01:00",
-      "lead": {
-        "id": "c240c48a7e89",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/1vBBWl/neutrala-schweiz-ja-till-vapenexport-till-krig",
-        "guid": "https://www.aftonbladet.se/nyheter/a/1vBBWl/neutrala-schweiz-ja-till-vapenexport-till-krig?utm_medium=rss",
-        "published_at": "2026-11-29T13:56:12+01:00",
-        "fetched_at": "2026-11-29T14:01:05+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/9a876864-96ea-3d17-b648-3dd4d7d7586b?format=auto&s=aa8a4a6c5398e135645fe9215aeb3718dda94bc3&w=1000",
-        "sv": {
-          "title": "Neutrala Schweiz: Ja till vapenexport till krig",
-          "summary": "Väljarna i det neutrala Schweiz har röstat ja till lättnader i landets vapenexport, enligt…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Neutral Switzerland: Yes to arms exports for war",
-          "summary": "Voters in neutral Switzerland have voted yes to easing the country's arms exports, according to…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T14:01:14+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5029f0fbc100",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/neutrala-schweiz-ja-till-vapenexport-till-krig",
-          "published_at": "2026-11-29T14:14:07+01:00",
-          "sv": {
-            "title": "Neutrala Schweiz: Ja till vapenexport till krig"
-          },
-          "en": {
-            "title": "Neutral Switzerland: Yes to arms exports to war"
-          }
-        },
-        {
-          "id": "c240c48a7e89",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/1vBBWl/neutrala-schweiz-ja-till-vapenexport-till-krig",
-          "published_at": "2026-11-29T13:56:12+01:00",
-          "sv": {
-            "title": "Neutrala Schweiz: Ja till vapenexport till krig"
-          },
-          "en": {
-            "title": "Neutral Switzerland: Yes to arms exports for war"
           }
         }
       ]
