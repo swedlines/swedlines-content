@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-29T03:31:04+01:00",
+  "generated_at": "2026-11-29T03:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d25d342458e8",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9352271",
+      "guid": "rss:sr.se/article/9352271",
+      "published_at": "2026-11-29T03:32:00+01:00",
+      "fetched_at": "2026-11-29T03:45:39+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man till sjukhus efter slagsmål i Östersund",
+        "summary": "I Östersund har en person förts till sjukhus med oklara skador efter ett slagsmål utanför en krog sent på lördagskvällen. En man ska ha börjat slåss mot två andra män - och andra ska ha försökt gå mellan utan att lyckas, skriver Östersunds-posten. Händelsen har polisanmälts.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man taken to hospital after fight in Östersund",
+        "summary": "In Östersund, a person has been taken to hospital with unclear injuries after a fight outside a bar late on Saturday evening. A man is said to have started fighting two other men - and others are said to have tried to step in without success, Östersunds-Posten reports. The incident has been reported to the police."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-29T03:45:46+01:00"
+      }
+    },
     {
       "id": "099e76e25b84",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-23T18:15:53+01:00"
-      }
-    },
-    {
-      "id": "4c62b0d782a5",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9348528",
-      "guid": "rss:sr.se/article/9348528",
-      "published_at": "2026-11-23T17:38:00+01:00",
-      "fetched_at": "2026-11-23T17:45:45+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Efter Huangs comeback som vd – Nvidias aktier rusar",
-        "summary": "Nvidias aktie sköt i höjden på Nasdaqbörsen i New York efter beskedet att grundaren Jensen Huang återinsätts som vd. Inför börsöppningen på måndagen väntades Nvidia-aktien rusa omkring 27 procent. Strax efter klockan 16 svensk tid var aktien upp drygt 33 procent.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "After Huang's comeback as CEO – Nvidia's shares soar",
-        "summary": "Nvidia's share price shot up on the Nasdaq exchange in New York after the news that founder Jensen Huang is being reinstated as CEO. Ahead of the market opening on Monday, the Nvidia share was expected to surge around 27 percent. Shortly after 4 p.m. Swedish time, the share was up just over 33 percent."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-23T17:45:54+01:00"
       }
     }
   ]
