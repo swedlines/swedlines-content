@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:46:08+01:00",
+  "generated_at": "2026-11-29T19:59:14+01:00",
   "count": 30,
   "stories": [
     {
@@ -2380,6 +2380,69 @@
       ]
     },
     {
+      "id": "a076c2e41c86",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-11-29T17:52:39+01:00",
+      "last_published_at": "2026-11-29T19:56:10+01:00",
+      "lead": {
+        "id": "a076c2e41c86",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/6PzzGz/gladjen-fran-hogern-varmt-valkomna-tillbaka",
+        "guid": "https://www.aftonbladet.se/nyheter/a/6PzzGz/gladjen-fran-hogern-varmt-valkomna-tillbaka?utm_medium=rss",
+        "published_at": "2026-11-29T17:52:39+01:00",
+        "fetched_at": "2026-11-29T18:01:16+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/efd7769f-8b64-301c-b230-ebd04cd0df79?format=auto&s=3b4f29f557eeb630e3785b3d43506949fcdda761&w=1000",
+        "sv": {
+          "title": "Glädjen från högern: ”Varmt välkomna tillbaka”",
+          "summary": "Högerjublet efter C:s besked",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Joy from the right: “Warmly welcome back”",
+          "summary": "Right-wing jubilation after C's announcement"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T18:01:29+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "68cbb7696ef7",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/c-valkomnas-tillbaka-av-tidigare-alliansen",
+          "published_at": "2026-11-29T19:56:10+01:00",
+          "sv": {
+            "title": "C välkomnas tillbaka av tidigare alliansen"
+          },
+          "en": {
+            "title": "The Centre Party welcomed back by former Alliance partners"
+          }
+        },
+        {
+          "id": "a076c2e41c86",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/6PzzGz/gladjen-fran-hogern-varmt-valkomna-tillbaka",
+          "published_at": "2026-11-29T17:52:39+01:00",
+          "sv": {
+            "title": "Glädjen från högern: ”Varmt välkomna tillbaka”"
+          },
+          "en": {
+            "title": "Joy from the right: “Warmly welcome back”"
+          }
+        }
+      ]
+    },
+    {
       "id": "959ae19d1295",
       "source_count": 2,
       "sources": [
@@ -2687,68 +2750,6 @@
           },
           "en": {
             "title": "\"Bajen\" shocked – Sirius champions right now"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c5c311a184e0",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "di"
-      ],
-      "first_published_at": "2026-11-29T04:43:46+01:00",
-      "last_published_at": "2026-11-29T16:27:21+01:00",
-      "lead": {
-        "id": "c5c311a184e0",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/varlden/donald-trump-planerar-att-forbjuda-ai",
-        "guid": "https://www.expressen.se/nyheter/varlden/donald-trump-planerar-att-forbjuda-ai/",
-        "published_at": "2026-11-29T04:43:46+01:00",
-        "fetched_at": "2026-11-29T04:56:44+01:00",
-        "category": "science_tech",
-        "sv": {
-          "title": "Donald Trump planerar att förbjuda AI",
-          "summary": "Donald Trump försöker förbjuda artificiell intelligens. Uttrycket alltså. Superintelligens ska bli den ”obligatoriska termen”.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Donald Trump plans to ban AI",
-          "summary": "Donald Trump is trying to ban artificial intelligence. The term itself. Superintelligence is to become the \"mandatory term\"."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T04:56:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "30612702e9e0",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/trump-vill-tvinga-fram-namnbyte-pa-ai",
-          "published_at": "2026-11-29T16:27:21+01:00",
-          "sv": {
-            "title": "Trump vill tvinga fram namnbyte på AI"
-          },
-          "en": {
-            "title": "Trump wants to force a renaming of AI"
-          }
-        },
-        {
-          "id": "c5c311a184e0",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/donald-trump-planerar-att-forbjuda-ai",
-          "published_at": "2026-11-29T04:43:46+01:00",
-          "sv": {
-            "title": "Donald Trump planerar att förbjuda AI"
-          },
-          "en": {
-            "title": "Donald Trump plans to ban AI"
           }
         }
       ]
