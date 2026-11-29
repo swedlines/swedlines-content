@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:46:08+01:00",
+  "generated_at": "2026-11-29T19:01:15+01:00",
   "count": 30,
   "stories": [
     {
@@ -1905,6 +1905,82 @@
       ]
     },
     {
+      "id": "7407ffec0ee5",
+      "source_count": 3,
+      "sources": [
+        "di",
+        "dn",
+        "svt"
+      ],
+      "first_published_at": "2026-11-29T18:38:33+01:00",
+      "last_published_at": "2026-11-29T18:49:56+01:00",
+      "lead": {
+        "id": "7407ffec0ee5",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/c-slapper-fram-kristersson",
+        "guid": "790fdb57-70d7-4130-a0e1-0eb6b64a10f2",
+        "published_at": "2026-11-29T18:38:33+01:00",
+        "fetched_at": "2026-11-29T18:45:44+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/85773831-f845-4e34-8d1b-37bf7db72630.jpeg?width=600",
+        "sv": {
+          "title": "C släpper fram Kristersson",
+          "summary": "Centerpartiet, som varit splittrat in i det sista, har nu gjort sitt vägval. Centerns förtroenderåd röstade för partiledningens linje att släppa fram Ulf Kristersson (M) som statsminister. ”Sverige kan äntligen få en ny regering”, säger Elisabeth Thand Ringqvist på en pressträff.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "C lets Kristersson through",
+          "summary": "The Centre Party, which was split until the very end, has now made its choice. The Centre's council of trust voted for the party leadership's line to let Ulf Kristersson (M) through as prime minister. ”Sweden can finally get a new government,” says Elisabeth Thand Ringqvist at a press conference."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T18:45:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7cedb448e975",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/centerpartiet-sager-ja-till-ulf-kristersson-m",
+          "published_at": "2026-11-29T18:49:56+01:00",
+          "sv": {
+            "title": "Centerpartiet säger ja till Ulf Kristersson (M)"
+          },
+          "en": {
+            "title": "The Centre Party says yes to Ulf Kristersson (M)"
+          }
+        },
+        {
+          "id": "cadeb35c3cf9",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/centern-sager-ja-till-ulf-kristersson-som-statsminister",
+          "published_at": "2026-11-29T18:39:57+01:00",
+          "sv": {
+            "title": "Centern säger ja till Ulf Kristersson som statsminister"
+          },
+          "en": {
+            "title": "Centre says yes to Ulf Kristersson as prime minister"
+          }
+        },
+        {
+          "id": "7407ffec0ee5",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/c-slapper-fram-kristersson",
+          "published_at": "2026-11-29T18:38:33+01:00",
+          "sv": {
+            "title": "C släpper fram Kristersson"
+          },
+          "en": {
+            "title": "C lets Kristersson through"
+          }
+        }
+      ]
+    },
+    {
       "id": "dea551c94435",
       "source_count": 3,
       "sources": [
@@ -2415,156 +2491,6 @@
       ]
     },
     {
-      "id": "01700b2718d3",
-      "source_count": 3,
-      "sources": [
-        "sr",
-        "di",
-        "expressen"
-      ],
-      "first_published_at": "2026-11-28T17:15:00+01:00",
-      "last_published_at": "2026-11-29T06:56:16+01:00",
-      "lead": {
-        "id": "01700b2718d3",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9352225",
-        "guid": "rss:sr.se/article/9352225",
-        "published_at": "2026-11-28T17:15:00+01:00",
-        "fetched_at": "2026-11-28T17:26:40+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Saab får miljardorder på spaningradar från Ukraina",
-          "summary": "Svenska Saab skriver i ett pressmeddelande under lördagen att bolaget fått en order på sina Giraffe 1X-radarer, från Ukraina. Ordern ska vara värd 450 miljoner euro, motsvarande ungefär 5 miljarder svenska kronor.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Saab receives billion-kronor order for reconnaissance radar from Ukraine",
-          "summary": "Swedish Saab states in a press release on Saturday that the company has received an order for its Giraffe 1X radars from Ukraine. The order is worth EUR 450 million, corresponding to roughly SEK 5 billion."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-28T17:26:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2972c8b40125",
-          "source": "expressen",
-          "url": "https://www.expressen.se/ekonomi/saab-saljer-radarsystemet-giraffe-1x-till-ukraina",
-          "published_at": "2026-11-29T06:56:16+01:00",
-          "sv": {
-            "title": "Saab säljer radarsystemet Giraffe 1X till Ukraina"
-          },
-          "en": {
-            "title": "Saab sells the Giraffe 1X radar system to Ukraine"
-          }
-        },
-        {
-          "id": "52c0c636a7ed",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9352252",
-          "published_at": "2026-11-28T20:26:00+01:00",
-          "sv": {
-            "title": "Militärexpert: Saab-radar får viktig roll i Ukrainas försvar"
-          },
-          "en": {
-            "title": "Military expert: Saab radar to play key role in Ukraine's defence"
-          }
-        },
-        {
-          "id": "21e0054d477b",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/saab-tar-miljardorder-fran-ukraina",
-          "published_at": "2026-11-28T17:57:33+01:00",
-          "sv": {
-            "title": "Saab tar miljardorder från Ukraina"
-          },
-          "en": {
-            "title": "Saab wins billion-kronor order from Ukraine"
-          }
-        },
-        {
-          "id": "01700b2718d3",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9352225",
-          "published_at": "2026-11-28T17:15:00+01:00",
-          "sv": {
-            "title": "Saab får miljardorder på spaningradar från Ukraina"
-          },
-          "en": {
-            "title": "Saab receives billion-kronor order for reconnaissance radar from Ukraine"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7407ffec0ee5",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "dn"
-      ],
-      "first_published_at": "2026-11-29T18:38:33+01:00",
-      "last_published_at": "2026-11-29T18:39:57+01:00",
-      "lead": {
-        "id": "7407ffec0ee5",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/c-slapper-fram-kristersson",
-        "guid": "790fdb57-70d7-4130-a0e1-0eb6b64a10f2",
-        "published_at": "2026-11-29T18:38:33+01:00",
-        "fetched_at": "2026-11-29T18:45:44+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/85773831-f845-4e34-8d1b-37bf7db72630.jpeg?width=600",
-        "sv": {
-          "title": "C släpper fram Kristersson",
-          "summary": "Centerpartiet, som varit splittrat in i det sista, har nu gjort sitt vägval. Centerns förtroenderåd röstade för partiledningens linje att släppa fram Ulf Kristersson (M) som statsminister. ”Sverige kan äntligen få en ny regering”, säger Elisabeth Thand Ringqvist på en pressträff.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "C lets Kristersson through",
-          "summary": "The Centre Party, which was split until the very end, has now made its choice. The Centre's council of trust voted for the party leadership's line to let Ulf Kristersson (M) through as prime minister. ”Sweden can finally get a new government,” says Elisabeth Thand Ringqvist at a press conference."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T18:45:59+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cadeb35c3cf9",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/centern-sager-ja-till-ulf-kristersson-som-statsminister",
-          "published_at": "2026-11-29T18:39:57+01:00",
-          "sv": {
-            "title": "Centern säger ja till Ulf Kristersson som statsminister"
-          },
-          "en": {
-            "title": "Centre says yes to Ulf Kristersson as prime minister"
-          }
-        },
-        {
-          "id": "7407ffec0ee5",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/c-slapper-fram-kristersson",
-          "published_at": "2026-11-29T18:38:33+01:00",
-          "sv": {
-            "title": "C släpper fram Kristersson"
-          },
-          "en": {
-            "title": "C lets Kristersson through"
-          }
-        }
-      ]
-    },
-    {
       "id": "3ba0aacc7d9c",
       "source_count": 2,
       "sources": [
@@ -2935,6 +2861,68 @@
           },
           "en": {
             "title": "Children among dozens dead in airstrikes in Myanmar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "89c70a136fe3",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-11-29T12:26:35+01:00",
+      "last_published_at": "2026-11-29T13:18:06+01:00",
+      "lead": {
+        "id": "89c70a136fe3",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/R1991O/anders-edwall-kanns-tungt-saklart",
+        "guid": "https://www.aftonbladet.se/nyheter/a/R1991O/anders-edwall-kanns-tungt-saklart?utm_medium=rss",
+        "published_at": "2026-11-29T12:26:35+01:00",
+        "fetched_at": "2026-11-29T12:45:44+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Snart inleds förtroenderådet: ”Ett ödesbeslut”",
+          "summary": "”Känns tungt såklart”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trust council to begin soon: ”A fateful decision”",
+          "summary": "”It feels heavy, of course”"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T12:45:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f6ba1e338d3f",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/uppgifter-28-mot-28-i-c-timmar-fore-odesbeslutet",
+          "published_at": "2026-11-29T13:18:06+01:00",
+          "sv": {
+            "title": "Uppgifter: 28 mot 28 i C – timmar före ödesbeslutet"
+          },
+          "en": {
+            "title": "Reports: 28 vs 28 in the Centre Party – hours before decisive decision"
+          }
+        },
+        {
+          "id": "89c70a136fe3",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R1991O/anders-edwall-kanns-tungt-saklart",
+          "published_at": "2026-11-29T12:26:35+01:00",
+          "sv": {
+            "title": "Snart inleds förtroenderådet: ”Ett ödesbeslut”"
+          },
+          "en": {
+            "title": "Trust council to begin soon: ”A fateful decision”"
           }
         }
       ]
