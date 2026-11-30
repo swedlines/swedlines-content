@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:45:58+01:00",
+  "generated_at": "2026-11-30T18:01:36+01:00",
   "count": 30,
   "stories": [
     {
@@ -2887,6 +2887,68 @@
       ]
     },
     {
+      "id": "679398726cbb",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "expressen"
+      ],
+      "first_published_at": "2026-11-30T16:05:47+01:00",
+      "last_published_at": "2026-11-30T17:46:53+01:00",
+      "lead": {
+        "id": "679398726cbb",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/gavleborg/brand-pa-skola-i-gnarp",
+        "guid": "https://www.svt.se/nyheter/lokalt/gavleborg/brand-pa-skola-i-gnarp",
+        "published_at": "2026-11-30T16:05:47+01:00",
+        "fetched_at": "2026-11-30T16:45:51+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Skola i Gnarp brinner med öppna lågor",
+          "summary": "Räddningstjänst har larmats till en brand på Hosiannaskolan i Gnarp i Nordanstigs kommun. – Det pågår en större insats, säger Johan Magnusson på SOS Alarm.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "School in Gnarp on fire with open flames",
+          "summary": "The rescue service has been alerted to a fire at Hosiannaskolan in Gnarp in Nordanstigs municipality. – A major operation is under way, says Johan Magnusson at SOS Alarm."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-30T16:45:58+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "75ffe8905ddd",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/skola-i-gnarp-brinner-oppna-lagor-iatjs",
+          "published_at": "2026-11-30T17:46:53+01:00",
+          "sv": {
+            "title": "Skola i Gnarp brinner – öppna lågor"
+          },
+          "en": {
+            "title": "School in Gnarp on fire – open flames"
+          }
+        },
+        {
+          "id": "679398726cbb",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/gavleborg/brand-pa-skola-i-gnarp",
+          "published_at": "2026-11-30T16:05:47+01:00",
+          "sv": {
+            "title": "Skola i Gnarp brinner med öppna lågor"
+          },
+          "en": {
+            "title": "School in Gnarp on fire with open flames"
+          }
+        }
+      ]
+    },
+    {
       "id": "83e848b61300",
       "source_count": 2,
       "sources": [
@@ -3083,68 +3145,6 @@
           },
           "en": {
             "title": "Riksdag members get higher salary"
-          }
-        }
-      ]
-    },
-    {
-      "id": "913a810ed465",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "svt"
-      ],
-      "first_published_at": "2026-11-30T13:00:09+01:00",
-      "last_published_at": "2026-11-30T13:44:31+01:00",
-      "lead": {
-        "id": "913a810ed465",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/politik/snart-omrostning-om-samarbetsregeringen",
-        "guid": "https://www.expressen.se/nyheter/politik/snart-omrostning-om-samarbetsregeringen/",
-        "published_at": "2026-11-30T13:00:09+01:00",
-        "fetched_at": "2026-11-30T13:15:51+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Snart omröstning om ”Samarbetsregeringen”",
-          "summary": "”Samarbetsregeringen” kommer att tillträda inom kort. Den består av Centerpartiet, Moderaterna, Kristdemokraterna och Liberalerna. Klockan 13 inleds statsministeromröstningen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Vote on the \"Cooperation Government\" coming soon",
-          "summary": "The \"Cooperation Government\" will take office shortly. It consists of the Centre Party, the Moderates, the Christian Democrats and the Liberals. At 13:00 the prime ministerial vote begins."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-30T13:15:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3d6abacde21f",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/ny-regering-med-m-c-kd-och-l-presenterad-samarbetsregeringen",
-          "published_at": "2026-11-30T13:44:31+01:00",
-          "sv": {
-            "title": "Ny regering med M, C, KD och L presenterad: ”Samarbetsregeringen”"
-          },
-          "en": {
-            "title": "New government presented with the Moderates, Centre Party, Christian Democrats and Liberals: \"Cooperation Government\""
-          }
-        },
-        {
-          "id": "913a810ed465",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/snart-omrostning-om-samarbetsregeringen",
-          "published_at": "2026-11-30T13:00:09+01:00",
-          "sv": {
-            "title": "Snart omröstning om ”Samarbetsregeringen”"
-          },
-          "en": {
-            "title": "Vote on the \"Cooperation Government\" coming soon"
           }
         }
       ]
