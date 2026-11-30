@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:48:18+01:00",
+  "generated_at": "2026-11-30T01:01:24+01:00",
   "count": 30,
   "stories": [
     {
@@ -1027,6 +1027,94 @@
       ]
     },
     {
+      "id": "50e785b37bdb",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "expressen",
+        "sr"
+      ],
+      "first_published_at": "2026-11-29T21:30:01+01:00",
+      "last_published_at": "2026-11-30T00:58:00+01:00",
+      "lead": {
+        "id": "50e785b37bdb",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/WmOqjQ/adahl-c-kommer-rosta-rott",
+        "guid": "https://www.svd.se/a/WmOqjQ/adahl-c-kommer-rosta-rott?utm_medium=rss",
+        "published_at": "2026-11-29T21:30:01+01:00",
+        "fetched_at": "2026-11-29T21:30:56+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Ådahl (C): Kommer rösta rött",
+          "summary": "Centertoppen Martin Ådahl säger att han kommer att rösta rött i riksdagens statsministeromröstning…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ådahl (C): Will vote red",
+          "summary": "Centre Party leader Martin Ådahl says he will vote red in the Riksdag's prime minister vote…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-29T21:31:02+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "07ad7193e780",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9352512",
+          "published_at": "2026-11-30T00:58:00+01:00",
+          "sv": {
+            "title": "Martin Ådahl (C) tänker rösta rött till Kristersson (M)"
+          },
+          "en": {
+            "title": "Martin Ådahl (C) plans to vote red for Kristersson (M)"
+          }
+        },
+        {
+          "id": "725992f617be",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/martin-adahl-gar-emot-partiet-ska-rosta-rott",
+          "published_at": "2026-11-29T21:49:25+01:00",
+          "sv": {
+            "title": "Martin Ådahl går emot partiet – ska rösta rött"
+          },
+          "en": {
+            "title": "Martin Ådahl defies party – will vote red"
+          }
+        },
+        {
+          "id": "c14b4e92e506",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Lon15J/adahl-c-kommer-rosta-rott",
+          "published_at": "2026-11-29T21:30:01+01:00",
+          "sv": {
+            "title": "Ådahl (C): Kommer rösta rött"
+          },
+          "en": {
+            "title": "Ådahl (C): Will vote red"
+          }
+        },
+        {
+          "id": "50e785b37bdb",
+          "source": "svd",
+          "url": "https://www.svd.se/a/WmOqjQ/adahl-c-kommer-rosta-rott",
+          "published_at": "2026-11-29T21:30:01+01:00",
+          "sv": {
+            "title": "Ådahl (C): Kommer rösta rött"
+          },
+          "en": {
+            "title": "Ådahl (C): Will vote red"
+          }
+        }
+      ]
+    },
+    {
       "id": "ab150cf307b9",
       "source_count": 4,
       "sources": [
@@ -1289,81 +1377,6 @@
           },
           "en": {
             "title": "Ahead of tax hike – ”high pressure at the pump”"
-          }
-        }
-      ]
-    },
-    {
-      "id": "50e785b37bdb",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "expressen"
-      ],
-      "first_published_at": "2026-11-29T21:30:01+01:00",
-      "last_published_at": "2026-11-29T21:49:25+01:00",
-      "lead": {
-        "id": "50e785b37bdb",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/WmOqjQ/adahl-c-kommer-rosta-rott",
-        "guid": "https://www.svd.se/a/WmOqjQ/adahl-c-kommer-rosta-rott?utm_medium=rss",
-        "published_at": "2026-11-29T21:30:01+01:00",
-        "fetched_at": "2026-11-29T21:30:56+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Ådahl (C): Kommer rösta rött",
-          "summary": "Centertoppen Martin Ådahl säger att han kommer att rösta rött i riksdagens statsministeromröstning…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ådahl (C): Will vote red",
-          "summary": "Centre Party leader Martin Ådahl says he will vote red in the Riksdag's prime minister vote…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T21:31:02+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "725992f617be",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/martin-adahl-gar-emot-partiet-ska-rosta-rott",
-          "published_at": "2026-11-29T21:49:25+01:00",
-          "sv": {
-            "title": "Martin Ådahl går emot partiet – ska rösta rött"
-          },
-          "en": {
-            "title": "Martin Ådahl defies party – will vote red"
-          }
-        },
-        {
-          "id": "c14b4e92e506",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Lon15J/adahl-c-kommer-rosta-rott",
-          "published_at": "2026-11-29T21:30:01+01:00",
-          "sv": {
-            "title": "Ådahl (C): Kommer rösta rött"
-          },
-          "en": {
-            "title": "Ådahl (C): Will vote red"
-          }
-        },
-        {
-          "id": "50e785b37bdb",
-          "source": "svd",
-          "url": "https://www.svd.se/a/WmOqjQ/adahl-c-kommer-rosta-rott",
-          "published_at": "2026-11-29T21:30:01+01:00",
-          "sv": {
-            "title": "Ådahl (C): Kommer rösta rött"
-          },
-          "en": {
-            "title": "Ådahl (C): Will vote red"
           }
         }
       ]
@@ -2155,6 +2168,68 @@
       ]
     },
     {
+      "id": "5ff10a72ac1b",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-11-30T00:56:57+01:00",
+      "last_published_at": "2026-11-30T00:56:57+01:00",
+      "lead": {
+        "id": "5ff10a72ac1b",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/7PK5jv/israel-ger-ok-till-nya-styrkan",
+        "guid": "https://www.svd.se/a/7PK5jv/israel-ger-ok-till-nya-styrkan?utm_medium=rss",
+        "published_at": "2026-11-30T00:56:57+01:00",
+        "fetched_at": "2026-11-30T01:01:12+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Israel ger ok till nya styrkan",
+          "summary": "Israels parlament har gett grönt ljus för att skicka in en första teststyrka från den…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Israel approves new force",
+          "summary": "Israel's parliament has given the green light to send in a first test force from the…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-30T01:01:19+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b4d3e3348822",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/4E1zre/israel-ger-ok-till-nya-styrkan",
+          "published_at": "2026-11-30T00:56:57+01:00",
+          "sv": {
+            "title": "Israel ger ok till nya styrkan"
+          },
+          "en": {
+            "title": "Israel approves new force"
+          }
+        },
+        {
+          "id": "5ff10a72ac1b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/7PK5jv/israel-ger-ok-till-nya-styrkan",
+          "published_at": "2026-11-30T00:56:57+01:00",
+          "sv": {
+            "title": "Israel ger ok till nya styrkan"
+          },
+          "en": {
+            "title": "Israel approves new force"
+          }
+        }
+      ]
+    },
+    {
       "id": "b916c277d722",
       "source_count": 2,
       "sources": [
@@ -2722,69 +2797,6 @@
           },
           "en": {
             "title": "Donald Trump plans to ban AI"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2010f99629e5",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "di"
-      ],
-      "first_published_at": "2026-11-29T12:28:08+01:00",
-      "last_published_at": "2026-11-29T12:49:18+01:00",
-      "lead": {
-        "id": "2010f99629e5",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sverige/c-mots-pa-hotell-ska-avgora-vagen-framat",
-        "guid": "67c51aae-15f9-4bc0-af5f-29e33bba4573",
-        "published_at": "2026-11-29T12:28:08+01:00",
-        "fetched_at": "2026-11-29T12:28:26+01:00",
-        "category": "politics",
-        "image_url": "https://static.bonniernews.se/ba/aab9d279-0536-494b-9eef-0b0562f84bbf.jpg?width=600",
-        "sv": {
-          "title": "C möts på hotell – ska avgöra vägen framåt",
-          "summary": "Ombuden har börjat anlända till Centerpartiets ödesmöte på ett hotell i Globenområdet i centrala Stockholm. – Jag ser fram emot att vi kommer att ha en bra debatt.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "C meets at hotel – to decide the way forward",
-          "summary": "Delegates have begun arriving at the Centre Party's make-or-break meeting at a hotel in the Globen area of central Stockholm. – I look forward to us having a good debate."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T12:28:36+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "4c25e40c1d63",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/c-mots-pa-hotell-ska-avgora-vagen-framat",
-          "published_at": "2026-11-29T12:49:18+01:00",
-          "sv": {
-            "title": "C möts på hotell – ska avgöra vägen framåt"
-          },
-          "en": {
-            "title": "C meets at hotel – to decide the way forward"
-          }
-        },
-        {
-          "id": "2010f99629e5",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/c-mots-pa-hotell-ska-avgora-vagen-framat",
-          "published_at": "2026-11-29T12:28:08+01:00",
-          "sv": {
-            "title": "C möts på hotell – ska avgöra vägen framåt"
-          },
-          "en": {
-            "title": "C meets at hotel – to decide the way forward"
           }
         }
       ]
