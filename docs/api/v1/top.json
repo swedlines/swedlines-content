@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:31:10+01:00",
+  "generated_at": "2026-11-30T19:45:58+01:00",
   "count": 30,
   "stories": [
     {
@@ -253,7 +253,7 @@
     },
     {
       "id": "50e785b37bdb",
-      "source_count": 7,
+      "source_count": 8,
       "sources": [
         "svd",
         "aftonbladet",
@@ -261,6 +261,7 @@
         "sr",
         "svt",
         "gp",
+        "tv4",
         "dn"
       ],
       "first_published_at": "2026-11-29T21:30:01+01:00",
@@ -374,6 +375,18 @@
           },
           "en": {
             "title": "Ohlsson (C): This is why I voted against the party"
+          }
+        },
+        {
+          "id": "0d7c554b9ef4",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/2HZcOWioIZbd1TaRYtc1Co/de-vaegrade-slaeppa-fram-kristersson-inte-en-kampfraga",
+          "published_at": "2026-11-30T15:39:46+01:00",
+          "sv": {
+            "title": "De vägrade släppa fram Kristersson"
+          },
+          "en": {
+            "title": "They refused to let Kristersson through"
           }
         },
         {
@@ -2792,6 +2805,68 @@
       ]
     },
     {
+      "id": "0697a7c032b5",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "tv4"
+      ],
+      "first_published_at": "2026-11-30T15:17:24+01:00",
+      "last_published_at": "2026-11-30T17:44:00+01:00",
+      "lead": {
+        "id": "0697a7c032b5",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7618ea7b-bd0f-4333-99f6-48c61e767d83",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7618ea7b-bd0f-4333-99f6-48c61e767d83",
+        "published_at": "2026-11-30T15:17:24+01:00",
+        "fetched_at": "2026-11-30T15:31:04+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "M köper domänen ”samarbetsregeringen.se”",
+          "summary": "S-kontring efter Moderaternas drag",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Moderates buy the domain \"samarbetsregeringen.se\"",
+          "summary": "Social Democrats respond after the Moderates' move"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-30T15:31:11+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "016a04a39009",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/5yVVds9GmkylR5D6D7RWKY/domaenkrig-efter-nya-regeringens-namn-s-aegda-bolagets-drag",
+          "published_at": "2026-11-30T17:44:00+01:00",
+          "sv": {
+            "title": "”Domänkrig” efter nya regeringens namn"
+          },
+          "en": {
+            "title": "\"Domain war\" after new government's name"
+          }
+        },
+        {
+          "id": "0697a7c032b5",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7618ea7b-bd0f-4333-99f6-48c61e767d83",
+          "published_at": "2026-11-30T15:17:24+01:00",
+          "sv": {
+            "title": "M köper domänen ”samarbetsregeringen.se”"
+          },
+          "en": {
+            "title": "Moderates buy the domain \"samarbetsregeringen.se\""
+          }
+        }
+      ]
+    },
+    {
       "id": "83e848b61300",
       "source_count": 2,
       "sources": [
@@ -2911,68 +2986,6 @@
           },
           "en": {
             "title": "Riksdag members get higher salary"
-          }
-        }
-      ]
-    },
-    {
-      "id": "913a810ed465",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "svt"
-      ],
-      "first_published_at": "2026-11-30T13:00:09+01:00",
-      "last_published_at": "2026-11-30T13:44:31+01:00",
-      "lead": {
-        "id": "913a810ed465",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/politik/snart-omrostning-om-samarbetsregeringen",
-        "guid": "https://www.expressen.se/nyheter/politik/snart-omrostning-om-samarbetsregeringen/",
-        "published_at": "2026-11-30T13:00:09+01:00",
-        "fetched_at": "2026-11-30T13:15:51+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Snart omröstning om ”Samarbetsregeringen”",
-          "summary": "”Samarbetsregeringen” kommer att tillträda inom kort. Den består av Centerpartiet, Moderaterna, Kristdemokraterna och Liberalerna. Klockan 13 inleds statsministeromröstningen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Vote on the \"Cooperation Government\" coming soon",
-          "summary": "The \"Cooperation Government\" will take office shortly. It consists of the Centre Party, the Moderates, the Christian Democrats and the Liberals. At 13:00 the prime ministerial vote begins."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-30T13:15:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3d6abacde21f",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/ny-regering-med-m-c-kd-och-l-presenterad-samarbetsregeringen",
-          "published_at": "2026-11-30T13:44:31+01:00",
-          "sv": {
-            "title": "Ny regering med M, C, KD och L presenterad: ”Samarbetsregeringen”"
-          },
-          "en": {
-            "title": "New government presented with the Moderates, Centre Party, Christian Democrats and Liberals: \"Cooperation Government\""
-          }
-        },
-        {
-          "id": "913a810ed465",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/snart-omrostning-om-samarbetsregeringen",
-          "published_at": "2026-11-30T13:00:09+01:00",
-          "sv": {
-            "title": "Snart omröstning om ”Samarbetsregeringen”"
-          },
-          "en": {
-            "title": "Vote on the \"Cooperation Government\" coming soon"
           }
         }
       ]
