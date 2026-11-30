@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T20:31:21+01:00",
+  "generated_at": "2026-11-30T20:45:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1a6f775eed2e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/krim/nya-brattasmannen-attackerade-med-yxa",
+      "guid": "https://www.expressen.se/nyheter/krim/nya-brattasmannen-attackerade-med-yxa/",
+      "published_at": "2026-11-30T20:44:17+01:00",
+      "fetched_at": "2026-11-30T20:45:42+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Nya Brattåsmannen: Attackerade med yxa",
+        "summary": "Den nya Brattåsmannen har tidigare dömts för yxattacker mot människor i sin närhet. Mannen pekades ut och topsades i utredningen redan 2005 – men polisen frågade inte om hans alibi vid dubbelmordet i Brattås.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "New Brattåsmannen: Attacked with an axe",
+        "summary": "The new Brattåsmannen has previously been convicted of axe attacks on people close to him. The man was singled out and named as a suspect in the investigation back in 2005 – but police did not ask about his alibi during the Brattås double murder."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T20:45:49+01:00"
+      }
+    },
     {
       "id": "c7d4281372cd",
       "schema_version": 1,
@@ -5378,32 +5404,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-25T10:57:48+01:00"
-      }
-    },
-    {
-      "id": "0684bb3d3904",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3bd32747-2b07-40cd-9237-68c453df7716",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3bd32747-2b07-40cd-9237-68c453df7716",
-      "published_at": "2026-11-25T10:55:37+01:00",
-      "fetched_at": "2026-11-25T11:01:13+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Finansman åtalad",
-        "summary": "Misstänks för grov våldtäkt på ö",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Financier charged",
-        "summary": "Suspected of aggravated rape on an island"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-25T11:01:17+01:00"
       }
     }
   ]
