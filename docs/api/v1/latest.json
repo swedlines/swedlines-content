@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-11-30T22:31:10+01:00",
+  "generated_at": "2026-11-30T22:46:23+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "40852db8c2db",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/nanologica-okade-omsattningen",
+      "guid": "9a34edb8-141b-4f90-8048-3f1da505c16e",
+      "published_at": "2026-11-30T22:37:58+01:00",
+      "fetched_at": "2026-11-30T22:46:17+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Nanologica ökade omsättningen",
+        "summary": "Nanoteknikbolaget Nanologicas nettoomsättning ökade till 19,5 miljoner kronor under det tredje kvartalet 2026, från 2,8 miljoner i jämförelsekvartalet. Det framgår av bolagets delårsrapport.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Nanologica boosts revenue",
+        "summary": "Nanotech company Nanologica's net sales rose to SEK 19.5 million in the third quarter of 2026, from SEK 2.8 million in the comparison quarter. This is according to the company's interim report."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T22:46:21+01:00"
+      }
+    },
+    {
+      "id": "1c37c23704bf",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/kim-jong-un-pa-vag-till-kina",
+      "guid": "ad339f4d-9f33-4fea-98f6-cc1ac89c0bce",
+      "published_at": "2026-11-30T22:34:32+01:00",
+      "fetched_at": "2026-11-30T22:46:17+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/a6a32b16-7929-41d2-a85f-1563e8fc98c4.jpg?width=600",
+      "sv": {
+        "title": "Kim Jong-Un på väg till Kina",
+        "summary": "Nordkoreas diktator Kim Jong-Un har avrest med tåg till Kina. Det meddelar Nordkoreas statskontrollerade medier.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Kim Jong-Un on his way to China",
+        "summary": "North Korean dictator Kim Jong-Un has departed by train for China. This is according to North Korea's state-controlled media."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T22:46:21+01:00"
+      }
+    },
+    {
+      "id": "ca9e19dd3d05",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sport/sverige-skakar-frankrike-forlangning-vantar",
+      "guid": "7f07413d-62e3-4260-ab85-c9303d3bde15",
+      "published_at": "2026-11-30T22:33:04+01:00",
+      "fetched_at": "2026-11-30T22:46:19+01:00",
+      "category": "sports",
+      "image_url": "https://static.bonniernews.se/ba/16739a28-04c1-4801-b8b4-12b71cb48401.jpg?width=600",
+      "sv": {
+        "title": "Sverige skakar Frankrike – förlängning väntar"
+      },
+      "en": {
+        "title": "Sweden shocks France – extra time awaits"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T22:46:21+01:00"
+      }
+    },
     {
       "id": "690d8a57c0db",
       "schema_version": 1,
@@ -5366,85 +5443,6 @@
       "en": {
         "title": "Government Sverige-id launches on Tuesday",
         "summary": "On Tuesday the Police Authority launches Sverige-id, the state e-identification service, which will to some extent compete with the bank-owned Bank-id and with Freja EID, owned by the First North-listed company of the same name."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T15:31:11+01:00"
-      }
-    },
-    {
-      "id": "686a372757b8",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/8P6Jkr/forloraren-ulf-kristersson-ar-den-store-vinnaren",
-      "guid": "https://www.svd.se/a/8P6Jkr/forloraren-ulf-kristersson-ar-den-store-vinnaren?utm_medium=rss",
-      "published_at": "2026-11-30T15:28:33+01:00",
-      "fetched_at": "2026-11-30T15:31:03+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/628bcf77-ba67-3716-ac7a-4c2e964c5d42?format=auto&s=9d1590fd3d3d53f4845762d39c87b879ded64d8a&w=1000",
-      "sv": {
-        "title": "Sverige fick en stark statsminister",
-        "summary": "Förloraren Kristersson är den store vinnaren.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Sweden gets a strong prime minister",
-        "summary": "The loser Kristersson is the big winner."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T15:31:11+01:00"
-      }
-    },
-    {
-      "id": "29c24b02c565",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9352963",
-      "guid": "rss:sr.se/article/9352963",
-      "published_at": "2026-11-30T15:25:00+01:00",
-      "fetched_at": "2026-11-30T15:31:02+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "V-ledaren: Hade inte kunnat göra något annorlunda",
-        "summary": "Moderatledaren Ulf Kristersson har röstats fram som Sveriges statsminister av riksdagen. Vänsterpartiets ledare Nooshi Dadgostar säger att partiet inte hade kunnat göra något annorlunda för att lyckas bilda en rödgrön regering.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Left Party leader: Could not have done anything differently",
-        "summary": "Moderate leader Ulf Kristersson (M) has been voted in by the Riksdag as prime minister of Sweden. Left Party leader Nooshi Dadgostar (V) says the party could not have done anything differently to succeed in forming a red-green government."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T15:31:11+01:00"
-      }
-    },
-    {
-      "id": "9f42b3f359c7",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/centerpartisterna-som-trotsade-thand-ringkvist",
-      "guid": "https://www.expressen.se/nyheter/politik/centerpartisterna-som-trotsade-thand-ringkvist/",
-      "published_at": "2026-11-30T15:23:48+01:00",
-      "fetched_at": "2026-11-30T15:31:04+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Centerpartisterna som trotsade Thand Ringkvist",
-        "summary": "Centerpartiet kom överens om att rösta grönt till Ulf Kristersson. Men nio av topparna valde att avvika från partilinjen. – Det är det som vi har lovat våra väljare, säger Anna Lasses, som röstade rött.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Centre Party members who defied Thand Ringkvist",
-        "summary": "The Centre Party agreed to vote green for Ulf Kristersson (M). But nine of the top figures chose to break with the party line. – That is what we have promised our voters, says Anna Lasses, who voted red."
       },
       "translation": {
         "status": "done",
