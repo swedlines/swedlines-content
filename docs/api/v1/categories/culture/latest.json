@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T21:31:12+01:00",
+  "generated_at": "2026-11-30T21:45:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "36c44b90ee37",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1a3c193f-3981-437b-8957-4acbd0d9112d",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1a3c193f-3981-437b-8957-4acbd0d9112d",
+      "published_at": "2026-11-30T21:30:55+01:00",
+      "fetched_at": "2026-11-30T21:45:47+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Thand Ringqvists förvirring i Aktuellt",
+        "summary": "Thand Ringqvist: ”Hur vet TV4 det?”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Thand Ringqvist's confusion on Aktuellt",
+        "summary": "Thand Ringqvist: \"How does TV4 know that?\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T21:45:52+01:00"
+      }
+    },
     {
       "id": "67f6e7e4aa69",
       "schema_version": 1,
@@ -5647,33 +5673,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-27T09:01:26+01:00"
-      }
-    },
-    {
-      "id": "da9821fbb379",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/3BJQev/landskap-som-satter-manniskan-pa-prov",
-      "guid": "https://www.svd.se/a/3BJQev/landskap-som-satter-manniskan-pa-prov?utm_medium=rss",
-      "published_at": "2026-11-27T08:30:00+01:00",
-      "fetched_at": "2026-11-27T08:31:03+01:00",
-      "category": "culture",
-      "image_url": "https://akamai.vgc.no/v2/images/0bf7750d-bfef-34b3-b1f3-f35f1058d5be?format=auto&s=c3ed6f9d6cc0c10f0360ff7f56ef830aeff4f24d&w=1000",
-      "sv": {
-        "title": "Landskap som sätter människan på prov",
-        "summary": "Örjan Anderssons ”Ore” blir en oförutsebar utflykt i det kända och okända.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Landscape that tests the human",
-        "summary": "Örjan Andersson's \"Ore\" becomes an unpredictable excursion into the familiar and the unknown."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-27T08:31:10+01:00"
       }
     }
   ]
