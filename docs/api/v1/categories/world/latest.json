@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T07:01:32+01:00",
+  "generated_at": "2026-11-30T07:13:39+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a2d816c89e0d",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/har-far-trump-veta-resultatet-fantastiskt",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-far-trump-veta-resultatet-fantastiskt",
+      "published_at": "2026-11-30T07:10:11+01:00",
+      "fetched_at": "2026-11-30T07:13:32+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Här får Donald Trump beskedet: ”Fantastiskt”",
+        "summary": "Presidentens verkar inte tro sina öron",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Here is Donald Trump's reaction: \"Fantastic\"",
+        "summary": "The president doesn't seem to believe his ears"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T07:13:37+01:00"
+      }
+    },
     {
       "id": "3ffe2443929a",
       "schema_version": 1,
@@ -5354,32 +5380,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-27T18:01:39+01:00"
-      }
-    },
-    {
-      "id": "b5aa020c3208",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/varlden/fem-mil-langa-koer-till-moskva",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/fem-mil-langa-koer-till-moskva",
-      "published_at": "2026-11-27T17:12:38+01:00",
-      "fetched_at": "2026-11-27T17:15:46+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Fem mil kö till Moskva",
-        "summary": "Snökaos i Ryssland",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Five-mile queue to Moscow",
-        "summary": "Snow chaos in Russia"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-27T17:15:50+01:00"
       }
     }
   ]
