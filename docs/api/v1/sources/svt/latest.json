@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-11-30T16:01:35+01:00",
+  "generated_at": "2026-11-30T16:16:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "81844950785e",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/inrikes/lilla-aktuellt-chattar-om-politik",
+      "guid": "https://www.svt.se/nyheter/inrikes/lilla-aktuellt-chattar-om-politik",
+      "published_at": "2026-11-30T16:01:27+01:00",
+      "fetched_at": "2026-11-30T16:15:44+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Lilla Aktuellt chattar om politik",
+        "summary": "Efter 78 dagar kan Sverige få en ny regering med Ulf Kristersson som statsminister. Lilla Aktuellt svarar på barnens frågor mellan 16.30-17.45",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Lilla Aktuellt chats about politics",
+        "summary": "After 78 days Sweden may get a new government with Ulf Kristersson as prime minister. Lilla Aktuellt answers children's questions between 16.30-17.45"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T16:15:57+01:00"
+      }
+    },
+    {
+      "id": "50ecca41b347",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/jonkoping/unga-forarna-reagerar-pa-nya-branslepriset-for-javligt",
+      "guid": "https://www.svt.se/nyheter/lokalt/jonkoping/unga-forarna-reagerar-pa-nya-branslepriset-for-javligt",
+      "published_at": "2026-11-30T16:01:13+01:00",
+      "fetched_at": "2026-11-30T16:15:44+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Unga förarna reagerar på nya bränslepriset: ”För jävligt”",
+        "summary": "Från imorgon, den 1 december, slopas skatterabatten på drivmedel. Nu blir bränslet tre kronor dyrare per liter. – Jag tycker det är skitdåligt. Det är redan så jävla dyrt, säger Leona Lindholm, 18.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Young drivers react to new fuel prices: \"Too damn much\"",
+        "summary": "From tomorrow, 1 December, the tax rebate on motor fuel is abolished. Now fuel becomes three kronor more expensive per litre. – I think it's really crap. It's already so damn expensive, says Leona Lindholm, 18."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T16:15:57+01:00"
+      }
+    },
     {
       "id": "9b2ef9015711",
       "schema_version": 1,
@@ -5138,58 +5190,6 @@
       "en": {
         "title": "Reports: US to raise tariffs",
         "summary": "The US and President Donald Trump are preparing a new tariff package targeting the EU, China and a number of other countries, according to the Wall Street Journal."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-24T15:15:56+01:00"
-      }
-    },
-    {
-      "id": "4197752c9a62",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/jonkoping/gomde-350-kilo-cannabis-bland-frukostflingorna-nu-atalas-tva-man",
-      "guid": "https://www.svt.se/nyheter/lokalt/jonkoping/gomde-350-kilo-cannabis-bland-frukostflingorna-nu-atalas-tva-man",
-      "published_at": "2026-11-24T14:53:10+01:00",
-      "fetched_at": "2026-11-24T15:01:11+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Gömde 350 kilo cannabis bland frukostflingorna – nu åtalas två män",
-        "summary": "Två män i 25-årsåldern ställs nu inför rätta för synnerligen grovt narkotikabrott. De togs på bar gärning när narkotikan på lastbilen lastades av på en industritomt i Hestra i Gislaveds kommun.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Hid 350 kilos of cannabis among breakfast cereal – two men now charged",
-        "summary": "Two men in their mid-20s are now going on trial for a particularly aggravated narcotics offence. They were caught in the act when the drugs were being unloaded from the lorry at an industrial site in Hestra in Gislaved Municipality."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-24T15:01:21+01:00"
-      }
-    },
-    {
-      "id": "b3113cfa2765",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/skane/en-person-ford-till-sjukhus-efter-kort-in-i-trad-i-skurup",
-      "guid": "https://www.svt.se/nyheter/lokalt/skane/en-person-ford-till-sjukhus-efter-kort-in-i-trad-i-skurup",
-      "published_at": "2026-11-24T14:50:47+01:00",
-      "fetched_at": "2026-11-24T15:15:46+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Personbil körde in i träd – en person förd till sjukhus",
-        "summary": "Under tisdagen körde en personbil av okänd anledning in i ett träd mellan Slimminge och Trunnerup i Skurup. Personen är förd till sjukhus med oklart skadeläge.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Car drives into tree – one person taken to hospital",
-        "summary": "On Tuesday a passenger car for unknown reasons drove into a tree between Slimminge and Trunnerup in Skurup. The person has been taken to hospital with unclear injuries."
       },
       "translation": {
         "status": "done",

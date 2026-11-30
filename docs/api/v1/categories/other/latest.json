@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T16:01:35+01:00",
+  "generated_at": "2026-11-30T16:16:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "81844950785e",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/inrikes/lilla-aktuellt-chattar-om-politik",
+      "guid": "https://www.svt.se/nyheter/inrikes/lilla-aktuellt-chattar-om-politik",
+      "published_at": "2026-11-30T16:01:27+01:00",
+      "fetched_at": "2026-11-30T16:15:44+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Lilla Aktuellt chattar om politik",
+        "summary": "Efter 78 dagar kan Sverige få en ny regering med Ulf Kristersson som statsminister. Lilla Aktuellt svarar på barnens frågor mellan 16.30-17.45",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Lilla Aktuellt chats about politics",
+        "summary": "After 78 days Sweden may get a new government with Ulf Kristersson as prime minister. Lilla Aktuellt answers children's questions between 16.30-17.45"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T16:15:57+01:00"
+      }
+    },
     {
       "id": "1670e3951ed7",
       "schema_version": 1,
@@ -5537,33 +5563,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-20T06:01:34+01:00"
-      }
-    },
-    {
-      "id": "8b73eaa31823",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/opinion/konsensus-dodar-klimatet-har-ar-vagen-framat",
-      "guid": "909280f0-2dc2-402d-b4ef-517688207218",
-      "published_at": "2026-11-20T05:30:00+01:00",
-      "fetched_at": "2026-11-20T05:31:05+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/3172aeb0-9bc4-4813-b89e-4957b754a313.jpeg?width=600",
-      "sv": {
-        "title": "”Konsensus dödar klimatet – här är vägen framåt.”",
-        "summary": "Den som vill minst bestämmer nu mest, skriver Mattias Goldmann, vd för klimatorganisationen 2030-sekretariatet, från FN:s klimattoppmöte i Turkiet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "\"Consensus kills the climate – here is the way forward\"",
-        "summary": "Those who want the least now decide the most, writes Mattias Goldmann, CEO of the climate organisation 2030-sekretariatet, from the UN climate summit in Turkey."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T05:31:09+01:00"
       }
     }
   ]
