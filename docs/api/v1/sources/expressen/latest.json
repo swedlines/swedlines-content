@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T08:31:12+01:00",
+  "generated_at": "2026-11-30T08:39:32+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d567d456eef5",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/manga-trafikolyckor-i-halkan",
+      "guid": "https://www.expressen.se/nyheter/sverige/manga-trafikolyckor-i-halkan/",
+      "published_at": "2026-11-30T08:33:43+01:00",
+      "fetched_at": "2026-11-30T08:39:24+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Många trafikolyckor i halkan",
+        "summary": "Ett väderomslag pågår i stora delar av landet och flera trafikolyckor har inträffat under måndagsmorgonen. – Halt väglag är att vänta under dagen, säger Max Schildt, jourhavande meteorolog vid SMHI.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Many traffic accidents on icy roads",
+        "summary": "A change in weather is affecting large parts of the country and several traffic accidents have occurred on Monday morning. – Slippery road conditions are expected during the day, says Max Schildt, duty meteorologist at SMHI."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T08:39:30+01:00"
+      }
+    },
     {
       "id": "a3aa761a4021",
       "schema_version": 1,
@@ -5173,32 +5199,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-26T18:31:19+01:00"
-      }
-    },
-    {
-      "id": "39b05fad3cef",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/andersson-efter-c-beskedet-min-dorr-star-alltid-oppen",
-      "guid": "https://www.expressen.se/nyheter/politik/andersson-efter-c-beskedet-min-dorr-star-alltid-oppen/",
-      "published_at": "2026-11-26T18:04:47+01:00",
-      "fetched_at": "2026-11-26T18:15:44+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Andersson efter C-beskedet: ”Min dörr står alltid öppen”",
-        "summary": "Centerledningen vill att partiet röstar ja till en borgerlig fyrpartiregering med Ulf Kristersson som statsminister. Men Miljöpartiet och Socialdemokraterna hoppas fortfarande kunna vinna tillbaka centerpartisterna. ”Dörren står fortfarande öppen”, skriver S-ledaren Magdalena Andersson.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Andersson on the Centre's decision: \"My door is always open\"",
-        "summary": "The Centre leadership wants the party to vote yes to a four-party bourgeois government with Ulf Kristersson as prime minister. But the Green Party and the Social Democrats still hope to win back Centre Party members. \"The door is still open\", writes S leader Magdalena Andersson."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-26T18:15:51+01:00"
       }
     }
   ]
