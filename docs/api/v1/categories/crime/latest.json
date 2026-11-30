@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T12:01:34+01:00",
+  "generated_at": "2026-11-30T12:15:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3d7c7efa587f",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9352728",
+      "guid": "rss:sr.se/article/9352728",
+      "published_at": "2026-11-30T12:06:00+01:00",
+      "fetched_at": "2026-11-30T12:15:41+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Nya uppgifter om kvinnan som hittades död på hotell",
+        "summary": "Fyra män och en kvinna har anhållits misstänkta för mord efter att en kvinna i 40-årsåldern hittats död på ett hotellrum i Stockholm tidigt i söndags morse. Några av de misstänkta greps i närheten av brottsplatsen och andra senare under söndagen på en annan plats i Stockholms län.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "New details about the woman found dead in hotel",
+        "summary": "Four men and one woman have been detained on suspicion of murder after a woman in her 40s was found dead in a hotel room in Stockholm early Sunday morning. Some of the suspects were arrested near the crime scene, and others later on Sunday at another location in Stockholm County."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T12:15:50+01:00"
+      }
+    },
     {
       "id": "417e383d98c2",
       "schema_version": 1,
@@ -5371,32 +5397,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-25T06:15:53+01:00"
-      }
-    },
-    {
-      "id": "b60521972973",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/brattasmalet-professor-varnar-for-fallande-domar-utifran-kontakt-dna",
-      "guid": "https://www.svt.se/nyheter/lokalt/vasternorrland/brattasmalet-professor-varnar-for-fallande-domar-utifran-kontakt-dna",
-      "published_at": "2026-11-25T05:30:03+01:00",
-      "fetched_at": "2026-11-25T05:45:42+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Brattåsmålet: Professor varnar för fällande domar från kontakt-dna",
-        "summary": "Den tyngsta bevisningen mot den man i 45-årsåldern som tidigare i år dömdes för medhjälp i dubbelmordet i Brattås i Härnösand är två spår av kontakt-dna. Men att använda den här typen av dna som bindande bevisning är omtvistat.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "The Brattås case: Professor warns of convictions based on contact DNA",
-        "summary": "The heaviest evidence against the man in his mid-40s who earlier this year was convicted of complicity in the double murder in Brattås in Härnösand is two traces of contact DNA. However, using this type of DNA as binding evidence is disputed."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-25T05:46:04+01:00"
       }
     }
   ]
