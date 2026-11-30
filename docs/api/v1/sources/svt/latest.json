@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T16:31:11+01:00",
+  "generated_at": "2026-11-30T16:46:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "679398726cbb",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/gavleborg/brand-pa-skola-i-gnarp",
+      "guid": "https://www.svt.se/nyheter/lokalt/gavleborg/brand-pa-skola-i-gnarp",
+      "published_at": "2026-11-30T16:05:47+01:00",
+      "fetched_at": "2026-11-30T16:45:51+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Skola i Gnarp brinner med öppna lågor",
+        "summary": "Räddningstjänst har larmats till en brand på Hosiannaskolan i Gnarp i Nordanstigs kommun. – Det pågår en större insats, säger Johan Magnusson på SOS Alarm.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "School in Gnarp on fire with open flames",
+        "summary": "The rescue service has been alerted to a fire at Hosiannaskolan in Gnarp in Nordanstigs municipality. – A major operation is under way, says Johan Magnusson at SOS Alarm."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T16:45:58+01:00"
+      }
+    },
     {
       "id": "81844950785e",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-24T15:31:10+01:00"
-      }
-    },
-    {
-      "id": "22a4067976e8",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/utrikes/uppgifter-usa-ska-hoja-tullar",
-      "guid": "https://www.svt.se/nyheter/utrikes/uppgifter-usa-ska-hoja-tullar",
-      "published_at": "2026-11-24T15:09:21+01:00",
-      "fetched_at": "2026-11-24T15:15:46+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Uppgifter: USA ska höja tullar",
-        "summary": "USA och president Donald Trump förbereder ett nytt tullpaket mot bland annat EU, Kina och ett antal andra länder. Detta enligt uppgifter till Wall Street Journal.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Reports: US to raise tariffs",
-        "summary": "The US and President Donald Trump are preparing a new tariff package targeting the EU, China and a number of other countries, according to the Wall Street Journal."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-24T15:15:56+01:00"
       }
     }
   ]
