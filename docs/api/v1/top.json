@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:31:20+01:00",
+  "generated_at": "2026-11-30T13:45:59+01:00",
   "count": 30,
   "stories": [
     {
@@ -2039,6 +2039,68 @@
       ]
     },
     {
+      "id": "913a810ed465",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "svt"
+      ],
+      "first_published_at": "2026-11-30T13:00:09+01:00",
+      "last_published_at": "2026-11-30T13:44:31+01:00",
+      "lead": {
+        "id": "913a810ed465",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/politik/snart-omrostning-om-samarbetsregeringen",
+        "guid": "https://www.expressen.se/nyheter/politik/snart-omrostning-om-samarbetsregeringen/",
+        "published_at": "2026-11-30T13:00:09+01:00",
+        "fetched_at": "2026-11-30T13:15:51+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Snart omröstning om ”Samarbetsregeringen”",
+          "summary": "”Samarbetsregeringen” kommer att tillträda inom kort. Den består av Centerpartiet, Moderaterna, Kristdemokraterna och Liberalerna. Klockan 13 inleds statsministeromröstningen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Vote on the \"Cooperation Government\" coming soon",
+          "summary": "The \"Cooperation Government\" will take office shortly. It consists of the Centre Party, the Moderates, the Christian Democrats and the Liberals. At 13:00 the prime ministerial vote begins."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-30T13:15:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3d6abacde21f",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/ny-regering-med-m-c-kd-och-l-presenterad-samarbetsregeringen",
+          "published_at": "2026-11-30T13:44:31+01:00",
+          "sv": {
+            "title": "Ny regering med M, C, KD och L presenterad: ”Samarbetsregeringen”"
+          },
+          "en": {
+            "title": "New government presented with the Moderates, Centre Party, Christian Democrats and Liberals: \"Cooperation Government\""
+          }
+        },
+        {
+          "id": "913a810ed465",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/snart-omrostning-om-samarbetsregeringen",
+          "published_at": "2026-11-30T13:00:09+01:00",
+          "sv": {
+            "title": "Snart omröstning om ”Samarbetsregeringen”"
+          },
+          "en": {
+            "title": "Vote on the \"Cooperation Government\" coming soon"
+          }
+        }
+      ]
+    },
+    {
       "id": "ce168ba564c2",
       "source_count": 2,
       "sources": [
@@ -2679,68 +2741,6 @@
           },
           "en": {
             "title": "Samsung expected to unveil humanoid robot"
-          }
-        }
-      ]
-    },
-    {
-      "id": "8d8b51fb6417",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-11-30T08:36:11+01:00",
-      "last_published_at": "2026-11-30T08:37:52+01:00",
-      "lead": {
-        "id": "8d8b51fb6417",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/4E1zn6/skolbuss-har-kraschat-i-myanmar",
-        "guid": "https://www.aftonbladet.se/nyheter/a/4E1zn6/skolbuss-har-kraschat-i-myanmar?utm_medium=rss",
-        "published_at": "2026-11-30T08:36:11+01:00",
-        "fetched_at": "2026-11-30T08:39:23+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Skolbuss har kraschat i Myanmar",
-          "summary": "Minst 24 personer omkom när en buss med ungdomar körde ner i en ravin i Myanmar på söndagskvällen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "School bus crashes in Myanmar",
-          "summary": "At least 24 people died when a bus carrying young people plunged into a ravine in Myanmar on Sunday evening."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-30T08:39:30+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d11633c63149",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/skolbuss-har-kraschat-i-myanmar",
-          "published_at": "2026-11-30T08:37:52+01:00",
-          "sv": {
-            "title": "Skolbuss har kraschat i Myanmar"
-          },
-          "en": {
-            "title": "School bus crashes in Myanmar"
-          }
-        },
-        {
-          "id": "8d8b51fb6417",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/4E1zn6/skolbuss-har-kraschat-i-myanmar",
-          "published_at": "2026-11-30T08:36:11+01:00",
-          "sv": {
-            "title": "Skolbuss har kraschat i Myanmar"
-          },
-          "en": {
-            "title": "School bus crashes in Myanmar"
           }
         }
       ]
