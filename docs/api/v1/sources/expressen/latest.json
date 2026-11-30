@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T16:16:04+01:00",
+  "generated_at": "2026-11-30T16:30:43+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a5bbd6dec070",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2aef953b-4101-42cb-b904-1fb09a4e09c2",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2aef953b-4101-42cb-b904-1fb09a4e09c2",
+      "published_at": "2026-11-30T16:16:12+01:00",
+      "fetched_at": "2026-11-30T16:30:33+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Skola i Gnarp brinner – öppna lågor",
+        "summary": "Kraftig brand i Gnarp: ”Större insats”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "School in Gnarp on fire – open flames",
+        "summary": "Heavy fire in Gnarp: \"Major operation\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T16:30:39+01:00"
+      }
+    },
     {
       "id": "3689fc8b2587",
       "schema_version": 1,
@@ -5173,32 +5199,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-27T02:31:04+01:00"
-      }
-    },
-    {
-      "id": "1d94c8004bef",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/trumps-krav--pa-putin-lat-europa-vara",
-      "guid": "https://www.expressen.se/nyheter/varlden/trumps-krav--pa-putin-lat-europa-vara/",
-      "published_at": "2026-11-27T01:00:55+01:00",
-      "fetched_at": "2026-11-27T01:15:45+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Trumps krav på Putin: Låt Europa vara",
-        "summary": "Vladimir Putin bör dra tillbaka all militär aggression mot europeiska territorier. Det kräver Donald Trump som hoppas att detta skulle kunna leda till ett fredsavtal. ”Det är ett fullständigt blodbad”, skriver Trump.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trump's demand to Putin: Leave Europe alone",
-        "summary": "Vladimir Putin should withdraw all military aggression against European territories. That is what Donald Trump demands, hoping it could lead to a peace agreement. “It is a complete bloodbath”, Trump writes."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-27T01:15:51+01:00"
       }
     }
   ]
