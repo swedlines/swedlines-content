@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:46:38+01:00",
+  "generated_at": "2026-11-30T20:01:26+01:00",
   "count": 30,
   "stories": [
     {
@@ -2554,6 +2554,132 @@
       ]
     },
     {
+      "id": "87f4a819784c",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-11-30T19:34:24+01:00",
+      "last_published_at": "2026-11-30T19:58:25+01:00",
+      "lead": {
+        "id": "87f4a819784c",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/PvRpv0/halsingeostkaka-nu-med-eu-skydd",
+        "guid": "https://www.aftonbladet.se/nyheter/a/PvRpv0/halsingeostkaka-nu-med-eu-skydd?utm_medium=rss",
+        "published_at": "2026-11-30T19:34:24+01:00",
+        "fetched_at": "2026-11-30T19:45:44+01:00",
+        "category": "culture",
+        "image_url": "https://akamai.vgc.no/v2/images/cd488e5a-d135-36c7-a3dd-028085879766?format=auto&s=e0fa1cc775c446200190fb87ed82d5b9a832c4f8&w=1000",
+        "sv": {
+          "title": "Hälsingeostkaka – nu med EU-skydd",
+          "summary": "Hälsingland kan pusta ut. Ostkakan från landskapet skyddas numera i EU.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Hälsingeostkaka – now with EU protection",
+          "summary": "Hälsingland can breathe a sigh of relief. The cheese cake from the province is now protected in the EU."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-30T19:45:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cb40c8214a8f",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/klassiska-kakan-skyddas-av-eu",
+          "published_at": "2026-11-30T19:58:25+01:00",
+          "sv": {
+            "title": "Klassiska kakan skyddas av EU"
+          },
+          "en": {
+            "title": "The classic cheesecake is protected by the EU"
+          }
+        },
+        {
+          "id": "87f4a819784c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/PvRpv0/halsingeostkaka-nu-med-eu-skydd",
+          "published_at": "2026-11-30T19:34:24+01:00",
+          "sv": {
+            "title": "Hälsingeostkaka – nu med EU-skydd"
+          },
+          "en": {
+            "title": "Hälsingeostkaka – now with EU protection"
+          }
+        }
+      ]
+    },
+    {
+      "id": "90616f425979",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-11-30T18:38:57+01:00",
+      "last_published_at": "2026-11-30T19:49:44+01:00",
+      "lead": {
+        "id": "90616f425979",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/ellevio-hojer-elnatsavgiften",
+        "guid": "93aafbf8-9c11-472f-9523-4c0a9e141150",
+        "published_at": "2026-11-30T18:38:57+01:00",
+        "fetched_at": "2026-11-30T18:41:36+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/b9136e33-1f3b-4632-8803-af1f1442b27b.jpeg?width=600",
+        "sv": {
+          "title": "Ellevio höjer elnätsavgiften",
+          "summary": "Jätten Ellevio höjer elnätsavgiften med i genomsnitt 4,8 procent vid årsskiftet, meddelar bolaget på sin hemsida.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ellevio raises grid fees",
+          "summary": "Giant Ellevio is raising its grid fee by an average of 4.8 percent at the turn of the year, the company announces on its website."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-11-30T18:41:41+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ad48ed34be90",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=fb17bd26-941f-4512-9875-20a27aee2597",
+          "published_at": "2026-11-30T19:49:44+01:00",
+          "sv": {
+            "title": "Höjer elnätsavgift"
+          },
+          "en": {
+            "title": "Raises grid fee"
+          }
+        },
+        {
+          "id": "90616f425979",
+          "source": "di",
+          "url": "https://www.di.se/live/ellevio-hojer-elnatsavgiften",
+          "published_at": "2026-11-30T18:38:57+01:00",
+          "sv": {
+            "title": "Ellevio höjer elnätsavgiften"
+          },
+          "en": {
+            "title": "Ellevio raises grid fees"
+          }
+        }
+      ]
+    },
+    {
       "id": "4dac64db78d2",
       "source_count": 2,
       "sources": [
@@ -2862,130 +2988,6 @@
           },
           "en": {
             "title": "Moderates buy the domain \"samarbetsregeringen.se\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "83e848b61300",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "svt"
-      ],
-      "first_published_at": "2026-11-30T14:13:00+01:00",
-      "last_published_at": "2026-11-30T15:47:35+01:00",
-      "lead": {
-        "id": "83e848b61300",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9352902",
-        "guid": "rss:sr.se/article/9352902",
-        "published_at": "2026-11-30T14:13:00+01:00",
-        "fetched_at": "2026-11-30T14:15:43+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "Musikhjälpen drar igång i Linköping: ”Vi kan stå här hela nätterna”",
-          "summary": "Årets upplaga av Musikhjälpen börjar ikväll när de tre programledarna stänger in sig i glasburen, som den här gången står på Stora torget i Linköping. I år går de insamlade pengarna till insatser för psykisk hälsa i krig och kris.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Musikhjälpen kicks off in Linköping: \"We can stay here all night\"",
-          "summary": "This year's Musikhjälpen begins tonight as the three presenters lock themselves into the glass booth, which this time stands on Stora torget in Linköping. This year the money raised will go to mental health efforts in war and crisis."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-30T14:15:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9b2ef9015711",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/ost/programledarna-infor-musikhjalpen-jag-vill-explodera",
-          "published_at": "2026-11-30T15:47:35+01:00",
-          "sv": {
-            "title": "Programledarna inför Musikhjälpen: ”Jag vill explodera”"
-          },
-          "en": {
-            "title": "Presenters ahead of Musikhjälpen: “I want to explode”"
-          }
-        },
-        {
-          "id": "83e848b61300",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9352902",
-          "published_at": "2026-11-30T14:13:00+01:00",
-          "sv": {
-            "title": "Musikhjälpen drar igång i Linköping: ”Vi kan stå här hela nätterna”"
-          },
-          "en": {
-            "title": "Musikhjälpen kicks off in Linköping: \"We can stay here all night\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "4d80eb5acbf0",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-11-30T14:08:02+01:00",
-      "last_published_at": "2026-11-30T14:44:51+01:00",
-      "lead": {
-        "id": "4d80eb5acbf0",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=ebd6759e-093c-419a-b893-706e49aa19a9",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=ebd6759e-093c-419a-b893-706e49aa19a9",
-        "published_at": "2026-11-30T14:08:02+01:00",
-        "fetched_at": "2026-11-30T14:15:46+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Riksdagen får högre lön",
-          "summary": "Så mycket mer får ledamöterna",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Riksdag members get higher salary",
-          "summary": "This is how much more the members will get"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-30T14:15:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "736a48cba835",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/riksdagsarvodet-hojs-upp-2-600-kronor-per-manad",
-          "published_at": "2026-11-30T14:44:51+01:00",
-          "sv": {
-            "title": "Riksdagsarvodet höjs – upp 2 600 kronor per månad"
-          },
-          "en": {
-            "title": "MPs' salaries rise – up SEK 2,600 per month"
-          }
-        },
-        {
-          "id": "4d80eb5acbf0",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=ebd6759e-093c-419a-b893-706e49aa19a9",
-          "published_at": "2026-11-30T14:08:02+01:00",
-          "sv": {
-            "title": "Riksdagen får högre lön"
-          },
-          "en": {
-            "title": "Riksdag members get higher salary"
           }
         }
       ]
