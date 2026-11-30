@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T07:31:20+01:00",
+  "generated_at": "2026-11-30T07:46:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9654f677a412",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d38af531-687c-4b54-8a4a-bbad58d493ae",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d38af531-687c-4b54-8a4a-bbad58d493ae",
+      "published_at": "2026-11-30T07:30:30+01:00",
+      "fetched_at": "2026-11-30T07:45:54+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Olycka på E4",
+        "summary": "Trafikverket: Mycket stor påverkan",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Accident on E4",
+        "summary": "Transport Administration: Very major impact"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T07:45:59+01:00"
+      }
+    },
     {
       "id": "57216f369d91",
       "schema_version": 1,
@@ -27,6 +53,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T07:31:13+01:00"
+      }
+    },
+    {
+      "id": "9703d6037d68",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/Lon1KR/dagens-pensionar-helt-annan-an-for-40-ar-sedan",
+      "guid": "https://www.svd.se/a/Lon1KR/dagens-pensionar-helt-annan-an-for-40-ar-sedan?utm_medium=rss",
+      "published_at": "2026-11-30T07:30:12+01:00",
+      "fetched_at": "2026-11-30T07:45:53+01:00",
+      "category": "sweden",
+      "image_url": "https://akamai.vgc.no/v2/images/57914d0e-94aa-3114-b8c3-95e9eb97225f?format=auto&s=145d5a3b8067a8884fd76c4ac772c5cfb9c01507&w=1000",
+      "sv": {
+        "title": "Dagens pensionär – helt annan än för 40 år sedan",
+        "summary": "Dagens 65-plussare är mer politiskt intresserade och aktiva i föreningar än genomsnittssvensken.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Today's pensioner – a completely different one from 40 years ago",
+        "summary": "Today's 65-plussers are more politically interested and active in associations than the average Swede."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T07:45:59+01:00"
       }
     },
     {
@@ -5433,59 +5486,6 @@
       "en": {
         "title": "\"Runaway diagnoses a threat to public health\"",
         "summary": "As more and more people are diagnosed, tens of thousands of people in Sweden risk being wrongly medicated…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-25T11:15:55+01:00"
-      }
-    },
-    {
-      "id": "c75f441e9c23",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/ekonomi/hon-vill-se-en-ikea-modell-for-varden",
-      "guid": "https://www.dn.se/ekonomi/hon-vill-se-en-ikea-modell-for-varden/",
-      "published_at": "2026-11-25T11:11:14+01:00",
-      "fetched_at": "2026-11-25T11:15:45+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/a93f1634-94cd-44d4-92ea-7057a1f34b6c.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Hon vill se en Ikea-modell för vården",
-        "summary": "Vården saknar både tid och personal samtidigt som patienternas egen kunskap ofta går till spillo. Nu vill forskaren och patienten Sara Riggare, med inspiration från filosofen Jonna Bornemark och Ikea, ge patienterna större möjlighet att själva hålla ihop sin vård.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "She wants an IKEA model for healthcare",
-        "summary": "Healthcare lacks both time and staff, while patients' own knowledge often goes to waste. Now researcher and patient Sara Riggare, inspired by philosopher Jonna Bornemark and IKEA, wants to give patients greater opportunity to hold their own care together themselves."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-25T11:15:55+01:00"
-      }
-    },
-    {
-      "id": "2ae3140d24f1",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/smaland/anstalld-pa-rattspsyk-far-640-000-trots-misstankar-om-tjanstefel",
-      "guid": "https://www.svt.se/nyheter/lokalt/smaland/anstalld-pa-rattspsyk-far-640-000-trots-misstankar-om-tjanstefel",
-      "published_at": "2026-11-25T10:24:02+01:00",
-      "fetched_at": "2026-11-25T11:15:43+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Anställd på rättspsyk får 640 000 trots misstankar om tjänstefel",
-        "summary": "En anställd på Rättspsykiatriska regionkliniken i Växjö tvingas sluta efter att ha stängts av i samband med avslöjandet om hemlig övervakning av patienter. Nu får han 640 000 kronor, plus ett halvårs omställningsstöd, rapporterar Sveriges Radio.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Employee at forensic psychiatry gets SEK 640,000 despite suspicions of misconduct in office",
-        "summary": "An employee at the Rättspsykiatriska regionkliniken in Växjö is forced to resign after being suspended in connection with the revelation of secret surveillance of patients. He now receives SEK 640,000, plus six months' transition support, Sveriges Radio reports."
       },
       "translation": {
         "status": "done",
