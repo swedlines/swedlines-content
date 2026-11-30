@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T17:01:43+01:00",
+  "generated_at": "2026-11-30T17:15:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1602f2d49f5c",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9353160",
+      "guid": "rss:sr.se/article/9353160",
+      "published_at": "2026-11-30T17:07:00+01:00",
+      "fetched_at": "2026-11-30T17:15:41+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Ex-president Sarkozy döms till fem års fängelse",
+        "summary": "En högre domstol fastställer fem års fängelse för Frankrikes tidigare president Nicolas Sarkozy, anklagad för brottslig konspiration. Brottet rör en korruptionshärva från 2005 där han anklagas ha tagit emot pengar från den dåvarande libyske diktatorn Muammar Kaddafi.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Ex-president Sarkozy sentenced to five years in prison",
+        "summary": "A higher court upholds a five-year prison sentence for former French president Nicolas Sarkozy, charged with criminal conspiracy. The offence concerns a 2005 corruption case in which he is accused of having received money from the then Libyan dictator Muammar Gaddafi."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T17:15:53+01:00"
+      }
+    },
     {
       "id": "3918b0d96dbc",
       "schema_version": 1,
@@ -5343,33 +5369,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T09:15:45+01:00"
-      }
-    },
-    {
-      "id": "5fb9b590fdb2",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/efter-uppgifter-om-hackning-usa-s-system-ar-sakra",
-      "guid": "a31c1003-2a6c-42a9-8cde-8df44d1b1b9e",
-      "published_at": "2026-11-28T09:00:46+01:00",
-      "fetched_at": "2026-11-28T09:01:17+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/60b39a65-d9dc-4919-8b25-e8a1216e82c3.jpg?width=600",
-      "sv": {
-        "title": "Efter uppgifter om hackning: USA:s ”system är säkra”",
-        "summary": "USA:s försvar försäkrar att landets cybersystem är säkra, efter rapporter om att hackare tagit sig in hos flygvapnet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "After Reports of Hacking: USA's \"Systems Are Secure\"",
-        "summary": "The US Department of Defense assures that the country's cyber systems are secure, after reports that hackers have broken into the Air Force."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T09:01:20+01:00"
       }
     }
   ]

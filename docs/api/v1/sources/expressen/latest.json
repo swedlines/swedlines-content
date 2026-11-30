@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T17:01:43+01:00",
+  "generated_at": "2026-11-30T17:15:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8b9117ddb49f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/sverige/bensinpriset-hojs-oron-40-000-i-veckan",
+      "guid": "https://www.expressen.se/tv/nyheter/sverige/bensinpriset-hojs-oron-40-000-i-veckan",
+      "published_at": "2026-11-30T17:10:05+01:00",
+      "fetched_at": "2026-11-30T17:15:47+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Oron när priset på bensin höjs",
+        "summary": "”40 000 i veckan”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Concern as petrol prices rise",
+        "summary": "”40,000 a week”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T17:15:53+01:00"
+      }
+    },
     {
       "id": "113b66938a2a",
       "schema_version": 1,
@@ -5173,32 +5199,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-27T06:15:59+01:00"
-      }
-    },
-    {
-      "id": "11cfe530eff5",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/kronikorer/viktor-barth-kron/c-valjer-taget-som-faktiskt-gar",
-      "guid": "https://www.expressen.se/kronikorer/viktor-barth-kron/c-valjer-taget-som-faktiskt-gar/",
-      "published_at": "2026-11-27T06:00:02+01:00",
-      "fetched_at": "2026-11-27T06:01:09+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "C väljer tåget som faktiskt går",
-        "summary": "Hur kunde Centerpartiet välja Ulf Kristersson? Chock och förstämning tycks råda, i och utanför partiet. En del av förklaringen, möjligen stor, är att alla vill vara i ett vinnande lag.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "C chooses the train that actually runs",
-        "summary": "How could the Centre Party choose Ulf Kristersson (M)? Shock and gloom appear to prevail, both inside and outside the party. Part of the explanation, possibly a large part, is that everyone wants to be on a winning team."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-27T06:01:20+01:00"
       }
     }
   ]
