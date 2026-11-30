@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-30T14:31:16+01:00",
+  "generated_at": "2026-11-30T14:46:09+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "09b800bbf837",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9351674",
+      "guid": "rss:sr.se/article/9351674",
+      "published_at": "2026-11-30T14:37:00+01:00",
+      "fetched_at": "2026-11-30T14:45:43+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Svenska brottsmisstänkta inför domaren i Bagdad",
+        "summary": "I en rättssal i Bagdad fick två män i 20-årsåldern besked om att Sverige begärt dem utlämnade. Domaren läste upp anklagelser om narkotikabrott, sprängningar, mordbrand och hot i Sverige och beslöt att de ska utvisas till Sverige.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Swedish suspects appear before judge in Baghdad",
+        "summary": "In a courtroom in Baghdad, two men in their twenties were told that Sweden has requested their extradition. The judge read out charges of narcotics offences, explosions, arson and threats in Sweden and decided that they are to be deported to Sweden."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-11-30T14:46:02+01:00"
+      }
+    },
     {
       "id": "fcf4674ebe33",
       "schema_version": 1,
@@ -5369,32 +5395,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-25T07:01:10+01:00"
-      }
-    },
-    {
-      "id": "5b93fd812ca7",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/gavleborg/misstankt-grovt-brott-i-bollnas-lagenhet-sparrades-av",
-      "guid": "https://www.svt.se/nyheter/lokalt/gavleborg/misstankt-grovt-brott-i-bollnas-lagenhet-sparrades-av",
-      "published_at": "2026-11-25T06:38:33+01:00",
-      "fetched_at": "2026-11-25T10:45:40+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Misstänkt mord i Bollnäs – kvinna hittad död",
-        "summary": "Polisen har inlett en förundersökning om mord efter att en kvinna anträffats avliden på en adress i Bollnäs. – Omständigheter på platsen gör att polisen inte kan utesluta att brott, säger Tobias Ahlén Svalbro presstalesperson vid Polisregion Mitt.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Suspected murder in Bollnäs – woman found dead",
-        "summary": "Police have opened a murder preliminary investigation after a woman was found dead at an address in Bollnäs. – The circumstances at the scene mean police cannot rule out that a crime has been committed, says Tobias Ahlén Svalbro, press spokesperson at Central Region Police."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-25T10:45:48+01:00"
       }
     }
   ]
