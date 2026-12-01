@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:15:58+01:00",
+  "generated_at": "2026-12-02T00:28:15+01:00",
   "count": 30,
   "stories": [
     {
@@ -1063,7 +1063,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-02T00:06:00+01:00",
-      "last_published_at": "2026-12-02T00:14:47+01:00",
+      "last_published_at": "2026-12-02T00:15:44+01:00",
       "lead": {
         "id": "d0915eeafc03",
         "schema_version": 1,
@@ -1092,10 +1092,34 @@
       },
       "items": [
         {
+          "id": "ca96dcc93999",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/warren-buffett-ar-dod",
+          "published_at": "2026-12-02T00:15:44+01:00",
+          "sv": {
+            "title": "Warren Buffett är död"
+          },
+          "en": {
+            "title": "Warren Buffett is dead"
+          }
+        },
+        {
           "id": "acbcfb030510",
           "source": "sydsvenskan",
           "url": "https://www.sydsvenskan.se/ekonomi/warren-buffett-ar-dod",
           "published_at": "2026-12-02T00:14:47+01:00",
+          "sv": {
+            "title": "Warren Buffett är död"
+          },
+          "en": {
+            "title": "Warren Buffett is dead"
+          }
+        },
+        {
+          "id": "ea9fd7a2c2b6",
+          "source": "di",
+          "url": "https://www.di.se/live/warren-buffett-ar-dod",
+          "published_at": "2026-12-02T00:13:27+01:00",
           "sv": {
             "title": "Warren Buffett är död"
           },
@@ -1927,97 +1951,6 @@
           },
           "en": {
             "title": "Constitutional Committee resumes Landerholm review"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0113722a3e84",
-      "source_count": 4,
-      "sources": [
-        "tv4",
-        "svt",
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-01T10:47:48+01:00",
-      "last_published_at": "2026-12-01T12:16:44+01:00",
-      "lead": {
-        "id": "0113722a3e84",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/61nuQfFDaKXc413Wvo1zt/kustbevakningen-har-genomfoert-kontroll-mot-rysskopplat-fartyg",
-        "guid": "61nuQfFDaKXc413Wvo1zt",
-        "published_at": "2026-12-01T10:47:48+01:00",
-        "fetched_at": "2026-12-01T11:01:15+01:00",
-        "category": "world",
-        "feed_categories": [
-          "/"
-        ],
-        "sv": {
-          "title": "Kustbevakningen ombord på rysskopplat fartyg",
-          "summary": "Torrlastfartyget Germanica HAV har anlöpt Oceankajen i Oskarshamn efter att ha siktats utanför Öland på måndagen. Fartyget tillhör ett rederi som tidigare varit föremål för utredning gällande ryska hybrid- och spaningsoperationer.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Coast Guard aboard Russia-linked vessel",
-          "summary": "The dry cargo ship Germanica HAV has docked at the Oceankajen quay in Oskarshamn after being spotted off Öland on Monday. The vessel belongs to a shipping company that was previously subject to an investigation concerning Russian hybrid and reconnaissance operations."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T11:01:24+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0132e3394b8c",
-          "source": "di",
-          "url": "https://www.di.se/live/polisinsats-pa-rysskopplat-fartyg",
-          "published_at": "2026-12-01T12:16:44+01:00",
-          "sv": {
-            "title": "Polisinsats på rysskopplat fartyg"
-          },
-          "en": {
-            "title": "Police operation on Russia-linked vessel"
-          }
-        },
-        {
-          "id": "859d2d0519c5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/ezKGOg/polisinsats-pa-rysskopplat-fartyg",
-          "published_at": "2026-12-01T12:13:44+01:00",
-          "sv": {
-            "title": "Polisinsats på rysskopplat fartyg"
-          },
-          "en": {
-            "title": "Police operation on Russia-linked ship"
-          }
-        },
-        {
-          "id": "d057bb84ef41",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/smaland/kustbevakningen-kontrollerade-fartyg-med-kopplingar-till-ryssland-i-oskarshamn",
-          "published_at": "2026-12-01T11:50:41+01:00",
-          "sv": {
-            "title": "Kustbevakningen kontrollerade rysskopplat fartyg i Oskarshamn"
-          },
-          "en": {
-            "title": "Coast Guard checked Russia-linked ship in Oskarshamn"
-          }
-        },
-        {
-          "id": "0113722a3e84",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/61nuQfFDaKXc413Wvo1zt/kustbevakningen-har-genomfoert-kontroll-mot-rysskopplat-fartyg",
-          "published_at": "2026-12-01T10:47:48+01:00",
-          "sv": {
-            "title": "Kustbevakningen ombord på rysskopplat fartyg"
-          },
-          "en": {
-            "title": "Coast Guard aboard Russia-linked vessel"
           }
         }
       ]
@@ -3040,6 +2973,69 @@
           },
           "en": {
             "title": "Migrant boat capsizes off Mauritania – 50 dead"
+          }
+        }
+      ]
+    },
+    {
+      "id": "252976df7c44",
+      "source_count": 2,
+      "sources": [
+        "dn",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-01T19:26:19+01:00",
+      "last_published_at": "2026-12-01T19:45:00+01:00",
+      "lead": {
+        "id": "252976df7c44",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sport/folj-direkt-fotbollsdamerna-jagar-vm-plats",
+        "guid": "https://www.dn.se/sport/folj-direkt-fotbollsdamerna-jagar-vm-plats/",
+        "published_at": "2026-12-01T19:26:19+01:00",
+        "fetched_at": "2026-12-01T19:31:06+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/cc680ac1-63d2-458f-9a4e-88d536364b61.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Följ direkt: Fotbollsdamerna jagar VM-plats",
+          "summary": "Kvalar Sverige in till fotbolls-VM i Brasilien i sommar? Blågult möter Skottland på bortaplan i Paisley i den första playoff-matchen av två. Avspark 20.25.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Live: Women's football team chases World Cup place",
+          "summary": "Will Sweden qualify for the football World Cup in Brazil this summer? The yellow-and-blues face Scotland away in Paisley in the first of two play-off matches. Kick-off 20:25."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T19:31:15+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4140cf894694",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/fotbollsdamerna-jagar-vm-plats",
+          "published_at": "2026-12-01T19:45:00+01:00",
+          "sv": {
+            "title": "Fotbollsdamerna jagar VM-plats"
+          },
+          "en": {
+            "title": "Women's football team chases World Cup place"
+          }
+        },
+        {
+          "id": "252976df7c44",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/folj-direkt-fotbollsdamerna-jagar-vm-plats",
+          "published_at": "2026-12-01T19:26:19+01:00",
+          "sv": {
+            "title": "Följ direkt: Fotbollsdamerna jagar VM-plats"
+          },
+          "en": {
+            "title": "Live: Women's football team chases World Cup place"
           }
         }
       ]

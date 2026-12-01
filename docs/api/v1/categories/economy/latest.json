@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-02T00:15:58+01:00",
+  "generated_at": "2026-12-02T00:28:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ca96dcc93999",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/warren-buffett-ar-dod",
+      "guid": "https://www.expressen.se/nyheter/varlden/warren-buffett-ar-dod/",
+      "published_at": "2026-12-02T00:15:44+01:00",
+      "fetched_at": "2026-12-02T00:28:08+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Warren Buffett är död",
+        "summary": "Den världsberömda finansmannen, miljardären och filantropen Warren Buffett har dött. Det rapporterar CNBC. ”Omahas orakel” blev 96 år gammal – och var vid sin död världens sjunde rikaste.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Warren Buffett is dead",
+        "summary": "The world-famous financier, billionaire and philanthropist Warren Buffett has died, CNBC reports. \"The Oracle of Omaha\" was 96 years old and, at his death, the world's seventh richest person."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T00:28:12+01:00"
+      }
+    },
     {
       "id": "acbcfb030510",
       "schema_version": 1,
@@ -24,6 +50,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T00:15:55+01:00"
+      }
+    },
+    {
+      "id": "ea9fd7a2c2b6",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/warren-buffett-ar-dod",
+      "guid": "c7d38819-c6d2-4760-a366-4e5170896b2b",
+      "published_at": "2026-12-02T00:13:27+01:00",
+      "fetched_at": "2026-12-02T00:28:09+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/87b5a41e-5d11-4c9d-8e45-c218c3f4cb78.jpeg?width=600",
+      "sv": {
+        "title": "Warren Buffett är död",
+        "summary": "Oraklet från Omaha, Warren Buffett, är död, rapporterar CNBC. Finansprofilen blev 96 år gammal.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Warren Buffett is dead",
+        "summary": "The Oracle of Omaha, Warren Buffett, has died, CNBC reports. The finance figure was 96 years old."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T00:28:12+01:00"
       }
     },
     {
@@ -5250,59 +5303,6 @@
       "en": {
         "title": "American companies warned: Major risks in China",
         "summary": "The Trump administration warns American companies of a \"significant deterioration\" of the business climate in China due to new Chinese regulations. Bloomberg News reports."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T06:31:07+01:00"
-      }
-    },
-    {
-      "id": "67f5c67bed4d",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/nyheter/regeringslaget-en-exceptionell-situation",
-      "guid": "c3a0b119-c2ef-4beb-9769-6c7c5cfd88ca",
-      "published_at": "2026-12-01T06:13:47+01:00",
-      "fetched_at": "2026-12-01T06:31:00+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/64551120-9868-4146-9897-313f3d116410.jpeg?width=600",
-      "sv": {
-        "title": "Regeringsläget: ”En exceptionell situation”",
-        "summary": "Den nya regeringen inleder sitt arbete ur ett svagt parlamentariskt läge. Hur den kommer att klara av sitt uppdrag beror på hur skicklig den är att söka samarbeten, säger två statsvetare som TT talat med.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The government situation: \"An exceptional situation\"",
-        "summary": "The new government begins its work from a weak parliamentary position. How it will manage its mission depends on how skilled it is at seeking cooperation, say two political scientists whom TT spoke to."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T06:31:07+01:00"
-      }
-    },
-    {
-      "id": "f110f2e9b236",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/stort-lanebehov-for-amerikanska-banker",
-      "guid": "4d6d2f68-5f44-47f2-912e-6a97e86cfc32",
-      "published_at": "2026-12-01T06:11:42+01:00",
-      "fetched_at": "2026-12-01T06:31:00+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Stort lånebehov för amerikanska banker",
-        "summary": "Amerikanska banker lånade närmare 65 miljarder dollar via Federal Reserves stående repofacilitet (SRF) på fredagen och måndagen, den största tvådagarsupplåningen sedan slutet av december i fjol. Det skriver Reuters.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Large borrowing needs for American banks",
-        "summary": "American banks borrowed close to 65 billion dollars via the Federal Reserve's standing repo facility (SRF) on Friday and Monday, the largest two-day borrowing since the end of December last year. Reuters reports."
       },
       "translation": {
         "status": "done",
