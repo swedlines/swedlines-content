@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:45:49+01:00",
+  "generated_at": "2026-12-01T21:01:21+01:00",
   "count": 30,
   "stories": [
     {
@@ -2460,6 +2460,69 @@
       ]
     },
     {
+      "id": "18aa272a0123",
+      "source_count": 2,
+      "sources": [
+        "dn",
+        "gp"
+      ],
+      "first_published_at": "2026-12-01T19:22:18+01:00",
+      "last_published_at": "2026-12-01T20:29:08+01:00",
+      "lead": {
+        "id": "18aa272a0123",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sverige/agneta-fortsatte-med-hemfodslar-trots-forbud-stalls-infor-ratta",
+        "guid": "https://www.dn.se/sverige/agneta-fortsatte-med-hemfodslar-trots-forbud-stalls-infor-ratta/",
+        "published_at": "2026-12-01T19:22:18+01:00",
+        "fetched_at": "2026-12-01T19:31:06+01:00",
+        "category": "crime",
+        "image_url": "https://static.bonniernews.se/ba/bc4707e3-186d-42eb-a1ec-72b025af9af8.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Agneta fortsatte med hemfödslar trots förbud – ställs inför rätta",
+          "summary": "Hon fortsatte arbeta med hemfödslar trots förbud från Ivo. I dag ställdes den tidigare barnmorskan Agneta Bergenheim, som numera titulerar sig jordemor, inför rätta. Hon kallar åtalet absurt och liknar motståndet mot hemfödslar vid en häxprocess.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Agneta continued home births despite ban – goes on trial",
+          "summary": "She continued to work with home births despite a ban from IVO. Today the former midwife Agneta Bergenheim, who now calls herself a jordemor, went on trial. She calls the charges absurd and compares the opposition to home births to a witch hunt."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T19:31:15+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0166a35b5544",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/sverige/barnmorskan-agneta-bergenheim-stalls-infor-ratta.f91f1f36-62ae-5e92-bd69-4a306e4a1220",
+          "published_at": "2026-12-01T20:29:08+01:00",
+          "sv": {
+            "title": "Här ställs barnmorskan Agneta Bergenheim inför rätta"
+          },
+          "en": {
+            "title": "Midwife Agneta Bergenheim goes on trial"
+          }
+        },
+        {
+          "id": "18aa272a0123",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/agneta-fortsatte-med-hemfodslar-trots-forbud-stalls-infor-ratta",
+          "published_at": "2026-12-01T19:22:18+01:00",
+          "sv": {
+            "title": "Agneta fortsatte med hemfödslar trots förbud – ställs inför rätta"
+          },
+          "en": {
+            "title": "Agneta continued home births despite ban – goes on trial"
+          }
+        }
+      ]
+    },
+    {
       "id": "2a4a21cc5c21",
       "source_count": 2,
       "sources": [
@@ -2965,69 +3028,6 @@
           },
           "en": {
             "title": "NATO to Russia: We are stronger than you"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6e96b788c691",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svt"
-      ],
-      "first_published_at": "2026-12-01T14:28:49+01:00",
-      "last_published_at": "2026-12-01T14:42:58+01:00",
-      "lead": {
-        "id": "6e96b788c691",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/r8gMwm/varning-for-plotslig-ishalka-i-norrland",
-        "guid": "https://www.aftonbladet.se/nyheter/a/r8gMwm/varning-for-plotslig-ishalka-i-norrland?utm_medium=rss",
-        "published_at": "2026-12-01T14:28:49+01:00",
-        "fetched_at": "2026-12-01T14:30:59+01:00",
-        "category": "weather",
-        "image_url": "https://akamai.vgc.no/v2/images/08bee98a-5f09-3d2b-9cc1-2f1c77dba1d1?format=auto&s=7c819495c43a30c9b2f269a17b0dde6416ecb654&w=1000",
-        "sv": {
-          "title": "Varning för plötslig ishalka i Norrland",
-          "summary": "Det är risk för hala vägar i stora delar av Norrland. SMHI har utfärdat en gul varning för plötslig…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Warning for sudden ice in Norrland",
-          "summary": "There is a risk of slippery roads across large parts of Norrland. SMHI has issued a yellow warning for sudden…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T14:31:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cda8d1d8c439",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/ny-varning-for-plotslig-ishalka-i-stora-delar-av-norrland",
-          "published_at": "2026-12-01T14:42:58+01:00",
-          "sv": {
-            "title": "Ny varning för plötslig ishalka – i stora delar av Norrland"
-          },
-          "en": {
-            "title": "New warning for sudden black ice – in large parts of Norrland"
-          }
-        },
-        {
-          "id": "6e96b788c691",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/r8gMwm/varning-for-plotslig-ishalka-i-norrland",
-          "published_at": "2026-12-01T14:28:49+01:00",
-          "sv": {
-            "title": "Varning för plötslig ishalka i Norrland"
-          },
-          "en": {
-            "title": "Warning for sudden ice in Norrland"
           }
         }
       ]
