@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-01T08:16:01+01:00",
+  "generated_at": "2026-12-01T08:31:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a5efb2332ad5",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/5cJaM1R7R4KqjXJIqbenIK/kristerssons-ministerbesked-vi-har-kommit-en-bra-bit",
+      "guid": "5cJaM1R7R4KqjXJIqbenIK",
+      "published_at": "2026-12-01T08:20:50+01:00",
+      "fetched_at": "2026-12-01T08:31:04+01:00",
+      "category": "politics",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Kristerssons ministerbesked: ”Vi har kommit en bra bit”",
+        "summary": "Kommenterar svåra läget: ”Kan inte tvinga någon att samarbeta”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Kristersson's ministerial verdict: \"We have come a good way\"",
+        "summary": "Comments on the difficult situation: \"Cannot force anyone to cooperate\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T08:31:10+01:00"
+      }
+    },
     {
       "id": "7e9cda2eaf8d",
       "schema_version": 1,
@@ -5382,33 +5411,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T18:11:53+01:00"
-      }
-    },
-    {
-      "id": "a076c2e41c86",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/6PzzGz/gladjen-fran-hogern-varmt-valkomna-tillbaka",
-      "guid": "https://www.aftonbladet.se/nyheter/a/6PzzGz/gladjen-fran-hogern-varmt-valkomna-tillbaka?utm_medium=rss",
-      "published_at": "2026-11-29T17:52:39+01:00",
-      "fetched_at": "2026-11-29T18:01:16+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/efd7769f-8b64-301c-b230-ebd04cd0df79?format=auto&s=3b4f29f557eeb630e3785b3d43506949fcdda761&w=1000",
-      "sv": {
-        "title": "Glädjen från högern: ”Varmt välkomna tillbaka”",
-        "summary": "Högerjublet efter C:s besked",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Joy from the right: “Warmly welcome back”",
-        "summary": "Right-wing jubilation after C's announcement"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T18:01:29+01:00"
       }
     }
   ]
