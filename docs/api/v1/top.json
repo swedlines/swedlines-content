@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:45:56+01:00",
+  "generated_at": "2026-12-01T12:01:35+01:00",
   "count": 27,
   "stories": [
     {
@@ -251,6 +251,110 @@
       ]
     },
     {
+      "id": "443831767b4a",
+      "source_count": 5,
+      "sources": [
+        "tv4",
+        "svd",
+        "sydsvenskan",
+        "di",
+        "sr"
+      ],
+      "first_published_at": "2026-12-01T09:15:52+01:00",
+      "last_published_at": "2026-12-01T11:53:00+01:00",
+      "lead": {
+        "id": "443831767b4a",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/tt-261201-karnkraft1-6aacf24f/nytt-stopp-i-karnkraftsreaktor",
+        "guid": "tt-261201-karnkraft1-6aacf24f",
+        "published_at": "2026-12-01T09:15:52+01:00",
+        "fetched_at": "2026-12-01T09:29:43+01:00",
+        "category": "sweden",
+        "feed_categories": [
+          "Ekonomi"
+        ],
+        "sv": {
+          "title": "Nytt stopp i kärnkraftsreaktor",
+          "summary": "”Ur drift på grund av läckage i reaktorkylpump”, skriver ägaren Vattenfall på sin sajt. Reaktorn hade precis gått igång efter den årliga revisionen. Men nu meddelar alltså kärnkraftverket att produktionen måste stoppas. Planerad återstart är satt till den 15 december.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "New stop at nuclear reactor",
+          "summary": "\"Out of operation due to a leak in the reactor cooling pump\", owner Vattenfall writes on its website. The reactor had just restarted after the annual overhaul. But now the nuclear plant announces that production must be stopped. Planned restart is set for 15 December."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T09:29:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b045026f156e",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9353551",
+          "published_at": "2026-12-01T11:53:00+01:00",
+          "sv": {
+            "title": "Bara hälften av Sveriges kärnkraftsreaktorer igång"
+          },
+          "en": {
+            "title": "Only half of Sweden's nuclear reactors running"
+          }
+        },
+        {
+          "id": "10dd3eb041f0",
+          "source": "di",
+          "url": "https://www.di.se/live/stopp-i-reaktor-efter-lackage",
+          "published_at": "2026-12-01T09:41:29+01:00",
+          "sv": {
+            "title": "Stopp i reaktor – efter läckage"
+          },
+          "en": {
+            "title": "Stop at reactor – after leak"
+          }
+        },
+        {
+          "id": "165408c82c41",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/nytt-stopp-i-karnkraftsreaktor",
+          "published_at": "2026-12-01T09:40:59+01:00",
+          "sv": {
+            "title": "Nytt stopp i kärnkraftsreaktor"
+          },
+          "en": {
+            "title": "New stop at nuclear reactor"
+          }
+        },
+        {
+          "id": "6f542cb55edf",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80568",
+          "published_at": "2026-12-01T09:28:01+01:00",
+          "sv": {
+            "title": "Stopp i Ringhals reaktor efter läckage"
+          },
+          "en": {
+            "title": "Stop at Ringhals reactor after leak"
+          }
+        },
+        {
+          "id": "443831767b4a",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261201-karnkraft1-6aacf24f/nytt-stopp-i-karnkraftsreaktor",
+          "published_at": "2026-12-01T09:15:52+01:00",
+          "sv": {
+            "title": "Nytt stopp i kärnkraftsreaktor"
+          },
+          "en": {
+            "title": "New stop at nuclear reactor"
+          }
+        }
+      ]
+    },
+    {
       "id": "523202f5c642",
       "source_count": 5,
       "sources": [
@@ -460,97 +564,6 @@
           },
           "en": {
             "title": "The artists competing in Melodifestivalen 2027"
-          }
-        }
-      ]
-    },
-    {
-      "id": "443831767b4a",
-      "source_count": 4,
-      "sources": [
-        "tv4",
-        "svd",
-        "sydsvenskan",
-        "di"
-      ],
-      "first_published_at": "2026-12-01T09:15:52+01:00",
-      "last_published_at": "2026-12-01T09:41:29+01:00",
-      "lead": {
-        "id": "443831767b4a",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/tt-261201-karnkraft1-6aacf24f/nytt-stopp-i-karnkraftsreaktor",
-        "guid": "tt-261201-karnkraft1-6aacf24f",
-        "published_at": "2026-12-01T09:15:52+01:00",
-        "fetched_at": "2026-12-01T09:29:43+01:00",
-        "category": "sweden",
-        "feed_categories": [
-          "Ekonomi"
-        ],
-        "sv": {
-          "title": "Nytt stopp i kärnkraftsreaktor",
-          "summary": "”Ur drift på grund av läckage i reaktorkylpump”, skriver ägaren Vattenfall på sin sajt. Reaktorn hade precis gått igång efter den årliga revisionen. Men nu meddelar alltså kärnkraftverket att produktionen måste stoppas. Planerad återstart är satt till den 15 december.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "New stop at nuclear reactor",
-          "summary": "\"Out of operation due to a leak in the reactor cooling pump\", owner Vattenfall writes on its website. The reactor had just restarted after the annual overhaul. But now the nuclear plant announces that production must be stopped. Planned restart is set for 15 December."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T09:29:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "10dd3eb041f0",
-          "source": "di",
-          "url": "https://www.di.se/live/stopp-i-reaktor-efter-lackage",
-          "published_at": "2026-12-01T09:41:29+01:00",
-          "sv": {
-            "title": "Stopp i reaktor – efter läckage"
-          },
-          "en": {
-            "title": "Stop at reactor – after leak"
-          }
-        },
-        {
-          "id": "165408c82c41",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/nytt-stopp-i-karnkraftsreaktor",
-          "published_at": "2026-12-01T09:40:59+01:00",
-          "sv": {
-            "title": "Nytt stopp i kärnkraftsreaktor"
-          },
-          "en": {
-            "title": "New stop at nuclear reactor"
-          }
-        },
-        {
-          "id": "6f542cb55edf",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80568",
-          "published_at": "2026-12-01T09:28:01+01:00",
-          "sv": {
-            "title": "Stopp i Ringhals reaktor efter läckage"
-          },
-          "en": {
-            "title": "Stop at Ringhals reactor after leak"
-          }
-        },
-        {
-          "id": "443831767b4a",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/tt-261201-karnkraft1-6aacf24f/nytt-stopp-i-karnkraftsreaktor",
-          "published_at": "2026-12-01T09:15:52+01:00",
-          "sv": {
-            "title": "Nytt stopp i kärnkraftsreaktor"
-          },
-          "en": {
-            "title": "New stop at nuclear reactor"
           }
         }
       ]
