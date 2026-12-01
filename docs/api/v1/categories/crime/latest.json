@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T16:35:06+01:00",
+  "generated_at": "2026-12-01T16:45:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bc458f9cec37",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/sodertalje/60-sekunder-det-har-ar-ronningefallet",
+      "guid": "https://www.svt.se/nyheter/lokalt/sodertalje/60-sekunder-det-har-ar-ronningefallet",
+      "published_at": "2026-12-01T16:34:34+01:00",
+      "fetched_at": "2026-12-01T16:45:46+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "60 sekunder: Det här är Rönningefallet",
+        "summary": "En 25-årig kvinna försvann vid Rönninge station natten till annandag jul i fjol. Två dagar senare hittades hon död. Nu är Vilma Andersson misstänkt för mord och grovt gravfridsbrott.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "60 seconds: This is the Rönninge case",
+        "summary": "A 25-year-old woman disappeared from Rönninge station on the night of Boxing Day last year. Two days later she was found dead. Vilma Andersson is now suspected of murder and aggravated gross violation of a grave site."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T16:45:56+01:00"
+      }
+    },
     {
       "id": "9373cc518dac",
       "schema_version": 1,
@@ -5376,33 +5402,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-27T05:46:02+01:00"
-      }
-    },
-    {
-      "id": "e782bd1b27ef",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Jno5WP/gangens-nya-taktik-barn-fran-alvsjo",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Jno5WP/gangens-nya-taktik-barn-fran-alvsjo?utm_medium=rss",
-      "published_at": "2026-11-27T05:20:00+01:00",
-      "fetched_at": "2026-11-27T05:30:55+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/18634fa2-d16b-3e37-b9d9-59b41d28ac1e?format=auto&s=1a08e249fbba4dc61752ceba01a0d9dddb55c64b&w=1000",
-      "sv": {
-        "title": "Poliserna om unga som rekryteras: ”Swish är ett tecken”",
-        "summary": "Gängens nya taktik ✓ ”Om de slutar fråga...”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The police on young people being recruited: \"Swish is a sign\"",
-        "summary": "Gangs' new tactic ✓ \"If they stop asking...\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-27T05:31:03+01:00"
       }
     }
   ]
