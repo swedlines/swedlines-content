@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T16:31:22+01:00",
+  "generated_at": "2026-12-01T16:35:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "401f1fe5652a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/kreml-svarar-skickar-ut-danmarks-forsvarsattache",
+      "guid": "https://www.expressen.se/nyheter/varlden/kreml-svarar-skickar-ut-danmarks-forsvarsattache/",
+      "published_at": "2026-12-01T16:31:28+01:00",
+      "fetched_at": "2026-12-01T16:35:00+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Kreml svarar – skickar ut Danmarks försvarsattaché",
+        "summary": "Den diplomatiska konflikten mellan Ryssland och Danmark skärps sedan Rysslands misslyckade attentatsförsök mot en ukrainsk artist i Danmark tidigare i höst.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Kremlin responds – expels Denmark's defence attaché",
+        "summary": "The diplomatic conflict between Russia and Denmark is escalating after Russia's failed assassination attempt against a Ukrainian artist in Denmark earlier this autumn."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T16:35:04+01:00"
+      }
+    },
     {
       "id": "f652af20ba86",
       "schema_version": 1,
@@ -5332,33 +5358,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T08:01:14+01:00"
-      }
-    },
-    {
-      "id": "1d77d4e2e85a",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/7PK08o/skollangtan-i-gaza-barn-bar-mobler-till-talt",
-      "guid": "https://www.aftonbladet.se/nyheter/a/7PK08o/skollangtan-i-gaza-barn-bar-mobler-till-talt?utm_medium=rss",
-      "published_at": "2026-11-29T07:30:12+01:00",
-      "fetched_at": "2026-11-29T07:45:45+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/c02412fe-5d05-3b3e-b0f0-f13153b29389?format=auto&s=8052b607fdad23a922889775c34372a2fc38f88c&w=1000",
-      "sv": {
-        "title": "Skollängtan i Gaza – barn bär möbler till tält",
-        "summary": "Det är inte ovanligt att eleverna sitter direkt på marken i provisoriska tält.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "School longing in Gaza – children carry furniture to tents",
-        "summary": "It is not unusual for pupils to sit directly on the ground in makeshift tents."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T07:45:50+01:00"
       }
     }
   ]
