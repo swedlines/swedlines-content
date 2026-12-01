@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T12:16:01+01:00",
-  "count": 28,
+  "generated_at": "2026-12-01T12:31:16+01:00",
+  "count": 30,
   "stories": [
     {
       "id": "fa45f7a2cca4",
@@ -252,12 +252,13 @@
     },
     {
       "id": "86e4beb99bb2",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "svt",
         "sydsvenskan",
         "svd",
         "tv4",
+        "gp",
         "dn"
       ],
       "first_published_at": "2026-12-01T10:49:44+01:00",
@@ -299,6 +300,18 @@
           },
           "en": {
             "title": "E-Type competes in Melodifestivalen – here are all the artists"
+          }
+        },
+        {
+          "id": "dad64af1df3e",
+          "source": "gp",
+          "url": "https://www.gp.se/kultur/anglarna-kommer-att-tavla-i-mello-i-goteborg.1ca1c4ba-51bf-53b5-8479-8cb2d1ce1d4a",
+          "published_at": "2026-12-01T12:01:07+01:00",
+          "sv": {
+            "title": "De tävlar i Mellon i Göteborg"
+          },
+          "en": {
+            "title": "They compete in Mellon in Göteborg"
           }
         },
         {
@@ -582,6 +595,97 @@
       ]
     },
     {
+      "id": "0113722a3e84",
+      "source_count": 4,
+      "sources": [
+        "tv4",
+        "svt",
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-01T10:47:48+01:00",
+      "last_published_at": "2026-12-01T12:16:44+01:00",
+      "lead": {
+        "id": "0113722a3e84",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/61nuQfFDaKXc413Wvo1zt/kustbevakningen-har-genomfoert-kontroll-mot-rysskopplat-fartyg",
+        "guid": "61nuQfFDaKXc413Wvo1zt",
+        "published_at": "2026-12-01T10:47:48+01:00",
+        "fetched_at": "2026-12-01T11:01:15+01:00",
+        "category": "world",
+        "feed_categories": [
+          "/"
+        ],
+        "sv": {
+          "title": "Kustbevakningen ombord på rysskopplat fartyg",
+          "summary": "Torrlastfartyget Germanica HAV har anlöpt Oceankajen i Oskarshamn efter att ha siktats utanför Öland på måndagen. Fartyget tillhör ett rederi som tidigare varit föremål för utredning gällande ryska hybrid- och spaningsoperationer.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Coast Guard aboard Russia-linked vessel",
+          "summary": "The dry cargo ship Germanica HAV has docked at the Oceankajen quay in Oskarshamn after being spotted off Öland on Monday. The vessel belongs to a shipping company that was previously subject to an investigation concerning Russian hybrid and reconnaissance operations."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T11:01:24+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0132e3394b8c",
+          "source": "di",
+          "url": "https://www.di.se/live/polisinsats-pa-rysskopplat-fartyg",
+          "published_at": "2026-12-01T12:16:44+01:00",
+          "sv": {
+            "title": "Polisinsats på rysskopplat fartyg"
+          },
+          "en": {
+            "title": "Police operation on Russia-linked vessel"
+          }
+        },
+        {
+          "id": "859d2d0519c5",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/ezKGOg/polisinsats-pa-rysskopplat-fartyg",
+          "published_at": "2026-12-01T12:13:44+01:00",
+          "sv": {
+            "title": "Polisinsats på rysskopplat fartyg"
+          },
+          "en": {
+            "title": "Police operation on Russia-linked ship"
+          }
+        },
+        {
+          "id": "d057bb84ef41",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/smaland/kustbevakningen-kontrollerade-fartyg-med-kopplingar-till-ryssland-i-oskarshamn",
+          "published_at": "2026-12-01T11:50:41+01:00",
+          "sv": {
+            "title": "Kustbevakningen kontrollerade rysskopplat fartyg i Oskarshamn"
+          },
+          "en": {
+            "title": "Coast Guard checked Russia-linked ship in Oskarshamn"
+          }
+        },
+        {
+          "id": "0113722a3e84",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/61nuQfFDaKXc413Wvo1zt/kustbevakningen-har-genomfoert-kontroll-mot-rysskopplat-fartyg",
+          "published_at": "2026-12-01T10:47:48+01:00",
+          "sv": {
+            "title": "Kustbevakningen ombord på rysskopplat fartyg"
+          },
+          "en": {
+            "title": "Coast Guard aboard Russia-linked vessel"
+          }
+        }
+      ]
+    },
+    {
       "id": "3a8d7d5abfdc",
       "source_count": 4,
       "sources": [
@@ -754,84 +858,6 @@
           },
           "en": {
             "title": "Six dead in American boat attack"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0113722a3e84",
-      "source_count": 3,
-      "sources": [
-        "tv4",
-        "svt",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-01T10:47:48+01:00",
-      "last_published_at": "2026-12-01T12:13:44+01:00",
-      "lead": {
-        "id": "0113722a3e84",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/61nuQfFDaKXc413Wvo1zt/kustbevakningen-har-genomfoert-kontroll-mot-rysskopplat-fartyg",
-        "guid": "61nuQfFDaKXc413Wvo1zt",
-        "published_at": "2026-12-01T10:47:48+01:00",
-        "fetched_at": "2026-12-01T11:01:15+01:00",
-        "category": "world",
-        "feed_categories": [
-          "/"
-        ],
-        "sv": {
-          "title": "Kustbevakningen ombord på rysskopplat fartyg",
-          "summary": "Torrlastfartyget Germanica HAV har anlöpt Oceankajen i Oskarshamn efter att ha siktats utanför Öland på måndagen. Fartyget tillhör ett rederi som tidigare varit föremål för utredning gällande ryska hybrid- och spaningsoperationer.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Coast Guard aboard Russia-linked vessel",
-          "summary": "The dry cargo ship Germanica HAV has docked at the Oceankajen quay in Oskarshamn after being spotted off Öland on Monday. The vessel belongs to a shipping company that was previously subject to an investigation concerning Russian hybrid and reconnaissance operations."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T11:01:24+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "859d2d0519c5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/ezKGOg/polisinsats-pa-rysskopplat-fartyg",
-          "published_at": "2026-12-01T12:13:44+01:00",
-          "sv": {
-            "title": "Polisinsats på rysskopplat fartyg"
-          },
-          "en": {
-            "title": "Police operation on Russia-linked ship"
-          }
-        },
-        {
-          "id": "d057bb84ef41",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/smaland/kustbevakningen-kontrollerade-fartyg-med-kopplingar-till-ryssland-i-oskarshamn",
-          "published_at": "2026-12-01T11:50:41+01:00",
-          "sv": {
-            "title": "Kustbevakningen kontrollerade rysskopplat fartyg i Oskarshamn"
-          },
-          "en": {
-            "title": "Coast Guard checked Russia-linked ship in Oskarshamn"
-          }
-        },
-        {
-          "id": "0113722a3e84",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/61nuQfFDaKXc413Wvo1zt/kustbevakningen-har-genomfoert-kontroll-mot-rysskopplat-fartyg",
-          "published_at": "2026-12-01T10:47:48+01:00",
-          "sv": {
-            "title": "Kustbevakningen ombord på rysskopplat fartyg"
-          },
-          "en": {
-            "title": "Coast Guard aboard Russia-linked vessel"
           }
         }
       ]
@@ -1372,6 +1398,132 @@
           },
           "en": {
             "title": "Zelenskyj asks US for more air support"
+          }
+        }
+      ]
+    },
+    {
+      "id": "79918112f4c0",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-01T12:24:54+01:00",
+      "last_published_at": "2026-12-01T12:28:35+01:00",
+      "lead": {
+        "id": "79918112f4c0",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/PvRgab/ku-aterupptar-landerholmgranskning",
+        "guid": "https://www.aftonbladet.se/nyheter/a/PvRgab/ku-aterupptar-landerholmgranskning?utm_medium=rss",
+        "published_at": "2026-12-01T12:24:54+01:00",
+        "fetched_at": "2026-12-01T12:31:04+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/b0b986f8-c3d9-35b6-8d11-74aeba7bca28?format=auto&s=8e18f56f052c02dfe15051da403ea17d55e5045d&w=1000",
+        "sv": {
+          "title": "KU återupptar Landerholmgranskning",
+          "summary": "Riksdagens konstitutionsutskott (KU) återupptar granskningen av skandalen kring den tidigare…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Constitutional Committee resumes Landerholm review",
+          "summary": "The Riksdag's Committee on the Constitution (KU) resumes its review of the scandal surrounding the former…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T12:31:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a0de945f8ab1",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/ku-aterupptar-landerholmgranskning",
+          "published_at": "2026-12-01T12:28:35+01:00",
+          "sv": {
+            "title": "KU återupptar Landerholmgranskning"
+          },
+          "en": {
+            "title": "Constitutional Committee resumes Landerholm review"
+          }
+        },
+        {
+          "id": "79918112f4c0",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/PvRgab/ku-aterupptar-landerholmgranskning",
+          "published_at": "2026-12-01T12:24:54+01:00",
+          "sv": {
+            "title": "KU återupptar Landerholmgranskning"
+          },
+          "en": {
+            "title": "Constitutional Committee resumes Landerholm review"
+          }
+        }
+      ]
+    },
+    {
+      "id": "653b8df5bdb1",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-01T12:01:43+01:00",
+      "last_published_at": "2026-12-01T12:25:32+01:00",
+      "lead": {
+        "id": "653b8df5bdb1",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/jula-koper-dansk-lagpriskedja",
+        "guid": "20e396c4-7848-4b6d-b415-ad6eab48412f",
+        "published_at": "2026-12-01T12:01:43+01:00",
+        "fetched_at": "2026-12-01T12:03:14+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/af1d8eee-4f0b-4c5f-bd30-32f2c71a6f60.jpeg?width=600",
+        "sv": {
+          "title": "Jula köper dansk lågpriskedja",
+          "summary": "Jula Holding gör sitt största förvärv någonsin genom köpet av den danska lågpriskedjan Silvan. Affären beskrivs som en möjlighet att utnyttja koncernens resurser bättre. ”Vi ser att vi kan öka både omsättningen och förbättra marginalen”, säger Jula Holdings koncernchef Magnus Kristoferson.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Jula buys Danish discount chain",
+          "summary": "Jula Holding is making its biggest acquisition ever with the purchase of Danish discount chain Silvan. The deal is described as an opportunity to make better use of the group's resources. \"We see that we can increase both turnover and improve margins,\" says Jula Holding CEO Magnus Kristoferson."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T12:03:18+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "24d9aeda08ef",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/jula-koper-dansk-byggvarukedja",
+          "published_at": "2026-12-01T12:25:32+01:00",
+          "sv": {
+            "title": "Jula köper dansk byggvarukedja"
+          },
+          "en": {
+            "title": "Jula buys Danish building supplies chain"
+          }
+        },
+        {
+          "id": "653b8df5bdb1",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/jula-koper-dansk-lagpriskedja",
+          "published_at": "2026-12-01T12:01:43+01:00",
+          "sv": {
+            "title": "Jula köper dansk lågpriskedja"
+          },
+          "en": {
+            "title": "Jula buys Danish discount chain"
           }
         }
       ]
