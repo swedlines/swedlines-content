@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:46:01+01:00",
+  "generated_at": "2026-12-01T04:01:20+01:00",
   "count": 30,
   "stories": [
     {
@@ -1508,73 +1508,64 @@
       ]
     },
     {
-      "id": "417e383d98c2",
-      "source_count": 3,
+      "id": "3a8d7d5abfdc",
+      "source_count": 2,
       "sources": [
-        "svd",
-        "sr",
-        "expressen"
+        "aftonbladet",
+        "svd"
       ],
-      "first_published_at": "2026-11-30T11:30:15+01:00",
-      "last_published_at": "2026-11-30T15:57:12+01:00",
+      "first_published_at": "2026-12-01T03:50:01+01:00",
+      "last_published_at": "2026-12-01T03:50:02+01:00",
       "lead": {
-        "id": "417e383d98c2",
+        "id": "3a8d7d5abfdc",
         "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80488",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80488&utm_medium=rss",
-        "published_at": "2026-11-30T11:30:15+01:00",
-        "fetched_at": "2026-11-30T11:44:29+01:00",
-        "category": "crime",
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/PvRp77/omtvistad-rymdsten-sald-for-hemligt-belopp",
+        "guid": "https://www.aftonbladet.se/nyheter/a/PvRp77/omtvistad-rymdsten-sald-for-hemligt-belopp?utm_medium=rss",
+        "published_at": "2026-12-01T03:50:01+01:00",
+        "fetched_at": "2026-12-01T04:01:12+01:00",
+        "category": "science_tech",
+        "image_url": "https://akamai.vgc.no/v2/images/3ee2cc8e-fd4d-3164-8a9d-8eefa1edee38?format=auto&s=5e8506e84494023e5766f9ed72e346318e9cacb9&w=1000",
         "sv": {
-          "title": "Fem anhålls efter misstänkt hotellmord"
+          "title": "Omtvistad rymdsten såld för hemligt belopp",
+          "summary": "Den omstridda järnmeteoriten som slog ner utanför Enköping har sålts till Naturhistoriska riksmuseet.",
+          "summary_origin": "feed"
         },
         "en": {
-          "title": "Five detained after suspected hotel murder"
+          "title": "Disputed space rock sold for undisclosed sum",
+          "summary": "The disputed iron meteorite that crashed down outside Enköping has been sold to the Swedish Museum of Natural History."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-30T11:44:38+01:00"
+          "translated_at": "2026-12-01T04:01:18+01:00"
         }
       },
       "items": [
         {
-          "id": "3689fc8b2587",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/krim/fyra-man-och-en-kvinna-anhallna-efter-hotellmordet",
-          "published_at": "2026-11-30T15:57:12+01:00",
-          "sv": {
-            "title": "Fyra män och en kvinna anhållna efter hotellmordet"
-          },
-          "en": {
-            "title": "Four men and a woman detained after hotel murder"
-          }
-        },
-        {
-          "id": "3d7c7efa587f",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9352728",
-          "published_at": "2026-11-30T12:06:00+01:00",
-          "sv": {
-            "title": "Nya uppgifter om kvinnan som hittades död på hotell"
-          },
-          "en": {
-            "title": "New details about the woman found dead in hotel"
-          }
-        },
-        {
-          "id": "417e383d98c2",
+          "id": "cc09f2d4cd73",
           "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80488",
-          "published_at": "2026-11-30T11:30:15+01:00",
+          "url": "https://www.svd.se/a/mMBPAO/omtvistad-rymdsten-sald-for-hemligt-belopp",
+          "published_at": "2026-12-01T03:50:02+01:00",
           "sv": {
-            "title": "Fem anhålls efter misstänkt hotellmord"
+            "title": "Omtvistad rymdsten såld för hemligt belopp"
           },
           "en": {
-            "title": "Five detained after suspected hotel murder"
+            "title": "Disputed space rock sold for undisclosed sum"
+          }
+        },
+        {
+          "id": "3a8d7d5abfdc",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/PvRp77/omtvistad-rymdsten-sald-for-hemligt-belopp",
+          "published_at": "2026-12-01T03:50:01+01:00",
+          "sv": {
+            "title": "Omtvistad rymdsten såld för hemligt belopp"
+          },
+          "en": {
+            "title": "Disputed space rock sold for undisclosed sum"
           }
         }
       ]
