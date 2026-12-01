@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:45:55+01:00",
+  "generated_at": "2026-12-01T13:01:30+01:00",
   "count": 30,
   "stories": [
     {
@@ -16,7 +16,7 @@
         "gp"
       ],
       "first_published_at": "2026-12-01T08:37:44+01:00",
-      "last_published_at": "2026-12-01T11:16:22+01:00",
+      "last_published_at": "2026-12-01T12:58:17+01:00",
       "lead": {
         "id": "fa45f7a2cca4",
         "schema_version": 1,
@@ -44,6 +44,18 @@
         }
       },
       "items": [
+        {
+          "id": "8527e07296e6",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/1iOzKE1xzqEmsW1oXol10C/se-presstraeffen-om-roenningemordet",
+          "published_at": "2026-12-01T12:58:17+01:00",
+          "sv": {
+            "title": "Se pressträffen om Rönningemordet"
+          },
+          "en": {
+            "title": "Watch the press conference on the Rönninge murder"
+          }
+        },
         {
           "id": "b7ed6a86e849",
           "source": "aftonbladet",
@@ -1479,6 +1491,193 @@
       ]
     },
     {
+      "id": "d2ed00cf9d3f",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-01T12:23:45+01:00",
+      "last_published_at": "2026-12-01T12:59:09+01:00",
+      "lead": {
+        "id": "d2ed00cf9d3f",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/sas-granskas-for-priskartell",
+        "guid": "3e0637bd-1a3b-4474-b866-35639116720c",
+        "published_at": "2026-12-01T12:23:45+01:00",
+        "fetched_at": "2026-12-01T12:45:46+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/5c7014cb-7499-4c70-af83-c3bf49ebf813.jpg?width=600",
+        "sv": {
+          "title": "SAS granskas – för priskartell",
+          "summary": "Norska konkurrensverket ska granska om Norwegian och SAS har åsidosatt konkurrensen genom olovlig prissättning.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "SAS under investigation – for price cartel",
+          "summary": "The Norwegian Competition Authority is to investigate whether Norwegian and SAS have breached competition through unlawful price-fixing."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T12:45:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2a876ee5e500",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/konkurrensmyndighet-granskar-sas-och-norwegian",
+          "published_at": "2026-12-01T12:59:09+01:00",
+          "sv": {
+            "title": "Konkurrensmyndighet granskar SAS och Norwegian"
+          },
+          "en": {
+            "title": "Competition authority investigates SAS and Norwegian"
+          }
+        },
+        {
+          "id": "d2ed00cf9d3f",
+          "source": "di",
+          "url": "https://www.di.se/live/sas-granskas-for-priskartell",
+          "published_at": "2026-12-01T12:23:45+01:00",
+          "sv": {
+            "title": "SAS granskas – för priskartell"
+          },
+          "en": {
+            "title": "SAS under investigation – for price cartel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d72232bb8057",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "dn"
+      ],
+      "first_published_at": "2026-12-01T09:10:10+01:00",
+      "last_published_at": "2026-12-01T12:58:16+01:00",
+      "lead": {
+        "id": "d72232bb8057",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/ditv/borsmorgon/techrally-i-asien-jensen-huang-ska-horas-i-kongressen",
+        "guid": "04bcdb0e-b15f-54b6-bdd6-bde2720a37ef",
+        "published_at": "2026-12-01T09:10:10+01:00",
+        "fetched_at": "2026-12-01T09:15:48+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Techrally i Asien – Jensen Huang ska höras i kongressen",
+          "summary": "Sam Bornstein sammanfattar nattens nyheter.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Tech rally in Asia – Jensen Huang to be heard in congress",
+          "summary": "Sam Bornstein summarises the night's news."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T09:15:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f9230e94b302",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/nu-maste-jensen-huang-svara-pa-de-svara-fragorna",
+          "published_at": "2026-12-01T12:58:16+01:00",
+          "sv": {
+            "title": "Nu måste Jensen Huang svara på de svåra frågorna"
+          },
+          "en": {
+            "title": "Now Jensen Huang must answer the tough questions"
+          }
+        },
+        {
+          "id": "d72232bb8057",
+          "source": "di",
+          "url": "https://www.di.se/ditv/borsmorgon/techrally-i-asien-jensen-huang-ska-horas-i-kongressen",
+          "published_at": "2026-12-01T09:10:10+01:00",
+          "sv": {
+            "title": "Techrally i Asien – Jensen Huang ska höras i kongressen"
+          },
+          "en": {
+            "title": "Tech rally in Asia – Jensen Huang to be heard in congress"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3558e58354cd",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-01T11:18:47+01:00",
+      "last_published_at": "2026-12-01T12:49:19+01:00",
+      "lead": {
+        "id": "3558e58354cd",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/JnJrQb/ukraina-tva-doda-i-kiev-efter-ryska-attacker",
+        "guid": "https://www.aftonbladet.se/nyheter/a/JnJrQb/ukraina-tva-doda-i-kiev-efter-ryska-attacker?utm_medium=rss",
+        "published_at": "2026-12-01T11:18:47+01:00",
+        "fetched_at": "2026-12-01T11:31:04+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Ukraina: Två döda i Kiev efter ryska attacker",
+          "summary": "Explosioner har hörts i Ukrainas huvudstad Kiev under förmiddagen. Minst två personer har…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ukraine: Two dead in Kyiv after Russian attacks",
+          "summary": "Explosions have been heard in Ukraine's capital Kyiv during the morning. At least two people have…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T11:31:13+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "867b82cc8bda",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/explosioner-fran--rysk-robotattack-skakar-ukraina",
+          "published_at": "2026-12-01T12:49:19+01:00",
+          "sv": {
+            "title": "Explosioner från rysk robotattack skakar Ukraina"
+          },
+          "en": {
+            "title": "Explosions from Russian missile attack shake Ukraine"
+          }
+        },
+        {
+          "id": "3558e58354cd",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/JnJrQb/ukraina-tva-doda-i-kiev-efter-ryska-attacker",
+          "published_at": "2026-12-01T11:18:47+01:00",
+          "sv": {
+            "title": "Ukraina: Två döda i Kiev efter ryska attacker"
+          },
+          "en": {
+            "title": "Ukraine: Two dead in Kyiv after Russian attacks"
+          }
+        }
+      ]
+    },
+    {
       "id": "653b8df5bdb1",
       "source_count": 2,
       "sources": [
@@ -2238,194 +2437,6 @@
           },
           "en": {
             "title": "Swedes come up with the ideas – companies are built in the US"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3954c802f3e1",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-01T06:00:11+01:00",
-      "last_published_at": "2026-12-01T06:00:11+01:00",
-      "lead": {
-        "id": "3954c802f3e1",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/4E13qq/ryska-gransen-stangd-mina-planer-kollapsar",
-        "guid": "https://www.svd.se/a/4E13qq/ryska-gransen-stangd-mina-planer-kollapsar?utm_medium=rss",
-        "published_at": "2026-12-01T06:00:11+01:00",
-        "fetched_at": "2026-12-01T06:01:26+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/7a2df903-5401-3551-84d2-9f90950d3399?format=auto&s=a972e5f506f2d447fd7d4728d78c04db3eadb51a&w=1000",
-        "sv": {
-          "title": "Ryska gränsen stängd: ”Mina planer kollapsar”",
-          "summary": "Ett misslyckat försök till sabotage mot en drönartillverkare i närheten av Tallinn blev droppen för…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Russian border closed: \"My plans are collapsing\"",
-          "summary": "A failed sabotage attempt against a drone manufacturer near Tallinn was the last straw for…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T06:01:36+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d524fc2d30ab",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/8P6pmw/ryska-gransen-stangd-mina-planer-kollapsar",
-          "published_at": "2026-12-01T06:00:11+01:00",
-          "sv": {
-            "title": "Ryska gränsen stängd: ”Mina planer kollapsar”"
-          },
-          "en": {
-            "title": "Russian border closed: \"My plans are collapsing\""
-          }
-        },
-        {
-          "id": "3954c802f3e1",
-          "source": "svd",
-          "url": "https://www.svd.se/a/4E13qq/ryska-gransen-stangd-mina-planer-kollapsar",
-          "published_at": "2026-12-01T06:00:11+01:00",
-          "sv": {
-            "title": "Ryska gränsen stängd: ”Mina planer kollapsar”"
-          },
-          "en": {
-            "title": "Russian border closed: \"My plans are collapsing\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "0545c8cb2c1f",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-01T05:03:40+01:00",
-      "last_published_at": "2026-12-01T05:14:44+01:00",
-      "lead": {
-        "id": "0545c8cb2c1f",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/mMBP70/nya-dronare-och-robotar-mot-saudiarabien",
-        "guid": "https://www.aftonbladet.se/nyheter/a/mMBP70/nya-dronare-och-robotar-mot-saudiarabien?utm_medium=rss",
-        "published_at": "2026-12-01T05:03:40+01:00",
-        "fetched_at": "2026-12-01T05:15:49+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Nya drönare och robotar mot Saudiarabien",
-          "summary": "Den saudiledda koalitionen har skjutit ned drönare och robotar som avfyrats mot Saudiarabien av…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New drones and missiles towards Saudi Arabia",
-          "summary": "The Saudi-led coalition has shot down drones and missiles fired at Saudi Arabia by…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T05:15:59+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "aa17a3f29498",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/dronare-och-robotar-mot-saudiarabien",
-          "published_at": "2026-12-01T05:14:44+01:00",
-          "sv": {
-            "title": "Drönare och robotar mot Saudiarabien"
-          },
-          "en": {
-            "title": "Drones and missiles against Saudi Arabia"
-          }
-        },
-        {
-          "id": "0545c8cb2c1f",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/mMBP70/nya-dronare-och-robotar-mot-saudiarabien",
-          "published_at": "2026-12-01T05:03:40+01:00",
-          "sv": {
-            "title": "Nya drönare och robotar mot Saudiarabien"
-          },
-          "en": {
-            "title": "New drones and missiles towards Saudi Arabia"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ed23fa76f799",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-01T03:52:20+01:00",
-      "last_published_at": "2026-12-01T04:31:41+01:00",
-      "lead": {
-        "id": "ed23fa76f799",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/staffanstorp/misstankt-mordforsok-i-staffanstorp",
-        "guid": "59949ab5-8d44-4bd0-802a-a4f9744e2a34",
-        "published_at": "2026-12-01T03:52:20+01:00",
-        "fetched_at": "2026-12-01T04:01:15+01:00",
-        "category": "crime",
-        "image_url": "https://static.bonniernews.se/ba/0311e734-1950-448e-a5ee-f37e07a19c7f.jpeg?width=600",
-        "sv": {
-          "title": "Misstänkt mordförsök i Staffanstorp",
-          "summary": "En person blev under natten mot tisdag utsatt för stickvåld vid ett grönområde i utkanten av Staffanstorp.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Suspected attempted murder in Staffanstorp",
-          "summary": "A person was stabbed near a green area on the outskirts of Staffanstorp during the night to Tuesday."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T04:01:18+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5b8ebacefb53",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=14daeb8a-ac0f-44c6-b1b8-c4672c6fcb72",
-          "published_at": "2026-12-01T04:31:41+01:00",
-          "sv": {
-            "title": "Mordförsök i Staffanstorp"
-          },
-          "en": {
-            "title": "Attempted murder in Staffanstorp"
-          }
-        },
-        {
-          "id": "ed23fa76f799",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/staffanstorp/misstankt-mordforsok-i-staffanstorp",
-          "published_at": "2026-12-01T03:52:20+01:00",
-          "sv": {
-            "title": "Misstänkt mordförsök i Staffanstorp"
-          },
-          "en": {
-            "title": "Suspected attempted murder in Staffanstorp"
           }
         }
       ]
