@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T23:01:28+01:00",
+  "generated_at": "2026-12-01T23:15:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5140128a1652",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/michelle-14-at-pizza-med-vannerna-dog",
+      "guid": "https://www.expressen.se/nyheter/varlden/michelle-14-at-pizza-med-vannerna-dog/",
+      "published_at": "2026-12-01T23:06:29+01:00",
+      "fetched_at": "2026-12-01T23:15:50+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Michelle, 14, åt pizza – med vännerna dog",
+        "summary": "Michelle Valentino var ute och åt pizza med sina vänner – tre timmar senare slutade hennes hjärta slå. Trots försök gick hennes liv inte att rädda.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Michelle, 14, ate pizza – with friends, she died",
+        "summary": "Michelle Valentino was out eating pizza with her friends – three hours later her heart stopped beating. Despite attempts, her life could not be saved."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T23:15:53+01:00"
+      }
+    },
     {
       "id": "43cffdf12484",
       "schema_version": 1,
@@ -5387,33 +5413,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T17:01:30+01:00"
-      }
-    },
-    {
-      "id": "01b126f25153",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/g3WdbB/stickade-vantar-under-omrostningen-ser-varre-ut",
-      "guid": "https://www.aftonbladet.se/nyheter/a/g3WdbB/stickade-vantar-under-omrostningen-ser-varre-ut?utm_medium=rss",
-      "published_at": "2026-12-01T16:21:54+01:00",
-      "fetched_at": "2026-12-01T16:31:02+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/48e9cf71-4e8b-3bf7-aa4f-346c12886725?format=auto&s=34fddc4da3bec720459178d00a5056b54b9f72ae&w=987",
-      "sv": {
-        "title": "Stickade vantar under omröstningen: ”Ser värre ut”",
-        "summary": "”Lättare att höra vad som sägs”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Knitted mittens during the vote: ”Looks worse”",
-        "summary": "”Easier to hear what is said”"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T16:31:16+01:00"
       }
     }
   ]
