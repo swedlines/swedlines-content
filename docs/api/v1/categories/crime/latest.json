@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T11:31:19+01:00",
+  "generated_at": "2026-12-01T11:45:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "74c692c8b23c",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/gavleborg/intagen-pa-gavleanstalten-dog-av-overdos",
+      "guid": "https://www.svt.se/nyheter/lokalt/gavleborg/intagen-pa-gavleanstalten-dog-av-overdos",
+      "published_at": "2026-12-01T11:39:27+01:00",
+      "fetched_at": "2026-12-01T11:45:44+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Intagen på Gävleanstalten dog av överdos",
+        "summary": "I mars hittades en intagen på fängelset i Gävle död i sin cell. Nu visar Kriminalvårdens internutredning att mannen dog av en överdos av narkotiskt preparat.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Inmate at Gävle prison died of overdose",
+        "summary": "In March, an inmate was found dead in his cell at the prison in Gävle. Now the Prison and Probation Service's internal investigation shows the man died of an overdose of a narcotic preparation."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T11:45:53+01:00"
+      }
+    },
     {
       "id": "9e788eb48476",
       "schema_version": 1,
@@ -5366,33 +5392,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-26T11:31:11+01:00"
-      }
-    },
-    {
-      "id": "177618068e9c",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/dJO6nj/kopplingar-till-kriminella-vid-statliga-inkop",
-      "guid": "https://www.aftonbladet.se/nyheter/a/dJO6nj/kopplingar-till-kriminella-vid-statliga-inkop?utm_medium=rss",
-      "published_at": "2026-11-26T10:51:19+01:00",
-      "fetched_at": "2026-11-26T10:53:19+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/e4f8b09a-0f1c-352f-a00e-83acacf49dde?format=auto&s=a139b861e571e354099b006e0e14d2ffdea18f0e&w=1000",
-      "sv": {
-        "title": "Kopplingar till kriminella vid statliga inköp",
-        "summary": "Varje år gör statliga myndigheter inköp för stora belopp. Men man tar inte tillräcklig hänsyn till…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Links to criminals in state procurement",
-        "summary": "Every year government agencies make purchases worth large sums. But insufficient consideration is given to…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-26T10:53:25+01:00"
       }
     }
   ]

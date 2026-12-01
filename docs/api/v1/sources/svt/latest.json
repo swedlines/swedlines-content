@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T11:31:19+01:00",
+  "generated_at": "2026-12-01T11:45:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "74c692c8b23c",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/gavleborg/intagen-pa-gavleanstalten-dog-av-overdos",
+      "guid": "https://www.svt.se/nyheter/lokalt/gavleborg/intagen-pa-gavleanstalten-dog-av-overdos",
+      "published_at": "2026-12-01T11:39:27+01:00",
+      "fetched_at": "2026-12-01T11:45:44+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Intagen på Gävleanstalten dog av överdos",
+        "summary": "I mars hittades en intagen på fängelset i Gävle död i sin cell. Nu visar Kriminalvårdens internutredning att mannen dog av en överdos av narkotiskt preparat.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Inmate at Gävle prison died of overdose",
+        "summary": "In March, an inmate was found dead in his cell at the prison in Gävle. Now the Prison and Probation Service's internal investigation shows the man died of an overdose of a narcotic preparation."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T11:45:53+01:00"
+      }
+    },
     {
       "id": "dd3b74c6a7c3",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-25T03:31:02+01:00"
-      }
-    },
-    {
-      "id": "10ab3556c18a",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/utrikes/oversvammade-gator-i-kalifornien-el-nino-forvarrar",
-      "guid": "https://www.svt.se/nyheter/utrikes/oversvammade-gator-i-kalifornien-el-nino-forvarrar",
-      "published_at": "2026-11-25T01:26:06+01:00",
-      "fetched_at": "2026-11-25T01:45:42+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Översvämmade gator i Kalifornien – El Niño förvärrar",
-        "summary": "Gator i San Francisco och Alameda i Kalifornien svämmade över på tisdagen – då högvatten längs Stillahavskusten försvårade resandet under Thanksgiving-veckan. Och det kan förvärras av stundande kraftiga regn.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Flooded streets in California – El Niño makes it worse",
-        "summary": "Streets in San Francisco and Alameda in California flooded on Tuesday as high water along the Pacific coast complicated travel during Thanksgiving week. And it may be made worse by heavy rain coming up."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-25T01:45:48+01:00"
       }
     }
   ]
