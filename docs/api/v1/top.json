@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:31:18+01:00",
+  "generated_at": "2026-12-01T19:46:02+01:00",
   "count": 30,
   "stories": [
     {
@@ -2364,6 +2364,69 @@
       ]
     },
     {
+      "id": "252976df7c44",
+      "source_count": 2,
+      "sources": [
+        "dn",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-01T19:26:19+01:00",
+      "last_published_at": "2026-12-01T19:45:00+01:00",
+      "lead": {
+        "id": "252976df7c44",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sport/folj-direkt-fotbollsdamerna-jagar-vm-plats",
+        "guid": "https://www.dn.se/sport/folj-direkt-fotbollsdamerna-jagar-vm-plats/",
+        "published_at": "2026-12-01T19:26:19+01:00",
+        "fetched_at": "2026-12-01T19:31:06+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/cc680ac1-63d2-458f-9a4e-88d536364b61.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Följ direkt: Fotbollsdamerna jagar VM-plats",
+          "summary": "Kvalar Sverige in till fotbolls-VM i Brasilien i sommar? Blågult möter Skottland på bortaplan i Paisley i den första playoff-matchen av två. Avspark 20.25.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Live: Women's football team chases World Cup place",
+          "summary": "Will Sweden qualify for the football World Cup in Brazil this summer? The yellow-and-blues face Scotland away in Paisley in the first of two play-off matches. Kick-off 20:25."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T19:31:15+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4140cf894694",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/fotbollsdamerna-jagar-vm-plats",
+          "published_at": "2026-12-01T19:45:00+01:00",
+          "sv": {
+            "title": "Fotbollsdamerna jagar VM-plats"
+          },
+          "en": {
+            "title": "Women's football team chases World Cup place"
+          }
+        },
+        {
+          "id": "252976df7c44",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/folj-direkt-fotbollsdamerna-jagar-vm-plats",
+          "published_at": "2026-12-01T19:26:19+01:00",
+          "sv": {
+            "title": "Följ direkt: Fotbollsdamerna jagar VM-plats"
+          },
+          "en": {
+            "title": "Live: Women's football team chases World Cup place"
+          }
+        }
+      ]
+    },
+    {
       "id": "3542347ebe0a",
       "source_count": 2,
       "sources": [
@@ -2934,69 +2997,6 @@
           },
           "en": {
             "title": "El noviembre – electric cars break records"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e7daa02f7482",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sr"
-      ],
-      "first_published_at": "2026-12-01T07:45:12+01:00",
-      "last_published_at": "2026-12-01T13:18:00+01:00",
-      "lead": {
-        "id": "e7daa02f7482",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/nordkoreas-diktator-pa-plats-for-toppmotet",
-        "guid": "cf9c541a-08c1-4803-b873-efeaedcf194b",
-        "published_at": "2026-12-01T07:45:12+01:00",
-        "fetched_at": "2026-12-01T08:01:28+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/89abb457-59c0-45af-8c94-a4118fdce47b.jpg?width=600",
-        "sv": {
-          "title": "Nordkoreas diktator på plats för toppmötet",
-          "summary": "Nordkoreas diktator Kim Jong-Un har nu anlänt till Peking, skriver Kinas statliga nyhetsbyrå Xinhua.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "North Korea's dictator arrives for summit",
-          "summary": "North Korea's dictator Kim Jong-Un has now arrived in Beijing, according to China's state news agency Xinhua."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T08:01:34+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e2c010c13de7",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9353738",
-          "published_at": "2026-12-01T13:18:00+01:00",
-          "sv": {
-            "title": "Kim Jong-un i Kina: Försöker hålla Nordkorea nära sig"
-          },
-          "en": {
-            "title": "Kim Jong-un in China: Trying to Keep North Korea Close"
-          }
-        },
-        {
-          "id": "e7daa02f7482",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/nordkoreas-diktator-pa-plats-for-toppmotet",
-          "published_at": "2026-12-01T07:45:12+01:00",
-          "sv": {
-            "title": "Nordkoreas diktator på plats för toppmötet"
-          },
-          "en": {
-            "title": "North Korea's dictator arrives for summit"
           }
         }
       ]
