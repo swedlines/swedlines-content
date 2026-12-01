@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T08:46:03+01:00",
+  "generated_at": "2026-12-01T09:01:25+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6578161924cc",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/flera-busslinjer-installda",
+      "guid": "https://www.svt.se/nyheter/lokalt/vasterbotten/flera-busslinjer-installda",
+      "published_at": "2026-12-01T08:29:57+01:00",
+      "fetched_at": "2026-12-01T09:01:10+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Flera busslinjer inställda utanför Umeå – på grund av halka",
+        "summary": "Flera busslinjer kring Umeå har ställts in på grund av halkan. – Det är främst på mindre vägar kring Umeå-trakten. Det är väldigt, väldigt, halkigt, säger Elin Valfridsson, vd för Länstrafiken.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Several bus routes cancelled outside Umeå – due to slippery roads",
+        "summary": "Several bus routes around Umeå have been cancelled due to slippery conditions. \"It is mainly on smaller roads around the Umeå area. It is very, very slippery,\" says Elin Valfridsson, CEO of Länstrafiken."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T09:01:20+01:00"
+      }
+    },
     {
       "id": "514486d5fd2b",
       "schema_version": 1,
@@ -5408,33 +5434,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-26T06:45:58+01:00"
-      }
-    },
-    {
-      "id": "7aad2406e9f7",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/rapport-avslojar-interna-brak-skapar-kokaos-i-fardtjansten",
-      "guid": "42d75886-5ff8-4878-9a98-103201e86ccd",
-      "published_at": "2026-11-26T06:16:00+01:00",
-      "fetched_at": "2026-11-26T06:31:01+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/6170197e-5e14-485d-8251-5a09c7a0f3ea.jpeg?width=600",
-      "sv": {
-        "title": "Rapport avslöjar: Interna bråk skapar kökaos i färdtjänsten",
-        "summary": "Klagomålen över långa handläggningstider har haglat över Malmös färdtjänst i flera år. Nu slår en extern rapport fast att interna bråk bland tjänstemännen är en förklaring till problemen. Och de senaste veckorna har två chefer slutat.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Report reveals: Internal feuds cause chaos in Malmö’s special transport service",
-        "summary": "Complaints about long processing times have poured in over Malmö’s special transport service for several years. Now an external report states that internal feuds among officials are one explanation for the problems. And in recent weeks, two managers have left."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-26T06:31:14+01:00"
       }
     }
   ]
