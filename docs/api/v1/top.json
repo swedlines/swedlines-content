@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:26:59+01:00",
+  "generated_at": "2026-12-01T20:31:11+01:00",
   "count": 30,
   "stories": [
     {
@@ -16,7 +16,7 @@
         "tv4"
       ],
       "first_published_at": "2026-12-01T19:00:02+01:00",
-      "last_published_at": "2026-12-01T20:02:57+01:00",
+      "last_published_at": "2026-12-01T20:27:32+01:00",
       "lead": {
         "id": "a6e954d584f2",
         "schema_version": 1,
@@ -45,6 +45,18 @@
         }
       },
       "items": [
+        {
+          "id": "0eb70d7e9884",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/0vKvoB/uppgifter-kan-vara-aktuell-som-ny-utrikesminister",
+          "published_at": "2026-12-01T20:27:32+01:00",
+          "sv": {
+            "title": "Uppgifter: Kan vara aktuell som ny utrikesminister"
+          },
+          "en": {
+            "title": "Reports: Could be the next foreign minister"
+          }
+        },
         {
           "id": "20b3660f3455",
           "source": "tv4",
@@ -2302,6 +2314,77 @@
       ]
     },
     {
+      "id": "eaaad9111ca3",
+      "source_count": 2,
+      "sources": [
+        "gp",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-01T10:34:06+01:00",
+      "last_published_at": "2026-12-01T20:30:00+01:00",
+      "lead": {
+        "id": "eaaad9111ca3",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/nyheter/goteborg/kommunens-vadjan-lyssna-inte-pa-google-maps.318462fb-f10a-5ad9-b000-20c4106b59fd",
+        "guid": "318462fb-f10a-5ad9-b000-20c4106b59fd",
+        "published_at": "2026-12-01T10:34:06+01:00",
+        "fetched_at": "2026-12-01T11:01:16+01:00",
+        "category": "sweden",
+        "feed_categories": [
+          "Göteborg",
+          "Tagg: Samhällsredaktionen",
+          "Tagg: Trafik",
+          "Tagg: Eriksberg",
+          "Tagg: Trafikverket",
+          "Tagg: Bräcke"
+        ],
+        "image_url": "https://vcdn.polarismedia.no/6adfd00e-21ff-39a7-8284-a77582c74d19",
+        "sv": {
+          "title": "Göteborgs stad vädjan: Lyssna inte på Google maps",
+          "summary": "Bilisters ”genvägar” skapar trafikkaos på Hisingen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Göteborg city appeal: Don't follow Google Maps",
+          "summary": "Motorists' \"shortcuts\" create traffic chaos in Hisingen."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T11:01:24+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e8805ddce637",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/5368zO/bilister-luras-av-google-maps-skapar-kaos-i-goteborg",
+          "published_at": "2026-12-01T20:30:00+01:00",
+          "sv": {
+            "title": "Bilister luras av Google maps – skapar kaos i Göteborg"
+          },
+          "en": {
+            "title": "Motorists lured by Google Maps – causes chaos in Göteborg"
+          }
+        },
+        {
+          "id": "eaaad9111ca3",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/kommunens-vadjan-lyssna-inte-pa-google-maps.318462fb-f10a-5ad9-b000-20c4106b59fd",
+          "published_at": "2026-12-01T10:34:06+01:00",
+          "sv": {
+            "title": "Göteborgs stad vädjan: Lyssna inte på Google maps"
+          },
+          "en": {
+            "title": "Göteborg city appeal: Don't follow Google Maps"
+          }
+        }
+      ]
+    },
+    {
       "id": "2a4a21cc5c21",
       "source_count": 2,
       "sources": [
@@ -2933,69 +3016,6 @@
           },
           "en": {
             "title": "Novo makes further cuts"
-          }
-        }
-      ]
-    },
-    {
-      "id": "4abfb272a12a",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "gp"
-      ],
-      "first_published_at": "2026-12-01T13:48:59+01:00",
-      "last_published_at": "2026-12-01T14:16:38+01:00",
-      "lead": {
-        "id": "4abfb272a12a",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/noje/netflix-far-miljonboter-for-penisskamt-om-david",
-        "guid": "5456f9a4-947a-4bcf-b6f2-e0e96d17edbc",
-        "published_at": "2026-12-01T13:48:59+01:00",
-        "fetched_at": "2026-12-01T14:01:22+01:00",
-        "category": "culture",
-        "image_url": "https://static.bonniernews.se/ba/c09895af-d4ae-45a0-a794-c18bbb85ce9e.jpg?width=600",
-        "sv": {
-          "title": "Netflix får miljonböter för penisskämt om David",
-          "summary": "Ett penisskämt i en Ryan Reynolds-film stod Netflix dyrt. Nu har en domstol i Florens beordrat strömningsjätten att betala motsvarande 4,5 miljoner kronor till den italienska staten, skriver Variety.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Netflix gets millions in fines over penis joke about David",
-          "summary": "A penis joke in a Ryan Reynolds film cost Netflix dearly. A court in Florence has now ordered the streaming giant to pay the equivalent of SEK 4.5 million to the Italian state, Variety reports."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T14:01:27+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "58be67837049",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/varlden/netflix-botfalls-efter-skamt-om-davidstatyns-penis.c8436da5-b922-5315-b3fa-f6f077d738c7",
-          "published_at": "2026-12-01T14:16:38+01:00",
-          "sv": {
-            "title": "Netflix bötfälls för skämt om Davidstatyns penis"
-          },
-          "en": {
-            "title": "Netflix fined for joke about David statue's penis"
-          }
-        },
-        {
-          "id": "4abfb272a12a",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/noje/netflix-far-miljonboter-for-penisskamt-om-david",
-          "published_at": "2026-12-01T13:48:59+01:00",
-          "sv": {
-            "title": "Netflix får miljonböter för penisskämt om David"
-          },
-          "en": {
-            "title": "Netflix gets millions in fines over penis joke about David"
           }
         }
       ]
