@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T23:31:10+01:00",
+  "generated_at": "2026-12-01T23:45:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f29e3d5389ee",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/varlden/misstankt-foremal-vid-brittisk-flygbas",
+      "guid": "3d80bfae-924d-4f92-84cb-2549b16f6d77",
+      "published_at": "2026-12-01T23:34:15+01:00",
+      "fetched_at": "2026-12-01T23:45:46+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Misstänkt föremål vid brittisk flygbas",
+        "summary": "Ett föremål som hittats vid en brittisk flygbas undersöks. Insatsen sker vid en bas där både USA och Nato har underrättelsepersonal stationerade.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspicious object at British air base",
+        "summary": "An object found at a British air base is being examined. The operation is taking place at a base where both the US and Nato have intelligence personnel stationed."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T23:45:49+01:00"
+      }
+    },
     {
       "id": "10eb30e17a21",
       "schema_version": 1,
@@ -5385,33 +5411,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T16:35:04+01:00"
-      }
-    },
-    {
-      "id": "f652af20ba86",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Ebpbj5/kreml-svarar-skickar-ut-danmarks-forsvarsattache",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Ebpbj5/kreml-svarar-skickar-ut-danmarks-forsvarsattache?utm_medium=rss",
-      "published_at": "2026-12-01T16:25:47+01:00",
-      "fetched_at": "2026-12-01T16:31:02+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/a7c6f417-a5cd-38c7-b52d-b1f7df3bcda6?format=auto&s=98ea60b1976e73e36a45af9c2fd4e050cd5f4ecf&w=1000",
-      "sv": {
-        "title": "Kreml svarar – skickar ut Danmarks försvarsattaché",
-        "summary": "Den diplomatiska konflikten mellan Ryssland och Danmark skärps sedan Rysslands misslyckade…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Kremlin responds – expels Denmark's defence attaché",
-        "summary": "The diplomatic conflict between Russia and Denmark escalates after Russia's failed…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T16:31:16+01:00"
       }
     }
   ]
