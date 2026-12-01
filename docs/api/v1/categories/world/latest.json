@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T02:31:01+01:00",
+  "generated_at": "2026-12-01T02:35:37+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cd1c82ffd500",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/petas-nar-jensen-huang-ska-forhoras",
+      "guid": "https://www.expressen.se/nyheter/varlden/petas-nar-jensen-huang-ska-forhoras/",
+      "published_at": "2026-12-01T02:31:35+01:00",
+      "fetched_at": "2026-12-01T02:35:29+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Petas – när Jensen Huang ska förhöras",
+        "summary": "Nvidias skandal-vd Jensen Huang ska förhöras i den amerikanska kongressen på tisdagen. Då får inte underrättelseutskottet fråga ut honom. – Republikanerna försenar sanningen, säger Jim Himes, demokraternas ledare i utskottet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Petas – when Jensen Huang is to be questioned",
+        "summary": "Nvidia's scandal-plagued CEO Jensen Huang is to be questioned in the US Congress on Tuesday. The intelligence committee is then not allowed to question him. – The Republicans are delaying the truth, says Jim Himes, the Democrats' leader on the committee."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T02:35:36+01:00"
+      }
+    },
     {
       "id": "6825b328c9a3",
       "schema_version": 1,
@@ -5344,33 +5370,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T16:15:53+01:00"
-      }
-    },
-    {
-      "id": "7a4ae8b744e3",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/z0gLpO/minst-tio-doda-i-explosion-vid-skola",
-      "guid": "https://www.aftonbladet.se/nyheter/a/z0gLpO/minst-tio-doda-i-explosion-vid-skola?utm_medium=rss",
-      "published_at": "2026-11-28T15:38:53+01:00",
-      "fetched_at": "2026-11-28T15:45:37+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/e9470673-6f73-3a72-9349-1c6ab7ef47e8?format=auto&s=bea232356d2529de92a0f95fec4de58b3ea233f2&w=1000",
-      "sv": {
-        "title": "Minst tio döda i explosion vid skola",
-        "summary": "Minst tio personer dödades och runt 110 skadades, de flesta av dem barn, i en explosion vid en…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "At least ten dead in explosion at school",
-        "summary": "At least ten people were killed and around 110 injured, most of them children, in an explosion at a..."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T15:45:44+01:00"
       }
     }
   ]
