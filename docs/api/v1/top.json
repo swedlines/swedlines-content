@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:31:08+01:00",
+  "generated_at": "2026-12-01T01:45:59+01:00",
   "count": 30,
   "stories": [
     {
@@ -2080,6 +2080,68 @@
       ]
     },
     {
+      "id": "bf051abf4a9d",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-01T01:44:10+01:00",
+      "last_published_at": "2026-12-01T01:44:11+01:00",
+      "lead": {
+        "id": "bf051abf4a9d",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/536EX1/sex-doda-i-amerikansk-batattack",
+        "guid": "https://www.aftonbladet.se/nyheter/a/536EX1/sex-doda-i-amerikansk-batattack?utm_medium=rss",
+        "published_at": "2026-12-01T01:44:10+01:00",
+        "fetched_at": "2026-12-01T01:45:51+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Sex döda i amerikansk båtattack",
+          "summary": "USA:s militär har natten mot tisdag, svensk tid, attackerat en båt som man uppger använts för…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Six dead in American boat attack",
+          "summary": "The US military has, during the night to Tuesday, Swedish time, attacked a boat that it says was used for…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T01:45:56+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6825b328c9a3",
+          "source": "svd",
+          "url": "https://www.svd.se/a/OyQoxw/sex-doda-i-amerikansk-batattack",
+          "published_at": "2026-12-01T01:44:11+01:00",
+          "sv": {
+            "title": "Sex döda i amerikansk båtattack"
+          },
+          "en": {
+            "title": "Six dead in American boat attack"
+          }
+        },
+        {
+          "id": "bf051abf4a9d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/536EX1/sex-doda-i-amerikansk-batattack",
+          "published_at": "2026-12-01T01:44:10+01:00",
+          "sv": {
+            "title": "Sex döda i amerikansk båtattack"
+          },
+          "en": {
+            "title": "Six dead in American boat attack"
+          }
+        }
+      ]
+    },
+    {
       "id": "729e47986d4a",
       "source_count": 2,
       "sources": [
@@ -2763,68 +2825,6 @@
           },
           "en": {
             "title": "Ellevio raises grid fees"
-          }
-        }
-      ]
-    },
-    {
-      "id": "4dac64db78d2",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-11-30T16:45:55+01:00",
-      "last_published_at": "2026-11-30T19:04:57+01:00",
-      "lead": {
-        "id": "4dac64db78d2",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/politik/baudin-angrar-inte-orden-om-kristersson",
-        "guid": "https://www.expressen.se/nyheter/politik/baudin-angrar-inte-orden-om-kristersson/",
-        "published_at": "2026-11-30T16:45:55+01:00",
-        "fetched_at": "2026-11-30T17:01:27+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Baudin ångrar inte orden om Kristersson",
-          "summary": "Två dagar efter valet krävde Tobias Baudin (S) att Ulf Kristersson skulle erkänna sig besegrad och avgå. Det är ett uttalande han inte ångrar i dag. – Fakta är ju att oppositionspartierna blev större än Tidöpartierna.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Baudin does not regret words about Kristersson",
-          "summary": "Two days after the election, Tobias Baudin (S) demanded that Ulf Kristersson admit defeat and resign. It is a statement he does not regret today. – The fact is that the opposition parties became larger than the Tidö parties."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-30T17:01:36+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5cc3c7ce486b",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/0vKQ1M/baudin-om-kraven-pa-kristersson-angrar-inte",
-          "published_at": "2026-11-30T19:04:57+01:00",
-          "sv": {
-            "title": "Baudin om kraven på Kristersson: ”Ångrar inte”"
-          },
-          "en": {
-            "title": "Baudin on the demands on Kristersson: \"No regrets\""
-          }
-        },
-        {
-          "id": "4dac64db78d2",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/baudin-angrar-inte-orden-om-kristersson",
-          "published_at": "2026-11-30T16:45:55+01:00",
-          "sv": {
-            "title": "Baudin ångrar inte orden om Kristersson"
-          },
-          "en": {
-            "title": "Baudin does not regret words about Kristersson"
           }
         }
       ]
