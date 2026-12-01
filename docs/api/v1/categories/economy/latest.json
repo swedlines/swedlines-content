@@ -1,7 +1,89 @@
 {
-  "generated_at": "2026-12-01T19:46:02+01:00",
+  "generated_at": "2026-12-01T20:01:34+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4df320c8ee5d",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/5RSGUs35njztHyNFXOhnpY/dixie-bokade-resa-foerlorade-naestan-50-000-kronor-sa-besviken",
+      "guid": "5RSGUs35njztHyNFXOhnpY",
+      "published_at": "2026-12-01T19:50:35+01:00",
+      "fetched_at": "2026-12-01T20:01:24+01:00",
+      "category": "economy",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Dixie bokade resa – förlorade nästan 50 000 kronor: ”Så besviken”",
+        "summary": "I slutet av förra veckan gick flygbolaget Norse ut med en konkursvarning på grund av bland annat ökade bränslekostnader. Under måndagen berättade bolaget att de inte hittat några alternativ och att konkursen kommer att genomföras.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Dixie booked a trip – lost almost SEK 50,000: \"So disappointed\"",
+        "summary": "At the end of last week, the airline Norse issued a bankruptcy warning due to, among other things, rising fuel costs. On Monday, the company said it had not found any alternatives and that the bankruptcy will go ahead."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T20:01:31+01:00"
+      }
+    },
+    {
+      "id": "8c722e4dca9a",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/fortsatta-uppgangar-pa-wall-street-DBJAS",
+      "guid": "3e76c84f-30e4-4fc3-939e-07fa487d6caf",
+      "published_at": "2026-12-01T19:49:37+01:00",
+      "fetched_at": "2026-12-01T20:01:24+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Fortsatta uppgångar på Wall Street",
+        "summary": "USA-börserna fortsatte uppåt efter fyra timmars handel, med teknikaktier i täten. Sektorn fick stöd på tisdagen efter att USA:s president Donald Trump öppnat för ett statligt ägande i chipjätten Nvidia.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Wall Street continues to climb",
+        "summary": "US stock exchanges kept rising after four hours of trading, with technology shares leading. The sector got support on Tuesday after US President Donald Trump opened the door to state ownership in chip giant Nvidia."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T20:01:31+01:00"
+      }
+    },
+    {
+      "id": "f6c935ae305e",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/naringslivets-favorit-till-ny-finansminister",
+      "guid": "4dde2c85-cd59-4562-9c50-2e1fce778d70",
+      "published_at": "2026-12-01T19:44:29+01:00",
+      "fetched_at": "2026-12-01T20:01:24+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/36a2796b-cc4b-45ec-ba3c-c85acdb77d6c.jpeg?width=600",
+      "sv": {
+        "title": "Näringslivets favorit till ny finansminister",
+        "summary": "Många av näringslivets mest inflytelserika profiler var på plats när Guldklubban delades ut i Stockholm på tisdagen. Med en ny regering i antågande passade Di på att fråga vem de helst vill se som finansminister.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Business community's favourite for new finance minister",
+        "summary": "Many of the business community's most influential figures were present when the Guldklubban award was presented in Stockholm on Tuesday. With a new government in the making, Di took the opportunity to ask whom they would most like to see as finance minister."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T20:01:31+01:00"
+      }
+    },
     {
       "id": "0efd298f64da",
       "schema_version": 1,
@@ -5248,85 +5330,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T05:15:59+01:00"
-      }
-    },
-    {
-      "id": "6d35b1b40602",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/nyheter/skf-toppen-vill-se-fler-politiska-incitament",
-      "guid": "f1177fd1-3d9d-4d10-b3dd-4c85375254d9",
-      "published_at": "2026-12-01T05:00:00+01:00",
-      "fetched_at": "2026-12-01T05:15:50+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/5a9daa00-e8a3-4353-a6e9-ca76e1aa8777.jpeg?width=600",
-      "sv": {
-        "title": "SKF-toppen vill se fler politiska incitament",
-        "summary": "När världens ledare nyligen samlades för klimattoppmötet COP31 i Antalya fanns svensk industri på plats för att driva på omställningen. För Susanne Larsson, finans- och hållbarhetschef på SKF, är budskapet till beslutsfattarna tydligt: Tekniken finns, men fokus måste skifta från enbart grön energi…",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "SKF executive wants more political incentives",
-        "summary": "When world leaders recently gathered for the COP31 climate summit in Antalya, Swedish industry was present to drive the transition forward. For Susanne Larsson, finance and sustainability chief at SKF, the message to decision-makers is clear: the technology exists, but the focus must shift from green energy alone…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T05:15:59+01:00"
-      }
-    },
-    {
-      "id": "dfa40222d9b0",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/detta-hander-tisdag-1-december-BCqB8",
-      "guid": "c8197232-d603-4f79-98b8-f5b1cfe61fe6",
-      "published_at": "2026-12-01T05:00:00+01:00",
-      "fetched_at": "2026-12-01T05:15:50+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Detta händer tisdag 1 december",
-        "summary": "I dag väntas SKF:s avknoppning av sin fordonsverksamhet, SKF Vertevo, noteras på Stockholmsbörsen. I övrigt väntas en rad industri-PMI från bland annat Sverige.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "What's happening Tuesday 1 December",
-        "summary": "Today SKF's spin-off of its vehicle business, SKF Vertevo, is expected to be listed on the Stockholm Stock Exchange. Otherwise, a number of industrial PMIs from Sweden and other countries are expected."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T05:15:59+01:00"
-      }
-    },
-    {
-      "id": "c9da664aa996",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d540b4b8-7b5b-458d-ad5b-9b1ce3e07477",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d540b4b8-7b5b-458d-ad5b-9b1ce3e07477",
-      "published_at": "2026-12-01T00:11:19+01:00",
-      "fetched_at": "2026-12-01T00:15:42+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Bensinen blir dyrare",
-        "summary": "Priserna höjdes vid midnatt",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Petrol gets more expensive",
-        "summary": "Prices were raised at midnight"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T00:15:46+01:00"
       }
     }
   ]
