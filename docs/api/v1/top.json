@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:01:29+01:00",
+  "generated_at": "2026-12-01T19:15:59+01:00",
   "count": 30,
   "stories": [
     {
@@ -275,6 +275,284 @@
       ]
     },
     {
+      "id": "cd1c82ffd500",
+      "source_count": 7,
+      "sources": [
+        "expressen",
+        "sr",
+        "svt",
+        "svd",
+        "di",
+        "sydsvenskan",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-01T02:31:35+01:00",
+      "last_published_at": "2026-12-01T19:00:46+01:00",
+      "lead": {
+        "id": "cd1c82ffd500",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/varlden/petas-nar-jensen-huang-ska-forhoras",
+        "guid": "https://www.expressen.se/nyheter/varlden/petas-nar-jensen-huang-ska-forhoras/",
+        "published_at": "2026-12-01T02:31:35+01:00",
+        "fetched_at": "2026-12-01T02:35:29+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Petas – när Jensen Huang ska förhöras",
+          "summary": "Nvidias skandal-vd Jensen Huang ska förhöras i den amerikanska kongressen på tisdagen. Då får inte underrättelseutskottet fråga ut honom. – Republikanerna försenar sanningen, säger Jim Himes, demokraternas ledare i utskottet.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Petas – when Jensen Huang is to be questioned",
+          "summary": "Nvidia's scandal-plagued CEO Jensen Huang is to be questioned in the US Congress on Tuesday. The intelligence committee is then not allowed to question him. – The Republicans are delaying the truth, says Jim Himes, the Democrats' leader on the committee."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T02:35:36+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cc49bba152d9",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/5yJQPHk0onNcrw7AaAQ8vD/nvidias-vd-i-kongressen-trodde-inte-att-hon-var-spion",
+          "published_at": "2026-12-01T19:00:46+01:00",
+          "sv": {
+            "title": "Nvidias vd i kongressen: Trodde inte att hon var spion"
+          },
+          "en": {
+            "title": "Nvidia CEO in congress: Didn't think she was a spy"
+          }
+        },
+        {
+          "id": "2354eca720c2",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/nvidias-vd-trodde-inte-hon-var-en-kinesisk-spion",
+          "published_at": "2026-12-01T15:59:07+01:00",
+          "sv": {
+            "title": "Nvidias vd: Trodde inte hon var en kinesisk spion"
+          },
+          "en": {
+            "title": "Nvidia CEO: Did not think she was a Chinese spy"
+          }
+        },
+        {
+          "id": "a5fd9f193ed3",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/nvidias-vd-tror-inte-jag-lackt-kanslig-information",
+          "published_at": "2026-12-01T15:46:41+01:00",
+          "sv": {
+            "title": "Nvidias vd: Tror inte jag läckt känslig information"
+          },
+          "en": {
+            "title": "Nvidia CEO: Does not think he leaked sensitive information"
+          }
+        },
+        {
+          "id": "4996075a0425",
+          "source": "di",
+          "url": "https://www.di.se/live/jensen-huang-trodde-inte-hon-var-en-kinesisk-spion",
+          "published_at": "2026-12-01T15:41:15+01:00",
+          "sv": {
+            "title": "Jensen Huang: ”Trodde inte hon var en kinesisk spion”"
+          },
+          "en": {
+            "title": "Jensen Huang: “I didn't think she was a Chinese spy”"
+          }
+        },
+        {
+          "id": "0eb9f19aa0f2",
+          "source": "svd",
+          "url": "https://www.svd.se/a/WmOmqk/huang-tror-inte-jag-lackt-kanslig-information",
+          "published_at": "2026-12-01T15:18:07+01:00",
+          "sv": {
+            "title": "Huang: Tror inte jag läckt känslig information"
+          },
+          "en": {
+            "title": "Huang: Don't think I leaked sensitive information"
+          }
+        },
+        {
+          "id": "a67d4f29fec0",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80704",
+          "published_at": "2026-12-01T15:01:46+01:00",
+          "sv": {
+            "title": "Jensen Huang har anlänt till kongressförhöret"
+          },
+          "en": {
+            "title": "Jensen Huang has arrived at the congressional hearing"
+          }
+        },
+        {
+          "id": "8426f138f7fa",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/nvidias-vd-jensen-huang-ska-fragas-ut-i-senaten",
+          "published_at": "2026-12-01T07:40:16+01:00",
+          "sv": {
+            "title": "Nvidias vd Jensen Huang ska frågas ut i senaten"
+          },
+          "en": {
+            "title": "Nvidia CEO Jensen Huang to be questioned in the Senate"
+          }
+        },
+        {
+          "id": "4961661aac0e",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9353349",
+          "published_at": "2026-12-01T06:10:00+01:00",
+          "sv": {
+            "title": "Huang grillas bakom stängda dörrar – om nationens säkerhet"
+          },
+          "en": {
+            "title": "Huang grilled behind closed doors – over national security"
+          }
+        },
+        {
+          "id": "cd1c82ffd500",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/petas-nar-jensen-huang-ska-forhoras",
+          "published_at": "2026-12-01T02:31:35+01:00",
+          "sv": {
+            "title": "Petas – när Jensen Huang ska förhöras"
+          },
+          "en": {
+            "title": "Petas – when Jensen Huang is to be questioned"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a6e954d584f2",
+      "source_count": 6,
+      "sources": [
+        "svd",
+        "sr",
+        "expressen",
+        "aftonbladet",
+        "di",
+        "dn"
+      ],
+      "first_published_at": "2026-12-01T19:00:02+01:00",
+      "last_published_at": "2026-12-01T19:12:02+01:00",
+      "lead": {
+        "id": "a6e954d584f2",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/0vKvVg/malmer-stenergard-lamnar-politiken",
+        "guid": "https://www.svd.se/a/0vKvVg/malmer-stenergard-lamnar-politiken?utm_medium=rss",
+        "published_at": "2026-12-01T19:00:02+01:00",
+        "fetched_at": "2026-12-01T19:01:17+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/0373e544-4217-3be0-a063-a7b1df9fd8e1?format=auto&s=b32657952851f8829900d5b047fb9999150874e0&w=1000",
+        "sv": {
+          "title": "Malmer Stenergard lämnar politiken",
+          "summary": "Maria Malmer Stenergard lämnar politiken. I en exklusiv intervju med SvD avfärdar utrikesministern…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Malmer Stenergard leaves politics",
+          "summary": "Maria Malmer Stenergard is leaving politics. In an exclusive interview with SvD, the foreign minister dismisses…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T19:01:26+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "378a7d301c30",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/maria-malmer-stenergard-lamnar-politiken-vemodigt",
+          "published_at": "2026-12-01T19:12:02+01:00",
+          "sv": {
+            "title": "Maria Malmer Stenergard lämnar politiken: ”Vemodigt”"
+          },
+          "en": {
+            "title": "Maria Malmer Stenergard leaves politics: \"Bittersweet\""
+          }
+        },
+        {
+          "id": "eefa7dd73e67",
+          "source": "di",
+          "url": "https://www.di.se/live/maria-malmer-stenergard-lamnar-politiken",
+          "published_at": "2026-12-01T19:11:13+01:00",
+          "sv": {
+            "title": "Maria Malmer Stenergard lämnar politiken"
+          },
+          "en": {
+            "title": "Maria Malmer Stenergard leaves politics"
+          }
+        },
+        {
+          "id": "284cc36c6343",
+          "source": "svd",
+          "url": "https://www.svd.se/a/LonoxP/malmer-stenergard-lamnar-politiken",
+          "published_at": "2026-12-01T19:07:50+01:00",
+          "sv": {
+            "title": "Malmer Stenergard lämnar politiken"
+          },
+          "en": {
+            "title": "Malmer Stenergard leaves politics"
+          }
+        },
+        {
+          "id": "155db4523e02",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/1vBvbq/malmer-stenergard-lamnar-politiken",
+          "published_at": "2026-12-01T19:07:50+01:00",
+          "sv": {
+            "title": "Malmer Stenergard lämnar politiken"
+          },
+          "en": {
+            "title": "Malmer Stenergard leaves politics"
+          }
+        },
+        {
+          "id": "a75d7f4b5271",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9b44b26c-8dce-4e17-8945-f2474532b489",
+          "published_at": "2026-12-01T19:03:49+01:00",
+          "sv": {
+            "title": "Maria Malmer Stenergard lämnar politiken"
+          },
+          "en": {
+            "title": "Maria Malmer Stenergard leaves politics"
+          }
+        },
+        {
+          "id": "e5494c8c0203",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9354119",
+          "published_at": "2026-12-01T19:03:00+01:00",
+          "sv": {
+            "title": "Maria Malmer Stenergard lämnar politiken"
+          },
+          "en": {
+            "title": "Maria Malmer Stenergard leaves politics"
+          }
+        },
+        {
+          "id": "a6e954d584f2",
+          "source": "svd",
+          "url": "https://www.svd.se/a/0vKvVg/malmer-stenergard-lamnar-politiken",
+          "published_at": "2026-12-01T19:00:02+01:00",
+          "sv": {
+            "title": "Malmer Stenergard lämnar politiken"
+          },
+          "en": {
+            "title": "Malmer Stenergard leaves politics"
+          }
+        }
+      ]
+    },
+    {
       "id": "1634c9d808c2",
       "source_count": 6,
       "sources": [
@@ -417,144 +695,6 @@
           },
           "en": {
             "title": "Michael Caine is dead"
-          }
-        }
-      ]
-    },
-    {
-      "id": "cd1c82ffd500",
-      "source_count": 6,
-      "sources": [
-        "expressen",
-        "sr",
-        "svt",
-        "svd",
-        "di",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-01T02:31:35+01:00",
-      "last_published_at": "2026-12-01T15:59:07+01:00",
-      "lead": {
-        "id": "cd1c82ffd500",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/varlden/petas-nar-jensen-huang-ska-forhoras",
-        "guid": "https://www.expressen.se/nyheter/varlden/petas-nar-jensen-huang-ska-forhoras/",
-        "published_at": "2026-12-01T02:31:35+01:00",
-        "fetched_at": "2026-12-01T02:35:29+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Petas – när Jensen Huang ska förhöras",
-          "summary": "Nvidias skandal-vd Jensen Huang ska förhöras i den amerikanska kongressen på tisdagen. Då får inte underrättelseutskottet fråga ut honom. – Republikanerna försenar sanningen, säger Jim Himes, demokraternas ledare i utskottet.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Petas – when Jensen Huang is to be questioned",
-          "summary": "Nvidia's scandal-plagued CEO Jensen Huang is to be questioned in the US Congress on Tuesday. The intelligence committee is then not allowed to question him. – The Republicans are delaying the truth, says Jim Himes, the Democrats' leader on the committee."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T02:35:36+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2354eca720c2",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/nvidias-vd-trodde-inte-hon-var-en-kinesisk-spion",
-          "published_at": "2026-12-01T15:59:07+01:00",
-          "sv": {
-            "title": "Nvidias vd: Trodde inte hon var en kinesisk spion"
-          },
-          "en": {
-            "title": "Nvidia CEO: Did not think she was a Chinese spy"
-          }
-        },
-        {
-          "id": "a5fd9f193ed3",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/nvidias-vd-tror-inte-jag-lackt-kanslig-information",
-          "published_at": "2026-12-01T15:46:41+01:00",
-          "sv": {
-            "title": "Nvidias vd: Tror inte jag läckt känslig information"
-          },
-          "en": {
-            "title": "Nvidia CEO: Does not think he leaked sensitive information"
-          }
-        },
-        {
-          "id": "4996075a0425",
-          "source": "di",
-          "url": "https://www.di.se/live/jensen-huang-trodde-inte-hon-var-en-kinesisk-spion",
-          "published_at": "2026-12-01T15:41:15+01:00",
-          "sv": {
-            "title": "Jensen Huang: ”Trodde inte hon var en kinesisk spion”"
-          },
-          "en": {
-            "title": "Jensen Huang: “I didn't think she was a Chinese spy”"
-          }
-        },
-        {
-          "id": "0eb9f19aa0f2",
-          "source": "svd",
-          "url": "https://www.svd.se/a/WmOmqk/huang-tror-inte-jag-lackt-kanslig-information",
-          "published_at": "2026-12-01T15:18:07+01:00",
-          "sv": {
-            "title": "Huang: Tror inte jag läckt känslig information"
-          },
-          "en": {
-            "title": "Huang: Don't think I leaked sensitive information"
-          }
-        },
-        {
-          "id": "a67d4f29fec0",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80704",
-          "published_at": "2026-12-01T15:01:46+01:00",
-          "sv": {
-            "title": "Jensen Huang har anlänt till kongressförhöret"
-          },
-          "en": {
-            "title": "Jensen Huang has arrived at the congressional hearing"
-          }
-        },
-        {
-          "id": "8426f138f7fa",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/nvidias-vd-jensen-huang-ska-fragas-ut-i-senaten",
-          "published_at": "2026-12-01T07:40:16+01:00",
-          "sv": {
-            "title": "Nvidias vd Jensen Huang ska frågas ut i senaten"
-          },
-          "en": {
-            "title": "Nvidia CEO Jensen Huang to be questioned in the Senate"
-          }
-        },
-        {
-          "id": "4961661aac0e",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9353349",
-          "published_at": "2026-12-01T06:10:00+01:00",
-          "sv": {
-            "title": "Huang grillas bakom stängda dörrar – om nationens säkerhet"
-          },
-          "en": {
-            "title": "Huang grilled behind closed doors – over national security"
-          }
-        },
-        {
-          "id": "cd1c82ffd500",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/petas-nar-jensen-huang-ska-forhoras",
-          "published_at": "2026-12-01T02:31:35+01:00",
-          "sv": {
-            "title": "Petas – när Jensen Huang ska förhöras"
-          },
-          "en": {
-            "title": "Petas – when Jensen Huang is to be questioned"
           }
         }
       ]
@@ -1936,6 +2076,82 @@
       ]
     },
     {
+      "id": "22c45556d91a",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-01T14:51:57+01:00",
+      "last_published_at": "2026-12-01T19:01:47+01:00",
+      "lead": {
+        "id": "22c45556d91a",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/EbpldG/eisenkots-forandringsblock-narmare-na-regering",
+        "guid": "https://www.svd.se/a/EbpldG/eisenkots-forandringsblock-narmare-na-regering?utm_medium=rss",
+        "published_at": "2026-12-01T14:51:57+01:00",
+        "fetched_at": "2026-12-01T15:01:20+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/b51255cf-141a-3aff-ada8-28852cdf0a26?format=auto&s=efd40338806af6b23b731957c4ef7308327265c4&w=1000",
+        "sv": {
+          "title": "Eisenkots förändringsblock närmare nå regering",
+          "summary": "Gadi Eisenkot, ledare för partiet Yashar, tar täten i Israels regeringsbildning och meddelar…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Eisenkot's change bloc closer to forming government",
+          "summary": "Gadi Eisenkot, leader of the Yashar party, takes the lead in Israel's government formation and announces…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T15:01:31+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9f3720454d3f",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/regeringsbildande-i-israel-gar-framat-narmare-an-nagonsin",
+          "published_at": "2026-12-01T19:01:47+01:00",
+          "sv": {
+            "title": "Regeringsbildande i Israel går framåt: ”Närmare än någonsin”"
+          },
+          "en": {
+            "title": "Government formation in Israel moves forward: \"Closer than ever\""
+          }
+        },
+        {
+          "id": "45e52cd753e6",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/mMBKGq/eisenkots-forandringsblock-narmare-na-regering",
+          "published_at": "2026-12-01T14:51:57+01:00",
+          "sv": {
+            "title": "Eisenkots förändringsblock närmare nå regering"
+          },
+          "en": {
+            "title": "Eisenkot's change bloc closer to forming government"
+          }
+        },
+        {
+          "id": "22c45556d91a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/EbpldG/eisenkots-forandringsblock-narmare-na-regering",
+          "published_at": "2026-12-01T14:51:57+01:00",
+          "sv": {
+            "title": "Eisenkots förändringsblock närmare nå regering"
+          },
+          "en": {
+            "title": "Eisenkot's change bloc closer to forming government"
+          }
+        }
+      ]
+    },
+    {
       "id": "3558e58354cd",
       "source_count": 3,
       "sources": [
@@ -2497,69 +2713,6 @@
       ]
     },
     {
-      "id": "22c45556d91a",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-01T14:51:57+01:00",
-      "last_published_at": "2026-12-01T14:51:57+01:00",
-      "lead": {
-        "id": "22c45556d91a",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/EbpldG/eisenkots-forandringsblock-narmare-na-regering",
-        "guid": "https://www.svd.se/a/EbpldG/eisenkots-forandringsblock-narmare-na-regering?utm_medium=rss",
-        "published_at": "2026-12-01T14:51:57+01:00",
-        "fetched_at": "2026-12-01T15:01:20+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/b51255cf-141a-3aff-ada8-28852cdf0a26?format=auto&s=efd40338806af6b23b731957c4ef7308327265c4&w=1000",
-        "sv": {
-          "title": "Eisenkots förändringsblock närmare nå regering",
-          "summary": "Gadi Eisenkot, ledare för partiet Yashar, tar täten i Israels regeringsbildning och meddelar…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Eisenkot's change bloc closer to forming government",
-          "summary": "Gadi Eisenkot, leader of the Yashar party, takes the lead in Israel's government formation and announces…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T15:01:31+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "45e52cd753e6",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/mMBKGq/eisenkots-forandringsblock-narmare-na-regering",
-          "published_at": "2026-12-01T14:51:57+01:00",
-          "sv": {
-            "title": "Eisenkots förändringsblock närmare nå regering"
-          },
-          "en": {
-            "title": "Eisenkot's change bloc closer to forming government"
-          }
-        },
-        {
-          "id": "22c45556d91a",
-          "source": "svd",
-          "url": "https://www.svd.se/a/EbpldG/eisenkots-forandringsblock-narmare-na-regering",
-          "published_at": "2026-12-01T14:51:57+01:00",
-          "sv": {
-            "title": "Eisenkots förändringsblock närmare nå regering"
-          },
-          "en": {
-            "title": "Eisenkot's change bloc closer to forming government"
-          }
-        }
-      ]
-    },
-    {
       "id": "6e96b788c691",
       "source_count": 2,
       "sources": [
@@ -2870,69 +3023,6 @@
           },
           "en": {
             "title": "El noviembre – electric cars break records"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e7daa02f7482",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sr"
-      ],
-      "first_published_at": "2026-12-01T07:45:12+01:00",
-      "last_published_at": "2026-12-01T13:18:00+01:00",
-      "lead": {
-        "id": "e7daa02f7482",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/nordkoreas-diktator-pa-plats-for-toppmotet",
-        "guid": "cf9c541a-08c1-4803-b873-efeaedcf194b",
-        "published_at": "2026-12-01T07:45:12+01:00",
-        "fetched_at": "2026-12-01T08:01:28+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/89abb457-59c0-45af-8c94-a4118fdce47b.jpg?width=600",
-        "sv": {
-          "title": "Nordkoreas diktator på plats för toppmötet",
-          "summary": "Nordkoreas diktator Kim Jong-Un har nu anlänt till Peking, skriver Kinas statliga nyhetsbyrå Xinhua.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "North Korea's dictator arrives for summit",
-          "summary": "North Korea's dictator Kim Jong-Un has now arrived in Beijing, according to China's state news agency Xinhua."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T08:01:34+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e2c010c13de7",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9353738",
-          "published_at": "2026-12-01T13:18:00+01:00",
-          "sv": {
-            "title": "Kim Jong-un i Kina: Försöker hålla Nordkorea nära sig"
-          },
-          "en": {
-            "title": "Kim Jong-un in China: Trying to Keep North Korea Close"
-          }
-        },
-        {
-          "id": "e7daa02f7482",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/nordkoreas-diktator-pa-plats-for-toppmotet",
-          "published_at": "2026-12-01T07:45:12+01:00",
-          "sv": {
-            "title": "Nordkoreas diktator på plats för toppmötet"
-          },
-          "en": {
-            "title": "North Korea's dictator arrives for summit"
           }
         }
       ]
