@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T10:01:35+01:00",
+  "generated_at": "2026-12-01T10:16:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1ed31c5b4a00",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/lund/varfor-far-hundar-inte-komma-in-kommunen",
+      "guid": "861e1d1b-828f-4b40-8243-6df7d7f2aad4",
+      "published_at": "2026-12-01T10:10:00+01:00",
+      "fetched_at": "2026-12-01T10:15:51+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Varför får hundar inte komma in, kommunen?",
+        "summary": "Hundar borde släppas in i Kristallen, Konsthallen och Stadsbiblioteket. Det tycker dagens insändarskribent.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Why Aren't Dogs Allowed In, Municipality?",
+        "summary": "Dogs should be let in to Kristallen, Konsthallen and Stadsbiblioteket. So says today's letter writer."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T10:15:56+01:00"
+      }
+    },
     {
       "id": "348478c2a70a",
       "schema_version": 1,
@@ -5554,32 +5580,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-20T18:45:55+01:00"
-      }
-    },
-    {
-      "id": "d3581285e5dd",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/KL32zM/universeum-hackat-280000-gaster-drabbade",
-      "guid": "https://www.aftonbladet.se/nyheter/a/KL32zM/universeum-hackat-280000-gaster-drabbade?utm_medium=rss",
-      "published_at": "2026-11-20T17:42:44+01:00",
-      "fetched_at": "2026-11-20T17:45:48+01:00",
-      "category": "other",
-      "sv": {
-        "title": "Universeum hackat: 280 000 gäster drabbade",
-        "summary": "Universeums bokningssystem har hackats och en obehörig part har kommit åt cirka 280 000 gästers…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Universeum hacked: 280,000 guests affected",
-        "summary": "Universeum's booking system has been hacked and an unauthorised party has gained access to the data of approximately 280,000 guests…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T17:45:55+01:00"
       }
     }
   ]
