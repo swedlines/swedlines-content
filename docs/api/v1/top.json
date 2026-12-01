@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T09:31:13+01:00",
-  "count": 26,
+  "generated_at": "2026-12-01T09:46:14+01:00",
+  "count": 25,
   "stories": [
     {
       "id": "50e785b37bdb",
@@ -263,7 +263,7 @@
         "sr"
       ],
       "first_published_at": "2026-12-01T08:37:44+01:00",
-      "last_published_at": "2026-12-01T09:07:00+01:00",
+      "last_published_at": "2026-12-01T09:40:02+01:00",
       "lead": {
         "id": "fa45f7a2cca4",
         "schema_version": 1,
@@ -291,6 +291,18 @@
         }
       },
       "items": [
+        {
+          "id": "e95eb5805df9",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/4zdiTeBCqvdVuLQVPphvIi/vilma-anderssons-ord-i-foerhoer-ville-fa-ut-all-ilska-och-hat",
+          "published_at": "2026-12-01T09:40:02+01:00",
+          "sv": {
+            "title": "Vilma Anderssons ord i förhör: ”Ville få ut all ilska och hat”"
+          },
+          "en": {
+            "title": "Vilma Andersson's words in interrogation: \"Wanted to get out all the anger and hatred\""
+          }
+        },
         {
           "id": "343526d28459",
           "source": "sr",
@@ -528,6 +540,97 @@
       ]
     },
     {
+      "id": "443831767b4a",
+      "source_count": 4,
+      "sources": [
+        "tv4",
+        "svd",
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-01T09:15:52+01:00",
+      "last_published_at": "2026-12-01T09:41:29+01:00",
+      "lead": {
+        "id": "443831767b4a",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/tt-261201-karnkraft1-6aacf24f/nytt-stopp-i-karnkraftsreaktor",
+        "guid": "tt-261201-karnkraft1-6aacf24f",
+        "published_at": "2026-12-01T09:15:52+01:00",
+        "fetched_at": "2026-12-01T09:29:43+01:00",
+        "category": "sweden",
+        "feed_categories": [
+          "Ekonomi"
+        ],
+        "sv": {
+          "title": "Nytt stopp i kärnkraftsreaktor",
+          "summary": "”Ur drift på grund av läckage i reaktorkylpump”, skriver ägaren Vattenfall på sin sajt. Reaktorn hade precis gått igång efter den årliga revisionen. Men nu meddelar alltså kärnkraftverket att produktionen måste stoppas. Planerad återstart är satt till den 15 december.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "New stop at nuclear reactor",
+          "summary": "\"Out of operation due to a leak in the reactor cooling pump\", owner Vattenfall writes on its website. The reactor had just restarted after the annual overhaul. But now the nuclear plant announces that production must be stopped. Planned restart is set for 15 December."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T09:29:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "10dd3eb041f0",
+          "source": "di",
+          "url": "https://www.di.se/live/stopp-i-reaktor-efter-lackage",
+          "published_at": "2026-12-01T09:41:29+01:00",
+          "sv": {
+            "title": "Stopp i reaktor – efter läckage"
+          },
+          "en": {
+            "title": "Stop at reactor – after leak"
+          }
+        },
+        {
+          "id": "165408c82c41",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/nytt-stopp-i-karnkraftsreaktor",
+          "published_at": "2026-12-01T09:40:59+01:00",
+          "sv": {
+            "title": "Nytt stopp i kärnkraftsreaktor"
+          },
+          "en": {
+            "title": "New stop at nuclear reactor"
+          }
+        },
+        {
+          "id": "6f542cb55edf",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80568",
+          "published_at": "2026-12-01T09:28:01+01:00",
+          "sv": {
+            "title": "Stopp i Ringhals reaktor efter läckage"
+          },
+          "en": {
+            "title": "Stop at Ringhals reactor after leak"
+          }
+        },
+        {
+          "id": "443831767b4a",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261201-karnkraft1-6aacf24f/nytt-stopp-i-karnkraftsreaktor",
+          "published_at": "2026-12-01T09:15:52+01:00",
+          "sv": {
+            "title": "Nytt stopp i kärnkraftsreaktor"
+          },
+          "en": {
+            "title": "New stop at nuclear reactor"
+          }
+        }
+      ]
+    },
+    {
       "id": "3a8d7d5abfdc",
       "source_count": 4,
       "sources": [
@@ -705,116 +808,77 @@
       ]
     },
     {
-      "id": "ea337658ce55",
-      "source_count": 4,
+      "id": "ce48af76c3b9",
+      "source_count": 3,
       "sources": [
-        "tv4",
-        "expressen",
-        "sr",
-        "dn"
+        "aftonbladet",
+        "svd",
+        "di"
       ],
-      "first_published_at": "2026-11-29T18:58:57+01:00",
-      "last_published_at": "2026-11-30T21:37:06+01:00",
+      "first_published_at": "2026-12-01T09:16:29+01:00",
+      "last_published_at": "2026-12-01T09:31:15+01:00",
       "lead": {
-        "id": "ea337658ce55",
+        "id": "ce48af76c3b9",
         "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/1Po6VUlzYpsVPfEoFuAxTm/besvikelsen-inom-c-splittringen-aer-jaetteallvarlig",
-        "guid": "1Po6VUlzYpsVPfEoFuAxTm",
-        "published_at": "2026-11-29T18:58:57+01:00",
-        "fetched_at": "2026-11-29T23:15:43+01:00",
-        "category": "politics",
-        "feed_categories": [
-          "Valet 2026"
-        ],
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/yzR5nJ/nu-avgors-demokraternas-ledarstrid",
+        "guid": "https://www.aftonbladet.se/nyheter/a/yzR5nJ/nu-avgors-demokraternas-ledarstrid?utm_medium=rss",
+        "published_at": "2026-12-01T09:16:29+01:00",
+        "fetched_at": "2026-12-01T09:29:42+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/7758154d-94fa-3185-8829-18a6d5f6a28c?format=auto&s=ceb27d3e6e1e2b841ed6af57eb0d4a4bcf47a442&w=1000",
         "sv": {
-          "title": "Besvikelsen inom C: ”Splittringen är jätteallvarlig”",
-          "summary": "Toppen vädjade inför ödesmötet • Ordförande: ”Jag är jätteledsen”",
+          "title": "Nu avgörs Demokraternas ledarstrid",
+          "summary": "”Förändringskandidaten” Chris Van Hollen eller den erfarne gruppledaren Chuck Schumer?",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Disappointment within the Centre Party: \"The split is extremely serious\"",
-          "summary": "The leadership appealed ahead of the fateful meeting • Chair: \"I am extremely sad\""
+          "title": "Democrats' leadership battle decided now",
+          "summary": "\"Change candidate\" Chris Van Hollen or experienced group leader Chuck Schumer?"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-29T23:15:52+01:00"
+          "translated_at": "2026-12-01T09:29:49+01:00"
         }
       },
       "items": [
         {
-          "id": "87f22e407388",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b90cebcc-9c93-4607-8697-23c78c70c56f",
-          "published_at": "2026-11-30T21:37:06+01:00",
+          "id": "6135e1a4f21b",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/nu-avgors-demokraternas-ledarstrid",
+          "published_at": "2026-12-01T09:31:15+01:00",
           "sv": {
-            "title": "ETR om trotsarna: “Har aldrig hänt förr”"
+            "title": "Nu avgörs Demokraternas ledarstrid"
           },
           "en": {
-            "title": "ETR on the rebels: \"Has never happened before\""
+            "title": "Now the Democrats' leadership contest is decided"
           }
         },
         {
-          "id": "82851d5471ed",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/thand-ringqvist-onskar-att-alla-foljde-beslutet",
-          "published_at": "2026-11-30T18:16:08+01:00",
+          "id": "2305dbd9d27c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/9BOpVW/nu-avgors-demokraternas-ledarstrid",
+          "published_at": "2026-12-01T09:16:30+01:00",
           "sv": {
-            "title": "Thand Ringqvist: Önskar att alla följde beslutet"
+            "title": "Nu avgörs Demokraternas ledarstrid"
           },
           "en": {
-            "title": "Thand Ringqvist: Wishes everyone had followed the decision"
+            "title": "Democrats' leadership battle decided now"
           }
         },
         {
-          "id": "18a21db1d8df",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9353221",
-          "published_at": "2026-11-30T18:12:00+01:00",
+          "id": "ce48af76c3b9",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/yzR5nJ/nu-avgors-demokraternas-ledarstrid",
+          "published_at": "2026-12-01T09:16:29+01:00",
           "sv": {
-            "title": "Thand Ringqvist: ”Sorgligt att man inte följer förtroenderådet”"
+            "title": "Nu avgörs Demokraternas ledarstrid"
           },
           "en": {
-            "title": "Thand Ringqvist: “Sad that they don't follow the trust council”"
-          }
-        },
-        {
-          "id": "9f42b3f359c7",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/centerpartisterna-som-trotsade-thand-ringkvist",
-          "published_at": "2026-11-30T15:23:48+01:00",
-          "sv": {
-            "title": "Centerpartisterna som trotsade Thand Ringkvist"
-          },
-          "en": {
-            "title": "Centre Party members who defied Thand Ringkvist"
-          }
-        },
-        {
-          "id": "12df91adfad6",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/stormen-i-centern--splittrat-infor-rostningen",
-          "published_at": "2026-11-30T06:53:22+01:00",
-          "sv": {
-            "title": "Stormen i Centern – splittrat inför röstningen"
-          },
-          "en": {
-            "title": "Storm in the Centre Party – split ahead of the vote"
-          }
-        },
-        {
-          "id": "ea337658ce55",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/1Po6VUlzYpsVPfEoFuAxTm/besvikelsen-inom-c-splittringen-aer-jaetteallvarlig",
-          "published_at": "2026-11-29T18:58:57+01:00",
-          "sv": {
-            "title": "Besvikelsen inom C: ”Splittringen är jätteallvarlig”"
-          },
-          "en": {
-            "title": "Disappointment within the Centre Party: \"The split is extremely serious\""
+            "title": "Democrats' leadership battle decided now"
           }
         }
       ]
@@ -1366,134 +1430,6 @@
           },
           "en": {
             "title": "First resignation demand against Andersson – call from SSU branch"
-          }
-        }
-      ]
-    },
-    {
-      "id": "443831767b4a",
-      "source_count": 2,
-      "sources": [
-        "tv4",
-        "svd"
-      ],
-      "first_published_at": "2026-12-01T09:15:52+01:00",
-      "last_published_at": "2026-12-01T09:28:01+01:00",
-      "lead": {
-        "id": "443831767b4a",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/tt-261201-karnkraft1-6aacf24f/nytt-stopp-i-karnkraftsreaktor",
-        "guid": "tt-261201-karnkraft1-6aacf24f",
-        "published_at": "2026-12-01T09:15:52+01:00",
-        "fetched_at": "2026-12-01T09:29:43+01:00",
-        "category": "sweden",
-        "feed_categories": [
-          "Ekonomi"
-        ],
-        "sv": {
-          "title": "Nytt stopp i kärnkraftsreaktor",
-          "summary": "”Ur drift på grund av läckage i reaktorkylpump”, skriver ägaren Vattenfall på sin sajt. Reaktorn hade precis gått igång efter den årliga revisionen. Men nu meddelar alltså kärnkraftverket att produktionen måste stoppas. Planerad återstart är satt till den 15 december.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "New stop at nuclear reactor",
-          "summary": "\"Out of operation due to a leak in the reactor cooling pump\", owner Vattenfall writes on its website. The reactor had just restarted after the annual overhaul. But now the nuclear plant announces that production must be stopped. Planned restart is set for 15 December."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T09:29:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6f542cb55edf",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80568",
-          "published_at": "2026-12-01T09:28:01+01:00",
-          "sv": {
-            "title": "Stopp i Ringhals reaktor efter läckage"
-          },
-          "en": {
-            "title": "Stop at Ringhals reactor after leak"
-          }
-        },
-        {
-          "id": "443831767b4a",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/tt-261201-karnkraft1-6aacf24f/nytt-stopp-i-karnkraftsreaktor",
-          "published_at": "2026-12-01T09:15:52+01:00",
-          "sv": {
-            "title": "Nytt stopp i kärnkraftsreaktor"
-          },
-          "en": {
-            "title": "New stop at nuclear reactor"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ce48af76c3b9",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-01T09:16:29+01:00",
-      "last_published_at": "2026-12-01T09:16:30+01:00",
-      "lead": {
-        "id": "ce48af76c3b9",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/yzR5nJ/nu-avgors-demokraternas-ledarstrid",
-        "guid": "https://www.aftonbladet.se/nyheter/a/yzR5nJ/nu-avgors-demokraternas-ledarstrid?utm_medium=rss",
-        "published_at": "2026-12-01T09:16:29+01:00",
-        "fetched_at": "2026-12-01T09:29:42+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/7758154d-94fa-3185-8829-18a6d5f6a28c?format=auto&s=ceb27d3e6e1e2b841ed6af57eb0d4a4bcf47a442&w=1000",
-        "sv": {
-          "title": "Nu avgörs Demokraternas ledarstrid",
-          "summary": "”Förändringskandidaten” Chris Van Hollen eller den erfarne gruppledaren Chuck Schumer?",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Democrats' leadership battle decided now",
-          "summary": "\"Change candidate\" Chris Van Hollen or experienced group leader Chuck Schumer?"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T09:29:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2305dbd9d27c",
-          "source": "svd",
-          "url": "https://www.svd.se/a/9BOpVW/nu-avgors-demokraternas-ledarstrid",
-          "published_at": "2026-12-01T09:16:30+01:00",
-          "sv": {
-            "title": "Nu avgörs Demokraternas ledarstrid"
-          },
-          "en": {
-            "title": "Democrats' leadership battle decided now"
-          }
-        },
-        {
-          "id": "ce48af76c3b9",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/yzR5nJ/nu-avgors-demokraternas-ledarstrid",
-          "published_at": "2026-12-01T09:16:29+01:00",
-          "sv": {
-            "title": "Nu avgörs Demokraternas ledarstrid"
-          },
-          "en": {
-            "title": "Democrats' leadership battle decided now"
           }
         }
       ]

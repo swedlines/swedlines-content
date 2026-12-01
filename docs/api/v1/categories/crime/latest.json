@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-01T09:31:13+01:00",
+  "generated_at": "2026-12-01T09:46:14+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e95eb5805df9",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4zdiTeBCqvdVuLQVPphvIi/vilma-anderssons-ord-i-foerhoer-ville-fa-ut-all-ilska-och-hat",
+      "guid": "4zdiTeBCqvdVuLQVPphvIi",
+      "published_at": "2026-12-01T09:40:02+01:00",
+      "fetched_at": "2026-12-01T09:46:04+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Brott och straff"
+      ],
+      "sv": {
+        "title": "Vilma Anderssons ord i förhör: ”Ville få ut all ilska och hat”",
+        "summary": "Vilma Andersson åtalades i dag för människorov, mord, grovt gravfridsbrott och grovt barnpornografibrott. Enligt åtalet attackerade han en 25-årig kvinna när hon var på väg hem från pendeltågsstationen i Rönninge natten mot den 26 december förra året.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Vilma Andersson's words in interrogation: \"Wanted to get out all the anger and hatred\"",
+        "summary": "Vilma Andersson was charged today with kidnapping, murder, aggravated gross violation of sexual integrity and aggravated child pornography offences. According to the charges, he attacked a 25-year-old woman as she was on her way home from the Rönninge commuter train station on the night of 26 December last year."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T09:46:10+01:00"
+      }
+    },
     {
       "id": "343526d28459",
       "schema_version": 1,
@@ -5357,33 +5386,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-25T20:31:22+01:00"
-      }
-    },
-    {
-      "id": "6160d35e150c",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/z0Gqm5/21-ar-efter-dubbelmordet-i-brattas-opelmannens-dna-hittades-pa-brottsplatsen",
-      "guid": "https://www.aftonbladet.se/nyheter/a/z0Gqm5/21-ar-efter-dubbelmordet-i-brattas-opelmannens-dna-hittades-pa-brottsplatsen?utm_medium=rss",
-      "published_at": "2026-11-25T19:38:27+01:00",
-      "fetched_at": "2026-11-25T19:45:44+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/f25aaf73-e9c8-3a0a-94b9-40a9bbaf0c61?format=auto&s=38a0dd125b8592d964074961122b7b45e8095d55&w=1000",
-      "sv": {
-        "title": "Vändningen: ”Opelmannens” dna kan fria misstänkt i Brattåsfallet",
-        "summary": "”Arbetskamrat” till polisen ✓ Han kan gå fri",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Turnaround: “Opel man's” DNA can clear suspect in Brattås case",
-        "summary": "“Colleague” to police ✓ He can walk free"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-25T19:45:51+01:00"
       }
     }
   ]
