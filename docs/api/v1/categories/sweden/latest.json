@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T06:31:09+01:00",
+  "generated_at": "2026-12-01T06:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c49ccb73d804",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d3791d44-e5ad-4e13-8aa1-68db71150fc6",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d3791d44-e5ad-4e13-8aa1-68db71150fc6",
+      "published_at": "2026-12-01T06:34:56+01:00",
+      "fetched_at": "2026-12-01T06:45:41+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Stopp på E4",
+        "summary": "Flera olyckor • Varning för halka",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Stoppage on the E4",
+        "summary": "Several accidents • Warning for slippery roads"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T06:45:48+01:00"
+      }
+    },
     {
       "id": "6da281ef1b59",
       "schema_version": 1,
@@ -5423,32 +5449,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-26T06:31:14+01:00"
-      }
-    },
-    {
-      "id": "ddc96cee13ed",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9346363",
-      "guid": "rss:sr.se/article/9346363",
-      "published_at": "2026-11-26T05:49:00+01:00",
-      "fetched_at": "2026-11-26T06:01:12+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Kartläggning: Rättspsykiatrin inte redo att ta emot barn",
-        "summary": "Många av Sveriges Rättspsykiatriska kliniker är inte förberedda på att ta emot och vårda barn, det visar Ekots kartläggning. Samtidigt kan fler barn komma att dömas till rättspsykiatrisk vård, inte minst efter att straffbarhetsåldern sänktes från 15 till 14 år i september.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Survey: Forensic psychiatry not ready to receive children",
-        "summary": "Many of Sweden's forensic psychiatric clinics are not prepared to receive and treat children, Ekot's survey shows. At the same time, more children may be sentenced to forensic psychiatric care, not least after the age of criminal responsibility was lowered from 15 to 14 years in September."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-26T06:01:21+01:00"
       }
     }
   ]
