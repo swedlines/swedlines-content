@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T07:46:00+01:00",
-  "count": 29,
+  "generated_at": "2026-12-01T08:01:36+01:00",
+  "count": 28,
   "stories": [
     {
       "id": "50e785b37bdb",
@@ -1361,6 +1361,68 @@
       ]
     },
     {
+      "id": "a9a11ede81b1",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-01T06:44:23+01:00",
+      "last_published_at": "2026-12-01T07:43:47+01:00",
+      "lead": {
+        "id": "a9a11ede81b1",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/noje/vad-tycker-du-om-arets-julkalender-i-svt",
+        "guid": "8111e532-4560-491f-acc5-a9c761fba50b",
+        "published_at": "2026-12-01T06:44:23+01:00",
+        "fetched_at": "2026-12-01T06:45:43+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Vad tycker du om årets julkalender i SVT?",
+          "summary": "Tyck till om ”Den ofrivillige tomten” på SVT!",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "What do you think of this year's Christmas calendar on SVT?",
+          "summary": "Have your say on \"Den ofrivillige tomten\" on SVT!"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T06:45:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d61510ecc138",
+          "source": "expressen",
+          "url": "https://www.expressen.se/noje/tv-och-streaming/vad-tycker-du-om-arets-julkalender-i-svt",
+          "published_at": "2026-12-01T07:43:47+01:00",
+          "sv": {
+            "title": "Vad tycker du om årets julkalender i SVT?"
+          },
+          "en": {
+            "title": "What do you think of this year's Christmas calendar on SVT?"
+          }
+        },
+        {
+          "id": "a9a11ede81b1",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/vad-tycker-du-om-arets-julkalender-i-svt",
+          "published_at": "2026-12-01T06:44:23+01:00",
+          "sv": {
+            "title": "Vad tycker du om årets julkalender i SVT?"
+          },
+          "en": {
+            "title": "What do you think of this year's Christmas calendar on SVT?"
+          }
+        }
+      ]
+    },
+    {
       "id": "3bb44209f6bc",
       "source_count": 2,
       "sources": [
@@ -2180,132 +2242,6 @@
           },
           "en": {
             "title": "“Musikhjälpen” kicks off in Linköping: “Super relaxed”"
-          }
-        }
-      ]
-    },
-    {
-      "id": "87f4a819784c",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-11-30T19:34:24+01:00",
-      "last_published_at": "2026-11-30T19:58:25+01:00",
-      "lead": {
-        "id": "87f4a819784c",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/PvRpv0/halsingeostkaka-nu-med-eu-skydd",
-        "guid": "https://www.aftonbladet.se/nyheter/a/PvRpv0/halsingeostkaka-nu-med-eu-skydd?utm_medium=rss",
-        "published_at": "2026-11-30T19:34:24+01:00",
-        "fetched_at": "2026-11-30T19:45:44+01:00",
-        "category": "culture",
-        "image_url": "https://akamai.vgc.no/v2/images/cd488e5a-d135-36c7-a3dd-028085879766?format=auto&s=e0fa1cc775c446200190fb87ed82d5b9a832c4f8&w=1000",
-        "sv": {
-          "title": "Hälsingeostkaka – nu med EU-skydd",
-          "summary": "Hälsingland kan pusta ut. Ostkakan från landskapet skyddas numera i EU.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Hälsingeostkaka – now with EU protection",
-          "summary": "Hälsingland can breathe a sigh of relief. The cheese cake from the province is now protected in the EU."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-30T19:45:51+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cb40c8214a8f",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/klassiska-kakan-skyddas-av-eu",
-          "published_at": "2026-11-30T19:58:25+01:00",
-          "sv": {
-            "title": "Klassiska kakan skyddas av EU"
-          },
-          "en": {
-            "title": "The classic cheesecake is protected by the EU"
-          }
-        },
-        {
-          "id": "87f4a819784c",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/PvRpv0/halsingeostkaka-nu-med-eu-skydd",
-          "published_at": "2026-11-30T19:34:24+01:00",
-          "sv": {
-            "title": "Hälsingeostkaka – nu med EU-skydd"
-          },
-          "en": {
-            "title": "Hälsingeostkaka – now with EU protection"
-          }
-        }
-      ]
-    },
-    {
-      "id": "90616f425979",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "expressen"
-      ],
-      "first_published_at": "2026-11-30T18:38:57+01:00",
-      "last_published_at": "2026-11-30T19:49:44+01:00",
-      "lead": {
-        "id": "90616f425979",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/ellevio-hojer-elnatsavgiften",
-        "guid": "93aafbf8-9c11-472f-9523-4c0a9e141150",
-        "published_at": "2026-11-30T18:38:57+01:00",
-        "fetched_at": "2026-11-30T18:41:36+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/b9136e33-1f3b-4632-8803-af1f1442b27b.jpeg?width=600",
-        "sv": {
-          "title": "Ellevio höjer elnätsavgiften",
-          "summary": "Jätten Ellevio höjer elnätsavgiften med i genomsnitt 4,8 procent vid årsskiftet, meddelar bolaget på sin hemsida.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ellevio raises grid fees",
-          "summary": "Giant Ellevio is raising its grid fee by an average of 4.8 percent at the turn of the year, the company announces on its website."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-30T18:41:41+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ad48ed34be90",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=fb17bd26-941f-4512-9875-20a27aee2597",
-          "published_at": "2026-11-30T19:49:44+01:00",
-          "sv": {
-            "title": "Höjer elnätsavgift"
-          },
-          "en": {
-            "title": "Raises grid fee"
-          }
-        },
-        {
-          "id": "90616f425979",
-          "source": "di",
-          "url": "https://www.di.se/live/ellevio-hojer-elnatsavgiften",
-          "published_at": "2026-11-30T18:38:57+01:00",
-          "sv": {
-            "title": "Ellevio höjer elnätsavgiften"
-          },
-          "en": {
-            "title": "Ellevio raises grid fees"
           }
         }
       ]
