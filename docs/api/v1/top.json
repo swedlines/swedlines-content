@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:46:03+01:00",
+  "generated_at": "2026-12-01T18:01:31+01:00",
   "count": 30,
   "stories": [
     {
@@ -1866,6 +1866,78 @@
       ]
     },
     {
+      "id": "1634c9d808c2",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "sr",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-01T17:58:09+01:00",
+      "last_published_at": "2026-12-01T17:59:27+01:00",
+      "lead": {
+        "id": "1634c9d808c2",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80748",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80748&utm_medium=rss",
+        "published_at": "2026-12-01T17:58:09+01:00",
+        "fetched_at": "2026-12-01T18:01:19+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Michael Caine är död"
+        },
+        "en": {
+          "title": "Michael Caine is dead"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T18:01:29+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b6c6e2806f2a",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/michael-caine-ar-dod",
+          "published_at": "2026-12-01T17:59:27+01:00",
+          "sv": {
+            "title": "Michael Caine är död"
+          },
+          "en": {
+            "title": "Michael Caine is dead"
+          }
+        },
+        {
+          "id": "309dda9d6b27",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9354094",
+          "published_at": "2026-12-01T17:59:00+01:00",
+          "sv": {
+            "title": "Skådespelaren Michael Caine är död"
+          },
+          "en": {
+            "title": "Actor Michael Caine is dead"
+          }
+        },
+        {
+          "id": "1634c9d808c2",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80748",
+          "published_at": "2026-12-01T17:58:09+01:00",
+          "sv": {
+            "title": "Michael Caine är död"
+          },
+          "en": {
+            "title": "Michael Caine is dead"
+          }
+        }
+      ]
+    },
+    {
       "id": "cfdb299953b6",
       "source_count": 3,
       "sources": [
@@ -2813,69 +2885,6 @@
           },
           "en": {
             "title": "Sweden may need to pay more for medicines"
-          }
-        }
-      ]
-    },
-    {
-      "id": "490cbd27712e",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sr"
-      ],
-      "first_published_at": "2026-12-01T09:09:28+01:00",
-      "last_published_at": "2026-12-01T13:50:00+01:00",
-      "lead": {
-        "id": "490cbd27712e",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/el-noviembre-laddbilarna-slar-rekord",
-        "guid": "3728e200-0d10-4b69-8677-778fd4065608",
-        "published_at": "2026-12-01T09:09:28+01:00",
-        "fetched_at": "2026-12-01T09:15:48+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/65932112-7b8c-4eeb-8af1-8f39ed4b7dba.jpeg?width=600",
-        "sv": {
-          "title": "El noviembre – laddbilarna slår rekord",
-          "summary": "Registreringarna av nya personbilar i Sverige uppgick till 24.343 under november, en ökning med 16 procent jämfört med motsvarande månad föregående år. Det framgår av statistik från branschorganisationen Mobility Sweden.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "El noviembre – electric cars break records",
-          "summary": "Registrations of new passenger cars in Sweden totalled 24,343 in November, an increase of 16 percent compared with the same month last year. This is according to statistics from the industry organisation Mobility Sweden."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-01T09:15:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "34dc3d6a2ab3",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9353679",
-          "published_at": "2026-12-01T13:50:00+01:00",
-          "sv": {
-            "title": "Försäljningen av elbilar slår rekord"
-          },
-          "en": {
-            "title": "Electric car sales hit record"
-          }
-        },
-        {
-          "id": "490cbd27712e",
-          "source": "di",
-          "url": "https://www.di.se/live/el-noviembre-laddbilarna-slar-rekord",
-          "published_at": "2026-12-01T09:09:28+01:00",
-          "sv": {
-            "title": "El noviembre – laddbilarna slår rekord"
-          },
-          "en": {
-            "title": "El noviembre – electric cars break records"
           }
         }
       ]
