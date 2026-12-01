@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-01T07:31:14+01:00",
+  "generated_at": "2026-12-01T07:46:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d6d0be068eeb",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/3B9pBv/kim-jong-un-har-anlant-till-peking",
+      "guid": "https://www.aftonbladet.se/nyheter/a/3B9pBv/kim-jong-un-har-anlant-till-peking?utm_medium=rss",
+      "published_at": "2026-12-01T07:43:22+01:00",
+      "fetched_at": "2026-12-01T07:45:51+01:00",
+      "category": "world",
+      "image_url": "https://akamai.vgc.no/v2/images/d719bddd-b9d0-3ffc-a70a-f051d68c7135?format=auto&s=453408dea43dcca36072d994ec0199f108b6d1c4&w=1000",
+      "sv": {
+        "title": "Kim Jong-Un har anlänt till Peking",
+        "summary": "Nordkoreas diktator Kim Jong-Un har nu anlänt till Peking, skriver Kinas statliga nyhetsbyrå Xinhua.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Kim Jong-Un has arrived in Beijing",
+        "summary": "North Korean dictator Kim Jong-Un has now arrived in Beijing, according to China's state news agency Xinhua."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T07:45:57+01:00"
+      }
+    },
     {
       "id": "bfacbec5a70c",
       "schema_version": 1,
@@ -5345,32 +5372,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T18:25:27+01:00"
-      }
-    },
-    {
-      "id": "bf84ee233153",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9352233",
-      "guid": "rss:sr.se/article/9352233",
-      "published_at": "2026-11-28T17:58:00+01:00",
-      "fetched_at": "2026-11-28T18:01:14+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Netanyahus förslag: Dela på posten som premiärminister",
-        "summary": "Israels premiärminister Benjamin Netanyahu föreslår en nationell samlingsregering och säger att han kan tänka sig att låta oppositionsledaren Gadi Eisenkot bli premiärminister först men att posten ska rotera mellan partierna.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Netanyahu proposes sharing the prime minister post",
-        "summary": "Israeli Prime Minister Benjamin Netanyahu proposes a national unity government and says he could consider letting opposition leader Gadi Eisenkot become prime minister first, but that the post should rotate between the parties."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T18:01:23+01:00"
       }
     }
   ]
