@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-01T18:27:30+01:00",
+  "generated_at": "2026-12-01T18:31:12+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "26986070f398",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/okanda-timmen-vad-gjorde-vilma-andersson",
+      "guid": "https://www.expressen.se/nyheter/sverige/okanda-timmen-vad-gjorde-vilma-andersson/",
+      "published_at": "2026-12-01T18:26:09+01:00",
+      "fetched_at": "2026-12-01T18:31:04+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Okända timmen: Vad gjorde Vilma Andersson?",
+        "summary": "Två huvudvittnen kan binda Vilma Andersson till platsen i Rönninge där offret drogs in i bilen. Men det är en timme mellan deras iakttagelser. Var Vilma Andersson befann sig under den timmen ville polisen inte berätta.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The missing hour: What was Vilma Andersson doing?",
+        "summary": "Two main witnesses can place Vilma Andersson at the scene in Rönninge where the victim was pulled into the car. But there is an hour between their observations. The police did not want to say where Vilma Andersson was during that hour."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-01T18:31:08+01:00"
+      }
+    },
     {
       "id": "bc1efea96561",
       "schema_version": 1,
@@ -5380,33 +5406,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-27T09:01:26+01:00"
-      }
-    },
-    {
-      "id": "e5667e32fd1b",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/ez82wg/grovt-valdsbrott-i-hudiksvall-stor-insats",
-      "guid": "https://www.aftonbladet.se/nyheter/a/ez82wg/grovt-valdsbrott-i-hudiksvall-stor-insats?utm_medium=rss",
-      "published_at": "2026-11-27T08:10:18+01:00",
-      "fetched_at": "2026-11-27T13:31:08+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/b0291ad9-94e6-3fde-8b07-02722accc51b?format=auto&s=5b5aec5c435f48dbbb7d6afbf68b66f9dacb9b71&w=1000",
-      "sv": {
-        "title": "Skottlossning i centrala Hudiksvall – efterlyser tips",
-        "summary": "Polisens vädjan efter grova våldsbrottet",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Shooting in central Hudiksvall – police appeal for tips",
-        "summary": "Police appeal after the serious violent crime"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-27T13:31:25+01:00"
       }
     }
   ]
