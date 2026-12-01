@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:45:54+01:00",
+  "generated_at": "2026-12-01T07:01:36+01:00",
   "count": 30,
   "stories": [
     {
@@ -1273,6 +1273,69 @@
       ]
     },
     {
+      "id": "55e7ec824558",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-01T06:30:10+01:00",
+      "last_published_at": "2026-12-01T06:42:01+01:00",
+      "lead": {
+        "id": "55e7ec824558",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/Vxq69p/svenskar-klacker-ideerna-bolagen-byggs-i-usa",
+        "guid": "https://www.svd.se/a/Vxq69p/svenskar-klacker-ideerna-bolagen-byggs-i-usa?utm_medium=rss",
+        "published_at": "2026-12-01T06:30:10+01:00",
+        "fetched_at": "2026-12-01T06:30:59+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/d710f864-9e68-3858-9ab1-b2afdae48256?format=auto&s=14960bf2497ad8a5bc55894b3674bab9841e50a5&w=1000",
+        "sv": {
+          "title": "Svenskar kläcker idéerna – bolagen byggs i USA",
+          "summary": "Svenskar är bra på att grunda framgångsrika techbolag, men idéerna förverkligas ofta utomlands.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Swedes come up with the ideas – companies are built in the US",
+          "summary": "Swedes are good at founding successful tech companies, but the ideas are often realised abroad."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T06:31:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8553b5c0a48f",
+          "source": "di",
+          "url": "https://www.di.se/live/svenskar-klacker-ideerna-bolagen-byggs-i-usa",
+          "published_at": "2026-12-01T06:42:01+01:00",
+          "sv": {
+            "title": "Svenskar kläcker idéerna – bolagen byggs i USA"
+          },
+          "en": {
+            "title": "Swedes come up with the ideas – companies are built in the US"
+          }
+        },
+        {
+          "id": "55e7ec824558",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Vxq69p/svenskar-klacker-ideerna-bolagen-byggs-i-usa",
+          "published_at": "2026-12-01T06:30:10+01:00",
+          "sv": {
+            "title": "Svenskar kläcker idéerna – bolagen byggs i USA"
+          },
+          "en": {
+            "title": "Swedes come up with the ideas – companies are built in the US"
+          }
+        }
+      ]
+    },
+    {
       "id": "cd1c82ffd500",
       "source_count": 2,
       "sources": [
@@ -2279,69 +2342,6 @@
           },
           "en": {
             "title": "Baudin does not regret words about Kristersson"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2272442d0868",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-11-30T18:34:07+01:00",
-      "last_published_at": "2026-11-30T19:02:05+01:00",
-      "lead": {
-        "id": "2272442d0868",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/0vKVGo/abortlag-stoppas-av-polens-president",
-        "guid": "https://www.aftonbladet.se/nyheter/a/0vKVGo/abortlag-stoppas-av-polens-president?utm_medium=rss",
-        "published_at": "2026-11-30T18:34:07+01:00",
-        "fetched_at": "2026-11-30T18:41:35+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/d8eb0ea8-71e8-32d0-965d-7ab16d96a2b0?format=auto&s=d6175daad097473afface3e4d4d560d706348d09&w=1000",
-        "sv": {
-          "title": "Abortlag stoppas av Polens president",
-          "summary": "Polens president Karol Nawrocki lägger in sitt veto mot en lag som skulle göra det möjligt att…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Abortion law stopped by Poland's president",
-          "summary": "Polish President Karol Nawrocki has vetoed a law that would make it possible to…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-11-30T18:41:41+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "32b2d539f00c",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/abortlag-stoppas-av-polens-president",
-          "published_at": "2026-11-30T19:02:05+01:00",
-          "sv": {
-            "title": "Abortlag stoppas av Polens president"
-          },
-          "en": {
-            "title": "Abortion law stopped by Poland's president"
-          }
-        },
-        {
-          "id": "2272442d0868",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/0vKVGo/abortlag-stoppas-av-polens-president",
-          "published_at": "2026-11-30T18:34:07+01:00",
-          "sv": {
-            "title": "Abortlag stoppas av Polens president"
-          },
-          "en": {
-            "title": "Abortion law stopped by Poland's president"
           }
         }
       ]
