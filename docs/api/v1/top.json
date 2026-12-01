@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T10:46:10+01:00",
-  "count": 24,
+  "generated_at": "2026-12-01T11:01:31+01:00",
+  "count": 25,
   "stories": [
     {
       "id": "fa45f7a2cca4",
@@ -16,7 +16,7 @@
         "gp"
       ],
       "first_published_at": "2026-12-01T08:37:44+01:00",
-      "last_published_at": "2026-12-01T09:55:45+01:00",
+      "last_published_at": "2026-12-01T10:59:22+01:00",
       "lead": {
         "id": "fa45f7a2cca4",
         "schema_version": 1,
@@ -44,6 +44,18 @@
         }
       },
       "items": [
+        {
+          "id": "24aa156bccd3",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJl4AJ/vilma-andersson-i-forhor-ville-hamnas-pa-nagon",
+          "published_at": "2026-12-01T10:59:22+01:00",
+          "sv": {
+            "title": "Vilma Andersson i förhör: Ville hämnas på någon"
+          },
+          "en": {
+            "title": "Vilma Andersson in interrogation: Wanted to take revenge on someone"
+          }
+        },
         {
           "id": "2d6284055640",
           "source": "gp",
@@ -1132,6 +1144,68 @@
           },
           "en": {
             "title": "Zelenskyj asks US for more air support"
+          }
+        }
+      ]
+    },
+    {
+      "id": "86e4beb99bb2",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-01T10:49:44+01:00",
+      "last_published_at": "2026-12-01T11:00:50+01:00",
+      "lead": {
+        "id": "86e4beb99bb2",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/kultur/artisterna-som-tavlar-i-melodifestivalen-2027",
+        "guid": "https://www.svt.se/kultur/artisterna-som-tavlar-i-melodifestivalen-2027",
+        "published_at": "2026-12-01T10:49:44+01:00",
+        "fetched_at": "2026-12-01T11:01:12+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Artisterna som tävlar i Melodifestivalen 2027",
+          "summary": "Nu presenterar SVT vilka artister som tävlar i Melodifestivalen 2027. Se direktsändningen från presskonferensen här.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "The artists competing in Melodifestivalen 2027",
+          "summary": "SVT is now presenting which artists are competing in Melodifestivalen 2027. Watch the live broadcast from the press conference here."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-01T11:01:24+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "5c929bbc38e2",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/dygnet-runt/nu-presenteras-bidragen-i-nasta-melodifestival",
+          "published_at": "2026-12-01T11:00:50+01:00",
+          "sv": {
+            "title": "Nu presenteras bidragen i nästa Melodifestival"
+          },
+          "en": {
+            "title": "Candidates for next year's Melodifestival revealed"
+          }
+        },
+        {
+          "id": "86e4beb99bb2",
+          "source": "svt",
+          "url": "https://www.svt.se/kultur/artisterna-som-tavlar-i-melodifestivalen-2027",
+          "published_at": "2026-12-01T10:49:44+01:00",
+          "sv": {
+            "title": "Artisterna som tävlar i Melodifestivalen 2027"
+          },
+          "en": {
+            "title": "The artists competing in Melodifestivalen 2027"
           }
         }
       ]
