@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:01:21+01:00",
+  "generated_at": "2026-12-02T23:15:50+01:00",
   "count": 30,
   "stories": [
     {
@@ -2318,89 +2318,6 @@
       ]
     },
     {
-      "id": "6c55e5143450",
-      "source_count": 3,
-      "sources": [
-        "gp",
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-02T05:41:37+01:00",
-      "last_published_at": "2026-12-02T11:02:18+01:00",
-      "lead": {
-        "id": "6c55e5143450",
-        "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/nyheter/goteborg/sista-chansen-idag-sa-fixar-du-tva-manaders-rabatt-hos-vasttrafik.3aee4f88-509e-5c63-b97c-32e950a22cfc",
-        "guid": "3aee4f88-509e-5c63-b97c-32e950a22cfc",
-        "published_at": "2026-12-02T05:41:37+01:00",
-        "fetched_at": "2026-12-02T06:01:12+01:00",
-        "category": "sweden",
-        "feed_categories": [
-          "Göteborg",
-          "Tagg: Samhällsredaktionen",
-          "Tagg: Kollektivtrafik",
-          "Tagg: Västtrafik",
-          "Tagg: Västra Götaland"
-        ],
-        "image_url": "https://vcdn.polarismedia.no/e46a2c6f-8da3-3269-bca2-27cc25458bb3",
-        "sv": {
-          "title": "Sista chansen idag: Så fixar du två månaders rabatt på Västtrafiks månadskort",
-          "summary": "Det går att få biljetten att räcka över nästan hela januari – om man klickar rätt i appen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Last chance today: How to get two months' discount on Västtrafik monthly pass",
-          "summary": "It is possible to make the ticket last through almost all of January – if you click the right way in the app."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-02T22:21:32+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6f98186d206d",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/1vBj3G/manadskortsrabatten-tar-slut-sa-nyttjar-du-rabatten-bast",
-          "published_at": "2026-12-02T11:02:18+01:00",
-          "sv": {
-            "title": "Sista dagen med halva priset – så sparar du mest"
-          },
-          "en": {
-            "title": "Last day with half price – how to save the most"
-          }
-        },
-        {
-          "id": "ce65295a8489",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/sista-chansen-till-rabatt-i-kollektivtrafiken",
-          "published_at": "2026-12-02T07:15:09+01:00",
-          "sv": {
-            "title": "Sista chansen till rabatt i kollektivtrafiken"
-          },
-          "en": {
-            "title": "Last chance for public transport discount"
-          }
-        },
-        {
-          "id": "6c55e5143450",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/sista-chansen-idag-sa-fixar-du-tva-manaders-rabatt-hos-vasttrafik.3aee4f88-509e-5c63-b97c-32e950a22cfc",
-          "published_at": "2026-12-02T05:41:37+01:00",
-          "sv": {
-            "title": "Sista chansen idag: Så fixar du två månaders rabatt på Västtrafiks månadskort"
-          },
-          "en": {
-            "title": "Last chance today: How to get two months' discount on Västtrafik monthly pass"
-          }
-        }
-      ]
-    },
-    {
       "id": "d9c18c5ffdba",
       "source_count": 2,
       "sources": [
@@ -2835,6 +2752,104 @@
           },
           "en": {
             "title": "German electricity prices soar – spill over into southern Sweden"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25b63d25db81",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-02T08:44:33+01:00",
+      "last_published_at": "2026-12-02T14:32:30+01:00",
+      "lead": {
+        "id": "25b63d25db81",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/krim/misstankarna-om-vilma-anderssons-plan-kvinnligt-offer-utan-vittnen",
+        "guid": "https://www.expressen.se/nyheter/krim/misstankarna-om-vilma-anderssons-plan-kvinnligt-offer-utan-vittnen/",
+        "published_at": "2026-12-02T08:44:33+01:00",
+        "fetched_at": "2026-12-02T09:01:25+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Misstankarna om Vilma Anderssons plan: Kvinnligt offer utan vittnen",
+          "summary": "Vilma Andersson stod mitt i natten och väntade på sitt offer, uppfylld av fantasin att döda en ung kvinna. Utrustad med buntband och hammare gick han till attack.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Suspicions about Vilma Andersson's plan: Female victim without witnesses",
+          "summary": "Vilma Andersson stood in the middle of the night waiting for his victim, driven by the fantasy of killing a young woman. Equipped with cable ties and a hammer, he attacked."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:20:33+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d005b728bc51",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/lMEvVM/vilma-andersson-kande-agg-mot-kvinnor-hundra-procent",
+          "published_at": "2026-12-02T14:32:30+01:00",
+          "sv": {
+            "title": "Vilma Andersson kände agg mot kvinnor: ”Hundra procent”"
+          },
+          "en": {
+            "title": "Vilma Andersson felt animosity towards women: \"One hundred percent\""
+          }
+        },
+        {
+          "id": "06b7236acff5",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/krim/vilma-anderssons-mordmanual-i-anteckningsblocket",
+          "published_at": "2026-12-02T12:02:19+01:00",
+          "sv": {
+            "title": "Åtalet: Vilma Anderssons mordmanual i anteckningsblocket"
+          },
+          "en": {
+            "title": "Charges: Vilma Andersson's murder manual in notebook"
+          }
+        },
+        {
+          "id": "1af9fbcd6280",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0g4PO/vilma-andersson-handlade-pa-jula-och-biltema-fastnade-pa-film",
+          "published_at": "2026-12-02T11:55:46+01:00",
+          "sv": {
+            "title": "Åklagaren: Filmerna visar Vilma Anderssons förberedelser"
+          },
+          "en": {
+            "title": "Prosecutor: The films show Vilma Andersson's preparations"
+          }
+        },
+        {
+          "id": "e63cc69ab761",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/krim/misstanken-har-forbereder-sig-vilma-andersson-for-att-bega-mord",
+          "published_at": "2026-12-02T09:17:43+01:00",
+          "sv": {
+            "title": "Misstanken: Här förbereder sig Vilma Andersson för att begå mord"
+          },
+          "en": {
+            "title": "Suspicion: Here Vilma Andersson Prepares to Commit Murder"
+          }
+        },
+        {
+          "id": "25b63d25db81",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/krim/misstankarna-om-vilma-anderssons-plan-kvinnligt-offer-utan-vittnen",
+          "published_at": "2026-12-02T08:44:33+01:00",
+          "sv": {
+            "title": "Misstankarna om Vilma Anderssons plan: Kvinnligt offer utan vittnen"
+          },
+          "en": {
+            "title": "Suspicions about Vilma Andersson's plan: Female victim without witnesses"
           }
         }
       ]
