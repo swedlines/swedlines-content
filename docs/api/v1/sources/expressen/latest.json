@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-02T12:15:54+01:00",
+  "generated_at": "2026-12-02T12:31:12+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0e9751ac98c6",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=fe9ad5e4-346a-49f4-9bb8-43564c70b342",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=fe9ad5e4-346a-49f4-9bb8-43564c70b342",
+      "published_at": "2026-12-02T12:23:12+01:00",
+      "fetched_at": "2026-12-02T12:31:05+01:00",
+      "category": "general",
+      "sv": {
+        "title": "Daniel Helldén säljer aktierna i Essity",
+        "summary": "Efter Expressens avlöjande",
+        "summary_origin": "feed"
+      },
+      "translation": {
+        "status": "pending"
+      }
+    },
     {
       "id": "06b7236acff5",
       "schema_version": 1,
@@ -4942,32 +4960,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T23:15:49+01:00"
-      }
-    },
-    {
-      "id": "3f5768503072",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b650764f-26bf-4ee2-a6e2-69a67a826870",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b650764f-26bf-4ee2-a6e2-69a67a826870",
-      "published_at": "2026-11-28T22:54:34+01:00",
-      "fetched_at": "2026-11-28T23:01:10+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Tre till sjukhus efter bilkrock i Kiruna",
-        "summary": "Totalt sex personer inblandade",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Three taken to hospital after car crash in Kiruna",
-        "summary": "Six people involved in total"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T23:01:15+01:00"
       }
     }
   ]
