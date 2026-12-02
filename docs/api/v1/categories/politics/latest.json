@@ -1,7 +1,60 @@
 {
-  "generated_at": "2026-12-02T22:01:28+01:00",
+  "generated_at": "2026-12-02T22:45:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0f6f778ab3e9",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d6eff587-75cd-484f-a051-3a64e34e8f39",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d6eff587-75cd-484f-a051-3a64e34e8f39",
+      "published_at": "2026-12-02T22:06:30+01:00",
+      "fetched_at": "2026-12-02T22:15:56+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Uppgifter: Alla ministerposter klara",
+        "summary": "Uppgifter till SVT",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Sources: All ministerial posts settled",
+        "summary": "Sources to SVT"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:16:08+01:00"
+      }
+    },
+    {
+      "id": "7e2bf5b3670d",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/oMA74j/rodgrona-styret-i-goteborg-bryter-med-centerpartiet",
+      "guid": "https://www.svd.se/a/oMA74j/rodgrona-styret-i-goteborg-bryter-med-centerpartiet?utm_medium=rss",
+      "published_at": "2026-12-02T22:01:57+01:00",
+      "fetched_at": "2026-12-02T22:15:55+01:00",
+      "category": "politics",
+      "image_url": "https://akamai.vgc.no/v2/images/34294652-7e93-3fb3-a346-76379297ecc6?format=auto&s=711ecec17cdf2affd9c7dbf43913f9f3732845e5&w=1000",
+      "sv": {
+        "title": "Går till attack efter S beslut: ”Agerar i affekt”",
+        "summary": "Göteborgs rödgröna styre bryter med Centerpartiet efter att partiet släppt fram Ulf Kristersson…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Goes on the attack after S decision: “Acting in the heat of the moment”",
+        "summary": "Göteborg's red-green administration breaks with the Centre Party after the party let Ulf Kristersson (M) through…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:16:08+01:00"
+      }
+    },
     {
       "id": "a634f8af8da2",
       "schema_version": 1,
@@ -17,15 +70,69 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Borg's new mission – advising the new government",
-        "summary": "Anders Borg has a new mission. The former finance minister is to lead a working group of experts and produce reforms that would be good for the country. The technological shift and social exclusion \"must be the main focus\" for the new government's economic policy, he writes in DN Debatt."
+        "title": "Borg's new assignment – advises new government",
+        "summary": "Anders Borg has a new assignment. The former finance minister is to lead a working group of experts and develop reforms that would be good for the country. The technology shift and exclusion \"must be the main focus\" of the new government's economic policy, he writes in DN Debatt."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:19+01:00"
+      }
+    },
+    {
+      "id": "e04e83483353",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/myndighet-anmaler-sig-sjalv-till-sapo",
+      "guid": "527792fc-d0d3-48e3-bd26-3a1ec7d4fc15",
+      "published_at": "2026-12-02T20:46:03+01:00",
+      "fetched_at": "2026-12-02T21:01:15+01:00",
+      "category": "politics",
+      "image_url": "https://static.bonniernews.se/ba/ede8256e-d63c-4228-a886-e498fdd217a3.jpg?width=600",
+      "sv": {
+        "title": "Myndighet anmäler sig själv till Säpo",
+        "summary": "Strålsäkerhetsmyndigheten har anmält sig själv till Säpo efter att ha brutit mot lagkraven i kontakter med ett privat företag, rapporterar Svenska Dagbladet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Authority reports itself to Säpo",
+        "summary": "The Radiation Safety Authority has reported itself to Säpo after breaching legal requirements in contacts with a private company, reports Svenska Dagbladet."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:16:19+01:00"
+      }
+    },
+    {
+      "id": "7deb41d028cf",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/VxqjX4/myndighet-anmaler-sig-sjalv-till-sapo",
+      "guid": "https://www.aftonbladet.se/nyheter/a/VxqjX4/myndighet-anmaler-sig-sjalv-till-sapo?utm_medium=rss",
+      "published_at": "2026-12-02T20:35:50+01:00",
+      "fetched_at": "2026-12-02T20:45:54+01:00",
+      "category": "politics",
+      "image_url": "https://akamai.vgc.no/v2/images/cbb68688-3883-325d-a095-9f1b5341e96a?format=auto&s=3a09b9fcb04d961ec8462ea231b6e0b170ea133a&w=1000",
+      "sv": {
+        "title": "Myndighet anmäler sig själv till Säpo",
+        "summary": "Strålsäkerhetsmyndigheten har anmält sig själv till Säpo efter att ha brutit mot lagkraven i…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Authority reports itself to Säpo",
+        "summary": "The Radiation Safety Authority has reported itself to Säpo after breaching legal requirements in…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:16:19+01:00"
       }
     },
     {
@@ -44,15 +151,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Malmö politician bids on Centre Party leader's shirt: ”Want it in the Riksdag”",
-        "summary": "Musikhjälpen is auctioning off the Centre Party's Elisabeth Thand Ringqvist's flannel shirt. The leading bid on Wednesday evening came from the Malmö politician and Left Party member Anfal Mahdi. – It costs an arm and a leg, but so does a Tidö 2 government, she says."
+        "title": "Malmö politician bids on Centre leader's shirt: \"Want it in the Riksdag\"",
+        "summary": "Musikhjälpen is auctioning off the Centre Party's Elisabeth Thand Ringqvist's flannel shirt. The leading bid on Wednesday evening is from Malmö politician and Left Party member Anfal Mahdi. – The shirt costs that much, but so does a Tidö 2 government, she says."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:19+01:00"
       }
     },
     {
@@ -70,15 +177,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "SD sources on C's opposition: \"Will be like Tidö\"",
-        "summary": "The Centre Party will be a good partner to the Sweden Democrats (SD) – in the long run. This is what several Sweden Democrats told Expressen. – It will be just like during the Tidö period, but in the Riksdag instead, says one source."
+        "title": "SD sources on C's resistance: \"It will be like the Tidö years\"",
+        "summary": "The Centre Party will be a good cooperation partner for the Sweden Democrats – in the long run. That is the view of several Sweden Democrats who have spoken to Expressen. \"It will be exactly like the Tidö period, only in the Riksdag instead,\" says one source."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:31+01:00"
       }
     },
     {
@@ -97,15 +204,15 @@
         "summary_origin": "truncated"
       },
       "en": {
-        "title": "DN Debate. \"The new Alliance government must break the exclusion\"",
-        "summary": "DN DEBÄTT. Sweden faces two enormous challenges: the technological shift and exclusion. Laying the foundation for a society that gives more people a chance and utilizes the full power of the Swedish economy must be the focus of the economic policy now to be negotiated by the new Alliance government,..."
+        "title": "DN Debate: \"The new Alliance government must break exclusion\"",
+        "summary": "DN DEBATE. Sweden faces two enormous challenges: the technological shift and exclusion. Laying the foundation for a society that gives more people a chance and makes full use of the strength of the Swedish economy must be the focus of the economic policy that the new Alliance government now is to negotiate,…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:31+01:00"
       }
     },
     {
@@ -125,14 +232,14 @@
       },
       "en": {
         "title": "Susanne Nyström: Ulf Kristersson's government failed the first test",
-        "summary": "Ulf Kristersson says he wants to lead a coalition government. That gives him a great deal to prove."
+        "summary": "Ulf Kristersson says he wants to lead a cooperative government. That gives him a great deal to prove."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:31+01:00"
       }
     },
     {
@@ -151,15 +258,42 @@
         "summary_origin": "truncated"
       },
       "en": {
-        "title": "Sources: C-leader's \"guarantee\" is incorrect",
-        "summary": "The Centre Party leader Elisabeth Thand Ringqvist says that the members who voted red to Ulf Kristersson as prime minister have guaranteed to follow the party line moving forward. But according to DN's sources, there is no such agreement."
+        "title": "Sources: C leader's \"guarantee\" does not add up",
+        "summary": "C leader Elisabeth Thand Ringqvist says that the members who voted red for Ulf Kristersson as prime minister have guaranteed to follow the party line going forward. But according to DN's sources, no such agreement exists."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:31+01:00"
+      }
+    },
+    {
+      "id": "dbed4cef686f",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/1vBVBB/har-saknar-kommunerna-styre-80-dagar-efter-valet",
+      "guid": "https://www.aftonbladet.se/nyheter/a/1vBVBB/har-saknar-kommunerna-styre-80-dagar-efter-valet?utm_medium=rss",
+      "published_at": "2026-12-02T19:18:16+01:00",
+      "fetched_at": "2026-12-02T19:31:05+01:00",
+      "category": "politics",
+      "image_url": "https://akamai.vgc.no/v2/images/08961f1a-0aeb-398f-b4c3-e56f4a7e172a?format=auto&s=0fa327c70ab1bfbd28fb58838c7ce9cfe442f5c4&w=1000",
+      "sv": {
+        "title": "Här står kommunen utan styre – 80 dagar efter valet",
+        "summary": "Flera kommuner från Lappland till Skåne",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Here is the municipality without a governing majority – 80 days after the election",
+        "summary": "Several municipalities from Lapland to Skåne"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:16:31+01:00"
       }
     },
     {
@@ -180,15 +314,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Snap election could save Andersson: ”Cannot stand without party leader”",
+        "title": "Snap election could save Andersson: “Cannot stand without a party leader”",
         "summary": "Sources: Has resigned by the summer"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:40+01:00"
       }
     },
     {
@@ -217,15 +351,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Experts: Why the Centre Party is being dumped in Göteborg",
-        "summary": "These could be the consequences of the board's decision."
+        "title": "Experts: This is why the Centre Party is being dumped in Göteborg",
+        "summary": "This is what the consequences of the board's decision could be."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:40+01:00"
       }
     },
     {
@@ -247,15 +381,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Bönfors on attack against Attenius: \"Extortion\"",
-        "summary": "The Centre Party group leader is furious after S, V, and MP break cooperation in Göteborg."
+        "title": "Bönfors attacks Attenius: “Blackmail”",
+        "summary": "The Centre Party's group leader is furious after the Social Democrats (S), the Left Party (V) and the Green Party (MP) break off cooperation in Göteborg."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:01+01:00"
       }
     },
     {
@@ -274,15 +408,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Niklas Ekdal: Corruption decides elections in rapid succession",
-        "summary": "This election autumn, the political explosive power of corruption cannot be ignored. And Sweden is far from safe, Niklas Ekdal states."
+        "title": "Niklas Ekdal: Corruption decides elections on a conveyor belt",
+        "summary": "This election autumn, corruption's political explosive power has been impossible to ignore. And Sweden is far from safe, notes Niklas Ekdal."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:01+01:00"
       }
     },
     {
@@ -300,15 +434,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Busch's new job – gets the coveted position",
-        "summary": "Ebba Busch will become the new foreign minister on Friday. Dagens industri reports this, citing sources. Current foreign minister Maria Malmer Stenegaard has also reportedly been offered the position of EU minister but declined, according to reports to Di and Expressen."
+        "title": "Busch's new job – gets the coveted post",
+        "summary": "Ebba Busch becomes new foreign minister on Friday. Dagens industri reports this citing sources. Current foreign minister Maria Malmer Stenegaard has reportedly simultaneously been offered the post of EU minister but declined, according to information to Di and Expressen."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:01+01:00"
       }
     },
     {
@@ -327,15 +461,15 @@
         "summary_origin": "truncated"
       },
       "en": {
-        "title": "C-top: ”Do not see what S gains by burning bridges to us”",
-        "summary": "After having been close political allies, S is cutting ties with the Centre Party in Göteborg. The red-green administration refers to the fact that C ”cooperates with racist parties”."
+        "title": "C top: “Don't see what S gains from burning bridges with us”",
+        "summary": "After having been close political allies, S cuts ties with the Centre in Göteborg. The red-green administration points out that C “cooperates with racist parties”."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:01+01:00"
       }
     },
     {
@@ -354,15 +488,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "S-leaders in meeting about \"the whole mess\"",
+        "title": "Social Democratic leaders meet over ‘the whole mess’",
         "summary": "The Social Democrats have called party leaders from across the country to a meeting on Friday."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:24+01:00"
       }
     },
     {
@@ -381,15 +515,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "S-leaders in meeting about \"the whole mess\"",
+        "title": "Social Democratic leaders meet over ‘the whole mess’",
         "summary": "The Social Democrats have called party leaders from across the country to a meeting on Friday."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:24+01:00"
       }
     },
     {
@@ -408,14 +542,14 @@
       },
       "en": {
         "title": "Does S really want to lose everything?",
-        "summary": "The Social Democrats in Göteborg are terminating all cooperation with the Centre Party, in protest against the rightward shift. Ulf Kristersson is said to laugh all the way to the Council of State."
+        "summary": "The Social Democrats in Göteborg are cutting off all cooperation with the Centre Party in protest at the rightward shift. Ulf Kristersson is likely laughing all the way to the Cabinet meeting."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:24+01:00"
       }
     },
     {
@@ -434,15 +568,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "S-leader attacks C: \"Difficult to keep track of all the lies\"",
-        "summary": "Raging after new information ✓ \"Misled the voters\""
+        "title": "S leader attacks C: \"Hard to keep track of all the lies\"",
+        "summary": "Plunges after new revelations ✓ \"Misled voters\""
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:34+01:00"
       }
     },
     {
@@ -459,14 +593,14 @@
         "title": "Hallå Stockholm, ta bort elskatten för skåningarna"
       },
       "en": {
-        "title": "Hello Stockholm, remove the electricity tax for those in Skåne"
+        "title": "Hey Stockholm, scrap the electricity tax for people in Skåne"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:34+01:00"
       }
     },
     {
@@ -484,15 +618,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "The governing board in Göteborg breaks with C",
-        "summary": "The red-green governing board in Göteborg: ”Sorrow”"
+        "title": "Göteborg's governing coalition breaks with C",
+        "summary": "Red-green governing coalition in Göteborg: \"Sorrow\""
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:34+01:00"
       }
     },
     {
@@ -518,15 +652,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "The red-greens break with C in Göteborg",
-        "summary": "Refers to the party's national choice of path."
+        "title": "Red-green government in Göteborg breaks with the Centre Party",
+        "summary": "Refers to the party's national strategic choices."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:45+01:00"
       }
     },
     {
@@ -544,15 +678,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Red-green administration in Göteborg breaks with the Centre Party",
-        "summary": "The red-green administration in Göteborg is breaking its cooperation with the Centre Party."
+        "title": "Red-green government in Göteborg breaks with the Centre Party",
+        "summary": "The red-green government in Göteborg is ending its cooperation with the Centre Party."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:45+01:00"
       }
     },
     {
@@ -571,15 +705,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Breaking cooperation with C – after government announcement",
-        "summary": "”Cannot continue”"
+        "title": "Ends cooperation with C – after government decision",
+        "summary": "\"Kan inte fortsätta\""
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:54+01:00"
       }
     },
     {
@@ -598,15 +732,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "The Moderates warn: That is when there will be a referendum",
-        "summary": "Stockholmers need to be given the chance for a referendum if a decision is made regarding a studded tire ban and…"
+        "title": "Moderates warn: Then there will be a referendum",
+        "summary": "Stockholmers need to be given the chance to hold a referendum if a decision is made on a studded tyre ban and…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:54+01:00"
       }
     },
     {
@@ -625,15 +759,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "\"Stronger police requires better scrutiny\"",
-        "summary": "The police have been given more power and significantly more resources. But democratic oversight, the possibility to hold..."
+        "title": "\"Stronger police require better scrutiny\"",
+        "summary": "The police have received more powers and significantly more resources. But democratic transparency, the possibility to demand…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:54+01:00"
       }
     },
     {
@@ -652,15 +786,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "The Centre Party cannot govern with hands tied",
+        "title": "The Centre Party cannot govern with its hands tied",
         "summary": "There can only be one Centre Party in the government."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:16+01:00"
       }
     },
     {
@@ -679,15 +813,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Letter: Do not let authorities be judges in their own case",
-        "summary": "LETTER. In almost all EU countries, citizens can have authority decisions reviewed by an independent court – but not in Sweden. When authorities never risk being overturned in court, legal certainty is eroded, writes Bart Geerts, Osby."
+        "title": "Letter. Do not let authorities be judges in their own cause",
+        "summary": "LETTER. In almost all EU countries, citizens can have authority decisions reviewed by an independent court, but not in Sweden. When authorities never risk being overturned in court, legal certainty erodes, writes Bart Geerts, Osby."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:40+01:00"
       }
     },
     {
@@ -706,15 +840,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Letter: The Social Democrats need to take advantage of the opportunity",
-        "summary": "LETTER. After the failure to establish a red-green government, the Social Democrats need to dare to reconsider their rightward shift. The party has had time to rethink, and now that time must be used, writes Ardenis Lulja, member of the Social Democrats, SSU and Reformisterna."
+        "title": "Letter. The Social Democrats need to seize the opportunity",
+        "summary": "LETTER. After the failure to form a red-green government, the Social Democrats need to dare to reconsider their rightward shift. The party has been given time to rethink, and now that time must be used, writes Ardenis Lulja, member of the Social Democrats, SSU and the Reformists."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:40+01:00"
       }
     },
     {
@@ -733,15 +867,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "S lashes out against Vattenfall's sale",
-        "summary": "The Social Democrats are strongly critical of Vattenfall selling its district heating operations to a..."
+        "title": "S lashes out at Vattenfall sale",
+        "summary": "The Social Democrats are strongly critical of Vattenfall selling its district heating business to a…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:59+01:00"
       }
     },
     {
@@ -760,15 +894,119 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "S lashes out against Vattenfall's sale",
-        "summary": "The Social Democrats are strongly critical of Vattenfall selling its district heating operations to a..."
+        "title": "S lashes out at Vattenfall sale",
+        "summary": "The Social Democrats are strongly critical of Vattenfall selling its district heating business to a…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:59+01:00"
+      }
+    },
+    {
+      "id": "b61588cae5ca",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/politik/daniel-hellden-har-salt-aktierna-i-essity",
+      "guid": "https://www.expressen.se/nyheter/politik/daniel-hellden-har-salt-aktierna-i-essity/",
+      "published_at": "2026-12-02T12:34:11+01:00",
+      "fetched_at": "2026-12-02T12:45:42+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Daniel Helldén har sålt aktierna i Essity",
+        "summary": "Miljöpartiets språkrör Daniel Helldén har sålt av allt sitt innehav i Essity.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Daniel Helldén has sold his shares in Essity",
+        "summary": "Green Party (MP) spokesperson Daniel Helldén has sold off his entire holding in Essity."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:18:59+01:00"
+      }
+    },
+    {
+      "id": "0e9751ac98c6",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=fe9ad5e4-346a-49f4-9bb8-43564c70b342",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=fe9ad5e4-346a-49f4-9bb8-43564c70b342",
+      "published_at": "2026-12-02T12:23:12+01:00",
+      "fetched_at": "2026-12-02T12:31:05+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Daniel Helldén säljer aktierna i Essity",
+        "summary": "Efter Expressens avlöjande",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Daniel Helldén sells his Essity shares",
+        "summary": "After Expressen's exposé"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:18:59+01:00"
+      }
+    },
+    {
+      "id": "21ccbbab5313",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=604f7057-0dfc-49bb-8972-91a5e5613b8a",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=604f7057-0dfc-49bb-8972-91a5e5613b8a",
+      "published_at": "2026-12-02T12:23:12+01:00",
+      "fetched_at": "2026-12-02T12:45:42+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Daniel Helldén säljer aktierna i Essity",
+        "summary": "Efter Expressens avlöjande",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Daniel Helldén sells his Essity shares",
+        "summary": "After Expressen's exposé"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:18:59+01:00"
+      }
+    },
+    {
+      "id": "b9bc678bfdc6",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9354492",
+      "guid": "rss:sr.se/article/9354492",
+      "published_at": "2026-12-02T12:22:00+01:00",
+      "fetched_at": "2026-12-02T12:31:03+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Bakslag för Sverige – EU säger nej till elstöd från flaskhalspengar",
+        "summary": "Förslaget om att få använda flaskhalsintäkterna till elstöd till hushållen plockades i sista stund bort från nattens EU-uppgörelse. Samtidigt bekräftades det slutgiltigt att Sverige får behålla merparten av flaskhalsintäkterna, inom landet.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Setback for Sweden – EU rejects electricity support from congestion income",
+        "summary": "The proposal to use congestion income for electricity support for households was removed at the last minute from last night's EU agreement. At the same time, it was finally confirmed that Sweden will keep the majority of congestion income, within the country."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:18:59+01:00"
       }
     },
     {
@@ -787,42 +1025,96 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Source: C-leadership presented the right-wing plan as early as this spring",
-        "summary": "Source: C-leadership driving ✓ ”I am furious”"
+        "title": "Source: C leadership put forward the right-wing plan back in spring",
+        "summary": "Source: C leadership driving ✓ ”I'm furious”"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:24+01:00"
       }
     },
     {
-      "id": "4f699e649648",
+      "id": "2de763e19098",
       "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/varlden/ministern-tidsfraga-innan-vi-ser-dodsfall-i-europa",
-      "guid": "https://www.dn.se/varlden/ministern-tidsfraga-innan-vi-ser-dodsfall-i-europa/",
-      "published_at": "2026-12-02T11:30:37+01:00",
-      "fetched_at": "2026-12-02T11:31:00+01:00",
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/storgoteborg/darfor-betalar-harrydabor-140-kronor-mer-for-samma-busskort.cf403514-b20d-5bd2-92d0-cd909f70a5bb",
+      "guid": "cf403514-b20d-5bd2-92d0-cd909f70a5bb",
+      "published_at": "2026-12-02T11:47:07+01:00",
+      "fetched_at": "2026-12-02T11:59:15+01:00",
       "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/2dc09cc3-b471-43bc-a0dc-798a1b61d4d0.jpeg?io=1&width=1000",
+      "feed_categories": [
+        "Storgöteborg",
+        "Tagg: Härryda",
+        "Tagg: Landvetter",
+        "Tagg: Per Vorberg",
+        "Tagg: Socialdemokraterna",
+        "Tagg: Bussar",
+        "Tagg: Busstrafik",
+        "Tagg: Kollektivtrafik"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/e7e17653-a60b-3b0d-a324-1cbdbe705d85",
       "sv": {
-        "title": "Ministern: Tidsfråga innan vi ser dödsfall i Europa",
-        "summary": "Natoländerna söker rätt sätt för att stoppa hybridattacker och ryska drönare och robotar. – Det är bara en tidsfråga innan vi ser dödsfall i Europa, varnar utrikesminister Maria Malmer Stenergard (M) på sitt sista Natomöte.",
+        "title": "Pendla åt ena hållet 140 kronor dyrare än åt andra",
+        "summary": "Per Vorberg (M): ”Inte upplevt att det finns en efterfrågan.”",
         "summary_origin": "feed"
       },
       "en": {
-        "title": "The Minister: A matter of time before we see deaths in Europe",
-        "summary": "NATO countries are seeking the right way to stop hybrid attacks and Russian drones and missiles. – It is only a matter of time before we see deaths in Europe, warns foreign minister Maria Malmer Stenergard (M) at her final NATO meeting."
+        "title": "Commuting one way SEK 140 more expensive than the other",
+        "summary": "Per Vorberg (M): ”Haven't experienced that there is any demand.”"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:24+01:00"
+      }
+    },
+    {
+      "id": "7878692a9938",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/kultur/sveriges-nya-kulturminister-nar-kulturtopparna-i-goteborg-far-valja.c4e47ac1-48d2-574a-9fb4-3aabeb651058",
+      "guid": "c4e47ac1-48d2-574a-9fb4-3aabeb651058",
+      "published_at": "2026-12-02T11:46:56+01:00",
+      "fetched_at": "2026-12-02T11:59:15+01:00",
+      "category": "politics",
+      "feed_categories": [
+        "Kultur",
+        "Tagg: Christer Nylander",
+        "Tagg: Frida Röhl",
+        "Tagg: Ulf Kristersson",
+        "Tagg: Parisa Liljestrand",
+        "Tagg: Ingmar Bergman",
+        "Tagg: Åke Edwardson",
+        "Tagg: Johan Hilton",
+        "Tagg: Pustervik",
+        "Tagg: Lawen Redar",
+        "Tagg: Leif Pagrotsky",
+        "Tagg: Västra Götalandsregionen",
+        "Tagg: Göteborgs filmfestival",
+        "Tagg: Linda Zachrison",
+        "Tagg: Katti Hoflin"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/d6591b01-9fd4-3c01-8cd8-0ce0185c0195",
+      "sv": {
+        "title": "Nya kulturministern – när kulturtopparna får välja",
+        "summary": "”En person som älskar kultur och förstår kulturens värde. ”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New culture minister – when the culture tops get to choose",
+        "summary": "”A person who loves culture and understands its value.”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:19:24+01:00"
       }
     },
     {
@@ -843,15 +1135,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "The Sweden Democrats' new role: ”Second best scenario”",
-        "summary": "SD can negotiate with both the government and the opposition • ”Wants to move towards the center or a little to the left”"
+        "title": "The Sweden Democrats' new role: \"Second-best scenario\"",
+        "summary": "SD can negotiate with both the government and the opposition • \"Wants to move towards the centre or slightly to the left\""
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:34+01:00"
       }
     },
     {
@@ -871,14 +1163,14 @@
       },
       "en": {
         "title": "S:t Gertrud could lead to harsher demolition penalties",
-        "summary": "The Social Democrats want to tighten legislation and punish unserious construction actors who demolish culturally and historically important buildings. – It is a direct reaction to the terrible incident at S:t Gertrud, says Arwin Sohrabi (S)."
+        "summary": "The Social Democrats want to tighten the legislation and penalise unscrupulous builders who demolish culturally significant buildings. \"This is a direct reaction to the terrible incident at S:t Gertrud,\" says Arwin Sohrabi (S)."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:34+01:00"
       }
     },
     {
@@ -899,15 +1191,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "M leadership: Prepare for a snap election – and fika with C and SD",
-        "summary": "Sources: Here is the party leadership's call to members • ”Ready to go”"
+        "title": "M leadership: Prepare for snap election – and fika with C and SD",
+        "summary": "Sources: Here is the party leadership's call to members • \"Ready to drive\""
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:44+01:00"
       }
     },
     {
@@ -925,15 +1217,15 @@
         "summary_origin": "truncated"
       },
       "en": {
-        "title": "S leaders in summit meeting – could decide the party leader question",
-        "summary": "At the end of the week, S leaders from across the country will meet to discuss the election – and the missed opportunity for government. The future of Magdalena Andersson and her innermost circle is expected to cause heated emotions. S is divided on the way forward."
+        "title": "Social Democrat leaders in major meeting – could decide the leadership question",
+        "summary": "At the end of the week, Social Democrat leaders from across the country meet to discuss the election – and the missed chance to govern. The future of Magdalena Andersson and her inner circle is expected to stir strong emotions. The S is divided over the way forward."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:44+01:00"
       }
     },
     {
@@ -952,15 +1244,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "12-year-old Vilda got angry at politicians – now she is invited to the Riksdag",
-        "summary": "When politicians wanted to remodel her school, Vilda Larsson became upset. She does not think they have listened to the children. The Left Party's Linnea Bengtsson saw the Skåne twelve-year-old's engagement – and invited her to the Riksdag. –"
+        "title": "Vilda, 12, got angry at the politicians – now she is invited to the Riksdag",
+        "summary": "When politicians wanted to change her school, Vilda Larsson became upset. She does not think they have listened to the children. Left Party member Linnea Bengtsson saw the commitment of the 12-year-old from Skåne and invited her to the Riksdag. “That's maybe where I'll work one day in the future,” says Vilda Larsson."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:05+01:00"
       }
     },
     {
@@ -979,15 +1271,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Malmer Stenergard: Have given everything",
-        "summary": "Foreign Minister Maria Malmer Stenergard (M) has announced that she is leaving politics. When she was on her way to her final NATO meeting on Wednesday, she commented on the decision."
+        "title": "Malmer Stenergard: Has given everything",
+        "summary": "Foreign Minister Maria Malmer Stenergard (M) has announced she is leaving politics. As she was on her way into her last NATO meeting on Wednesday, she commented on the decision."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:33+01:00"
       }
     },
     {
@@ -1006,15 +1298,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Malmer Stenergard: Have given everything",
-        "summary": "Foreign Minister Maria Malmer Stenergard (M) has announced that she is leaving politics."
+        "title": "Malmer Stenergard: Has given everything",
+        "summary": "Foreign Minister Maria Malmer Stenergard (M) has announced she is leaving politics."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:33+01:00"
       }
     },
     {
@@ -1033,15 +1325,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Malmer Stenergard: Have given everything",
-        "summary": "Foreign Minister Maria Malmer Stenergard (M) has announced that she is leaving politics."
+        "title": "Malmer Stenergard: Has given everything",
+        "summary": "Foreign Minister Maria Malmer Stenergard (M) has announced she is leaving politics."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:33+01:00"
       }
     },
     {
@@ -1059,15 +1351,15 @@
         "summary_origin": "truncated"
       },
       "en": {
-        "title": "Malmer Stenergard on leaving politics: ”Difficult”",
-        "summary": "Foreign Minister Maria Malmer Stenergard (M) is leaving politics, she announced on social media yesterday. On Wednesday, she met the media in Brussels after participating in NATO's foreign ministers' meeting."
+        "title": "Malmer Stenergard on leaving politics: \"Difficult\"",
+        "summary": "Foreign Minister Maria Malmer Stenergard (M) is leaving politics, she announced on social media yesterday. On Wednesday she met media in Brussels after attending the NATO foreign ministers' meeting."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:33+01:00"
       }
     },
     {
@@ -1086,15 +1378,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Ten mistakes – how they ruined the red-green victory",
-        "summary": "That a majority in the Riksdag preferred the same prime minister but still failed to form a government is astonishing. But a series of mistakes paved the way for the defeat, Ulf Kristersson's comeback and Sweden Democrat influence. Here are ten reasons for the red-greens' fiasco."
+        "title": "Ten mistakes – how the red-greens squandered the election gain",
+        "summary": "That a majority in the Riksdag preferred the same prime minister yet failed to form a government is astonishing. But a series of mistakes paved the way for the defeat, Ulf Kristersson's comeback and Sweden Democrat influence. Here are ten reasons for the red-greens' fiasco."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:33+01:00"
       }
     },
     {
@@ -1113,15 +1405,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Malmer Stenergard after political bombshell: ”Difficult time”",
-        "summary": "Will take a course ✓ They are believed to take over"
+        "title": "Malmer Stenergard after political bombshell: \"Difficult time\"",
+        "summary": "Will take a course ✓ Reportedly set to take over"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:42+01:00"
       }
     },
     {
@@ -1138,14 +1430,14 @@
         "title": "Utfrågningen av Huang inleds"
       },
       "en": {
-        "title": "The hearing of Huang begins"
+        "title": "Hearing of Huang begins"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:52+01:00"
       }
     },
     {
@@ -1165,14 +1457,14 @@
       },
       "en": {
         "title": "Max Hjelm: Dadgostar said one thing for 78 days – now she wants us to forget it",
-        "summary": "Now, when the government formation is over and the red-greens have lost, the Left Party claims they were willing to compromise. The truth is completely different."
+        "summary": "Now that the government formation is over and the red-greens have lost, the Left Party claims it was willing to compromise. The truth is quite different."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:52+01:00"
       }
     },
     {
@@ -1191,15 +1483,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Young people see small opportunities to influence politics",
+        "title": "Young people see few opportunities to influence politics",
         "summary": "There is strong support for democracy among first-time voters in the 2026 election."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:12+01:00"
       }
     },
     {
@@ -1218,15 +1510,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "This is how the center-right government's policy will look",
-        "summary": "Taxes should be lowered for families with children and companies – and fuel prices kept down, while emissions are to decrease. These are some of the new government's priorities."
+        "title": "What the bourgeois government's policy will look like",
+        "summary": "Tax will be cut for families with children and for businesses – and fuel prices kept down, while emissions are to fall. These are some of the new government's priorities."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:12+01:00"
       }
     },
     {
@@ -1244,15 +1536,42 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "This is when Sweden could get a new party",
-        "summary": "The Centre Party's shift in alignment leaves the field open for a new party in Swedish politics. To succeed, however, more is needed than talk of ”social liberalism” and personal values."
+        "title": "Then Sweden could get a new party",
+        "summary": "The Centre Party's switch leaves the field open for a new party in Swedish politics. To succeed, however, more than talk of “social liberalism” and personal values will be needed."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:12+01:00"
+      }
+    },
+    {
+      "id": "535325241cb6",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/malmo-skippar-ordningsvakter-ska-anvanda-p-vakter-i-stallet",
+      "guid": "94e8f490-8208-4989-a406-6ee5f9c93913",
+      "published_at": "2026-12-02T06:00:00+01:00",
+      "fetched_at": "2026-12-02T06:01:13+01:00",
+      "category": "politics",
+      "image_url": "https://static.bonniernews.se/ba/5a963f01-f85e-4024-9405-aec74998bc93.jpeg?width=600",
+      "sv": {
+        "title": "Malmö skippar ordningsvakter – ska använda p-vakter i stället",
+        "summary": "Kommunala parkeringsvakter ska skolas om till trygghetsvärdar när ordningsvakterna ska bort från Malmös gator. Oppositionen rasar.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Malmö drops public order guards – will use parking wardens instead",
+        "summary": "Municipal parking wardens are to be retrained as safety hosts when public order guards are removed from Malmö's streets. The opposition is furious."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:21:21+01:00"
       }
     },
     {
@@ -1271,15 +1590,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "”It is completely obvious that we need to change leadership”",
-        "summary": "S-profiles describe an ”exceptional crisis” for the party. While some think that Magdalena Andersson…"
+        "title": "\"Clearly we need to change leadership\"",
+        "summary": "Social Democrat figures describe an \"exceptional crisis\" for the party. While some think that Magdalena Andersson…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:21+01:00"
       }
     },
     {
@@ -1298,15 +1617,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "C-leader accused of untruth on TV: No guarantees have been given",
+        "title": "Centre leader accused of untruths on TV: No guarantees have been given",
         "summary": "Internal source: \"Takes the truth lightly\""
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:21+01:00"
       }
     },
     {
@@ -1325,15 +1644,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Warning to the government: Do not make this mistake",
-        "summary": "The first challenge, forming a government, is completed. Now the next awaits – to agree on a budget. A weak government may be tempted by a sugar-coated budget – with further interest rate hikes as a consequence, economists warn."
+        "title": "Warning to the government: Don't make this mistake",
+        "summary": "The first challenge, forming a government, is over. Now the next awaits – agreeing on a budget. A weak government may be tempted by a sugar-coated budget – with further interest rate hikes as a consequence, economists warn."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:21+01:00"
       }
     },
     {
@@ -1352,15 +1671,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Warning to the government: Do not make this mistake",
-        "summary": "The first challenge, forming a government, is completed. Now the next awaits – to agree on a..."
+        "title": "Warning to the government: Don't make this mistake",
+        "summary": "The first challenge, forming a government, is over. Now the next awaits – agreeing on a…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:21+01:00"
       }
     },
     {
@@ -1378,15 +1697,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "They could become new C ministers in the center-right government",
-        "summary": "On Friday, Sweden will have a new government. Here are the C politicians who could take seats alongside Elisabeth Thand Ringqvist as Centre Party ministers."
+        "title": "These could be new Centre ministers in the centre-right government",
+        "summary": "On Friday Sweden gets a new government. Here are the Centre politicians who could take seats alongside Elisabeth Thand Ringqvist as Centre Party ministers."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:21+01:00"
       }
     },
     {
@@ -1405,15 +1724,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "This is how the center-right government's policy will look",
-        "summary": "Taxes are to be lowered for families with children and companies – and fuel prices are to be kept down, while..."
+        "title": "This is the centre-right government's policy",
+        "summary": "Tax is to be cut for families with children and businesses – and fuel prices kept down, while…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:21+01:00"
       }
     },
     {
@@ -1432,15 +1751,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "This is how the center-right government's policy will look",
-        "summary": "Taxes are to be lowered for families with children and companies – and fuel prices are to be kept down, while..."
+        "title": "This is the centre-right government's policy",
+        "summary": "Tax is to be cut for families with children and businesses – and fuel prices kept down, while…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:21+01:00"
       }
     },
     {
@@ -1459,15 +1778,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "”New government secures funding for psychiatry”",
-        "summary": "Minister for Social Affairs Jakob Forssmed writes that the deadlock in the government formation is the explanation for..."
+        "title": "\"New government secures funding for psychiatry\"",
+        "summary": "Social Affairs Minister Jakob Forssmed writes that the deadlock in the government formation is the explanation for…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:32+01:00"
       }
     },
     {
@@ -1486,15 +1805,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Leader: The Left talks about their own majority – haven't you seen Spain?",
-        "summary": "The Left dreams of mobilizing a left-wing majority that promotes left-wing politics untainted by liberals. That is precisely a dream."
+        "title": "Editorial: The left talks about its own majority – haven't you seen Spain?",
+        "summary": "The left dreams of mobilising a left-wing majority that pursues left-wing policy untainted by liberals. It is just a dream."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:32+01:00"
       }
     },
     {
@@ -1520,15 +1839,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Why does the Social Democrats never want to tackle tax fraud?",
+        "title": "Why do the Social Democrats never tackle fraud with tax money?",
         "summary": "This should be a priority issue for a party that always claims to stand on the side of the vulnerable, writes Hampus Magnusson (M)."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:42+01:00"
       }
     },
     {
@@ -1551,15 +1870,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Per Gudmundson: What happened while we were arguing about Tidö",
-        "summary": "The right, which for a long time has made a virtue of limited central power, is releasing the state's shackles."
+        "title": "Per Gudmundson: What happened while we argued about Tidö",
+        "summary": "The Right, which for a long time made a virtue of limited central power, is loosening the state's shackles."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:42+01:00"
       }
     },
     {
@@ -1587,42 +1906,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Adam Cwejman: Europe's Social Democrats have lost their grip on power",
-        "summary": "In the 1990s, an industrial worker and a civil servant in the big city could vote for the same party for the same reasons. Today, both have good reasons to vote for someone else."
+        "title": "Adam Cwejman: Europe's social democrats have lost their grip on power",
+        "summary": "In the 1990s, an industrial worker and a city office clerk could vote for the same party for the same reasons. Today both have good reasons to vote for someone else."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
-      }
-    },
-    {
-      "id": "eaf0a0e00a9c",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/GPayPl/tove-lifvendahl-har-last-fredrik-johanssons-vem-kan-gora-ett-bra-land-battre-maktskiftesvalet-1976",
-      "guid": "https://www.svd.se/a/GPayPl/tove-lifvendahl-har-last-fredrik-johanssons-vem-kan-gora-ett-bra-land-battre-maktskiftesvalet-1976?utm_medium=rss",
-      "published_at": "2026-12-02T05:00:00+01:00",
-      "fetched_at": "2026-12-02T05:15:40+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/ad7e9519-e55f-3192-bcb7-ee168882538d?format=auto&s=c00e7f400a7da04be0cc8a18f54d0215a155fbd5&w=450",
-      "sv": {
-        "title": "Lucka 2: Vem dagtingar med övertygelsen?",
-        "summary": "Centerpartiet gick vidare, medan Fälldin stod kvar på samma fläck.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Slot 2: Who bargains with conviction?",
-        "summary": "The Centre Party moved forward, while Fälldin remained in the same spot."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:42+01:00"
       }
     },
     {
@@ -1745,15 +2037,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Mohamsson's (L) 24 hours after the vote: ”Took all the oxygen”",
-        "summary": "CANTWELL on Mohamsson: ”Wild and cocky”"
+        "title": "Mohamsson (L) 24 hours after the vote: “Took all the oxygen”",
+        "summary": "CANTWELL on Mohamsson: “Overbearing and cocky”"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:44+01:00"
       }
     },
     {
@@ -5145,288 +5437,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T16:15:57+01:00"
-      }
-    },
-    {
-      "id": "3e4a49b20b95",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/tunga-c-profilen-om-avhoppet-tittat-valjarna-i-ogonen",
-      "guid": "https://www.dn.se/sverige/tunga-c-profilen-om-avhoppet-tittat-valjarna-i-ogonen/",
-      "published_at": "2026-11-30T16:03:06+01:00",
-      "fetched_at": "2026-11-30T16:15:46+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/48727dc3-23f8-418c-b5a0-ba9dc1d8ae16.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Tunga C-profilen om avhoppet: ”Tittat väljarna i ögonen”",
-        "summary": "Effie Kourlos slutar som distriktsordförande i C-fästet Jämtland. Hon är en av de tyngsta partiprofilerna som protesterar mot partiets högerval. – Vi har varit runt och knackat dörr, tittat väljarna i ögonen och lovat, säger hon.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Heavyweight Centre Party figure on the departure: \"Looked voters in the eye\"",
-        "summary": "Effie Kourlos is stepping down as district chair in the Centre Party stronghold Jämtland. She is one of the heaviest party profiles protesting the party's right-wing choice. – We have been out knocking on doors, looked voters in the eye and promised, she says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T16:15:57+01:00"
-      }
-    },
-    {
-      "id": "abbf5538e69b",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/r8glRe/svd-s-podd-politiken-ulf-kristersson-far-en-svag-regering",
-      "guid": "https://www.svd.se/a/r8glRe/svd-s-podd-politiken-ulf-kristersson-far-en-svag-regering?utm_medium=rss",
-      "published_at": "2026-11-30T16:01:20+01:00",
-      "fetched_at": "2026-11-30T16:15:46+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/6e40b31f-a082-38d5-9602-66a1afa85cbf?format=auto&s=ffc22bad8484fe1ab686a7fc7754fb431d97079a&w=1000",
-      "sv": {
-        "title": "Vem blir av med sin ministerpost?",
-        "summary": "PODD | Och vad ska Socialdmeokraterna göra för att vinna ett val?",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Who loses their ministerial post?",
-        "summary": "PODD | And what will the Social Democrats do to win an election?"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T16:15:57+01:00"
-      }
-    },
-    {
-      "id": "5db855330192",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9353056",
-      "guid": "rss:sr.se/article/9353056",
-      "published_at": "2026-11-30T15:54:00+01:00",
-      "fetched_at": "2026-11-30T16:01:17+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Lasses (C) röstade nej till Kristersson: ”Är väldigt, väldigt arg”",
-        "summary": "Riksdagen har nu godkänt moderatledaren Ulf Kristersson som statsminister. Vid omröstningen avstod två centerpartister och sju röstade nej. ”Först och främst är jag väldigt, väldigt arg”, säger Anna Lasses (C) till Ekot.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Lasses (C) voted no to Kristersson: “Am very, very angry”",
-        "summary": "The Riksdag has now approved Moderate leader Ulf Kristersson as prime minister. In the vote, two Centre Party members abstained and seven voted no. “First and foremost, I am very, very angry”, says Anna Lasses (C) to Ekot."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T16:01:28+01:00"
-      }
-    },
-    {
-      "id": "c4e7967cdc0d",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/asikt-och-debatt/ledare/sa-lange-s-tjurar-pa-laktaren-sitter-regeringen-sakert.162905fa-e617-56f9-b282-7269c2a4e6c7",
-      "guid": "162905fa-e617-56f9-b282-7269c2a4e6c7",
-      "published_at": "2026-11-30T15:47:50+01:00",
-      "fetched_at": "2026-11-30T16:30:34+01:00",
-      "category": "politics",
-      "feed_categories": [
-        "Ledare",
-        "Tagg: Socialdemokraterna",
-        "Tagg: Moderaterna",
-        "Tagg: Ulf Kristersson"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/e4db4a70-dc85-3642-a144-0ee5f140302d",
-      "sv": {
-        "title": "Håkan Boström: Så länge S tjurar på läktaren sitter regeringen säkert",
-        "summary": "Den nya Kristerssonregeringen har en starkare ställning än många vill inse.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Håkan Boström: As long as the Social Democrats sulk in the stands, the government sits securely",
-        "summary": "The new Kristersson government has a stronger position than many want to realise."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T16:30:39+01:00"
-      }
-    },
-    {
-      "id": "266ff5b56eb3",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9352989",
-      "guid": "rss:sr.se/article/9352989",
-      "published_at": "2026-11-30T15:47:00+01:00",
-      "fetched_at": "2026-11-30T16:01:17+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Ohlsson (C): Därför röstade jag emot partiet",
-        "summary": "Riksdagsledamoten Birgitta Ohlsson var en av de centerpartister som redan på förhand aviserat att hon skulle rösta rött i måndagendagens stasministeromröstning, vilket hon också gjorde.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Ohlsson (C): This is why I voted against the party",
-        "summary": "Riksdag member Birgitta Ohlsson was one of the Centre Party members who had announced in advance that she would vote red in Monday's prime ministerial vote, which she also did."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T16:01:28+01:00"
-      }
-    },
-    {
-      "id": "8f0a0a5f614e",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/insandare/nu-bryter-kristersson-definitivt-sitt-lofte-till-hedi-fried",
-      "guid": "https://www.dn.se/insandare/nu-bryter-kristersson-definitivt-sitt-lofte-till-hedi-fried/",
-      "published_at": "2026-11-30T15:45:58+01:00",
-      "fetched_at": "2026-11-30T16:01:18+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/924c9397-e167-4ab2-acf2-65bbec3d5d1a.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Insändare. Nu bryter Kristersson definitivt sitt löfte till Hédi Fried",
-        "summary": "INSÄNDARE. Moderatledarens löfte till en 95-årig förintelseöverlevare att inte samarbeta med SD gällde den sorts alliansregering som nu bildats. Det står alltså helt klart att Ulf Kristersson om inte förr, så åtminstone nu, bryter sitt löfte till Hédi Fried, skriver Jon Magnusson.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Letter. Now Kristersson definitively breaks his promise to Hédi Fried",
-        "summary": "LETTER. The Moderate leader's promise to a 95-year-old Holocaust survivor not to cooperate with the SD applied to the kind of alliance government that has now been formed. It is therefore quite clear that Ulf Kristersson, if not earlier then at least now, is breaking his promise to Hédi Fried, writes Jon Magnusson."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T16:01:28+01:00"
-      }
-    },
-    {
-      "id": "0d7c554b9ef4",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/2HZcOWioIZbd1TaRYtc1Co/de-vaegrade-slaeppa-fram-kristersson-inte-en-kampfraga",
-      "guid": "2HZcOWioIZbd1TaRYtc1Co",
-      "published_at": "2026-11-30T15:39:46+01:00",
-      "fetched_at": "2026-11-30T19:45:44+01:00",
-      "category": "politics",
-      "feed_categories": [
-        "Inrikes"
-      ],
-      "sv": {
-        "title": "De vägrade släppa fram Kristersson",
-        "summary": "Sju centerpartister röstade nej • Tonar ner konflikten",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "They refused to let Kristersson through",
-        "summary": "Seven Centre Party members voted no • Downplay the conflict"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T19:45:51+01:00"
-      }
-    },
-    {
-      "id": "2fdfe458d39b",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/yzR4Ga/magdalena-andersson-om-nya-regeringen-tido-2-som-nu-skapats",
-      "guid": "https://www.svd.se/a/yzR4Ga/magdalena-andersson-om-nya-regeringen-tido-2-som-nu-skapats?utm_medium=rss",
-      "published_at": "2026-11-30T15:35:29+01:00",
-      "fetched_at": "2026-11-30T15:45:46+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/06b7f66d-5fc3-3edf-ba82-feee13f57771?format=auto&s=3428763b531e4417af5ea234b9da6786eb1468d1&w=1000",
-      "sv": {
-        "title": "Dadgostar: ”Vi är inte deras mammor”",
-        "summary": "Ulf Kristersson får fortsätta som statsminister och bland de rödgröna är ilskan stor.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Dadgostar: \"We are not their mothers\"",
-        "summary": "Ulf Kristersson (M) will remain prime minister, and anger is high among the red-greens."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T15:45:56+01:00"
-      }
-    },
-    {
-      "id": "59aa8273ff42",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/nu-star-andersson-infor-ett-svart-val-for-kristersson-behover-henne",
-      "guid": "f7eed038-381c-428d-b75b-37aa5c4305c5",
-      "published_at": "2026-11-30T15:33:58+01:00",
-      "fetched_at": "2026-11-30T15:45:50+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/bfbc6667-6a79-4c96-a922-922287c06d45.jpeg?width=600",
-      "sv": {
-        "title": "Nu står Andersson inför ett svårt val – för Kristersson behöver henne",
-        "summary": "Den 30 november 2021 var historisk. Då tillträdde Magdalena Andersson formellt som Sveriges första kvinnliga statsminister. På dagen fem år senare röstar riksdagen fram Ulf Kristersson – trots ett valresultat som talade emot honom. Nu står förloraren Andersson inför en knivig balansgång.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Now Andersson faces a difficult choice – because Kristersson needs her",
-        "summary": "30 November 2021 was historic. That is when Magdalena Andersson formally took office as Sweden's first female prime minister. On the fifth anniversary to the day, the Riksdag elects Ulf Kristersson – despite an election result that spoke against him. Now loser Andersson faces a tricky balancing act."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T15:45:56+01:00"
-      }
-    },
-    {
-      "id": "bb7e6eed693d",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/politik/centerpartisterna-som-rostade-nej-till-ulf-kristersson-m.22ef8c34-b341-5d7b-99c5-2ec068d67929",
-      "guid": "22ef8c34-b341-5d7b-99c5-2ec068d67929",
-      "published_at": "2026-11-30T15:31:00+01:00",
-      "fetched_at": "2026-11-30T16:01:21+01:00",
-      "category": "politics",
-      "feed_categories": [
-        "Politik",
-        "Tagg: Centerpartiet",
-        "Tagg: Regering och riksdag",
-        "Tagg: Politik"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/0a91ecf5-29f8-33d7-beb2-631e0c5b49b2",
-      "sv": {
-        "title": "Centerpartisterna som röstade nej till Kristersson (M) som statsminister",
-        "summary": "Tidigare partiledaren följde inte partilinjen • Två tryckte gult.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Centre Party members who voted no to Kristersson (M) as prime minister",
-        "summary": "Former party leader did not follow the party line • Two pressed yellow."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T16:01:28+01:00"
       }
     }
   ]

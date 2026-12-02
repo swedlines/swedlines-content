@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:01:28+01:00",
+  "generated_at": "2026-12-02T22:45:58+01:00",
   "count": 200,
   "items": [
     {
@@ -18,14 +18,14 @@
       },
       "en": {
         "title": "Vilma Andersson's words in interrogation: Fascinated by death",
-        "summary": "Vilma Andersson states in an interrogation that he has felt a fascination for \"necro\" since his late teens. Ahead of the murder in Rönninge, he scouted Skogskyrkogården and called funeral homes pretending to be grieving."
+        "summary": "In interrogation, Vilma Andersson says he has felt a fascination with “nekro” since his late teens. Ahead of the murder in Rönninge, he scouted Skogskyrkogården and called funeral homes, pretending to be mourners."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:08+01:00"
       }
     },
     {
@@ -43,42 +43,71 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Police searching for masturbator",
+        "title": "Police search for onanist",
         "summary": "Alarm in Enköping"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:08+01:00"
       }
     },
     {
-      "id": "2c3d49f415a3",
+      "id": "521925b3c48d",
       "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/ARlpaz/kaos-pa-historiska-hem-efter-afterwork",
-      "guid": "https://www.aftonbladet.se/nyheter/a/ARlpaz/kaos-pa-historiska-hem-efter-afterwork?utm_medium=rss",
-      "published_at": "2026-12-02T21:14:38+01:00",
-      "fetched_at": "2026-12-02T21:15:57+01:00",
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/3s9IS4uuG7JRe5j3jSYvbw/rederiet-foersvarar-besaettningen-klarar-oss-inte-utan-ryssar",
+      "guid": "3s9IS4uuG7JRe5j3jSYvbw",
+      "published_at": "2026-12-02T21:13:25+01:00",
+      "fetched_at": "2026-12-02T21:15:58+01:00",
       "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/b1257a12-f4cd-3785-9156-d84937495db0?format=auto&s=98c7ac2f97400d612e85656ecdb7a27522f26aaf&w=1000",
+      "feed_categories": [
+        "/"
+      ],
       "sv": {
-        "title": "Ägarstrid på mäklarfirman efter stökig afterwork",
-        "summary": "Mäklarfirmans vd: ”Grundlösa anklagelser”",
-        "summary_origin": "feed"
+        "title": "Rederiet försvarar besättningen: ”Klarar oss inte utan ryssar”",
+        "summary": "Kustbevakningen och polisen kontrollerade det rysskopplade lastfartyget HAV Germanica på tisdagen efter att det lagt till i Oskarshamn. Även Transportstyrelsen gjorde en egen så kallad ”hamnstatskontroll” av fartyget.",
+        "summary_origin": "truncated"
       },
       "en": {
-        "title": "Ownership dispute at real estate firm after rowdy afterwork",
-        "summary": "The real estate firm's CEO: \"Groundless accusations\""
+        "title": "Shipping company defends crew: “We can't manage without Russians”",
+        "summary": "The Coast Guard and police inspected the Russia-linked cargo ship HAV Germanica on Tuesday after it docked in Oskarshamn. The Swedish Transport Agency also carried out its own so-called port state control of the vessel."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:08+01:00"
+      }
+    },
+    {
+      "id": "990c7c9ff421",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/M53E35/stralsakerhetsmyndigheten-anmaler-sig-sjalv-till-sapo",
+      "guid": "https://www.svd.se/a/M53E35/stralsakerhetsmyndigheten-anmaler-sig-sjalv-till-sapo?utm_medium=rss",
+      "published_at": "2026-12-02T19:54:29+01:00",
+      "fetched_at": "2026-12-02T20:01:16+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/446dbf70-f122-3a47-bbd2-0694c8f99570?format=auto&s=2e82d652b940f642c90f7ae1f7925a71fd145852&w=1000",
+      "sv": {
+        "title": "Myndighet anmäler sig själv till Säpo",
+        "summary": "Strålsäkerhetsmyndigheten har anmält sig själv till Säkerhetspolisen. Myndigheten kallar det en…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Authority reports itself to Säpo",
+        "summary": "The Radiation Safety Authority has reported itself to the Security Service (Säpo). The authority calls it a…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:16:31+01:00"
       }
     },
     {
@@ -96,15 +125,42 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Suspected of forcing women to make sex films on Onlyfans",
-        "summary": "Through threats, violence, and isolation, the two men from Uppsala are suspected of having forced women to make sex films for, among other things, Onlyfans for several years. The men – who were wanted in October and November – have now been arrested in Spain."
+        "title": "Suspected of forcing women to make sex films for Onlyfans",
+        "summary": "Through threats, violence and isolation, the two men from Uppsala are alleged to have forced women to make sex films for, among others, Onlyfans over several years. The men – who were wanted in October and November – have now been arrested in Spain."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:40+01:00"
+      }
+    },
+    {
+      "id": "8d9efcefe8ce",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/1vnm9G/tord-69-deltog-i-sokinsatsen-i-ronninge-sa-djupt-tragiskt",
+      "guid": "https://www.aftonbladet.se/nyheter/a/1vnm9G/tord-69-deltog-i-sokinsatsen-i-ronninge-sa-djupt-tragiskt?utm_medium=rss",
+      "published_at": "2026-12-02T18:35:52+01:00",
+      "fetched_at": "2026-12-02T18:45:46+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/3d60b4d5-a7b1-3250-96dc-cc18b07c520c?format=auto&s=713e29db628bee79b2435fd082bde33154b2e8aa&w=1000",
+      "sv": {
+        "title": "Tord, 69, deltog i sökinsatsen i Rönninge: ”Så djupt tragiskt”",
+        "summary": "Tord, 69, sökte efter My ✓ ”Mardrömmar”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Tord, 69, took part in the search operation in Rönninge: “So deeply tragic”",
+        "summary": "Tord, 69, searched for My ✓ “Nightmares”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:16:40+01:00"
       }
     },
     {
@@ -123,15 +179,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Colleague asked Vilma Andersson to seek help days before the murder",
-        "summary": "Colleague: \"My thoughts were racing\""
+        "title": "Colleague urged Vilma Andersson to seek help days before the murder",
+        "summary": "Colleague: “Kept spinning in my mind”"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:40+01:00"
       }
     },
     {
@@ -150,15 +206,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Spread fake spike with sports journalist – convicted",
-        "summary": "A man in his 60s is sentenced to prison for spreading offensive and AI-generated images..."
+        "title": "Spread fake porn with sports journalist – convicted",
+        "summary": "A man in his 60s is sentenced to prison for spreading degrading and AI-generated images…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:40+01:00"
       }
     },
     {
@@ -177,15 +233,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Reports: Woman suspected of being kidnapped and assaulted",
-        "summary": "The woman's relatives were allegedly extorted"
+        "title": "Reports: Woman suspected of having been kidnapped and assaulted",
+        "summary": "The woman's relatives are said to have been extorted"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:40+01:00"
       }
     },
     {
@@ -204,15 +260,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Vilma Andersson planned break-ins in cold storage for the deceased",
-        "summary": "The suspected murderer Vilma Andersson says in police interrogations that she planned to break into facilities where the deceased are stored. But the plans fell through because they were all alarmed. ”A couple of times I actually parked the car and sneaked in, but it is locked and such”, she says in interrogation."
+        "title": "Vilma Andersson planned break-in to cold room for the dead",
+        "summary": "Suspected murderer Vilma Andersson says in a police interview that she planned to break into facilities where the dead are kept. But the plans were abandoned because they were all alarmed. “A couple of times I actually parked the car and snuck in, but it's locked and stuff”, she says in the interview."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:01+01:00"
       }
     },
     {
@@ -231,15 +287,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Three remanded in custody for murder in hotel room",
-        "summary": "Three men are remanded in custody suspected of the murder of a woman who was found dead in a hotel room this weekend, announces..."
+        "title": "Three remanded over murder in hotel room",
+        "summary": "Three men have been remanded in custody on suspicion of murdering a woman found dead in a hotel room over the weekend, reports…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:24+01:00"
       }
     },
     {
@@ -257,15 +313,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Details that stand out in the murder investigation in Rönninge",
-        "summary": "The purchases, the SOS alarm, and the notes. The preliminary investigation into the murder of the 25-year-old woman in Rönninge is now complete. Through the suspect's own notes and technical evidence, the police have been able to map the sequence of events. In the video, we go through five interesting parts of the police investigation."
+        "title": "The details that stand out in the murder investigation in Rönninge",
+        "summary": "The purchases, the SOS alarm and the notes. The preliminary investigation into the murder of the 25-year-old woman in Rönninge is now complete. Through the suspect's own notes and technical evidence, police have been able to map the sequence of events. In the video we go through five interesting parts of the police investigation."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:24+01:00"
       }
     },
     {
@@ -291,10 +347,10 @@
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:24+01:00"
       }
     },
     {
@@ -312,15 +368,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Here Vilma Andersson is arrested – the thermal camera shows",
-        "summary": "The police had been surveilling Vilma Andersson for several hours. Finally, he was arrested – in the process of burying body parts, according to the indictment. \"Vilma was holding a spade at the time,\" writes one of the police officers who struck against the suspected murderer."
+        "title": "Here Vilma Andersson is arrested – thermal camera shows",
+        "summary": "Police had kept Vilma Andersson under surveillance for several hours. Eventually he was arrested – in the act of burying body parts, according to the charges. \"Vilma was holding a spade then\", writes one of the officers who moved in on the suspected murderer."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:34+01:00"
       }
     },
     {
@@ -339,15 +395,42 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "The battle over the count's billions: ”They were his closest relatives”",
-        "summary": "Hans-Gabriel Trolle Wachtmeister knew what he was doing, until the very end. On Wednesday, the von Blixen-Finecke couple responded. – The image painted of the count being a passive puppet has no support in the evidence, says their lawyer Johan Frih."
+        "title": "The fight over the count's billions: \"They were his closest relatives\"",
+        "summary": "Hans-Gabriel Trolle Wachtmeister knew what he was doing, until the very end. On Wednesday the couple von Blixen-Finecke responded. – The picture painted that the count was a passive puppet has no support in the evidence, says their lawyer Johan Frih."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:34+01:00"
+      }
+    },
+    {
+      "id": "8e55ebc7eb90",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/varlden/over-560-misstankta-gangmedlemmar-infor-ratta-i-el-salcador",
+      "guid": "https://www.dn.se/varlden/over-560-misstankta-gangmedlemmar-infor-ratta-i-el-salcador/",
+      "published_at": "2026-12-02T16:21:48+01:00",
+      "fetched_at": "2026-12-02T16:31:05+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/e608a55e-d347-45ba-a55b-4cd89f3e19be.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Över 560 misstänkta gängmedlemmar inför rätta i El Salvador",
+        "summary": "Från Latinamerikas största fängelse följer hundratals fängslade rättegången på videolänk. Samtidigt som regeringen lyfter fram att gängvåldet slagits tillbaka varnar kritiker för att rättssäkerheten i El Salvador urholkas.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Over 560 suspected gang members stand trial in El Salvador",
+        "summary": "From Latin America's largest prison, hundreds of imprisoned people follow the trial by video link. While the government highlights that gang violence has been pushed back, critics warn that legal certainty in El Salvador is being eroded."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:17:34+01:00"
       }
     },
     {
@@ -366,15 +449,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Infamous landlord forced to pay back over half a million",
-        "summary": "The resident of Göteborg won against the landlord's tricks"
+        "title": "Notorious landlord ordered to repay over half a million",
+        "summary": "Göteborg resident wins against the landlord's tricks"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:45+01:00"
       }
     },
     {
@@ -393,14 +476,14 @@
       },
       "en": {
         "title": "Man in Sörmland convicted of aggravated animal cruelty",
-        "summary": "A man in Sörmland has been convicted of aggravated animal cruelty and violations of the law on feed and animal products, according to a verdict from Nyköping district court on Wednesday."
+        "summary": "A man in Sörmland is convicted of aggravated animal cruelty and violating the Act on Feed and Animal Products, the Nyköping District Court announced in a judgment on Wednesday."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:45+01:00"
       }
     },
     {
@@ -418,15 +501,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Man in Skellefteå suspected of threatening MP politician – with a headshot: ”Want to see us dead”",
-        "summary": "A man in his 65s from Skellefteå municipality is suspected of making death threats against MP politicians Janine Alm Ericson and Daniel Helldén on social media. According to the indictment, he wrote: Headshot! Several magazines!"
+        "title": "Man in Skellefteå suspected of threatening Green Party politician – with gunshot: \"Want to see us dead\"",
+        "summary": "A man in his 65s from Skellefteå municipality is suspected of having threatened Green Party politicians Janine Alm Ericson and Daniel Helldén with death on social media. According to the charges, he wrote: Gunshot! Several magazines!"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:45+01:00"
       }
     },
     {
@@ -446,14 +529,14 @@
       },
       "en": {
         "title": "Man charged with death threats against Ebba Busch",
-        "summary": "A man in his 35s residing in western Sweden is charged with having made death threats against the Christian Democrats' leader Ebba Busch. The man is alleged to have written ”Ebba Busch shall be killed!” on August 18 in a comment to a post the KD leader published on Instagram."
+        "summary": "A man in his mid-30s based in western Sweden is charged with making death threats against Christian Democrats leader Ebba Busch. The man allegedly wrote \"Ebba busch ska dödas!\" in a comment on a post the KD leader published on Instagram on 18 August."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:54+01:00"
       }
     },
     {
@@ -472,14 +555,14 @@
       },
       "en": {
         "title": "Woman seriously injured – aggravated assault in Huskvarna",
-        "summary": "A woman was taken to the hospital with serious injuries after being assaulted in Huskvarna. A suspect was arrested shortly after the incident."
+        "summary": "A woman was taken to hospital with serious injuries after being assaulted in Huskvarna. A suspected perpetrator was arrested shortly after the incident."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:54+01:00"
       }
     },
     {
@@ -504,15 +587,42 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Customs warns of poison-tipped ecstasy tablets",
+        "title": "Customs warns of poisoned ecstasy tablets",
         "summary": "The substance can cause fatal circulatory collapse."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:54+01:00"
+      }
+    },
+    {
+      "id": "d005b728bc51",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/lMEvVM/vilma-andersson-kande-agg-mot-kvinnor-hundra-procent",
+      "guid": "https://www.aftonbladet.se/nyheter/a/lMEvVM/vilma-andersson-kande-agg-mot-kvinnor-hundra-procent?utm_medium=rss",
+      "published_at": "2026-12-02T14:32:30+01:00",
+      "fetched_at": "2026-12-02T14:45:48+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/638c29e2-d764-399a-8743-8d993ba42d2f?format=auto&s=d8c9cb0ac76f39a389b7f7241ade2c93efadd9c8&w=1000",
+      "sv": {
+        "title": "Vilma Andersson kände agg mot kvinnor: ”Hundra procent”",
+        "summary": "Kände agg mot kvinnor ✓ Anteckningarna",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Vilma Andersson felt animosity towards women: \"One hundred percent\"",
+        "summary": "Felt animosity towards women ✓ The notes"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:17:54+01:00"
       }
     },
     {
@@ -532,10 +642,10 @@
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:54+01:00"
       }
     },
     {
@@ -554,15 +664,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Customs warns of laced ecstasy tablets",
-        "summary": "The Customs Agency has seized ecstasy tablets that have proven to be laced with the toxic substance…"
+        "title": "Customs warns of spiked ecstasy tablets",
+        "summary": "Customs has seized ecstasy tablets found to be spiked with the toxic substance…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:54+01:00"
       }
     },
     {
@@ -581,15 +691,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Customs warns of laced ecstasy tablets",
-        "summary": "The Customs Agency has seized ecstasy tablets that have proven to be laced with the toxic substance…"
+        "title": "Customs warns of spiked ecstasy tablets",
+        "summary": "Customs has seized ecstasy tablets found to be spiked with the toxic substance…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:54+01:00"
       }
     },
     {
@@ -611,14 +721,14 @@
       },
       "en": {
         "title": "Customs warns: Poison found in ecstasy",
-        "summary": "The Customs Agency has made a large seizure of ecstasy tablets from the Netherlands. After analysis, the substance PMMA was found in the tablets. – PMMA is a substance that chemically resembles MDMA, but it is much more toxic and harder to dose."
+        "summary": "Customs has made a large seizure of ecstasy tablets from the Netherlands. After analysis, the substance PMMA was found in the tablets. – PMMA is a substance that is chemically reminiscent of MDMA, but it is much more toxic and harder to dose."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:16+01:00"
       }
     },
     {
@@ -636,15 +746,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "The warning: Spiked MDMA tablets in Sweden",
-        "summary": "The Customs Service has made its first major raid where PMMA was found instead of MDMA in ecstasy tablets. Now they want to warn users. – It is much more toxic and harder to dose, says Jenny Åberg, an expert at the Customs Service laboratory."
+        "title": "Warning: Spiked MDMA tablets in Sweden",
+        "summary": "Customs has made its first large seizure in which PMMA was found instead of MDMA in ecstasy tablets. Now it wants to warn users. – It is much more toxic and harder to dose, says Jenny Åberg, an expert at Customs' laboratory."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:16+01:00"
       }
     },
     {
@@ -665,15 +775,15 @@
         "summary_origin": "truncated"
       },
       "en": {
-        "title": "Warning: Fraudsters sending cunning package SMS after Black Week",
-        "summary": "With many people waiting for their package deliveries at the same time, the opportunities for fraudsters to deceive via SMS increase. The SMS messages can appear to come from well-known transport companies where the recipient is urged to pay a small fee, confirm their address, or click a link to ”track a package”."
+        "title": "Alert: Fraudsters send cunning parcel texts after Black Week",
+        "summary": "With many people waiting for parcel deliveries at the same time, fraudsters' chances of tricking people via text message increase. The texts can appear to come from well-known transport companies, where the recipient is asked to pay a small fee, confirm their address or click a link to “track a parcel”."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:16+01:00"
       }
     },
     {
@@ -692,15 +802,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Man charged with death threats against Ebba Busch",
-        "summary": "A man in western Sweden is being charged with having made death threats against the KD leader Ebba Busch on social media, writes DN."
+        "title": "Man charged over death threats against Ebba Busch",
+        "summary": "A man in western Sweden has been charged with making death threats against Christian Democrat leader Ebba Busch on social media, DN reports."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:16+01:00"
       }
     },
     {
@@ -716,14 +826,14 @@
         "title": "Man åtalas för dödshot mot Ebba Busch"
       },
       "en": {
-        "title": "Man charged with death threats against Ebba Busch"
+        "title": "Man charged over death threats against Ebba Busch"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:16+01:00"
       }
     },
     {
@@ -742,15 +852,41 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Man charged with death threats against Ebba Busch",
-        "summary": "A man in western Sweden is being charged with making death threats against the Christian Democrats leader Ebba Busch on social media, writes DN."
+        "title": "Man charged over death threats against Ebba Busch",
+        "summary": "A man in western Sweden has been charged with making death threats against Christian Democrat leader Ebba Busch on social media, DN reports."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:16+01:00"
+      }
+    },
+    {
+      "id": "9ef000a670a0",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9cc44b11-b2ce-4f60-8312-51a0e5927e02",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=9cc44b11-b2ce-4f60-8312-51a0e5927e02",
+      "published_at": "2026-12-02T13:26:39+01:00",
+      "fetched_at": "2026-12-02T13:31:26+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Skola i Nordanstig brann – två elever misstänks",
+        "summary": "Håller förhör",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "School in Nordanstig burned – two pupils suspected",
+        "summary": "Being questioned"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:18:40+01:00"
       }
     },
     {
@@ -769,15 +905,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Alternative perpetrator identified in Brattås case",
-        "summary": "The defense in the high-profile double murder in Brattås in 2005 identifies an alternative perpetrator in the court of appeal. A new DNA match places the man, who after the murders was convicted of attacking a person with an axe, at the crime scene."
+        "title": "Alternative perpetrator pointed out in the Brattås case",
+        "summary": "The defence in the high-profile Brattås double murder of 2005 points to an alternative perpetrator in the court of appeal. A new DNA match places the man, who was convicted after the murders of attacking a person with an axe, at the crime scene."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:40+01:00"
       }
     },
     {
@@ -795,15 +931,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Drunk man caused chaos in stairwell in Umeå – tried to strike members of the public",
-        "summary": "A drunk and intoxicated man in his 20s caused chaos in a stairwell in Ålidhem, Umeå. He yanked on doors and tried to strike two men who intervened. – He was causing trouble there, says Elin Andersson, press spokesperson for the police in the northern region."
+        "title": "Drunk man goes on robbing spree in stairwell in Umeå – tries to hit bystanders",
+        "summary": "An intoxicated and impaired man in his 20s was robbing people in a stairwell in Ålidhem in Umeå. He yanked at doors and tried to hit two men who intervened. “He was making a mess there,” says Elin Andersson, press spokesperson for the police in region nord."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:40+01:00"
       }
     },
     {
@@ -823,14 +959,14 @@
       },
       "en": {
         "title": "Alternative perpetrator identified in Brattås case",
-        "summary": "The defense in the high-profile double murder in Brattås in 2005 identifies an alternative perpetrator in…"
+        "summary": "The defence in the high-profile 2005 Brattås double murder points to an alternative perpetrator in…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:59+01:00"
       }
     },
     {
@@ -850,14 +986,14 @@
       },
       "en": {
         "title": "Alternative perpetrator identified in Brattås case",
-        "summary": "The defense in the high-profile double murder in Brattås in 2005 identifies an alternative perpetrator in…"
+        "summary": "The defence in the high-profile 2005 Brattås double murder points to an alternative perpetrator in…"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:18:59+01:00"
       }
     },
     {
@@ -875,15 +1011,15 @@
         "summary_origin": "truncated"
       },
       "en": {
-        "title": "The indictment: Vilma Andersson's murder manual in the notebook",
-        "summary": "In Vilma Andersson's home, the police find a notebook. Inside is a \"murder manual\" with everything he should consider and what the perfect victim should look like – \"a girl who is pretty, alone, adult\". The body is to be dumped in a lake, deep."
+        "title": "Charges: Vilma Andersson's murder manual in notebook",
+        "summary": "Police find a notebook in Vilma Andersson's home. In it is a ”murder manual” with everything he should consider and what the perfect victim should look like – ”a girl who is pretty, alone, adult”. The body is to be dumped in a lake, deep."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:24+01:00"
       }
     },
     {
@@ -902,15 +1038,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Balaclava in underwear – birthmark revealed the MFF supporter",
-        "summary": "The balaclava was in Malmö FF's colors. The shirt said Supras. But what could convict a 19-year-old Malmö resident for violating the mask ban was located further down. A birthmark on the left calf. He wonders himself how many other calves the police have checked."
+        "title": "Balaclava in the underpants – birthmark exposed the MFF supporter",
+        "summary": "The balaclava was in Malmö FF's colours. The sweater said Supras. But what could convict a 19-year-old Malmö resident of violating the mask ban was further down: a birthmark on the left calf. He himself wonders how many other calves the police have checked."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:24+01:00"
       }
     },
     {
@@ -929,15 +1065,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "The prosecutor: The films show Vilma Andersson's preparations",
-        "summary": "Here Vilma Andersson prepares herself"
+        "title": "Prosecutor: The films show Vilma Andersson's preparations",
+        "summary": "Here Vilma Andersson prepares"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:24+01:00"
       }
     },
     {
@@ -956,15 +1092,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Arson attack against church: ”It is like war here”",
+        "title": "Arson attack on church: \"This is war here\"",
         "summary": "Violence is increasing in the area"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:34+01:00"
       }
     },
     {
@@ -982,15 +1118,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Suspected murderer Vilma Andersson on name change",
-        "summary": "From Robin to Hampus to Vilma Andersson. In interrogation, the 27-year-old charged with murder talks about his name changes. \"I thought it sounded good,\" he says – and responds to the connection to another high-profile case."
+        "title": "Suspected murderer Vilma Andersson on the name change",
+        "summary": "From Robin to Hampus to Vilma Andersson. In interrogation, the 27-year-old charged with murder talks about his name changes. \"I thought it sounded good,\" he says – and responds to the link to another high-profile case."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:44+01:00"
       }
     },
     {
@@ -1008,15 +1144,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Three suspects requested to be remanded in custody for hotel murder",
-        "summary": "A woman was found dead at a hotel in central Stockholm on Sunday. Now, three men are requested to be remanded in custody suspected of murdering her. Two additional persons are suspects but remain at large."
+        "title": "Three men sought remanded in custody over hotel murder",
+        "summary": "A woman was found dead in a hotel in central Stockholm on Sunday. Three men are now being sought remanded in custody as suspects in her murder. Two more people are suspects but have been released."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:19:44+01:00"
       }
     },
     {
@@ -1034,15 +1170,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Three suspects for hotel murder requested to be remanded in custody",
+        "title": "Three requested remanded in custody on suspicion of hotel murder",
         "summary": "Woman found dead in room"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:05+01:00"
       }
     },
     {
@@ -1058,14 +1194,14 @@
         "title": "Tre häktas för hotellmord"
       },
       "en": {
-        "title": "Three remanded in custody for hotel murder"
+        "title": "Three Remanded in Custody Over Hotel Murder"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:23+01:00"
       }
     },
     {
@@ -1084,15 +1220,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Several requested to be remanded in custody for hotel murder",
+        "title": "Several Requested to Be Remanded in Custody Over Hotel Murder",
         "summary": "Woman found dead in central Stockholm"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:23+01:00"
       }
     },
     {
@@ -1110,15 +1246,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Three people requested to be remanded in custody suspected of hotel murder in Stockholm",
-        "summary": "Early Sunday morning, a woman was found dead at a hotel in central Stockholm. Now, three people are requested to be remanded in custody on probable grounds suspected of murder."
+        "title": "Three People Requested Remanded in Custody on Suspicion of Hotel Murder in Stockholm",
+        "summary": "Early Sunday morning a woman was found dead in a hotel in central Stockholm. Three people are now requested remanded in custody on probable cause, suspected of murder."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:23+01:00"
       }
     },
     {
@@ -1136,15 +1272,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Suspicion: Here Vilma Andersson prepares to commit murder",
-        "summary": "Gloves, shovel, and duct tape. On images from surveillance cameras, one can follow Vilma Andersson's preparations for murder."
+        "title": "Suspicion: Here Vilma Andersson Prepares to Commit Murder",
+        "summary": "Gloves, spade and duct tape. Surveillance camera footage shows Vilma Andersson’s murder preparations."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:23+01:00"
       }
     },
     {
@@ -1162,15 +1298,15 @@
         "summary_origin": "truncated"
       },
       "en": {
-        "title": "Suspicions regarding Vilma Andersson's plan: Female victim without witnesses",
-        "summary": "Vilma Andersson stood in the middle of the night waiting for his victim, filled with the fantasy of killing a young woman. Equipped with cable ties and a hammer, he went on the attack."
+        "title": "Suspicions about Vilma Andersson's plan: Female victim without witnesses",
+        "summary": "Vilma Andersson stood in the middle of the night waiting for his victim, driven by the fantasy of killing a young woman. Equipped with cable ties and a hammer, he attacked."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:33+01:00"
       }
     },
     {
@@ -1194,15 +1330,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Bangs in Uddevalla – suspected aggravated weapons offense",
-        "summary": "Several patrols were on site and police cars were parked along the road in a residential area."
+        "title": "Bangs in Uddevalla – suspected aggravated weapons offence",
+        "summary": "Several patrols have been on site and police cars have been parked along the road in a residential area."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:20:52+01:00"
       }
     },
     {
@@ -1223,15 +1359,15 @@
         "summary_origin": "truncated"
       },
       "en": {
-        "title": "After Kalla fakta's investigation – police want to see legislative change",
-        "summary": "In Kalla fakta's latest investigation ”Fakebook”, flaws are revealed in the ownership company Meta's new system intended to stop fraudulent ads. When reporters design obvious fake ads for several fictitious companies, only 4 out of a total of 40 ads are stopped in the pre-check."
+        "title": "After Kalla fakta investigation – police want law change",
+        "summary": "Kalla fakta's latest investigation “Fakebook” reveals shortcomings in the new system from parent company Meta meant to stop scam ads. When reporters design obvious scam ads for several fictitious companies, only 4 of a total of 40 ads are stopped in pre-screening."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:12+01:00"
       }
     },
     {
@@ -1254,10 +1390,10 @@
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:21+01:00"
       }
     },
     {
@@ -1284,15 +1420,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "He led the project – now it is being investigated by the police",
-        "summary": "He led the project at the University of Göteborg which was stopped following suspicions of aggravated embezzlement."
+        "title": "He led the project – now being investigated by police",
+        "summary": "He led the project at Göteborgs universitet that was halted after suspicions of aggravated embezzlement."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:32+01:00"
       }
     },
     {
@@ -1319,15 +1455,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Sida stops million-SEK grants to the University of Göteborg – police investigating aggravated embezzlement",
-        "summary": "First, employees sounded the alarm about strange transactions, then Sida stopped its annual payments of SEK 40 million. A police investigation is now underway."
+        "title": "Sida halts SEK 40 million grant to Göteborgs Universitet – police investigate aggravated embezzlement",
+        "summary": "First, employees raised the alarm over strange transactions; then Sida stopped its annual payments of 40 million. A police investigation is now under way."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:32+01:00"
       }
     },
     {
@@ -1345,15 +1481,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "New DNA trace: Man convicted of aggravated axe attack – a few years after the Brattås murders",
-        "summary": "The police never linked the cases because the new DNA trace from Brattås had not yet been secured. The man who has now been linked to the double murder was convicted a few years later of aggravated assault. He had then attempted to strike a person in the head with an axe."
+        "title": "New DNA lead: Man convicted of aggravated axe attack – a few years after the Brattås murders",
+        "summary": "Police never linked the cases, because the new DNA lead from Brattås had not yet been secured. The man who has now been linked to the double murder was convicted a few years later of aggravated assault. He then tried to hit a person in the head with an axe."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:32+01:00"
       }
     },
     {
@@ -1372,14 +1508,14 @@
       },
       "en": {
         "title": "Famous murderer arrested – after naked attack on police",
-        "summary": "Rudy Guede was convicted of the murder of Meredith Kercher in Italy in 2007. On Sunday, he was arrested again – after attacking police while naked. – Three of them had to be taken to the hospital, says the police spokesperson."
+        "summary": "Rudy Guede was convicted of the murder of Meredith Kercher in Italy in 2007. On Sunday he was arrested again – after attacking police while naked. – Three of them had to be taken to hospital, says the police spokesperson."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:42+01:00"
       }
     },
     {
@@ -1398,15 +1534,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Police employee charged – looked up neighbors",
-        "summary": "An employee at the Swedish Police Authority in Luleå is charged with data breach after having, on 37 occasions, performed..."
+        "title": "Police employee charged – checked up on neighbours",
+        "summary": "An employee of the Police Authority in Luleå is charged with data intrusion after having done… on 37 occasions."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:42+01:00"
       }
     },
     {
@@ -1863,15 +1999,15 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "EXTRA: Vilma Andersson charged for the kidnapping murder",
+        "title": "EXTRA: Vilma Andersson charged with the kidnapping murder",
         "summary": "Caught on camera"
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:21:44+01:00"
       }
     },
     {
@@ -5281,139 +5417,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T20:01:19+01:00"
-      }
-    },
-    {
-      "id": "7aed92e2d3fb",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/staffanstorp/schackklubben-var-en-tackmantel-dolde-illegal-poker-for-hoga-belopp",
-      "guid": "67677ca2-b144-4a16-8ba7-7501bee90195",
-      "published_at": "2026-11-28T19:00:00+01:00",
-      "fetched_at": "2026-11-28T19:15:47+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/ded44c22-b6d3-43e0-92c8-c90a1e828b83.png?width=600",
-      "sv": {
-        "title": "”Schackklubben” var en täckmantel – dolde illegal poker för höga belopp",
-        "summary": "Elva pokerspelare och nära 150 000 i kontanter. Polisen hamnade av en slump hos en schackklubb i Staffanstorp där nätterna fylldes av kortspel för höga belopp.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "\"Chess club\" was a front – concealed illegal poker for high stakes",
-        "summary": "Eleven poker players and close to 150,000 in cash. By chance, police ended up at a chess club in Staffanstorp where nights were filled with card games for high stakes."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T19:15:52+01:00"
-      }
-    },
-    {
-      "id": "75a4d1986baa",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0c1e23c1-756c-4dad-83da-be29f59b4737",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0c1e23c1-756c-4dad-83da-be29f59b4737",
-      "published_at": "2026-11-28T18:47:09+01:00",
-      "fetched_at": "2026-11-28T19:01:08+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "”Roadrage” på E18 – två personer började slåss",
-        "summary": "Polisen: ”Rök de ihop när de klev ur bilen”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "“Roadrage” on the E18 – two people start fighting",
-        "summary": "Police: “They went at each other as soon as they got out of the car”"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T19:01:12+01:00"
-      }
-    },
-    {
-      "id": "de6a4e6dfe0e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/nazistiska-aktivklubb-sverige--marscherar-genom-stockholm",
-      "guid": "https://www.expressen.se/nyheter/sverige/nazistiska-aktivklubb-sverige--marscherar-genom-stockholm/",
-      "published_at": "2026-11-28T16:04:50+01:00",
-      "fetched_at": "2026-11-28T16:15:46+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Nazistiska Aktivklubb Sverige marscherar genom Stockholm",
-        "summary": "Nazistiska Aktivklubb ska marschera genom Stockholm. Polisen har förberett sig med en extra resurs och drönare i luften. – Vi vet att demonstrationen väcker oro, säger Ola Österling på Stockholmspolisen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Nazi Activist Club Sweden marches through Stockholm",
-        "summary": "Nazi Activist Club Sweden is set to march through Stockholm. The police have prepared with an extra resource and drones in the air. \"We know the demonstration is causing concern,\" says Ola Österling of the Stockholm Police."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T16:15:53+01:00"
-      }
-    },
-    {
-      "id": "1b304d8fd862",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/varlden/26-skoldpaddor-beslagtagna-i-tullen-pa-amsterdams-flygplats",
-      "guid": "https://www.dn.se/varlden/26-skoldpaddor-beslagtagna-i-tullen-pa-amsterdams-flygplats/",
-      "published_at": "2026-11-28T15:46:05+01:00",
-      "fetched_at": "2026-11-28T16:01:10+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/9fc5d703-a1de-42a5-94c7-7b79d31fb46d.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "26 sköldpaddor beslagtagna i tullen på Amsterdams flygplats",
-        "summary": "I ett incheckat bagage på Amsterdams flygplats gjorde tullpersonalen på lördagen ett ovanligt fynd: 26 sköldpaddor. Ägaren till väskan, en man på väg från Mexiko till Hongkong, har gripits.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "26 turtles seized by customs at Amsterdam airport",
-        "summary": "In checked luggage at Amsterdam airport, customs officers made an unusual find on Saturday: 26 turtles. The owner of the bag, a man travelling from Mexico to Hong Kong, has been arrested."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T16:01:18+01:00"
-      }
-    },
-    {
-      "id": "c0ccc24e1963",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/M5RGlo/sweden-aslam-gripen-i-bangladesh",
-      "guid": "https://www.aftonbladet.se/nyheter/a/M5RGlo/sweden-aslam-gripen-i-bangladesh?utm_medium=rss",
-      "published_at": "2026-11-28T13:44:55+01:00",
-      "fetched_at": "2026-11-28T13:45:46+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/912a3094-13cd-3e02-ae92-095ed0fba066?format=auto&s=7566e2af4ddffe23b848907aab7d2f080dcd8716&w=1000",
-      "sv": {
-        "title": "”Sweden Aslam” gripen i Bangladesh",
-        "summary": "Fast på flygplatsen",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "“Sweden Aslam” arrested in Bangladesh",
-        "summary": "Caught at the airport"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T13:45:58+01:00"
       }
     }
   ]

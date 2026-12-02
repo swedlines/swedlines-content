@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-02T22:01:28+01:00",
+  "generated_at": "2026-12-02T22:45:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f991d508fe52",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/lME9Xo/naturhistoriska-riksmuseet-har-kopt-meteoriten-for-en-miljon",
+      "guid": "https://www.aftonbladet.se/nyheter/a/lME9Xo/naturhistoriska-riksmuseet-har-kopt-meteoriten-for-en-miljon?utm_medium=rss",
+      "published_at": "2026-12-02T21:34:29+01:00",
+      "fetched_at": "2026-12-02T21:45:46+01:00",
+      "category": "other",
+      "image_url": "https://akamai.vgc.no/v2/images/ec8459df-c71c-37ef-b3dc-ab5fa9b650e3?format=auto&s=cc67e60f6a5243d132522dd18fcfe4f8817f039c&w=1000",
+      "sv": {
+        "title": "Omtvistad meteorit kostade en miljon kronor",
+        "summary": "Har köpt omtvistade meteoriten ✓ Drar ner rejält",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Disputed meteorite cost one million kronor",
+        "summary": "Has bought the disputed meteorite ✓ Drops sharply"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:16:08+01:00"
+      }
+    },
     {
       "id": "39aff6a70653",
       "schema_version": 1,
@@ -17,41 +44,42 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "December 2: Don't miss today's news",
-        "summary": "Sources contradict the C-leader's burglary plans in cold rooms for the dead and – here are the news you must not miss from today."
+        "title": "2 December: Don't miss today's news",
+        "summary": "Sources contradict the C leader's break-in plans in cold storage for the dead – and here is the news you must not miss from today."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:16:08+01:00"
       }
     },
     {
-      "id": "8ceca3156175",
+      "id": "8e8a69612adb",
       "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/jonkoping/maxa-ledigheten-2027-sa-ska-du-ta-semester-for-flest-lediga-dagar",
-      "guid": "https://www.svt.se/nyheter/lokalt/jonkoping/maxa-ledigheten-2027-sa-ska-du-ta-semester-for-flest-lediga-dagar",
-      "published_at": "2026-12-02T18:00:04+01:00",
-      "fetched_at": "2026-12-02T18:15:43+01:00",
+      "source": "dn",
+      "url": "https://www.dn.se/mat-dryck/elin-peters-svarar-vilken-ar-den-mest-irriterande-krogtrenden-just-nu",
+      "guid": "https://www.dn.se/mat-dryck/elin-peters-svarar-vilken-ar-den-mest-irriterande-krogtrenden-just-nu/",
+      "published_at": "2026-12-02T18:12:13+01:00",
+      "fetched_at": "2026-12-02T18:15:44+01:00",
       "category": "other",
+      "image_url": "https://static.bonniernews.se/ba/76bc683b-9972-4fe1-8581-9f0e0b405cf8.jpeg?io=1&width=1000",
       "sv": {
-        "title": "Maxa ledigheten 2027 – planera semestern för flest lediga dagar",
-        "summary": "I år har det varit okej för de som vill ha maximal ledighet på minst antal semesterdagar. Många av de röda dagarna har inträffat på vardagar. Men 2027 ser det lite värre ut och det kommer att krävas en del planering.",
+        "title": "Elin Peters svarar: Vilken är den mest irriterande krogtrenden just nu?",
+        "summary": "DN:s matredaktör Elin Peters svarar på frågor om matvett, krogrätt och god etikett.",
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Maximize time off in 2027 – plan your holiday for the most days off",
-        "summary": "This year has been fine for those who want maximum time off with the minimum number of vacation days. Many of the red days have occurred on weekdays. But 2027 looks a bit worse and will require some planning."
+        "title": "Elin Peters answers: What is the most annoying restaurant trend right now?",
+        "summary": "DN food editor Elin Peters answers questions on food sense, restaurant etiquette and good manners."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:01+01:00"
       }
     },
     {
@@ -70,15 +98,266 @@
         "summary_origin": "feed"
       },
       "en": {
-        "title": "Letter. Noted by DN readers on December 2",
-        "summary": "LETTER. Dagens Nyheter readers share their views on the situation in Sweden and the world, as well as DN's content on Wednesday, December 2."
+        "title": "Letter. Noted by DN's readers on 2 December",
+        "summary": "LETTER. Dagens Nyheter's readers give their view of the situation in Sweden and the world, as well as DN's content on Wednesday 2 December."
       },
       "translation": {
         "status": "done",
-        "provider": "ollama",
-        "model": "gemma4:26b",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:28:56+01:00"
+        "translated_at": "2026-12-02T22:17:24+01:00"
+      }
+    },
+    {
+      "id": "9242951a1aad",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/kultur/ola-andersson-bort-med-skarmtvanget-i-stockholm",
+      "guid": "https://www.dn.se/kultur/ola-andersson-bort-med-skarmtvanget-i-stockholm/",
+      "published_at": "2026-12-02T15:14:29+01:00",
+      "fetched_at": "2026-12-02T15:15:51+01:00",
+      "category": "other",
+      "image_url": "https://static.bonniernews.se/ba/e4b905fc-04aa-4e52-b478-954656c8fa28.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Ola Andersson: Bort med skärmtvånget i Stockholm",
+        "summary": "Skärmar i tunnelbanan, skärmar på gatorna. Det är inte mobilen som är det stora problemet – utan reklamskyltarna, skriver Ola Andersson.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Ola Andersson: Get rid of the screen obsession in Stockholm",
+        "summary": "Screens in the metro, screens on the streets. It is not the mobile phone that is the big problem – but the advertising signs, writes Ola Andersson."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:17:45+01:00"
+      }
+    },
+    {
+      "id": "fd876c58b3e8",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/QroQOq/zaid-raddade-livet-pa-soren-traffas-igen",
+      "guid": "https://www.aftonbladet.se/nyheter/a/QroQOq/zaid-raddade-livet-pa-soren-traffas-igen?utm_medium=rss",
+      "published_at": "2026-12-02T14:44:42+01:00",
+      "fetched_at": "2026-12-02T14:45:48+01:00",
+      "category": "other",
+      "image_url": "https://akamai.vgc.no/v2/images/8849e6ea-ba92-3645-9153-68b94676ba14?format=auto&s=2fbec9ff8653463ecab9170916bc15d7f1bc2264&w=1000",
+      "sv": {
+        "title": "Zaid räddade livet på Sören – träffas igen",
+        "summary": "Mitt i kaoset ✓ ”Den här mannen ska inte dö”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Zaid saved Sören's life – to meet again",
+        "summary": "Amid the chaos ✓ \"Den här mannen ska inte dö\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:17:54+01:00"
+      }
+    },
+    {
+      "id": "3e420972c0d5",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/sverige/marina-ferhatovic-jag-sag-en-stjarna-i-ett-fonster-och-blev-arg",
+      "guid": "https://www.dn.se/sverige/marina-ferhatovic-jag-sag-en-stjarna-i-ett-fonster-och-blev-arg/",
+      "published_at": "2026-12-02T12:38:10+01:00",
+      "fetched_at": "2026-12-02T12:45:41+01:00",
+      "category": "other",
+      "image_url": "https://static.bonniernews.se/ba/77a929d6-ed29-48d1-81b0-e1c8ac68ce67.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Marina Ferhatovic: ”Jag såg en stjärna i ett fönster och blev arg”",
+        "summary": "Jag kom att tänka på min första vinter i Göteborg, då hela stan var insnöad och alla fönster i Kortedala hade röda ljusstakar i trä. Det kändes som en saga – tills jag mitt i natten väcktes av skrik från gatan.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Marina Ferhatovic: ”I saw a star in a window and got angry”",
+        "summary": "I thought of my first winter in Göteborg, when the whole city was snowed in and every window in Kortedala had red wooden candle holders. It felt like a fairy tale – until I was woken in the middle of the night by screams from the street."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:18:59+01:00"
+      }
+    },
+    {
+      "id": "e58c3773a4bf",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyhetsshowen/tjobbe-kommer-inte-passa-in.d94ef3bb-1406-5a66-9fd0-d69813082551",
+      "guid": "d94ef3bb-1406-5a66-9fd0-d69813082551",
+      "published_at": "2026-12-02T11:35:29+01:00",
+      "fetched_at": "2026-12-02T11:59:15+01:00",
+      "category": "other",
+      "feed_categories": [
+        "Nyhetsshowen",
+        "Tagg: Nyhetsshowen"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/29b4f039-52f5-3458-b3f1-b55653d4a135",
+      "sv": {
+        "title": "Nyhetsshowen 2 december: ”Tjobbe kommer inte passa in”",
+        "summary": "Nyhetsshowen 2 december: Mette Fredriksen vill inte ha ”folkutbyte”, AI-genererad julmarknad i Cornwall och varför passar schimpansen Tjobbe inte in?",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The news show on 2 December: \"Tjobbe won't fit in\"",
+        "summary": "The news show on 2 December: Mette Fredriksen does not want \"folk exchange\", an AI-generated Christmas market in Cornwall and why does the chimpanzee Tjobbe not fit in?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:19:34+01:00"
+      }
+    },
+    {
+      "id": "232516ba88ee",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/hon-sa-ja-sekunder-senare-kom-katastrofen",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/hon-sa-ja-sekunder-senare-kom-katastrofen",
+      "published_at": "2026-12-02T11:14:05+01:00",
+      "fetched_at": "2026-12-02T11:16:06+01:00",
+      "category": "other",
+      "sv": {
+        "title": "På en sekund förstörs allting",
+        "summary": "Strandfrieriet i Kalifornien förvandlas till en mardröm • ”Brutalt”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Everything is destroyed in a second",
+        "summary": "The beach proposal in California turns into a nightmare • \"Brutal\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:19:34+01:00"
+      }
+    },
+    {
+      "id": "22a95b1e6317",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/bknLGg/vilma-anderssons-ord-om-uppvaxten",
+      "guid": "https://www.aftonbladet.se/nyheter/a/bknLGg/vilma-anderssons-ord-om-uppvaxten?utm_medium=rss",
+      "published_at": "2026-12-02T10:59:31+01:00",
+      "fetched_at": "2026-12-02T11:01:19+01:00",
+      "category": "other",
+      "image_url": "https://akamai.vgc.no/v2/images/164d2d6a-82cd-3c54-9034-ffa131d0bf39?format=auto&s=e5c8abfecb127a8e80a4f9601a4c6439c269a643&w=1000",
+      "sv": {
+        "title": "Orden om egna uppväxten: Känt sig annorlunda",
+        "summary": "Rekade vid bårhus ✓ ”Lite av ett beroende”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The words about their own upbringing: Felt different",
+        "summary": "Worked at a morgue ✓ \"A bit of an addiction\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:19:44+01:00"
+      }
+    },
+    {
+      "id": "5059a17e97de",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/kultur/sanna-ingen-vill-traffa-en-chef-i-badrock",
+      "guid": "https://www.dn.se/kultur/sanna-ingen-vill-traffa-en-chef-i-badrock/",
+      "published_at": "2026-12-02T07:30:00+01:00",
+      "fetched_at": "2026-12-02T07:30:59+01:00",
+      "category": "other",
+      "image_url": "https://static.bonniernews.se/ba/b1d20e05-0937-4830-aef4-769d600b7fa0.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Sanna: Ingen vill träffa en chef i badrock",
+        "summary": "I hotellhissen och bastun pågår ett tyst samspel: vi ser – men låtsas inte göra det. I dag är Sanna på hotell i Warszawa och låtsas att hon inte förstår franska.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Sanna: Nobody wants to meet a boss in a bathrobe",
+        "summary": "In the hotel lift and sauna a silent interplay is under way: we see each other – but pretend not to. Today Sanna is at a hotel in Warsaw pretending she doesn't understand French."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:20:52+01:00"
+      }
+    },
+    {
+      "id": "1bc3e46b716c",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/asikt-och-debatt/fria-ord/tji-fick-jag-nar-jag-skulle-fa-min-gava-efter-25-ars-tjanst-i-vgr.4da27560-d1e8-53e0-ae3f-e7b75a5ce6e4",
+      "guid": "4da27560-d1e8-53e0-ae3f-e7b75a5ce6e4",
+      "published_at": "2026-12-02T05:00:00+01:00",
+      "fetched_at": "2026-12-02T05:31:04+01:00",
+      "category": "other",
+      "feed_categories": [
+        "Fria ord",
+        "Tagg: Västra Götalandsregionen",
+        "Tagg: Arbetsgivare"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/c24cfafe-661c-3444-8b04-8e50ab6c98e9",
+      "sv": {
+        "title": "Tji fick jag när jag skulle få min gåva efter 25 års tjänst i VGR",
+        "summary": "De kanske hade gjort bättre nytta genom att ge budgetutrymme för att bjuda 30 000 medarbetare på ett enkelt julbord! skriver insändarskribenten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Nothing came of my gift after 25 years of service at VGR",
+        "summary": "They could have done more good by providing budget room to treat 30,000 employees to a simple Christmas buffet! writes the letter writer."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:21:42+01:00"
+      }
+    },
+    {
+      "id": "eaf0a0e00a9c",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/GPayPl/tove-lifvendahl-har-last-fredrik-johanssons-vem-kan-gora-ett-bra-land-battre-maktskiftesvalet-1976",
+      "guid": "https://www.svd.se/a/GPayPl/tove-lifvendahl-har-last-fredrik-johanssons-vem-kan-gora-ett-bra-land-battre-maktskiftesvalet-1976?utm_medium=rss",
+      "published_at": "2026-12-02T05:00:00+01:00",
+      "fetched_at": "2026-12-02T05:15:40+01:00",
+      "category": "other",
+      "image_url": "https://akamai.vgc.no/v2/images/ad7e9519-e55f-3192-bcb7-ee168882538d?format=auto&s=c00e7f400a7da04be0cc8a18f54d0215a155fbd5&w=450",
+      "sv": {
+        "title": "Lucka 2: Vem dagtingar med övertygelsen?",
+        "summary": "Centerpartiet gick vidare, medan Fälldin stod kvar på samma fläck.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Door 2: Who haggles with conviction?",
+        "summary": "The Centre Party advanced, while Fälldin stayed put on the same spot."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-02T22:21:42+01:00"
       }
     },
     {
@@ -5293,275 +5572,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-21T21:40:02+01:00"
-      }
-    },
-    {
-      "id": "3d1e70ccf210",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/21-november-har-ar-dagens-nyheter",
-      "guid": "https://www.dn.se/sverige/21-november-har-ar-dagens-nyheter/",
-      "published_at": "2026-11-21T21:03:40+01:00",
-      "fetched_at": "2026-11-21T21:15:43+01:00",
-      "category": "other",
-      "sv": {
-        "title": "21 november: Här är dagens nyheter",
-        "summary": "Fartyg attackerat i finska viken, rysk direktkanal avslöjad och snart dyrare att tanka – här är nyheterna du inte får missa från dagen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "21 November: Here are today's news",
-        "summary": "Ship attacked in the Gulf of Finland, Russian direct channel exposed and fuel soon more expensive – here is the news you must not miss from the day."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T21:15:52+01:00"
-      }
-    },
-    {
-      "id": "d8a2d033f0ef",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/ost/robotar-kampade-mot-varandra-pa-linkopings-universitet",
-      "guid": "https://www.svt.se/nyheter/lokalt/ost/robotar-kampade-mot-varandra-pa-linkopings-universitet",
-      "published_at": "2026-11-21T16:35:35+01:00",
-      "fetched_at": "2026-11-21T16:45:41+01:00",
-      "category": "other",
-      "sv": {
-        "title": "Robotar kämpade mot varandra på Linköpings universitet",
-        "summary": "Under lördagen avgjordes årets Battle Bots Sweden i A-huset på Linköpings universitet. Små robotar kämpade mot varandra i matcher som avgörs på tre minuter eller knockout.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Robots fought each other at Linköping University",
-        "summary": "On Saturday, this year's Battle Bots Sweden was decided in the A-building at Linköping University. Small robots fought each other in matches decided after three minutes or by knockout."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T16:45:50+01:00"
-      }
-    },
-    {
-      "id": "cde75922b7c4",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/d796jj/ny-lag-ska-skydda-kvinnor-far-stark-kritik-ingen-skillnad",
-      "guid": "https://www.aftonbladet.se/nyheter/a/d796jj/ny-lag-ska-skydda-kvinnor-far-stark-kritik-ingen-skillnad?utm_medium=rss",
-      "published_at": "2026-11-21T15:43:46+01:00",
-      "fetched_at": "2026-11-21T15:45:44+01:00",
-      "category": "other",
-      "image_url": "https://akamai.vgc.no/v2/images/219bb26a-af33-35c2-b646-c1fe6084cc41?format=auto&s=0c7548556b5597c9340b0f104463e95b4f57fb02&w=1000",
-      "sv": {
-        "title": "Det osynliga våldet – och kampen för att stoppa det",
-        "summary": "Ska skydda kvinnor ✓ Experter skeptiska",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The Invisible Violence – and the Fight to Stop It",
-        "summary": "Meant to protect women ✓ Experts skeptical"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T15:45:49+01:00"
-      }
-    },
-    {
-      "id": "95d3437e79fd",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/familj/minnesord-om-christer-schildt",
-      "guid": "8aa2b004-3d17-4983-8568-b1a740c5c0fa",
-      "published_at": "2026-11-21T11:30:00+01:00",
-      "fetched_at": "2026-11-21T11:31:03+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/57741a2e-6c54-49a3-88c6-fd5cfef0678b.jpeg?width=600",
-      "sv": {
-        "title": "Minnesord om Christer Schildt",
-        "summary": "Christer Schildt, Löberöd, har avlidit i en ålder av 81 år.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Obituary for Christer Schildt",
-        "summary": "Christer Schildt, Löberöd, has died at the age of 81."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T11:31:08+01:00"
-      }
-    },
-    {
-      "id": "48bf0e5e5064",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/skane/listan-arets-mest-gnistrande-julmarknader-i-sydvastra-skane",
-      "guid": "1f33d3f5-42cc-43b9-a9d7-dc7577c0718f",
-      "published_at": "2026-11-21T11:00:00+01:00",
-      "fetched_at": "2026-11-21T11:01:16+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/46071ff5-989f-444c-bc2c-c35ac820d8e1.jpeg?width=600",
-      "sv": {
-        "title": "Listan: årets mest gnistrande julmarknader i sydvästra Skåne",
-        "summary": "Tomtar, spettekaka och halmbockar tar över sydvästra Skåne i juletid. Här hittar du marknaderna som lockar i Malmö och Lund med omnejd – plus några längre bort som kan vara värda en utflykt.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "List: this year's most dazzling Christmas markets in southwestern Skåne",
-        "summary": "Elves, spettekaka and straw goats take over southwestern Skåne at Christmastime. Here are the markets that attract visitors in Malmö and Lund and surroundings, plus a few farther away that may be worth a trip."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T11:01:21+01:00"
-      }
-    },
-    {
-      "id": "269e7daf657a",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/insandare/regler-gor-att-jag-tappat-lusten-for-att-bli-svensk",
-      "guid": "https://www.dn.se/insandare/regler-gor-att-jag-tappat-lusten-for-att-bli-svensk/",
-      "published_at": "2026-11-21T10:12:52+01:00",
-      "fetched_at": "2026-11-21T10:15:45+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/2cc5a099-6bfa-4695-a1d7-c5290863e02b.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Insändare. Regler gör att jag tappat lusten för att bli svensk",
-        "summary": "INSÄNDARE. Reglerna för medborgarskap begränsar invandrares rätt att lämna landet i mer än 42 dagar per år. För varje ny förnedring som invandrare utsätts för blir jag mer övertygad om att mitt mål inte längre är att bli svensk medborgare, skriver gymnasieläraren Ben Grimm.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Letter: Rules have made me lose the desire to become Swedish",
-        "summary": "LETTER. The rules for citizenship restrict immigrants' right to leave the country for more than 42 days per year. With each new humiliation that immigrants are subjected to, I become more convinced that my goal is no longer to become a Swedish citizen, writes upper secondary school teacher Ben Grimm."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T10:15:53+01:00"
-      }
-    },
-    {
-      "id": "2e1273f5fd8b",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/lund/fel-forbjuda-ai-i-skolan",
-      "guid": "0d789bd8-5210-4c2a-8d0d-95a0e6badb2d",
-      "published_at": "2026-11-21T10:10:00+01:00",
-      "fetched_at": "2026-11-21T10:15:48+01:00",
-      "category": "other",
-      "sv": {
-        "title": "Fel förbjuda AI i skolan",
-        "summary": "Att förbjuda är enkelt. Att undervisa kräver kunskap, ansvar och professionellt omdöme. Det senare bör politikerna lämna åt lärarna. Det skriver dagens insändarskribent med anledning av kommunens beslut att begränsa AI i grundskolan.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Wrong to ban AI in school",
-        "summary": "Banning is easy. Teaching requires knowledge, responsibility and professional judgement. The latter politicians should leave to teachers. Today's letter writer says so in response to the municipality's decision to restrict AI in compulsory school."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T10:15:53+01:00"
-      }
-    },
-    {
-      "id": "f0d4f4abc8b6",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/kMJG09/vgd",
-      "guid": "https://www.aftonbladet.se/nyheter/a/kMJG09/vgd?utm_medium=rss",
-      "published_at": "2026-11-21T09:55:48+01:00",
-      "fetched_at": "2026-11-21T10:01:12+01:00",
-      "category": "other",
-      "image_url": "https://akamai.vgc.no/v2/images/eae4fc82-485b-31fe-9f55-cd495a8bf28e?format=auto&s=2af34b22cce4a9f664521873d8f6882d2101a285&w=1000",
-      "sv": {
-        "title": "Vgd?",
-        "summary": "CHATTA ✓ Snålblåst ✓ Hemmamys ✓ Jobb",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "What are you up to?",
-        "summary": "CHAT ✓ Thrifty ✓ Cozy at home ✓ Work"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T10:01:26+01:00"
-      }
-    },
-    {
-      "id": "8f5479546ec3",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/insandare/stromavbrott-maste-ge-ekonomisk-ersattning",
-      "guid": "https://www.dn.se/insandare/stromavbrott-maste-ge-ekonomisk-ersattning/",
-      "published_at": "2026-11-21T09:45:57+01:00",
-      "fetched_at": "2026-11-21T10:01:11+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/02c09de6-435d-43c1-b97d-3e2b13f7e8c6.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Insändare. Strömavbrott måste ge ekonomisk ersättning",
-        "summary": "INSÄNDARE. Statliga Vattenfalls beslut att ta bort avbrottsersättningen lämnar kunderna i sticket. Ekonomiska drivkrafter och tydliga kvalitetskrav skulle sannolikt ge nätägarna starkare skäl att förebygga problemen, skriver husägaren Göran Dahlström i Värmdö kommun utanför Stockholm.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Letter. Power outages must bring financial compensation",
-        "summary": "LETTER. State-owned Vattenfall's decision to remove outage compensation leaves customers in the lurch. Economic incentives and clear quality requirements would likely give grid owners stronger reasons to prevent the problems, writes homeowner Göran Dahlström in Värmdö municipality outside Stockholm."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T10:01:26+01:00"
-      }
-    },
-    {
-      "id": "fa06ea6c5d45",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/Ovq0a7QFJXbsczmHA9qXE/svensk-norsk-polisstation-spraengde-internationell-toyota-liga",
-      "guid": "Ovq0a7QFJXbsczmHA9qXE",
-      "published_at": "2026-11-21T08:04:18+01:00",
-      "fetched_at": "2026-11-21T08:15:42+01:00",
-      "category": "other",
-      "feed_categories": [
-        "Inrikes"
-      ],
-      "sv": {
-        "title": "Unika polisstationen sprängde internationell Toyota-liga",
-        "summary": "Polisstationen ligger mitt på riksgränsen mellan värmländska Eda och norska Eidskog. Den ena halvan av byggnaden ligger i Sverige och den andra långsidan i Norge. Eftersom statistiken bara sträcker sig ett år tillbaka finns inga tidigare siffror att jämföra med.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Unique police station blew up international Toyota league",
-        "summary": "The police station sits right on the national border between Värmland's Eda and Norway's Eidskog. One half of the building is in Sweden and the long side on the other is in Norway. Because the statistics only go back one year, there are no earlier figures to compare with."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T08:15:48+01:00"
       }
     }
   ]

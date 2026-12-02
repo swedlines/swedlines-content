@@ -1,5 +1,2843 @@
 {
-  "generated_at": "2026-12-02T22:01:28+01:00",
-  "count": 0,
-  "stories": []
+  "generated_at": "2026-12-02T22:45:58+01:00",
+  "count": 30,
+  "stories": [
+    {
+      "id": "d0915eeafc03",
+      "source_count": 9,
+      "sources": [
+        "sr",
+        "expressen",
+        "svt",
+        "di",
+        "tv4",
+        "svd",
+        "sydsvenskan",
+        "dn",
+        "gp"
+      ],
+      "first_published_at": "2026-12-02T00:06:00+01:00",
+      "last_published_at": "2026-12-02T11:53:00+01:00",
+      "lead": {
+        "id": "d0915eeafc03",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9354204",
+        "guid": "rss:sr.se/article/9354204",
+        "published_at": "2026-12-02T00:06:00+01:00",
+        "fetched_at": "2026-12-02T00:15:48+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Finansmannen Warren Buffet är död",
+          "summary": "Finansmannen och filantropen Warren Buffet är död, rapporterar CNBC. Han blev 96 år gammal.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Financier Warren Buffett is dead",
+          "summary": "Financier and philanthropist Warren Buffett is dead, reports CNBC. He was 96 years old."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T00:15:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "898835c1b3cf",
+          "source": "gp",
+          "url": "https://www.gp.se/ekonomi/warren-buffetts-basta-rad-om-ekonomi.2bded98e-92ea-59a7-b30e-0452333f2a11",
+          "published_at": "2026-12-02T11:53:00+01:00",
+          "sv": {
+            "title": "Råden som gjorde Warren Buffett rik"
+          },
+          "en": {
+            "title": "The advice that made Warren Buffett rich"
+          }
+        },
+        {
+          "id": "798960b3ae70",
+          "source": "svd",
+          "url": "https://www.svd.se/a/xJ3OJG/warren-buffett-ar-dod-sa-sorjs-han-av-finansprofiler",
+          "published_at": "2026-12-02T11:50:57+01:00",
+          "sv": {
+            "title": "Profilernas lärdomar från Buffett: ”Goda råd”"
+          },
+          "en": {
+            "title": "Profiles' lessons from Buffett: ”Good advice”"
+          }
+        },
+        {
+          "id": "85d6ff81fae9",
+          "source": "di",
+          "url": "https://www.di.se/ditv/borsmorgon/per-h-borjesson-om-buffett-en-fantastisk-garning",
+          "published_at": "2026-12-02T10:54:23+01:00",
+          "sv": {
+            "title": "Per H Börjesson om Buffett: En fantastisk gärning"
+          },
+          "en": {
+            "title": "Per H Börjesson on Buffett: A fantastic achievement"
+          }
+        },
+        {
+          "id": "31e4ac7afbdc",
+          "source": "di",
+          "url": "https://www.di.se/ledare/glom-aldrig-buffett",
+          "published_at": "2026-12-02T10:49:10+01:00",
+          "sv": {
+            "title": "Glöm aldrig Buffett"
+          },
+          "en": {
+            "title": "Never forget Buffett"
+          }
+        },
+        {
+          "id": "489204700ea5",
+          "source": "di",
+          "url": "https://www.di.se/debatt/buffett-gjorde-det-enkla-svarslaget",
+          "published_at": "2026-12-02T10:09:22+01:00",
+          "sv": {
+            "title": "Buffett gjorde det enkla svårslaget"
+          },
+          "en": {
+            "title": "Buffett made the hard-to-beat easy"
+          }
+        },
+        {
+          "id": "ed7e9bdf5f3b",
+          "source": "di",
+          "url": "https://www.di.se/ditv/borsmorgon/hagstromer-minns-buffett-ovarderlig",
+          "published_at": "2026-12-02T09:14:57+01:00",
+          "sv": {
+            "title": "Hagströmer minns Buffett: Ovärderlig"
+          },
+          "en": {
+            "title": "Hagströmer Recalls Buffett: Invaluable"
+          }
+        },
+        {
+          "id": "24e6c2658d8d",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/en-enorm-inspiration-for-svenska-investerare-djupt-saknad",
+          "published_at": "2026-12-02T09:11:20+01:00",
+          "sv": {
+            "title": "En enorm inspiration för svenska investerare: ”Djupt saknad”"
+          },
+          "en": {
+            "title": "A huge inspiration for Swedish investors: \"Deeply missed\""
+          }
+        },
+        {
+          "id": "df51328c186a",
+          "source": "di",
+          "url": "https://www.di.se/ditv/borsmorgon/investeraren-om-buffett-han-ar-redan-saknad",
+          "published_at": "2026-12-02T08:59:30+01:00",
+          "sv": {
+            "title": "Investeraren om Buffett: Han är redan saknad"
+          },
+          "en": {
+            "title": "Investor on Buffett: He is already missed"
+          }
+        },
+        {
+          "id": "cd9bdcfbdd1a",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/ingmar-neveus-buffett-var-en-sorts-kapitalist-som-knappt-finns-langre-i-usa",
+          "published_at": "2026-12-02T08:37:20+01:00",
+          "sv": {
+            "title": "Ingmar Nevéus: Buffett var en sorts kapitalist som knappt finns längre i USA"
+          },
+          "en": {
+            "title": "Ingmar Nevéus: Buffett was a kind of capitalist that hardly exists anymore in the USA"
+          }
+        },
+        {
+          "id": "fabacfce8cb7",
+          "source": "di",
+          "url": "https://www.di.se/ditv/morgonkoll/morgonkoll-warren-buffett-har-dott-blev-96-ar-gammal",
+          "published_at": "2026-12-02T07:56:57+01:00",
+          "sv": {
+            "title": "Morgonkoll: Warren Buffett har dött – blev 96 år gammal"
+          },
+          "en": {
+            "title": "Morning check: Warren Buffett has died – aged 96"
+          }
+        },
+        {
+          "id": "1ee41b602d25",
+          "source": "di",
+          "url": "https://www.di.se/ditv/nyheter/warren-buffett-har-dott-blev-96-ar-gammal",
+          "published_at": "2026-12-02T06:23:20+01:00",
+          "sv": {
+            "title": "Warren Buffett har dött – blev 96 år gammal"
+          },
+          "en": {
+            "title": "Warren Buffett has died – aged 96"
+          }
+        },
+        {
+          "id": "930f85156da3",
+          "source": "di",
+          "url": "https://www.di.se/ditv/nyheter/warren-buffet-har-dott-blev-96-ar-gammal",
+          "published_at": "2026-12-02T06:19:29+01:00",
+          "sv": {
+            "title": "Warren Buffet har dött – blev 96 år gammal"
+          },
+          "en": {
+            "title": "Warren Buffett has died – aged 96"
+          }
+        },
+        {
+          "id": "e05bcaa56488",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/bill-gates-om-buffett-en-mentor",
+          "published_at": "2026-12-02T06:06:05+01:00",
+          "sv": {
+            "title": "Bill Gates om Buffett: En mentor"
+          },
+          "en": {
+            "title": "Bill Gates on Buffett: A mentor"
+          }
+        },
+        {
+          "id": "d40538833e80",
+          "source": "svd",
+          "url": "https://www.svd.se/a/vkA6Vm/bill-gates-om-buffett-en-mentor",
+          "published_at": "2026-12-02T02:36:35+01:00",
+          "sv": {
+            "title": "Bill Gates om Buffett: En mentor"
+          },
+          "en": {
+            "title": "Bill Gates on Buffett: A mentor"
+          }
+        },
+        {
+          "id": "d586ae476a1c",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/warren-buffetts-liv-i-10-siffror",
+          "published_at": "2026-12-02T01:29:29+01:00",
+          "sv": {
+            "title": "Warren Buffetts liv i 10 siffror"
+          },
+          "en": {
+            "title": "Warren Buffett's life in 10 numbers"
+          }
+        },
+        {
+          "id": "9ab2f3dd6c06",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/warren-buffett-var-girig-nar-andra-ar-radda",
+          "published_at": "2026-12-02T01:15:40+01:00",
+          "sv": {
+            "title": "Warren Buffett: ”Var girig när andra är rädda”"
+          },
+          "en": {
+            "title": "Warren Buffett: \"Be greedy when others are fearful\""
+          }
+        },
+        {
+          "id": "6e8b459da22f",
+          "source": "gp",
+          "url": "https://www.gp.se/ekonomi/warren-buffett-dod-var-lange-en-av-varldens-rikaste.16d4d6e7-625a-5ff5-a581-ca7d4c34e99e",
+          "published_at": "2026-12-02T00:32:15+01:00",
+          "sv": {
+            "title": "Finansmannen Warren Buffett är död – blev 96 år"
+          },
+          "en": {
+            "title": "Financier Warren Buffett is dead – aged 96"
+          }
+        },
+        {
+          "id": "2289c314bc1b",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/warren-buffett-dod-var-lange-en-av-varldens-rikaste.16d4d6e7-625a-5ff5-a581-ca7d4c34e99e",
+          "published_at": "2026-12-02T00:32:15+01:00",
+          "sv": {
+            "title": "Finansmannen Warren Buffett är död – blev 96 år"
+          },
+          "en": {
+            "title": "Financier Warren Buffett dies – aged 96"
+          }
+        },
+        {
+          "id": "cdd302a5594d",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/warren-buffett-ar-dod-blev-96-ar",
+          "published_at": "2026-12-02T00:29:56+01:00",
+          "sv": {
+            "title": "Warren Buffett är död – blev 96 år"
+          },
+          "en": {
+            "title": "Warren Buffett is dead – aged 96"
+          }
+        },
+        {
+          "id": "b5b05f0018b1",
+          "source": "dn",
+          "url": "https://www.dn.se/ekonomi/warren-buffett-ar-dod-blev-96-ar",
+          "published_at": "2026-12-02T00:29:56+01:00",
+          "sv": {
+            "title": "Warren Buffett är död – blev 96 år"
+          },
+          "en": {
+            "title": "Warren Buffett is dead – aged 96"
+          }
+        },
+        {
+          "id": "ca96dcc93999",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/warren-buffett-ar-dod",
+          "published_at": "2026-12-02T00:15:44+01:00",
+          "sv": {
+            "title": "Warren Buffett är död"
+          },
+          "en": {
+            "title": "Warren Buffett is dead"
+          }
+        },
+        {
+          "id": "acbcfb030510",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/warren-buffett-ar-dod",
+          "published_at": "2026-12-02T00:14:47+01:00",
+          "sv": {
+            "title": "Warren Buffett är död"
+          },
+          "en": {
+            "title": "Warren Buffett is dead"
+          }
+        },
+        {
+          "id": "ea9fd7a2c2b6",
+          "source": "di",
+          "url": "https://www.di.se/live/warren-buffett-ar-dod",
+          "published_at": "2026-12-02T00:13:27+01:00",
+          "sv": {
+            "title": "Warren Buffett är död"
+          },
+          "en": {
+            "title": "Warren Buffett is dead"
+          }
+        },
+        {
+          "id": "c15f01a9ab44",
+          "source": "svd",
+          "url": "https://www.svd.se/a/6Pzo40/warren-buffett-ar-dod",
+          "published_at": "2026-12-02T00:12:24+01:00",
+          "sv": {
+            "title": "Warren Buffett är död"
+          },
+          "en": {
+            "title": "Warren Buffett is dead"
+          }
+        },
+        {
+          "id": "44850a8db54e",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261202-warrenbuffet1-4deee0da/buffett-dod-sa-blev-han-en-av-varldens-rikaste",
+          "published_at": "2026-12-02T00:12:18+01:00",
+          "sv": {
+            "title": "Warren Buffett död"
+          },
+          "en": {
+            "title": "Warren Buffett dead"
+          }
+        },
+        {
+          "id": "6b983ad083c0",
+          "source": "di",
+          "url": "https://www.di.se/live/warren-buffett-har-gatt-bort",
+          "published_at": "2026-12-02T00:11:54+01:00",
+          "sv": {
+            "title": "Warren Buffett har gått bort"
+          },
+          "en": {
+            "title": "Warren Buffett has passed away"
+          }
+        },
+        {
+          "id": "bcdb6829bc17",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/warren-buffett-ar-dod",
+          "published_at": "2026-12-02T00:07:06+01:00",
+          "sv": {
+            "title": "Warren Buffett är död – blev 96 år"
+          },
+          "en": {
+            "title": "Warren Buffett is dead – aged 96"
+          }
+        },
+        {
+          "id": "331d55bbc79b",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=069fdfa8-40d0-48c9-9a35-411eb8a511e6",
+          "published_at": "2026-12-02T00:06:57+01:00",
+          "sv": {
+            "title": "Warren Buffett död"
+          },
+          "en": {
+            "title": "Warren Buffett dead"
+          }
+        },
+        {
+          "id": "d0915eeafc03",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9354204",
+          "published_at": "2026-12-02T00:06:00+01:00",
+          "sv": {
+            "title": "Finansmannen Warren Buffet är död"
+          },
+          "en": {
+            "title": "Financier Warren Buffett is dead"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0507bba786e8",
+      "source_count": 7,
+      "sources": [
+        "expressen",
+        "svd",
+        "gp",
+        "sydsvenskan",
+        "dn",
+        "sr",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-02T10:04:02+01:00",
+      "last_published_at": "2026-12-02T12:46:22+01:00",
+      "lead": {
+        "id": "0507bba786e8",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/noje/plura-har-parkinsons",
+        "guid": "https://www.expressen.se/noje/plura-har-parkinsons/",
+        "published_at": "2026-12-02T10:04:02+01:00",
+        "fetched_at": "2026-12-02T10:15:50+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Plura Jonsson har Parkinsons sjukdom",
+          "summary": "Plura Jonsson, 75, har drabbats av Parkinsons sjukdom, rapporterar Aftonbladet. Nu lägger han ned karriären.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Plura Jonsson has Parkinson's disease",
+          "summary": "Plura Jonsson, 75, has been diagnosed with Parkinson's disease, reports Aftonbladet. Now he is ending his career."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:20:05+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "15f5d0a91d44",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/1pwidcSGvn4QqCPqqR8De3/di-leva-hyllar-plura-efter-beskedet-vi-behoever-honom",
+          "published_at": "2026-12-02T12:46:22+01:00",
+          "sv": {
+            "title": "Di Leva hyllar Plura efter dystra beskedet: ”Vi behöver honom”"
+          },
+          "en": {
+            "title": "Di Leva hails Plura after grim news: ”We need him”"
+          }
+        },
+        {
+          "id": "a44c4062cb6d",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9354493",
+          "published_at": "2026-12-02T12:10:00+01:00",
+          "sv": {
+            "title": "Musikjournalisten om Plura: ”Tagit tempen på Sverige genom sig själv”"
+          },
+          "en": {
+            "title": "Music journalist on Plura: ”Taken the temperature of Sweden through himself”"
+          }
+        },
+        {
+          "id": "b4db7f3a2c9e",
+          "source": "svd",
+          "url": "https://www.svd.se/a/6PzBJe/plura-avslutar-karriaren-har-parkinson",
+          "published_at": "2026-12-02T10:48:16+01:00",
+          "sv": {
+            "title": "Plura avslutar karriären – har Parkinson"
+          },
+          "en": {
+            "title": "Plura ends career – has Parkinson's"
+          }
+        },
+        {
+          "id": "43b59959297f",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/artisten-plura-sjuk-avslutar-karriaren",
+          "published_at": "2026-12-02T10:27:25+01:00",
+          "sv": {
+            "title": "Artisten Plura sjuk – avslutar karriären"
+          },
+          "en": {
+            "title": "Artist Plura ill – ends career"
+          }
+        },
+        {
+          "id": "aa3f934afb73",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/plura-lagger-ned-karriaren",
+          "published_at": "2026-12-02T10:15:12+01:00",
+          "sv": {
+            "title": "Plura sjuk – lägger ned karriären"
+          },
+          "en": {
+            "title": "Plura ill – ends career"
+          }
+        },
+        {
+          "id": "2674bfcc0851",
+          "source": "gp",
+          "url": "https://www.gp.se/kultur/plura-jonsson-avslutar-karriaren-har-parkinson.96fc23db-760e-58fa-a3f8-763bb2623792",
+          "published_at": "2026-12-02T10:11:30+01:00",
+          "sv": {
+            "title": "Plura Jonsson avslutar karriären – har Parkinson"
+          },
+          "en": {
+            "title": "Plura Jonsson ends career – has Parkinson's"
+          }
+        },
+        {
+          "id": "7426aedc170f",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80771",
+          "published_at": "2026-12-02T10:05:01+01:00",
+          "sv": {
+            "title": "Plura avslutar karriären – har Parkinson"
+          },
+          "en": {
+            "title": "Plura leaves career – has Parkinson's"
+          }
+        },
+        {
+          "id": "0507bba786e8",
+          "source": "expressen",
+          "url": "https://www.expressen.se/noje/plura-har-parkinsons",
+          "published_at": "2026-12-02T10:04:02+01:00",
+          "sv": {
+            "title": "Plura Jonsson har Parkinsons sjukdom"
+          },
+          "en": {
+            "title": "Plura Jonsson has Parkinson's disease"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4a90197ef766",
+      "source_count": 5,
+      "sources": [
+        "svt",
+        "dn",
+        "tv4",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-02T14:00:02+01:00",
+      "last_published_at": "2026-12-02T18:30:00+01:00",
+      "lead": {
+        "id": "4a90197ef766",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/kultur/11-ar-gammal-zara-larsson-lat-mest-lyssnad-i-sverige-i-ar",
+        "guid": "https://www.svt.se/kultur/11-ar-gammal-zara-larsson-lat-mest-lyssnad-i-sverige-i-ar",
+        "published_at": "2026-12-02T14:00:02+01:00",
+        "fetched_at": "2026-12-02T14:12:39+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Elva år gammal Zara Larsson-låt mest lyssnad i Sverige i år",
+          "summary": "Vaggvisor och Zara Larsson dominerar svenskarnas musiklyssning i år. På poddfronten är det true crime som fyller tio-i-topp-listan på Spotify.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Eleven-year-old Zara Larsson song most listened to in Sweden this year",
+          "summary": "Lullabies and Zara Larsson dominate Swedes' music listening this year. On the podcast front, true crime fills the top-ten list on Spotify."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:18:16+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "fe2792f378aa",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/dygnet-runt/har-ar-artisten-laten-och-podden-som-malmoborna-lyssnade-mest-pa-i-ar",
+          "published_at": "2026-12-02T18:30:00+01:00",
+          "sv": {
+            "title": "Här är artisten, låten och podden som Malmöborna lyssnade mest på i år"
+          },
+          "en": {
+            "title": "Here are the artist, song and podcast Malmö residents listened to most this year"
+          }
+        },
+        {
+          "id": "038c4689c467",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/gabriel-zetterstrom-spotify-wrapped-visar-att-musiken-inte-langre-har-ett-utgangsdatum",
+          "published_at": "2026-12-02T18:06:38+01:00",
+          "sv": {
+            "title": "Gabriel Zetterström: Spotify wrapped visar att musiken inte längre har ett utgångsdatum"
+          },
+          "en": {
+            "title": "Gabriel Zetterström: Spotify Wrapped shows music no longer has an expiry date"
+          }
+        },
+        {
+          "id": "eeb7d0fd2d39",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80779",
+          "published_at": "2026-12-02T14:09:15+01:00",
+          "sv": {
+            "title": "Här är årets mest lyssnade musik på Spotify"
+          },
+          "en": {
+            "title": "Here are this year's most streamed music on Spotify"
+          }
+        },
+        {
+          "id": "7b593ca908a2",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/spotify-wrapped-ar-har-zara-larssons-ar",
+          "published_at": "2026-12-02T14:07:11+01:00",
+          "sv": {
+            "title": "Spotify wrapped är här – Zara Larssons år"
+          },
+          "en": {
+            "title": "Spotify Wrapped is here – Zara Larsson's year"
+          }
+        },
+        {
+          "id": "00fe653f8bd2",
+          "source": "svd",
+          "url": "https://www.svd.se/a/4E1mKE/spotify-wrapped-ar-har-zara-larssons-ar",
+          "published_at": "2026-12-02T14:04:30+01:00",
+          "sv": {
+            "title": "Spotify wrapped är här – Zara Larssons år"
+          },
+          "en": {
+            "title": "Spotify Wrapped is here – Zara Larsson's year"
+          }
+        },
+        {
+          "id": "f4ec1b4627c6",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/1lFExun1jY6K3jn9dGGReL/elva-ar-efter-slaeppet-larssons-lush-life-stoerst-pa-spotify",
+          "published_at": "2026-12-02T14:00:42+01:00",
+          "sv": {
+            "title": "Störst på Spotify – elva år efter släppet"
+          },
+          "en": {
+            "title": "Biggest on Spotify – eleven years after release"
+          }
+        },
+        {
+          "id": "37f4507d03b5",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/zara-larsson-drake-och-bad-bunny-har-ar-arets-mest-lyssnade-musik-pa-spotify",
+          "published_at": "2026-12-02T14:00:13+01:00",
+          "sv": {
+            "title": "Zara Larsson, Drake och Bad Bunny – här är årets mest lyssnade musik på Spotify"
+          },
+          "en": {
+            "title": "Zara Larsson, Drake and Bad Bunny – here is this year's most streamed music on Spotify"
+          }
+        },
+        {
+          "id": "4a90197ef766",
+          "source": "svt",
+          "url": "https://www.svt.se/kultur/11-ar-gammal-zara-larsson-lat-mest-lyssnad-i-sverige-i-ar",
+          "published_at": "2026-12-02T14:00:02+01:00",
+          "sv": {
+            "title": "Elva år gammal Zara Larsson-låt mest lyssnad i Sverige i år"
+          },
+          "en": {
+            "title": "Eleven-year-old Zara Larsson song most listened to in Sweden this year"
+          }
+        }
+      ]
+    },
+    {
+      "id": "312ad960eab5",
+      "source_count": 5,
+      "sources": [
+        "di",
+        "svd",
+        "expressen",
+        "sydsvenskan",
+        "gp"
+      ],
+      "first_published_at": "2026-12-02T09:12:14+01:00",
+      "last_published_at": "2026-12-02T12:02:45+01:00",
+      "lead": {
+        "id": "312ad960eab5",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/lyko-varslar-31-anstallda",
+        "guid": "878da4c5-8b0a-4d8a-979c-a932d3616066",
+        "published_at": "2026-12-02T09:12:14+01:00",
+        "fetched_at": "2026-12-02T09:15:47+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/459dacc2-9946-4959-b9bf-2a1b188efa0f.jpeg?width=600",
+        "sv": {
+          "title": "Lyko varslar 31 anställda",
+          "summary": "Skönhetsjätten Lyko stänger sin egen tillverkning i Göteborg och laboratoriet i Stockholm. 31 av bolagets närmare 1.000 anställda varslas om uppsägning när all produktion nu flyttas till externa partners.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Lyko lays off 31 employees",
+          "summary": "Beauty giant Lyko is closing its own manufacturing in Göteborg and its laboratory in Stockholm. 31 of the company's nearly 1,000 employees are being given notice of redundancy as all production is now moved to external partners."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:20:33+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "58b6ea691d04",
+          "source": "gp",
+          "url": "https://www.gp.se/ekonomi/skonhetsforetag-varslar-26-i-goteborg.67ffcba3-fdd7-5131-bd07-421a36c5bc2d",
+          "published_at": "2026-12-02T12:02:45+01:00",
+          "sv": {
+            "title": "Skönhetsföretag varslar i Göteborg"
+          },
+          "en": {
+            "title": "Beauty company gives notice in Göteborg"
+          }
+        },
+        {
+          "id": "ba0a5f4a2ed3",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Vxq4Al/lyko-varslar-stanger-tillverkning-i-goteborg",
+          "published_at": "2026-12-02T11:34:53+01:00",
+          "sv": {
+            "title": "Varslar och lägger ner: ”Jättetuffa besked”"
+          },
+          "en": {
+            "title": "Layoffs and closures: \"Very tough news\""
+          }
+        },
+        {
+          "id": "693fb0c026dd",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/lyko-varslar-31-medarbetare",
+          "published_at": "2026-12-02T09:41:43+01:00",
+          "sv": {
+            "title": "Lyko varslar 31 medarbetare"
+          },
+          "en": {
+            "title": "Lyko Lays Off 31 Employees"
+          }
+        },
+        {
+          "id": "f42032fd7dea",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2061c515-1251-4a19-8eda-7345df8d7b45",
+          "published_at": "2026-12-02T09:26:54+01:00",
+          "sv": {
+            "title": "Sminkjätten Lyko varslar"
+          },
+          "en": {
+            "title": "Makeup Giant Lyko Lays Off Staff"
+          }
+        },
+        {
+          "id": "6577d0ce0d2c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80768",
+          "published_at": "2026-12-02T09:20:13+01:00",
+          "sv": {
+            "title": "Lyko varslar personal"
+          },
+          "en": {
+            "title": "Lyko Lays Off Staff"
+          }
+        },
+        {
+          "id": "312ad960eab5",
+          "source": "di",
+          "url": "https://www.di.se/live/lyko-varslar-31-anstallda",
+          "published_at": "2026-12-02T09:12:14+01:00",
+          "sv": {
+            "title": "Lyko varslar 31 anställda"
+          },
+          "en": {
+            "title": "Lyko lays off 31 employees"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ed1e3fa3c053",
+      "source_count": 4,
+      "sources": [
+        "dn",
+        "aftonbladet",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-02T20:04:41+01:00",
+      "last_published_at": "2026-12-02T21:33:44+01:00",
+      "lead": {
+        "id": "ed1e3fa3c053",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/varlden/polisrapport-pekar-ut-sanchez-som-centralfigur-i-brottsorganisation",
+        "guid": "https://www.dn.se/varlden/polisrapport-pekar-ut-sanchez-som-centralfigur-i-brottsorganisation/",
+        "published_at": "2026-12-02T20:04:41+01:00",
+        "fetched_at": "2026-12-02T20:15:51+01:00",
+        "category": "world",
+        "image_url": "https://static.bonniernews.se/ba/3cf27e61-1477-4ba0-b7e2-9ad396ebe39b.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Polisrapport pekar ut Sánchez som centralfigur i brottsorganisation",
+          "summary": "MADRID. Tillförordnade premiärminister Pedro Sánchez ska ha spelat en huvudroll i en ”kriminell organisation”. Det säger det spanska civilgardet i en rapport till domstolen Audiencia Nacional. Sánchez åtnjuter fortfarande immunitet, och kan endast höras med Högsta domstolens tillstånd.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Police report names Sánchez as central figure in criminal organisation",
+          "summary": "MADRID. Acting prime minister Pedro Sánchez is reportedly said to have played a leading role in a \"criminal organisation\". This is according to the Spanish Guardia Civil in a report to the Audiencia Nacional court. Sánchez still enjoys immunity and can only be questioned with the permission of the Supreme Court."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:16:31+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ba31da9ea5d0",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/sanchez-bryter-tystnad-om-utpekande-polisutredning",
+          "published_at": "2026-12-02T21:33:44+01:00",
+          "sv": {
+            "title": "Sánchez bryter tystnad om utpekande polisutredning"
+          },
+          "en": {
+            "title": "Sánchez breaks silence on police investigation naming him"
+          }
+        },
+        {
+          "id": "55316f7a281d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/lME95k/sanchez-bryter-tystnad-om-utpekande-polisutredning",
+          "published_at": "2026-12-02T21:30:37+01:00",
+          "sv": {
+            "title": "Sánchez bryter tystnad om utpekande polisutredning"
+          },
+          "en": {
+            "title": "Sánchez breaks silence on police investigation naming him"
+          }
+        },
+        {
+          "id": "5afefb310409",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R19op2/sanchez-bryter-tystnad-om-utpekande-polisutredning",
+          "published_at": "2026-12-02T21:30:36+01:00",
+          "sv": {
+            "title": "Sánchez bryter tystnad om utpekande polisutredning"
+          },
+          "en": {
+            "title": "Sánchez breaks silence on police investigation naming him"
+          }
+        },
+        {
+          "id": "ed1e3fa3c053",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/polisrapport-pekar-ut-sanchez-som-centralfigur-i-brottsorganisation",
+          "published_at": "2026-12-02T20:04:41+01:00",
+          "sv": {
+            "title": "Polisrapport pekar ut Sánchez som centralfigur i brottsorganisation"
+          },
+          "en": {
+            "title": "Police report names Sánchez as central figure in criminal organisation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "990c7c9ff421",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-02T19:54:29+01:00",
+      "last_published_at": "2026-12-02T20:49:19+01:00",
+      "lead": {
+        "id": "990c7c9ff421",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/M53E35/stralsakerhetsmyndigheten-anmaler-sig-sjalv-till-sapo",
+        "guid": "https://www.svd.se/a/M53E35/stralsakerhetsmyndigheten-anmaler-sig-sjalv-till-sapo?utm_medium=rss",
+        "published_at": "2026-12-02T19:54:29+01:00",
+        "fetched_at": "2026-12-02T20:01:16+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/446dbf70-f122-3a47-bbd2-0694c8f99570?format=auto&s=2e82d652b940f642c90f7ae1f7925a71fd145852&w=1000",
+        "sv": {
+          "title": "Myndighet anmäler sig själv till Säpo",
+          "summary": "Strålsäkerhetsmyndigheten har anmält sig själv till Säkerhetspolisen. Myndigheten kallar det en…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Authority reports itself to Säpo",
+          "summary": "The Radiation Safety Authority has reported itself to the Security Service (Säpo). The authority calls it a…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:16:31+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a25cd70d54f5",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/myndighet-anmaler-sig-sjalv-till-sapo",
+          "published_at": "2026-12-02T20:49:19+01:00",
+          "sv": {
+            "title": "Myndighet anmäler sig själv till Säpo"
+          },
+          "en": {
+            "title": "Authority reports itself to Säpo"
+          }
+        },
+        {
+          "id": "e04e83483353",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/myndighet-anmaler-sig-sjalv-till-sapo",
+          "published_at": "2026-12-02T20:46:03+01:00",
+          "sv": {
+            "title": "Myndighet anmäler sig själv till Säpo"
+          },
+          "en": {
+            "title": "Authority reports itself to Säpo"
+          }
+        },
+        {
+          "id": "7deb41d028cf",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/VxqjX4/myndighet-anmaler-sig-sjalv-till-sapo",
+          "published_at": "2026-12-02T20:35:50+01:00",
+          "sv": {
+            "title": "Myndighet anmäler sig själv till Säpo"
+          },
+          "en": {
+            "title": "Authority reports itself to Säpo"
+          }
+        },
+        {
+          "id": "990c7c9ff421",
+          "source": "svd",
+          "url": "https://www.svd.se/a/M53E35/stralsakerhetsmyndigheten-anmaler-sig-sjalv-till-sapo",
+          "published_at": "2026-12-02T19:54:29+01:00",
+          "sv": {
+            "title": "Myndighet anmäler sig själv till Säpo"
+          },
+          "en": {
+            "title": "Authority reports itself to Säpo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "882e5ff81c5f",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "di",
+        "gp",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-02T14:49:29+01:00",
+      "last_published_at": "2026-12-02T18:24:41+01:00",
+      "lead": {
+        "id": "882e5ff81c5f",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/ARlp1z/rodgrona-bryter-samarbete-med-c-i-goteborg",
+        "guid": "https://www.aftonbladet.se/nyheter/a/ARlp1z/rodgrona-bryter-samarbete-med-c-i-goteborg?utm_medium=rss",
+        "published_at": "2026-12-02T14:49:29+01:00",
+        "fetched_at": "2026-12-02T15:45:47+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/97cb8830-a16e-3d66-99ff-460a124a474a?format=auto&s=33e12ae84ef832b29a9a1ec81eecaf9476ab093d&w=1000",
+        "sv": {
+          "title": "Bryter samarbete med C – efter regeringsbeskedet",
+          "summary": "”Kan inte fortsätta”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ends cooperation with C – after government decision",
+          "summary": "\"Kan inte fortsätta\""
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:17:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2f8cdb483f5f",
+          "source": "gp",
+          "url": "https://www.gp.se/politik/experter-darfor-far-centerpartiets-regeringsbeslut-konsekvenser-i-lokalpolitiken-i-goteborg.ad7b22d5-c358-5d53-8639-9249152b6fad",
+          "published_at": "2026-12-02T18:24:41+01:00",
+          "sv": {
+            "title": "Experter: Därför dumpas Centerpartiet i Göteborg"
+          },
+          "en": {
+            "title": "Experts: This is why the Centre Party is being dumped in Göteborg"
+          }
+        },
+        {
+          "id": "fcbd578f146d",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=76dbb41c-2c9e-4e20-bb06-390c6af2d359",
+          "published_at": "2026-12-02T16:04:32+01:00",
+          "sv": {
+            "title": "Styret i Göteborg bryter med C"
+          },
+          "en": {
+            "title": "Göteborg's governing coalition breaks with C"
+          }
+        },
+        {
+          "id": "b3cfb784457c",
+          "source": "gp",
+          "url": "https://www.gp.se/politik/rodgrona-styret-bryter-med-c-i-goteborg-efter-nationella-beslutet.2fe314f8-feed-5f9f-b198-e04173086666",
+          "published_at": "2026-12-02T15:48:53+01:00",
+          "sv": {
+            "title": "Rödgröna styret bryter med C i Göteborg"
+          },
+          "en": {
+            "title": "Red-green government in Göteborg breaks with the Centre Party"
+          }
+        },
+        {
+          "id": "4ea991959834",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/rodgrona-styret-i-goteborg-bryter-med-c-efter-sd-svangen",
+          "published_at": "2026-12-02T15:31:00+01:00",
+          "sv": {
+            "title": "Rödgröna styret i Göteborg bryter med C efter SD-svängen"
+          },
+          "en": {
+            "title": "Red-green government in Göteborg breaks with C after SD shift"
+          }
+        },
+        {
+          "id": "bbd3f2d6a732",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/qOAk9E/rodgrona-styret-i-goteborg-bryter-med-centern",
+          "published_at": "2026-12-02T15:03:41+01:00",
+          "sv": {
+            "title": "Rödgröna styret i Göteborg bryter med Centern"
+          },
+          "en": {
+            "title": "Red-green government in Göteborg breaks with the Centre Party"
+          }
+        },
+        {
+          "id": "882e5ff81c5f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/ARlp1z/rodgrona-bryter-samarbete-med-c-i-goteborg",
+          "published_at": "2026-12-02T14:49:29+01:00",
+          "sv": {
+            "title": "Bryter samarbete med C – efter regeringsbeskedet"
+          },
+          "en": {
+            "title": "Ends cooperation with C – after government decision"
+          }
+        }
+      ]
+    },
+    {
+      "id": "75268e5f5499",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-02T13:35:03+01:00",
+      "last_published_at": "2026-12-02T15:01:36+01:00",
+      "lead": {
+        "id": "75268e5f5499",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/4E1m06/man-atalas-for-dodshot-mot-ebba-busch",
+        "guid": "https://www.aftonbladet.se/nyheter/a/4E1m06/man-atalas-for-dodshot-mot-ebba-busch?utm_medium=rss",
+        "published_at": "2026-12-02T13:35:03+01:00",
+        "fetched_at": "2026-12-02T13:45:55+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/5f076d45-2265-3511-8941-73483902fcd6?format=auto&s=5fe96481c2c333b030e39de59a4559538f01e78e&w=1000",
+        "sv": {
+          "title": "Man åtalas för dödshot mot Ebba Busch",
+          "summary": "En man i Västsverige åtalas för att ha dödshotat KD-ledaren Ebba Busch på sociala medier, skriver DN.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Man charged over death threats against Ebba Busch",
+          "summary": "A man in western Sweden has been charged with making death threats against Christian Democrat leader Ebba Busch on social media, DN reports."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:18:16+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7cff74ca1142",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/man-atalas-for-dodshot-mot-ebba-busch",
+          "published_at": "2026-12-02T15:01:36+01:00",
+          "sv": {
+            "title": "Man åtalas för dödshot mot Ebba Busch"
+          },
+          "en": {
+            "title": "Man charged with death threats against Ebba Busch"
+          }
+        },
+        {
+          "id": "ec52297fd0aa",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/man-atalas-for-dodshot-mot-ebba-busch",
+          "published_at": "2026-12-02T13:45:20+01:00",
+          "sv": {
+            "title": "Man åtalas för dödshot mot Ebba Busch"
+          },
+          "en": {
+            "title": "Man charged over death threats against Ebba Busch"
+          }
+        },
+        {
+          "id": "6a41479ba83d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80778",
+          "published_at": "2026-12-02T13:36:36+01:00",
+          "sv": {
+            "title": "Man åtalas för dödshot mot Ebba Busch"
+          },
+          "en": {
+            "title": "Man charged over death threats against Ebba Busch"
+          }
+        },
+        {
+          "id": "75268e5f5499",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/4E1m06/man-atalas-for-dodshot-mot-ebba-busch",
+          "published_at": "2026-12-02T13:35:03+01:00",
+          "sv": {
+            "title": "Man åtalas för dödshot mot Ebba Busch"
+          },
+          "en": {
+            "title": "Man charged over death threats against Ebba Busch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0cef9d085853",
+      "source_count": 4,
+      "sources": [
+        "tv4",
+        "aftonbladet",
+        "svd",
+        "gp"
+      ],
+      "first_published_at": "2026-12-02T14:08:13+01:00",
+      "last_published_at": "2026-12-02T14:36:02+01:00",
+      "lead": {
+        "id": "0cef9d085853",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/5niTzpVJOiYO7FsLdedOPr/tullverket-varnar-gift-hittat-i-ecstasy",
+        "guid": "5niTzpVJOiYO7FsLdedOPr",
+        "published_at": "2026-12-02T14:08:13+01:00",
+        "fetched_at": "2026-12-02T14:12:42+01:00",
+        "category": "crime",
+        "feed_categories": [
+          "/"
+        ],
+        "sv": {
+          "title": "Tullverket varnar: Gift hittat i ecstasy",
+          "summary": "Tullverket har gjort ett större beslag av ecstasytabletter från Nederländerna. Efter analys hittades substansen PMMA i tabletterna. – PMMA är en substans som kemiskt sett påminner om MDMA, men den är mycket giftigare och svårare att dosera.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Customs warns: Poison found in ecstasy",
+          "summary": "Customs has made a large seizure of ecstasy tablets from the Netherlands. After analysis, the substance PMMA was found in the tablets. – PMMA is a substance that is chemically reminiscent of MDMA, but it is much more toxic and harder to dose."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:18:16+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "20bcc8b33246",
+          "source": "gp",
+          "url": "https://www.gp.se/krim/tullverket-varnar-for-ecstasytabletter-spetsade-med-gift.d1f16d0a-2d0c-57a0-bc62-5bf48531470c",
+          "published_at": "2026-12-02T14:36:02+01:00",
+          "sv": {
+            "title": "Tullverket varnar för giftspetsade ecstasytabletter"
+          },
+          "en": {
+            "title": "Customs warns of poisoned ecstasy tablets"
+          }
+        },
+        {
+          "id": "1669a6f8216d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80780",
+          "published_at": "2026-12-02T14:30:22+01:00",
+          "sv": {
+            "title": "Tullen varnar för spetsade ecstasytabletter"
+          },
+          "en": {
+            "title": "Customs warns of spiked ecstasy tablets"
+          }
+        },
+        {
+          "id": "c20ff1e9bf23",
+          "source": "svd",
+          "url": "https://www.svd.se/a/JnJB4j/tullen-varnar-for-spetsade-ecstasytabletter",
+          "published_at": "2026-12-02T14:19:15+01:00",
+          "sv": {
+            "title": "Tullen varnar för spetsade ecstasytabletter"
+          },
+          "en": {
+            "title": "Customs warns of spiked ecstasy tablets"
+          }
+        },
+        {
+          "id": "014a6860ec1a",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kMRQzk/tullen-varnar-for-spetsade-ecstasytabletter",
+          "published_at": "2026-12-02T14:19:14+01:00",
+          "sv": {
+            "title": "Tullen varnar för spetsade ecstasytabletter"
+          },
+          "en": {
+            "title": "Customs warns of spiked ecstasy tablets"
+          }
+        },
+        {
+          "id": "0cef9d085853",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/5niTzpVJOiYO7FsLdedOPr/tullverket-varnar-gift-hittat-i-ecstasy",
+          "published_at": "2026-12-02T14:08:13+01:00",
+          "sv": {
+            "title": "Tullverket varnar: Gift hittat i ecstasy"
+          },
+          "en": {
+            "title": "Customs warns: Poison found in ecstasy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd5dff0178c9",
+      "source_count": 4,
+      "sources": [
+        "dn",
+        "svt",
+        "sydsvenskan",
+        "svd"
+      ],
+      "first_published_at": "2026-12-02T13:23:04+01:00",
+      "last_published_at": "2026-12-02T13:54:19+01:00",
+      "lead": {
+        "id": "dd5dff0178c9",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sport/vm-silver-till-sara-junevik",
+        "guid": "https://www.dn.se/sport/vm-silver-till-sara-junevik/",
+        "published_at": "2026-12-02T13:23:04+01:00",
+        "fetched_at": "2026-12-02T13:31:24+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/44a8d3ef-7105-48a1-8712-c0cac0ffb4c7.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "VM-silver till Sara Junevik",
+          "summary": "Sara Junevik jublade efter målgången, efter att ha simmat sig till en medalj på kortbane-VM i Peking. Den svenska simmerskan knep VM-silvret efter klara favoriten Gretchen Walsh, USA.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "World Championship silver for Sara Junevik",
+          "summary": "Sara Junevik cheered after the finish, after swimming to a medal at the short-course World Championships in Beijing. The Swedish swimmer took the silver ahead of clear favourite Gretchen Walsh, USA."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:18:40+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3200717e60b7",
+          "source": "svd",
+          "url": "https://www.svd.se/a/yzROJ2/svenska-vm-succen-tar-silver-kommer-grata",
+          "published_at": "2026-12-02T13:54:19+01:00",
+          "sv": {
+            "title": "Svensk silversuccé i VM: ”Kommer börja gråta”"
+          },
+          "en": {
+            "title": "Swedish silver success at World Championships: “Will start crying”"
+          }
+        },
+        {
+          "id": "675056227254",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/junevik-tar-vm-silver",
+          "published_at": "2026-12-02T13:30:03+01:00",
+          "sv": {
+            "title": "Junevik tar VM-silver"
+          },
+          "en": {
+            "title": "Junevik wins World Championship silver"
+          }
+        },
+        {
+          "id": "0298d2c752be",
+          "source": "svt",
+          "url": "https://www.svt.se/sport/simning/forsta-vm-medaljen-for-sara-junevik",
+          "published_at": "2026-12-02T13:23:29+01:00",
+          "sv": {
+            "title": "Första VM-medaljen för Sara Junevik: ”Helt otroligt”"
+          },
+          "en": {
+            "title": "First World Championship medal for Sara Junevik: “Completely incredible”"
+          }
+        },
+        {
+          "id": "dd5dff0178c9",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/vm-silver-till-sara-junevik",
+          "published_at": "2026-12-02T13:23:04+01:00",
+          "sv": {
+            "title": "VM-silver till Sara Junevik"
+          },
+          "en": {
+            "title": "World Championship silver for Sara Junevik"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ada2bb4c9109",
+      "source_count": 4,
+      "sources": [
+        "expressen",
+        "svd",
+        "di",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-02T04:22:08+01:00",
+      "last_published_at": "2026-12-02T13:32:14+01:00",
+      "lead": {
+        "id": "ada2bb4c9109",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/varlden/jensen-huangs-vittnesmal-sagas-av-alla",
+        "guid": "https://www.expressen.se/nyheter/varlden/jensen-huangs-vittnesmal-sagas-av-alla/",
+        "published_at": "2026-12-02T04:22:08+01:00",
+        "fetched_at": "2026-12-02T04:31:08+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Jensen Huangs vittnesmål sågas av alla",
+          "summary": "Nvidias skandal-vd Jensen Huang förhördes i kongressen i nästan tolv timmar. I förhöret nekade han till anklagelserna mot honom – men det var inte mycket han kom ihåg.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Jensen Huang's testimony panned by all",
+          "summary": "Nvidia's scandal-hit CEO Jensen Huang was questioned in Congress for nearly twelve hours. In the hearing he denied the accusations against him – but he did not remember much."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:21:42+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b80dc03ec2d8",
+          "source": "aftonbladet",
+          "url": "https://tv.aftonbladet.se/video/411753",
+          "published_at": "2026-12-02T13:32:14+01:00",
+          "sv": {
+            "title": "Helomvändningen: Jensen Huang medger att chip hamnat i Kina"
+          },
+          "en": {
+            "title": "The U-turn: Jensen Huang admits chips ended up in China"
+          }
+        },
+        {
+          "id": "ca185d0ef68d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/OyQ6aO/nvidias-vd-jensen-huang-pressades-i-kongressen",
+          "published_at": "2026-12-02T06:34:56+01:00",
+          "sv": {
+            "title": "Jensen Huang i maratonutfrågning – varade i över elva timmar"
+          },
+          "en": {
+            "title": "Jensen Huang in marathon questioning – lasted over eleven hours"
+          }
+        },
+        {
+          "id": "26e753168e54",
+          "source": "di",
+          "url": "https://www.di.se/live/huangs-vandning-erkanner-stoppade-chip-kom-till-kina",
+          "published_at": "2026-12-02T05:42:03+01:00",
+          "sv": {
+            "title": "Huangs vändning: Erkänner – stoppade chip kom till Kina"
+          },
+          "en": {
+            "title": "Huang's U-turn: Admits – halted chips reached China"
+          }
+        },
+        {
+          "id": "e045831bc1fa",
+          "source": "svd",
+          "url": "https://www.svd.se/a/7PKVMW/kongressledamot-huang-naiv-om-sakerhetsrisker",
+          "published_at": "2026-12-02T05:06:21+01:00",
+          "sv": {
+            "title": "Huang beskrivs som ”naiv” om säkerheten"
+          },
+          "en": {
+            "title": "Huang described as \"naive\" about security"
+          }
+        },
+        {
+          "id": "ada2bb4c9109",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/jensen-huangs-vittnesmal-sagas-av-alla",
+          "published_at": "2026-12-02T04:22:08+01:00",
+          "sv": {
+            "title": "Jensen Huangs vittnesmål sågas av alla"
+          },
+          "en": {
+            "title": "Jensen Huang's testimony panned by all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "932ec6c5e58f",
+      "source_count": 3,
+      "sources": [
+        "di",
+        "expressen",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-02T13:12:23+01:00",
+      "last_published_at": "2026-12-02T21:54:43+01:00",
+      "lead": {
+        "id": "932ec6c5e58f",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/rubio-varnar-for-spridning-av-ukraina-kriget",
+        "guid": "c8649194-efcc-4ff5-97f7-90e7e712cb65",
+        "published_at": "2026-12-02T13:12:23+01:00",
+        "fetched_at": "2026-12-02T13:15:52+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/7ff31996-21a5-45a2-ba8e-d6924b847019.jpeg?width=600",
+        "sv": {
+          "title": "Rubio varnar för spridning av Ukraina-kriget",
+          "summary": "USA:s utrikesminister Marco Rubio varnade på onsdagen för att kriget mellan Ryssland och Ukraina riskerar att utvecklas till en bredare konflikt med närmast ofattbara risker. Det skriver Reuters.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Rubio warns of spread of the Ukraine war",
+          "summary": "US Secretary of State Marco Rubio warned on Wednesday that the war between Russia and Ukraine risks developing into a broader conflict with almost unimaginable risks. This is according to Reuters."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:18:40+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "97afe85b7b26",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/7jji3jRDV0w7A7LoeKSYTQ/laes-mellan-raderna-naer-rubio-varnar-foer-krig",
+          "published_at": "2026-12-02T21:54:43+01:00",
+          "sv": {
+            "title": "Läs mellan raderna - när Rubio varnar för krig"
+          },
+          "en": {
+            "title": "Reading between the lines – when Rubio warns of war"
+          }
+        },
+        {
+          "id": "c9e4a7cf5545",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/marco-rubio-varnar-kriget-riskerar-att-sprida-sig",
+          "published_at": "2026-12-02T20:09:56+01:00",
+          "sv": {
+            "title": "Marco Rubio varnar: Kriget riskerar att sprida sig"
+          },
+          "en": {
+            "title": "Marco Rubio warns: War risks spreading"
+          }
+        },
+        {
+          "id": "932ec6c5e58f",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/rubio-varnar-for-spridning-av-ukraina-kriget",
+          "published_at": "2026-12-02T13:12:23+01:00",
+          "sv": {
+            "title": "Rubio varnar för spridning av Ukraina-kriget"
+          },
+          "en": {
+            "title": "Rubio warns of spread of the Ukraine war"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f9620845b9f4",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "di",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-02T13:16:00+01:00",
+      "last_published_at": "2026-12-02T21:34:41+01:00",
+      "lead": {
+        "id": "f9620845b9f4",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9354560",
+        "guid": "rss:sr.se/article/9354560",
+        "published_at": "2026-12-02T13:16:00+01:00",
+        "fetched_at": "2026-12-02T13:31:23+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Natos utrikesministrar möts i Bryssel: ”Svår balansgång”",
+          "summary": "Under onsdagen möts Natos utrikesministrar i alliansens högkvarter i Bryssel. Stöd till Ukraina står bland annat på agendan, men även de ökande och allt mer aggressiva ryska hybridattackerna mot andra länder i Europa, som Polen.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "NATO foreign ministers meet in Brussels: “Difficult balancing act”",
+          "summary": "On Wednesday, NATO’s foreign ministers meet at the alliance’s headquarters in Brussels. Support for Ukraine is on the agenda, along with Russia’s increasing and ever more aggressive hybrid attacks against other countries in Europe, such as Poland."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:18:40+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "90a07e8f1902",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/4FIGxldhLKOGf7FfhJk2yE/nato-inte-enat-om-att-skjuta-droenare-i-ukraina",
+          "published_at": "2026-12-02T21:34:41+01:00",
+          "sv": {
+            "title": "Nato: Inte enat om att skjuta drönare i Ukraina"
+          },
+          "en": {
+            "title": "NATO: Not united on shooting down drones in Ukraine"
+          }
+        },
+        {
+          "id": "1852af7f8558",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/oenighet-i-nato-om-ryska-dronare-balansen-ar-svar",
+          "published_at": "2026-12-02T17:27:55+01:00",
+          "sv": {
+            "title": "Oenighet i Nato om ryska drönare: ”Balansen är svår”"
+          },
+          "en": {
+            "title": "Disagreement in NATO over Russian drones: ‘The balance is difficult’"
+          }
+        },
+        {
+          "id": "f9620845b9f4",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9354560",
+          "published_at": "2026-12-02T13:16:00+01:00",
+          "sv": {
+            "title": "Natos utrikesministrar möts i Bryssel: ”Svår balansgång”"
+          },
+          "en": {
+            "title": "NATO foreign ministers meet in Brussels: “Difficult balancing act”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "31a18225ad93",
+      "source_count": 3,
+      "sources": [
+        "tv4",
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-02T10:46:08+01:00",
+      "last_published_at": "2026-12-02T21:34:29+01:00",
+      "lead": {
+        "id": "31a18225ad93",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/4rPas2ZrFLoEqh9fMZplYT/sa-mycket-betalade-naturhistoriska-foer-omtalade-rymdstenen",
+        "guid": "4rPas2ZrFLoEqh9fMZplYT",
+        "published_at": "2026-12-02T10:46:08+01:00",
+        "fetched_at": "2026-12-02T11:31:02+01:00",
+        "category": "science_tech",
+        "feed_categories": [
+          "/"
+        ],
+        "sv": {
+          "title": "Så mycket betalade Naturhistoriska för omtalade rymdstenen",
+          "summary": "Den 7 november 2020, strax efter klockan åtta på kvällen, syntes ett ljussken på himlen i närheten av Refvelsta gods i Uppland. En meteorit hade slagit ned på fastighetens mark.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "This is how much the Museum of Natural History paid for the much-discussed space rock",
+          "summary": "On 7 November 2020, shortly after eight in the evening, a glow was seen in the sky near Refvelsta manor in Uppland. A meteorite had struck the property's land."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:19:44+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f991d508fe52",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/lME9Xo/naturhistoriska-riksmuseet-har-kopt-meteoriten-for-en-miljon",
+          "published_at": "2026-12-02T21:34:29+01:00",
+          "sv": {
+            "title": "Omtvistad meteorit kostade en miljon kronor"
+          },
+          "en": {
+            "title": "Disputed meteorite cost one million kronor"
+          }
+        },
+        {
+          "id": "ad61778eff56",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/hittade-meteorit-sa-mycket-far-upphittarna-efter-striden",
+          "published_at": "2026-12-02T12:13:36+01:00",
+          "sv": {
+            "title": "Hittade meteorit – så mycket får upphittarna efter striden"
+          },
+          "en": {
+            "title": "Meteorite found – how much the finders get after dispute"
+          }
+        },
+        {
+          "id": "b506ca2ec36a",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/hittade-meteorit-sa-mycket-far-upphittarna",
+          "published_at": "2026-12-02T12:13:12+01:00",
+          "sv": {
+            "title": "Hittade meteorit – så mycket får upphittarna"
+          },
+          "en": {
+            "title": "Meteorite found – how much the finders get"
+          }
+        },
+        {
+          "id": "cae634f58dd2",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/3B9m19/hittade-meteorit-sa-mycket-far-de-betalt",
+          "published_at": "2026-12-02T12:11:41+01:00",
+          "sv": {
+            "title": "Hittade meteorit – så mycket får de betalt"
+          },
+          "en": {
+            "title": "Found meteorite – this is how much they get paid"
+          }
+        },
+        {
+          "id": "31a18225ad93",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/4rPas2ZrFLoEqh9fMZplYT/sa-mycket-betalade-naturhistoriska-foer-omtalade-rymdstenen",
+          "published_at": "2026-12-02T10:46:08+01:00",
+          "sv": {
+            "title": "Så mycket betalade Naturhistoriska för omtalade rymdstenen"
+          },
+          "en": {
+            "title": "This is how much the Museum of Natural History paid for the much-discussed space rock"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2cf31f6daf26",
+      "source_count": 3,
+      "sources": [
+        "sydsvenskan",
+        "sr",
+        "di"
+      ],
+      "first_published_at": "2026-12-02T11:52:57+01:00",
+      "last_published_at": "2026-12-02T21:18:38+01:00",
+      "lead": {
+        "id": "2cf31f6daf26",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/ekonomi/klart-om-svenska-flaskhalsavgifter-i-eu",
+        "guid": "d3efe78f-5184-4793-8396-0962d94f8c0e",
+        "published_at": "2026-12-02T11:52:57+01:00",
+        "fetched_at": "2026-12-02T11:59:16+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/98a0bf37-d15d-4a0a-8e06-7277dffe8797.jpg?width=600",
+        "sv": {
+          "title": "Klart om svenska flaskhalsavgifter i EU",
+          "summary": "Sverige får behålla sina flaskhalsavgifter på energisidan, bekräftas efter en slutuppgörelse i EU.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Settled: Swedish congestion fees in EU",
+          "summary": "Sweden may keep its congestion fees on the energy side, confirmed after a final agreement in the EU."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:19:24+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "09af242ae5ca",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/smallen-elstod-forsvann-i-nya-eu-uppgorelsen",
+          "published_at": "2026-12-02T21:18:38+01:00",
+          "sv": {
+            "title": "Smällen: Elstöd försvann i nya EU-uppgörelsen"
+          },
+          "en": {
+            "title": "The blow: Electricity support disappeared in new EU agreement"
+          }
+        },
+        {
+          "id": "b9bc678bfdc6",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9354492",
+          "published_at": "2026-12-02T12:22:00+01:00",
+          "sv": {
+            "title": "Bakslag för Sverige – EU säger nej till elstöd från flaskhalspengar"
+          },
+          "en": {
+            "title": "Setback for Sweden – EU rejects electricity support from congestion income"
+          }
+        },
+        {
+          "id": "2cf31f6daf26",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/klart-om-svenska-flaskhalsavgifter-i-eu",
+          "published_at": "2026-12-02T11:52:57+01:00",
+          "sv": {
+            "title": "Klart om svenska flaskhalsavgifter i EU"
+          },
+          "en": {
+            "title": "Settled: Swedish congestion fees in EU"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f3e3132a22ef",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-02T15:22:00+01:00",
+      "last_published_at": "2026-12-02T20:12:48+01:00",
+      "lead": {
+        "id": "f3e3132a22ef",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9354677",
+        "guid": "rss:sr.se/article/9354677",
+        "published_at": "2026-12-02T15:22:00+01:00",
+        "fetched_at": "2026-12-02T15:31:08+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Nobelkommitténs ordförande ratas – första i historien",
+          "summary": "Nobelkommitténs ordförande Jørgen Watne Frydnes får inte förlängt förordnande. Det är första gången det händer i kommitténs historia, enligt NRK. Norska stortinget utser kommittén som väljer mottagare av Nobels fredspris.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Chair of Nobel committee not reappointed – first in history",
+          "summary": "Chair of the Nobel Committee Jørgen Watne Frydnes will not have his mandate extended. This is the first time it has happened in the committee's history, according to NRK. The Norwegian Storting appoints the committee that selects recipients of the Nobel Peace Prize."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:17:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "417e03cb5117",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/JnJvM6/nobeltopp-i-norge-nekas-omval-historiskt-beslut",
+          "published_at": "2026-12-02T20:12:48+01:00",
+          "sv": {
+            "title": "Nobeltopp i Norge nekas omval – historiskt beslut"
+          },
+          "en": {
+            "title": "Nobel-linked leader in Norway denied re-election – historic decision"
+          }
+        },
+        {
+          "id": "13a203ec3077",
+          "source": "svd",
+          "url": "https://www.svd.se/a/z0g6X4/nobeltopp-i-norge-nekas-omval-historiskt-beslut",
+          "published_at": "2026-12-02T20:12:48+01:00",
+          "sv": {
+            "title": "Nobeltopp i Norge nekas omval – historiskt beslut"
+          },
+          "en": {
+            "title": "Nobel-linked leader in Norway denied re-election – historic decision"
+          }
+        },
+        {
+          "id": "f3e3132a22ef",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9354677",
+          "published_at": "2026-12-02T15:22:00+01:00",
+          "sv": {
+            "title": "Nobelkommitténs ordförande ratas – första i historien"
+          },
+          "en": {
+            "title": "Chair of Nobel committee not reappointed – first in history"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0b9482e02e9c",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "di",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-02T18:43:43+01:00",
+      "last_published_at": "2026-12-02T18:56:06+01:00",
+      "lead": {
+        "id": "0b9482e02e9c",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/0vK3W0/power-varnar-kunduppgifter-har-lackt",
+        "guid": "https://www.aftonbladet.se/nyheter/a/0vK3W0/power-varnar-kunduppgifter-har-lackt?utm_medium=rss",
+        "published_at": "2026-12-02T18:43:43+01:00",
+        "fetched_at": "2026-12-02T18:45:46+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/62d1fb3d-7ed4-3e57-82be-d522eb9a6414?format=auto&s=d3861853288eb347f344be0a88a36b1b57180bd4&w=1000",
+        "sv": {
+          "title": "Power varnar: Kunduppgifter har läckt",
+          "summary": "Elektronikkedjan Power varnar sina svenska kunder för att uppgifter om dem har läckt ut i ett…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Power warns: Customer data has leaked",
+          "summary": "Electronics chain Power warns its Swedish customers that data about them has leaked in a…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:16:40+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "701fd545a259",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/power-varnar-kunduppgifter-har-lackt",
+          "published_at": "2026-12-02T18:56:06+01:00",
+          "sv": {
+            "title": "Power varnar: Kunduppgifter har läckt"
+          },
+          "en": {
+            "title": "Power warns: Customer data has leaked"
+          }
+        },
+        {
+          "id": "07ffd106e628",
+          "source": "di",
+          "url": "https://www.di.se/live/power-varnar-kunduppgifter-har-lackt",
+          "published_at": "2026-12-02T18:46:56+01:00",
+          "sv": {
+            "title": "Power varnar: Kunduppgifter har läckt"
+          },
+          "en": {
+            "title": "Power warns: Customer data has leaked"
+          }
+        },
+        {
+          "id": "0b9482e02e9c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/0vK3W0/power-varnar-kunduppgifter-har-lackt",
+          "published_at": "2026-12-02T18:43:43+01:00",
+          "sv": {
+            "title": "Power varnar: Kunduppgifter har läckt"
+          },
+          "en": {
+            "title": "Power warns: Customer data has leaked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "104bc37729c7",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-02T18:28:05+01:00",
+      "last_published_at": "2026-12-02T18:43:33+01:00",
+      "lead": {
+        "id": "104bc37729c7",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/ezKqd9/rymdens-guldgruva-slapps-avslojar-hemligheter",
+        "guid": "https://www.svd.se/a/ezKqd9/rymdens-guldgruva-slapps-avslojar-hemligheter?utm_medium=rss",
+        "published_at": "2026-12-02T18:28:05+01:00",
+        "fetched_at": "2026-12-02T18:30:59+01:00",
+        "category": "science_tech",
+        "image_url": "https://akamai.vgc.no/v2/images/face9b23-f05a-3c5e-8b46-b8584f41e35a?format=auto&s=8f8d4a4f57a5a247caa45e13cfa2a88c71a4524a&w=1000",
+        "sv": {
+          "title": "Rymdens guldgruva släpps – avslöjar hemligheter",
+          "summary": "I mer än tio år spanade rymdteleskopet Gaia över Vintergatan. Nu släpps dess upptäckter – som…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Space's gold mine released – reveals secrets",
+          "summary": "For more than ten years the Gaia space telescope scanned the Milky Way. Now its discoveries are being released – as…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:16:40+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a4da9760474e",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/rymdens-guldgruva-slapps-avslojar-hemligheter",
+          "published_at": "2026-12-02T18:43:33+01:00",
+          "sv": {
+            "title": "Rymdens guldgruva släpps – avslöjar hemligheter"
+          },
+          "en": {
+            "title": "Space's gold mine released – reveals secrets"
+          }
+        },
+        {
+          "id": "2e23d0d496b2",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/bknq7A/rymdens-guldgruva-slapps-avslojar-hemligheter",
+          "published_at": "2026-12-02T18:28:05+01:00",
+          "sv": {
+            "title": "Rymdens guldgruva släpps – avslöjar hemligheter"
+          },
+          "en": {
+            "title": "Space's gold mine released – reveals secrets"
+          }
+        },
+        {
+          "id": "104bc37729c7",
+          "source": "svd",
+          "url": "https://www.svd.se/a/ezKqd9/rymdens-guldgruva-slapps-avslojar-hemligheter",
+          "published_at": "2026-12-02T18:28:05+01:00",
+          "sv": {
+            "title": "Rymdens guldgruva släpps – avslöjar hemligheter"
+          },
+          "en": {
+            "title": "Space's gold mine released – reveals secrets"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6521d6eb6e09",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-02T17:40:07+01:00",
+      "last_published_at": "2026-12-02T17:50:20+01:00",
+      "lead": {
+        "id": "6521d6eb6e09",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/yzRmlg/tusentals-talt-i-gaza-oversvammade-efter-storm",
+        "guid": "https://www.aftonbladet.se/nyheter/a/yzRmlg/tusentals-talt-i-gaza-oversvammade-efter-storm?utm_medium=rss",
+        "published_at": "2026-12-02T17:40:07+01:00",
+        "fetched_at": "2026-12-02T17:45:45+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/52b26441-ce45-3ac8-a644-a397fa937665?format=auto&s=29c02d0296cca7a61bffd84ca568165462131893&w=1000",
+        "sv": {
+          "title": "Tusentals tält i Gaza översvämmade efter storm",
+          "summary": "Kraftiga regn och hårda vindar över Gaza orsakar omfattande och svårbekämpade översvämningar.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Thousands of tents in Gaza flooded after storm",
+          "summary": "Heavy rain and strong winds over Gaza are causing extensive and hard-to-contain flooding."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:17:01+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8578736b1b3a",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/tusentals-talt-i-gaza-oversvammade-efter-storm",
+          "published_at": "2026-12-02T17:50:20+01:00",
+          "sv": {
+            "title": "Tusentals tält i Gaza översvämmade efter storm"
+          },
+          "en": {
+            "title": "Thousands of tents in Gaza flooded after storm"
+          }
+        },
+        {
+          "id": "27c04caaa0ea",
+          "source": "svd",
+          "url": "https://www.svd.se/a/9BOokq/tusentals-talt-i-gaza-oversvammade-efter-storm",
+          "published_at": "2026-12-02T17:40:08+01:00",
+          "sv": {
+            "title": "Tusentals tält i Gaza översvämmade efter storm"
+          },
+          "en": {
+            "title": "Thousands of tents in Gaza flooded after storm"
+          }
+        },
+        {
+          "id": "6521d6eb6e09",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/yzRmlg/tusentals-talt-i-gaza-oversvammade-efter-storm",
+          "published_at": "2026-12-02T17:40:07+01:00",
+          "sv": {
+            "title": "Tusentals tält i Gaza översvämmade efter storm"
+          },
+          "en": {
+            "title": "Thousands of tents in Gaza flooded after storm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1a165866c56",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-02T14:00:18+01:00",
+      "last_published_at": "2026-12-02T14:15:29+01:00",
+      "lead": {
+        "id": "a1a165866c56",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/WmOky2/rekordet-nara-16000-migranter-till-kanarieoarna",
+        "guid": "https://www.svd.se/a/WmOky2/rekordet-nara-16000-migranter-till-kanarieoarna?utm_medium=rss",
+        "published_at": "2026-12-02T14:00:18+01:00",
+        "fetched_at": "2026-12-02T14:12:41+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/807d3f15-32f1-390a-88db-3fcb2d847ec3?format=auto&s=d28500c39fb5936b2c435855c2567624304cef52&w=1000",
+        "sv": {
+          "title": "Rekordet: Nära 16 000 migranter till Kanarieöarna",
+          "summary": "Nästan 16 000 migranter nådde spanska Kanarieöarna i november, enligt inrikesdepartementet i Madrid.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Record: Nearly 16,000 migrants to the Canary Islands",
+          "summary": "Almost 16,000 migrants reached the Spanish Canary Islands in November, according to the Interior Ministry in Madrid."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:18:16+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "feb267338621",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/rekordet-nara-16-000-migranter-till-kanarieoarna",
+          "published_at": "2026-12-02T14:15:29+01:00",
+          "sv": {
+            "title": "Rekordet: Nära 16 000 migranter till Kanarieöarna"
+          },
+          "en": {
+            "title": "Record: Nearly 16,000 migrants arrive in the Canary Islands"
+          }
+        },
+        {
+          "id": "c21a8a3ca49d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/LonjQQ/rekordet-nara-16000-migranter-till-kanarieoarna",
+          "published_at": "2026-12-02T14:00:18+01:00",
+          "sv": {
+            "title": "Rekordet: Nära 16 000 migranter till Kanarieöarna"
+          },
+          "en": {
+            "title": "Record: Nearly 16,000 migrants to the Canary Islands"
+          }
+        },
+        {
+          "id": "a1a165866c56",
+          "source": "svd",
+          "url": "https://www.svd.se/a/WmOky2/rekordet-nara-16000-migranter-till-kanarieoarna",
+          "published_at": "2026-12-02T14:00:18+01:00",
+          "sv": {
+            "title": "Rekordet: Nära 16 000 migranter till Kanarieöarna"
+          },
+          "en": {
+            "title": "Record: Nearly 16,000 migrants to the Canary Islands"
+          }
+        }
+      ]
+    },
+    {
+      "id": "65410d939a78",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "dn"
+      ],
+      "first_published_at": "2026-12-02T12:28:33+01:00",
+      "last_published_at": "2026-12-02T13:05:00+01:00",
+      "lead": {
+        "id": "65410d939a78",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/LonjoJ/alternativ-garningsman-pekas-ut-i-brattasfallet",
+        "guid": "https://www.aftonbladet.se/nyheter/a/LonjoJ/alternativ-garningsman-pekas-ut-i-brattasfallet?utm_medium=rss",
+        "published_at": "2026-12-02T12:28:33+01:00",
+        "fetched_at": "2026-12-02T12:31:04+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/12458157-d103-3533-971a-42c6f3da19fa?format=auto&s=834707c1c82694b8df814ce66d850a30de3f1e2e&w=1000",
+        "sv": {
+          "title": "Alternativ gärningsman pekas ut i Brattåsfallet",
+          "summary": "Försvaret i det uppmärksammade dubbelmordet i Brattås 2005 pekar ut en alternativ gärningsman i…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Alternative perpetrator identified in Brattås case",
+          "summary": "The defence in the high-profile 2005 Brattås double murder points to an alternative perpetrator in…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:18:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2901bbb9bb4b",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/alternativ-garningsman-pekas-ut-i-brattasfallet",
+          "published_at": "2026-12-02T13:05:00+01:00",
+          "sv": {
+            "title": "Alternativ gärningsman pekas ut i Brattåsfallet"
+          },
+          "en": {
+            "title": "Alternative perpetrator pointed out in the Brattås case"
+          }
+        },
+        {
+          "id": "abd67c583207",
+          "source": "svd",
+          "url": "https://www.svd.se/a/WmOkmQ/alternativ-garningsman-pekas-ut-i-brattasfallet",
+          "published_at": "2026-12-02T12:28:33+01:00",
+          "sv": {
+            "title": "Alternativ gärningsman pekas ut i Brattåsfallet"
+          },
+          "en": {
+            "title": "Alternative perpetrator identified in Brattås case"
+          }
+        },
+        {
+          "id": "65410d939a78",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/LonjoJ/alternativ-garningsman-pekas-ut-i-brattasfallet",
+          "published_at": "2026-12-02T12:28:33+01:00",
+          "sv": {
+            "title": "Alternativ gärningsman pekas ut i Brattåsfallet"
+          },
+          "en": {
+            "title": "Alternative perpetrator identified in Brattås case"
+          }
+        }
+      ]
+    },
+    {
+      "id": "288da3d23e5c",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-02T12:39:05+01:00",
+      "last_published_at": "2026-12-02T12:44:09+01:00",
+      "lead": {
+        "id": "288da3d23e5c",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/oMA7va/s-rasar-mot-vattenfalls-forsaljning",
+        "guid": "https://www.aftonbladet.se/nyheter/a/oMA7va/s-rasar-mot-vattenfalls-forsaljning?utm_medium=rss",
+        "published_at": "2026-12-02T12:39:05+01:00",
+        "fetched_at": "2026-12-02T12:45:41+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/2afc5122-a2a4-3902-b929-2c5ed6bd218b?format=auto&s=67b638274f869dd0da0ffcbf40ca73e9146431eb&w=1000",
+        "sv": {
+          "title": "S rasar mot Vattenfalls försäljning",
+          "summary": "Socialdemokraterna är starkt kritiska till att Vattenfall säljer sin fjärrvärmeverksamhet till en…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "S lashes out at Vattenfall sale",
+          "summary": "The Social Democrats are strongly critical of Vattenfall selling its district heating business to a…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:18:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "79055eddb962",
+          "source": "di",
+          "url": "https://www.di.se/live/s-toppen-rasar-mot-vattenfalls-forsaljning",
+          "published_at": "2026-12-02T12:44:09+01:00",
+          "sv": {
+            "title": "S-toppen rasar mot Vattenfalls försäljning"
+          },
+          "en": {
+            "title": "S leadership lashes out at Vattenfall sale"
+          }
+        },
+        {
+          "id": "8439e8beb8cf",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Brlby9/s-rasar-mot-vattenfalls-forsaljning",
+          "published_at": "2026-12-02T12:39:05+01:00",
+          "sv": {
+            "title": "S rasar mot Vattenfalls försäljning"
+          },
+          "en": {
+            "title": "S lashes out at Vattenfall sale"
+          }
+        },
+        {
+          "id": "288da3d23e5c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/oMA7va/s-rasar-mot-vattenfalls-forsaljning",
+          "published_at": "2026-12-02T12:39:05+01:00",
+          "sv": {
+            "title": "S rasar mot Vattenfalls försäljning"
+          },
+          "en": {
+            "title": "S lashes out at Vattenfall sale"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6c55e5143450",
+      "source_count": 3,
+      "sources": [
+        "gp",
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-02T05:41:37+01:00",
+      "last_published_at": "2026-12-02T11:02:18+01:00",
+      "lead": {
+        "id": "6c55e5143450",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/nyheter/goteborg/sista-chansen-idag-sa-fixar-du-tva-manaders-rabatt-hos-vasttrafik.3aee4f88-509e-5c63-b97c-32e950a22cfc",
+        "guid": "3aee4f88-509e-5c63-b97c-32e950a22cfc",
+        "published_at": "2026-12-02T05:41:37+01:00",
+        "fetched_at": "2026-12-02T06:01:12+01:00",
+        "category": "sweden",
+        "feed_categories": [
+          "Göteborg",
+          "Tagg: Samhällsredaktionen",
+          "Tagg: Kollektivtrafik",
+          "Tagg: Västtrafik",
+          "Tagg: Västra Götaland"
+        ],
+        "image_url": "https://vcdn.polarismedia.no/e46a2c6f-8da3-3269-bca2-27cc25458bb3",
+        "sv": {
+          "title": "Sista chansen idag: Så fixar du två månaders rabatt på Västtrafiks månadskort",
+          "summary": "Det går att få biljetten att räcka över nästan hela januari – om man klickar rätt i appen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Last chance today: How to get two months' discount on Västtrafik monthly pass",
+          "summary": "It is possible to make the ticket last through almost all of January – if you click the right way in the app."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:21:32+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6f98186d206d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/1vBj3G/manadskortsrabatten-tar-slut-sa-nyttjar-du-rabatten-bast",
+          "published_at": "2026-12-02T11:02:18+01:00",
+          "sv": {
+            "title": "Sista dagen med halva priset – så sparar du mest"
+          },
+          "en": {
+            "title": "Last day with half price – how to save the most"
+          }
+        },
+        {
+          "id": "ce65295a8489",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/sista-chansen-till-rabatt-i-kollektivtrafiken",
+          "published_at": "2026-12-02T07:15:09+01:00",
+          "sv": {
+            "title": "Sista chansen till rabatt i kollektivtrafiken"
+          },
+          "en": {
+            "title": "Last chance for public transport discount"
+          }
+        },
+        {
+          "id": "6c55e5143450",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/sista-chansen-idag-sa-fixar-du-tva-manaders-rabatt-hos-vasttrafik.3aee4f88-509e-5c63-b97c-32e950a22cfc",
+          "published_at": "2026-12-02T05:41:37+01:00",
+          "sv": {
+            "title": "Sista chansen idag: Så fixar du två månaders rabatt på Västtrafiks månadskort"
+          },
+          "en": {
+            "title": "Last chance today: How to get two months' discount on Västtrafik monthly pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d9c18c5ffdba",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-02T21:21:27+01:00",
+      "last_published_at": "2026-12-02T22:21:17+01:00",
+      "lead": {
+        "id": "d9c18c5ffdba",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sport/efter-sjukdomsbeskedet-lundh-pa-plats",
+        "guid": "9448da61-fb72-4879-99c5-f449064686b3",
+        "published_at": "2026-12-02T21:21:27+01:00",
+        "fetched_at": "2026-12-02T21:31:07+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/850c26f4-0d32-4ddd-9f87-61bb37e253db.jpg?width=600",
+        "sv": {
+          "title": "Efter sjukdomsbeskedet – Lundh på plats",
+          "summary": "Sportjournalisten Olof Lundh hade en önskan. Att han i närtid ska få se sitt kära Leeds. Under onsdagen är Lundh på plats för match.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "After the illness news – Lundh on site",
+          "summary": "Sports journalist Olof Lundh had a wish: to see his beloved Leeds in the near future. On Wednesday Lundh is on site for a match."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:16:08+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "46a6deed03fe",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/4TId4eBRRItz9h5fCA2ezX/olof-lundh-pa-plats-foer-att-se-leeds-mot-match",
+          "published_at": "2026-12-02T22:21:17+01:00",
+          "sv": {
+            "title": "Olof Lundh på plats för att se Leeds: ”Mot!! Match!!”"
+          },
+          "en": {
+            "title": "Olof Lundh at the ground to watch Leeds: \"Mot!! Match!!\""
+          }
+        },
+        {
+          "id": "d9c18c5ffdba",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/efter-sjukdomsbeskedet-lundh-pa-plats",
+          "published_at": "2026-12-02T21:21:27+01:00",
+          "sv": {
+            "title": "Efter sjukdomsbeskedet – Lundh på plats"
+          },
+          "en": {
+            "title": "After the illness news – Lundh on site"
+          }
+        }
+      ]
+    },
+    {
+      "id": "06d835992bb5",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-02T16:51:47+01:00",
+      "last_published_at": "2026-12-02T18:35:52+01:00",
+      "lead": {
+        "id": "06d835992bb5",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/sodertalje/detaljerna-som-sticker-ut-i-mordutredningen-i-ronninge",
+        "guid": "https://www.svt.se/nyheter/lokalt/sodertalje/detaljerna-som-sticker-ut-i-mordutredningen-i-ronninge",
+        "published_at": "2026-12-02T16:51:47+01:00",
+        "fetched_at": "2026-12-02T17:01:18+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Detaljerna som sticker ut i mordutredningen i Rönninge",
+          "summary": "Inköpen, SOS-larmet och anteckningarna. Förundersökningen om mordet på den 25-åriga kvinnan i Rönninge är nu klar. Genom den misstänktes egna noteringar och teknisk bevisning har polisen kunnat kartlägga händelseförloppet. I videon går vi igenom fem intressanta delar i polisutredningen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "The details that stand out in the murder investigation in Rönninge",
+          "summary": "The purchases, the SOS alarm and the notes. The preliminary investigation into the murder of the 25-year-old woman in Rönninge is now complete. Through the suspect's own notes and technical evidence, police have been able to map the sequence of events. In the video we go through five interesting parts of the police investigation."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:17:24+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8d9efcefe8ce",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/1vnm9G/tord-69-deltog-i-sokinsatsen-i-ronninge-sa-djupt-tragiskt",
+          "published_at": "2026-12-02T18:35:52+01:00",
+          "sv": {
+            "title": "Tord, 69, deltog i sökinsatsen i Rönninge: ”Så djupt tragiskt”"
+          },
+          "en": {
+            "title": "Tord, 69, took part in the search operation in Rönninge: “So deeply tragic”"
+          }
+        },
+        {
+          "id": "06d835992bb5",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/sodertalje/detaljerna-som-sticker-ut-i-mordutredningen-i-ronninge",
+          "published_at": "2026-12-02T16:51:47+01:00",
+          "sv": {
+            "title": "Detaljerna som sticker ut i mordutredningen i Rönninge"
+          },
+          "en": {
+            "title": "The details that stand out in the murder investigation in Rönninge"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b08e463c21e2",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-02T17:46:46+01:00",
+      "last_published_at": "2026-12-02T18:12:48+01:00",
+      "lead": {
+        "id": "b08e463c21e2",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/di-erfar-har-ar-ebba-buschs-nya-jobb",
+        "guid": "2b352eac-68ea-44f1-a39a-e6cbdff7dba5",
+        "published_at": "2026-12-02T17:46:46+01:00",
+        "fetched_at": "2026-12-02T18:01:23+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/aed3ba61-fffa-42a9-a303-d346988539fd.jpeg?width=600",
+        "sv": {
+          "title": "Di erfar: Här är Ebba Buschs nya jobb",
+          "summary": "Ebba Busch är sannolikt Sveriges nästa utrikesminister – och Ulf Kristersson gav den sittande utrikesministern Maria Malmer Stenergard erbjudande om att bli EU-minister – men fick nobben.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Di reveals: Here is Ebba Busch's new job",
+          "summary": "Ebba Busch is likely Sweden's next foreign minister – and Ulf Kristersson offered sitting foreign minister Maria Malmer Stenergard the post of EU minister but was turned down."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:17:01+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f1f7d70dd57c",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/buschs-nya-jobb-far-atravarda-posten",
+          "published_at": "2026-12-02T18:12:48+01:00",
+          "sv": {
+            "title": "Buschs nya jobb – får åtråvärda posten"
+          },
+          "en": {
+            "title": "Busch's new job – gets the coveted post"
+          }
+        },
+        {
+          "id": "b08e463c21e2",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/di-erfar-har-ar-ebba-buschs-nya-jobb",
+          "published_at": "2026-12-02T17:46:46+01:00",
+          "sv": {
+            "title": "Di erfar: Här är Ebba Buschs nya jobb"
+          },
+          "en": {
+            "title": "Di reveals: Here is Ebba Busch's new job"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e31505167c38",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "svd"
+      ],
+      "first_published_at": "2026-12-02T17:25:00+01:00",
+      "last_published_at": "2026-12-02T17:41:38+01:00",
+      "lead": {
+        "id": "e31505167c38",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9354863",
+        "guid": "rss:sr.se/article/9354863",
+        "published_at": "2026-12-02T17:25:00+01:00",
+        "fetched_at": "2026-12-02T17:30:58+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Power varnar svenska kunder efter hackerattack",
+          "summary": "Elektronikkedjan Power varnar svenska kunder efter ett dataintrång hos företaget som skickar ut kedjans recensionsmejl. Hackarna kom åt mejladresser och i vissa fall uppgifter om kundernas köp. Samma intrång har drabbat butikskedjor i flera länder. Ekot söker Power för en kommentar.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Power warns Swedish customers after hacker attack",
+          "summary": "Electronics chain Power warns Swedish customers after a data breach at the company that sends out the chain's review emails. Hackers gained access to email addresses and in some cases information about customers' purchases. The same breach has affected retail chains in several countries. Ekot has asked Power for a comment."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:17:24+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6f7ae792099b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80785",
+          "published_at": "2026-12-02T17:41:38+01:00",
+          "sv": {
+            "title": "Power varnar svenska kunder efter hackerattack"
+          },
+          "en": {
+            "title": "Power warns Swedish customers after hacker attack"
+          }
+        },
+        {
+          "id": "e31505167c38",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9354863",
+          "published_at": "2026-12-02T17:25:00+01:00",
+          "sv": {
+            "title": "Power varnar svenska kunder efter hackerattack"
+          },
+          "en": {
+            "title": "Power warns Swedish customers after hacker attack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a6cce66d966a",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-02T17:06:59+01:00",
+      "last_published_at": "2026-12-02T17:06:59+01:00",
+      "lead": {
+        "id": "a6cce66d966a",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/nLAmQd/s-toppar-i-mote-om-hela-skiten",
+        "guid": "https://www.aftonbladet.se/nyheter/a/nLAmQd/s-toppar-i-mote-om-hela-skiten?utm_medium=rss",
+        "published_at": "2026-12-02T17:06:59+01:00",
+        "fetched_at": "2026-12-02T17:15:58+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/8a86aea9-1d83-3976-9154-72f657a893ae?format=auto&s=80ca134dc0c78e4d1609c1cef456508aa26f9276&w=1000",
+        "sv": {
+          "title": "S-toppar i möte om ”hela skiten”",
+          "summary": "Socialdemokraterna har kallat partitoppar från hela landet till möte på fredag.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Social Democratic leaders meet over ‘the whole mess’",
+          "summary": "The Social Democrats have called party leaders from across the country to a meeting on Friday."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:17:24+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f872158336ef",
+          "source": "svd",
+          "url": "https://www.svd.se/a/PvRn47/s-toppar-i-mote-om-hela-skiten",
+          "published_at": "2026-12-02T17:06:59+01:00",
+          "sv": {
+            "title": "S-toppar i möte om ”hela skiten”"
+          },
+          "en": {
+            "title": "Social Democratic leaders meet over ‘the whole mess’"
+          }
+        },
+        {
+          "id": "a6cce66d966a",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/nLAmQd/s-toppar-i-mote-om-hela-skiten",
+          "published_at": "2026-12-02T17:06:59+01:00",
+          "sv": {
+            "title": "S-toppar i möte om ”hela skiten”"
+          },
+          "en": {
+            "title": "Social Democratic leaders meet over ‘the whole mess’"
+          }
+        }
+      ]
+    },
+    {
+      "id": "de7ec25f09cd",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "sr"
+      ],
+      "first_published_at": "2026-12-02T10:30:45+01:00",
+      "last_published_at": "2026-12-02T16:32:00+01:00",
+      "lead": {
+        "id": "de7ec25f09cd",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/enklare-for-smaforetag-eu-s-paketkrav-lattas",
+        "guid": "95046f3d-4dc3-44f4-ad9f-9440c15ba36a",
+        "published_at": "2026-12-02T10:30:45+01:00",
+        "fetched_at": "2026-12-02T10:45:52+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/79689884-c2f1-4b79-bca7-7c18e76705ba.jpeg?width=600",
+        "sv": {
+          "title": "Enklare för småföretag – EU:s paketkrav lättas",
+          "summary": "Företag som skickar mindre mängder paket inom EU ska inte längre behöva ha en särskild representant i varje medlemsland.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Easier for small businesses – EU parcel requirements eased",
+          "summary": "Companies that send smaller volumes of parcels within the EU will no longer need to have a special representative in each member state."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:19:44+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "61c9b3e27eca",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9354810",
+          "published_at": "2026-12-02T16:32:00+01:00",
+          "sv": {
+            "title": "Lättare paketkrav för EU:s småföretag"
+          },
+          "en": {
+            "title": "Lighter packaging requirements for EU small businesses"
+          }
+        },
+        {
+          "id": "de7ec25f09cd",
+          "source": "di",
+          "url": "https://www.di.se/live/enklare-for-smaforetag-eu-s-paketkrav-lattas",
+          "published_at": "2026-12-02T10:30:45+01:00",
+          "sv": {
+            "title": "Enklare för småföretag – EU:s paketkrav lättas"
+          },
+          "en": {
+            "title": "Easier for small businesses – EU parcel requirements eased"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6ebb83419d94",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-02T14:30:15+01:00",
+      "last_published_at": "2026-12-02T14:33:10+01:00",
+      "lead": {
+        "id": "6ebb83419d94",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/skane/tyska-elpriser-skenar-smittar-sydsverige",
+        "guid": "8ae7394b-0231-4831-b259-ee2e9fd7f06e",
+        "published_at": "2026-12-02T14:30:15+01:00",
+        "fetched_at": "2026-12-02T14:31:09+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/e6f06374-259b-4fcc-a31c-03a551939fd6.jpg?width=600",
+        "sv": {
+          "title": "Tyska elpriser skenar – smittar Sydsverige",
+          "summary": "Tyska elpriser skenar de närmaste dagarna i vindstilla väder. Enskilda toppar på över 10 kronor/kWh smittar delvis södra Sverige på torsdagen. Fredag kan bli än värre, enligt bedömare.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "German electricity prices soar – spill over into southern Sweden",
+          "summary": "German electricity prices are soaring in the coming days during windless weather. Individual peaks of over 10 kronor/kWh partly spill over into southern Sweden on Thursday. Friday could be worse, according to analysts."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-02T22:17:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a8aff934060a",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/tyska-elpriser-skenar-smittar-sydsverige",
+          "published_at": "2026-12-02T14:33:10+01:00",
+          "sv": {
+            "title": "Tyska elpriser skenar – smittar Sydsverige"
+          },
+          "en": {
+            "title": "German electricity prices soar – spill over into southern Sweden"
+          }
+        },
+        {
+          "id": "6ebb83419d94",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/skane/tyska-elpriser-skenar-smittar-sydsverige",
+          "published_at": "2026-12-02T14:30:15+01:00",
+          "sv": {
+            "title": "Tyska elpriser skenar – smittar Sydsverige"
+          },
+          "en": {
+            "title": "German electricity prices soar – spill over into southern Sweden"
+          }
+        }
+      ]
+    }
+  ]
 }
