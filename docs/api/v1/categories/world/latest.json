@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-03T00:15:57+01:00",
+  "generated_at": "2026-12-03T00:31:05+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "14dbb8904c07",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/kina-har-testat-nytt-rymdvapen",
+      "guid": "https://www.expressen.se/nyheter/varlden/kina-har-testat-nytt-rymdvapen/",
+      "published_at": "2026-12-03T00:16:40+01:00",
+      "fetched_at": "2026-12-03T00:30:58+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Kina har testat nytt rymdvapen",
+        "summary": "Kina genomförde nyligen ett test av ett nytt vapen i rymden. Vapnet uppges kunna slå ut andra satelliter. – Vi tittar på det, säger USA:s president Donald Trump.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "China has tested new space weapon",
+        "summary": "China recently carried out a test of a new weapon in space. The weapon is reportedly capable of knocking out other satellites. \"We are looking at it,\" says US President Donald Trump."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T00:31:03+01:00"
+      }
+    },
     {
       "id": "a3f16475a5d3",
       "schema_version": 1,
@@ -5326,32 +5352,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T13:31:15+01:00"
-      }
-    },
-    {
-      "id": "339bfdf8bf24",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9352854",
-      "guid": "rss:sr.se/article/9352854",
-      "published_at": "2026-11-30T13:12:00+01:00",
-      "fetched_at": "2026-11-30T13:15:48+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Sju franska medborgare får livstids fängelse i Irak",
-        "summary": "Sju franska medborgare har dömts till livstids fängelse i Irak för att ha varit del av terrorrörelsen IS. Bland dem dömda finns en man som kopplas till terrorattacken i Nice 2016, då över 80 personer dödades när en lastbil körde in i en folkmassa under ett pågående nationaldagsfirande.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Seven French nationals sentenced to life imprisonment in Iraq",
-        "summary": "Seven French nationals have been sentenced to life imprisonment in Iraq for having been part of the terrorist group IS. Among those convicted is a man linked to the 2016 terror attack in Nice, when a truck drove into a crowd during the national day celebrations, killing over 80 people."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T13:15:57+01:00"
       }
     }
   ]
