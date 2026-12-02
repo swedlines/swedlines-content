@@ -6,7 +6,7 @@
   "guid": "61d7574e-575c-5984-8f9b-02b47ae7c858",
   "published_at": "2026-12-02T19:44:34+01:00",
   "fetched_at": "2026-12-02T20:01:19+01:00",
-  "category": "general",
+  "category": "weather",
   "feed_categories": [
     "Göteborg",
     "Tagg: Göteborg",
@@ -22,7 +22,15 @@
     "summary": "Mest regn i landet i Göteborg • Stora problem i trafiken.",
     "summary_origin": "feed"
   },
+  "en": {
+    "title": "Heavy rainfall in Göteborg – cars stuck in viaduct",
+    "summary": "Most rain in the country in Göteborg • Major traffic problems."
+  },
   "translation": {
-    "status": "pending"
+    "status": "done",
+    "provider": "ollama",
+    "model": "gemma4:26b",
+    "prompt_version": "2026-11-14b",
+    "translated_at": "2026-12-02T22:28:56+01:00"
   }
 }
