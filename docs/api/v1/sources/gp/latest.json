@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-03T08:15:56+01:00",
+  "generated_at": "2026-12-03T08:31:13+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2f08b12b1636",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/kultur/varldens-gang/fkng-arna-ar-inte-ll-a.9b076f1c-7b36-5673-9b3f-e7deffdf30fc",
+      "guid": "9b076f1c-7b36-5673-9b3f-e7deffdf30fc",
+      "published_at": "2026-12-03T08:12:05+01:00",
+      "fetched_at": "2026-12-03T08:31:06+01:00",
+      "category": "other",
+      "feed_categories": [
+        "Världens gång",
+        "Tagg: Världens gång",
+        "Tagg: Kåseri"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/eb844bac-1460-3ecc-a864-e8b6a49af9b0",
+      "sv": {
+        "title": "GP Världens gång - kåseri av Lars Fritsch: Fkng:arna är inte LL:a",
+        "summary": "Därför ska vi inte använda förkortningar.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "GP Världens gång - column by Lars Fritsch: The Fkng:s are not LL:a",
+        "summary": "That is why we should not use abbreviations."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T08:31:11+01:00"
+      }
+    },
     {
       "id": "7bea78b7daf6",
       "schema_version": 1,
@@ -6827,49 +6859,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T11:45:49+01:00"
-      }
-    },
-    {
-      "id": "fae28eabc1a4",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/storgoteborg/polisen-varnar-foraldrar-koper-olagliga-elsparkcyklar-till-sina-barn.dcaff696-e32d-525c-bec7-ab1d2315476d",
-      "guid": "dcaff696-e32d-525c-bec7-ab1d2315476d",
-      "published_at": "2026-11-28T10:58:07+01:00",
-      "fetched_at": "2026-11-28T11:15:44+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Storgöteborg",
-        "Tagg: VITA FLÄCKAR Lerum",
-        "Tagg: Lerum",
-        "Tagg: Samhällsredaktionen",
-        "Tagg: Elsparkcykel",
-        "Tagg: Polisen",
-        "Tagg: Olyckor",
-        "Tagg: Transportstyrelsen",
-        "Tagg: Böter",
-        "Tagg: Brott",
-        "Tagg: Trafiksäkerhet",
-        "Tagg: Skola",
-        "Tagg: Trafik",
-        "Tagg: Cykel"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/2e858665-9c4a-3dfd-82b9-c034d746b30d",
-      "sv": {
-        "title": "Varningen: Elspark ofta olaglig",
-        "summary": "Polisen varnar: Föräldrar köper olagliga elsparkcyklar till sina barn",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Warning: E-scooters often illegal",
-        "summary": "Police warn: Parents are buying illegal e-scooters for their children"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T11:15:50+01:00"
       }
     }
   ]
