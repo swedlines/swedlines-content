@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:01:26+01:00",
+  "generated_at": "2026-12-03T20:15:55+01:00",
   "count": 30,
   "stories": [
     {
@@ -2246,6 +2246,69 @@
       ]
     },
     {
+      "id": "b8019ef9469a",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-03T14:27:47+01:00",
+      "last_published_at": "2026-12-03T20:08:11+01:00",
+      "lead": {
+        "id": "b8019ef9469a",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/qOAVOE/trump-nobelkommitten-politiskt-styrd",
+        "guid": "https://www.aftonbladet.se/nyheter/a/qOAVOE/trump-nobelkommitten-politiskt-styrd?utm_medium=rss",
+        "published_at": "2026-12-03T14:27:47+01:00",
+        "fetched_at": "2026-12-03T14:30:59+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/c8e4eb76-8aed-3830-89cc-d89c451f6acb?format=auto&s=c674b61103b94262914399258a7e8d3314eed12b&w=1000",
+        "sv": {
+          "title": "Trump: Nobelkommittén politiskt styrd",
+          "summary": "Den norska Nobelkommittén är ”djupt politisk och politiskt styrd”, hävdar president Donald Trump i…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trump: Nobel Committee politically controlled",
+          "summary": "The Norwegian Nobel Committee is \"deeply political and politically controlled\", claims President Donald Trump in…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-03T14:31:09+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a63cde68e3c7",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/nobelbrak-i-norge-trump-ger-sig-in-enormt-pinsamt",
+          "published_at": "2026-12-03T20:08:11+01:00",
+          "sv": {
+            "title": "Nobelbråk i Norge – Trump ger sig in: ”Enormt pinsamt”"
+          },
+          "en": {
+            "title": "Nobel row in Norway – Trump weighs in: \"Enormously embarrassing\""
+          }
+        },
+        {
+          "id": "b8019ef9469a",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/qOAVOE/trump-nobelkommitten-politiskt-styrd",
+          "published_at": "2026-12-03T14:27:47+01:00",
+          "sv": {
+            "title": "Trump: Nobelkommittén politiskt styrd"
+          },
+          "en": {
+            "title": "Trump: Nobel Committee politically controlled"
+          }
+        }
+      ]
+    },
+    {
       "id": "b2dee0e36887",
       "source_count": 2,
       "sources": [
@@ -2563,69 +2626,6 @@
           },
           "en": {
             "title": "Ica store in Göteborg requires ID to buy eggs"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1ddab214efd2",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "dn"
-      ],
-      "first_published_at": "2026-12-03T12:38:37+01:00",
-      "last_published_at": "2026-12-03T17:01:17+01:00",
-      "lead": {
-        "id": "1ddab214efd2",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/uppgifter-nvidia-chip-tranade-kinesisk-militarsatellit",
-        "guid": "5fd24bb2-0cca-43ad-a9d6-bb68a1627c9a",
-        "published_at": "2026-12-03T12:38:37+01:00",
-        "fetched_at": "2026-12-03T12:45:47+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/b27175b6-f832-4038-9796-c913e1d03629.jpeg?width=600",
-        "sv": {
-          "title": "Uppgifter: Nvidia-chip tränade kinesisk militärsatellit",
-          "summary": "Den amerikanska halvledartillverkaren Nvidias chip har använts för att träna upp AI-systemet i en iranskägd kinesisk satellit som riktat in sig mot amerikanska militärbaser i Mellanöstern. Det framgår av ett dokument som CNBC har tagit del av.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Reports: Nvidia chip trained Chinese military satellite",
-          "summary": "The American semiconductor maker Nvidia's chips have been used to train the AI system in an Iranian-owned Chinese satellite that targets American military bases in the Middle East. This is according to a document that CNBC has seen."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-03T12:45:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "aac8e9fc9d2f",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/nvidias-chip-tranade-kinesisk-ai-modell-anvandes-av-iran-i-satellit",
-          "published_at": "2026-12-03T17:01:17+01:00",
-          "sv": {
-            "title": "Nvidias chip tränade kinesisk AI-modell – användes av Iran i satellit"
-          },
-          "en": {
-            "title": "Nvidia chip trained Chinese AI model – used by Iran in satellite"
-          }
-        },
-        {
-          "id": "1ddab214efd2",
-          "source": "di",
-          "url": "https://www.di.se/live/uppgifter-nvidia-chip-tranade-kinesisk-militarsatellit",
-          "published_at": "2026-12-03T12:38:37+01:00",
-          "sv": {
-            "title": "Uppgifter: Nvidia-chip tränade kinesisk militärsatellit"
-          },
-          "en": {
-            "title": "Reports: Nvidia chip trained Chinese military satellite"
           }
         }
       ]
