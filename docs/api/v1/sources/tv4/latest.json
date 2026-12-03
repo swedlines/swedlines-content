@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-03T07:01:23+01:00",
+  "generated_at": "2026-12-03T07:16:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "733672cc8fb7",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4cpocyksj5UGdifg2ug7eH/eklund-ber-skansen-jonas-om-ursaekt",
+      "guid": "4cpocyksj5UGdifg2ug7eH",
+      "published_at": "2026-12-03T07:10:14+01:00",
+      "fetched_at": "2026-12-03T07:15:49+01:00",
+      "category": "culture",
+      "feed_categories": [
+        "Nöje"
+      ],
+      "sv": {
+        "title": "Eklund ber Skansen-Jonas om ursäkt",
+        "summary": "Bland annat har Eklund kritiserat Jonas Wahlström för hans agerande efter krokodilolyckan på Skansenakvariet 2019. Dagen efter att en man blivit biten i armen öppnade nämligen Wahlström terrariet för besökare, som om ingenting hade hänt, enligt Eklund.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Eklund apologises to Skansen-Jonas",
+        "summary": "Among other things, Eklund has criticised Jonas Wahlström for his actions after the crocodile accident at the Skansen aquarium in 2019. The day after a man was bitten in the arm, Wahlström reportedly opened the terrarium to visitors as if nothing had happened, according to Eklund."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T07:15:57+01:00"
+      }
+    },
     {
       "id": "2dd38cc5bc32",
       "schema_version": 1,
@@ -5732,35 +5761,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-25T13:31:08+01:00"
-      }
-    },
-    {
-      "id": "390d74726cde",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/2mjTTmusi5eOp7lynfxEJY/kan-ha-hejats-pa-av-chatbot-gjorde-ju-det-helt-klart-vaerre",
-      "guid": "2mjTTmusi5eOp7lynfxEJY",
-      "published_at": "2026-11-25T11:38:09+01:00",
-      "fetched_at": "2026-11-25T11:45:44+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Inrikes"
-      ],
-      "sv": {
-        "title": "Kan ha hejats på – av chatbot: ”Gjorde ju det helt klart värre”",
-        "summary": "TV4 Nyheterna har tidigare rapporterat om hur 20-åringen som åtalats för dödsolyckan på Östermalm i september skickade över 500 meddelanden till Metas AI-bot kort före händelsen. Meddelandena är osammanhängande och består till största delen av långa bokstavskombinationer.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "May have cheered on – by chatbot: \"Made it clearly worse\"",
-        "summary": "TV4 Nyheterna has previously reported on how the 20-year-old charged over the fatal accident on Östermalm in September sent over 500 messages to Meta's AI bot shortly before the incident. The messages are incoherent and consist mostly of long letter combinations."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-25T11:45:51+01:00"
       }
     }
   ]
