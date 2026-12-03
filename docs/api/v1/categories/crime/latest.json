@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-03T09:46:05+01:00",
+  "generated_at": "2026-12-03T10:01:36+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bd49db833152",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/uppsala/hotbild-mot-tingsratten-bevakas-av-polis",
+      "guid": "https://www.svt.se/nyheter/lokalt/uppsala/hotbild-mot-tingsratten-bevakas-av-polis",
+      "published_at": "2026-12-03T09:44:32+01:00",
+      "fetched_at": "2026-12-03T10:01:13+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Hotbild mot tingsrätten – bevakas av polis",
+        "summary": "Uppsala tingsrätt har mottagit hot som är så pass allvarligt att man nu får polisbevakning. – Jag kan inte gå in på vad det handlar om, säger Henrik Strand, säkerhetschef på tingsrätten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Threats against district court – police protection provided",
+        "summary": "Uppsala district court has received threats serious enough that police protection is now being provided. \"I cannot go into what it concerns,\" says Henrik Strand, security chief at the district court."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T10:01:28+01:00"
+      }
+    },
     {
       "id": "2d7d8d8960dc",
       "schema_version": 1,
@@ -5377,33 +5403,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T07:31:10+01:00"
-      }
-    },
-    {
-      "id": "068a32c9191d",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/7PK0aV/20-tal-bilar-i-brand-i-orebro",
-      "guid": "https://www.aftonbladet.se/nyheter/a/7PK0aV/20-tal-bilar-i-brand-i-orebro?utm_medium=rss",
-      "published_at": "2026-11-29T06:57:26+01:00",
-      "fetched_at": "2026-11-29T10:15:48+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/0ce86726-0701-35be-b6d6-04e52bb55265?format=auto&s=baaff6e5291f6087d50a9862dfaa35b122364bbb&w=1000",
-      "sv": {
-        "title": "20-tal bilar i brand i Örebro",
-        "summary": "”Det small som fan”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "20-odd cars on fire in Örebro",
-        "summary": "\"It went off like hell\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T10:15:54+01:00"
       }
     }
   ]
