@@ -1,7 +1,58 @@
 {
-  "generated_at": "2026-12-03T13:45:52+01:00",
+  "generated_at": "2026-12-03T14:01:29+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f463b51309b0",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/skane/skanetrafiken-vad-haller-ni-egentligen-pa-med",
+      "guid": "4cb7afde-6d0f-411a-872e-162f7bd95973",
+      "published_at": "2026-12-03T14:00:00+01:00",
+      "fetched_at": "2026-12-03T14:01:17+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/2d4608b8-30e4-46e9-b8da-580bb72ad396.jpeg?width=600",
+      "sv": {
+        "title": "Skånetrafiken, vad håller ni egentligen på med?"
+      },
+      "en": {
+        "title": "Skånetrafiken, what on earth are you doing?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T14:01:23+01:00"
+      }
+    },
+    {
+      "id": "3c05ab5a413a",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/ekonomi/jatterusning-hogsta-elpriset-pa-flera-ar",
+      "guid": "ea23b8fe-fe2e-4dd8-8b1a-eef96b00e3e9",
+      "published_at": "2026-12-03T13:46:46+01:00",
+      "fetched_at": "2026-12-03T14:01:17+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/68e557f3-9abc-451a-9a7a-ec55dc436926.jpg?width=600",
+      "sv": {
+        "title": "Jätterusning – högsta elpriset på flera år",
+        "summary": "På fredagen rusar elpriserna i sydligaste Sverige till i snitt 5,40 kronor/kWh, med toppar på över 8 kronor. Det är den dyraste dagsnivån på flera år.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Electricity rush – highest electricity price in several years",
+        "summary": "On Friday, electricity prices in southernmost Sweden surge to an average of 5.40 kronor/kWh, with peaks above 8 kronor. It is the most expensive daily level in several years."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T14:01:23+01:00"
+      }
+    },
     {
       "id": "e75edd8b563d",
       "schema_version": 1,
@@ -5193,60 +5244,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T20:01:24+01:00"
-      }
-    },
-    {
-      "id": "29ecb7a89065",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sport/holmberg-rads-inte-skotska-busvadret-ar-van",
-      "guid": "ed67afea-802f-4f8c-be25-5f8f3f542dab",
-      "published_at": "2026-11-30T19:30:38+01:00",
-      "fetched_at": "2026-11-30T19:31:04+01:00",
-      "category": "sports",
-      "image_url": "https://static.bonniernews.se/ba/392a9279-628c-41c3-8d90-94f0a2cf9513.jpg?width=600",
-      "sv": {
-        "title": "Holmberg räds inte skotska busvädret: ”Är van”",
-        "summary": "En gul vädervarning är utfärdad i Paisley inför damlandslagets VM-playoff mot Skottland. Det bekommer inte Smilla Holmberg. – Jag är van, säger hon.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Holmberg unfazed by Scottish weather: \"I'm used to it\"",
-        "summary": "A yellow weather warning has been issued in Paisley ahead of the women's national team's World Cup play-off against Scotland. Smilla Holmberg is unbothered. \"I'm used to it,\" she says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T19:31:08+01:00"
-      }
-    },
-    {
-      "id": "32b2d539f00c",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/abortlag-stoppas-av-polens-president",
-      "guid": "5186980a-0e1d-442f-a635-aaa077f72292",
-      "published_at": "2026-11-30T19:02:05+01:00",
-      "fetched_at": "2026-11-30T19:15:52+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/12f722e8-0f73-4c03-9b27-d1aa34872382.jpg?width=600",
-      "sv": {
-        "title": "Abortlag stoppas av Polens president",
-        "summary": "Polens president Karol Nawrocki lägger in sitt veto mot en lag som skulle göra det möjligt att genomföra en abort om fostret har svåra missbildningar.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Abortion law stopped by Poland's president",
-        "summary": "Poland's president Karol Nawrocki vetoes a law that would have made it possible to carry out an abortion if the foetus has severe malformations."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T19:15:56+01:00"
       }
     }
   ]
