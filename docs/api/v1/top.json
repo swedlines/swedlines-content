@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:46:15+01:00",
+  "generated_at": "2026-12-03T18:01:36+01:00",
   "count": 30,
   "stories": [
     {
@@ -2271,6 +2271,69 @@
       ]
     },
     {
+      "id": "a4873740af9d",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-03T17:42:56+01:00",
+      "last_published_at": "2026-12-03T17:48:28+01:00",
+      "lead": {
+        "id": "a4873740af9d",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sport/ponsiluoma-fantastisk-vecka",
+        "guid": "12b06ed4-9e32-4e0e-818f-07608e6d0c40",
+        "published_at": "2026-12-03T17:42:56+01:00",
+        "fetched_at": "2026-12-03T17:45:56+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/69c3cdb3-a064-4a24-af22-b493fd6ec064.jpg?width=600",
+        "sv": {
+          "title": "Pappa Ponsiluoma: ”Fantastisk vecka”",
+          "summary": "Martin Ponsiluoma förbereder sig för säsongsdebut i världscupen. Skidskytten gör det som pappa. – Han ska heta Oliver, det har varit en fantastisk vecka, säger 31-åringen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Dad Ponsiluoma: “Fantastic week”",
+          "summary": "Martin Ponsiluoma is preparing for his season debut in the World Cup. The biathlete is doing what dads do. – He will be called Oliver, it has been a fantastic week, says the 31-year-old."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-03T17:46:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8b6aa6978426",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/pappa-ponsiluoma-laddar-om-fantastisk-vecka",
+          "published_at": "2026-12-03T17:48:28+01:00",
+          "sv": {
+            "title": "Pappa Ponsiluoma laddar om: ”Fantastisk vecka”"
+          },
+          "en": {
+            "title": "Dad Ponsiluoma gets ready: \"Fantastic week\""
+          }
+        },
+        {
+          "id": "a4873740af9d",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/ponsiluoma-fantastisk-vecka",
+          "published_at": "2026-12-03T17:42:56+01:00",
+          "sv": {
+            "title": "Pappa Ponsiluoma: ”Fantastisk vecka”"
+          },
+          "en": {
+            "title": "Dad Ponsiluoma: “Fantastic week”"
+          }
+        }
+      ]
+    },
+    {
       "id": "cb4ffd8701ad",
       "source_count": 2,
       "sources": [
@@ -2526,68 +2589,6 @@
           },
           "en": {
             "title": "Court of appeal sentences activists for criminal damage at Nationalmuseum"
-          }
-        }
-      ]
-    },
-    {
-      "id": "adb5f78b0b04",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-03T12:09:00+01:00",
-      "last_published_at": "2026-12-03T14:13:52+01:00",
-      "lead": {
-        "id": "adb5f78b0b04",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9355281",
-        "guid": "rss:sr.se/article/9355281",
-        "published_at": "2026-12-03T12:09:00+01:00",
-        "fetched_at": "2026-12-03T12:15:50+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "S och M kommer samtala om budgeten: ”Desperata”",
-          "summary": "Socialdemokraterna kommer att träffa Moderaterna i eftermiddag för att samtala om budgeten, det uppger S-källor för Ekot. Mikael Damberg, Socialdemokraternas ekonomiskpolitiska talesperson bekräftar att han är inbjuden till samtal men ser det som att regeringen är desperat.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Social Democrats and Moderates to talk budget: \"Desperate\"",
-          "summary": "The Social Democrats will meet the Moderates this afternoon to discuss the budget, S sources tell Ekot. Mikael Damberg, the Social Democrats' economic policy spokesperson, confirms he has been invited to talks but sees the government as desperate."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-03T12:16:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3af110144506",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=155ef4da-1725-4ee2-bd84-7736f2927d14",
-          "published_at": "2026-12-03T14:13:52+01:00",
-          "sv": {
-            "title": "M och S i budgetmöte"
-          },
-          "en": {
-            "title": "Moderates and Social Democrats in budget meeting"
-          }
-        },
-        {
-          "id": "adb5f78b0b04",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9355281",
-          "published_at": "2026-12-03T12:09:00+01:00",
-          "sv": {
-            "title": "S och M kommer samtala om budgeten: ”Desperata”"
-          },
-          "en": {
-            "title": "Social Democrats and Moderates to talk budget: \"Desperate\""
           }
         }
       ]
