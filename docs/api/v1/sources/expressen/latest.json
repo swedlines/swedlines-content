@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-03T23:01:17+01:00",
+  "generated_at": "2026-12-03T23:15:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ef8517ef9082",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/42-ariga-mariam-dodad-av-sina-egna-husdjur",
+      "guid": "https://www.expressen.se/nyheter/varlden/42-ariga-mariam-dodad-av-sina-egna-husdjur/",
+      "published_at": "2026-12-03T23:00:19+01:00",
+      "fetched_at": "2026-12-03T23:15:43+01:00",
+      "category": "world",
+      "sv": {
+        "title": "42-åriga Mariam dödad av sina egna husdjur",
+        "summary": "Mariam Fahme blev dödad av sina egna husdjur. Men polisen är ”förbryllad” av 42-åringens död, enligt New York Post.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "42-year-old Mariam killed by her own pets",
+        "summary": "Mariam Fahme was killed by her own pets. But police are \"baffled\" by the death of the 42-year-old, according to the New York Post."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T23:15:47+01:00"
+      }
+    },
     {
       "id": "def655b843cd",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T16:30:39+01:00"
-      }
-    },
-    {
-      "id": "3689fc8b2587",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/krim/fyra-man-och-en-kvinna-anhallna-efter-hotellmordet",
-      "guid": "https://www.expressen.se/nyheter/krim/fyra-man-och-en-kvinna-anhallna-efter-hotellmordet/",
-      "published_at": "2026-11-30T15:57:12+01:00",
-      "fetched_at": "2026-11-30T16:01:20+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Fyra män och en kvinna anhållna efter hotellmordet",
-        "summary": "En kvinna hittades död på ett hotell centrala i Stockholm under söndagsnatten. Nu är fem personer anhållna för mord. – De misstänkta är fyra män och en kvinna, de flesta i 40-årsåldern, säger åklagare Gustav Andersson.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Four men and a woman detained after hotel murder",
-        "summary": "A woman was found dead at a hotel in central Stockholm during Sunday night. Five people are now detained on suspicion of murder. – The suspects are four men and a woman, most of them in their 40s, says prosecutor Gustav Andersson."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T16:01:28+01:00"
       }
     }
   ]
