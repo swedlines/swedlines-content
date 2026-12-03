@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-03T09:01:36+01:00",
+  "generated_at": "2026-12-03T09:15:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0cd5d6dff18f",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/7PKB9K/dodlig-rysk-attack-mot-kopcentrum-i-kiev",
+      "guid": "https://www.aftonbladet.se/nyheter/a/7PKB9K/dodlig-rysk-attack-mot-kopcentrum-i-kiev?utm_medium=rss",
+      "published_at": "2026-12-03T09:06:47+01:00",
+      "fetched_at": "2026-12-03T09:15:48+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Dödlig rysk attack mot köpcentrum i Kiev",
+        "summary": "Fyra personer har dödats och flera har skadats i en rysk attack mot ett köpcentrum i Kiev, enligt…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Deadly Russian attack on shopping centre in Kyiv",
+        "summary": "Four people have been killed and several injured in a Russian attack on a shopping centre in Kyiv, according to…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T09:15:54+01:00"
+      }
+    },
     {
       "id": "96948cad6d2d",
       "schema_version": 1,
@@ -5317,32 +5343,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T02:35:36+01:00"
-      }
-    },
-    {
-      "id": "6825b328c9a3",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/OyQoxw/sex-doda-i-amerikansk-batattack",
-      "guid": "https://www.svd.se/a/OyQoxw/sex-doda-i-amerikansk-batattack?utm_medium=rss",
-      "published_at": "2026-12-01T01:44:11+01:00",
-      "fetched_at": "2026-12-01T01:45:48+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Sex döda i amerikansk båtattack",
-        "summary": "USA:s militär har natten mot tisdag, svensk tid, attackerat en båt som man uppger använts för…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Six dead in American boat attack",
-        "summary": "The US military has, during the night to Tuesday, Swedish time, attacked a boat that it says was used for…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T01:45:56+01:00"
       }
     }
   ]
