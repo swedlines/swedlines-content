@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T05:01:31+01:00",
-  "count": 19,
+  "generated_at": "2026-12-03T05:16:11+01:00",
+  "count": 20,
   "stories": [
     {
       "id": "4a90197ef766",
@@ -1139,6 +1139,130 @@
       ]
     },
     {
+      "id": "bc1e693d95a3",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-03T01:05:51+01:00",
+      "last_published_at": "2026-12-03T05:12:45+01:00",
+      "lead": {
+        "id": "bc1e693d95a3",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/Lonklp/nvidiajurist-motsade-huang",
+        "guid": "https://www.svd.se/a/Lonklp/nvidiajurist-motsade-huang?utm_medium=rss",
+        "published_at": "2026-12-03T01:05:51+01:00",
+        "fetched_at": "2026-12-03T01:15:48+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Nvidiajurist motsade Huang",
+          "summary": "Nvidias chefsjurist Tim Teters vittnesmål motsade en del av det som vd:n Jensen Huang sagt i sin…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Nvidia lawyer contradicts Huang",
+          "summary": "Nvidia's chief legal officer Tim Teter's testimony contradicted part of what CEO Jensen Huang said in his…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-03T01:15:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "dcc766f8ccea",
+          "source": "di",
+          "url": "https://www.di.se/live/juristen-huang-fragade-om-jobb-till-alskarinnan",
+          "published_at": "2026-12-03T05:12:45+01:00",
+          "sv": {
+            "title": "Juristen: Huang frågade om jobb till älskarinnan"
+          },
+          "en": {
+            "title": "Lawyer: Huang asked about a job for his mistress"
+          }
+        },
+        {
+          "id": "bc1e693d95a3",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Lonklp/nvidiajurist-motsade-huang",
+          "published_at": "2026-12-03T01:05:51+01:00",
+          "sv": {
+            "title": "Nvidiajurist motsade Huang"
+          },
+          "en": {
+            "title": "Nvidia lawyer contradicts Huang"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3ad33eeeddd7",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "di"
+      ],
+      "first_published_at": "2026-12-03T03:00:00+01:00",
+      "last_published_at": "2026-12-03T05:06:08+01:00",
+      "lead": {
+        "id": "3ad33eeeddd7",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9353560",
+        "guid": "rss:sr.se/article/9353560",
+        "published_at": "2026-12-03T03:00:00+01:00",
+        "fetched_at": "2026-12-03T03:01:11+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Riksbanken lade 16 000 på it-chefens plats på topplista",
+          "summary": "Riksbanken betalade drygt 16 000 kronor till en amerikansk sajt för att deras högsta it-chef Mats Eklund skulle vara med på en topplista över Europas mest framstående chefer. Priset har fått kritik just eftersom att man måste betala för att hamna på topplistan.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "The Riksbank paid SEK 16,000 for its top IT chief to be on a ranking list",
+          "summary": "The Riksbank paid just over SEK 16,000 to a US website so that its top IT chief, Mats Eklund, would be included in a ranking of Europe's most distinguished executives. The fee has drawn criticism precisely because one has to pay to appear on the list."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-03T03:01:19+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d6b94db54342",
+          "source": "di",
+          "url": "https://www.di.se/live/chefen-hamnade-pa-topplista-riksbanken-betalade",
+          "published_at": "2026-12-03T05:06:08+01:00",
+          "sv": {
+            "title": "Chefen hamnade på topplista – Riksbanken betalade"
+          },
+          "en": {
+            "title": "Chief ended up on top list – the Riksbank paid"
+          }
+        },
+        {
+          "id": "3ad33eeeddd7",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9353560",
+          "published_at": "2026-12-03T03:00:00+01:00",
+          "sv": {
+            "title": "Riksbanken lade 16 000 på it-chefens plats på topplista"
+          },
+          "en": {
+            "title": "The Riksbank paid SEK 16,000 for its top IT chief to be on a ranking list"
+          }
+        }
+      ]
+    },
+    {
       "id": "5d7171002193",
       "source_count": 2,
       "sources": [
@@ -1447,69 +1571,6 @@
           },
           "en": {
             "title": "Power warns Swedish customers after hacker attack"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a6cce66d966a",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-02T17:06:59+01:00",
-      "last_published_at": "2026-12-02T17:06:59+01:00",
-      "lead": {
-        "id": "a6cce66d966a",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/nLAmQd/s-toppar-i-mote-om-hela-skiten",
-        "guid": "https://www.aftonbladet.se/nyheter/a/nLAmQd/s-toppar-i-mote-om-hela-skiten?utm_medium=rss",
-        "published_at": "2026-12-02T17:06:59+01:00",
-        "fetched_at": "2026-12-02T17:15:58+01:00",
-        "category": "politics",
-        "image_url": "https://akamai.vgc.no/v2/images/8a86aea9-1d83-3976-9154-72f657a893ae?format=auto&s=80ca134dc0c78e4d1609c1cef456508aa26f9276&w=1000",
-        "sv": {
-          "title": "S-toppar i möte om ”hela skiten”",
-          "summary": "Socialdemokraterna har kallat partitoppar från hela landet till möte på fredag.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Social Democratic leaders meet over ‘the whole mess’",
-          "summary": "The Social Democrats have called party leaders from across the country to a meeting on Friday."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-02T22:17:24+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f872158336ef",
-          "source": "svd",
-          "url": "https://www.svd.se/a/PvRn47/s-toppar-i-mote-om-hela-skiten",
-          "published_at": "2026-12-02T17:06:59+01:00",
-          "sv": {
-            "title": "S-toppar i möte om ”hela skiten”"
-          },
-          "en": {
-            "title": "Social Democratic leaders meet over ‘the whole mess’"
-          }
-        },
-        {
-          "id": "a6cce66d966a",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLAmQd/s-toppar-i-mote-om-hela-skiten",
-          "published_at": "2026-12-02T17:06:59+01:00",
-          "sv": {
-            "title": "S-toppar i möte om ”hela skiten”"
-          },
-          "en": {
-            "title": "Social Democratic leaders meet over ‘the whole mess’"
           }
         }
       ]
