@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:16:06+01:00",
+  "generated_at": "2026-12-03T18:31:08+01:00",
   "count": 30,
   "stories": [
     {
@@ -418,6 +418,108 @@
       ]
     },
     {
+      "id": "9ba050fb6776",
+      "source_count": 5,
+      "sources": [
+        "svd",
+        "sydsvenskan",
+        "sr",
+        "di",
+        "dn"
+      ],
+      "first_published_at": "2026-12-03T13:42:01+01:00",
+      "last_published_at": "2026-12-03T18:16:44+01:00",
+      "lead": {
+        "id": "9ba050fb6776",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/kMRB36/jatterusning-hogsta-elpriset-pa-flera-ar",
+        "guid": "https://www.svd.se/a/kMRB36/jatterusning-hogsta-elpriset-pa-flera-ar?utm_medium=rss",
+        "published_at": "2026-12-03T13:42:01+01:00",
+        "fetched_at": "2026-12-03T13:45:42+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/128430e8-a9f3-3361-8095-286949563a0a?format=auto&s=102d2efa2320feeacec4fd7a343e1654fe090a6c&w=1000",
+        "sv": {
+          "title": "Jätterusning – högsta elpriset på flera år",
+          "summary": "På fredagen rusar elpriserna i sydligaste Sverige till i snitt 5,40 kronor/kWh, med toppar på över 8…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Huge rush – highest electricity price in several years",
+          "summary": "On Friday, electricity prices in southernmost Sweden surge to an average of 5.40 kronor/kWh, with peaks of over 8…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-03T13:45:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6195799b8719",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/hogsta-elpriset-pa-flera-ar-foretag-slacker-ner",
+          "published_at": "2026-12-03T18:16:44+01:00",
+          "sv": {
+            "title": "Högsta elpriset på flera år – företag släcker ner"
+          },
+          "en": {
+            "title": "Highest electricity price in several years – companies shut down"
+          }
+        },
+        {
+          "id": "339207ee1a3c",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/jatterusning-hogsta-elpriset-pa-flera-ar",
+          "published_at": "2026-12-03T13:53:42+01:00",
+          "sv": {
+            "title": "Jätterusning – högsta elpriset på flera år"
+          },
+          "en": {
+            "title": "Electricity rush – highest electricity price in several years"
+          }
+        },
+        {
+          "id": "ba4e9b6030af",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9355386",
+          "published_at": "2026-12-03T13:51:00+01:00",
+          "sv": {
+            "title": "Elpriset rusar i söder imorgon: Över 5 kronor"
+          },
+          "en": {
+            "title": "Electricity prices surge in the south tomorrow: Over 5 kronor"
+          }
+        },
+        {
+          "id": "3c05ab5a413a",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/jatterusning-hogsta-elpriset-pa-flera-ar",
+          "published_at": "2026-12-03T13:46:46+01:00",
+          "sv": {
+            "title": "Jätterusning – högsta elpriset på flera år"
+          },
+          "en": {
+            "title": "Electricity rush – highest electricity price in several years"
+          }
+        },
+        {
+          "id": "9ba050fb6776",
+          "source": "svd",
+          "url": "https://www.svd.se/a/kMRB36/jatterusning-hogsta-elpriset-pa-flera-ar",
+          "published_at": "2026-12-03T13:42:01+01:00",
+          "sv": {
+            "title": "Jätterusning – högsta elpriset på flera år"
+          },
+          "en": {
+            "title": "Huge rush – highest electricity price in several years"
+          }
+        }
+      ]
+    },
+    {
       "id": "b704cecc5866",
       "source_count": 5,
       "sources": [
@@ -794,95 +896,6 @@
           },
           "en": {
             "title": "Svenska kraftnät: Pauses decisions on large electricity connections"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9ba050fb6776",
-      "source_count": 4,
-      "sources": [
-        "svd",
-        "sydsvenskan",
-        "sr",
-        "di"
-      ],
-      "first_published_at": "2026-12-03T13:42:01+01:00",
-      "last_published_at": "2026-12-03T13:53:42+01:00",
-      "lead": {
-        "id": "9ba050fb6776",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/kMRB36/jatterusning-hogsta-elpriset-pa-flera-ar",
-        "guid": "https://www.svd.se/a/kMRB36/jatterusning-hogsta-elpriset-pa-flera-ar?utm_medium=rss",
-        "published_at": "2026-12-03T13:42:01+01:00",
-        "fetched_at": "2026-12-03T13:45:42+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/128430e8-a9f3-3361-8095-286949563a0a?format=auto&s=102d2efa2320feeacec4fd7a343e1654fe090a6c&w=1000",
-        "sv": {
-          "title": "Jätterusning – högsta elpriset på flera år",
-          "summary": "På fredagen rusar elpriserna i sydligaste Sverige till i snitt 5,40 kronor/kWh, med toppar på över 8…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Huge rush – highest electricity price in several years",
-          "summary": "On Friday, electricity prices in southernmost Sweden surge to an average of 5.40 kronor/kWh, with peaks of over 8…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-03T13:45:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "339207ee1a3c",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/jatterusning-hogsta-elpriset-pa-flera-ar",
-          "published_at": "2026-12-03T13:53:42+01:00",
-          "sv": {
-            "title": "Jätterusning – högsta elpriset på flera år"
-          },
-          "en": {
-            "title": "Electricity rush – highest electricity price in several years"
-          }
-        },
-        {
-          "id": "ba4e9b6030af",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9355386",
-          "published_at": "2026-12-03T13:51:00+01:00",
-          "sv": {
-            "title": "Elpriset rusar i söder imorgon: Över 5 kronor"
-          },
-          "en": {
-            "title": "Electricity prices surge in the south tomorrow: Over 5 kronor"
-          }
-        },
-        {
-          "id": "3c05ab5a413a",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/jatterusning-hogsta-elpriset-pa-flera-ar",
-          "published_at": "2026-12-03T13:46:46+01:00",
-          "sv": {
-            "title": "Jätterusning – högsta elpriset på flera år"
-          },
-          "en": {
-            "title": "Electricity rush – highest electricity price in several years"
-          }
-        },
-        {
-          "id": "9ba050fb6776",
-          "source": "svd",
-          "url": "https://www.svd.se/a/kMRB36/jatterusning-hogsta-elpriset-pa-flera-ar",
-          "published_at": "2026-12-03T13:42:01+01:00",
-          "sv": {
-            "title": "Jätterusning – högsta elpriset på flera år"
-          },
-          "en": {
-            "title": "Huge rush – highest electricity price in several years"
           }
         }
       ]
@@ -2258,6 +2271,68 @@
       ]
     },
     {
+      "id": "ff5c4dfabdbd",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "di"
+      ],
+      "first_published_at": "2026-12-03T17:46:00+01:00",
+      "last_published_at": "2026-12-03T18:25:27+01:00",
+      "lead": {
+        "id": "ff5c4dfabdbd",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9355704",
+        "guid": "rss:sr.se/article/9355704",
+        "published_at": "2026-12-03T17:46:00+01:00",
+        "fetched_at": "2026-12-03T18:01:24+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Dataintrång hos MQ – varnar kunder",
+          "summary": "Klädjätten MQ varnar sina kunder för ett dataintrång, rapporterar TV 4 Nyheterna. Namn, adress, mejl, telefonnummer och i vissa fall även personnummer kan ha berörts. Men enligt MQ har inga lösenord eller kortuppgifter läckt. Intrånget skedde mellan 16 november och 1 december, men har nu stoppats.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Data breach at MQ – warns customers",
+          "summary": "Clothing giant MQ warns its customers of a data breach, reports TV 4 Nyheterna. Names, addresses, email addresses, phone numbers and in some cases personal identity numbers may have been affected. However, according to MQ, no passwords or card details have leaked. The breach took place between 16 November and 1 December, but has now been stopped."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-03T18:01:34+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "5d3013a74a71",
+          "source": "di",
+          "url": "https://www.di.se/live/dataintrang-kladkedjans-kunduppgifter-lackta",
+          "published_at": "2026-12-03T18:25:27+01:00",
+          "sv": {
+            "title": "Dataintrång: Klädkedjans kunduppgifter läckta"
+          },
+          "en": {
+            "title": "Data breach: customer details from clothing chain leaked"
+          }
+        },
+        {
+          "id": "ff5c4dfabdbd",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9355704",
+          "published_at": "2026-12-03T17:46:00+01:00",
+          "sv": {
+            "title": "Dataintrång hos MQ – varnar kunder"
+          },
+          "en": {
+            "title": "Data breach at MQ – warns customers"
+          }
+        }
+      ]
+    },
+    {
       "id": "cee8c0c1bb3d",
       "source_count": 2,
       "sources": [
@@ -2512,69 +2587,6 @@
           },
           "en": {
             "title": "Reports: Nvidia chip trained Chinese military satellite"
-          }
-        }
-      ]
-    },
-    {
-      "id": "36adcfcdc105",
-      "source_count": 2,
-      "sources": [
-        "dn",
-        "svd"
-      ],
-      "first_published_at": "2026-12-03T14:59:35+01:00",
-      "last_published_at": "2026-12-03T15:33:48+01:00",
-      "lead": {
-        "id": "36adcfcdc105",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/kultur/filmfotografen-jorgen-persson-ar-dod",
-        "guid": "https://www.dn.se/kultur/filmfotografen-jorgen-persson-ar-dod/",
-        "published_at": "2026-12-03T14:59:35+01:00",
-        "fetched_at": "2026-12-03T15:01:18+01:00",
-        "category": "culture",
-        "image_url": "https://static.bonniernews.se/ba/3aeb29f4-baf3-47e8-91fa-4139da3e9cb4.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Filmfotografen Jörgen Persson är död",
-          "summary": "Filmfotografen Jörgen Persson är död. Han fotograferade många av den svenska filmens milstolpar från ”Elvira Madigan” till ”En kärlekshistoria”, ”Sällskapsresan” och ”Mitt liv som hund” men också flera internationella storfilmer. Han blev 90 år gammal.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Cinematographer Jörgen Persson is dead",
-          "summary": "Cinematographer Jörgen Persson is dead. He photographed many of the milestones of Swedish film, from \"Elvira Madigan\" to \"En kärlekshistoria\", \"Sällskapsresan\" and \"Mitt liv som hund\", but also several international blockbusters. He was 90 years old."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-03T15:01:27+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f1b758a9c2ac",
-          "source": "svd",
-          "url": "https://www.svd.se/a/BrlzqQ/filmfotografen-jorgen-persson-ar-dod",
-          "published_at": "2026-12-03T15:33:48+01:00",
-          "sv": {
-            "title": "Filmfotografen Jörgen Persson är död"
-          },
-          "en": {
-            "title": "Film cinematographer Jörgen Persson is dead"
-          }
-        },
-        {
-          "id": "36adcfcdc105",
-          "source": "dn",
-          "url": "https://www.dn.se/kultur/filmfotografen-jorgen-persson-ar-dod",
-          "published_at": "2026-12-03T14:59:35+01:00",
-          "sv": {
-            "title": "Filmfotografen Jörgen Persson är död"
-          },
-          "en": {
-            "title": "Cinematographer Jörgen Persson is dead"
           }
         }
       ]
