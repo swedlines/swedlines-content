@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-03T02:16:03+01:00",
+  "generated_at": "2026-12-03T02:31:08+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d5dd4ed83761",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/brand-i-butik-pa-mollevangen",
+      "guid": "fba9eb65-ebda-4016-b27e-91b2b95d4d32",
+      "published_at": "2026-12-03T02:18:13+01:00",
+      "fetched_at": "2026-12-03T02:31:03+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/740f9706-a8e1-4c47-a79e-610f6ced6c29.jpeg?width=600",
+      "sv": {
+        "title": "Brand i butik på Möllevången",
+        "summary": "En brand i en mindre butik har inträffat på bottenplan i ett flerfamiljshus på Möllevången. Räddningstjänsten är framme med två stationer.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire in shop on Möllevången",
+        "summary": "A fire has broken out in a small shop on the ground floor of an apartment building on Möllevången. The rescue service is on scene with two stations."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T02:31:06+01:00"
+      }
+    },
     {
       "id": "af5f311cf997",
       "schema_version": 1,
@@ -5418,40 +5445,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-27T16:01:31+01:00"
-      }
-    },
-    {
-      "id": "00c9b02e4a6d",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/goteborg/darfor-ligger-tre-tyska-korvetter-i-goteborgs-hamn.a4b428f1-a8de-5f50-97ef-c4b9f9cfee87",
-      "guid": "a4b428f1-a8de-5f50-97ef-c4b9f9cfee87",
-      "published_at": "2026-11-27T11:07:28+01:00",
-      "fetched_at": "2026-11-27T11:31:04+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Göteborg",
-        "Tagg: Fartyg",
-        "Tagg: Försvarsmakten",
-        "Tagg: Göteborgs hamn",
-        "Tagg: breaking-GP"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/63bc6b0b-2ffb-36c6-bef3-13e05ca02220",
-      "sv": {
-        "title": "Tre tyska korvetter vid Stigbergskajen",
-        "summary": "Tre tyska korvetter lade till mitt emot Sjöfartsmuseet på fredagsmorgonen. De stannar över helgen – och besöket kan märkas även en bit från kajen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Three German corvettes at Stigbergskajen",
-        "summary": "Three German corvettes docked opposite the Maritime Museum on Friday morning. They will stay over the weekend – and the visit may be noticeable even a bit away from the quay."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-27T11:31:21+01:00"
       }
     }
   ]
