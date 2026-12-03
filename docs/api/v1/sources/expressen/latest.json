@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-03T17:31:32+01:00",
+  "generated_at": "2026-12-03T17:46:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "839e362e3e97",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f3928bd1-4712-41b0-a543-d65456b72202",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f3928bd1-4712-41b0-a543-d65456b72202",
+      "published_at": "2026-12-03T17:34:50+01:00",
+      "fetched_at": "2026-12-03T17:45:55+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Ica-butik inför 18-årsgräns – på ägg",
+        "summary": "Ica-butikens drag",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Ica store introduces 18 age limit – on eggs",
+        "summary": "The Ica store's features"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T17:46:10+01:00"
+      }
+    },
     {
       "id": "6e7a4650a72e",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T09:31:12+01:00"
-      }
-    },
-    {
-      "id": "d567d456eef5",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/manga-trafikolyckor-i-halkan",
-      "guid": "https://www.expressen.se/nyheter/sverige/manga-trafikolyckor-i-halkan/",
-      "published_at": "2026-11-30T08:33:43+01:00",
-      "fetched_at": "2026-11-30T08:39:24+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Många trafikolyckor i halkan",
-        "summary": "Ett väderomslag pågår i stora delar av landet och flera trafikolyckor har inträffat under måndagsmorgonen. – Halt väglag är att vänta under dagen, säger Max Schildt, jourhavande meteorolog vid SMHI.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Many traffic accidents on icy roads",
-        "summary": "A change in weather is affecting large parts of the country and several traffic accidents have occurred on Monday morning. – Slippery road conditions are expected during the day, says Max Schildt, duty meteorologist at SMHI."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T08:39:30+01:00"
       }
     }
   ]
