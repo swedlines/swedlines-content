@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-03T07:46:05+01:00",
+  "generated_at": "2026-12-03T08:01:25+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5a1c1aec6d04",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=58bade1a-9ee8-42b9-b553-34a1d12445b1",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=58bade1a-9ee8-42b9-b553-34a1d12445b1",
+      "published_at": "2026-12-03T07:56:04+01:00",
+      "fetched_at": "2026-12-03T08:01:15+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Parkeringsvakt överfallen",
+        "summary": "Slagen i nationalparken",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Parking attendant assaulted",
+        "summary": "Beaten in the national park"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T08:01:21+01:00"
+      }
+    },
     {
       "id": "3d51d09d1945",
       "schema_version": 1,
@@ -5383,32 +5409,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T03:45:46+01:00"
-      }
-    },
-    {
-      "id": "742042efdf48",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0832b674-3e25-46e0-b66a-c9a22f9a6488",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0832b674-3e25-46e0-b66a-c9a22f9a6488",
-      "published_at": "2026-11-28T22:04:33+01:00",
-      "fetched_at": "2026-11-28T22:15:49+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Skadad man i bil upptäckt av förbipasserande",
-        "summary": "Upptäckt av förbipasserande – polis på väg",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Injured man in car discovered by passersby",
-        "summary": "Discovered by passersby – police on the way"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T22:15:54+01:00"
       }
     }
   ]
