@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-03T09:15:58+01:00",
+  "generated_at": "2026-12-03T09:31:34+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e04238236d38",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/noje/agnes-wold-gor-ny-podd",
+      "guid": "cca59e20-9596-43c4-ace4-b103e715f2ad",
+      "published_at": "2026-12-03T09:24:16+01:00",
+      "fetched_at": "2026-12-03T09:31:19+01:00",
+      "category": "culture",
+      "image_url": "https://static.bonniernews.se/ba/916548ee-8b4a-4cd2-9401-51852fecf3c0.jpg?width=600",
+      "sv": {
+        "title": "Agnes Wold gör ny podd",
+        "summary": "Sveriges Radio beslutade nyligen att lägga ned podden ”Fråga Agnes Wold”. Nu får hon en ny podd hos Svenska Dagbladet, skriver tidningen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Agnes Wold launches new podcast",
+        "summary": "Sveriges Radio recently decided to discontinue the podcast “Fråga Agnes Wold”. Now she gets a new podcast at Svenska Dagbladet, the newspaper writes."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T09:31:28+01:00"
+      }
+    },
     {
       "id": "9dd387fa5547",
       "schema_version": 1,
@@ -5566,35 +5593,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T10:16:05+01:00"
-      }
-    },
-    {
-      "id": "7f4703f1b77a",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/tt-261130-nyarsklockan1-dc889bba/gustaf-hammarsten-ringer-in-det-nya-aret",
-      "guid": "tt-261130-nyarsklockan1-dc889bba",
-      "published_at": "2026-11-30T10:06:45+01:00",
-      "fetched_at": "2026-11-30T11:44:30+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Nöje"
-      ],
-      "sv": {
-        "title": "Han får uppdraget att ringa in det nya året",
-        "summary": "Det blir skådespelaren Gustaf Hammarsten som får äran att ringa in det nya året. I ett pressmeddelande beskriver han uppdraget som ”en stor ära”. – Jag känner verkligen historiens vingslag fläkta mig i nacken, säger han i samma pressmeddelande.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "He gets the job of ringing in the new year",
-        "summary": "Actor Gustaf Hammarsten will have the honour of ringing in the new year. In a press release he describes the assignment as \"a great honour\". – I really feel the rush of history on the back of my neck, he says in the same press release."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T11:44:38+01:00"
       }
     }
   ]
