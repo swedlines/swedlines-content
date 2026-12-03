@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T10:31:24+01:00",
-  "count": 24,
+  "generated_at": "2026-12-03T10:46:04+01:00",
+  "count": 25,
   "stories": [
     {
       "id": "05299ab88c1b",
@@ -332,6 +332,94 @@
       ]
     },
     {
+      "id": "f083bad8c5f8",
+      "source_count": 4,
+      "sources": [
+        "expressen",
+        "tv4",
+        "dn",
+        "svd"
+      ],
+      "first_published_at": "2026-12-03T09:29:59+01:00",
+      "last_published_at": "2026-12-03T10:37:26+01:00",
+      "lead": {
+        "id": "f083bad8c5f8",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/politik/sds-besked-om-budgeten-nobbar-m-kd-och-l",
+        "guid": "https://www.expressen.se/nyheter/politik/sds-besked-om-budgeten-nobbar-m-kd-och-l/",
+        "published_at": "2026-12-03T09:29:59+01:00",
+        "fetched_at": "2026-12-03T09:45:51+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "SD:s besked om budgeten – nobbar M, KD och L",
+          "summary": "SD nobbar budgeten från M, KD och L. Det innebär att den nya regeringens budget riskerar att falla. I stället vill partiet förhandla med den blågröna regeringen om en ändringsbudget, skriver Henrik Vinge (SD) på Expressen debatt.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "SD's decision on the budget – snubs M, KD and L",
+          "summary": "The Sweden Democrats reject the budget from M, KD and L. This means the new government's budget risks falling. Instead, the party wants to negotiate with the blue-green government on an amending budget, writes Henrik Vinge (SD) in an Expressen debate article."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-03T09:46:01+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "5735fca7aea7",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJlGwo/sverigedemokraterna-nobbar-de-borgliga-partiernas-budget",
+          "published_at": "2026-12-03T10:37:26+01:00",
+          "sv": {
+            "title": "SD nobbar regeringens budget – ”är gärna med”"
+          },
+          "en": {
+            "title": "Sweden Democrats snub government budget – \"happy to be part of it\""
+          }
+        },
+        {
+          "id": "5932afdb98ae",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/sverigedemokraterna-rostar-inte-pa-budgeten-fran-m-kd-och-l",
+          "published_at": "2026-12-03T10:03:18+01:00",
+          "sv": {
+            "title": "Sverigedemokraterna: Röstar inte på budgeten från M, KD och L"
+          },
+          "en": {
+            "title": "The Sweden Democrats: Will not vote for the budget from M, KD and L"
+          }
+        },
+        {
+          "id": "7f3f05ef2692",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/2ZYYqgmRXucC7iRI4iE0i1/budgetbrak-sd-nobbar-m-kd-och-l-s-foerslag",
+          "published_at": "2026-12-03T09:46:45+01:00",
+          "sv": {
+            "title": "Budgetbråk – SD nobbar M, KD och L:s förslag"
+          },
+          "en": {
+            "title": "Budget clash – SD rejects the M, KD and L proposal"
+          }
+        },
+        {
+          "id": "f083bad8c5f8",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/sds-besked-om-budgeten-nobbar-m-kd-och-l",
+          "published_at": "2026-12-03T09:29:59+01:00",
+          "sv": {
+            "title": "SD:s besked om budgeten – nobbar M, KD och L"
+          },
+          "en": {
+            "title": "SD's decision on the budget – snubs M, KD and L"
+          }
+        }
+      ]
+    },
+    {
       "id": "dac48840b963",
       "source_count": 4,
       "sources": [
@@ -504,81 +592,6 @@
           },
           "en": {
             "title": "Nvidia lawyer contradicts Huang"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f083bad8c5f8",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "tv4",
-        "dn"
-      ],
-      "first_published_at": "2026-12-03T09:29:59+01:00",
-      "last_published_at": "2026-12-03T10:03:18+01:00",
-      "lead": {
-        "id": "f083bad8c5f8",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/politik/sds-besked-om-budgeten-nobbar-m-kd-och-l",
-        "guid": "https://www.expressen.se/nyheter/politik/sds-besked-om-budgeten-nobbar-m-kd-och-l/",
-        "published_at": "2026-12-03T09:29:59+01:00",
-        "fetched_at": "2026-12-03T09:45:51+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "SD:s besked om budgeten – nobbar M, KD och L",
-          "summary": "SD nobbar budgeten från M, KD och L. Det innebär att den nya regeringens budget riskerar att falla. I stället vill partiet förhandla med den blågröna regeringen om en ändringsbudget, skriver Henrik Vinge (SD) på Expressen debatt.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "SD's decision on the budget – snubs M, KD and L",
-          "summary": "The Sweden Democrats reject the budget from M, KD and L. This means the new government's budget risks falling. Instead, the party wants to negotiate with the blue-green government on an amending budget, writes Henrik Vinge (SD) in an Expressen debate article."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-03T09:46:01+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5932afdb98ae",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/sverigedemokraterna-rostar-inte-pa-budgeten-fran-m-kd-och-l",
-          "published_at": "2026-12-03T10:03:18+01:00",
-          "sv": {
-            "title": "Sverigedemokraterna: Röstar inte på budgeten från M, KD och L"
-          },
-          "en": {
-            "title": "The Sweden Democrats: Will not vote for the budget from M, KD and L"
-          }
-        },
-        {
-          "id": "7f3f05ef2692",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/2ZYYqgmRXucC7iRI4iE0i1/budgetbrak-sd-nobbar-m-kd-och-l-s-foerslag",
-          "published_at": "2026-12-03T09:46:45+01:00",
-          "sv": {
-            "title": "Budgetbråk – SD nobbar M, KD och L:s förslag"
-          },
-          "en": {
-            "title": "Budget clash – SD rejects the M, KD and L proposal"
-          }
-        },
-        {
-          "id": "f083bad8c5f8",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/sds-besked-om-budgeten-nobbar-m-kd-och-l",
-          "published_at": "2026-12-03T09:29:59+01:00",
-          "sv": {
-            "title": "SD:s besked om budgeten – nobbar M, KD och L"
-          },
-          "en": {
-            "title": "SD's decision on the budget – snubs M, KD and L"
           }
         }
       ]
@@ -1286,6 +1299,69 @@
           },
           "en": {
             "title": "USA: China has tested space weapon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "72da50e3c8f6",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-03T10:33:37+01:00",
+      "last_published_at": "2026-12-03T10:36:24+01:00",
+      "lead": {
+        "id": "72da50e3c8f6",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/4E1rrE/skr-svart-att-genomfora-forkortad-arbetstid",
+        "guid": "https://www.svd.se/a/4E1rrE/skr-svart-att-genomfora-forkortad-arbetstid?utm_medium=rss",
+        "published_at": "2026-12-03T10:33:37+01:00",
+        "fetched_at": "2026-12-03T10:45:49+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/caf946c8-0cab-3df7-a288-cb36830dffed?format=auto&s=0f964f2dde809d89de44077437b5661d9ff12e25&w=1000",
+        "sv": {
+          "title": "SKR: Svårt att genomföra förkortad arbetstid",
+          "summary": "Kortare arbetstid i välfärdsyrkena skulle medföra stora svårigheter att hitta tillräckligt med…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "SKR: Shorter working hours difficult to implement",
+          "summary": "Shorter working hours in welfare professions would cause major difficulties in finding enough..."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-03T10:45:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f8fb42c330f9",
+          "source": "di",
+          "url": "https://www.di.se/live/skr-svart-att-genomfora-forkortad-arbetstid",
+          "published_at": "2026-12-03T10:36:24+01:00",
+          "sv": {
+            "title": "SKR: Svårt att genomföra förkortad arbetstid"
+          },
+          "en": {
+            "title": "SKR: Shorter working hours difficult to implement"
+          }
+        },
+        {
+          "id": "72da50e3c8f6",
+          "source": "svd",
+          "url": "https://www.svd.se/a/4E1rrE/skr-svart-att-genomfora-forkortad-arbetstid",
+          "published_at": "2026-12-03T10:33:37+01:00",
+          "sv": {
+            "title": "SKR: Svårt att genomföra förkortad arbetstid"
+          },
+          "en": {
+            "title": "SKR: Shorter working hours difficult to implement"
           }
         }
       ]
