@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-03T16:16:01+01:00",
+  "generated_at": "2026-12-03T16:31:13+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "80c362f8b402",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/polisman-krockade-med-lyktstolpe-under-utryckning-doms",
+      "guid": "e15db1ff-e9d6-4081-acc9-ef00f2c10a6f",
+      "published_at": "2026-12-03T16:26:02+01:00",
+      "fetched_at": "2026-12-03T16:31:07+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Polisman krockade med lyktstolpe under utryckning – döms",
+        "summary": "Under en utryckning tappade polismannen kontroll över bilen, och krockade med två stolpar med trafikljus. Nu döms han till dagsböter för vårdslöshet i trafik.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police officer crashed into lamppost during emergency call-out – sentenced",
+        "summary": "During an emergency call-out, the police officer lost control of the car and crashed into two traffic light poles. He is now sentenced to day-fines for negligent driving."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T16:31:10+01:00"
+      }
+    },
     {
       "id": "7f4ff13e3693",
       "schema_version": 1,
@@ -5365,33 +5391,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T09:15:56+01:00"
-      }
-    },
-    {
-      "id": "1ef49b7bc548",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Qrov8R/uppgifter-ranare-ute-efter-kryptovaluta-flera-fall-misstanks-vara-kopplade",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Qrov8R/uppgifter-ranare-ute-efter-kryptovaluta-flera-fall-misstanks-vara-kopplade?utm_medium=rss",
-      "published_at": "2026-11-30T07:30:18+01:00",
-      "fetched_at": "2026-11-30T07:31:05+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/e68bc89b-72d4-3c99-af7a-9823a558507c?format=auto&s=e624b4d0514606f5c83dd38b39d4e42b0e9da031&w=1000",
-      "sv": {
-        "title": "Uppgifter: Rånare ute efter kryptovaluta – flera fall misstänks vara kopplade",
-        "summary": "Två bakbands i villa ✓ Fallen kan kopplas",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Reports: Robbers after cryptocurrency – several cases suspected to be linked",
-        "summary": "Two break-ins at a villa ✓ The cases can be linked"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T07:31:13+01:00"
       }
     }
   ]
