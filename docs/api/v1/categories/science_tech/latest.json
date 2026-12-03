@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-03T11:01:31+01:00",
+  "generated_at": "2026-12-03T11:16:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3284d3623ff4",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9355187",
+      "guid": "rss:sr.se/article/9355187",
+      "published_at": "2026-12-03T11:04:00+01:00",
+      "fetched_at": "2026-12-03T11:16:03+01:00",
+      "category": "science_tech",
+      "sv": {
+        "title": "Det här betyder AI-hotet mot krypteringen på nätet",
+        "summary": "USA:s största techbolag och säkerhetsmyndigheter varnar för att AI hotar den kryptering som skyddar hela internet. Myndigheterna betonar att det inte är ett omedelbart eller utbrett hot, men rekommenderar ändå en snabbare övergång till ny och starkare kryptering.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "What the AI threat to online encryption means",
+        "summary": "The largest US tech companies and security authorities warn that AI threatens the encryption that protects the entire internet. The authorities stress that it is not an immediate or widespread threat, but still recommend a faster transition to new and stronger encryption."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-03T11:16:14+01:00"
+      }
+    },
     {
       "id": "47e798d7d80e",
       "schema_version": 1,
@@ -5435,33 +5461,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-16T00:30:20+01:00"
-      }
-    },
-    {
-      "id": "3df372db986a",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/z0GgW4/darfor-vaxer-protester-mot-nya-datacenter-lokala-varden",
-      "guid": "https://www.svd.se/a/z0GgW4/darfor-vaxer-protester-mot-nya-datacenter-lokala-varden?utm_medium=rss",
-      "published_at": "2026-11-15T21:30:10+01:00",
-      "fetched_at": "2026-11-15T21:32:20+01:00",
-      "category": "science_tech",
-      "image_url": "https://akamai.vgc.no/v2/images/a6e0feb7-3cff-36eb-845c-8d2b75a1c7ba?format=auto&s=6b04e7ea0db9b4fe3c1461da66cab6d029b2b14e&w=1000",
-      "sv": {
-        "title": "Experten: Därför växer ilskan mot datacenter",
-        "summary": "Protester mot nya datacenter bubblar på flera håll i landet. Branschen pekar på att debatten…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Expert: This is why anger towards data centres is growing",
-        "summary": "Protests against new data centres are flaring up in several places across the country. The industry points out that the debate…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-15T21:32:24+01:00"
       }
     }
   ]
