@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:15:56+01:00",
+  "generated_at": "2026-12-04T12:31:25+01:00",
   "count": 30,
   "stories": [
     {
@@ -17,7 +17,7 @@
         "gp"
       ],
       "first_published_at": "2026-12-04T04:00:00+01:00",
-      "last_published_at": "2026-12-04T12:05:00+01:00",
+      "last_published_at": "2026-12-04T12:30:27+01:00",
       "lead": {
         "id": "5edfcc0e7810",
         "schema_version": 1,
@@ -45,6 +45,18 @@
         }
       },
       "items": [
+        {
+          "id": "f907f8818f5e",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/ovantade-ministerdraget-lar-provocera-avskyr-vad-c-alskar",
+          "published_at": "2026-12-04T12:30:27+01:00",
+          "sv": {
+            "title": "Oväntade ministerdraget lär provocera – avskyr vad C älskar"
+          },
+          "en": {
+            "title": "Unexpected ministerial picks set to provoke – dislike what C loves"
+          }
+        },
         {
           "id": "c4d9abc8a316",
           "source": "sr",
@@ -907,6 +919,107 @@
       ]
     },
     {
+      "id": "749fc65aedea",
+      "source_count": 5,
+      "sources": [
+        "sr",
+        "expressen",
+        "aftonbladet",
+        "sydsvenskan",
+        "svt"
+      ],
+      "first_published_at": "2026-12-04T11:29:00+01:00",
+      "last_published_at": "2026-12-04T12:17:29+01:00",
+      "lead": {
+        "id": "749fc65aedea",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9356127",
+        "guid": "rss:sr.se/article/9356127",
+        "published_at": "2026-12-04T11:29:00+01:00",
+        "fetched_at": "2026-12-04T11:31:14+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Två svenskar gripna för mordplaner i Cypern",
+          "summary": "Två svenskar, 22 och 24 år gamla, har gripits i Cypern, misstänkta för mordplaner på fyra personer. Det rapporterar TV4 Nyheterna med hänvisning till lokala medier.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Two Swedes arrested over murder plots in Cyprus",
+          "summary": "Two Swedes, aged 22 and 24, have been arrested in Cyprus, suspected of plotting to murder four people. TV4 Nyheterna reports, citing local media."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T11:31:34+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ee49eeda8f65",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/svenskar-gripna-for-mordplaner-pa-cypern",
+          "published_at": "2026-12-04T12:17:29+01:00",
+          "sv": {
+            "title": "Svenskar gripna för mordplaner på Cypern"
+          },
+          "en": {
+            "title": "Swedes arrested over murder plots in Cyprus"
+          }
+        },
+        {
+          "id": "011b19d590da",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/tva-svenskar-gripna-for-mordplaner-pa-cypern",
+          "published_at": "2026-12-04T11:42:06+01:00",
+          "sv": {
+            "title": "Två svenskar gripna för mordplaner på Cypern"
+          },
+          "en": {
+            "title": "Two Swedes arrested for murder plots in Cyprus"
+          }
+        },
+        {
+          "id": "cda17eb98005",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/0vKXMB/tva-svenskar-gripna-for-mordplaner-pa-cypern",
+          "published_at": "2026-12-04T11:40:28+01:00",
+          "sv": {
+            "title": "Två svenskar gripna för mordplaner på Cypern"
+          },
+          "en": {
+            "title": "Two Swedes arrested for murder plots in Cyprus"
+          }
+        },
+        {
+          "id": "4e0be26153a7",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=dde39ef6-d689-43d0-86d0-c587986e0263",
+          "published_at": "2026-12-04T11:30:58+01:00",
+          "sv": {
+            "title": "Svenskar gripna på Cypern"
+          },
+          "en": {
+            "title": "Swedes arrested in Cyprus"
+          }
+        },
+        {
+          "id": "749fc65aedea",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356127",
+          "published_at": "2026-12-04T11:29:00+01:00",
+          "sv": {
+            "title": "Två svenskar gripna för mordplaner i Cypern"
+          },
+          "en": {
+            "title": "Two Swedes arrested over murder plots in Cyprus"
+          }
+        }
+      ]
+    },
+    {
       "id": "e4af1a5311c2",
       "source_count": 5,
       "sources": [
@@ -1004,94 +1117,6 @@
           },
           "en": {
             "title": "They cook this year's Nobel menu"
-          }
-        }
-      ]
-    },
-    {
-      "id": "749fc65aedea",
-      "source_count": 4,
-      "sources": [
-        "sr",
-        "expressen",
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-04T11:29:00+01:00",
-      "last_published_at": "2026-12-04T11:42:06+01:00",
-      "lead": {
-        "id": "749fc65aedea",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9356127",
-        "guid": "rss:sr.se/article/9356127",
-        "published_at": "2026-12-04T11:29:00+01:00",
-        "fetched_at": "2026-12-04T11:31:14+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Två svenskar gripna för mordplaner i Cypern",
-          "summary": "Två svenskar, 22 och 24 år gamla, har gripits i Cypern, misstänkta för mordplaner på fyra personer. Det rapporterar TV4 Nyheterna med hänvisning till lokala medier.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Two Swedes arrested over murder plots in Cyprus",
-          "summary": "Two Swedes, aged 22 and 24, have been arrested in Cyprus, suspected of plotting to murder four people. TV4 Nyheterna reports, citing local media."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T11:31:34+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "011b19d590da",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/tva-svenskar-gripna-for-mordplaner-pa-cypern",
-          "published_at": "2026-12-04T11:42:06+01:00",
-          "sv": {
-            "title": "Två svenskar gripna för mordplaner på Cypern"
-          },
-          "en": {
-            "title": "Two Swedes arrested for murder plots in Cyprus"
-          }
-        },
-        {
-          "id": "cda17eb98005",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/0vKXMB/tva-svenskar-gripna-for-mordplaner-pa-cypern",
-          "published_at": "2026-12-04T11:40:28+01:00",
-          "sv": {
-            "title": "Två svenskar gripna för mordplaner på Cypern"
-          },
-          "en": {
-            "title": "Two Swedes arrested for murder plots in Cyprus"
-          }
-        },
-        {
-          "id": "4e0be26153a7",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=dde39ef6-d689-43d0-86d0-c587986e0263",
-          "published_at": "2026-12-04T11:30:58+01:00",
-          "sv": {
-            "title": "Svenskar gripna på Cypern"
-          },
-          "en": {
-            "title": "Swedes arrested in Cyprus"
-          }
-        },
-        {
-          "id": "749fc65aedea",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9356127",
-          "published_at": "2026-12-04T11:29:00+01:00",
-          "sv": {
-            "title": "Två svenskar gripna för mordplaner i Cypern"
-          },
-          "en": {
-            "title": "Two Swedes arrested over murder plots in Cyprus"
           }
         }
       ]
@@ -1645,6 +1670,144 @@
           },
           "en": {
             "title": "Delayed vaccine hits healthcare staff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cd937005679f",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "svd",
+        "svt"
+      ],
+      "first_published_at": "2026-12-04T06:03:44+01:00",
+      "last_published_at": "2026-12-04T06:31:07+01:00",
+      "lead": {
+        "id": "cd937005679f",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0384b7df-1e09-47de-a0e1-e3476e892e94",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0384b7df-1e09-47de-a0e1-e3476e892e94",
+        "published_at": "2026-12-04T06:03:44+01:00",
+        "fetched_at": "2026-12-04T06:15:48+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Kraftig brand i Södertälje – förskola stänger",
+          "summary": "Förskola i Södertälje tvingas hålla stängt",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Major fire in Södertälje – preschool closes",
+          "summary": "Preschool in Södertälje forced to remain closed"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T06:16:06+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f8c12b84e9ce",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/sodertalje/brand-i-stor-industribyggnad-i-sodertalje-kan-inte-radda",
+          "published_at": "2026-12-04T06:31:07+01:00",
+          "sv": {
+            "title": "Brand i industribyggnad i Södertälje: ”Kan inte rädda”"
+          },
+          "en": {
+            "title": "Fire in industrial building in Södertälje: \"Cannot save it\""
+          }
+        },
+        {
+          "id": "6b95f8981cf1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80827",
+          "published_at": "2026-12-04T06:22:18+01:00",
+          "sv": {
+            "title": "Kraftig brand i Södertälje – förskola håller stängt"
+          },
+          "en": {
+            "title": "Major fire in Södertälje – preschool remains closed"
+          }
+        },
+        {
+          "id": "cd937005679f",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0384b7df-1e09-47de-a0e1-e3476e892e94",
+          "published_at": "2026-12-04T06:03:44+01:00",
+          "sv": {
+            "title": "Kraftig brand i Södertälje – förskola stänger"
+          },
+          "en": {
+            "title": "Major fire in Södertälje – preschool closes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3b7a56d084c5",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-04T12:24:43+01:00",
+      "last_published_at": "2026-12-04T12:24:43+01:00",
+      "lead": {
+        "id": "3b7a56d084c5",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/4E101g/nya-klimatministern-inga-illusioner-om-sd",
+        "guid": "https://www.aftonbladet.se/nyheter/a/4E101g/nya-klimatministern-inga-illusioner-om-sd?utm_medium=rss",
+        "published_at": "2026-12-04T12:24:43+01:00",
+        "fetched_at": "2026-12-04T12:31:12+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/0c949fc4-b19a-36c0-9407-48d843ea7461?format=auto&s=6ac87f693a2c822e4a64e57aec12756800585a9c&w=1000",
+        "sv": {
+          "title": "Nya klimatministern: Inga illusioner om SD",
+          "summary": "EU-parlamentarikern Emma Ytterell (C) blir ny miljö- och klimatminister.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New climate minister: No illusions about the Sweden Democrats",
+          "summary": "EU parliamentarian Emma Ytterell (C) becomes new minister for environment and climate."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T12:31:20+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "63ef7c3be5b9",
+          "source": "svd",
+          "url": "https://www.svd.se/a/7PKQKw/nya-klimatministern-inga-illusioner-om-sd",
+          "published_at": "2026-12-04T12:24:43+01:00",
+          "sv": {
+            "title": "Nya klimatministern: Inga illusioner om SD"
+          },
+          "en": {
+            "title": "New climate minister: No illusions about the Sweden Democrats"
+          }
+        },
+        {
+          "id": "3b7a56d084c5",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/4E101g/nya-klimatministern-inga-illusioner-om-sd",
+          "published_at": "2026-12-04T12:24:43+01:00",
+          "sv": {
+            "title": "Nya klimatministern: Inga illusioner om SD"
+          },
+          "en": {
+            "title": "New climate minister: No illusions about the Sweden Democrats"
           }
         }
       ]
@@ -2473,68 +2636,6 @@
       ]
     },
     {
-      "id": "cd937005679f",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "svd"
-      ],
-      "first_published_at": "2026-12-04T06:03:44+01:00",
-      "last_published_at": "2026-12-04T06:22:18+01:00",
-      "lead": {
-        "id": "cd937005679f",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0384b7df-1e09-47de-a0e1-e3476e892e94",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0384b7df-1e09-47de-a0e1-e3476e892e94",
-        "published_at": "2026-12-04T06:03:44+01:00",
-        "fetched_at": "2026-12-04T06:15:48+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Kraftig brand i Södertälje – förskola stänger",
-          "summary": "Förskola i Södertälje tvingas hålla stängt",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Major fire in Södertälje – preschool closes",
-          "summary": "Preschool in Södertälje forced to remain closed"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T06:16:06+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6b95f8981cf1",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80827",
-          "published_at": "2026-12-04T06:22:18+01:00",
-          "sv": {
-            "title": "Kraftig brand i Södertälje – förskola håller stängt"
-          },
-          "en": {
-            "title": "Major fire in Södertälje – preschool remains closed"
-          }
-        },
-        {
-          "id": "cd937005679f",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0384b7df-1e09-47de-a0e1-e3476e892e94",
-          "published_at": "2026-12-04T06:03:44+01:00",
-          "sv": {
-            "title": "Kraftig brand i Södertälje – förskola stänger"
-          },
-          "en": {
-            "title": "Major fire in Södertälje – preschool closes"
-          }
-        }
-      ]
-    },
-    {
       "id": "e0d83969c6a1",
       "source_count": 2,
       "sources": [
@@ -2666,73 +2767,6 @@
           },
           "en": {
             "title": "Russian military targets reportedly damaged in drone attack"
-          }
-        }
-      ]
-    },
-    {
-      "id": "17508a673d98",
-      "source_count": 2,
-      "sources": [
-        "gp",
-        "svt"
-      ],
-      "first_published_at": "2026-12-04T02:25:59+01:00",
-      "last_published_at": "2026-12-04T05:42:20+01:00",
-      "lead": {
-        "id": "17508a673d98",
-        "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/nyheter/goteborg/industrilokal-i-brand-i-molndal-brinner-rejalt.22aa763a-587c-5842-84eb-aa21a97cfede",
-        "guid": "22aa763a-587c-5842-84eb-aa21a97cfede",
-        "published_at": "2026-12-04T02:25:59+01:00",
-        "fetched_at": "2026-12-04T02:45:52+01:00",
-        "category": "sweden",
-        "feed_categories": [
-          "Göteborg",
-          "Tagg: breaking-GP"
-        ],
-        "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
-        "sv": {
-          "title": "Industrilokal i brand i Mölndal: ”Brinner rejält”",
-          "summary": "Kraftig rökutveckling – stort pådrag.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Industrial premises on fire in Mölndal: \"It's burning badly\"",
-          "summary": "Heavy smoke – large-scale deployment."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T02:45:55+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "b72ab56a1a16",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vast/misstankt-anlagd-brand-i-industrilokal-i-molndal",
-          "published_at": "2026-12-04T05:42:20+01:00",
-          "sv": {
-            "title": "Misstänkt anlagd brand i industrilokal i Mölndal"
-          },
-          "en": {
-            "title": "Suspected arson at industrial premises in Mölndal"
-          }
-        },
-        {
-          "id": "17508a673d98",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/industrilokal-i-brand-i-molndal-brinner-rejalt.22aa763a-587c-5842-84eb-aa21a97cfede",
-          "published_at": "2026-12-04T02:25:59+01:00",
-          "sv": {
-            "title": "Industrilokal i brand i Mölndal: ”Brinner rejält”"
-          },
-          "en": {
-            "title": "Industrial premises on fire in Mölndal: \"It's burning badly\""
           }
         }
       ]
