@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:01:23+01:00",
+  "generated_at": "2026-12-04T20:15:58+01:00",
   "count": 30,
   "stories": [
     {
@@ -3134,6 +3134,71 @@
       ]
     },
     {
+      "id": "561bdf77fffa",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "sr"
+      ],
+      "first_published_at": "2026-12-04T16:41:02+01:00",
+      "last_published_at": "2026-12-04T20:13:00+01:00",
+      "lead": {
+        "id": "561bdf77fffa",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/1oxqV2o4hHZVdBJDVw0eIg/exakt-nu-rusar-elpriset-en-dusch-kostar-upp-mot-80-kronor",
+        "guid": "1oxqV2o4hHZVdBJDVw0eIg",
+        "published_at": "2026-12-04T16:41:02+01:00",
+        "fetched_at": "2026-12-04T16:45:41+01:00",
+        "category": "economy",
+        "feed_categories": [
+          "/"
+        ],
+        "sv": {
+          "title": "Exakt nu toppar elpriset – en dusch kostar upp mot 80 kronor",
+          "summary": "Mellan klockan 16.45 och 17.00 stiger elpriset kraftigt i södra Sverige under fredagen. I elområde 4 väntas spotpriset nå 10 kronor och 46 öre per kilowattimme, enligt elbörsen Nord Pools noteringar, något som Dagens Nyheter rapporterat om.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Electricity price peaking right now – a shower costs up to 80 kronor",
+          "summary": "Between 16:45 and 17:00 the electricity price rises sharply in southern Sweden on Friday. In bidding zone 4 the spot price is expected to reach SEK 10.46 per kilowatt-hour, according to Nord Pool's quotations, as Dagens Nyheter has reported."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T16:45:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6a9f67c3a6ba",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356678",
+          "published_at": "2026-12-04T20:13:00+01:00",
+          "sv": {
+            "title": "Högsta elpriserna i södra Sverige sedan 2022: ”Jättedyrt”"
+          },
+          "en": {
+            "title": "Highest electricity prices in southern Sweden since 2022: \"Incredibly expensive\""
+          }
+        },
+        {
+          "id": "561bdf77fffa",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/1oxqV2o4hHZVdBJDVw0eIg/exakt-nu-rusar-elpriset-en-dusch-kostar-upp-mot-80-kronor",
+          "published_at": "2026-12-04T16:41:02+01:00",
+          "sv": {
+            "title": "Exakt nu toppar elpriset – en dusch kostar upp mot 80 kronor"
+          },
+          "en": {
+            "title": "Electricity price peaking right now – a shower costs up to 80 kronor"
+          }
+        }
+      ]
+    },
+    {
       "id": "e70c65cae4df",
       "source_count": 2,
       "sources": [
@@ -3263,69 +3328,6 @@
           },
           "en": {
             "title": "Man convicted of murder inspired by TV series"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b1c4eea39405",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-04T18:57:48+01:00",
-      "last_published_at": "2026-12-04T19:13:32+01:00",
-      "lead": {
-        "id": "b1c4eea39405",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/ezKm7M/ryssland-lavrov-leder-ryska-g20-delegation",
-        "guid": "https://www.aftonbladet.se/nyheter/a/ezKm7M/ryssland-lavrov-leder-ryska-g20-delegation?utm_medium=rss",
-        "published_at": "2026-12-04T18:57:48+01:00",
-        "fetched_at": "2026-12-04T19:01:10+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/7cbc830b-f655-3aed-9d8b-6286c31e24bd?format=auto&s=dcefe8a0553b8fef00bd259e88542cfeb7cf5f9e&w=1000",
-        "sv": {
-          "title": "Ryssland: Lavrov leder ryska G20-delegation",
-          "summary": "Rysslands president Vladimir Putin ser inte ut att åka till USA och delta i G20-mötet i Miami.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Russia: Lavrov leads Russian G20 delegation",
-          "summary": "Russian President Vladimir Putin does not appear set to travel to the US to attend the G20 meeting in Miami."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T19:01:18+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "935de4a23a90",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/ryssland-lavrov-leder-ryska-g20-delegation",
-          "published_at": "2026-12-04T19:13:32+01:00",
-          "sv": {
-            "title": "Ryssland: Lavrov leder ryska G20-delegation"
-          },
-          "en": {
-            "title": "Russia: Lavrov to lead Russian G20 delegation"
-          }
-        },
-        {
-          "id": "b1c4eea39405",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/ezKm7M/ryssland-lavrov-leder-ryska-g20-delegation",
-          "published_at": "2026-12-04T18:57:48+01:00",
-          "sv": {
-            "title": "Ryssland: Lavrov leder ryska G20-delegation"
-          },
-          "en": {
-            "title": "Russia: Lavrov leads Russian G20 delegation"
           }
         }
       ]
