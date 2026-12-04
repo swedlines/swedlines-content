@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T07:31:13+01:00",
+  "generated_at": "2026-12-04T07:45:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1ae47cc95160",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/ekonomi/scb-lamnar-besked-om-inflationen",
+      "guid": "https://www.expressen.se/ekonomi/scb-lamnar-besked-om-inflationen/",
+      "published_at": "2026-12-04T07:44:10+01:00",
+      "fetched_at": "2026-12-04T07:45:47+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "SCB lämnar besked om inflationen",
+        "summary": "Höga elpriser och höjd ränta. Nu lämnar SCB ett preliminärt besked om hur inflationen sett ut i november.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SCB to release inflation figures",
+        "summary": "High electricity prices and raised interest rates. Now SCB releases a preliminary estimate of how inflation looked in November."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T07:45:54+01:00"
+      }
+    },
     {
       "id": "3efba5fea9a1",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T20:45:49+01:00"
-      }
-    },
-    {
-      "id": "ad48ed34be90",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=fb17bd26-941f-4512-9875-20a27aee2597",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=fb17bd26-941f-4512-9875-20a27aee2597",
-      "published_at": "2026-11-30T19:49:44+01:00",
-      "fetched_at": "2026-11-30T20:01:18+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Höjer elnätsavgift",
-        "summary": "Så mycket dyrare blir det",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Raises grid fee",
-        "summary": "This is how much more expensive it will get"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T20:01:24+01:00"
       }
     }
   ]
