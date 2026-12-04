@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T16:01:30+01:00",
+  "generated_at": "2026-12-04T16:16:09+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "808b828ed610",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c4e0a155-4c9d-44ca-8cee-e2107e3a0685",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=c4e0a155-4c9d-44ca-8cee-e2107e3a0685",
+      "published_at": "2026-12-04T15:59:24+01:00",
+      "fetched_at": "2026-12-04T16:15:56+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Olycka på bro – väg avstängd",
+        "summary": "Två bilar i olycka på Kvicksundsbron",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Accident on bridge – road closed",
+        "summary": "Two cars in an accident on the Kvicksund Bridge"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T16:16:03+01:00"
+      }
+    },
     {
       "id": "78a651daddd6",
       "schema_version": 1,
@@ -5452,33 +5478,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T13:01:18+01:00"
-      }
-    },
-    {
-      "id": "d058b451c5cd",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/z0ggr5/brand-i-orebro-garagelanga-i-lagor",
-      "guid": "https://www.svd.se/a/z0ggr5/brand-i-orebro-garagelanga-i-lagor?utm_medium=rss",
-      "published_at": "2026-11-29T11:55:50+01:00",
-      "fetched_at": "2026-11-29T12:01:13+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/7764fb60-cd85-3d51-8dce-cc6900da30ed?format=auto&s=b56061d9a314f9afa567a0a7ef97342cc96819a4&w=1000",
-      "sv": {
-        "title": "”På fyra minuter var längan övertänd”",
-        "summary": "Vid 05.30 kom larmet att en kraftig brand utbrutit i en garagelänga i Örebro.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "“Within four minutes the garage block was fully ablaze”",
-        "summary": "At 05.30 an alarm came in that a major fire had broken out in a garage block in Örebro."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T12:01:28+01:00"
       }
     }
   ]
