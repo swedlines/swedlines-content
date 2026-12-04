@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T19:01:21+01:00",
+  "generated_at": "2026-12-04T19:15:57+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7dff7b0d76a8",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9356665",
+      "guid": "rss:sr.se/article/9356665",
+      "published_at": "2026-12-04T19:04:00+01:00",
+      "fetched_at": "2026-12-04T19:15:46+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Skjutning i USA – tre barn skadade",
+        "summary": "Minst åtta personer har skadats i en skjutning i Houston, Texas, rapporterar Fox News. Minst fyra av de skadade ska vara poliser och tre av dem barn. Enligt tv-kanalen ska gärningsmannen har dödats av polis.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Shooting in USA – three children injured",
+        "summary": "At least eight people have been injured in a shooting in Houston, Texas, Fox News reports. At least four of the injured are reportedly police officers and three of them children. According to the TV channel, the perpetrator has been killed by police."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T19:15:55+01:00"
+      }
+    },
     {
       "id": "d268d7400b18",
       "schema_version": 1,
@@ -5364,35 +5390,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T09:01:20+01:00"
-      }
-    },
-    {
-      "id": "4b351f8f142e",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/5mv5jFQRh87GYwSdt6oczC/vilma-andersson-atalas-foer-mordet-pa-25-ariga-kvinnan",
-      "guid": "5mv5jFQRh87GYwSdt6oczC",
-      "published_at": "2026-12-01T08:38:09+01:00",
-      "fetched_at": "2026-12-01T08:45:50+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Vilma Andersson åtalas för mordet i Rönninge",
-        "summary": "Natten mot den 26 december förra året kidnappades en 25-årig kvinna i Rönninge, söder om Stockholm. Hon hade varit ute med sina kompisar och var på väg hem från pendeltågsstationen. Men hon kom aldrig hem. Efter en intensiv polisinsats hittades kvinnan död dagen därpå.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Vilma Andersson charged over the murder in Rönninge",
-        "summary": "On the night of 26 December last year, a 25-year-old woman was kidnapped in Rönninge, south of Stockholm. She had been out with her friends and was on her way home from the commuter train station. But she never came home. After an intensive police operation, the woman was found dead the following day."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T08:45:58+01:00"
       }
     }
   ]
