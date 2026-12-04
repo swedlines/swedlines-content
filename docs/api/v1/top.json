@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:31:09+01:00",
+  "generated_at": "2026-12-04T10:46:15+01:00",
   "count": 23,
   "stories": [
     {
@@ -1184,6 +1184,81 @@
       ]
     },
     {
+      "id": "a8cf58a580ab",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-04T09:06:37+01:00",
+      "last_published_at": "2026-12-04T10:37:09+01:00",
+      "lead": {
+        "id": "a8cf58a580ab",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e9854514-49c4-4c51-b662-b8e4b0a0db2d",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e9854514-49c4-4c51-b662-b8e4b0a0db2d",
+        "published_at": "2026-12-04T09:06:37+01:00",
+        "fetched_at": "2026-12-04T09:15:44+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Magdalena Andersson: Ulf har ingen plan",
+          "summary": "Orden på väg till regeringsförklaringen: ”Han har inte någon plan”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Magdalena Andersson: Ulf has no plan",
+          "summary": "Quotes ahead of the government declaration: ”He doesn't have any plan”"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T09:15:58+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "26b7eb078f14",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/andersson-kristersson-saknar-plan",
+          "published_at": "2026-12-04T10:37:09+01:00",
+          "sv": {
+            "title": "Andersson: ”Kristersson saknar plan”"
+          },
+          "en": {
+            "title": "Andersson: “Kristersson lacks a plan”"
+          }
+        },
+        {
+          "id": "b97dd9995c67",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/bkna23/andersson-kristersson-saknar-plan",
+          "published_at": "2026-12-04T10:34:28+01:00",
+          "sv": {
+            "title": "Andersson: ”Kristersson saknar plan”"
+          },
+          "en": {
+            "title": "Andersson: “Kristersson lacks a plan”"
+          }
+        },
+        {
+          "id": "a8cf58a580ab",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e9854514-49c4-4c51-b662-b8e4b0a0db2d",
+          "published_at": "2026-12-04T09:06:37+01:00",
+          "sv": {
+            "title": "Magdalena Andersson: Ulf har ingen plan"
+          },
+          "en": {
+            "title": "Magdalena Andersson: Ulf has no plan"
+          }
+        }
+      ]
+    },
+    {
       "id": "500d9826a572",
       "source_count": 3,
       "sources": [
@@ -2112,69 +2187,6 @@
           },
           "en": {
             "title": "UN chief: Let in emergency aid to Gaza"
-          }
-        }
-      ]
-    },
-    {
-      "id": "26ebed4db39f",
-      "source_count": 2,
-      "sources": [
-        "dn",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-03T18:13:36+01:00",
-      "last_published_at": "2026-12-03T22:37:49+01:00",
-      "lead": {
-        "id": "26ebed4db39f",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/debatt/for-nooshida-handlade-allt-om-posering",
-        "guid": "https://www.dn.se/debatt/for-nooshida-handlade-allt-om-posering/",
-        "published_at": "2026-12-03T18:13:36+01:00",
-        "fetched_at": "2026-12-03T18:15:48+01:00",
-        "category": "politics",
-        "image_url": "https://static.bonniernews.se/ba/bd0398c8-06c5-427e-a9e6-51e60af38e78.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "DN Debatt. ”För 'Nooshida' handlade allt om posering”",
-          "summary": "DN DEBATT. V-ledaren Nooshi Dadgostar och vice V-ledaren Ida Gabrielsson var under regeringsförhandlingarna ointresserade av att företräda sina väljare.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "DN Debate. \"For 'Nooshida', it was all about posing\"",
-          "summary": "DN DEBATE. The Left Party leader Nooshi Dadgostar and deputy Left Party leader Ida Gabrielsson were uninterested in representing their voters during the government negotiations."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-03T18:15:59+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "def655b843cd",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/niels-paarup-petersen-c-rasar-mot-nooshida-posorer",
-          "published_at": "2026-12-03T22:37:49+01:00",
-          "sv": {
-            "title": "Niels Paarup-Petersen (C) rasar mot ”Nooshida”: Posörer"
-          },
-          "en": {
-            "title": "Niels Paarup-Petersen (C) slams \"Nooshida\": Posers"
-          }
-        },
-        {
-          "id": "26ebed4db39f",
-          "source": "dn",
-          "url": "https://www.dn.se/debatt/for-nooshida-handlade-allt-om-posering",
-          "published_at": "2026-12-03T18:13:36+01:00",
-          "sv": {
-            "title": "DN Debatt. ”För 'Nooshida' handlade allt om posering”"
-          },
-          "en": {
-            "title": "DN Debate. \"For 'Nooshida', it was all about posing\""
           }
         }
       ]
