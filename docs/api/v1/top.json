@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T09:31:17+01:00",
-  "count": 26,
+  "generated_at": "2026-12-04T09:46:22+01:00",
+  "count": 25,
   "stories": [
     {
       "id": "c1f2df1ca510",
@@ -355,7 +355,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-04T04:00:00+01:00",
-      "last_published_at": "2026-12-04T09:11:33+01:00",
+      "last_published_at": "2026-12-04T09:36:07+01:00",
       "lead": {
         "id": "5edfcc0e7810",
         "schema_version": 1,
@@ -383,6 +383,30 @@
         }
       },
       "items": [
+        {
+          "id": "13b266921d06",
+          "source": "svd",
+          "url": "https://www.svd.se/a/GPan5Q/de-blir-ministrar-i-kristerssons-nya-regering",
+          "published_at": "2026-12-04T09:36:07+01:00",
+          "sv": {
+            "title": "De blir ministrar i Kristerssons nya regering"
+          },
+          "en": {
+            "title": "These are the ministers in Kristersson's new government"
+          }
+        },
+        {
+          "id": "12eebc97a954",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/7PK4xK/de-blir-ministrar-i-kristerssons-nya-regering",
+          "published_at": "2026-12-04T09:36:06+01:00",
+          "sv": {
+            "title": "De blir ministrar i Kristerssons nya regering"
+          },
+          "en": {
+            "title": "These are the ministers in Kristersson's new government"
+          }
+        },
         {
           "id": "30a5d8622cac",
           "source": "sydsvenskan",
@@ -639,6 +663,108 @@
           },
           "en": {
             "title": "SCB to release inflation figures"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2f482b6291c9",
+      "source_count": 5,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sydsvenskan",
+        "svt",
+        "di"
+      ],
+      "first_published_at": "2026-12-04T08:51:06+01:00",
+      "last_published_at": "2026-12-04T09:41:00+01:00",
+      "lead": {
+        "id": "2f482b6291c9",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister",
+        "guid": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister?utm_medium=rss",
+        "published_at": "2026-12-04T08:51:06+01:00",
+        "fetched_at": "2026-12-04T09:01:18+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/13c12f6d-488d-36b9-80c5-379818ac1c6b?format=auto&s=4e02226fb6853ec43d67cedd9db213377c0af9e6&w=1000",
+        "sv": {
+          "title": "Ebba Busch blir ny utrikesminister",
+          "summary": "Kristdemokraternas partiledare Ebba Busch blir ny utrikesminister, enligt uppgifter till TT.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ebba Busch becomes new foreign minister",
+          "summary": "Christian Democrats party leader Ebba Busch becomes new foreign minister, according to information to TT."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T09:01:27+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4a9b0d310a38",
+          "source": "di",
+          "url": "https://www.di.se/live/di-s-avslojande-bekraftas-ebba-busch-ny-utrikesminister",
+          "published_at": "2026-12-04T09:41:00+01:00",
+          "sv": {
+            "title": "Di:s avslöjande bekräftas: Ebba Busch ny utrikesminister"
+          },
+          "en": {
+            "title": "Di's revelation confirmed: Ebba Busch new foreign minister"
+          }
+        },
+        {
+          "id": "dd29e3219fe4",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/ebba-busch-kd-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T09:32:01+01:00",
+          "sv": {
+            "title": "Ebba Busch (KD) blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch (KD) becomes new foreign minister"
+          }
+        },
+        {
+          "id": "50972145b986",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/ebba-busch-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T08:55:21+01:00",
+          "sv": {
+            "title": "Ebba Busch blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch becomes new foreign minister"
+          }
+        },
+        {
+          "id": "791785152744",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0gQAr/ebba-busch-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T08:51:06+01:00",
+          "sv": {
+            "title": "Ebba Busch blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch becomes new foreign minister"
+          }
+        },
+        {
+          "id": "2f482b6291c9",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T08:51:06+01:00",
+          "sv": {
+            "title": "Ebba Busch blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch becomes new foreign minister"
           }
         }
       ]
@@ -1223,82 +1349,6 @@
       ]
     },
     {
-      "id": "2f482b6291c9",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-04T08:51:06+01:00",
-      "last_published_at": "2026-12-04T08:55:21+01:00",
-      "lead": {
-        "id": "2f482b6291c9",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister",
-        "guid": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister?utm_medium=rss",
-        "published_at": "2026-12-04T08:51:06+01:00",
-        "fetched_at": "2026-12-04T09:01:18+01:00",
-        "category": "politics",
-        "image_url": "https://akamai.vgc.no/v2/images/13c12f6d-488d-36b9-80c5-379818ac1c6b?format=auto&s=4e02226fb6853ec43d67cedd9db213377c0af9e6&w=1000",
-        "sv": {
-          "title": "Ebba Busch blir ny utrikesminister",
-          "summary": "Kristdemokraternas partiledare Ebba Busch blir ny utrikesminister, enligt uppgifter till TT.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ebba Busch becomes new foreign minister",
-          "summary": "Christian Democrats party leader Ebba Busch becomes new foreign minister, according to information to TT."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T09:01:27+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "50972145b986",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/ebba-busch-blir-ny-utrikesminister",
-          "published_at": "2026-12-04T08:55:21+01:00",
-          "sv": {
-            "title": "Ebba Busch blir ny utrikesminister"
-          },
-          "en": {
-            "title": "Ebba Busch becomes new foreign minister"
-          }
-        },
-        {
-          "id": "791785152744",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/z0gQAr/ebba-busch-blir-ny-utrikesminister",
-          "published_at": "2026-12-04T08:51:06+01:00",
-          "sv": {
-            "title": "Ebba Busch blir ny utrikesminister"
-          },
-          "en": {
-            "title": "Ebba Busch becomes new foreign minister"
-          }
-        },
-        {
-          "id": "2f482b6291c9",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister",
-          "published_at": "2026-12-04T08:51:06+01:00",
-          "sv": {
-            "title": "Ebba Busch blir ny utrikesminister"
-          },
-          "en": {
-            "title": "Ebba Busch becomes new foreign minister"
-          }
-        }
-      ]
-    },
-    {
       "id": "ce278240bd2b",
       "source_count": 3,
       "sources": [
@@ -1370,82 +1420,6 @@
           },
           "en": {
             "title": "Delayed vaccine hits healthcare staff"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b8019ef9469a",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "expressen",
-        "dn"
-      ],
-      "first_published_at": "2026-12-03T14:27:47+01:00",
-      "last_published_at": "2026-12-03T21:46:02+01:00",
-      "lead": {
-        "id": "b8019ef9469a",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/qOAVOE/trump-nobelkommitten-politiskt-styrd",
-        "guid": "https://www.aftonbladet.se/nyheter/a/qOAVOE/trump-nobelkommitten-politiskt-styrd?utm_medium=rss",
-        "published_at": "2026-12-03T14:27:47+01:00",
-        "fetched_at": "2026-12-03T14:30:59+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/c8e4eb76-8aed-3830-89cc-d89c451f6acb?format=auto&s=c674b61103b94262914399258a7e8d3314eed12b&w=1000",
-        "sv": {
-          "title": "Trump: Nobelkommittén politiskt styrd",
-          "summary": "Den norska Nobelkommittén är ”djupt politisk och politiskt styrd”, hävdar president Donald Trump i…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Trump: Nobel Committee politically controlled",
-          "summary": "The Norwegian Nobel Committee is \"deeply political and politically controlled\", claims President Donald Trump in…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-03T14:31:09+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "38ef19854b74",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/karin-eriksson-darfor-ar-trump-skadeglad-over-norska-nobelkrisen",
-          "published_at": "2026-12-03T21:46:02+01:00",
-          "sv": {
-            "title": "Karin Eriksson: Därför är Trump skadeglad över norska Nobelkrisen"
-          },
-          "en": {
-            "title": "Karin Eriksson: This is why Trump is gloating over the Norwegian Nobel crisis"
-          }
-        },
-        {
-          "id": "a63cde68e3c7",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/nobelbrak-i-norge-trump-ger-sig-in-enormt-pinsamt",
-          "published_at": "2026-12-03T20:08:11+01:00",
-          "sv": {
-            "title": "Nobelbråk i Norge – Trump ger sig in: ”Enormt pinsamt”"
-          },
-          "en": {
-            "title": "Nobel row in Norway – Trump weighs in: \"Enormously embarrassing\""
-          }
-        },
-        {
-          "id": "b8019ef9469a",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/qOAVOE/trump-nobelkommitten-politiskt-styrd",
-          "published_at": "2026-12-03T14:27:47+01:00",
-          "sv": {
-            "title": "Trump: Nobelkommittén politiskt styrd"
-          },
-          "en": {
-            "title": "Trump: Nobel Committee politically controlled"
           }
         }
       ]
