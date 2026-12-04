@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:16:01+01:00",
+  "generated_at": "2026-12-04T10:31:09+01:00",
   "count": 23,
   "stories": [
     {
@@ -1184,6 +1184,82 @@
       ]
     },
     {
+      "id": "500d9826a572",
+      "source_count": 3,
+      "sources": [
+        "sydsvenskan",
+        "dn",
+        "svd"
+      ],
+      "first_published_at": "2026-12-04T09:51:26+01:00",
+      "last_published_at": "2026-12-04T10:26:45+01:00",
+      "lead": {
+        "id": "500d9826a572",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sverige/malmopolitikern-blir-ny-kulturminister",
+        "guid": "a19cc185-4e6c-4686-8f19-a4ede9962ae8",
+        "published_at": "2026-12-04T09:51:26+01:00",
+        "fetched_at": "2026-12-04T10:01:23+01:00",
+        "category": "politics",
+        "image_url": "https://static.bonniernews.se/ba/3d388b47-d44d-4c0b-b9dc-88d156798090.jpeg?width=600",
+        "sv": {
+          "title": "Malmöpolitikern blir ny kulturminister: ”En smal känsla av panik”",
+          "summary": "Malmöpolitikern Niels Paarup-Petersen (C) blir kulturminister i den borgerliga regeringen. Det meddelades i riksdagen på fredagen. – Det är en stora ära, det är den övergripande känslan. Och sen en smal känsla av panik, säger han till Sydsvenskan.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Malmö politician becomes new culture minister: \"A slight sense of panic\"",
+          "summary": "Malmö politician Niels Paarup-Petersen (C) becomes culture minister in the bourgeois government. It was announced in the Riksdag on Friday. \"It is a great honour, that is the overall feeling. And then a slight sense of panic,\" he tells Sydsvenskan."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T10:01:28+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b841a0452c42",
+          "source": "svd",
+          "url": "https://www.svd.se/a/z0gQy4/paarup-petersen-c-ny-kulturminister-panik",
+          "published_at": "2026-12-04T10:26:45+01:00",
+          "sv": {
+            "title": "Paarup-Petersen (C) ny kulturminister: ”Panik”"
+          },
+          "en": {
+            "title": "Paarup-Petersen (C) new culture minister: \"Panic\""
+          }
+        },
+        {
+          "id": "2d52d083fca3",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/detta-ar-nya-kulturministern-niels-paarup-petersen",
+          "published_at": "2026-12-04T10:06:03+01:00",
+          "sv": {
+            "title": "Detta är nya kulturministern Niels Paarup-Petersen"
+          },
+          "en": {
+            "title": "This is new culture minister Niels Paarup-Petersen"
+          }
+        },
+        {
+          "id": "500d9826a572",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/malmopolitikern-blir-ny-kulturminister",
+          "published_at": "2026-12-04T09:51:26+01:00",
+          "sv": {
+            "title": "Malmöpolitikern blir ny kulturminister: ”En smal känsla av panik”"
+          },
+          "en": {
+            "title": "Malmö politician becomes new culture minister: \"A slight sense of panic\""
+          }
+        }
+      ]
+    },
+    {
       "id": "a4a8ae66ef36",
       "source_count": 3,
       "sources": [
@@ -1331,69 +1407,6 @@
           },
           "en": {
             "title": "Delayed vaccine hits healthcare staff"
-          }
-        }
-      ]
-    },
-    {
-      "id": "500d9826a572",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-04T09:51:26+01:00",
-      "last_published_at": "2026-12-04T10:06:03+01:00",
-      "lead": {
-        "id": "500d9826a572",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sverige/malmopolitikern-blir-ny-kulturminister",
-        "guid": "a19cc185-4e6c-4686-8f19-a4ede9962ae8",
-        "published_at": "2026-12-04T09:51:26+01:00",
-        "fetched_at": "2026-12-04T10:01:23+01:00",
-        "category": "politics",
-        "image_url": "https://static.bonniernews.se/ba/3d388b47-d44d-4c0b-b9dc-88d156798090.jpeg?width=600",
-        "sv": {
-          "title": "Malmöpolitikern blir ny kulturminister: ”En smal känsla av panik”",
-          "summary": "Malmöpolitikern Niels Paarup-Petersen (C) blir kulturminister i den borgerliga regeringen. Det meddelades i riksdagen på fredagen. – Det är en stora ära, det är den övergripande känslan. Och sen en smal känsla av panik, säger han till Sydsvenskan.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Malmö politician becomes new culture minister: \"A slight sense of panic\"",
-          "summary": "Malmö politician Niels Paarup-Petersen (C) becomes culture minister in the bourgeois government. It was announced in the Riksdag on Friday. \"It is a great honour, that is the overall feeling. And then a slight sense of panic,\" he tells Sydsvenskan."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T10:01:28+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2d52d083fca3",
-          "source": "dn",
-          "url": "https://www.dn.se/kultur/detta-ar-nya-kulturministern-niels-paarup-petersen",
-          "published_at": "2026-12-04T10:06:03+01:00",
-          "sv": {
-            "title": "Detta är nya kulturministern Niels Paarup-Petersen"
-          },
-          "en": {
-            "title": "This is new culture minister Niels Paarup-Petersen"
-          }
-        },
-        {
-          "id": "500d9826a572",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/malmopolitikern-blir-ny-kulturminister",
-          "published_at": "2026-12-04T09:51:26+01:00",
-          "sv": {
-            "title": "Malmöpolitikern blir ny kulturminister: ”En smal känsla av panik”"
-          },
-          "en": {
-            "title": "Malmö politician becomes new culture minister: \"A slight sense of panic\""
           }
         }
       ]
