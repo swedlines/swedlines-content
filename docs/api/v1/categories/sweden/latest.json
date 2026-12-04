@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T13:16:03+01:00",
+  "generated_at": "2026-12-04T13:31:19+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c5ca4c54ad95",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/sormland/larm-om-lagenhetsbrand-i-eskilstuna",
+      "guid": "https://www.svt.se/nyheter/lokalt/sormland/larm-om-lagenhetsbrand-i-eskilstuna",
+      "published_at": "2026-12-04T13:14:21+01:00",
+      "fetched_at": "2026-12-04T13:31:04+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Brand i flerfamiljshus i Eskilstuna",
+        "summary": "Räddningstjänsten har skickat flera resurser till Nyfors i Eskilstuna efter larm om en lägenhetsbrand.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire in multi-family building in Eskilstuna",
+        "summary": "The rescue service has sent several resources to Nyfors in Eskilstuna after an alarm about an apartment fire."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T13:31:16+01:00"
+      }
+    },
     {
       "id": "105d2df9dc4d",
       "schema_version": 1,
@@ -5459,33 +5485,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T10:15:54+01:00"
-      }
-    },
-    {
-      "id": "bae6f18736b0",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/BrRoav/forskolan-tar-betalt-for-luciafirandet-inkluderande",
-      "guid": "https://www.aftonbladet.se/nyheter/a/BrRoav/forskolan-tar-betalt-for-luciafirandet-inkluderande?utm_medium=rss",
-      "published_at": "2026-11-29T09:43:56+01:00",
-      "fetched_at": "2026-11-29T09:45:43+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/54224523-b9d1-3a00-a1b9-bcebd709e6ac?format=auto&s=8a070feb06147b6b042edf8c77e6543008ade45c&w=1000",
-      "sv": {
-        "title": "Förskolan tar betalt för luciafirandet: ”Alla barn blir inkluderade”",
-        "summary": "”Aldrig varit med om något liknande”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Preschool charges for Lucia celebration: \"All children are included\"",
-        "summary": "\"Never experienced anything like it\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T09:45:51+01:00"
       }
     }
   ]
