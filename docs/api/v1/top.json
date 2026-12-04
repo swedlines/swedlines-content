@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:45:53+01:00",
+  "generated_at": "2026-12-04T06:01:31+01:00",
   "count": 20,
   "stories": [
     {
@@ -849,6 +849,68 @@
       ]
     },
     {
+      "id": "c68ee5ce1438",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-04T05:47:43+01:00",
+      "last_published_at": "2026-12-04T05:50:32+01:00",
+      "lead": {
+        "id": "c68ee5ce1438",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/nLABEB/ryska-militarmal-uppges-skadade-i-dronarattack",
+        "guid": "https://www.aftonbladet.se/nyheter/a/nLABEB/ryska-militarmal-uppges-skadade-i-dronarattack?utm_medium=rss",
+        "published_at": "2026-12-04T05:47:43+01:00",
+        "fetched_at": "2026-12-04T06:01:21+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Ryska militärmål uppges skadade i drönarattack",
+          "summary": "En sprängämnesfabrik samt ett militärt vapenförråd i Ryssland har skadats i drönaranfall under…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Russian military targets reportedly damaged in drone attack",
+          "summary": "An explosives factory and a military weapons depot in Russia have been damaged in drone strikes during…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T06:01:29+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e8947e3c0317",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/uppgifter-ryska-militarmal-skadade-i-dronarattack",
+          "published_at": "2026-12-04T05:50:32+01:00",
+          "sv": {
+            "title": "Uppgifter: Ryska militärmål skadade i drönarattack"
+          },
+          "en": {
+            "title": "Reports: Russian military targets damaged in drone attack"
+          }
+        },
+        {
+          "id": "c68ee5ce1438",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/nLABEB/ryska-militarmal-uppges-skadade-i-dronarattack",
+          "published_at": "2026-12-04T05:47:43+01:00",
+          "sv": {
+            "title": "Ryska militärmål uppges skadade i drönarattack"
+          },
+          "en": {
+            "title": "Russian military targets reportedly damaged in drone attack"
+          }
+        }
+      ]
+    },
+    {
       "id": "ce278240bd2b",
       "source_count": 2,
       "sources": [
@@ -1538,69 +1600,6 @@
           },
           "en": {
             "title": "Russian TV journalist arrested in Washington"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a4873740af9d",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-03T17:42:56+01:00",
-      "last_published_at": "2026-12-03T17:48:28+01:00",
-      "lead": {
-        "id": "a4873740af9d",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sport/ponsiluoma-fantastisk-vecka",
-        "guid": "12b06ed4-9e32-4e0e-818f-07608e6d0c40",
-        "published_at": "2026-12-03T17:42:56+01:00",
-        "fetched_at": "2026-12-03T17:45:56+01:00",
-        "category": "sports",
-        "image_url": "https://static.bonniernews.se/ba/69c3cdb3-a064-4a24-af22-b493fd6ec064.jpg?width=600",
-        "sv": {
-          "title": "Pappa Ponsiluoma: ”Fantastisk vecka”",
-          "summary": "Martin Ponsiluoma förbereder sig för säsongsdebut i världscupen. Skidskytten gör det som pappa. – Han ska heta Oliver, det har varit en fantastisk vecka, säger 31-åringen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Dad Ponsiluoma: “Fantastic week”",
-          "summary": "Martin Ponsiluoma is preparing for his season debut in the World Cup. The biathlete is doing what dads do. – He will be called Oliver, it has been a fantastic week, says the 31-year-old."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-03T17:46:10+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "8b6aa6978426",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/pappa-ponsiluoma-laddar-om-fantastisk-vecka",
-          "published_at": "2026-12-03T17:48:28+01:00",
-          "sv": {
-            "title": "Pappa Ponsiluoma laddar om: ”Fantastisk vecka”"
-          },
-          "en": {
-            "title": "Dad Ponsiluoma gets ready: \"Fantastic week\""
-          }
-        },
-        {
-          "id": "a4873740af9d",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/ponsiluoma-fantastisk-vecka",
-          "published_at": "2026-12-03T17:42:56+01:00",
-          "sv": {
-            "title": "Pappa Ponsiluoma: ”Fantastisk vecka”"
-          },
-          "en": {
-            "title": "Dad Ponsiluoma: “Fantastic week”"
           }
         }
       ]
