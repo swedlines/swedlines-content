@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T11:45:59+01:00",
-  "count": 28,
+  "generated_at": "2026-12-04T12:01:33+01:00",
+  "count": 29,
   "stories": [
     {
       "id": "5edfcc0e7810",
@@ -1395,7 +1395,7 @@
         "svd"
       ],
       "first_published_at": "2026-12-04T09:51:26+01:00",
-      "last_published_at": "2026-12-04T10:44:18+01:00",
+      "last_published_at": "2026-12-04T11:59:36+01:00",
       "lead": {
         "id": "500d9826a572",
         "schema_version": 1,
@@ -1424,6 +1424,18 @@
         }
       },
       "items": [
+        {
+          "id": "38d16da06e9b",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/malmo/kulturlivet-om-nya-ministern-kanske-talar-for-oss",
+          "published_at": "2026-12-04T11:59:36+01:00",
+          "sv": {
+            "title": "Kulturlivet om nya ministern: ”Kanske talar för oss”"
+          },
+          "en": {
+            "title": "Cultural world on the new minister: \"Maybe speaks for us\""
+          }
+        },
         {
           "id": "437f1a3d84ae",
           "source": "dn",
@@ -1621,6 +1633,68 @@
           },
           "en": {
             "title": "Delayed vaccine hits healthcare staff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "002954bd631d",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "dn"
+      ],
+      "first_published_at": "2026-12-04T10:11:00+01:00",
+      "last_published_at": "2026-12-04T11:46:52+01:00",
+      "lead": {
+        "id": "002954bd631d",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9356037",
+        "guid": "rss:sr.se/article/9356037",
+        "published_at": "2026-12-04T10:11:00+01:00",
+        "fetched_at": "2026-12-04T10:15:39+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Kristersson (M) avlade regeringsförklaringen",
+          "summary": "Statsministern och moderatledaren Ulf Kristersson avlade på fredagen regeringsförklaringen. Flera nya ministrar presenterades, bland annat Romina Pourmokhtari (L) som lämnar sin tidigare roll som klimatminister och i stället blir integrations- och jämställdhetsministe.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Kristersson (M) delivers government policy statement",
+          "summary": "Prime Minister and Moderates leader Ulf Kristersson delivered the government policy statement on Friday. Several new ministers were presented, including Romina Pourmokhtari (L), who leaves her previous role as climate minister and instead becomes minister for integration and gender equality."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T10:15:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6c46615917ed",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/kristersson-kommer-forhandla-med-alla-som-vill",
+          "published_at": "2026-12-04T11:46:52+01:00",
+          "sv": {
+            "title": "Kristersson: ”Kommer förhandla med alla som vill”"
+          },
+          "en": {
+            "title": "Kristersson: \"Will negotiate with everyone who wants to\""
+          }
+        },
+        {
+          "id": "002954bd631d",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356037",
+          "published_at": "2026-12-04T10:11:00+01:00",
+          "sv": {
+            "title": "Kristersson (M) avlade regeringsförklaringen"
+          },
+          "en": {
+            "title": "Kristersson (M) delivers government policy statement"
           }
         }
       ]
