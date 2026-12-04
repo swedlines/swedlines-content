@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T10:01:33+01:00",
+  "generated_at": "2026-12-04T10:16:01+01:00",
   "count": 23,
   "stories": [
     {
       "id": "5edfcc0e7810",
-      "source_count": 8,
+      "source_count": 9,
       "sources": [
         "sr",
         "expressen",
@@ -13,10 +13,11 @@
         "svd",
         "sydsvenskan",
         "svt",
-        "dn"
+        "dn",
+        "gp"
       ],
       "first_published_at": "2026-12-04T04:00:00+01:00",
-      "last_published_at": "2026-12-04T09:57:26+01:00",
+      "last_published_at": "2026-12-04T10:11:44+01:00",
       "lead": {
         "id": "5edfcc0e7810",
         "schema_version": 1,
@@ -44,6 +45,42 @@
         }
       },
       "items": [
+        {
+          "id": "4b8342be4e60",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/hela-listan-har-ar-kristerssons-nya-regering",
+          "published_at": "2026-12-04T10:11:44+01:00",
+          "sv": {
+            "title": "Hela listan: Här är Kristerssons nya regering"
+          },
+          "en": {
+            "title": "Full list: Here is Kristersson's new government"
+          }
+        },
+        {
+          "id": "02612a6f7a60",
+          "source": "svd",
+          "url": "https://www.svd.se/a/KLylEy/alla-ministrar-i-den-nya-regeringen-ebba-busch-blir-utrikesminister",
+          "published_at": "2026-12-04T10:06:32+01:00",
+          "sv": {
+            "title": "Här är ministrarna i den nya regeringen"
+          },
+          "en": {
+            "title": "Here are the ministers in the new government"
+          }
+        },
+        {
+          "id": "feb5bef197a3",
+          "source": "gp",
+          "url": "https://www.gp.se/politik/har-ar-ministrarna-i-ulf-kristerssons-nya-regering.29d05491-8690-5f04-959d-72d20ba583c7",
+          "published_at": "2026-12-04T10:00:22+01:00",
+          "sv": {
+            "title": "Hela listan: Här är alla ministrarna i regeringen"
+          },
+          "en": {
+            "title": "Full list: Here are all the ministers in the government"
+          }
+        },
         {
           "id": "29762d611662",
           "source": "dn",
@@ -428,18 +465,159 @@
       ]
     },
     {
+      "id": "2f482b6291c9",
+      "source_count": 7,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sydsvenskan",
+        "svt",
+        "di",
+        "gp",
+        "sr"
+      ],
+      "first_published_at": "2026-12-04T08:51:06+01:00",
+      "last_published_at": "2026-12-04T10:10:00+01:00",
+      "lead": {
+        "id": "2f482b6291c9",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister",
+        "guid": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister?utm_medium=rss",
+        "published_at": "2026-12-04T08:51:06+01:00",
+        "fetched_at": "2026-12-04T09:01:18+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/13c12f6d-488d-36b9-80c5-379818ac1c6b?format=auto&s=4e02226fb6853ec43d67cedd9db213377c0af9e6&w=1000",
+        "sv": {
+          "title": "Ebba Busch blir ny utrikesminister",
+          "summary": "Kristdemokraternas partiledare Ebba Busch blir ny utrikesminister, enligt uppgifter till TT.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ebba Busch becomes new foreign minister",
+          "summary": "Christian Democrats party leader Ebba Busch becomes new foreign minister, according to information to TT."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T09:01:27+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "43dbf4621cb5",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356031",
+          "published_at": "2026-12-04T10:10:00+01:00",
+          "sv": {
+            "title": "Helena Gissén: Ebba Busch är en slugger"
+          },
+          "en": {
+            "title": "Helena Gissén: Ebba Busch is a clever one"
+          }
+        },
+        {
+          "id": "de0150d22f1d",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/di-s-avslojande-bekraftas-ebba-busch-ny-utrikesminister",
+          "published_at": "2026-12-04T09:57:39+01:00",
+          "sv": {
+            "title": "Di:s avslöjande bekräftas: Ebba Busch ny utrikesminister"
+          },
+          "en": {
+            "title": "Di's revelation confirmed: Ebba Busch new foreign minister"
+          }
+        },
+        {
+          "id": "a5dcbba6ab9a",
+          "source": "gp",
+          "url": "https://www.gp.se/politik/ebba-busch-blir-utrikesminister.31780747-a946-595f-8cb5-b687e08d4cde",
+          "published_at": "2026-12-04T09:49:09+01:00",
+          "sv": {
+            "title": "Ebba Busch (KD) blir utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch (KD) becomes foreign minister"
+          }
+        },
+        {
+          "id": "4a9b0d310a38",
+          "source": "di",
+          "url": "https://www.di.se/live/di-s-avslojande-bekraftas-ebba-busch-ny-utrikesminister",
+          "published_at": "2026-12-04T09:41:00+01:00",
+          "sv": {
+            "title": "Di:s avslöjande bekräftas: Ebba Busch ny utrikesminister"
+          },
+          "en": {
+            "title": "Di's revelation confirmed: Ebba Busch new foreign minister"
+          }
+        },
+        {
+          "id": "dd29e3219fe4",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/ebba-busch-kd-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T09:32:01+01:00",
+          "sv": {
+            "title": "Ebba Busch (KD) blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch (KD) becomes new foreign minister"
+          }
+        },
+        {
+          "id": "50972145b986",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/ebba-busch-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T08:55:21+01:00",
+          "sv": {
+            "title": "Ebba Busch blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch becomes new foreign minister"
+          }
+        },
+        {
+          "id": "791785152744",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0gQAr/ebba-busch-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T08:51:06+01:00",
+          "sv": {
+            "title": "Ebba Busch blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch becomes new foreign minister"
+          }
+        },
+        {
+          "id": "2f482b6291c9",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T08:51:06+01:00",
+          "sv": {
+            "title": "Ebba Busch blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch becomes new foreign minister"
+          }
+        }
+      ]
+    },
+    {
       "id": "1ae47cc95160",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "expressen",
         "svd",
         "sr",
         "di",
         "sydsvenskan",
-        "tv4"
+        "tv4",
+        "dn"
       ],
       "first_published_at": "2026-12-04T07:44:10+01:00",
-      "last_published_at": "2026-12-04T08:51:24+01:00",
+      "last_published_at": "2026-12-04T10:09:32+01:00",
       "lead": {
         "id": "1ae47cc95160",
         "schema_version": 1,
@@ -467,6 +645,18 @@
         }
       },
       "items": [
+        {
+          "id": "b2614aa570f8",
+          "source": "dn",
+          "url": "https://www.dn.se/ekonomi/inflationen-stiger-ingen-dramatik",
+          "published_at": "2026-12-04T10:09:32+01:00",
+          "sv": {
+            "title": "Inflationen stiger: ”Ingen dramatik”"
+          },
+          "en": {
+            "title": "Inflation rises: \"No drama\""
+          }
+        },
         {
           "id": "5312e1ed6b7f",
           "source": "di",
@@ -578,103 +768,102 @@
       ]
     },
     {
-      "id": "2f482b6291c9",
+      "id": "dba825677615",
       "source_count": 5,
       "sources": [
-        "svd",
-        "aftonbladet",
-        "sydsvenskan",
         "svt",
-        "di"
+        "gp",
+        "svd",
+        "di",
+        "sydsvenskan"
       ],
-      "first_published_at": "2026-12-04T08:51:06+01:00",
-      "last_published_at": "2026-12-04T09:41:00+01:00",
+      "first_published_at": "2026-12-04T08:14:43+01:00",
+      "last_published_at": "2026-12-04T10:08:56+01:00",
       "lead": {
-        "id": "2f482b6291c9",
+        "id": "dba825677615",
         "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister",
-        "guid": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister?utm_medium=rss",
-        "published_at": "2026-12-04T08:51:06+01:00",
-        "fetched_at": "2026-12-04T09:01:18+01:00",
-        "category": "politics",
-        "image_url": "https://akamai.vgc.no/v2/images/13c12f6d-488d-36b9-80c5-379818ac1c6b?format=auto&s=4e02226fb6853ec43d67cedd9db213377c0af9e6&w=1000",
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
+        "guid": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
+        "published_at": "2026-12-04T08:14:43+01:00",
+        "fetched_at": "2026-12-04T08:30:59+01:00",
+        "category": "world",
         "sv": {
-          "title": "Ebba Busch blir ny utrikesminister",
-          "summary": "Kristdemokraternas partiledare Ebba Busch blir ny utrikesminister, enligt uppgifter till TT.",
+          "title": "Nödläge på kärnanläggning i Ryssland",
+          "summary": "En nödsituation har uppstått på kärnaläggningen i Sarov i Ryssland, skriver statliga Tass. Det uppges inte föreligga någon fara för allmänheten eller miljön.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Ebba Busch becomes new foreign minister",
-          "summary": "Christian Democrats party leader Ebba Busch becomes new foreign minister, according to information to TT."
+          "title": "Emergency at nuclear facility in Russia",
+          "summary": "An emergency has occurred at the nuclear facility in Sarov, Russia, according to state-owned Tass. There is said to be no danger to the public or the environment."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T09:01:27+01:00"
+          "translated_at": "2026-12-04T08:31:07+01:00"
         }
       },
       "items": [
         {
-          "id": "4a9b0d310a38",
-          "source": "di",
-          "url": "https://www.di.se/live/di-s-avslojande-bekraftas-ebba-busch-ny-utrikesminister",
-          "published_at": "2026-12-04T09:41:00+01:00",
-          "sv": {
-            "title": "Di:s avslöjande bekräftas: Ebba Busch ny utrikesminister"
-          },
-          "en": {
-            "title": "Di's revelation confirmed: Ebba Busch new foreign minister"
-          }
-        },
-        {
-          "id": "dd29e3219fe4",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/ebba-busch-kd-blir-ny-utrikesminister",
-          "published_at": "2026-12-04T09:32:01+01:00",
-          "sv": {
-            "title": "Ebba Busch (KD) blir ny utrikesminister"
-          },
-          "en": {
-            "title": "Ebba Busch (KD) becomes new foreign minister"
-          }
-        },
-        {
-          "id": "50972145b986",
+          "id": "8bf9a8a3a222",
           "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/ebba-busch-blir-ny-utrikesminister",
-          "published_at": "2026-12-04T08:55:21+01:00",
+          "url": "https://www.sydsvenskan.se/varlden/nodsituation-pa-rysk-atomanlaggning-fem-doda",
+          "published_at": "2026-12-04T10:08:56+01:00",
           "sv": {
-            "title": "Ebba Busch blir ny utrikesminister"
+            "title": "”Nödsituation” på rysk atomanläggning – fem döda"
           },
           "en": {
-            "title": "Ebba Busch becomes new foreign minister"
+            "title": "\"Emergency\" at Russian nuclear facility – five dead"
           }
         },
         {
-          "id": "791785152744",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/z0gQAr/ebba-busch-blir-ny-utrikesminister",
-          "published_at": "2026-12-04T08:51:06+01:00",
+          "id": "20d2c08d0e03",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/nodsituation-pa-rysk-karnanlaggning",
+          "published_at": "2026-12-04T08:46:09+01:00",
           "sv": {
-            "title": "Ebba Busch blir ny utrikesminister"
+            "title": "”Nödsituation” på rysk kärnanläggning"
           },
           "en": {
-            "title": "Ebba Busch becomes new foreign minister"
+            "title": "\"Emergency situation\" at Russian nuclear facility"
           }
         },
         {
-          "id": "2f482b6291c9",
+          "id": "9947f576bf4b",
           "source": "svd",
-          "url": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister",
-          "published_at": "2026-12-04T08:51:06+01:00",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80832",
+          "published_at": "2026-12-04T08:45:26+01:00",
           "sv": {
-            "title": "Ebba Busch blir ny utrikesminister"
+            "title": "”Nödsituation” på rysk atomanläggning"
           },
           "en": {
-            "title": "Ebba Busch becomes new foreign minister"
+            "title": "\"Emergency situation\" at Russian atomic facility"
+          }
+        },
+        {
+          "id": "19c84538b4ce",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/nodsituation-pa-karnanlaggning-i-ryssland.871c4993-b170-5a45-a966-7812d846d531",
+          "published_at": "2026-12-04T08:31:29+01:00",
+          "sv": {
+            "title": "Nödsituation på kärnanläggning i Ryssland"
+          },
+          "en": {
+            "title": "Emergency at nuclear facility in Russia"
+          }
+        },
+        {
+          "id": "dba825677615",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
+          "published_at": "2026-12-04T08:14:43+01:00",
+          "sv": {
+            "title": "Nödläge på kärnanläggning i Ryssland"
+          },
+          "en": {
+            "title": "Emergency at nuclear facility in Russia"
           }
         }
       ]
@@ -777,94 +966,6 @@
           },
           "en": {
             "title": "They cook this year's Nobel menu"
-          }
-        }
-      ]
-    },
-    {
-      "id": "dba825677615",
-      "source_count": 4,
-      "sources": [
-        "svt",
-        "gp",
-        "svd",
-        "di"
-      ],
-      "first_published_at": "2026-12-04T08:14:43+01:00",
-      "last_published_at": "2026-12-04T08:46:09+01:00",
-      "lead": {
-        "id": "dba825677615",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-        "guid": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-        "published_at": "2026-12-04T08:14:43+01:00",
-        "fetched_at": "2026-12-04T08:30:59+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Nödläge på kärnanläggning i Ryssland",
-          "summary": "En nödsituation har uppstått på kärnaläggningen i Sarov i Ryssland, skriver statliga Tass. Det uppges inte föreligga någon fara för allmänheten eller miljön.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Emergency at nuclear facility in Russia",
-          "summary": "An emergency has occurred at the nuclear facility in Sarov, Russia, according to state-owned Tass. There is said to be no danger to the public or the environment."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T08:31:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "20d2c08d0e03",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/nodsituation-pa-rysk-karnanlaggning",
-          "published_at": "2026-12-04T08:46:09+01:00",
-          "sv": {
-            "title": "”Nödsituation” på rysk kärnanläggning"
-          },
-          "en": {
-            "title": "\"Emergency situation\" at Russian nuclear facility"
-          }
-        },
-        {
-          "id": "9947f576bf4b",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80832",
-          "published_at": "2026-12-04T08:45:26+01:00",
-          "sv": {
-            "title": "”Nödsituation” på rysk atomanläggning"
-          },
-          "en": {
-            "title": "\"Emergency situation\" at Russian atomic facility"
-          }
-        },
-        {
-          "id": "19c84538b4ce",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/varlden/nodsituation-pa-karnanlaggning-i-ryssland.871c4993-b170-5a45-a966-7812d846d531",
-          "published_at": "2026-12-04T08:31:29+01:00",
-          "sv": {
-            "title": "Nödsituation på kärnanläggning i Ryssland"
-          },
-          "en": {
-            "title": "Emergency at nuclear facility in Russia"
-          }
-        },
-        {
-          "id": "dba825677615",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-          "published_at": "2026-12-04T08:14:43+01:00",
-          "sv": {
-            "title": "Nödläge på kärnanläggning i Ryssland"
-          },
-          "en": {
-            "title": "Emergency at nuclear facility in Russia"
           }
         }
       ]
@@ -1083,106 +1184,6 @@
       ]
     },
     {
-      "id": "db995f5be746",
-      "source_count": 4,
-      "sources": [
-        "sr",
-        "svd",
-        "di",
-        "svt"
-      ],
-      "first_published_at": "2026-12-03T12:00:00+01:00",
-      "last_published_at": "2026-12-03T22:16:00+01:00",
-      "lead": {
-        "id": "db995f5be746",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9355149",
-        "guid": "rss:sr.se/article/9355149",
-        "published_at": "2026-12-03T12:00:00+01:00",
-        "fetched_at": "2026-12-03T12:15:50+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Svenska kraftnät: Pausar besked om stora elanslutningar",
-          "summary": "Svenska kraftnät har beslutat att pausa alla nya besked om tillstånd till större elanvändare (över 50 Megawatt) som vill ansluta sig till elnätet. Bakgrunden är bland annat de många datacenter som vill etablera sig och som riskerar driva upp elpriset kraftigt.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Svenska kraftnät: Pauses decisions on large electricity connections",
-          "summary": "Svenska kraftnät has decided to pause all new decisions on permits for large electricity users (over 50 Megawatts) wishing to connect to the grid. The background includes the many data centres wanting to establish themselves, which risk driving up electricity prices sharply."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-03T12:16:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "205af15fa2e3",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9355792",
-          "published_at": "2026-12-03T22:16:00+01:00",
-          "sv": {
-            "title": "Ilskan mot Svenska kraftnät: ”Så kan vi inte ha det”"
-          },
-          "en": {
-            "title": "Anger at Svenska kraftnät: \"We can't have it like this\""
-          }
-        },
-        {
-          "id": "0ba1038dae0a",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/nya-elanslutningar-pausas-risk-for-hogre-priser",
-          "published_at": "2026-12-03T15:03:34+01:00",
-          "sv": {
-            "title": "Nya elanslutningar pausas: ”Risk för högre priser”"
-          },
-          "en": {
-            "title": "New grid connections paused: \"Risk of higher prices\""
-          }
-        },
-        {
-          "id": "5637d339cba1",
-          "source": "di",
-          "url": "https://www.di.se/live/beskedet-stora-anslutningar-till-elnatet-pausas",
-          "published_at": "2026-12-03T12:34:07+01:00",
-          "sv": {
-            "title": "Beskedet: Stora anslutningar till elnätet pausas"
-          },
-          "en": {
-            "title": "News: Large grid connections paused"
-          }
-        },
-        {
-          "id": "e785c3f5a736",
-          "source": "svd",
-          "url": "https://www.svd.se/a/OyQlVA/beskedet-stora-anslutningar-till-elnatet-pausas",
-          "published_at": "2026-12-03T12:28:23+01:00",
-          "sv": {
-            "title": "Beskedet: Stora anslutningar till elnätet pausas"
-          },
-          "en": {
-            "title": "The verdict: Large grid connections paused"
-          }
-        },
-        {
-          "id": "db995f5be746",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9355149",
-          "published_at": "2026-12-03T12:00:00+01:00",
-          "sv": {
-            "title": "Svenska kraftnät: Pausar besked om stora elanslutningar"
-          },
-          "en": {
-            "title": "Svenska kraftnät: Pauses decisions on large electricity connections"
-          }
-        }
-      ]
-    },
-    {
       "id": "a4a8ae66ef36",
       "source_count": 3,
       "sources": [
@@ -1330,6 +1331,69 @@
           },
           "en": {
             "title": "Delayed vaccine hits healthcare staff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "500d9826a572",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-04T09:51:26+01:00",
+      "last_published_at": "2026-12-04T10:06:03+01:00",
+      "lead": {
+        "id": "500d9826a572",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sverige/malmopolitikern-blir-ny-kulturminister",
+        "guid": "a19cc185-4e6c-4686-8f19-a4ede9962ae8",
+        "published_at": "2026-12-04T09:51:26+01:00",
+        "fetched_at": "2026-12-04T10:01:23+01:00",
+        "category": "politics",
+        "image_url": "https://static.bonniernews.se/ba/3d388b47-d44d-4c0b-b9dc-88d156798090.jpeg?width=600",
+        "sv": {
+          "title": "Malmöpolitikern blir ny kulturminister: ”En smal känsla av panik”",
+          "summary": "Malmöpolitikern Niels Paarup-Petersen (C) blir kulturminister i den borgerliga regeringen. Det meddelades i riksdagen på fredagen. – Det är en stora ära, det är den övergripande känslan. Och sen en smal känsla av panik, säger han till Sydsvenskan.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Malmö politician becomes new culture minister: \"A slight sense of panic\"",
+          "summary": "Malmö politician Niels Paarup-Petersen (C) becomes culture minister in the bourgeois government. It was announced in the Riksdag on Friday. \"It is a great honour, that is the overall feeling. And then a slight sense of panic,\" he tells Sydsvenskan."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T10:01:28+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2d52d083fca3",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/detta-ar-nya-kulturministern-niels-paarup-petersen",
+          "published_at": "2026-12-04T10:06:03+01:00",
+          "sv": {
+            "title": "Detta är nya kulturministern Niels Paarup-Petersen"
+          },
+          "en": {
+            "title": "This is new culture minister Niels Paarup-Petersen"
+          }
+        },
+        {
+          "id": "500d9826a572",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/malmopolitikern-blir-ny-kulturminister",
+          "published_at": "2026-12-04T09:51:26+01:00",
+          "sv": {
+            "title": "Malmöpolitikern blir ny kulturminister: ”En smal känsla av panik”"
+          },
+          "en": {
+            "title": "Malmö politician becomes new culture minister: \"A slight sense of panic\""
           }
         }
       ]
