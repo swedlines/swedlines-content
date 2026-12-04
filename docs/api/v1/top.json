@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T15:16:13+01:00",
+  "generated_at": "2026-12-04T15:31:19+01:00",
   "count": 30,
   "stories": [
     {
       "id": "ca400c39bcd7",
-      "source_count": 9,
+      "source_count": 10,
       "sources": [
         "expressen",
         "svd",
@@ -14,10 +14,11 @@
         "sr",
         "dn",
         "di",
-        "tv4"
+        "tv4",
+        "svt"
       ],
       "first_published_at": "2026-12-04T12:31:06+01:00",
-      "last_published_at": "2026-12-04T14:53:37+01:00",
+      "last_published_at": "2026-12-04T15:13:39+01:00",
       "lead": {
         "id": "ca400c39bcd7",
         "schema_version": 1,
@@ -45,6 +46,18 @@
         }
       },
       "items": [
+        {
+          "id": "04a33b3308f0",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/m-l-kd-och-sd-overens-om-overgangsbudgeten",
+          "published_at": "2026-12-04T15:13:39+01:00",
+          "sv": {
+            "title": "M, L, KD och SD överens om övergångsbudgeten"
+          },
+          "en": {
+            "title": "M, L, KD and SD agree on transitional budget"
+          }
+        },
         {
           "id": "058a2165f2b0",
           "source": "tv4",
@@ -2418,6 +2431,132 @@
       ]
     },
     {
+      "id": "96c488d6f16a",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-04T15:16:42+01:00",
+      "last_published_at": "2026-12-04T15:20:30+01:00",
+      "lead": {
+        "id": "96c488d6f16a",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/LonqRq/soker-kontakt-med-putin-via-abramovitj",
+        "guid": "https://www.aftonbladet.se/nyheter/a/LonqRq/soker-kontakt-med-putin-via-abramovitj?utm_medium=rss",
+        "published_at": "2026-12-04T15:16:42+01:00",
+        "fetched_at": "2026-12-04T15:31:07+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/7efcbd68-5535-39a3-a820-1f5bf7582f0e?format=auto&s=ec3c5e72230df00465b784cefe9427736176be48&w=1000",
+        "sv": {
+          "title": "Söker kontakt med Putin – via Abramovitj",
+          "summary": "Flera europeiska länder försöker etablera kontakt med Vladimir Putin via den ryske oligarken och…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Seeks contact with Putin – via Abramovich",
+          "summary": "Several European countries are trying to establish contact with Vladimir Putin via Russian oligarch Roman Abramovich, former owner of the football club Chelsea…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T15:31:14+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8febb2fedbd9",
+          "source": "di",
+          "url": "https://www.di.se/live/europeiska-lander-soker-kontakt-med-putin-via-abramovitj",
+          "published_at": "2026-12-04T15:20:30+01:00",
+          "sv": {
+            "title": "Europeiska länder söker kontakt med Putin – via Abramovitj"
+          },
+          "en": {
+            "title": "European countries seek contact with Putin – via Abramovich"
+          }
+        },
+        {
+          "id": "96c488d6f16a",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/LonqRq/soker-kontakt-med-putin-via-abramovitj",
+          "published_at": "2026-12-04T15:16:42+01:00",
+          "sv": {
+            "title": "Söker kontakt med Putin – via Abramovitj"
+          },
+          "en": {
+            "title": "Seeks contact with Putin – via Abramovich"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e0481bd7b5c8",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-04T06:17:00+01:00",
+      "last_published_at": "2026-12-04T15:16:12+01:00",
+      "lead": {
+        "id": "e0481bd7b5c8",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sport/axner-ser-fragetecken-infor-em-en-angslighet",
+        "guid": "f6f30a41-b33a-45e4-bf00-d279fbd37c0c",
+        "published_at": "2026-12-04T06:17:00+01:00",
+        "fetched_at": "2026-12-04T06:31:10+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/eb2e24e5-2c4e-4454-89c2-13a173d47cd7.jpeg?width=600",
+        "sv": {
+          "title": "Axnérs varning inför EM: Sverige måste hitta tillbaka",
+          "summary": "Med bara dagar kvar till EM-premiären mot Tyskland blev förlusten mot Island i genrepet en väckarklocka för det svenska landslaget. Den blottade mental osäkerhet och en oroväckande låg lägstanivå, anser förbundskapten Tomas Axnér.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Axnér warns ahead of the EU: Sweden must find its way back",
+          "summary": "With only days until the European Championship opener against Germany, the loss to Iceland in the warm-up match was a wake-up call for the Swedish national team. It exposed mental uncertainty and a worrying low baseline level, according to head coach Tomas Axnér."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T06:31:15+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "932ae89eb04b",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/axners-varning-infor-em-sverige-maste-hitta-tillbaka",
+          "published_at": "2026-12-04T15:16:12+01:00",
+          "sv": {
+            "title": "Axnérs varning inför EM: Sverige måste hitta tillbaka"
+          },
+          "en": {
+            "title": "Axnér warns ahead of EHF EURO: Sweden must find its way back"
+          }
+        },
+        {
+          "id": "e0481bd7b5c8",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/axner-ser-fragetecken-infor-em-en-angslighet",
+          "published_at": "2026-12-04T06:17:00+01:00",
+          "sv": {
+            "title": "Axnérs varning inför EM: Sverige måste hitta tillbaka"
+          },
+          "en": {
+            "title": "Axnér warns ahead of the EU: Sweden must find its way back"
+          }
+        }
+      ]
+    },
+    {
       "id": "73b11b8b1f97",
       "source_count": 2,
       "sources": [
@@ -2977,134 +3116,6 @@
           },
           "en": {
             "title": "Niels Paarup-Petersen (C) becomes new culture and democracy minister"
-          }
-        }
-      ]
-    },
-    {
-      "id": "692fa6026b22",
-      "source_count": 2,
-      "sources": [
-        "dn",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-04T11:57:09+01:00",
-      "last_published_at": "2026-12-04T12:08:13+01:00",
-      "lead": {
-        "id": "692fa6026b22",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sverige/klimatministerns-kalender-ligger-oppen-pa-natet-losenord-till-vu-mote-i-klartext",
-        "guid": "https://www.dn.se/sverige/klimatministerns-kalender-ligger-oppen-pa-natet-losenord-till-vu-mote-i-klartext/",
-        "published_at": "2026-12-04T11:57:09+01:00",
-        "fetched_at": "2026-12-04T12:01:19+01:00",
-        "category": "politics",
-        "image_url": "https://static.bonniernews.se/ba/a291a1a4-c67e-4166-ba30-c76775f6489e.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Klimatministerns kalender ligger öppen på nätet – lösenord till VU-möte i klartext",
-          "summary": "Den nya klimatministern Emma Ytterells (C) privata Google-kalender ligger öppen för alla att läsa på internet. Den innehåller mest privata bokningar, men där finns också lösenordet till vad som ser ut att vara ett Teamsmöte med Centerpartiets verkställande utskott.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Climate minister's calendar is open online – password to VU meeting in plain text",
-          "summary": "The new climate minister Emma Ytterell's (C) private Google calendar is openly viewable to anyone on the internet. It mostly contains private bookings, but it also includes the password to what appears to be a Teams meeting with the Centre Party's executive committee."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T12:01:27+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cf616a052ffb",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0ba547b6-17a9-4c74-be0c-e34d15d2c232",
-          "published_at": "2026-12-04T12:08:13+01:00",
-          "sv": {
-            "title": "JUST NU: Nya ministerns kalendermiss"
-          },
-          "en": {
-            "title": "JUST IN: New minister's calendar blunder"
-          }
-        },
-        {
-          "id": "692fa6026b22",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/klimatministerns-kalender-ligger-oppen-pa-natet-losenord-till-vu-mote-i-klartext",
-          "published_at": "2026-12-04T11:57:09+01:00",
-          "sv": {
-            "title": "Klimatministerns kalender ligger öppen på nätet – lösenord till VU-möte i klartext"
-          },
-          "en": {
-            "title": "Climate minister's calendar is open online – password to VU meeting in plain text"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6d6747398297",
-      "source_count": 2,
-      "sources": [
-        "tv4",
-        "dn"
-      ],
-      "first_published_at": "2026-12-04T10:26:46+01:00",
-      "last_published_at": "2026-12-04T12:02:51+01:00",
-      "lead": {
-        "id": "6d6747398297",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/tt-261204-skidvcdam1-84e5829b/ny-svensk-trippel-trots-skandaltyskans-jattelopp",
-        "guid": "tt-261204-skidvcdam1-84e5829b",
-        "published_at": "2026-12-04T10:26:46+01:00",
-        "fetched_at": "2026-12-04T11:45:46+01:00",
-        "category": "sports",
-        "feed_categories": [
-          "Sport"
-        ],
-        "sv": {
-          "title": "Ny svensk trippel – trots skandaltyskans jättelopp",
-          "summary": "Premiärhelgen i finländska Ruka för en vecka sedan var en total blågul utskåpning. De svenska damerna tog alla nio pallplatser i de tre loppen som kördes – och när världscupcirkusen nu dragit vidare till Norge och Trondheim fortsatte det på den inslagna vägen.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "New Swedish triple – despite the scandal-hit German's huge win",
-          "summary": "The opening weekend in Finland's Ruka a week ago was a total blue-and-yellow sweep. The Swedish women took all nine podium places in the three races held – and when the World Cup circus has now moved on to Norway and Trondheim, it continued along the same path."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T11:45:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d72cfdf5fe30",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/ny-svensk-trippel-trots-skandaltyskans-jattelopp",
-          "published_at": "2026-12-04T12:02:51+01:00",
-          "sv": {
-            "title": "Ny svensk trippel – trots skandaltyskans jättelopp"
-          },
-          "en": {
-            "title": "New Swedish triple – despite the scandal-hit German's huge win"
-          }
-        },
-        {
-          "id": "6d6747398297",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/tt-261204-skidvcdam1-84e5829b/ny-svensk-trippel-trots-skandaltyskans-jattelopp",
-          "published_at": "2026-12-04T10:26:46+01:00",
-          "sv": {
-            "title": "Ny svensk trippel – trots skandaltyskans jättelopp"
-          },
-          "en": {
-            "title": "New Swedish triple – despite the scandal-hit German's huge win"
           }
         }
       ]
