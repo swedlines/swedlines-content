@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:01:21+01:00",
+  "generated_at": "2026-12-05T00:16:00+01:00",
   "count": 30,
   "stories": [
     {
@@ -1843,6 +1843,82 @@
       ]
     },
     {
+      "id": "54b14b4d2e12",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "di",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-05T00:03:36+01:00",
+      "last_published_at": "2026-12-05T00:15:05+01:00",
+      "lead": {
+        "id": "54b14b4d2e12",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/Vxqk3W/huang-vittnar-igen-nasta-vecka",
+        "guid": "https://www.svd.se/a/Vxqk3W/huang-vittnar-igen-nasta-vecka?utm_medium=rss",
+        "published_at": "2026-12-05T00:03:36+01:00",
+        "fetched_at": "2026-12-05T00:15:51+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/26c9e7eb-dbe0-3584-9ce6-ecea3adf5dab?format=auto&s=e39decd940560a6581e597f62c8f9f3edb37f841&w=1000",
+        "sv": {
+          "title": "Huang vittnar igen nästa vecka",
+          "summary": "Nvidias vd Jensen Huang ska vittna inför representanthusets underrättelseutskott den 10…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Huang to testify again next week",
+          "summary": "Nvidia CEO Jensen Huang is to testify before the House Intelligence Committee on 10…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T00:15:56+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f0dfe36e3f07",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/huang-vittnar-igen-nasta-vecka",
+          "published_at": "2026-12-05T00:15:05+01:00",
+          "sv": {
+            "title": "Huang vittnar igen nästa vecka"
+          },
+          "en": {
+            "title": "Huang to testify again next week"
+          }
+        },
+        {
+          "id": "75aeff002edf",
+          "source": "di",
+          "url": "https://www.di.se/live/huang-vittnar-igen-nasta-vecka",
+          "published_at": "2026-12-05T00:08:10+01:00",
+          "sv": {
+            "title": "Huang vittnar igen nästa vecka"
+          },
+          "en": {
+            "title": "Huang to testify again next week"
+          }
+        },
+        {
+          "id": "54b14b4d2e12",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Vxqk3W/huang-vittnar-igen-nasta-vecka",
+          "published_at": "2026-12-05T00:03:36+01:00",
+          "sv": {
+            "title": "Huang vittnar igen nästa vecka"
+          },
+          "en": {
+            "title": "Huang to testify again next week"
+          }
+        }
+      ]
+    },
+    {
       "id": "0c64be384306",
       "source_count": 3,
       "sources": [
@@ -3107,68 +3183,6 @@
           },
           "en": {
             "title": "Eurovision legend has died"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ba558004b5fb",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-04T20:44:51+01:00",
-      "last_published_at": "2026-12-04T20:54:26+01:00",
-      "lead": {
-        "id": "ba558004b5fb",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/tv/nyheter/varlden/slapper-flygblad-over-kuba-sander-live",
-        "guid": "https://www.expressen.se/tv/nyheter/varlden/slapper-flygblad-over-kuba-sander-live",
-        "published_at": "2026-12-04T20:44:51+01:00",
-        "fetched_at": "2026-12-04T21:01:20+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Mystiskt plan över huvudstaden – släpper flygblad",
-          "summary": "Släpper flygblad över Kuba • Presidentens ilska",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Mysterious plane over the capital – drops leaflets",
-          "summary": "Drops leaflets over Cuba • The president's anger"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T21:01:24+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "03d8dcd99d23",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/z0gX9w/flygplan-slappte-flygblad-over-kuba",
-          "published_at": "2026-12-04T20:54:26+01:00",
-          "sv": {
-            "title": "Flygplan släppte flygblad över Kuba"
-          },
-          "en": {
-            "title": "Planes drop leaflets over Cuba"
-          }
-        },
-        {
-          "id": "ba558004b5fb",
-          "source": "expressen",
-          "url": "https://www.expressen.se/tv/nyheter/varlden/slapper-flygblad-over-kuba-sander-live",
-          "published_at": "2026-12-04T20:44:51+01:00",
-          "sv": {
-            "title": "Mystiskt plan över huvudstaden – släpper flygblad"
-          },
-          "en": {
-            "title": "Mysterious plane over the capital – drops leaflets"
           }
         }
       ]
