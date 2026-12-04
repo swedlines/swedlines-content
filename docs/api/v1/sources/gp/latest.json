@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-04T08:31:10+01:00",
+  "generated_at": "2026-12-04T08:46:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "19c84538b4ce",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/varlden/nodsituation-pa-karnanlaggning-i-ryssland.871c4993-b170-5a45-a966-7812d846d531",
+      "guid": "871c4993-b170-5a45-a966-7812d846d531",
+      "published_at": "2026-12-04T08:31:29+01:00",
+      "fetched_at": "2026-12-04T08:45:50+01:00",
+      "category": "world",
+      "feed_categories": [
+        "Världen"
+      ],
+      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+      "sv": {
+        "title": "Nödsituation på kärnanläggning i Ryssland",
+        "summary": "En nödsituation har uppstått på en kärnaläggning i Sarov i Ryssland, skriver den ryska statliga medien Tass. De uppger att det inte är någon fara för allmänheten eller miljön.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Emergency at nuclear facility in Russia",
+        "summary": "An emergency has arisen at a nuclear facility in Sarov, Russia, writes the Russian state media Tass. They state that there is no danger to the public or the environment."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T08:45:54+01:00"
+      }
+    },
     {
       "id": "da108aa3af9c",
       "schema_version": 1,
@@ -6781,39 +6811,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T16:45:59+01:00"
-      }
-    },
-    {
-      "id": "14b3f68cfa43",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/kultur/tv-profilen-suzanne-axell-dod.92cb2369-ffd5-5a4c-93a9-af9c785f76a8",
-      "guid": "92cb2369-ffd5-5a4c-93a9-af9c785f76a8",
-      "published_at": "2026-11-29T15:49:08+01:00",
-      "fetched_at": "2026-11-29T16:15:43+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Kultur",
-        "Tagg: Hälsa",
-        "Tagg: breaking-GP",
-        "Tagg: Suzanne Axell"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/466a3d26-f926-34f0-909b-c02b0c8c98e1",
-      "sv": {
-        "title": "TV-profilen Suzanne Axell död",
-        "summary": "Avled hastigt i sitt hem, uppger en nära vän.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "TV personality Suzanne Axell dies",
-        "summary": "Died suddenly at her home, a close friend says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T16:15:48+01:00"
       }
     }
   ]
