@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:31:19+01:00",
+  "generated_at": "2026-12-04T16:45:56+01:00",
   "count": 30,
   "stories": [
     {
@@ -941,6 +941,133 @@
       ]
     },
     {
+      "id": "dba825677615",
+      "source_count": 7,
+      "sources": [
+        "svt",
+        "gp",
+        "svd",
+        "di",
+        "sydsvenskan",
+        "tv4",
+        "dn"
+      ],
+      "first_published_at": "2026-12-04T08:14:43+01:00",
+      "last_published_at": "2026-12-04T16:36:55+01:00",
+      "lead": {
+        "id": "dba825677615",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
+        "guid": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
+        "published_at": "2026-12-04T08:14:43+01:00",
+        "fetched_at": "2026-12-04T08:30:59+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Nödläge på kärnanläggning i Ryssland",
+          "summary": "En nödsituation har uppstått på kärnaläggningen i Sarov i Ryssland, skriver statliga Tass. Det uppges inte föreligga någon fara för allmänheten eller miljön.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Emergency at nuclear facility in Russia",
+          "summary": "An emergency has occurred at the nuclear facility in Sarov, Russia, according to state-owned Tass. There is said to be no danger to the public or the environment."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T08:31:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "1db2cb86aaf1",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/fem-doda-efter-explosion-med-allvarliga-konsekvenser-pa-rysk-karnanlaggning",
+          "published_at": "2026-12-04T16:36:55+01:00",
+          "sv": {
+            "title": "Fem döda efter explosion med ”allvarliga konsekvenser” på rysk kärnanläggning"
+          },
+          "en": {
+            "title": "Five dead after explosion with \"serious consequences\" at Russian nuclear facility"
+          }
+        },
+        {
+          "id": "738c7a82b925",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/7b7s2Lc69EIZiI9VtbiEBz/noedsituation-pa-rysk-atomanlaeggning-allvarliga-konsekvenser",
+          "published_at": "2026-12-04T10:56:17+01:00",
+          "sv": {
+            "title": "Nödsituation på rysk atomanläggning – fem döda"
+          },
+          "en": {
+            "title": "Emergency at Russian nuclear facility – five dead"
+          }
+        },
+        {
+          "id": "8bf9a8a3a222",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/nodsituation-pa-rysk-atomanlaggning-fem-doda",
+          "published_at": "2026-12-04T10:08:56+01:00",
+          "sv": {
+            "title": "”Nödsituation” på rysk atomanläggning – fem döda"
+          },
+          "en": {
+            "title": "\"Emergency\" at Russian nuclear facility – five dead"
+          }
+        },
+        {
+          "id": "20d2c08d0e03",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/nodsituation-pa-rysk-karnanlaggning",
+          "published_at": "2026-12-04T08:46:09+01:00",
+          "sv": {
+            "title": "”Nödsituation” på rysk kärnanläggning"
+          },
+          "en": {
+            "title": "\"Emergency situation\" at Russian nuclear facility"
+          }
+        },
+        {
+          "id": "9947f576bf4b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80832",
+          "published_at": "2026-12-04T08:45:26+01:00",
+          "sv": {
+            "title": "”Nödsituation” på rysk atomanläggning"
+          },
+          "en": {
+            "title": "\"Emergency situation\" at Russian atomic facility"
+          }
+        },
+        {
+          "id": "19c84538b4ce",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/nodsituation-pa-karnanlaggning-i-ryssland.871c4993-b170-5a45-a966-7812d846d531",
+          "published_at": "2026-12-04T08:31:29+01:00",
+          "sv": {
+            "title": "Nödsituation på kärnanläggning i Ryssland"
+          },
+          "en": {
+            "title": "Emergency at nuclear facility in Russia"
+          }
+        },
+        {
+          "id": "dba825677615",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
+          "published_at": "2026-12-04T08:14:43+01:00",
+          "sv": {
+            "title": "Nödläge på kärnanläggning i Ryssland"
+          },
+          "en": {
+            "title": "Emergency at nuclear facility in Russia"
+          }
+        }
+      ]
+    },
+    {
       "id": "1ae47cc95160",
       "source_count": 7,
       "sources": [
@@ -1351,120 +1478,6 @@
           },
           "en": {
             "title": "Two Swedes arrested over murder plots in Cyprus"
-          }
-        }
-      ]
-    },
-    {
-      "id": "dba825677615",
-      "source_count": 6,
-      "sources": [
-        "svt",
-        "gp",
-        "svd",
-        "di",
-        "sydsvenskan",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-04T08:14:43+01:00",
-      "last_published_at": "2026-12-04T10:56:17+01:00",
-      "lead": {
-        "id": "dba825677615",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-        "guid": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-        "published_at": "2026-12-04T08:14:43+01:00",
-        "fetched_at": "2026-12-04T08:30:59+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Nödläge på kärnanläggning i Ryssland",
-          "summary": "En nödsituation har uppstått på kärnaläggningen i Sarov i Ryssland, skriver statliga Tass. Det uppges inte föreligga någon fara för allmänheten eller miljön.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Emergency at nuclear facility in Russia",
-          "summary": "An emergency has occurred at the nuclear facility in Sarov, Russia, according to state-owned Tass. There is said to be no danger to the public or the environment."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T08:31:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "738c7a82b925",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/7b7s2Lc69EIZiI9VtbiEBz/noedsituation-pa-rysk-atomanlaeggning-allvarliga-konsekvenser",
-          "published_at": "2026-12-04T10:56:17+01:00",
-          "sv": {
-            "title": "Nödsituation på rysk atomanläggning – fem döda"
-          },
-          "en": {
-            "title": "Emergency at Russian nuclear facility – five dead"
-          }
-        },
-        {
-          "id": "8bf9a8a3a222",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/nodsituation-pa-rysk-atomanlaggning-fem-doda",
-          "published_at": "2026-12-04T10:08:56+01:00",
-          "sv": {
-            "title": "”Nödsituation” på rysk atomanläggning – fem döda"
-          },
-          "en": {
-            "title": "\"Emergency\" at Russian nuclear facility – five dead"
-          }
-        },
-        {
-          "id": "20d2c08d0e03",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/nodsituation-pa-rysk-karnanlaggning",
-          "published_at": "2026-12-04T08:46:09+01:00",
-          "sv": {
-            "title": "”Nödsituation” på rysk kärnanläggning"
-          },
-          "en": {
-            "title": "\"Emergency situation\" at Russian nuclear facility"
-          }
-        },
-        {
-          "id": "9947f576bf4b",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80832",
-          "published_at": "2026-12-04T08:45:26+01:00",
-          "sv": {
-            "title": "”Nödsituation” på rysk atomanläggning"
-          },
-          "en": {
-            "title": "\"Emergency situation\" at Russian atomic facility"
-          }
-        },
-        {
-          "id": "19c84538b4ce",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/varlden/nodsituation-pa-karnanlaggning-i-ryssland.871c4993-b170-5a45-a966-7812d846d531",
-          "published_at": "2026-12-04T08:31:29+01:00",
-          "sv": {
-            "title": "Nödsituation på kärnanläggning i Ryssland"
-          },
-          "en": {
-            "title": "Emergency at nuclear facility in Russia"
-          }
-        },
-        {
-          "id": "dba825677615",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-          "published_at": "2026-12-04T08:14:43+01:00",
-          "sv": {
-            "title": "Nödläge på kärnanläggning i Ryssland"
-          },
-          "en": {
-            "title": "Emergency at nuclear facility in Russia"
           }
         }
       ]
@@ -1973,6 +1986,93 @@
           },
           "en": {
             "title": "Pourmokhtari leaves – gets new ministerial post"
+          }
+        }
+      ]
+    },
+    {
+      "id": "84d842547626",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "tv4",
+        "dn"
+      ],
+      "first_published_at": "2026-12-04T11:05:01+01:00",
+      "last_published_at": "2026-12-04T16:44:47+01:00",
+      "lead": {
+        "id": "84d842547626",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/politik/nya-ministrarnas-skelett-i-garderoben",
+        "guid": "https://www.expressen.se/nyheter/politik/nya-ministrarnas-skelett-i-garderoben/",
+        "published_at": "2026-12-04T11:05:01+01:00",
+        "fetched_at": "2026-12-04T11:15:47+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Nya ministrarnas skelett i garderoben",
+          "summary": "Skelett i garderoben eller lik i lasten – alla har vi dem. Så även regeringens nya ministrar. Nu erkänner de sina synder.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "The new ministers' skeletons in the closet",
+          "summary": "Skeletons in the closet or bodies in the hold – we all have them. So do the government's new ministers. Now they confess their sins."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T11:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "890d0b04c8fd",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/de-blir-c-nykomlingarna-i-regeringen-hall-gransen",
+          "published_at": "2026-12-04T16:44:47+01:00",
+          "sv": {
+            "title": "De blir C-nykomlingarna i regeringen: ”Håll gränsen”"
+          },
+          "en": {
+            "title": "They become the Centre Party newcomers in the government: \"Hold the line\""
+          }
+        },
+        {
+          "id": "749b64d0ba2b",
+          "source": "dn",
+          "url": "https://www.dn.se/podd/alskade-politik/skrallar-och-skelett-i-garderoben-sa-blir-nya-regeringen",
+          "published_at": "2026-12-04T16:02:57+01:00",
+          "sv": {
+            "title": "Skrällar och skelett i garderoben – så blir nya regeringen"
+          },
+          "en": {
+            "title": "Surprises and skeletons in the closet – this is the new government"
+          }
+        },
+        {
+          "id": "c4b9dd9a914c",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/1HoE5HWkf2KxeyVN8j37Ez/cannabis-och-fejkleg-haer-aer-ministrarnas-skelett-i-garderoben",
+          "published_at": "2026-12-04T11:42:37+01:00",
+          "sv": {
+            "title": "Cannabis och fejkleg – här är ministrarnas skelett i garderoben"
+          },
+          "en": {
+            "title": "Cannabis and fake leg – here are the ministers' skeletons in the closet"
+          }
+        },
+        {
+          "id": "84d842547626",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/nya-ministrarnas-skelett-i-garderoben",
+          "published_at": "2026-12-04T11:05:01+01:00",
+          "sv": {
+            "title": "Nya ministrarnas skelett i garderoben"
+          },
+          "en": {
+            "title": "The new ministers' skeletons in the closet"
           }
         }
       ]
@@ -3117,69 +3217,6 @@
           },
           "en": {
             "title": "AI threat to bitcoin: Has the most to lose"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c26d2550e278",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-04T13:12:37+01:00",
-      "last_published_at": "2026-12-04T13:43:53+01:00",
-      "lead": {
-        "id": "c26d2550e278",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/ukraina-ryskt-sabotagenatverk-avslojat",
-        "guid": "8052a36e-81d0-429a-a053-fae7d627d6a2",
-        "published_at": "2026-12-04T13:12:37+01:00",
-        "fetched_at": "2026-12-04T13:15:49+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/5cd0664a-bdc4-48b2-b814-6e6bfc9fa05d.jpeg?width=600",
-        "sv": {
-          "title": "Ukraina: Ryskt sabotagenätverk avslöjat",
-          "summary": "Ukraina har med hjälp av Polen avslöjat ett nätverk av agenter som planerat att genomföra attacker i EU och Ukraina på order från Moskva, uppger den ukrainska underrättelsetjänsten SBU.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ukraine: Russian sabotage network exposed",
-          "summary": "Ukraine, with help from Poland, has exposed a network of agents who planned attacks in the EU and Ukraine on orders from Moscow, according to Ukraine's SBU intelligence service."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T13:16:01+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6aa4154b662e",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/wdebV4/ukraina-ryskt-sabotagenatverk-avslojat",
-          "published_at": "2026-12-04T13:43:53+01:00",
-          "sv": {
-            "title": "Ukraina: Ryskt sabotagenätverk avslöjat"
-          },
-          "en": {
-            "title": "Ukraine: Russian sabotage network exposed"
-          }
-        },
-        {
-          "id": "c26d2550e278",
-          "source": "di",
-          "url": "https://www.di.se/live/ukraina-ryskt-sabotagenatverk-avslojat",
-          "published_at": "2026-12-04T13:12:37+01:00",
-          "sv": {
-            "title": "Ukraina: Ryskt sabotagenätverk avslöjat"
-          },
-          "en": {
-            "title": "Ukraine: Russian sabotage network exposed"
           }
         }
       ]
