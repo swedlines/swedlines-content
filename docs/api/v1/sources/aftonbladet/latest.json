@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-04T15:31:19+01:00",
+  "generated_at": "2026-12-04T15:45:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1543d59c227b",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/podcasts/episode/411939",
+      "guid": "https://www.aftonbladet.se/podcasts/episode/411939?utm_medium=rss",
+      "published_at": "2026-12-04T15:40:58+01:00",
+      "fetched_at": "2026-12-04T15:45:46+01:00",
+      "category": "other",
+      "image_url": "https://akamai.vgc.no/v2/images/ee49def7-d023-36a8-9280-a0085e567177?format=auto&s=efd7fce4b957b09cf71e2d8a571761c3bba64710&w=1000",
+      "sv": {
+        "title": "Nästa Buschhållplats: Världen",
+        "summary": "Varningen inför nya ministerposten",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Next Buschhållplats: The World",
+        "summary": "Warning ahead of new minister post"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T15:45:53+01:00"
+      }
+    },
     {
       "id": "96c488d6f16a",
       "schema_version": 1,
@@ -890,6 +917,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T08:45:54+01:00"
+      }
+    },
+    {
+      "id": "33db011b91ee",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/9BOGO5/svensk-forskare-gripen-i-frankrike",
+      "guid": "https://www.aftonbladet.se/nyheter/a/9BOGO5/svensk-forskare-gripen-i-frankrike?utm_medium=rss",
+      "published_at": "2026-12-04T08:23:15+01:00",
+      "fetched_at": "2026-12-04T15:45:46+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Svensk forskare gripen i Frankrike",
+        "summary": "Den svenska forskaren Andreas Malm har gripits i Paris. Han greps av en civilklädd polis utklädd…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Swedish researcher arrested in France",
+        "summary": "Swedish researcher Andreas Malm has been arrested in Paris. He was seized by a plainclothes police officer disguised…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T15:45:53+01:00"
       }
     },
     {
@@ -5328,59 +5381,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T20:31:09+01:00"
-      }
-    },
-    {
-      "id": "4b404ce7fd23",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/ezKznK/misstankt-foremal-vid-brittisk-flygbas",
-      "guid": "https://www.aftonbladet.se/nyheter/a/ezKznK/misstankt-foremal-vid-brittisk-flygbas?utm_medium=rss",
-      "published_at": "2026-12-01T20:04:29+01:00",
-      "fetched_at": "2026-12-01T20:15:54+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Misstänkt föremål vid brittisk flygbas",
-        "summary": "Ett föremål som hittats vid en brittisk flygbas undersöks. Insatsen sker vid en bas där både USA och…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Suspicious object at British air base",
-        "summary": "An object found at a British air base is being examined. The operation takes place at a base where both the USA and…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T20:16:00+01:00"
-      }
-    },
-    {
-      "id": "c3a92ff02725",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/0vKvyG/utrikesministern-hyllas-for-sin-insats",
-      "guid": "https://www.aftonbladet.se/nyheter/a/0vKvyG/utrikesministern-hyllas-for-sin-insats?utm_medium=rss",
-      "published_at": "2026-12-01T19:55:00+01:00",
-      "fetched_at": "2026-12-01T20:01:22+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/2a06ba29-9401-3ead-ae6d-b25357df1a86?format=auto&s=b5dde607cc0acf32f7165be33e9aef2f75628f47&w=978",
-      "sv": {
-        "title": "Utrikesministern hyllas för sin insats",
-        "summary": "Kollegornas hyllningar",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Foreign minister praised for her efforts",
-        "summary": "Colleagues' tributes"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T20:01:31+01:00"
       }
     }
   ]
