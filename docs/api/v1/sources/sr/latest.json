@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T12:01:33+01:00",
+  "generated_at": "2026-12-04T12:15:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c4d9abc8a316",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9356181",
+      "guid": "rss:sr.se/article/9356181",
+      "published_at": "2026-12-04T12:05:00+01:00",
+      "fetched_at": "2026-12-04T12:15:40+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Här är de nya ministrarna",
+        "summary": "Ulf Kristersson (M) presenterar de nya ministrarna under fredagen. Bland annat blir Gunnar Strömmer justitieminister, Anna Tenje blir EU-minister och Ebba Busch (KD) ny utrikesminister. Här är resten av listan:",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Here are the new ministers",
+        "summary": "Ulf Kristersson (M) presents the new ministers on Friday. Among them, Gunnar Strömmer becomes justice minister, Anna Tenje becomes EU minister and Ebba Busch (KD) new foreign minister. Here is the rest of the list:"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T12:15:50+01:00"
+      }
+    },
     {
       "id": "749fc65aedea",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T09:45:51+01:00"
-      }
-    },
-    {
-      "id": "f2e50f70f48d",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9352266",
-      "guid": "rss:sr.se/article/9352266",
-      "published_at": "2026-11-29T06:57:00+01:00",
-      "fetched_at": "2026-11-29T06:58:17+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Spansk väljare: För mycket drama i valrörelsen",
-        "summary": "Mycket står på spel i Spanien när landet går till val på söndagen, cirka 39 miljoner människor är röstberättigade. ”Det var intensiv debatt på slutet, med anklagelser och gräl.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Spanish voter: Too much drama in the election campaign",
-        "summary": "A lot is at stake in Spain as the country goes to the polls on Sunday, with around 39 million people eligible to vote. \"There was intense debate at the end, with accusations and quarrels."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T06:58:24+01:00"
       }
     }
   ]
