@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T15:01:38+01:00",
+  "generated_at": "2026-12-04T15:16:13+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e5cd2f1a64c4",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/teknikpress-vantas-pa-wall-street",
+      "guid": "edb97156-71b4-40c4-bdf8-a4cc1728f96a",
+      "published_at": "2026-12-04T15:05:12+01:00",
+      "fetched_at": "2026-12-04T15:16:04+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Teknikpress väntas på Wall Street",
+        "summary": "USA-terminerna pekade åt olika håll på fredagen, där i synnerhet Nasdaq 100 tyngdes av Wall Street Journals artikel om Open AI:s intäktsbekymmer. Terminen för det tekniktunga indexet var ned 1,4 procent drygt 45 minuter innan börsöppning.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Tech press expected on Wall Street",
+        "summary": "US futures pointed in different directions on Friday, with the Nasdaq 100 in particular weighed down by a Wall Street Journal article on Open AI's revenue concerns. The futures for the tech-heavy index were down 1.4 percent just over 45 minutes before the market opened."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T15:16:10+01:00"
+      }
+    },
     {
       "id": "0efae29ae5fa",
       "schema_version": 1,
@@ -5306,32 +5332,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T10:31:21+01:00"
-      }
-    },
-    {
-      "id": "3cdd923782eb",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/eu-s-inkopschefsindex-lyfter-ovantat",
-      "guid": "3b1ec4c1-2e75-485d-adbd-3f5d5f61ea2e",
-      "published_at": "2026-12-03T10:07:42+01:00",
-      "fetched_at": "2026-12-03T10:15:51+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "EU:s inköpschefsindex lyfter oväntat",
-        "summary": "Euroområdets sammanvägda index för industrin och tjänstesektorn, composite, uppmättes till definitiva 51,9 i november, jämfört med 51,7 föregående månad.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "EU purchasing managers' index rises unexpectedly",
-        "summary": "The euro area's composite index for manufacturing and services was measured at a final 51.9 in November, compared with 51.7 the previous month."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T10:16:05+01:00"
       }
     }
   ]
