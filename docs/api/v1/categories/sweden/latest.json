@@ -1,7 +1,38 @@
 {
-  "generated_at": "2026-12-04T02:31:09+01:00",
+  "generated_at": "2026-12-04T02:45:57+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "17508a673d98",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/industrilokal-i-brand-i-molndal-brinner-rejalt.22aa763a-587c-5842-84eb-aa21a97cfede",
+      "guid": "22aa763a-587c-5842-84eb-aa21a97cfede",
+      "published_at": "2026-12-04T02:25:59+01:00",
+      "fetched_at": "2026-12-04T02:45:52+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Göteborg",
+        "Tagg: breaking-GP"
+      ],
+      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+      "sv": {
+        "title": "Industrilokal i brand i Mölndal: ”Brinner rejält”",
+        "summary": "Kraftig rökutveckling – stort pådrag.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Industrial premises on fire in Mölndal: \"It's burning badly\"",
+        "summary": "Heavy smoke – large-scale deployment."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T02:45:55+01:00"
+      }
+    },
     {
       "id": "dc030fa7d088",
       "schema_version": 1,
@@ -5440,32 +5471,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T15:32:51+01:00"
-      }
-    },
-    {
-      "id": "4c6ef1de9148",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/lund/klart-for-ny-tradgardsstad-i-genarp",
-      "guid": "a84823b7-3cdc-40d9-aec5-86b218df91c0",
-      "published_at": "2026-11-28T13:15:00+01:00",
-      "fetched_at": "2026-11-28T13:15:44+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Klart för ny trädgårdsstad i Genarp",
-        "summary": "Genarp kan växa med runt tio procent i invånarantal när en ny trädgårdsstad blir verklighet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Go-ahead for new garden city in Genarp",
-        "summary": "Genarp may grow by around ten percent in population as a new garden city becomes reality."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T13:15:49+01:00"
       }
     }
   ]
