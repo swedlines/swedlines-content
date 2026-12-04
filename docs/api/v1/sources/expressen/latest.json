@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T05:31:05+01:00",
+  "generated_at": "2026-12-04T05:45:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c30dcf0a8fd9",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/putins-trippelbakslag",
+      "guid": "https://www.expressen.se/nyheter/varlden/putins-trippelbakslag/",
+      "published_at": "2026-12-04T05:44:35+01:00",
+      "fetched_at": "2026-12-04T05:45:39+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Putins trippelsmäll",
+        "summary": "Krigsfabrik träffad • Hamnstaden i lågor",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Putin's triple blow",
+        "summary": "War factory hit • Harbour city in flames"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T05:45:48+01:00"
+      }
+    },
     {
       "id": "15d89cd80d46",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T17:15:53+01:00"
-      }
-    },
-    {
-      "id": "113b66938a2a",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/anderssons-grattiskram--han-stal-min-show",
-      "guid": "https://www.expressen.se/nyheter/politik/anderssons-grattiskram--han-stal-min-show/",
-      "published_at": "2026-11-30T16:54:33+01:00",
-      "fetched_at": "2026-11-30T17:01:27+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Anderssons grattiskram: ”Han stal min show”",
-        "summary": "Ulf Kristersson röstades fram till statsminister. Då skulle oppositionsledaren Magdalena Andersson gratulera – men hann inte. – Han stal min show! säger hon.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Andersson's congratulatory hug: \"He stole my show\"",
-        "summary": "Ulf Kristersson was voted in as prime minister. Opposition leader Magdalena Andersson was set to congratulate him – but did not get the chance. – He stole my show! she says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T17:01:36+01:00"
       }
     }
   ]
