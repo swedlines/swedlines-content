@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-04T21:45:58+01:00",
+  "generated_at": "2026-12-04T22:01:23+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e6482c54cd5c",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/0Ur2h72WQY4PauiztUMO6/haer-raeddas-spaedbarn-undan-lagorna-hon-andas",
+      "guid": "0Ur2h72WQY4PauiztUMO6",
+      "published_at": "2026-12-04T21:52:51+01:00",
+      "fetched_at": "2026-12-04T22:01:13+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Här räddas spädbarn undan lågorna: ”Hon andas”",
+        "summary": "Det var i februari tidigare i år som två vuxna och tre barn räddades från en anlagd brand i ett flerfamiljshus i Helsingborg. Ett av barnen var ett spädbarn.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Babies rescued from the flames: \"She's breathing\"",
+        "summary": "In February earlier this year, two adults and three children were rescued from an arson fire in an apartment building in Helsingborg. One of the children was an infant."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T22:01:19+01:00"
+      }
+    },
     {
       "id": "c28cfabc2a35",
       "schema_version": 1,
@@ -5379,33 +5408,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T09:15:57+01:00"
-      }
-    },
-    {
-      "id": "87d9732063ed",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/ARlrJM/vilma-andersson-atalas-for-ronningemordet-2025",
-      "guid": "https://www.svd.se/a/ARlrJM/vilma-andersson-atalas-for-ronningemordet-2025?utm_medium=rss",
-      "published_at": "2026-12-01T09:00:03+01:00",
-      "fetched_at": "2026-12-01T09:01:12+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/505a7349-a89c-34b7-a0cc-12bb77e051b6?format=auto&s=d23513cc675232d523a677c0cae6a62b47f6a20c&w=1000",
-      "sv": {
-        "title": "Vilma Andersson åtalas för Rönningemordet",
-        "summary": "Vilma Andersson åtalas nu för mordet på en 25-årig kvinna i Rönninge 2025.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Vilma Andersson charged with the Rönninge murder",
-        "summary": "Vilma Andersson is now charged with the murder of a 25-year-old woman in Rönninge in 2025."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T09:01:20+01:00"
       }
     }
   ]
