@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T08:01:27+01:00",
+  "generated_at": "2026-12-04T08:16:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "53beffb297b9",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9355901",
+      "guid": "rss:sr.se/article/9355901",
+      "published_at": "2026-12-04T08:04:00+01:00",
+      "fetched_at": "2026-12-04T08:15:45+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Inflationen steg i november",
+        "summary": "Inflationen steg till 1,9 procent i november, enligt måttet KPI. I oktober var inflationen 0,9 procent",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Inflation rose in November",
+        "summary": "Inflation rose to 1.9 percent in November, according to the KPI measure. In October, inflation was 0.9 percent"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T08:15:56+01:00"
+      }
+    },
     {
       "id": "a49602b94020",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T20:31:02+01:00"
-      }
-    },
-    {
-      "id": "6e35119cc5c4",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9351783",
-      "guid": "rss:sr.se/article/9351783",
-      "published_at": "2026-11-28T19:59:00+01:00",
-      "fetched_at": "2026-11-28T20:01:10+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Ungerns nya regering vill stärka kvinnors rättigheter",
-        "summary": "I Ungern vill den nya regeringen stärka kvinnors rättigheter på flera sätt, bland annat ska det inte längre krävas recept från en läkare för att få köpa akut-p-piller.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Hungary's new government wants to strengthen women's rights",
-        "summary": "In Hungary, the new government wants to strengthen women's rights in several ways, including that a doctor's prescription will no longer be required to buy emergency contraceptive pills."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T20:01:19+01:00"
       }
     }
   ]
