@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:45:56+01:00",
+  "generated_at": "2026-12-04T21:01:26+01:00",
   "count": 30,
   "stories": [
     {
@@ -3035,6 +3035,68 @@
       ]
     },
     {
+      "id": "ba558004b5fb",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-04T20:44:51+01:00",
+      "last_published_at": "2026-12-04T20:54:26+01:00",
+      "lead": {
+        "id": "ba558004b5fb",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/tv/nyheter/varlden/slapper-flygblad-over-kuba-sander-live",
+        "guid": "https://www.expressen.se/tv/nyheter/varlden/slapper-flygblad-over-kuba-sander-live",
+        "published_at": "2026-12-04T20:44:51+01:00",
+        "fetched_at": "2026-12-04T21:01:20+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Mystiskt plan över huvudstaden – släpper flygblad",
+          "summary": "Släpper flygblad över Kuba • Presidentens ilska",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Mysterious plane over the capital – drops leaflets",
+          "summary": "Drops leaflets over Cuba • The president's anger"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T21:01:24+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "03d8dcd99d23",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0gX9w/flygplan-slappte-flygblad-over-kuba",
+          "published_at": "2026-12-04T20:54:26+01:00",
+          "sv": {
+            "title": "Flygplan släppte flygblad över Kuba"
+          },
+          "en": {
+            "title": "Planes drop leaflets over Cuba"
+          }
+        },
+        {
+          "id": "ba558004b5fb",
+          "source": "expressen",
+          "url": "https://www.expressen.se/tv/nyheter/varlden/slapper-flygblad-over-kuba-sander-live",
+          "published_at": "2026-12-04T20:44:51+01:00",
+          "sv": {
+            "title": "Mystiskt plan över huvudstaden – släpper flygblad"
+          },
+          "en": {
+            "title": "Mysterious plane over the capital – drops leaflets"
+          }
+        }
+      ]
+    },
+    {
       "id": "20e92bbb41e7",
       "source_count": 2,
       "sources": [
@@ -3229,69 +3291,6 @@
           },
           "en": {
             "title": "AI stocks plunge after reports about OpenAI"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0c64be384306",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "dn"
-      ],
-      "first_published_at": "2026-12-04T17:33:54+01:00",
-      "last_published_at": "2026-12-04T19:30:14+01:00",
-      "lead": {
-        "id": "0c64be384306",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/qOAXLg/man-domd-for-mord-inspirerat-av-tv-serie",
-        "guid": "https://www.aftonbladet.se/nyheter/a/qOAXLg/man-domd-for-mord-inspirerat-av-tv-serie?utm_medium=rss",
-        "published_at": "2026-12-04T17:33:54+01:00",
-        "fetched_at": "2026-12-04T17:45:47+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/b1d947a0-ce52-3037-8368-5f3d3be37655?format=auto&s=7bbe60ea616b0c8b4215b04e1fd4b0f92de2a958&w=1000",
-        "sv": {
-          "title": "Man dömd för mord inspirerat av tv-serie",
-          "summary": "En brittisk man har dömts till minst 25 års fängelse för att ha mördat en kvinna efter att ha…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Man convicted of murder inspired by TV series",
-          "summary": "A British man has been sentenced to at least 25 years in prison for murdering a woman after having…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T17:45:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "934379221a04",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/mordare-inspirerades-av-tv-serie-far-livstid",
-          "published_at": "2026-12-04T19:30:14+01:00",
-          "sv": {
-            "title": "Mördare inspirerades av tv-serie – får livstid"
-          },
-          "en": {
-            "title": "Murderer inspired by TV series – gets life sentence"
-          }
-        },
-        {
-          "id": "0c64be384306",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/qOAXLg/man-domd-for-mord-inspirerat-av-tv-serie",
-          "published_at": "2026-12-04T17:33:54+01:00",
-          "sv": {
-            "title": "Man dömd för mord inspirerat av tv-serie"
-          },
-          "en": {
-            "title": "Man convicted of murder inspired by TV series"
           }
         }
       ]
