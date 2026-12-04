@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:01:26+01:00",
+  "generated_at": "2026-12-04T21:15:59+01:00",
   "count": 30,
   "stories": [
     {
@@ -2067,6 +2067,82 @@
       ]
     },
     {
+      "id": "5bbb0cde3c98",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "gp"
+      ],
+      "first_published_at": "2026-12-04T11:24:22+01:00",
+      "last_published_at": "2026-12-04T20:54:33+01:00",
+      "lead": {
+        "id": "5bbb0cde3c98",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/0vKXoM/finsk-attabarnsfamilj-pa-flykt-hittad-i-norge-varit-forsvunna-i-over-tva-ar",
+        "guid": "https://www.svd.se/a/0vKXoM/finsk-attabarnsfamilj-pa-flykt-hittad-i-norge-varit-forsvunna-i-over-tva-ar?utm_medium=rss",
+        "published_at": "2026-12-04T11:24:22+01:00",
+        "fetched_at": "2026-12-04T11:31:16+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/aa796c3c-ab11-3336-8564-385627caa792?format=auto&s=9b0f8af6b0a30a5a87a92505eace088df41eb8e9&w=1000",
+        "sv": {
+          "title": "Finsk åttabarnsfamilj på flykt hittad i Norge",
+          "summary": "Två finländska medborgare har gripits i Norge efter att ha varit på flykt i två år.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Finnish family of eight on the run found in Norway",
+          "summary": "Two Finnish citizens have been arrested in Norway after being on the run for two years."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T11:31:34+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "65840fb01c8b",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/forsvunnen-barnfamilj-hittad-i-norge-foraldrarna-gripna.e9b9e9a2-d918-57c7-9db7-fc3741493464",
+          "published_at": "2026-12-04T20:54:33+01:00",
+          "sv": {
+            "title": "Försvunna barnfamiljen hittad i Norge – föräldrarna gripna"
+          },
+          "en": {
+            "title": "Missing family found in Norway – parents arrested"
+          }
+        },
+        {
+          "id": "0949b27727d2",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/wdebp5/har-ar-attabarnsmamman-i-ratten-efter-tva-och-ett-halvt-ar-pa-flykt",
+          "published_at": "2026-12-04T17:35:18+01:00",
+          "sv": {
+            "title": "Här är åttabarnsmamman i rätten efter två och ett halvt år på flykt"
+          },
+          "en": {
+            "title": "Here is the mother of eight in court after two and a half years on the run"
+          }
+        },
+        {
+          "id": "5bbb0cde3c98",
+          "source": "svd",
+          "url": "https://www.svd.se/a/0vKXoM/finsk-attabarnsfamilj-pa-flykt-hittad-i-norge-varit-forsvunna-i-over-tva-ar",
+          "published_at": "2026-12-04T11:24:22+01:00",
+          "sv": {
+            "title": "Finsk åttabarnsfamilj på flykt hittad i Norge"
+          },
+          "en": {
+            "title": "Finnish family of eight on the run found in Norway"
+          }
+        }
+      ]
+    },
+    {
       "id": "56e18dd4472e",
       "source_count": 3,
       "sources": [
@@ -3220,77 +3296,6 @@
           },
           "en": {
             "title": "Electricity price peaking right now – a shower costs up to 80 kronor"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e70c65cae4df",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "di"
-      ],
-      "first_published_at": "2026-12-04T15:44:14+01:00",
-      "last_published_at": "2026-12-04T19:51:40+01:00",
-      "lead": {
-        "id": "e70c65cae4df",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80850",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80850&utm_medium=rss",
-        "published_at": "2026-12-04T15:44:14+01:00",
-        "fetched_at": "2026-12-04T15:45:45+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "AI-aktier rasar efter uppgifter om OpenAI"
-        },
-        "en": {
-          "title": "AI stocks plunge after reports about OpenAI"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T15:45:53+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a2ca8455878b",
-          "source": "di",
-          "url": "https://www.di.se/live/defensiva-aktier-mot-strommen-pa-dystert-wall-street",
-          "published_at": "2026-12-04T19:51:40+01:00",
-          "sv": {
-            "title": "Defensiva aktier mot strömmen på dystert Wall Street"
-          },
-          "en": {
-            "title": "Defensive stocks go against the flow on gloomy Wall Street"
-          }
-        },
-        {
-          "id": "53c47670d585",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wdebJ5/bitcoin-rasar-efter-larm-om-ai-hot",
-          "published_at": "2026-12-04T17:13:26+01:00",
-          "sv": {
-            "title": "Rasar efter larmet – miljarder kan frysas"
-          },
-          "en": {
-            "title": "Plunging after alarm – billions could be frozen"
-          }
-        },
-        {
-          "id": "e70c65cae4df",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80850",
-          "published_at": "2026-12-04T15:44:14+01:00",
-          "sv": {
-            "title": "AI-aktier rasar efter uppgifter om OpenAI"
-          },
-          "en": {
-            "title": "AI stocks plunge after reports about OpenAI"
           }
         }
       ]
