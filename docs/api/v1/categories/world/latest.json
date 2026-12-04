@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T16:45:56+01:00",
+  "generated_at": "2026-12-04T17:01:31+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "fb53216b0770",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9356341",
+      "guid": "rss:sr.se/article/9356341",
+      "published_at": "2026-12-04T16:55:00+01:00",
+      "fetched_at": "2026-12-04T17:01:16+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Påstått samtal mellan Macron och Burnham göder den ryska propagandan",
+        "summary": "Kreml trappar nu upp retoriken mot Europa och till sin hjälp använder de ett påstått samtal mellan Storbritanniens och Frankrikes ledare. I en utskrift sägs Frankrikes president Emannuel Macron och Storbritanniens premiärminister Andy Burnham prata om att dra ut på kriget i Ukraina och att…",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Alleged conversation between Macron and Burnham feeds Russian propaganda",
+        "summary": "The Kremlin is now escalating its rhetoric towards Europe and is using an alleged conversation between the leaders of Britain and France to its aid. In a transcript, France's president Emannuel Macron and Britain's prime minister Andy Burnham are said to talk about prolonging the war in Ukraine and that…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T17:01:25+01:00"
+      }
+    },
     {
       "id": "1eddce8c50c3",
       "schema_version": 1,
@@ -5325,33 +5351,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:18:40+01:00"
-      }
-    },
-    {
-      "id": "a17b53caa894",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/LonjP4/usa-kina-har-testat-rymdvapen",
-      "guid": "https://www.aftonbladet.se/nyheter/a/LonjP4/usa-kina-har-testat-rymdvapen?utm_medium=rss",
-      "published_at": "2026-12-02T12:36:51+01:00",
-      "fetched_at": "2026-12-02T12:45:41+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/6a1c64db-fc97-364b-ae5d-7f04d7659d25?format=auto&s=dccaf840f8628bd5c9dc142ee6915bf0f551eb5a&w=1000",
-      "sv": {
-        "title": "USA: Kina har testat rymdvapen",
-        "summary": "Kina har nyligen testat ett rymdbaserat vapensystem, hävdar USA:s försvarshögkvarter Pentagon.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "USA: China has tested space weapon",
-        "summary": "China has recently tested a space-based weapons system, claims the US Pentagon."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:18:59+01:00"
       }
     }
   ]
