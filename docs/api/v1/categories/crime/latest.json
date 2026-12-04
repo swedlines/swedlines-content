@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T11:15:57+01:00",
+  "generated_at": "2026-12-04T11:31:36+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "749fc65aedea",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9356127",
+      "guid": "rss:sr.se/article/9356127",
+      "published_at": "2026-12-04T11:29:00+01:00",
+      "fetched_at": "2026-12-04T11:31:14+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Två svenskar gripna för mordplaner i Cypern",
+        "summary": "Två svenskar, 22 och 24 år gamla, har gripits i Cypern, misstänkta för mordplaner på fyra personer. Det rapporterar TV4 Nyheterna med hänvisning till lokala medier.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Two Swedes arrested over murder plots in Cyprus",
+        "summary": "Two Swedes, aged 22 and 24, have been arrested in Cyprus, suspected of plotting to murder four people. TV4 Nyheterna reports, citing local media."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T11:31:34+01:00"
+      }
+    },
     {
       "id": "e6cbf8d2a707",
       "schema_version": 1,
@@ -5356,35 +5382,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T22:15:53+01:00"
-      }
-    },
-    {
-      "id": "510c71b0c3ec",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/STYmI0v50744zl7gp5HoM/foersoekte-skraemma-offer-skickade-selfies-pa-sig-sjaelv-med-kungen",
-      "guid": "STYmI0v50744zl7gp5HoM",
-      "published_at": "2026-11-30T21:23:39+01:00",
-      "fetched_at": "2026-11-30T21:31:03+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Kung Carl XVI Gustaf"
-      ],
-      "sv": {
-        "title": "Skickade selfies på sig själv med kungen – för att skrämma offer",
-        "summary": "”Hälsningar från Mar a Lago!” I januari 2025 skickar den svenske finansmannen en bild på sig själv tillsammans med Donald Trump – till en kvinna som han några månader tidigare misstänks ha utsatts för grov misshandel.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Sent selfies of himself with the king to scare victims",
-        "summary": "\"Greetings from Mar a Lago!\" In January 2025 the Swedish financier sends a picture of himself together with Donald Trump to a woman whom he is suspected of having subjected to aggravated assault a few months earlier."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T21:31:09+01:00"
       }
     }
   ]
