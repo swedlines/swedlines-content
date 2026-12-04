@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T08:46:00+01:00",
-  "count": 22,
+  "generated_at": "2026-12-04T09:01:32+01:00",
+  "count": 23,
   "stories": [
     {
       "id": "c1f2df1ca510",
@@ -345,16 +345,17 @@
     },
     {
       "id": "1ae47cc95160",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "expressen",
         "svd",
         "sr",
         "di",
-        "sydsvenskan"
+        "sydsvenskan",
+        "tv4"
       ],
       "first_published_at": "2026-12-04T07:44:10+01:00",
-      "last_published_at": "2026-12-04T08:21:54+01:00",
+      "last_published_at": "2026-12-04T08:51:24+01:00",
       "lead": {
         "id": "1ae47cc95160",
         "schema_version": 1,
@@ -382,6 +383,30 @@
         }
       },
       "items": [
+        {
+          "id": "5312e1ed6b7f",
+          "source": "di",
+          "url": "https://www.di.se/ditv/borsmorgon/lagre-inflation-an-vantat-hojning-i-december-utesluten",
+          "published_at": "2026-12-04T08:51:24+01:00",
+          "sv": {
+            "title": "Lägre inflation än väntat: ”Höjning i december utesluten”"
+          },
+          "en": {
+            "title": "Lower inflation than expected: \"Rate hike in December ruled out\""
+          }
+        },
+        {
+          "id": "aacf5ab5585f",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/7jcDTx7p9uaOwZBK7wiIT7/inflationen-steg-till-1-9-procent-det-aer-elpriserna",
+          "published_at": "2026-12-04T08:41:35+01:00",
+          "sv": {
+            "title": "Inflationen steg till 1,9 procent: ”Det är elpriserna”"
+          },
+          "en": {
+            "title": "Inflation rose to 1.9 percent: \"It's the electricity prices\""
+          }
+        },
         {
           "id": "74dc4d5d80a8",
           "source": "di",
@@ -469,6 +494,94 @@
       ]
     },
     {
+      "id": "dba825677615",
+      "source_count": 4,
+      "sources": [
+        "svt",
+        "gp",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-04T08:14:43+01:00",
+      "last_published_at": "2026-12-04T08:46:09+01:00",
+      "lead": {
+        "id": "dba825677615",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
+        "guid": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
+        "published_at": "2026-12-04T08:14:43+01:00",
+        "fetched_at": "2026-12-04T08:30:59+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Nödläge på kärnanläggning i Ryssland",
+          "summary": "En nödsituation har uppstått på kärnaläggningen i Sarov i Ryssland, skriver statliga Tass. Det uppges inte föreligga någon fara för allmänheten eller miljön.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Emergency at nuclear facility in Russia",
+          "summary": "An emergency has occurred at the nuclear facility in Sarov, Russia, according to state-owned Tass. There is said to be no danger to the public or the environment."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T08:31:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "20d2c08d0e03",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/nodsituation-pa-rysk-karnanlaggning",
+          "published_at": "2026-12-04T08:46:09+01:00",
+          "sv": {
+            "title": "”Nödsituation” på rysk kärnanläggning"
+          },
+          "en": {
+            "title": "\"Emergency situation\" at Russian nuclear facility"
+          }
+        },
+        {
+          "id": "9947f576bf4b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80832",
+          "published_at": "2026-12-04T08:45:26+01:00",
+          "sv": {
+            "title": "”Nödsituation” på rysk atomanläggning"
+          },
+          "en": {
+            "title": "\"Emergency situation\" at Russian atomic facility"
+          }
+        },
+        {
+          "id": "19c84538b4ce",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/nodsituation-pa-karnanlaggning-i-ryssland.871c4993-b170-5a45-a966-7812d846d531",
+          "published_at": "2026-12-04T08:31:29+01:00",
+          "sv": {
+            "title": "Nödsituation på kärnanläggning i Ryssland"
+          },
+          "en": {
+            "title": "Emergency at nuclear facility in Russia"
+          }
+        },
+        {
+          "id": "dba825677615",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
+          "published_at": "2026-12-04T08:14:43+01:00",
+          "sv": {
+            "title": "Nödläge på kärnanläggning i Ryssland"
+          },
+          "en": {
+            "title": "Emergency at nuclear facility in Russia"
+          }
+        }
+      ]
+    },
+    {
       "id": "55aa1dccae04",
       "source_count": 4,
       "sources": [
@@ -529,6 +642,18 @@
           },
           "en": {
             "title": "Pourmokhtari leaves – gets new ministerial post"
+          }
+        },
+        {
+          "id": "cf144dadb26c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Qrm3yQ/pourmokhtari-slutar-far-ny-ministerpost",
+          "published_at": "2026-12-04T08:38:17+01:00",
+          "sv": {
+            "title": "Pourmokhtari slutar – får ny ministerpost"
+          },
+          "en": {
+            "title": "Pourmokhtari resigns – gets new ministerial post"
           }
         },
         {
@@ -770,6 +895,82 @@
       ]
     },
     {
+      "id": "2f482b6291c9",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-04T08:51:06+01:00",
+      "last_published_at": "2026-12-04T08:55:21+01:00",
+      "lead": {
+        "id": "2f482b6291c9",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister",
+        "guid": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister?utm_medium=rss",
+        "published_at": "2026-12-04T08:51:06+01:00",
+        "fetched_at": "2026-12-04T09:01:18+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/13c12f6d-488d-36b9-80c5-379818ac1c6b?format=auto&s=4e02226fb6853ec43d67cedd9db213377c0af9e6&w=1000",
+        "sv": {
+          "title": "Ebba Busch blir ny utrikesminister",
+          "summary": "Kristdemokraternas partiledare Ebba Busch blir ny utrikesminister, enligt uppgifter till TT.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ebba Busch becomes new foreign minister",
+          "summary": "Christian Democrats party leader Ebba Busch becomes new foreign minister, according to information to TT."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T09:01:27+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "50972145b986",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/ebba-busch-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T08:55:21+01:00",
+          "sv": {
+            "title": "Ebba Busch blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch becomes new foreign minister"
+          }
+        },
+        {
+          "id": "791785152744",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0gQAr/ebba-busch-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T08:51:06+01:00",
+          "sv": {
+            "title": "Ebba Busch blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch becomes new foreign minister"
+          }
+        },
+        {
+          "id": "2f482b6291c9",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wde0gA/ebba-busch-blir-ny-utrikesminister",
+          "published_at": "2026-12-04T08:51:06+01:00",
+          "sv": {
+            "title": "Ebba Busch blir ny utrikesminister"
+          },
+          "en": {
+            "title": "Ebba Busch becomes new foreign minister"
+          }
+        }
+      ]
+    },
+    {
       "id": "ce278240bd2b",
       "source_count": 3,
       "sources": [
@@ -922,6 +1123,68 @@
       ]
     },
     {
+      "id": "c52b33fffb17",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "dn"
+      ],
+      "first_published_at": "2026-12-04T06:02:06+01:00",
+      "last_published_at": "2026-12-04T08:49:39+01:00",
+      "lead": {
+        "id": "c52b33fffb17",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/lakare-atalas-for-forberedelse-till-mord-pa-sina-tva-barn",
+        "guid": "https://www.expressen.se/nyheter/sverige/lakare-atalas-for-forberedelse-till-mord-pa-sina-tva-barn/",
+        "published_at": "2026-12-04T06:02:06+01:00",
+        "fetched_at": "2026-12-04T06:15:48+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Läkare åtalas för förberedelse till mord på sina två barn",
+          "summary": "En läkare i 50-årsåldern åtalas för förberedelse till mord på sina två barn. Enligt åklagaren planerade kvinnan att döda barnen med hjälp av läkemedel.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Doctor charged with preparation for murder of her two children",
+          "summary": "A doctor in her 50s is charged with preparation for murder of her two children. According to the prosecutor, the woman planned to kill the children with the help of medication."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T06:16:06+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e6cbf8d2a707",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/lakare-atalas-planerat-mord-pa-sina-barn",
+          "published_at": "2026-12-04T08:49:39+01:00",
+          "sv": {
+            "title": "Läkare åtalas – planerat mord på sina barn"
+          },
+          "en": {
+            "title": "Doctor charged – planned murder of her children"
+          }
+        },
+        {
+          "id": "c52b33fffb17",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/lakare-atalas-for-forberedelse-till-mord-pa-sina-tva-barn",
+          "published_at": "2026-12-04T06:02:06+01:00",
+          "sv": {
+            "title": "Läkare åtalas för förberedelse till mord på sina två barn"
+          },
+          "en": {
+            "title": "Doctor charged with preparation for murder of her two children"
+          }
+        }
+      ]
+    },
+    {
       "id": "5edfcc0e7810",
       "source_count": 2,
       "sources": [
@@ -979,68 +1242,6 @@
           },
           "en": {
             "title": "Kristersson presents his ministers and goals today"
-          }
-        }
-      ]
-    },
-    {
-      "id": "dba825677615",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "gp"
-      ],
-      "first_published_at": "2026-12-04T08:14:43+01:00",
-      "last_published_at": "2026-12-04T08:31:29+01:00",
-      "lead": {
-        "id": "dba825677615",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-        "guid": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-        "published_at": "2026-12-04T08:14:43+01:00",
-        "fetched_at": "2026-12-04T08:30:59+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Nödläge på kärnanläggning i Ryssland",
-          "summary": "En nödsituation har uppstått på kärnaläggningen i Sarov i Ryssland, skriver statliga Tass. Det uppges inte föreligga någon fara för allmänheten eller miljön.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Emergency at nuclear facility in Russia",
-          "summary": "An emergency has occurred at the nuclear facility in Sarov, Russia, according to state-owned Tass. There is said to be no danger to the public or the environment."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T08:31:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "19c84538b4ce",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/varlden/nodsituation-pa-karnanlaggning-i-ryssland.871c4993-b170-5a45-a966-7812d846d531",
-          "published_at": "2026-12-04T08:31:29+01:00",
-          "sv": {
-            "title": "Nödsituation på kärnanläggning i Ryssland"
-          },
-          "en": {
-            "title": "Emergency at nuclear facility in Russia"
-          }
-        },
-        {
-          "id": "dba825677615",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/nodlage-pa-karnanlaggning-i-ryssland",
-          "published_at": "2026-12-04T08:14:43+01:00",
-          "sv": {
-            "title": "Nödläge på kärnanläggning i Ryssland"
-          },
-          "en": {
-            "title": "Emergency at nuclear facility in Russia"
           }
         }
       ]
@@ -1747,68 +1948,6 @@
           },
           "en": {
             "title": "Vilma Andersson returned to Rönninge the evening after the murder"
-          }
-        }
-      ]
-    },
-    {
-      "id": "84f4f0756934",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-03T19:58:48+01:00",
-      "last_published_at": "2026-12-03T20:50:22+01:00",
-      "lead": {
-        "id": "84f4f0756934",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/rubio-ryssland-ar-inte-seriost-om-ukrainafred",
-        "guid": "701639aa-dbe0-49c2-931d-e262204ffedc",
-        "published_at": "2026-12-03T19:58:48+01:00",
-        "fetched_at": "2026-12-03T20:01:17+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Rubio: Ryssland är inte seriöst om Ukrainafred",
-          "summary": "USA:s utrikesminister Marco Rubio har sagt till Nato-diplomater att Ryssland inte är seriöst med att förhandla fram ett fredsavtal om Ukraina, rapporterar Wall Street Journal med hänvisning till källor.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Rubio: Russia is not serious about peace in Ukraine",
-          "summary": "US Secretary of State Marco Rubio has told NATO diplomats that Russia is not serious about negotiating a peace agreement for Ukraine, the Wall Street Journal reports, citing sources."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-03T20:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e9a2e7dffb40",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/aGPqla/rubio-ryssland-tar-inte-fredssamtal-pa-allvar",
-          "published_at": "2026-12-03T20:50:22+01:00",
-          "sv": {
-            "title": "Rubio: Ryssland tar inte fredssamtal på allvar"
-          },
-          "en": {
-            "title": "Rubio: Russia is not taking peace talks seriously"
-          }
-        },
-        {
-          "id": "84f4f0756934",
-          "source": "di",
-          "url": "https://www.di.se/live/rubio-ryssland-ar-inte-seriost-om-ukrainafred",
-          "published_at": "2026-12-03T19:58:48+01:00",
-          "sv": {
-            "title": "Rubio: Ryssland är inte seriöst om Ukrainafred"
-          },
-          "en": {
-            "title": "Rubio: Russia is not serious about peace in Ukraine"
           }
         }
       ]
