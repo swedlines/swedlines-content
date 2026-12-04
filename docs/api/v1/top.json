@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T11:31:36+01:00",
-  "count": 26,
+  "generated_at": "2026-12-04T11:45:59+01:00",
+  "count": 28,
   "stories": [
     {
       "id": "5edfcc0e7810",
@@ -997,6 +997,94 @@
       ]
     },
     {
+      "id": "749fc65aedea",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "expressen",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-04T11:29:00+01:00",
+      "last_published_at": "2026-12-04T11:42:06+01:00",
+      "lead": {
+        "id": "749fc65aedea",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9356127",
+        "guid": "rss:sr.se/article/9356127",
+        "published_at": "2026-12-04T11:29:00+01:00",
+        "fetched_at": "2026-12-04T11:31:14+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Två svenskar gripna för mordplaner i Cypern",
+          "summary": "Två svenskar, 22 och 24 år gamla, har gripits i Cypern, misstänkta för mordplaner på fyra personer. Det rapporterar TV4 Nyheterna med hänvisning till lokala medier.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Two Swedes arrested over murder plots in Cyprus",
+          "summary": "Two Swedes, aged 22 and 24, have been arrested in Cyprus, suspected of plotting to murder four people. TV4 Nyheterna reports, citing local media."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T11:31:34+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "011b19d590da",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/tva-svenskar-gripna-for-mordplaner-pa-cypern",
+          "published_at": "2026-12-04T11:42:06+01:00",
+          "sv": {
+            "title": "Två svenskar gripna för mordplaner på Cypern"
+          },
+          "en": {
+            "title": "Two Swedes arrested for murder plots in Cyprus"
+          }
+        },
+        {
+          "id": "cda17eb98005",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/0vKXMB/tva-svenskar-gripna-for-mordplaner-pa-cypern",
+          "published_at": "2026-12-04T11:40:28+01:00",
+          "sv": {
+            "title": "Två svenskar gripna för mordplaner på Cypern"
+          },
+          "en": {
+            "title": "Two Swedes arrested for murder plots in Cyprus"
+          }
+        },
+        {
+          "id": "4e0be26153a7",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=dde39ef6-d689-43d0-86d0-c587986e0263",
+          "published_at": "2026-12-04T11:30:58+01:00",
+          "sv": {
+            "title": "Svenskar gripna på Cypern"
+          },
+          "en": {
+            "title": "Swedes arrested in Cyprus"
+          }
+        },
+        {
+          "id": "749fc65aedea",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356127",
+          "published_at": "2026-12-04T11:29:00+01:00",
+          "sv": {
+            "title": "Två svenskar gripna för mordplaner i Cypern"
+          },
+          "en": {
+            "title": "Two Swedes arrested over murder plots in Cyprus"
+          }
+        }
+      ]
+    },
+    {
       "id": "a4a8ae66ef36",
       "source_count": 4,
       "sources": [
@@ -1533,6 +1621,68 @@
           },
           "en": {
             "title": "Delayed vaccine hits healthcare staff"
+          }
+        }
+      ]
+    },
+    {
+      "id": "84d842547626",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-04T11:05:01+01:00",
+      "last_published_at": "2026-12-04T11:42:37+01:00",
+      "lead": {
+        "id": "84d842547626",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/politik/nya-ministrarnas-skelett-i-garderoben",
+        "guid": "https://www.expressen.se/nyheter/politik/nya-ministrarnas-skelett-i-garderoben/",
+        "published_at": "2026-12-04T11:05:01+01:00",
+        "fetched_at": "2026-12-04T11:15:47+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Nya ministrarnas skelett i garderoben",
+          "summary": "Skelett i garderoben eller lik i lasten – alla har vi dem. Så även regeringens nya ministrar. Nu erkänner de sina synder.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "The new ministers' skeletons in the closet",
+          "summary": "Skeletons in the closet or bodies in the hold – we all have them. So do the government's new ministers. Now they confess their sins."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T11:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c4b9dd9a914c",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/1HoE5HWkf2KxeyVN8j37Ez/cannabis-och-fejkleg-haer-aer-ministrarnas-skelett-i-garderoben",
+          "published_at": "2026-12-04T11:42:37+01:00",
+          "sv": {
+            "title": "Cannabis och fejkleg – här är ministrarnas skelett i garderoben"
+          },
+          "en": {
+            "title": "Cannabis and fake leg – here are the ministers' skeletons in the closet"
+          }
+        },
+        {
+          "id": "84d842547626",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/nya-ministrarnas-skelett-i-garderoben",
+          "published_at": "2026-12-04T11:05:01+01:00",
+          "sv": {
+            "title": "Nya ministrarnas skelett i garderoben"
+          },
+          "en": {
+            "title": "The new ministers' skeletons in the closet"
           }
         }
       ]
