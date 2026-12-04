@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T07:01:38+01:00",
-  "count": 17,
+  "generated_at": "2026-12-04T07:15:57+01:00",
+  "count": 18,
   "stories": [
     {
       "id": "c1f2df1ca510",
@@ -432,6 +432,82 @@
       ]
     },
     {
+      "id": "ce278240bd2b",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan",
+        "sr"
+      ],
+      "first_published_at": "2026-12-04T05:45:11+01:00",
+      "last_published_at": "2026-12-04T07:05:00+01:00",
+      "lead": {
+        "id": "ce278240bd2b",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/dJljKw/forsenat-vaccin-drabbar-vardpersonal",
+        "guid": "https://www.aftonbladet.se/nyheter/a/dJljKw/forsenat-vaccin-drabbar-vardpersonal?utm_medium=rss",
+        "published_at": "2026-12-04T05:45:11+01:00",
+        "fetched_at": "2026-12-04T05:45:39+01:00",
+        "category": "sweden",
+        "image_url": "https://akamai.vgc.no/v2/images/12cc85fc-fd11-3c5a-8b6c-2fdc37be0fcf?format=auto&s=e4533edd02b0aa5d5e9f843488223cfd2e55d842&w=1000",
+        "sv": {
+          "title": "Försenat vaccin drabbar vårdpersonal",
+          "summary": "Vinterns influensasäsong är här. Men en brist på vaccin har lett till förseningar, som bland annat…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Delayed vaccine hits healthcare staff",
+          "summary": "The winter flu season is here. But a shortage of vaccines has led to delays, which have among other things…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T05:45:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ad9d4e90f376",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9355871",
+          "published_at": "2026-12-04T07:05:00+01:00",
+          "sv": {
+            "title": "Vaccinet mot vinterinfluensan är försenat"
+          },
+          "en": {
+            "title": "Winter flu vaccine delayed"
+          }
+        },
+        {
+          "id": "56ed334f0a90",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/forsenat-vaccin-drabbar-vardpersonal",
+          "published_at": "2026-12-04T05:45:22+01:00",
+          "sv": {
+            "title": "Försenat vaccin drabbar vårdpersonal"
+          },
+          "en": {
+            "title": "Delayed vaccine hits healthcare staff"
+          }
+        },
+        {
+          "id": "ce278240bd2b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJljKw/forsenat-vaccin-drabbar-vardpersonal",
+          "published_at": "2026-12-04T05:45:11+01:00",
+          "sv": {
+            "title": "Försenat vaccin drabbar vårdpersonal"
+          },
+          "en": {
+            "title": "Delayed vaccine hits healthcare staff"
+          }
+        }
+      ]
+    },
+    {
       "id": "b8019ef9469a",
       "source_count": 3,
       "sources": [
@@ -579,6 +655,71 @@
           },
           "en": {
             "title": "Extreme weather leaves a costly bill for Europe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2be8ec1a1951",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "gp"
+      ],
+      "first_published_at": "2026-12-04T07:00:35+01:00",
+      "last_published_at": "2026-12-04T07:01:54+01:00",
+      "lead": {
+        "id": "2be8ec1a1951",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/7LKoLX7ovtoTGmA1CLsNof/peter-habers-besked-om-beck-bestaemt-mig-foer-naer-jag-slutar",
+        "guid": "7LKoLX7ovtoTGmA1CLsNof",
+        "published_at": "2026-12-04T07:00:35+01:00",
+        "fetched_at": "2026-12-04T07:15:46+01:00",
+        "category": "culture",
+        "feed_categories": [
+          "Nöje"
+        ],
+        "sv": {
+          "title": "Peter Habers besked om Beck: ”Bestämt mig för när jag slutar”",
+          "summary": "Den 55:e filmen i ”Beck”-serien, ”Syndens lön”, hade nyligen premiär på TV4 Play och Peter Haber spelar fortfarande polisen Martin Beck. Naturligtvis kommer det en dag då 73-åringen måste lägga brickan på hyllan. Men enligt skådespelaren är den dagen redan bestämd.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Peter Haber's announcement about Beck: \"Have decided when I stop\"",
+          "summary": "The 55th film in the \"Beck\" series, \"Syndens lön\", recently premiered on TV4 Play and Peter Haber still plays police officer Martin Beck. Of course, a day will come when the 73-year-old must hang up his hat. But according to the actor, that day has already been decided."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T07:15:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "da108aa3af9c",
+          "source": "gp",
+          "url": "https://www.gp.se/kultur/tv/da-slutar-han-som-beck-peter-haber-har-bestamt-sig.f85d5de6-7c61-5c37-b7bd-865e6ea7681e",
+          "published_at": "2026-12-04T07:01:54+01:00",
+          "sv": {
+            "title": "Peter Haber slutar som Beck"
+          },
+          "en": {
+            "title": "Peter Haber quits as Beck"
+          }
+        },
+        {
+          "id": "2be8ec1a1951",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/7LKoLX7ovtoTGmA1CLsNof/peter-habers-besked-om-beck-bestaemt-mig-foer-naer-jag-slutar",
+          "published_at": "2026-12-04T07:00:35+01:00",
+          "sv": {
+            "title": "Peter Habers besked om Beck: ”Bestämt mig för när jag slutar”"
+          },
+          "en": {
+            "title": "Peter Haber's announcement about Beck: \"Have decided when I stop\""
           }
         }
       ]
@@ -777,69 +918,6 @@
           },
           "en": {
             "title": "Russian military targets reportedly damaged in drone attack"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ce278240bd2b",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-04T05:45:11+01:00",
-      "last_published_at": "2026-12-04T05:45:22+01:00",
-      "lead": {
-        "id": "ce278240bd2b",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/dJljKw/forsenat-vaccin-drabbar-vardpersonal",
-        "guid": "https://www.aftonbladet.se/nyheter/a/dJljKw/forsenat-vaccin-drabbar-vardpersonal?utm_medium=rss",
-        "published_at": "2026-12-04T05:45:11+01:00",
-        "fetched_at": "2026-12-04T05:45:39+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/12cc85fc-fd11-3c5a-8b6c-2fdc37be0fcf?format=auto&s=e4533edd02b0aa5d5e9f843488223cfd2e55d842&w=1000",
-        "sv": {
-          "title": "Försenat vaccin drabbar vårdpersonal",
-          "summary": "Vinterns influensasäsong är här. Men en brist på vaccin har lett till förseningar, som bland annat…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Delayed vaccine hits healthcare staff",
-          "summary": "The winter flu season is here. But a shortage of vaccines has led to delays, which have among other things…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T05:45:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "56ed334f0a90",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/forsenat-vaccin-drabbar-vardpersonal",
-          "published_at": "2026-12-04T05:45:22+01:00",
-          "sv": {
-            "title": "Försenat vaccin drabbar vårdpersonal"
-          },
-          "en": {
-            "title": "Delayed vaccine hits healthcare staff"
-          }
-        },
-        {
-          "id": "ce278240bd2b",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/dJljKw/forsenat-vaccin-drabbar-vardpersonal",
-          "published_at": "2026-12-04T05:45:11+01:00",
-          "sv": {
-            "title": "Försenat vaccin drabbar vårdpersonal"
-          },
-          "en": {
-            "title": "Delayed vaccine hits healthcare staff"
           }
         }
       ]

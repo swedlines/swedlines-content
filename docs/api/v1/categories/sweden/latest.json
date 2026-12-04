@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T07:01:38+01:00",
+  "generated_at": "2026-12-04T07:15:57+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ad9d4e90f376",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9355871",
+      "guid": "rss:sr.se/article/9355871",
+      "published_at": "2026-12-04T07:05:00+01:00",
+      "fetched_at": "2026-12-04T07:15:43+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Vaccinet mot vinterinfluensan är försenat",
+        "summary": "Vaccinationen mot vinterns influensa har försenats. Samtidigt har årets influensasäsong börjat tidigare än vanligt. Förseningarna förklaras av Folkhälsomyndigheten med produktionsproblem. I årets vaccin byttes till exempel alla tre virusstammar ut, vilket gör att tillverkningen tar längre tid.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Winter flu vaccine delayed",
+        "summary": "The vaccination against this winter's flu has been delayed. At the same time, this year's flu season has started earlier than usual. The Public Health Agency attributes the delays to production problems. For example, all three virus strains were replaced in this year's vaccine, which means production takes longer."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-04T07:15:52+01:00"
+      }
+    },
     {
       "id": "6b95f8981cf1",
       "schema_version": 1,
@@ -5441,32 +5467,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T06:31:06+01:00"
-      }
-    },
-    {
-      "id": "7ac2be7ea547",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/jamtland/ovanligt-manga-farliga-laviner-utlostes-forra-vintern-drabbade-aven-jagare-och-turskidakare",
-      "guid": "https://www.svt.se/nyheter/lokalt/jamtland/ovanligt-manga-farliga-laviner-utlostes-forra-vintern-drabbade-aven-jagare-och-turskidakare",
-      "published_at": "2026-11-29T05:30:06+01:00",
-      "fetched_at": "2026-11-29T05:45:54+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Ovanligt många farliga laviner förra vintern – utlöstes även av jägare och turskidåkare",
-        "summary": "Trots relativt lite snö skapade ovanligt många farliga laviner i vintras – och ovanligt många av dem utlöstes av människor. Det framgår av Naturvårdsverkets säsongsrapport över lavinläget förra vintern.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Unusually many dangerous avalanches last winter – also triggered by hunters and backcountry skiers",
-        "summary": "Despite relatively little snow, unusually many dangerous avalanches occurred last winter – and unusually many of them were triggered by people. This is according to the Environmental Protection Agency's seasonal report on the avalanche situation last winter."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T05:46:04+01:00"
       }
     }
   ]
