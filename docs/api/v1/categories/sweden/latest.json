@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T14:45:50+01:00",
+  "generated_at": "2026-12-05T15:01:25+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a8435206e880",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3d7cab06-741e-460d-86ab-fae4cc066412",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d7cab06-741e-460d-86ab-fae4cc066412",
+      "published_at": "2026-12-05T14:57:44+01:00",
+      "fetched_at": "2026-12-05T15:01:14+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Skärmflygolycka i Kungsbacka",
+        "summary": "Man till sjukhus efter olycka utanför Kungsbacka",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Paragliding accident in Kungsbacka",
+        "summary": "Man taken to hospital after accident outside Kungsbacka"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T15:01:23+01:00"
+      }
+    },
     {
       "id": "7607cadccb27",
       "schema_version": 1,
@@ -5456,32 +5482,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T10:16:05+01:00"
-      }
-    },
-    {
-      "id": "7fdd064d5503",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/sormland/trafikolycka-pa-55an-vag-helt-avstangd",
-      "guid": "https://www.svt.se/nyheter/lokalt/sormland/trafikolycka-pa-55an-vag-helt-avstangd",
-      "published_at": "2026-11-30T09:15:35+01:00",
-      "fetched_at": "2026-11-30T09:31:01+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Trafikolycka på 55:an – väg helt avstängd",
-        "summary": "Strax efter halv nio på måndagsmorgonen larmades räddningstjänst till en trafikolycka i Katrineholm. Vägen är nu helt avstängd.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Traffic accident on the 55 – road fully closed",
-        "summary": "Shortly after half past eight on Monday morning, the rescue service was alerted to a traffic accident in Katrineholm. The road is now fully closed."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T09:31:12+01:00"
       }
     }
   ]

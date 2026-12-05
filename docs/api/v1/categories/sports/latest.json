@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T14:45:50+01:00",
+  "generated_at": "2026-12-05T15:01:25+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e8f130ab20c8",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sport/sverige-spelar-avgorande-vm-playoff",
+      "guid": "546bd68f-0b98-4dd8-8851-ceecca15fde7",
+      "published_at": "2026-12-05T15:00:00+01:00",
+      "fetched_at": "2026-12-05T15:01:16+01:00",
+      "category": "sports",
+      "sv": {
+        "title": "Sverige spelar avgörande VM-playoff",
+        "summary": "Kvalar Sverige in in till VM i Brasilien? Fotbollsdamerna har 2-0 med sig från den första matchen till returen mot Skottland i Stockholm.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Sweden plays decisive World Cup play-off",
+        "summary": "Is Sweden qualifying for the World Cup in Brazil? The women's football team has a 2-0 lead from the first leg going into the return match against Scotland in Stockholm."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T15:01:23+01:00"
+      }
+    },
     {
       "id": "30154544613a",
       "schema_version": 1,
@@ -27,6 +53,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T14:45:48+01:00"
+      }
+    },
+    {
+      "id": "cf1d6e5e9638",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/1vB88Q/protest-stoppar-manchester-uniteds-spelarbuss",
+      "guid": "https://www.svd.se/a/1vB88Q/protest-stoppar-manchester-uniteds-spelarbuss?utm_medium=rss",
+      "published_at": "2026-12-05T14:25:49+01:00",
+      "fetched_at": "2026-12-05T15:01:14+01:00",
+      "category": "sports",
+      "image_url": "https://akamai.vgc.no/v2/images/1888201f-98f9-3037-a915-10db7b5ef028?format=auto&s=e328844dbd154dae74d097c29625150195db9a94&w=1000",
+      "sv": {
+        "title": "Protest stoppar Manchester Uniteds spelarbuss",
+        "summary": "Arga Manchester United-supportrar har samlats utanför den krisande klubbens träningsanläggning och…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Protest stops Manchester United's player bus",
+        "summary": "Angry Manchester United supporters have gathered outside the struggling club's training ground and…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T15:01:23+01:00"
       }
     },
     {
@@ -5606,65 +5659,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T19:15:54+01:00"
-      }
-    },
-    {
-      "id": "8c121641e31c",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/sport/fotboll/orgryte-is/ordforanden-flydde-dramat-da-avgjorde-ois.be18f4a2-ec55-5a6a-91e1-aed84129ef19",
-      "guid": "be18f4a2-ec55-5a6a-91e1-aed84129ef19",
-      "published_at": "2026-11-29T19:13:38+01:00",
-      "fetched_at": "2026-11-29T19:45:49+01:00",
-      "category": "sports",
-      "feed_categories": [
-        "Örgryte IS",
-        "Tagg: Öis",
-        "Tagg: Tobias Sana"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/3a8033dd-7949-376c-a2fe-30880b6ed75b",
-      "sv": {
-        "title": "Ordföranden flydde dramat – då avgjorde Öis",
-        "summary": "Terje Johansson lämnade sin plats: ”Pustar ut nu”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The chair fled the drama – then Öis decided it",
-        "summary": "Terje Johansson left his post: ”Catching my breath now”"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T19:46:00+01:00"
-      }
-    },
-    {
-      "id": "fa15a9554e0a",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sport/hk-malmo-foll-tungt-i-toppmotet",
-      "guid": "b9f526b3-9462-4da1-a24b-411e6d53f9e7",
-      "published_at": "2026-11-29T19:04:01+01:00",
-      "fetched_at": "2026-11-29T19:05:59+01:00",
-      "category": "sports",
-      "image_url": "https://static.bonniernews.se/ba/9906814b-6605-49dc-b586-48d5e1297af1.jpeg?width=600",
-      "sv": {
-        "title": "HK Malmö föll tungt i toppmötet",
-        "summary": "HK Malmö hämtade upp sju målsunderläge och hade chans på seger över Kristianstad i toppmötet. Men skärpan infann sig inte i slutminuterna och hemmalaget föll med 28–31 (11–16).",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "HK Malmö lost heavily in the top clash",
-        "summary": "HK Malmö came back from seven goals down and had a chance to beat Kristianstad in the top clash. But the sharpness did not come in the final minutes and the home side lost 28–31 (11–16)."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T19:06:02+01:00"
       }
     }
   ]
