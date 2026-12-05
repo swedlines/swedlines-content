@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:01:23+01:00",
+  "generated_at": "2026-12-05T07:16:01+01:00",
   "count": 30,
   "stories": [
     {
@@ -946,6 +946,94 @@
       ]
     },
     {
+      "id": "856eff517fb8",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sr",
+        "di"
+      ],
+      "first_published_at": "2026-12-05T00:47:36+01:00",
+      "last_published_at": "2026-12-05T07:05:16+01:00",
+      "lead": {
+        "id": "856eff517fb8",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/8P6W8E/kallor-f16-plan-i-krasch-vid-hormuz",
+        "guid": "https://www.svd.se/a/8P6W8E/kallor-f16-plan-i-krasch-vid-hormuz?utm_medium=rss",
+        "published_at": "2026-12-05T00:47:36+01:00",
+        "fetched_at": "2026-12-05T01:01:26+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Källor: F16-plan i krasch vid Hormuz",
+          "summary": "Ett amerikanskt F16-plan kraschade under fredagen i samband med ett uppdrag vid Hormuzsundet, enligt…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Sources: F16 jet crashes near Hormuz",
+          "summary": "An American F16 jet crashed on Friday during a mission near the Strait of Hormuz, according to…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T01:01:31+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "157d1d85075a",
+          "source": "di",
+          "url": "https://www.di.se/live/stridsflygplan-har-stortat-vid-hormuzsundet",
+          "published_at": "2026-12-05T07:05:16+01:00",
+          "sv": {
+            "title": "Stridsflygplan har störtat vid Hormuzsundet"
+          },
+          "en": {
+            "title": "Fighter jet crashes near the Strait of Hormuz"
+          }
+        },
+        {
+          "id": "d16ffc49c950",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356730",
+          "published_at": "2026-12-05T05:08:00+01:00",
+          "sv": {
+            "title": "Uppgifter: Kraschat USA-flyg kan ha blivit nedskjutet"
+          },
+          "en": {
+            "title": "Reports: Crashed US aircraft may have been shot down"
+          }
+        },
+        {
+          "id": "9b76da2b265b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/OyQP9E/kallor-f16-plan-i-krasch-vid-hormuz",
+          "published_at": "2026-12-05T00:47:36+01:00",
+          "sv": {
+            "title": "Källor: F16-plan i krasch vid Hormuz"
+          },
+          "en": {
+            "title": "Sources: F16 jet crashes near Hormuz"
+          }
+        },
+        {
+          "id": "856eff517fb8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/8P6W8E/kallor-f16-plan-i-krasch-vid-hormuz",
+          "published_at": "2026-12-05T00:47:36+01:00",
+          "sv": {
+            "title": "Källor: F16-plan i krasch vid Hormuz"
+          },
+          "en": {
+            "title": "Sources: F16 jet crashes near Hormuz"
+          }
+        }
+      ]
+    },
+    {
       "id": "578800d2838b",
       "source_count": 4,
       "sources": [
@@ -1029,6 +1117,82 @@
           },
           "en": {
             "title": "Jysk recalls gnome – may contain asbestos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e5a68f752dea",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-05T07:10:37+01:00",
+      "last_published_at": "2026-12-05T07:10:45+01:00",
+      "lead": {
+        "id": "e5a68f752dea",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/8P6W3A/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
+        "guid": "https://www.aftonbladet.se/nyheter/a/8P6W3A/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade?utm_medium=rss",
+        "published_at": "2026-12-05T07:10:37+01:00",
+        "fetched_at": "2026-12-05T07:15:50+01:00",
+        "category": "science_tech",
+        "image_url": "https://akamai.vgc.no/v2/images/a598d386-bb35-3522-8d7d-d5266aee713e?format=auto&s=9b31313d69b5da4580a542420487b473b8687751&w=1000",
+        "sv": {
+          "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”",
+          "summary": "Ett par glas vin i veckan tycks inte förkorta livet, enligt en ny studie.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "How alcohol affects health – \"We were surprised\"",
+          "summary": "A couple of glasses of wine a week does not appear to shorten life, according to a new study."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T07:15:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c23282e5af65",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
+          "published_at": "2026-12-05T07:10:45+01:00",
+          "sv": {
+            "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”"
+          },
+          "en": {
+            "title": "How alcohol affects health – \"We were surprised\""
+          }
+        },
+        {
+          "id": "a98d55766173",
+          "source": "svd",
+          "url": "https://www.svd.se/a/kMRX49/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
+          "published_at": "2026-12-05T07:10:38+01:00",
+          "sv": {
+            "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”"
+          },
+          "en": {
+            "title": "How alcohol affects health – \"We were surprised\""
+          }
+        },
+        {
+          "id": "e5a68f752dea",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/8P6W3A/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
+          "published_at": "2026-12-05T07:10:37+01:00",
+          "sv": {
+            "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”"
+          },
+          "en": {
+            "title": "How alcohol affects health – \"We were surprised\""
           }
         }
       ]
@@ -1179,81 +1343,6 @@
           },
           "en": {
             "title": "Hostage drama at mine in Pakistan"
-          }
-        }
-      ]
-    },
-    {
-      "id": "856eff517fb8",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "sr"
-      ],
-      "first_published_at": "2026-12-05T00:47:36+01:00",
-      "last_published_at": "2026-12-05T05:08:00+01:00",
-      "lead": {
-        "id": "856eff517fb8",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/8P6W8E/kallor-f16-plan-i-krasch-vid-hormuz",
-        "guid": "https://www.svd.se/a/8P6W8E/kallor-f16-plan-i-krasch-vid-hormuz?utm_medium=rss",
-        "published_at": "2026-12-05T00:47:36+01:00",
-        "fetched_at": "2026-12-05T01:01:26+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Källor: F16-plan i krasch vid Hormuz",
-          "summary": "Ett amerikanskt F16-plan kraschade under fredagen i samband med ett uppdrag vid Hormuzsundet, enligt…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Sources: F16 jet crashes near Hormuz",
-          "summary": "An American F16 jet crashed on Friday during a mission near the Strait of Hormuz, according to…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T01:01:31+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d16ffc49c950",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9356730",
-          "published_at": "2026-12-05T05:08:00+01:00",
-          "sv": {
-            "title": "Uppgifter: Kraschat USA-flyg kan ha blivit nedskjutet"
-          },
-          "en": {
-            "title": "Reports: Crashed US aircraft may have been shot down"
-          }
-        },
-        {
-          "id": "9b76da2b265b",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/OyQP9E/kallor-f16-plan-i-krasch-vid-hormuz",
-          "published_at": "2026-12-05T00:47:36+01:00",
-          "sv": {
-            "title": "Källor: F16-plan i krasch vid Hormuz"
-          },
-          "en": {
-            "title": "Sources: F16 jet crashes near Hormuz"
-          }
-        },
-        {
-          "id": "856eff517fb8",
-          "source": "svd",
-          "url": "https://www.svd.se/a/8P6W8E/kallor-f16-plan-i-krasch-vid-hormuz",
-          "published_at": "2026-12-05T00:47:36+01:00",
-          "sv": {
-            "title": "Källor: F16-plan i krasch vid Hormuz"
-          },
-          "en": {
-            "title": "Sources: F16 jet crashes near Hormuz"
           }
         }
       ]
@@ -2582,69 +2671,6 @@
           },
           "en": {
             "title": "AI stocks plunge after reports about OpenAI"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b1c4eea39405",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-04T18:57:48+01:00",
-      "last_published_at": "2026-12-04T19:13:32+01:00",
-      "lead": {
-        "id": "b1c4eea39405",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/ezKm7M/ryssland-lavrov-leder-ryska-g20-delegation",
-        "guid": "https://www.aftonbladet.se/nyheter/a/ezKm7M/ryssland-lavrov-leder-ryska-g20-delegation?utm_medium=rss",
-        "published_at": "2026-12-04T18:57:48+01:00",
-        "fetched_at": "2026-12-04T19:01:10+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/7cbc830b-f655-3aed-9d8b-6286c31e24bd?format=auto&s=dcefe8a0553b8fef00bd259e88542cfeb7cf5f9e&w=1000",
-        "sv": {
-          "title": "Ryssland: Lavrov leder ryska G20-delegation",
-          "summary": "Rysslands president Vladimir Putin ser inte ut att åka till USA och delta i G20-mötet i Miami.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Russia: Lavrov leads Russian G20 delegation",
-          "summary": "Russian President Vladimir Putin does not appear set to travel to the US to attend the G20 meeting in Miami."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T19:01:18+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "935de4a23a90",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/ryssland-lavrov-leder-ryska-g20-delegation",
-          "published_at": "2026-12-04T19:13:32+01:00",
-          "sv": {
-            "title": "Ryssland: Lavrov leder ryska G20-delegation"
-          },
-          "en": {
-            "title": "Russia: Lavrov to lead Russian G20 delegation"
-          }
-        },
-        {
-          "id": "b1c4eea39405",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/ezKm7M/ryssland-lavrov-leder-ryska-g20-delegation",
-          "published_at": "2026-12-04T18:57:48+01:00",
-          "sv": {
-            "title": "Ryssland: Lavrov leder ryska G20-delegation"
-          },
-          "en": {
-            "title": "Russia: Lavrov leads Russian G20 delegation"
           }
         }
       ]
