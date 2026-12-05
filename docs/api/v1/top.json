@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-05T20:31:14+01:00",
+  "generated_at": "2026-12-05T20:46:36+01:00",
   "count": 30,
   "stories": [
     {
       "id": "4f1a23ab4a1b",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "tv4",
         "expressen",
         "aftonbladet",
         "sr",
+        "gp",
         "svd",
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-05T10:28:45+01:00",
-      "last_published_at": "2026-12-05T20:28:28+01:00",
+      "last_published_at": "2026-12-05T20:29:55+01:00",
       "lead": {
         "id": "4f1a23ab4a1b",
         "schema_version": 1,
@@ -45,6 +46,18 @@
         }
       },
       "items": [
+        {
+          "id": "79eab7ab986e",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80877",
+          "published_at": "2026-12-05T20:29:55+01:00",
+          "sv": {
+            "title": "Nidal Hasan avrättad"
+          },
+          "en": {
+            "title": "Nidal Hasan executed"
+          }
+        },
         {
           "id": "3272f92f00db",
           "source": "sydsvenskan",
@@ -79,6 +92,18 @@
           },
           "en": {
             "title": "Notable execution in Texas carried out"
+          }
+        },
+        {
+          "id": "b8bd8bfb78e0",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/massmordaren-nidal-hasan-avrattad-forsta-arkebuseringen-pa-decennier.e1003567-40e5-55cd-b606-8e590b36c40e",
+          "published_at": "2026-12-05T20:25:58+01:00",
+          "sv": {
+            "title": "Första arkebuseringen på årtionden"
+          },
+          "en": {
+            "title": "First shooting execution in decades"
           }
         },
         {
@@ -266,6 +291,131 @@
           },
           "en": {
             "title": "Thand Ringqvist: Budget negotiations ongoing this weekend"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1e09ba2c8841",
+      "source_count": 5,
+      "sources": [
+        "expressen",
+        "svd",
+        "aftonbladet",
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-05T20:21:53+01:00",
+      "last_published_at": "2026-12-05T20:42:31+01:00",
+      "lead": {
+        "id": "1e09ba2c8841",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
+        "published_at": "2026-12-05T20:21:53+01:00",
+        "fetched_at": "2026-12-05T20:31:01+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Regeringen överens",
+          "summary": "Svantessons besked till Aftonbladet om budgeten",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Government agrees",
+          "summary": "Svantesson's statement to Aftonbladet about the budget"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T20:31:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "5ae7edbca0a5",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/svantesson-regeringen-overens-om-budgeten",
+          "published_at": "2026-12-05T20:42:31+01:00",
+          "sv": {
+            "title": "Svantesson: Regeringen överens om budgeten"
+          },
+          "en": {
+            "title": "Svantesson: Government agrees on budget"
+          }
+        },
+        {
+          "id": "56cb174aa1ea",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/elisabeth-svantesson-regeringen-overens-om-ny-budget",
+          "published_at": "2026-12-05T20:36:07+01:00",
+          "sv": {
+            "title": "Elisabeth Svantesson: Regeringen överens om ny budget"
+          },
+          "en": {
+            "title": "Elisabeth Svantesson: Government agrees on new budget"
+          }
+        },
+        {
+          "id": "ec6d428bceda",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/svantesson-regeringen-overens-om-budget",
+          "published_at": "2026-12-05T20:28:45+01:00",
+          "sv": {
+            "title": "Svantesson: Regeringen överens om budget"
+          },
+          "en": {
+            "title": "Svantesson: Government agrees on budget"
+          }
+        },
+        {
+          "id": "645ec6a8b6d9",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/WmOXRk/svantesson-regeringen-overens-om-budget",
+          "published_at": "2026-12-05T20:28:45+01:00",
+          "sv": {
+            "title": "Svantesson: Regeringen överens om budget"
+          },
+          "en": {
+            "title": "Svantesson: Government agrees on budget"
+          }
+        },
+        {
+          "id": "26431239b6de",
+          "source": "svd",
+          "url": "https://www.svd.se/a/nLAlQm/svantesson-regeringen-overens-om-budget",
+          "published_at": "2026-12-05T20:28:45+01:00",
+          "sv": {
+            "title": "Svantesson: Regeringen överens om budget"
+          },
+          "en": {
+            "title": "Svantesson: Government agrees on budget"
+          }
+        },
+        {
+          "id": "f4877828c460",
+          "source": "svd",
+          "url": "https://www.svd.se/a/0p33lG?pinnedEntry=80876",
+          "published_at": "2026-12-05T20:22:55+01:00",
+          "sv": {
+            "title": "Regeringen överens om budget"
+          },
+          "en": {
+            "title": "Government agrees on budget"
+          }
+        },
+        {
+          "id": "1e09ba2c8841",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
+          "published_at": "2026-12-05T20:21:53+01:00",
+          "sv": {
+            "title": "Regeringen överens"
+          },
+          "en": {
+            "title": "Government agrees"
           }
         }
       ]
@@ -599,106 +749,6 @@
           },
           "en": {
             "title": "Chalmers closes building again – new case of scabies"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1e09ba2c8841",
-      "source_count": 4,
-      "sources": [
-        "expressen",
-        "svd",
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-05T20:21:53+01:00",
-      "last_published_at": "2026-12-05T20:28:45+01:00",
-      "lead": {
-        "id": "1e09ba2c8841",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
-        "published_at": "2026-12-05T20:21:53+01:00",
-        "fetched_at": "2026-12-05T20:31:01+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Regeringen överens",
-          "summary": "Svantessons besked till Aftonbladet om budgeten",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Government agrees",
-          "summary": "Svantesson's statement to Aftonbladet about the budget"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T20:31:10+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ec6d428bceda",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/svantesson-regeringen-overens-om-budget",
-          "published_at": "2026-12-05T20:28:45+01:00",
-          "sv": {
-            "title": "Svantesson: Regeringen överens om budget"
-          },
-          "en": {
-            "title": "Svantesson: Government agrees on budget"
-          }
-        },
-        {
-          "id": "645ec6a8b6d9",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/WmOXRk/svantesson-regeringen-overens-om-budget",
-          "published_at": "2026-12-05T20:28:45+01:00",
-          "sv": {
-            "title": "Svantesson: Regeringen överens om budget"
-          },
-          "en": {
-            "title": "Svantesson: Government agrees on budget"
-          }
-        },
-        {
-          "id": "26431239b6de",
-          "source": "svd",
-          "url": "https://www.svd.se/a/nLAlQm/svantesson-regeringen-overens-om-budget",
-          "published_at": "2026-12-05T20:28:45+01:00",
-          "sv": {
-            "title": "Svantesson: Regeringen överens om budget"
-          },
-          "en": {
-            "title": "Svantesson: Government agrees on budget"
-          }
-        },
-        {
-          "id": "f4877828c460",
-          "source": "svd",
-          "url": "https://www.svd.se/a/0p33lG?pinnedEntry=80876",
-          "published_at": "2026-12-05T20:22:55+01:00",
-          "sv": {
-            "title": "Regeringen överens om budget"
-          },
-          "en": {
-            "title": "Government agrees on budget"
-          }
-        },
-        {
-          "id": "1e09ba2c8841",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
-          "published_at": "2026-12-05T20:21:53+01:00",
-          "sv": {
-            "title": "Regeringen överens"
-          },
-          "en": {
-            "title": "Government agrees"
           }
         }
       ]
@@ -1653,88 +1703,64 @@
       ]
     },
     {
-      "id": "8707ce038246",
-      "source_count": 3,
+      "id": "a25603ec6dd5",
+      "source_count": 2,
       "sources": [
-        "expressen",
-        "svt",
-        "aftonbladet"
+        "aftonbladet",
+        "svt"
       ],
-      "first_published_at": "2026-12-05T08:11:11+01:00",
-      "last_published_at": "2026-12-05T08:43:03+01:00",
+      "first_published_at": "2026-12-05T20:17:15+01:00",
+      "last_published_at": "2026-12-05T20:21:22+01:00",
       "lead": {
-        "id": "8707ce038246",
+        "id": "a25603ec6dd5",
         "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=680bb8f3-0f69-4401-8e2f-f3ce2ce38b87",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=680bb8f3-0f69-4401-8e2f-f3ce2ce38b87",
-        "published_at": "2026-12-05T08:11:11+01:00",
-        "fetched_at": "2026-12-05T08:15:49+01:00",
-        "category": "sweden",
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/LonX5p/svantesson-regeringen-overrens",
+        "guid": "https://www.aftonbladet.se/nyheter/a/LonX5p/svantesson-regeringen-overrens?utm_medium=rss",
+        "published_at": "2026-12-05T20:17:15+01:00",
+        "fetched_at": "2026-12-05T20:45:49+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/d3956ddd-af61-3347-aa91-3bef7adf9f87?format=auto&s=95521ae5e743eda4da606e8c7780abf0e02ce44f&w=1000",
         "sv": {
-          "title": "Lastbil i brand – en död vid rastplats på E4",
-          "summary": "En död vid rastplats på E4",
+          "title": "Svantesson (M): Regeringen överens om budgeten",
+          "summary": "Svantesson (M): ”Goda förutsättningar”",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Truck on fire – one dead at E4 rest area",
-          "summary": "One dead at E4 rest area"
+          "title": "Svantesson (M): Government agrees on budget",
+          "summary": "Svantesson (M): \"Good prospects\""
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T08:15:55+01:00"
+          "translated_at": "2026-12-05T20:46:13+01:00"
         }
       },
       "items": [
         {
-          "id": "bae3e45a961e",
+          "id": "98396dc45d8f",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
+          "published_at": "2026-12-05T20:21:22+01:00",
+          "sv": {
+            "title": "Regeringen överens om budget"
+          },
+          "en": {
+            "title": "Government agrees on budget"
+          }
+        },
+        {
+          "id": "a25603ec6dd5",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/mMBWR4/en-dod-efter-brand-i-lastbil-pa-e4",
-          "published_at": "2026-12-05T08:43:03+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/LonX5p/svantesson-regeringen-overrens",
+          "published_at": "2026-12-05T20:17:15+01:00",
           "sv": {
-            "title": "En död efter brand i lastbil på E4"
+            "title": "Svantesson (M): Regeringen överens om budgeten"
           },
           "en": {
-            "title": "One dead after truck fire on E4"
-          }
-        },
-        {
-          "id": "62923c500eca",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/ost/en-dod-efter-brand-i-lastbil-i-linkoping",
-          "published_at": "2026-12-05T08:18:18+01:00",
-          "sv": {
-            "title": "En död efter brand i lastbil i Linköping"
-          },
-          "en": {
-            "title": "One dead after truck fire in Linköping"
-          }
-        },
-        {
-          "id": "491759fc44e7",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/ost/man-dod-efter-brand-i-lastbil-i-linkoping",
-          "published_at": "2026-12-05T08:18:18+01:00",
-          "sv": {
-            "title": "Man död efter brand i lastbil i Linköping"
-          },
-          "en": {
-            "title": "Man dies after truck fire in Linköping"
-          }
-        },
-        {
-          "id": "8707ce038246",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=680bb8f3-0f69-4401-8e2f-f3ce2ce38b87",
-          "published_at": "2026-12-05T08:11:11+01:00",
-          "sv": {
-            "title": "Lastbil i brand – en död vid rastplats på E4"
-          },
-          "en": {
-            "title": "Truck on fire – one dead at E4 rest area"
+            "title": "Svantesson (M): Government agrees on budget"
           }
         }
       ]
