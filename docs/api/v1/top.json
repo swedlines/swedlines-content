@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:31:12+01:00",
+  "generated_at": "2026-12-05T15:45:57+01:00",
   "count": 30,
   "stories": [
     {
@@ -993,6 +993,81 @@
       ]
     },
     {
+      "id": "a8435206e880",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-05T14:57:44+01:00",
+      "last_published_at": "2026-12-05T15:33:35+01:00",
+      "lead": {
+        "id": "a8435206e880",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3d7cab06-741e-460d-86ab-fae4cc066412",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d7cab06-741e-460d-86ab-fae4cc066412",
+        "published_at": "2026-12-05T14:57:44+01:00",
+        "fetched_at": "2026-12-05T15:01:14+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Skärmflygolycka i Kungsbacka",
+          "summary": "Man till sjukhus efter olycka utanför Kungsbacka",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Paragliding accident in Kungsbacka",
+          "summary": "Man taken to hospital after accident outside Kungsbacka"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T15:01:23+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9fb0134b9747",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/skarmflygare-till-sjukhus-efter-olycka",
+          "published_at": "2026-12-05T15:33:35+01:00",
+          "sv": {
+            "title": "Skärmflygare till sjukhus efter olycka"
+          },
+          "en": {
+            "title": "Paraglider taken to hospital after accident"
+          }
+        },
+        {
+          "id": "e0321bb3945c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/536kl1/skarmflygare-till-sjukhus-efter-olycka",
+          "published_at": "2026-12-05T15:22:16+01:00",
+          "sv": {
+            "title": "Skärmflygare till sjukhus efter olycka"
+          },
+          "en": {
+            "title": "Paraglider taken to hospital after accident"
+          }
+        },
+        {
+          "id": "a8435206e880",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3d7cab06-741e-460d-86ab-fae4cc066412",
+          "published_at": "2026-12-05T14:57:44+01:00",
+          "sv": {
+            "title": "Skärmflygolycka i Kungsbacka"
+          },
+          "en": {
+            "title": "Paragliding accident in Kungsbacka"
+          }
+        }
+      ]
+    },
+    {
       "id": "2ad0e3bb0e46",
       "source_count": 3,
       "sources": [
@@ -1395,31 +1470,32 @@
       ]
     },
     {
-      "id": "a8435206e880",
+      "id": "cf1d6e5e9638",
       "source_count": 2,
       "sources": [
-        "expressen",
-        "aftonbladet"
+        "svd",
+        "sydsvenskan"
       ],
-      "first_published_at": "2026-12-05T14:57:44+01:00",
-      "last_published_at": "2026-12-05T15:22:16+01:00",
+      "first_published_at": "2026-12-05T14:25:49+01:00",
+      "last_published_at": "2026-12-05T15:36:27+01:00",
       "lead": {
-        "id": "a8435206e880",
+        "id": "cf1d6e5e9638",
         "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3d7cab06-741e-460d-86ab-fae4cc066412",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d7cab06-741e-460d-86ab-fae4cc066412",
-        "published_at": "2026-12-05T14:57:44+01:00",
+        "source": "svd",
+        "url": "https://www.svd.se/a/1vB88Q/protest-stoppar-manchester-uniteds-spelarbuss",
+        "guid": "https://www.svd.se/a/1vB88Q/protest-stoppar-manchester-uniteds-spelarbuss?utm_medium=rss",
+        "published_at": "2026-12-05T14:25:49+01:00",
         "fetched_at": "2026-12-05T15:01:14+01:00",
-        "category": "sweden",
+        "category": "sports",
+        "image_url": "https://akamai.vgc.no/v2/images/1888201f-98f9-3037-a915-10db7b5ef028?format=auto&s=e328844dbd154dae74d097c29625150195db9a94&w=1000",
         "sv": {
-          "title": "Skärmflygolycka i Kungsbacka",
-          "summary": "Man till sjukhus efter olycka utanför Kungsbacka",
+          "title": "Protest stoppar Manchester Uniteds spelarbuss",
+          "summary": "Arga Manchester United-supportrar har samlats utanför den krisande klubbens träningsanläggning och…",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Paragliding accident in Kungsbacka",
-          "summary": "Man taken to hospital after accident outside Kungsbacka"
+          "title": "Protest stops Manchester United's player bus",
+          "summary": "Angry Manchester United supporters have gathered outside the struggling club's training ground and…"
         },
         "translation": {
           "status": "done",
@@ -1431,27 +1507,27 @@
       },
       "items": [
         {
-          "id": "e0321bb3945c",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/536kl1/skarmflygare-till-sjukhus-efter-olycka",
-          "published_at": "2026-12-05T15:22:16+01:00",
+          "id": "53191c2548cd",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/manchester-uniteds-match-skjuts-upp-efter-protest",
+          "published_at": "2026-12-05T15:36:27+01:00",
           "sv": {
-            "title": "Skärmflygare till sjukhus efter olycka"
+            "title": "Manchester Uniteds match skjuts upp efter protest"
           },
           "en": {
-            "title": "Paraglider taken to hospital after accident"
+            "title": "Manchester United match postponed after protest"
           }
         },
         {
-          "id": "a8435206e880",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3d7cab06-741e-460d-86ab-fae4cc066412",
-          "published_at": "2026-12-05T14:57:44+01:00",
+          "id": "cf1d6e5e9638",
+          "source": "svd",
+          "url": "https://www.svd.se/a/1vB88Q/protest-stoppar-manchester-uniteds-spelarbuss",
+          "published_at": "2026-12-05T14:25:49+01:00",
           "sv": {
-            "title": "Skärmflygolycka i Kungsbacka"
+            "title": "Protest stoppar Manchester Uniteds spelarbuss"
           },
           "en": {
-            "title": "Paragliding accident in Kungsbacka"
+            "title": "Protest stops Manchester United's player bus"
           }
         }
       ]
@@ -2304,84 +2380,6 @@
           },
           "en": {
             "title": "Major brawl in Möllevången – man cut"
-          }
-        }
-      ]
-    },
-    {
-      "id": "4111b3084bd3",
-      "source_count": 2,
-      "sources": [
-        "gp",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-05T06:01:02+01:00",
-      "last_published_at": "2026-12-05T06:50:19+01:00",
-      "lead": {
-        "id": "4111b3084bd3",
-        "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/politik/fortroendet-for-magdalena-andersson-rasar-kris-i-socialdemokraterna.a54102b0-02b6-546b-94c7-34e5cc23464d",
-        "guid": "a54102b0-02b6-546b-94c7-34e5cc23464d",
-        "published_at": "2026-12-05T06:01:02+01:00",
-        "fetched_at": "2026-12-05T06:15:46+01:00",
-        "category": "politics",
-        "feed_categories": [
-          "Politik",
-          "Tagg: Magdalena Andersson",
-          "Tagg: Ulf Kristersson",
-          "Tagg: GP/Novus",
-          "Tagg: Jonas Hinnfors",
-          "Tagg: Elisabeth Thand Ringqvist",
-          "Tagg: Novus",
-          "Tagg: Socialdemokraterna",
-          "Tagg: Centerpartiet",
-          "Tagg: Nooshi Dadgostar",
-          "Tagg: Politik",
-          "Tagg: Regering och riksdag",
-          "Tagg: Svensk politik"
-        ],
-        "image_url": "https://vcdn.polarismedia.no/8f8fbce8-483f-31a5-a78a-dd21129b99f0",
-        "sv": {
-          "title": "Kris i S – förtroendet rasar för Magdalena Andersson",
-          "summary": "Så har partiledarna påverkats av regeringsbildningen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Crisis in the S – trust plummets for Magdalena Andersson",
-          "summary": "This is how party leaders have been affected by the government formation."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T06:16:01+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "92f1e8316a7f",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/fortroendet-for-andersson-s-stortdyker-",
-          "published_at": "2026-12-05T06:50:19+01:00",
-          "sv": {
-            "title": "Förtroendet för Andersson (S) störtdyker"
-          },
-          "en": {
-            "title": "Trust in Andersson (S) plummets"
-          }
-        },
-        {
-          "id": "4111b3084bd3",
-          "source": "gp",
-          "url": "https://www.gp.se/politik/fortroendet-for-magdalena-andersson-rasar-kris-i-socialdemokraterna.a54102b0-02b6-546b-94c7-34e5cc23464d",
-          "published_at": "2026-12-05T06:01:02+01:00",
-          "sv": {
-            "title": "Kris i S – förtroendet rasar för Magdalena Andersson"
-          },
-          "en": {
-            "title": "Crisis in the S – trust plummets for Magdalena Andersson"
           }
         }
       ]

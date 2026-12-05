@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T15:31:12+01:00",
+  "generated_at": "2026-12-05T15:45:57+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9fb0134b9747",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/skarmflygare-till-sjukhus-efter-olycka",
+      "guid": "b46f60d3-6ddd-41f3-b81c-c3e5df737fd3",
+      "published_at": "2026-12-05T15:33:35+01:00",
+      "fetched_at": "2026-12-05T15:45:52+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Skärmflygare till sjukhus efter olycka",
+        "summary": "En skärmflygare har förts till sjukhus efter att han kraschat vid ett berg utanför Kungsbacka, rapporterar flera medier.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Paraglider taken to hospital after accident",
+        "summary": "A paraglider has been taken to hospital after crashing at a mountain outside Kungsbacka, according to several media outlets."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T15:45:55+01:00"
+      }
+    },
     {
       "id": "e0321bb3945c",
       "schema_version": 1,
@@ -5454,33 +5480,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T12:15:50+01:00"
-      }
-    },
-    {
-      "id": "3f56c6ccaccb",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/kMR65j/har-far-tonvis-med-gamla-klader-en-andra-chans",
-      "guid": "https://www.aftonbladet.se/nyheter/a/kMR65j/har-far-tonvis-med-gamla-klader-en-andra-chans?utm_medium=rss",
-      "published_at": "2026-11-30T12:00:15+01:00",
-      "fetched_at": "2026-11-30T12:01:19+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/65dcca8e-a9bd-3553-8d43-841e429e8ccc?format=auto&s=004c952b92984f6674bdea59de64e3d6ecb71cf8&w=1000",
-      "sv": {
-        "title": "Här får tonvis med gamla kläder en andra chans",
-        "summary": "Svenskarnas konsumtion av kläder och skor ökar och lämnar efter sig gigantiska berg av textilavfall.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Here tonnes of old clothes get a second chance",
-        "summary": "Swedes' consumption of clothing and footwear is rising, leaving behind gigantic mountains of textile waste."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T12:01:27+01:00"
       }
     }
   ]
