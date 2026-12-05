@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T12:31:00+01:00",
+  "generated_at": "2026-12-05T12:45:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c1003f602d58",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9356805",
+      "guid": "rss:sr.se/article/9356805",
+      "published_at": "2026-12-05T12:41:00+01:00",
+      "fetched_at": "2026-12-05T12:45:41+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Attacker mot public service-bolag och bostadshus i Kyjiv",
+        "summary": "Under natten har Ryssland genomfört omfattande attacker med drönare och ballistiska robotar mot den ukrainska huvudstaden. Ett av målen var lokaler som tillhör det ukrainska public service-bolaget Suspilne. ”Fönster är krossade, utrustning och arbetsplatser skadade.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Attacks hit public broadcaster and residential buildings in Kyiv",
+        "summary": "Overnight, Russia carried out extensive attacks with drones and ballistic missiles against the Ukrainian capital. One of the targets was premises belonging to the Ukrainian public service broadcaster Suspilne. \"Windows are smashed, equipment and workplaces damaged."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T12:45:47+01:00"
+      }
+    },
     {
       "id": "93f4a79a6afa",
       "schema_version": 1,
@@ -5309,33 +5335,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T09:15:54+01:00"
-      }
-    },
-    {
-      "id": "96948cad6d2d",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/ryssland-ukraina-anfoll-fran-albanska-hamnar",
-      "guid": "1b5507f9-5b56-48a3-b720-8eef88d3ca2c",
-      "published_at": "2026-12-03T08:58:22+01:00",
-      "fetched_at": "2026-12-03T09:01:17+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/9be70f88-7625-4392-bfc3-d9e32ea581fe.jpg?width=600",
-      "sv": {
-        "title": "Ryssland: Ukraina anföll från albanska hamnar",
-        "summary": "Ryssland anklagar Natolandet Albanien för att ha stått värd åt ukrainska styrkor i samband med attackerna mot ryska fartyg i östra Libyen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Russia: Ukraine attacked from Albanian ports",
-        "summary": "Russia accuses NATO member Albania of hosting Ukrainian forces in connection with the attacks on Russian ships in eastern Libya."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T09:01:29+01:00"
       }
     }
   ]
