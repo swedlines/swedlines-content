@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T02:15:51+01:00",
+  "generated_at": "2026-12-05T02:31:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "56c6964bdd94",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9356723",
+      "guid": "rss:sr.se/article/9356723",
+      "published_at": "2026-12-05T02:14:00+01:00",
+      "fetched_at": "2026-12-05T02:30:53+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Gisslandrama vid gruva i Pakistan",
+        "summary": "I Pakistan har gisslan tagits vid en attack mot en gruva i den sydvästra provinsen Baluchistan. Bland de tillfångatagna finns utländska medborgare, enligt lokala myndigheter. Attacken riktades mot ett stort koppar- och guldprojektet som delvis ägs av det kanadensiska bolaget Barrick Mining.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Hostage drama at mine in Pakistan",
+        "summary": "In Pakistan, hostages have been taken in an attack on a mine in the southwestern province of Baluchistan. Among those captured are foreign nationals, according to local authorities. The attack targeted a large copper and gold project partly owned by the Canadian company Barrick Mining."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T02:30:59+01:00"
+      }
+    },
     {
       "id": "12ff5898f594",
       "schema_version": 1,
@@ -5353,32 +5379,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T16:45:48+01:00"
-      }
-    },
-    {
-      "id": "b1d47dcea57a",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/kritiken-nya-regeringen-ar-for-stor",
-      "guid": "https://www.expressen.se/nyheter/politik/kritiken-nya-regeringen-ar-for-stor/",
-      "published_at": "2026-12-04T16:19:29+01:00",
-      "fetched_at": "2026-12-04T16:31:10+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Kritiken: Nya regeringen är för stor",
-        "summary": "Den nya regeringen är med sina 25 ministrar Sveriges största någonsin. Kanske till och med för stor? I alla fall om man frågar Timbrotopparna Adam Danieli och Andreas Johansson Heinö. – Det blir fjantigt att ha en barnminister, säger Danieli.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Critics: New government is too big",
-        "summary": "The new government, with its 25 ministers, is the largest in Sweden's history. Perhaps even too large? At least that is the view of Timbro's Adam Danieli and Andreas Johansson Heinö. – It will be silly to have a minister for children, says Danieli."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T16:31:17+01:00"
       }
     }
   ]
