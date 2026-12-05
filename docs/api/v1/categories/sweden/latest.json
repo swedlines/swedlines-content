@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T05:45:55+01:00",
+  "generated_at": "2026-12-05T06:01:24+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8c72d4f2e0cc",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=87881172-6248-4e12-9e37-ba123b72ab04",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=87881172-6248-4e12-9e37-ba123b72ab04",
+      "published_at": "2026-12-05T05:41:52+01:00",
+      "fetched_at": "2026-12-05T06:01:14+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Nytt skabbfall på Chalmers",
+        "summary": "Byggnad på högskolan stängs",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New scabies outbreak at Chalmers",
+        "summary": "Building at the university closed"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T06:01:21+01:00"
+      }
+    },
     {
       "id": "44aced11f1e5",
       "schema_version": 1,
@@ -5439,33 +5465,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T23:52:32+01:00"
-      }
-    },
-    {
-      "id": "32fa6e1801ce",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/bknzMq/kvinna-allvarligt-skadad-i-brand-pa-boende",
-      "guid": "https://www.aftonbladet.se/nyheter/a/bknzMq/kvinna-allvarligt-skadad-i-brand-pa-boende?utm_medium=rss",
-      "published_at": "2026-11-29T20:12:38+01:00",
-      "fetched_at": "2026-11-29T20:15:39+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/6345f251-b920-381d-b1c9-bc35e72fa4c1?format=auto&s=1f474a852b271ccbed985536cf3788cbf479609a&w=1000",
-      "sv": {
-        "title": "Kvinna allvarligt skadad i brand på boende",
-        "summary": "En kvinna har skadats allvarligt i en brand på ett boende i Ljungby kommun.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Woman seriously injured in fire at housing facility",
-        "summary": "A woman has been seriously injured in a fire at a housing facility in Ljungby municipality."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T20:15:46+01:00"
       }
     }
   ]
