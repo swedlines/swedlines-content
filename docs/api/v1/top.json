@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:01:24+01:00",
+  "generated_at": "2026-12-05T19:15:50+01:00",
   "count": 30,
   "stories": [
     {
@@ -564,6 +564,106 @@
       ]
     },
     {
+      "id": "56c6964bdd94",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "svt",
+        "di"
+      ],
+      "first_published_at": "2026-12-05T02:14:00+01:00",
+      "last_published_at": "2026-12-05T19:06:23+01:00",
+      "lead": {
+        "id": "56c6964bdd94",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9356723",
+        "guid": "rss:sr.se/article/9356723",
+        "published_at": "2026-12-05T02:14:00+01:00",
+        "fetched_at": "2026-12-05T02:30:53+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Gisslandrama vid gruva i Pakistan",
+          "summary": "I Pakistan har gisslan tagits vid en attack mot en gruva i den sydvästra provinsen Baluchistan. Bland de tillfångatagna finns utländska medborgare, enligt lokala myndigheter. Attacken riktades mot ett stort koppar- och guldprojektet som delvis ägs av det kanadensiska bolaget Barrick Mining.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Hostage drama at mine in Pakistan",
+          "summary": "In Pakistan, hostages have been taken in an attack on a mine in the southwestern province of Baluchistan. Among those captured are foreign nationals, according to local authorities. The attack targeted a large copper and gold project partly owned by the Canadian company Barrick Mining."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T02:30:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8319f5ee4b12",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/yzRJ1r/gruvattack-i-pakistan-flera-doda-under-fritagning",
+          "published_at": "2026-12-05T19:06:23+01:00",
+          "sv": {
+            "title": "Gruvattack i Pakistan: Flera döda under fritagning"
+          },
+          "en": {
+            "title": "Mine attack in Pakistan: several dead during rescue operation"
+          }
+        },
+        {
+          "id": "23133fe37ba9",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/flera-doda-i-gruvattack-i-pakistan",
+          "published_at": "2026-12-05T09:26:26+01:00",
+          "sv": {
+            "title": "Flera döda i gruvattack i Pakistan"
+          },
+          "en": {
+            "title": "Several dead in mine attack in Pakistan"
+          }
+        },
+        {
+          "id": "9c3c4b5e24df",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/gruvattack-i-pakistan-flera-gisslantagna",
+          "published_at": "2026-12-05T05:35:10+01:00",
+          "sv": {
+            "title": "Gruvattack i Pakistan – flera gisslantagna"
+          },
+          "en": {
+            "title": "Mine attack in Pakistan – several hostages taken"
+          }
+        },
+        {
+          "id": "991c2207254b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJlPXJ/gruvattack-i-pakistan-flera-gisslantagna",
+          "published_at": "2026-12-05T05:29:34+01:00",
+          "sv": {
+            "title": "Gruvattack i Pakistan – flera gisslantagna"
+          },
+          "en": {
+            "title": "Mine attack in Pakistan – several taken hostage"
+          }
+        },
+        {
+          "id": "56c6964bdd94",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356723",
+          "published_at": "2026-12-05T02:14:00+01:00",
+          "sv": {
+            "title": "Gisslandrama vid gruva i Pakistan"
+          },
+          "en": {
+            "title": "Hostage drama at mine in Pakistan"
+          }
+        }
+      ]
+    },
+    {
       "id": "e5a68f752dea",
       "source_count": 4,
       "sources": [
@@ -824,94 +924,6 @@
           },
           "en": {
             "title": "Michael Waltz becomes the White House's new press secretary"
-          }
-        }
-      ]
-    },
-    {
-      "id": "56c6964bdd94",
-      "source_count": 4,
-      "sources": [
-        "sr",
-        "aftonbladet",
-        "svt",
-        "di"
-      ],
-      "first_published_at": "2026-12-05T02:14:00+01:00",
-      "last_published_at": "2026-12-05T09:26:26+01:00",
-      "lead": {
-        "id": "56c6964bdd94",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9356723",
-        "guid": "rss:sr.se/article/9356723",
-        "published_at": "2026-12-05T02:14:00+01:00",
-        "fetched_at": "2026-12-05T02:30:53+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Gisslandrama vid gruva i Pakistan",
-          "summary": "I Pakistan har gisslan tagits vid en attack mot en gruva i den sydvästra provinsen Baluchistan. Bland de tillfångatagna finns utländska medborgare, enligt lokala myndigheter. Attacken riktades mot ett stort koppar- och guldprojektet som delvis ägs av det kanadensiska bolaget Barrick Mining.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Hostage drama at mine in Pakistan",
-          "summary": "In Pakistan, hostages have been taken in an attack on a mine in the southwestern province of Baluchistan. Among those captured are foreign nationals, according to local authorities. The attack targeted a large copper and gold project partly owned by the Canadian company Barrick Mining."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T02:30:59+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "23133fe37ba9",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/flera-doda-i-gruvattack-i-pakistan",
-          "published_at": "2026-12-05T09:26:26+01:00",
-          "sv": {
-            "title": "Flera döda i gruvattack i Pakistan"
-          },
-          "en": {
-            "title": "Several dead in mine attack in Pakistan"
-          }
-        },
-        {
-          "id": "9c3c4b5e24df",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/gruvattack-i-pakistan-flera-gisslantagna",
-          "published_at": "2026-12-05T05:35:10+01:00",
-          "sv": {
-            "title": "Gruvattack i Pakistan – flera gisslantagna"
-          },
-          "en": {
-            "title": "Mine attack in Pakistan – several hostages taken"
-          }
-        },
-        {
-          "id": "991c2207254b",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/dJlPXJ/gruvattack-i-pakistan-flera-gisslantagna",
-          "published_at": "2026-12-05T05:29:34+01:00",
-          "sv": {
-            "title": "Gruvattack i Pakistan – flera gisslantagna"
-          },
-          "en": {
-            "title": "Mine attack in Pakistan – several taken hostage"
-          }
-        },
-        {
-          "id": "56c6964bdd94",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9356723",
-          "published_at": "2026-12-05T02:14:00+01:00",
-          "sv": {
-            "title": "Gisslandrama vid gruva i Pakistan"
-          },
-          "en": {
-            "title": "Hostage drama at mine in Pakistan"
           }
         }
       ]
