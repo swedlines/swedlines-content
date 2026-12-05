@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T07:16:01+01:00",
+  "generated_at": "2026-12-05T07:31:10+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2ae9b28a743a",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/ost/man-pakord-i-linkoping-vardas-for-livshotande-skador",
+      "guid": "https://www.svt.se/nyheter/lokalt/ost/man-pakord-i-linkoping-vardas-for-livshotande-skador",
+      "published_at": "2026-12-05T07:26:48+01:00",
+      "fetched_at": "2026-12-05T07:30:57+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man påkörd i Linköping – vårdas för livshotande skador",
+        "summary": "En man i 30-årsåldern blev påkörd av en personbil under fredagsnatten. Enligt Corren vårdas han på intensivvårdsavdelningen och tillståndet är kritiskt.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man hit by car in Linköping – treated for life-threatening injuries",
+        "summary": "A man in his 30s was hit by a passenger car during Friday night. According to Corren, he is being treated in the intensive care unit and his condition is critical."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T07:31:08+01:00"
+      }
+    },
     {
       "id": "e5f26ba76b09",
       "schema_version": 1,
@@ -5367,33 +5393,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T11:01:24+01:00"
-      }
-    },
-    {
-      "id": "ebf41847369a",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/8P6pM2/valkusk-i-borlange-tva-personer-misstankta",
-      "guid": "https://www.aftonbladet.se/nyheter/a/8P6pM2/valkusk-i-borlange-tva-personer-misstankta?utm_medium=rss",
-      "published_at": "2026-12-01T10:40:10+01:00",
-      "fetched_at": "2026-12-01T10:45:59+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/28de61c4-f2b0-3157-b060-5152bed26e1e?format=auto&s=bedfba5fabcb5f97850f193e9f29444452491fc9&w=1000",
-      "sv": {
-        "title": "Åklagaren: Närmaste veckorna avgörande i valfuskutredningen",
-        "summary": "Närmaste veckorna avgörande i utredningen",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Prosecutor: Coming weeks decisive in election fraud investigation",
-        "summary": "Coming weeks decisive in the investigation"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T10:46:07+01:00"
       }
     }
   ]
