@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-05T08:31:16+01:00",
+  "generated_at": "2026-12-05T08:46:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bae3e45a961e",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/mMBWR4/en-dod-efter-brand-i-lastbil-pa-e4",
+      "guid": "https://www.aftonbladet.se/nyheter/a/mMBWR4/en-dod-efter-brand-i-lastbil-pa-e4?utm_medium=rss",
+      "published_at": "2026-12-05T08:43:03+01:00",
+      "fetched_at": "2026-12-05T08:45:55+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "En död efter brand i lastbil på E4",
+        "summary": "En person har avlidit efter en brand i en parkerad lastbil på en rastplats vid E4 utanför…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "One dead after truck fire on E4",
+        "summary": "One person has died after a fire in a parked truck at a rest stop by the E4 outside…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T08:46:01+01:00"
+      }
+    },
+    {
+      "id": "62923c500eca",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/ost/en-dod-efter-brand-i-lastbil-i-linkoping",
+      "guid": "https://www.svt.se/nyheter/lokalt/ost/en-dod-efter-brand-i-lastbil-i-linkoping",
+      "published_at": "2026-12-05T08:18:18+01:00",
+      "fetched_at": "2026-12-05T08:45:52+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "En död efter brand i lastbil i Linköping",
+        "summary": "En parkerad lastbil vid E4 fattade eld under fredagsnatten. En person omkom.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "One dead after truck fire in Linköping",
+        "summary": "A parked truck by the E4 caught fire during Friday night. One person died."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T08:46:01+01:00"
+      }
+    },
     {
       "id": "8707ce038246",
       "schema_version": 1,
@@ -5406,60 +5458,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T08:01:21+01:00"
-      }
-    },
-    {
-      "id": "5125efef56e4",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/dementa-och-anhoriga-lamnas-ensamma-efter-diagnos",
-      "guid": "https://www.dn.se/sverige/dementa-och-anhoriga-lamnas-ensamma-efter-diagnos/",
-      "published_at": "2026-11-30T06:46:02+01:00",
-      "fetched_at": "2026-11-30T07:01:09+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/d5dd7371-ec93-44a0-9f34-96227773c1b4.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Dementa och anhöriga lämnas ensamma efter diagnos",
-        "summary": "Efter det tunga beskedet om demens blir det ofta tyst från vården. I stället får anhöriga ta ansvaret. – Du får en diagnos men där tar det stopp, säger Maria Reinius, utredare på Myndigheten för vård- och omsorgsanalys – som är kritisk i en ny rapport.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "People with dementia and relatives left alone after diagnosis",
-        "summary": "After the heavy news of dementia, care often falls silent. Instead, relatives have to take responsibility. – You get a diagnosis but then it stops there, says Maria Reinius, investigator at the Agency for Health and Care Analysis, who is critical in a new report."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T07:01:23+01:00"
-      }
-    },
-    {
-      "id": "4b314af87208",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/malmos-superbussar-havererar-och-gar-inte-att-laga-kommer-bli-mycket-varre",
-      "guid": "44421560-d956-48e6-8ff4-61184ce571aa",
-      "published_at": "2026-11-30T06:00:00+01:00",
-      "fetched_at": "2026-11-30T06:01:15+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/f6e18aee-d1ff-4497-afee-ca2114239a1d.jpeg?width=600",
-      "sv": {
-        "title": "Malmös superbussar havererar – och går inte att laga: ”Kommer bli mycket värre”",
-        "summary": "Malmös extralånga gröna elbussar har bara kört i fyra år. Men nu står fem av superfordonen stilla. Leverantören har gått i konkurs och reservdelarna tar slut i rasande fart.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Malmö's super buses break down – and cannot be repaired: \"It will get much worse\"",
-        "summary": "Malmö's extra-long green electric buses have only been running for four years. But now five of the super vehicles are standing still. The supplier has gone bankrupt and spare parts are running out at a rapid pace."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T06:01:20+01:00"
       }
     }
   ]
