@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T20:46:36+01:00",
-  "count": 30,
+  "generated_at": "2026-12-05T21:01:15+01:00",
+  "count": 29,
   "stories": [
     {
       "id": "4f1a23ab4a1b",
@@ -15,7 +15,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-05T10:28:45+01:00",
-      "last_published_at": "2026-12-05T20:29:55+01:00",
+      "last_published_at": "2026-12-05T20:59:55+01:00",
       "lead": {
         "id": "4f1a23ab4a1b",
         "schema_version": 1,
@@ -46,6 +46,18 @@
         }
       },
       "items": [
+        {
+          "id": "9ce3cfee4c5d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/OyQXn3/nidal-hasan-avrattad-med-arkebusering-pa-militarbasen-fort-hood",
+          "published_at": "2026-12-05T20:59:55+01:00",
+          "sv": {
+            "title": "Fort Hood-skytten Nidal Hasan avrättad i USA"
+          },
+          "en": {
+            "title": "Fort Hood shooter Nidal Hasan executed in the USA"
+          }
+        },
         {
           "id": "79eab7ab986e",
           "source": "svd",
@@ -164,6 +176,279 @@
           },
           "en": {
             "title": "High-profile execution confirmed – first of its kind in 60 years"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d7e501a5667e",
+      "source_count": 6,
+      "sources": [
+        "gp",
+        "aftonbladet",
+        "expressen",
+        "svt",
+        "svd",
+        "sr"
+      ],
+      "first_published_at": "2026-12-04T17:23:18+01:00",
+      "last_published_at": "2026-12-05T20:56:00+01:00",
+      "lead": {
+        "id": "d7e501a5667e",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/nyheter/goteborg/chalmers-stanger-byggnad-igen-nytt-fall-av-skabb.d29770d5-f131-53c3-b3a1-55380bfa9009",
+        "guid": "d29770d5-f131-53c3-b3a1-55380bfa9009",
+        "published_at": "2026-12-04T17:23:18+01:00",
+        "fetched_at": "2026-12-04T17:45:48+01:00",
+        "category": "sweden",
+        "feed_categories": [
+          "Göteborg",
+          "Tagg: Chalmers",
+          "Tagg: Skabb",
+          "Tagg: Samhällsredaktionen",
+          "Tagg: Hudsjukdomar",
+          "Tagg: Sanering"
+        ],
+        "image_url": "https://vcdn.polarismedia.no/74dceadb-aebc-34ff-8214-bc318de186cc",
+        "sv": {
+          "title": "Chalmers stänger byggnad igen – nytt fall av skabb",
+          "summary": "Kan inte hitta källan till smittan: ”Situationen väldigt påfrestande och svårnavigerad”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Chalmers closes building again – new case of scabies",
+          "summary": "Cannot find the source of the infection: \"The situation very stressful and difficult to navigate\""
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T17:45:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8c64b70583d2",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356924",
+          "published_at": "2026-12-05T20:56:00+01:00",
+          "sv": {
+            "title": "Flera anställda på Chalmers smittade av skabb: ”Lätt att vara efterklok”"
+          },
+          "en": {
+            "title": "Several Chalmers employees infected with scabies: \"Easy to be wise after the fact\""
+          }
+        },
+        {
+          "id": "83c9d74f9468",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/experten-om-chalmers-skabb-kris-inte-unikt.26e77bc1-781f-5fda-be89-787e01dbd55e",
+          "published_at": "2026-12-05T10:08:05+01:00",
+          "sv": {
+            "title": "Experten om Chalmers skabb-kris: ”Inte unikt”"
+          },
+          "en": {
+            "title": "Expert on Chalmers scabies crisis: “Not unique”"
+          }
+        },
+        {
+          "id": "b2dc17514dbe",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80860",
+          "published_at": "2026-12-05T06:39:24+01:00",
+          "sv": {
+            "title": "Nytt fall av skabb på Chalmers"
+          },
+          "en": {
+            "title": "New case of scabies at Chalmers"
+          }
+        },
+        {
+          "id": "7b0ecef81b1d",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vast/nytt-skabbfall-pa-chalmers-byggnad-stangs",
+          "published_at": "2026-12-05T06:19:08+01:00",
+          "sv": {
+            "title": "Nytt skabbfall på Chalmers – byggnad stängs"
+          },
+          "en": {
+            "title": "New scabies outbreak at Chalmers – building closed"
+          }
+        },
+        {
+          "id": "8c72d4f2e0cc",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=87881172-6248-4e12-9e37-ba123b72ab04",
+          "published_at": "2026-12-05T05:41:52+01:00",
+          "sv": {
+            "title": "Nytt skabbfall på Chalmers"
+          },
+          "en": {
+            "title": "New scabies outbreak at Chalmers"
+          }
+        },
+        {
+          "id": "44aced11f1e5",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/r8gXxm/nytt-skabbfall-pa-chalmers-byggnad-stangs",
+          "published_at": "2026-12-05T03:35:06+01:00",
+          "sv": {
+            "title": "Nytt skabbfall på Chalmers – byggnad stängs"
+          },
+          "en": {
+            "title": "New scabies case at Chalmers – building closed"
+          }
+        },
+        {
+          "id": "d7e501a5667e",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/chalmers-stanger-byggnad-igen-nytt-fall-av-skabb.d29770d5-f131-53c3-b3a1-55380bfa9009",
+          "published_at": "2026-12-04T17:23:18+01:00",
+          "sv": {
+            "title": "Chalmers stänger byggnad igen – nytt fall av skabb"
+          },
+          "en": {
+            "title": "Chalmers closes building again – new case of scabies"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1e09ba2c8841",
+      "source_count": 6,
+      "sources": [
+        "expressen",
+        "svd",
+        "aftonbladet",
+        "sydsvenskan",
+        "di",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-05T20:21:53+01:00",
+      "last_published_at": "2026-12-05T20:52:15+01:00",
+      "lead": {
+        "id": "1e09ba2c8841",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
+        "published_at": "2026-12-05T20:21:53+01:00",
+        "fetched_at": "2026-12-05T20:31:01+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Regeringen överens",
+          "summary": "Svantessons besked till Aftonbladet om budgeten",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Government agrees",
+          "summary": "Svantesson's statement to Aftonbladet about the budget"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T20:31:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "71d725a23d03",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/5UbeA7YdliEsAG0ZDUPwM6/svantessons-besked-om-budgeten-regeringen-oeverens",
+          "published_at": "2026-12-05T20:52:15+01:00",
+          "sv": {
+            "title": "Elisabeth Svantessons besked om budgeten: Regeringen överens"
+          },
+          "en": {
+            "title": "Elisabeth Svantesson on the budget: Government in agreement"
+          }
+        },
+        {
+          "id": "5ae7edbca0a5",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/svantesson-regeringen-overens-om-budgeten",
+          "published_at": "2026-12-05T20:42:31+01:00",
+          "sv": {
+            "title": "Svantesson: Regeringen överens om budgeten"
+          },
+          "en": {
+            "title": "Svantesson: Government agrees on budget"
+          }
+        },
+        {
+          "id": "56cb174aa1ea",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/elisabeth-svantesson-regeringen-overens-om-ny-budget",
+          "published_at": "2026-12-05T20:36:07+01:00",
+          "sv": {
+            "title": "Elisabeth Svantesson: Regeringen överens om ny budget"
+          },
+          "en": {
+            "title": "Elisabeth Svantesson: Government agrees on new budget"
+          }
+        },
+        {
+          "id": "ec6d428bceda",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/svantesson-regeringen-overens-om-budget",
+          "published_at": "2026-12-05T20:28:45+01:00",
+          "sv": {
+            "title": "Svantesson: Regeringen överens om budget"
+          },
+          "en": {
+            "title": "Svantesson: Government agrees on budget"
+          }
+        },
+        {
+          "id": "645ec6a8b6d9",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/WmOXRk/svantesson-regeringen-overens-om-budget",
+          "published_at": "2026-12-05T20:28:45+01:00",
+          "sv": {
+            "title": "Svantesson: Regeringen överens om budget"
+          },
+          "en": {
+            "title": "Svantesson: Government agrees on budget"
+          }
+        },
+        {
+          "id": "26431239b6de",
+          "source": "svd",
+          "url": "https://www.svd.se/a/nLAlQm/svantesson-regeringen-overens-om-budget",
+          "published_at": "2026-12-05T20:28:45+01:00",
+          "sv": {
+            "title": "Svantesson: Regeringen överens om budget"
+          },
+          "en": {
+            "title": "Svantesson: Government agrees on budget"
+          }
+        },
+        {
+          "id": "f4877828c460",
+          "source": "svd",
+          "url": "https://www.svd.se/a/0p33lG?pinnedEntry=80876",
+          "published_at": "2026-12-05T20:22:55+01:00",
+          "sv": {
+            "title": "Regeringen överens om budget"
+          },
+          "en": {
+            "title": "Government agrees on budget"
+          }
+        },
+        {
+          "id": "1e09ba2c8841",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
+          "published_at": "2026-12-05T20:21:53+01:00",
+          "sv": {
+            "title": "Regeringen överens"
+          },
+          "en": {
+            "title": "Government agrees"
           }
         }
       ]
@@ -291,131 +576,6 @@
           },
           "en": {
             "title": "Thand Ringqvist: Budget negotiations ongoing this weekend"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1e09ba2c8841",
-      "source_count": 5,
-      "sources": [
-        "expressen",
-        "svd",
-        "aftonbladet",
-        "sydsvenskan",
-        "di"
-      ],
-      "first_published_at": "2026-12-05T20:21:53+01:00",
-      "last_published_at": "2026-12-05T20:42:31+01:00",
-      "lead": {
-        "id": "1e09ba2c8841",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
-        "published_at": "2026-12-05T20:21:53+01:00",
-        "fetched_at": "2026-12-05T20:31:01+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Regeringen överens",
-          "summary": "Svantessons besked till Aftonbladet om budgeten",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Government agrees",
-          "summary": "Svantesson's statement to Aftonbladet about the budget"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T20:31:10+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5ae7edbca0a5",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/svantesson-regeringen-overens-om-budgeten",
-          "published_at": "2026-12-05T20:42:31+01:00",
-          "sv": {
-            "title": "Svantesson: Regeringen överens om budgeten"
-          },
-          "en": {
-            "title": "Svantesson: Government agrees on budget"
-          }
-        },
-        {
-          "id": "56cb174aa1ea",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/elisabeth-svantesson-regeringen-overens-om-ny-budget",
-          "published_at": "2026-12-05T20:36:07+01:00",
-          "sv": {
-            "title": "Elisabeth Svantesson: Regeringen överens om ny budget"
-          },
-          "en": {
-            "title": "Elisabeth Svantesson: Government agrees on new budget"
-          }
-        },
-        {
-          "id": "ec6d428bceda",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/svantesson-regeringen-overens-om-budget",
-          "published_at": "2026-12-05T20:28:45+01:00",
-          "sv": {
-            "title": "Svantesson: Regeringen överens om budget"
-          },
-          "en": {
-            "title": "Svantesson: Government agrees on budget"
-          }
-        },
-        {
-          "id": "645ec6a8b6d9",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/WmOXRk/svantesson-regeringen-overens-om-budget",
-          "published_at": "2026-12-05T20:28:45+01:00",
-          "sv": {
-            "title": "Svantesson: Regeringen överens om budget"
-          },
-          "en": {
-            "title": "Svantesson: Government agrees on budget"
-          }
-        },
-        {
-          "id": "26431239b6de",
-          "source": "svd",
-          "url": "https://www.svd.se/a/nLAlQm/svantesson-regeringen-overens-om-budget",
-          "published_at": "2026-12-05T20:28:45+01:00",
-          "sv": {
-            "title": "Svantesson: Regeringen överens om budget"
-          },
-          "en": {
-            "title": "Svantesson: Government agrees on budget"
-          }
-        },
-        {
-          "id": "f4877828c460",
-          "source": "svd",
-          "url": "https://www.svd.se/a/0p33lG?pinnedEntry=80876",
-          "published_at": "2026-12-05T20:22:55+01:00",
-          "sv": {
-            "title": "Regeringen överens om budget"
-          },
-          "en": {
-            "title": "Government agrees on budget"
-          }
-        },
-        {
-          "id": "1e09ba2c8841",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
-          "published_at": "2026-12-05T20:21:53+01:00",
-          "sv": {
-            "title": "Regeringen överens"
-          },
-          "en": {
-            "title": "Government agrees"
           }
         }
       ]
@@ -632,123 +792,90 @@
       ]
     },
     {
-      "id": "d7e501a5667e",
-      "source_count": 5,
+      "id": "2ad0e3bb0e46",
+      "source_count": 4,
       "sources": [
-        "gp",
         "aftonbladet",
-        "expressen",
-        "svt",
-        "svd"
+        "svd",
+        "tv4",
+        "sydsvenskan"
       ],
-      "first_published_at": "2026-12-04T17:23:18+01:00",
-      "last_published_at": "2026-12-05T10:08:05+01:00",
+      "first_published_at": "2026-12-05T14:27:01+01:00",
+      "last_published_at": "2026-12-05T20:54:33+01:00",
       "lead": {
-        "id": "d7e501a5667e",
+        "id": "2ad0e3bb0e46",
         "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/nyheter/goteborg/chalmers-stanger-byggnad-igen-nytt-fall-av-skabb.d29770d5-f131-53c3-b3a1-55380bfa9009",
-        "guid": "d29770d5-f131-53c3-b3a1-55380bfa9009",
-        "published_at": "2026-12-04T17:23:18+01:00",
-        "fetched_at": "2026-12-04T17:45:48+01:00",
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
+        "guid": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta?utm_medium=rss",
+        "published_at": "2026-12-05T14:27:01+01:00",
+        "fetched_at": "2026-12-05T14:30:59+01:00",
         "category": "sweden",
-        "feed_categories": [
-          "Göteborg",
-          "Tagg: Chalmers",
-          "Tagg: Skabb",
-          "Tagg: Samhällsredaktionen",
-          "Tagg: Hudsjukdomar",
-          "Tagg: Sanering"
-        ],
-        "image_url": "https://vcdn.polarismedia.no/74dceadb-aebc-34ff-8214-bc318de186cc",
+        "image_url": "https://akamai.vgc.no/v2/images/53c12f77-5fb1-3e41-8a08-c36c65743aaa?format=auto&s=25d03c8adbee1b003033afc39ffe206811c04f72&w=1000",
         "sv": {
-          "title": "Chalmers stänger byggnad igen – nytt fall av skabb",
-          "summary": "Kan inte hitta källan till smittan: ”Situationen väldigt påfrestande och svårnavigerad”",
+          "title": "Nya larmet testas – nu ska alla telefoner tjuta",
+          "summary": "Måndagen den 7 december ska det tjuta i alla mobiler i hela landet. Då testas varningssystemet…",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Chalmers closes building again – new case of scabies",
-          "summary": "Cannot find the source of the infection: \"The situation very stressful and difficult to navigate\""
+          "title": "New alarm tested – all phones to ring now",
+          "summary": "On Monday 7 December, every mobile phone across the country will ring. The warning system will be tested…"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T17:45:54+01:00"
+          "translated_at": "2026-12-05T14:31:05+01:00"
         }
       },
       "items": [
         {
-          "id": "83c9d74f9468",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/experten-om-chalmers-skabb-kris-inte-unikt.26e77bc1-781f-5fda-be89-787e01dbd55e",
-          "published_at": "2026-12-05T10:08:05+01:00",
+          "id": "da2ec3f59a10",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
+          "published_at": "2026-12-05T20:54:33+01:00",
           "sv": {
-            "title": "Experten om Chalmers skabb-kris: ”Inte unikt”"
+            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
           },
           "en": {
-            "title": "Expert on Chalmers scabies crisis: “Not unique”"
+            "title": "New alarm tested – now every phone will ring"
           }
         },
         {
-          "id": "b2dc17514dbe",
+          "id": "d6d8f183fcdd",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261205-varningssystem1-e5c030e9/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
+          "published_at": "2026-12-05T15:07:30+01:00",
+          "sv": {
+            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
+          },
+          "en": {
+            "title": "New alarm tested – now all phones will ring"
+          }
+        },
+        {
+          "id": "3bcd2842f64d",
           "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80860",
-          "published_at": "2026-12-05T06:39:24+01:00",
+          "url": "https://www.svd.se/a/PvRwXR/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
+          "published_at": "2026-12-05T14:27:01+01:00",
           "sv": {
-            "title": "Nytt fall av skabb på Chalmers"
+            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
           },
           "en": {
-            "title": "New case of scabies at Chalmers"
+            "title": "New alarm tested – all phones to ring now"
           }
         },
         {
-          "id": "7b0ecef81b1d",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vast/nytt-skabbfall-pa-chalmers-byggnad-stangs",
-          "published_at": "2026-12-05T06:19:08+01:00",
-          "sv": {
-            "title": "Nytt skabbfall på Chalmers – byggnad stängs"
-          },
-          "en": {
-            "title": "New scabies outbreak at Chalmers – building closed"
-          }
-        },
-        {
-          "id": "8c72d4f2e0cc",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=87881172-6248-4e12-9e37-ba123b72ab04",
-          "published_at": "2026-12-05T05:41:52+01:00",
-          "sv": {
-            "title": "Nytt skabbfall på Chalmers"
-          },
-          "en": {
-            "title": "New scabies outbreak at Chalmers"
-          }
-        },
-        {
-          "id": "44aced11f1e5",
+          "id": "2ad0e3bb0e46",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/r8gXxm/nytt-skabbfall-pa-chalmers-byggnad-stangs",
-          "published_at": "2026-12-05T03:35:06+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
+          "published_at": "2026-12-05T14:27:01+01:00",
           "sv": {
-            "title": "Nytt skabbfall på Chalmers – byggnad stängs"
+            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
           },
           "en": {
-            "title": "New scabies case at Chalmers – building closed"
-          }
-        },
-        {
-          "id": "d7e501a5667e",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/chalmers-stanger-byggnad-igen-nytt-fall-av-skabb.d29770d5-f131-53c3-b3a1-55380bfa9009",
-          "published_at": "2026-12-04T17:23:18+01:00",
-          "sv": {
-            "title": "Chalmers stänger byggnad igen – nytt fall av skabb"
-          },
-          "en": {
-            "title": "Chalmers closes building again – new case of scabies"
+            "title": "New alarm tested – all phones to ring now"
           }
         }
       ]
@@ -1535,82 +1662,6 @@
           },
           "en": {
             "title": "Paragliding accident in Kungsbacka"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2ad0e3bb0e46",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-05T14:27:01+01:00",
-      "last_published_at": "2026-12-05T15:07:30+01:00",
-      "lead": {
-        "id": "2ad0e3bb0e46",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
-        "guid": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta?utm_medium=rss",
-        "published_at": "2026-12-05T14:27:01+01:00",
-        "fetched_at": "2026-12-05T14:30:59+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/53c12f77-5fb1-3e41-8a08-c36c65743aaa?format=auto&s=25d03c8adbee1b003033afc39ffe206811c04f72&w=1000",
-        "sv": {
-          "title": "Nya larmet testas – nu ska alla telefoner tjuta",
-          "summary": "Måndagen den 7 december ska det tjuta i alla mobiler i hela landet. Då testas varningssystemet…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New alarm tested – all phones to ring now",
-          "summary": "On Monday 7 December, every mobile phone across the country will ring. The warning system will be tested…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T14:31:05+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d6d8f183fcdd",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/tt-261205-varningssystem1-e5c030e9/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
-          "published_at": "2026-12-05T15:07:30+01:00",
-          "sv": {
-            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
-          },
-          "en": {
-            "title": "New alarm tested – now all phones will ring"
-          }
-        },
-        {
-          "id": "3bcd2842f64d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/PvRwXR/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
-          "published_at": "2026-12-05T14:27:01+01:00",
-          "sv": {
-            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
-          },
-          "en": {
-            "title": "New alarm tested – all phones to ring now"
-          }
-        },
-        {
-          "id": "2ad0e3bb0e46",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
-          "published_at": "2026-12-05T14:27:01+01:00",
-          "sv": {
-            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
-          },
-          "en": {
-            "title": "New alarm tested – all phones to ring now"
           }
         }
       ]
@@ -2485,68 +2536,6 @@
           },
           "en": {
             "title": "Nvidia reportedly delays report – share slide deepens"
-          }
-        }
-      ]
-    },
-    {
-      "id": "47585797e7c4",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-04T21:24:23+01:00",
-      "last_published_at": "2026-12-05T08:50:35+01:00",
-      "lead": {
-        "id": "47585797e7c4",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/inrikes/statsvetaren-tror-centern-ar-valdigt-nojda",
-        "guid": "https://www.svt.se/nyheter/inrikes/statsvetaren-tror-centern-ar-valdigt-nojda",
-        "published_at": "2026-12-04T21:24:23+01:00",
-        "fetched_at": "2026-12-04T21:31:05+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Statsvetaren: ”Tror Centern är väldigt nöjda”",
-          "summary": "Under fredagen offentliggjordes de nya ministrarna fördelade mellan M, KD, L och C. Men bakom tillkännagivandet finns många förhandlingar partierna emellan. – Fördelningen är ganska rimlig utifrån vad partierna vill profilera sig som, säger Jenny Madestam, statsvetare.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Political scientist: \"I think the Centre Party is very pleased\"",
-          "summary": "On Friday, the new ministers were announced, divided between the Moderates, the Christian Democrats, the Liberals and the Centre Party (C). But behind the announcement lies many negotiations between the parties. – The distribution is fairly reasonable based on what the parties want to profile themselves as, says Jenny Madestam, political scientist."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T21:31:15+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e09d92ea1c86",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/statsvetare-om-budgetlosningen-c-maste-vara-med-framover",
-          "published_at": "2026-12-05T08:50:35+01:00",
-          "sv": {
-            "title": "Statsvetare om budgetlösningen: C måste vara med framöver"
-          },
-          "en": {
-            "title": "Political scientist on budget deal: C must be on board going forward"
-          }
-        },
-        {
-          "id": "47585797e7c4",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/statsvetaren-tror-centern-ar-valdigt-nojda",
-          "published_at": "2026-12-04T21:24:23+01:00",
-          "sv": {
-            "title": "Statsvetaren: ”Tror Centern är väldigt nöjda”"
-          },
-          "en": {
-            "title": "Political scientist: \"I think the Centre Party is very pleased\""
           }
         }
       ]
