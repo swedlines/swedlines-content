@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T14:31:09+01:00",
+  "generated_at": "2026-12-05T14:45:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8ab2baa982f8",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/lavrovs-ilska-efter-natofragan",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/lavrovs-ilska-efter-natofragan",
+      "published_at": "2026-12-05T14:40:50+01:00",
+      "fetched_at": "2026-12-05T14:45:42+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Ryska ilskan",
+        "summary": "Pressas om Nato inför världsledarna • Svarar med två ord",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Russian fury",
+        "summary": "Pressed on NATO ahead of world leaders • Responds in two words"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T14:45:48+01:00"
+      }
+    },
     {
       "id": "dfabbdb13ca1",
       "schema_version": 1,
@@ -5302,33 +5328,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T11:31:10+01:00"
-      }
-    },
-    {
-      "id": "850d464c7211",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/prins-harry-och-meghan-nekas-personskydd",
-      "guid": "6a5936a9-4d96-4292-9af8-f39750206713",
-      "published_at": "2026-12-03T11:01:02+01:00",
-      "fetched_at": "2026-12-03T11:01:20+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/0bc128e7-5c04-4a52-8e6e-097f44ffe5cd.jpg?width=600",
-      "sv": {
-        "title": "Prins Harry och Meghan nekas personskydd",
-        "summary": "Prins Harry och hans hustru Meghan nekas statsfinansierat personskydd, enligt brittiska medier.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Prince Harry and Meghan denied security protection",
-        "summary": "Prince Harry and his wife Meghan are denied state-funded security protection, according to British media."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T11:01:26+01:00"
       }
     }
   ]
