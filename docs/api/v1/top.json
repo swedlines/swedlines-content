@@ -1,19 +1,20 @@
 {
-  "generated_at": "2026-12-05T12:45:50+01:00",
+  "generated_at": "2026-12-05T13:01:22+01:00",
   "count": 22,
   "stories": [
     {
       "id": "b142de81f4ab",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "aftonbladet",
         "expressen",
         "svd",
         "di",
-        "svt"
+        "svt",
+        "sr"
       ],
       "first_published_at": "2026-12-05T08:38:33+01:00",
-      "last_published_at": "2026-12-05T11:32:34+01:00",
+      "last_published_at": "2026-12-05T12:55:00+01:00",
       "lead": {
         "id": "b142de81f4ab",
         "schema_version": 1,
@@ -42,6 +43,18 @@
         }
       },
       "items": [
+        {
+          "id": "01d86429642b",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356800",
+          "published_at": "2026-12-05T12:55:00+01:00",
+          "sv": {
+            "title": "MP om C-uttalandet: ”De förhandlar inte med oss”"
+          },
+          "en": {
+            "title": "MP on the C statement: ”They are not negotiating with us”"
+          }
+        },
         {
           "id": "97ac0ca43e6a",
           "source": "svt",
@@ -335,6 +348,95 @@
           },
           "en": {
             "title": "Sources: F16 jet crashes near Hormuz"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e5a68f752dea",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-05T07:10:37+01:00",
+      "last_published_at": "2026-12-05T12:54:36+01:00",
+      "lead": {
+        "id": "e5a68f752dea",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/8P6W3A/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
+        "guid": "https://www.aftonbladet.se/nyheter/a/8P6W3A/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade?utm_medium=rss",
+        "published_at": "2026-12-05T07:10:37+01:00",
+        "fetched_at": "2026-12-05T07:15:50+01:00",
+        "category": "science_tech",
+        "image_url": "https://akamai.vgc.no/v2/images/a598d386-bb35-3522-8d7d-d5266aee713e?format=auto&s=9b31313d69b5da4580a542420487b473b8687751&w=1000",
+        "sv": {
+          "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”",
+          "summary": "Ett par glas vin i veckan tycks inte förkorta livet, enligt en ny studie.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "How alcohol affects health – \"We were surprised\"",
+          "summary": "A couple of glasses of wine a week does not appear to shorten life, according to a new study."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T07:15:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ea3e9e84ab71",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261205-alkoholrisk1-366e894a/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
+          "published_at": "2026-12-05T12:54:36+01:00",
+          "sv": {
+            "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”"
+          },
+          "en": {
+            "title": "This is how alcohol affects health – ”We were surprised”"
+          }
+        },
+        {
+          "id": "c23282e5af65",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
+          "published_at": "2026-12-05T07:10:45+01:00",
+          "sv": {
+            "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”"
+          },
+          "en": {
+            "title": "How alcohol affects health – \"We were surprised\""
+          }
+        },
+        {
+          "id": "a98d55766173",
+          "source": "svd",
+          "url": "https://www.svd.se/a/kMRX49/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
+          "published_at": "2026-12-05T07:10:38+01:00",
+          "sv": {
+            "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”"
+          },
+          "en": {
+            "title": "How alcohol affects health – \"We were surprised\""
+          }
+        },
+        {
+          "id": "e5a68f752dea",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/8P6W3A/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
+          "published_at": "2026-12-05T07:10:37+01:00",
+          "sv": {
+            "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”"
+          },
+          "en": {
+            "title": "How alcohol affects health – \"We were surprised\""
           }
         }
       ]
@@ -1049,82 +1151,6 @@
           },
           "en": {
             "title": "Russia urged to negotiate “without delay”"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e5a68f752dea",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-05T07:10:37+01:00",
-      "last_published_at": "2026-12-05T07:10:45+01:00",
-      "lead": {
-        "id": "e5a68f752dea",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/8P6W3A/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
-        "guid": "https://www.aftonbladet.se/nyheter/a/8P6W3A/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade?utm_medium=rss",
-        "published_at": "2026-12-05T07:10:37+01:00",
-        "fetched_at": "2026-12-05T07:15:50+01:00",
-        "category": "science_tech",
-        "image_url": "https://akamai.vgc.no/v2/images/a598d386-bb35-3522-8d7d-d5266aee713e?format=auto&s=9b31313d69b5da4580a542420487b473b8687751&w=1000",
-        "sv": {
-          "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”",
-          "summary": "Ett par glas vin i veckan tycks inte förkorta livet, enligt en ny studie.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "How alcohol affects health – \"We were surprised\"",
-          "summary": "A couple of glasses of wine a week does not appear to shorten life, according to a new study."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T07:15:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c23282e5af65",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
-          "published_at": "2026-12-05T07:10:45+01:00",
-          "sv": {
-            "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”"
-          },
-          "en": {
-            "title": "How alcohol affects health – \"We were surprised\""
-          }
-        },
-        {
-          "id": "a98d55766173",
-          "source": "svd",
-          "url": "https://www.svd.se/a/kMRX49/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
-          "published_at": "2026-12-05T07:10:38+01:00",
-          "sv": {
-            "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”"
-          },
-          "en": {
-            "title": "How alcohol affects health – \"We were surprised\""
-          }
-        },
-        {
-          "id": "e5a68f752dea",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/8P6W3A/sa-paverkas-halsan-av-alkohol-vi-blev-forvanade",
-          "published_at": "2026-12-05T07:10:37+01:00",
-          "sv": {
-            "title": "Så påverkas hälsan av alkohol – ”Vi blev förvånade”"
-          },
-          "en": {
-            "title": "How alcohol affects health – \"We were surprised\""
           }
         }
       ]
