@@ -1,7 +1,129 @@
 {
-  "generated_at": "2026-12-05T10:01:21+01:00",
-  "count": 28,
+  "generated_at": "2026-12-05T10:16:00+01:00",
+  "count": 25,
   "stories": [
+    {
+      "id": "d7e501a5667e",
+      "source_count": 5,
+      "sources": [
+        "gp",
+        "aftonbladet",
+        "expressen",
+        "svt",
+        "svd"
+      ],
+      "first_published_at": "2026-12-04T17:23:18+01:00",
+      "last_published_at": "2026-12-05T10:08:05+01:00",
+      "lead": {
+        "id": "d7e501a5667e",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/nyheter/goteborg/chalmers-stanger-byggnad-igen-nytt-fall-av-skabb.d29770d5-f131-53c3-b3a1-55380bfa9009",
+        "guid": "d29770d5-f131-53c3-b3a1-55380bfa9009",
+        "published_at": "2026-12-04T17:23:18+01:00",
+        "fetched_at": "2026-12-04T17:45:48+01:00",
+        "category": "sweden",
+        "feed_categories": [
+          "Göteborg",
+          "Tagg: Chalmers",
+          "Tagg: Skabb",
+          "Tagg: Samhällsredaktionen",
+          "Tagg: Hudsjukdomar",
+          "Tagg: Sanering"
+        ],
+        "image_url": "https://vcdn.polarismedia.no/74dceadb-aebc-34ff-8214-bc318de186cc",
+        "sv": {
+          "title": "Chalmers stänger byggnad igen – nytt fall av skabb",
+          "summary": "Kan inte hitta källan till smittan: ”Situationen väldigt påfrestande och svårnavigerad”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Chalmers closes building again – new case of scabies",
+          "summary": "Cannot find the source of the infection: \"The situation very stressful and difficult to navigate\""
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-04T17:45:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "83c9d74f9468",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/experten-om-chalmers-skabb-kris-inte-unikt.26e77bc1-781f-5fda-be89-787e01dbd55e",
+          "published_at": "2026-12-05T10:08:05+01:00",
+          "sv": {
+            "title": "Experten om Chalmers skabb-kris: ”Inte unikt”"
+          },
+          "en": {
+            "title": "Expert on Chalmers scabies crisis: “Not unique”"
+          }
+        },
+        {
+          "id": "b2dc17514dbe",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80860",
+          "published_at": "2026-12-05T06:39:24+01:00",
+          "sv": {
+            "title": "Nytt fall av skabb på Chalmers"
+          },
+          "en": {
+            "title": "New case of scabies at Chalmers"
+          }
+        },
+        {
+          "id": "7b0ecef81b1d",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vast/nytt-skabbfall-pa-chalmers-byggnad-stangs",
+          "published_at": "2026-12-05T06:19:08+01:00",
+          "sv": {
+            "title": "Nytt skabbfall på Chalmers – byggnad stängs"
+          },
+          "en": {
+            "title": "New scabies outbreak at Chalmers – building closed"
+          }
+        },
+        {
+          "id": "8c72d4f2e0cc",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=87881172-6248-4e12-9e37-ba123b72ab04",
+          "published_at": "2026-12-05T05:41:52+01:00",
+          "sv": {
+            "title": "Nytt skabbfall på Chalmers"
+          },
+          "en": {
+            "title": "New scabies outbreak at Chalmers"
+          }
+        },
+        {
+          "id": "44aced11f1e5",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/r8gXxm/nytt-skabbfall-pa-chalmers-byggnad-stangs",
+          "published_at": "2026-12-05T03:35:06+01:00",
+          "sv": {
+            "title": "Nytt skabbfall på Chalmers – byggnad stängs"
+          },
+          "en": {
+            "title": "New scabies case at Chalmers – building closed"
+          }
+        },
+        {
+          "id": "d7e501a5667e",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/chalmers-stanger-byggnad-igen-nytt-fall-av-skabb.d29770d5-f131-53c3-b3a1-55380bfa9009",
+          "published_at": "2026-12-04T17:23:18+01:00",
+          "sv": {
+            "title": "Chalmers stänger byggnad igen – nytt fall av skabb"
+          },
+          "en": {
+            "title": "Chalmers closes building again – new case of scabies"
+          }
+        }
+      ]
+    },
     {
       "id": "856eff517fb8",
       "source_count": 5,
@@ -99,116 +221,6 @@
           },
           "en": {
             "title": "Sources: F16 jet crashes near Hormuz"
-          }
-        }
-      ]
-    },
-    {
-      "id": "d7e501a5667e",
-      "source_count": 5,
-      "sources": [
-        "gp",
-        "aftonbladet",
-        "expressen",
-        "svt",
-        "svd"
-      ],
-      "first_published_at": "2026-12-04T17:23:18+01:00",
-      "last_published_at": "2026-12-05T06:39:24+01:00",
-      "lead": {
-        "id": "d7e501a5667e",
-        "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/nyheter/goteborg/chalmers-stanger-byggnad-igen-nytt-fall-av-skabb.d29770d5-f131-53c3-b3a1-55380bfa9009",
-        "guid": "d29770d5-f131-53c3-b3a1-55380bfa9009",
-        "published_at": "2026-12-04T17:23:18+01:00",
-        "fetched_at": "2026-12-04T17:45:48+01:00",
-        "category": "sweden",
-        "feed_categories": [
-          "Göteborg",
-          "Tagg: Chalmers",
-          "Tagg: Skabb",
-          "Tagg: Samhällsredaktionen",
-          "Tagg: Hudsjukdomar",
-          "Tagg: Sanering"
-        ],
-        "image_url": "https://vcdn.polarismedia.no/74dceadb-aebc-34ff-8214-bc318de186cc",
-        "sv": {
-          "title": "Chalmers stänger byggnad igen – nytt fall av skabb",
-          "summary": "Kan inte hitta källan till smittan: ”Situationen väldigt påfrestande och svårnavigerad”",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Chalmers closes building again – new case of scabies",
-          "summary": "Cannot find the source of the infection: \"The situation very stressful and difficult to navigate\""
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T17:45:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "b2dc17514dbe",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80860",
-          "published_at": "2026-12-05T06:39:24+01:00",
-          "sv": {
-            "title": "Nytt fall av skabb på Chalmers"
-          },
-          "en": {
-            "title": "New case of scabies at Chalmers"
-          }
-        },
-        {
-          "id": "7b0ecef81b1d",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vast/nytt-skabbfall-pa-chalmers-byggnad-stangs",
-          "published_at": "2026-12-05T06:19:08+01:00",
-          "sv": {
-            "title": "Nytt skabbfall på Chalmers – byggnad stängs"
-          },
-          "en": {
-            "title": "New scabies outbreak at Chalmers – building closed"
-          }
-        },
-        {
-          "id": "8c72d4f2e0cc",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=87881172-6248-4e12-9e37-ba123b72ab04",
-          "published_at": "2026-12-05T05:41:52+01:00",
-          "sv": {
-            "title": "Nytt skabbfall på Chalmers"
-          },
-          "en": {
-            "title": "New scabies outbreak at Chalmers"
-          }
-        },
-        {
-          "id": "44aced11f1e5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/r8gXxm/nytt-skabbfall-pa-chalmers-byggnad-stangs",
-          "published_at": "2026-12-05T03:35:06+01:00",
-          "sv": {
-            "title": "Nytt skabbfall på Chalmers – byggnad stängs"
-          },
-          "en": {
-            "title": "New scabies case at Chalmers – building closed"
-          }
-        },
-        {
-          "id": "d7e501a5667e",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/chalmers-stanger-byggnad-igen-nytt-fall-av-skabb.d29770d5-f131-53c3-b3a1-55380bfa9009",
-          "published_at": "2026-12-04T17:23:18+01:00",
-          "sv": {
-            "title": "Chalmers stänger byggnad igen – nytt fall av skabb"
-          },
-          "en": {
-            "title": "Chalmers closes building again – new case of scabies"
           }
         }
       ]
@@ -787,6 +799,94 @@
       ]
     },
     {
+      "id": "b142de81f4ab",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "expressen",
+        "svd"
+      ],
+      "first_published_at": "2026-12-05T08:38:33+01:00",
+      "last_published_at": "2026-12-05T10:11:50+01:00",
+      "lead": {
+        "id": "b142de81f4ab",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/vkAyQX/thand-ringqvist-budgetforhanldingar-pagar-i-helgen",
+        "guid": "https://www.aftonbladet.se/nyheter/a/vkAyQX/thand-ringqvist-budgetforhanldingar-pagar-i-helgen?utm_medium=rss",
+        "published_at": "2026-12-05T08:38:33+01:00",
+        "fetched_at": "2026-12-05T09:01:13+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/8a55e35a-74b4-368c-b585-f5f6ea702f62?format=auto&s=2eb1fb799c3457f8a5c580495f34ae5983dcadae&w=1000",
+        "sv": {
+          "title": "Thand Ringqvist: Budgetförhandlingar pågår i helgen",
+          "summary": "Ger olika besked",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Thand Ringqvist: Budget negotiations ongoing this weekend",
+          "summary": "Gives conflicting messages"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T09:01:32+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "15fd099f4027",
+          "source": "svd",
+          "url": "https://www.svd.se/a/xJ3yrQ/thand-ringqvist-om-budgeten-forhandlingar-pagar",
+          "published_at": "2026-12-05T10:11:50+01:00",
+          "sv": {
+            "title": "Thand Ringqvist om budgeten: ”Förhandlingar pågår”"
+          },
+          "en": {
+            "title": "Thand Ringqvist on the budget: “Negotiations are ongoing”"
+          }
+        },
+        {
+          "id": "99c70cecb772",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/9BO0pq/thand-ringqvist-om-budgeten-forhandlingar-pagar",
+          "published_at": "2026-12-05T10:11:49+01:00",
+          "sv": {
+            "title": "Thand Ringqvist om budgeten: ”Förhandlingar pågår”"
+          },
+          "en": {
+            "title": "Thand Ringqvist on the budget: “Negotiations are ongoing”"
+          }
+        },
+        {
+          "id": "205238009f7c",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/thand-ringqvist-forhandlingar-i-helgen",
+          "published_at": "2026-12-05T08:57:06+01:00",
+          "sv": {
+            "title": "Thand Ringqvist: Förhandlingar i helgen"
+          },
+          "en": {
+            "title": "Thand Ringqvist: Negotiations this weekend"
+          }
+        },
+        {
+          "id": "b142de81f4ab",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/vkAyQX/thand-ringqvist-budgetforhanldingar-pagar-i-helgen",
+          "published_at": "2026-12-05T08:38:33+01:00",
+          "sv": {
+            "title": "Thand Ringqvist: Budgetförhandlingar pågår i helgen"
+          },
+          "en": {
+            "title": "Thand Ringqvist: Budget negotiations ongoing this weekend"
+          }
+        }
+      ]
+    },
+    {
       "id": "8707ce038246",
       "source_count": 3,
       "sources": [
@@ -1340,81 +1440,6 @@
       ]
     },
     {
-      "id": "b0376fc00853",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan",
-        "sr"
-      ],
-      "first_published_at": "2026-12-04T21:33:46+01:00",
-      "last_published_at": "2026-12-04T22:09:00+01:00",
-      "lead": {
-        "id": "b0376fc00853",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/PvRme0/bat-sjonk-over-20-migranter-hittade-doda",
-        "guid": "https://www.aftonbladet.se/nyheter/a/PvRme0/bat-sjonk-over-20-migranter-hittade-doda?utm_medium=rss",
-        "published_at": "2026-12-04T21:33:46+01:00",
-        "fetched_at": "2026-12-04T21:45:49+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Båt sjönk – över 20 migranter hittade döda",
-          "summary": "Minst 23 människor har omkommit sedan en båt med migranter förlist utanför Tunisiens östra…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Boat sinks – over 20 migrants found dead",
-          "summary": "At least 23 people have died after a boat carrying migrants capsized off Tunisia's east coast…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T21:45:55+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a6305c4386ab",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9356708",
-          "published_at": "2026-12-04T22:09:00+01:00",
-          "sv": {
-            "title": "Minst 23 migranter har dött i Medelhavet"
-          },
-          "en": {
-            "title": "At least 23 migrants have died in the Mediterranean"
-          }
-        },
-        {
-          "id": "093f1f4f07b1",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/bat-sjonk-over-20-migranter-hittade-doda",
-          "published_at": "2026-12-04T21:41:04+01:00",
-          "sv": {
-            "title": "Båt sjönk – över 20 migranter hittade döda"
-          },
-          "en": {
-            "title": "Boat sinks – over 20 migrants found dead"
-          }
-        },
-        {
-          "id": "b0376fc00853",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/PvRme0/bat-sjonk-over-20-migranter-hittade-doda",
-          "published_at": "2026-12-04T21:33:46+01:00",
-          "sv": {
-            "title": "Båt sjönk – över 20 migranter hittade döda"
-          },
-          "en": {
-            "title": "Boat sinks – over 20 migrants found dead"
-          }
-        }
-      ]
-    },
-    {
       "id": "adfd5073e83e",
       "source_count": 2,
       "sources": [
@@ -1570,69 +1595,6 @@
           },
           "en": {
             "title": "Nvidia reportedly delays report – share slide deepens"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b142de81f4ab",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-05T08:38:33+01:00",
-      "last_published_at": "2026-12-05T08:57:06+01:00",
-      "lead": {
-        "id": "b142de81f4ab",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/vkAyQX/thand-ringqvist-budgetforhanldingar-pagar-i-helgen",
-        "guid": "https://www.aftonbladet.se/nyheter/a/vkAyQX/thand-ringqvist-budgetforhanldingar-pagar-i-helgen?utm_medium=rss",
-        "published_at": "2026-12-05T08:38:33+01:00",
-        "fetched_at": "2026-12-05T09:01:13+01:00",
-        "category": "politics",
-        "image_url": "https://akamai.vgc.no/v2/images/8a55e35a-74b4-368c-b585-f5f6ea702f62?format=auto&s=2eb1fb799c3457f8a5c580495f34ae5983dcadae&w=1000",
-        "sv": {
-          "title": "Thand Ringqvist: Budgetförhandlingar pågår i helgen",
-          "summary": "Ger olika besked",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Thand Ringqvist: Budget negotiations ongoing this weekend",
-          "summary": "Gives conflicting messages"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T09:01:32+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "205238009f7c",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/thand-ringqvist-forhandlingar-i-helgen",
-          "published_at": "2026-12-05T08:57:06+01:00",
-          "sv": {
-            "title": "Thand Ringqvist: Förhandlingar i helgen"
-          },
-          "en": {
-            "title": "Thand Ringqvist: Negotiations this weekend"
-          }
-        },
-        {
-          "id": "b142de81f4ab",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/vkAyQX/thand-ringqvist-budgetforhanldingar-pagar-i-helgen",
-          "published_at": "2026-12-05T08:38:33+01:00",
-          "sv": {
-            "title": "Thand Ringqvist: Budgetförhandlingar pågår i helgen"
-          },
-          "en": {
-            "title": "Thand Ringqvist: Budget negotiations ongoing this weekend"
           }
         }
       ]
@@ -2087,130 +2049,6 @@
           },
           "en": {
             "title": "Crisis in the S – trust plummets for Magdalena Andersson"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c428b452b689",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "svd"
-      ],
-      "first_published_at": "2026-12-04T14:44:59+01:00",
-      "last_published_at": "2026-12-04T22:10:12+01:00",
-      "lead": {
-        "id": "c428b452b689",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/varlden/kvinnan-i-coldplay-skandalen-nvidia-vdn-borde-avgatt",
-        "guid": "https://www.expressen.se/nyheter/varlden/kvinnan-i-coldplay-skandalen-nvidia-vdn-borde-avgatt/",
-        "published_at": "2026-12-04T14:44:59+01:00",
-        "fetched_at": "2026-12-04T15:01:16+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "Kvinnan i Coldplay-skandalen: Nvidia-vd:n borde avgått",
-          "summary": "Nvidias vd Jensen Huang borde ha gjort ”det rätta” och lämnat sin roll efter otrohetsskandalen. Det menar Kirstin Cabot, som själv lämnade sitt högt uppsatta jobb efter att hennes otrohetsaffär fångats av en ”kiss cam” på en Coldplay-konsert.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Woman in the Coldplay scandal: Nvidia CEO should have resigned",
-          "summary": "Nvidia CEO Jensen Huang should have done “the right thing” and stepped down after the infidelity scandal. That is the view of Kirstin Cabot, who herself left her high-ranking job after her affair was caught by a “kiss cam” at a Coldplay concert."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T15:01:32+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "35aae50cb3b4",
-          "source": "svd",
-          "url": "https://www.svd.se/a/QrmOwA/coldplaykvinnan-kristin-cabot-kritiserar-nvidias-vd",
-          "published_at": "2026-12-04T22:10:12+01:00",
-          "sv": {
-            "title": "Coldplay-kvinnan: ”Fel att Huang får återvända”"
-          },
-          "en": {
-            "title": "Coldplay woman: \"Wrong for Huang to be allowed back\""
-          }
-        },
-        {
-          "id": "c428b452b689",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/kvinnan-i-coldplay-skandalen-nvidia-vdn-borde-avgatt",
-          "published_at": "2026-12-04T14:44:59+01:00",
-          "sv": {
-            "title": "Kvinnan i Coldplay-skandalen: Nvidia-vd:n borde avgått"
-          },
-          "en": {
-            "title": "Woman in the Coldplay scandal: Nvidia CEO should have resigned"
-          }
-        }
-      ]
-    },
-    {
-      "id": "fb53216b0770",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "dn"
-      ],
-      "first_published_at": "2026-12-04T16:55:00+01:00",
-      "last_published_at": "2026-12-04T22:04:36+01:00",
-      "lead": {
-        "id": "fb53216b0770",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9356341",
-        "guid": "rss:sr.se/article/9356341",
-        "published_at": "2026-12-04T16:55:00+01:00",
-        "fetched_at": "2026-12-04T17:01:16+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Påstått samtal mellan Macron och Burnham göder den ryska propagandan",
-          "summary": "Kreml trappar nu upp retoriken mot Europa och till sin hjälp använder de ett påstått samtal mellan Storbritanniens och Frankrikes ledare. I en utskrift sägs Frankrikes president Emannuel Macron och Storbritanniens premiärminister Andy Burnham prata om att dra ut på kriget i Ukraina och att…",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Alleged conversation between Macron and Burnham feeds Russian propaganda",
-          "summary": "The Kremlin is now escalating its rhetoric towards Europe and is using an alleged conversation between the leaders of Britain and France to its aid. In a transcript, France's president Emannuel Macron and Britain's prime minister Andy Burnham are said to talk about prolonging the war in Ukraine and that…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-04T17:01:25+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "33ec5c560efe",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/michael-winiarski-darfor-trappar-putin-upp-propagandan-mot-europa",
-          "published_at": "2026-12-04T22:04:36+01:00",
-          "sv": {
-            "title": "Michael Winiarski: Därför trappar Putin upp propagandan mot Europa"
-          },
-          "en": {
-            "title": "Michael Winiarski: This is why Putin is ramping up propaganda against Europe"
-          }
-        },
-        {
-          "id": "fb53216b0770",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9356341",
-          "published_at": "2026-12-04T16:55:00+01:00",
-          "sv": {
-            "title": "Påstått samtal mellan Macron och Burnham göder den ryska propagandan"
-          },
-          "en": {
-            "title": "Alleged conversation between Macron and Burnham feeds Russian propaganda"
           }
         }
       ]
