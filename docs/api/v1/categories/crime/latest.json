@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-05T23:15:55+01:00",
+  "generated_at": "2026-12-05T23:31:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "76e90e2d1126",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/varlden/fort-hood-skytten-avrattad-i-texas",
+      "guid": "https://www.dn.se/varlden/fort-hood-skytten-avrattad-i-texas/",
+      "published_at": "2026-12-05T23:30:39+01:00",
+      "fetched_at": "2026-12-05T23:30:57+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/ebfc6189-144c-4591-95b7-44c7701396ba.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Fort Hood-skytten avrättad i Texas",
+        "summary": "Den dömde massmördaren Nidal Hasan har avrättats genom arkebusering, meddelar den amerikanska militären. ”Hasan förklarades död klockan 13.17 (lokal tid)” skriver militären i ett uttalande.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fort Hood shooter executed in Texas",
+        "summary": "The convicted mass murderer Nidal Hasan has been executed by firing squad, the US military announces. \"Hasan was pronounced dead at 13.17 (local time)\" the military says in a statement."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T23:31:02+01:00"
+      }
+    },
     {
       "id": "3272f92f00db",
       "schema_version": 1,
@@ -5371,33 +5398,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T15:15:50+01:00"
-      }
-    },
-    {
-      "id": "5864e8b4b224",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/r8g8Ll/gripna-for-manniskohandel-i-spanien",
-      "guid": "https://www.aftonbladet.se/nyheter/a/r8g8Ll/gripna-for-manniskohandel-i-spanien?utm_medium=rss",
-      "published_at": "2026-12-01T15:02:05+01:00",
-      "fetched_at": "2026-12-01T16:31:02+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/80f6f90a-4141-3f7a-b3ea-afa614528d6d?format=auto&s=2774d2d14b8739796996e8d545656336df959632&w=1000",
-      "sv": {
-        "title": "Svenskar gripna i Spanien – misstänkt människohandel",
-        "summary": "Svenskar fast i Spanien ✓ Flera orter i Sverige",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Swedes arrested in Spain – suspected of human trafficking",
-        "summary": "Swedes detained in Spain ✓ Several places in Sweden"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T16:31:16+01:00"
       }
     }
   ]
