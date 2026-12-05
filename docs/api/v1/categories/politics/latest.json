@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T22:01:18+01:00",
+  "generated_at": "2026-12-05T22:15:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b00f6c171411",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9356936",
+      "guid": "rss:sr.se/article/9356936",
+      "published_at": "2026-12-05T22:09:00+01:00",
+      "fetched_at": "2026-12-05T22:15:41+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Svantesson: Regeringen har enats om ny budget",
+        "summary": "Regeringen har enats om ett nytt budgetförslag med elstöd till hushållen och sänkt skatt på jordbruksdiesel, enligt finansminister Elisabeth Svantesson. Förslaget kompletterar övergångsbudgeten med åtgärder som regeringen vill införa vid årsskiftet.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Svantesson: Government has agreed on new budget",
+        "summary": "The government has agreed on a new budget proposal with electricity support for households and lower tax on agricultural diesel, according to finance minister Elisabeth Svantesson. The proposal supplements the transitional budget with measures the government wants to introduce at the turn of the year."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T22:15:55+01:00"
+      }
+    },
     {
       "id": "0e72a652d159",
       "schema_version": 1,
@@ -5390,32 +5416,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T09:01:27+01:00"
-      }
-    },
-    {
-      "id": "f32c5afeab39",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c8171855-fd05-4afb-9f62-7b9adfdeba49",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=c8171855-fd05-4afb-9f62-7b9adfdeba49",
-      "published_at": "2026-12-04T08:35:35+01:00",
-      "fetched_at": "2026-12-04T08:45:49+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Romina Pourmokhtari slutar som klimatminister",
-        "summary": "Får ny roll, enligt TT",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Romina Pourmokhtari leaves as climate minister",
-        "summary": "Gets new role, according to TT"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T08:45:54+01:00"
       }
     }
   ]
