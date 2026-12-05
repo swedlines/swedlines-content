@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T15:01:25+01:00",
-  "count": 28,
+  "generated_at": "2026-12-05T15:15:54+01:00",
+  "count": 29,
   "stories": [
     {
       "id": "b142de81f4ab",
@@ -993,6 +993,82 @@
       ]
     },
     {
+      "id": "2ad0e3bb0e46",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-05T14:27:01+01:00",
+      "last_published_at": "2026-12-05T15:07:30+01:00",
+      "lead": {
+        "id": "2ad0e3bb0e46",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
+        "guid": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta?utm_medium=rss",
+        "published_at": "2026-12-05T14:27:01+01:00",
+        "fetched_at": "2026-12-05T14:30:59+01:00",
+        "category": "sweden",
+        "image_url": "https://akamai.vgc.no/v2/images/53c12f77-5fb1-3e41-8a08-c36c65743aaa?format=auto&s=25d03c8adbee1b003033afc39ffe206811c04f72&w=1000",
+        "sv": {
+          "title": "Nya larmet testas – nu ska alla telefoner tjuta",
+          "summary": "Måndagen den 7 december ska det tjuta i alla mobiler i hela landet. Då testas varningssystemet…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New alarm tested – all phones to ring now",
+          "summary": "On Monday 7 December, every mobile phone across the country will ring. The warning system will be tested…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T14:31:05+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d6d8f183fcdd",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261205-varningssystem1-e5c030e9/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
+          "published_at": "2026-12-05T15:07:30+01:00",
+          "sv": {
+            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
+          },
+          "en": {
+            "title": "New alarm tested – now all phones will ring"
+          }
+        },
+        {
+          "id": "3bcd2842f64d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/PvRwXR/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
+          "published_at": "2026-12-05T14:27:01+01:00",
+          "sv": {
+            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
+          },
+          "en": {
+            "title": "New alarm tested – all phones to ring now"
+          }
+        },
+        {
+          "id": "2ad0e3bb0e46",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
+          "published_at": "2026-12-05T14:27:01+01:00",
+          "sv": {
+            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
+          },
+          "en": {
+            "title": "New alarm tested – all phones to ring now"
+          }
+        }
+      ]
+    },
+    {
       "id": "78f295251510",
       "source_count": 3,
       "sources": [
@@ -1319,6 +1395,71 @@
       ]
     },
     {
+      "id": "1ba13d14103f",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "dn"
+      ],
+      "first_published_at": "2026-12-05T12:44:18+01:00",
+      "last_published_at": "2026-12-05T15:12:25+01:00",
+      "lead": {
+        "id": "1ba13d14103f",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/6Ni8j17lC3wegKmEtYKJgP/ebba-buschs-gamla-idf-bild-sprids-i-israel-nya-utrikesministern-tar-avstand",
+        "guid": "6Ni8j17lC3wegKmEtYKJgP",
+        "published_at": "2026-12-05T12:44:18+01:00",
+        "fetched_at": "2026-12-05T13:01:06+01:00",
+        "category": "world",
+        "feed_categories": [
+          "/"
+        ],
+        "sv": {
+          "title": "Buschs gamla IDF-bild sprids i Israel – nya utrikesministern tar avstånd",
+          "summary": "Delas av Netanyahus son • KD-ledaren: Skett en radikalisering i Irsael",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Busch's old IDF photo spreads in Israel – new foreign minister distances himself",
+          "summary": "Shared by Netanyahu's son • KD leader: Radicalisation has taken place in Israel"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T13:01:18+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2b3eaebad56c",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/nya-utrikesministern-hyllas-i-israel-efter-bilden-israelvan",
+          "published_at": "2026-12-05T15:12:25+01:00",
+          "sv": {
+            "title": "Nya utrikesministern hyllas i Israel efter bilden: ”Israelvän”"
+          },
+          "en": {
+            "title": "New foreign minister praised in Israel after photo: \"Israel friend\""
+          }
+        },
+        {
+          "id": "1ba13d14103f",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/6Ni8j17lC3wegKmEtYKJgP/ebba-buschs-gamla-idf-bild-sprids-i-israel-nya-utrikesministern-tar-avstand",
+          "published_at": "2026-12-05T12:44:18+01:00",
+          "sv": {
+            "title": "Buschs gamla IDF-bild sprids i Israel – nya utrikesministern tar avstånd"
+          },
+          "en": {
+            "title": "Busch's old IDF photo spreads in Israel – new foreign minister distances himself"
+          }
+        }
+      ]
+    },
+    {
       "id": "0abcf4567fd4",
       "source_count": 2,
       "sources": [
@@ -1440,69 +1581,6 @@
           },
           "en": {
             "title": "Linn Svahn wins again"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2ad0e3bb0e46",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-05T14:27:01+01:00",
-      "last_published_at": "2026-12-05T14:27:01+01:00",
-      "lead": {
-        "id": "2ad0e3bb0e46",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
-        "guid": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta?utm_medium=rss",
-        "published_at": "2026-12-05T14:27:01+01:00",
-        "fetched_at": "2026-12-05T14:30:59+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/53c12f77-5fb1-3e41-8a08-c36c65743aaa?format=auto&s=25d03c8adbee1b003033afc39ffe206811c04f72&w=1000",
-        "sv": {
-          "title": "Nya larmet testas – nu ska alla telefoner tjuta",
-          "summary": "Måndagen den 7 december ska det tjuta i alla mobiler i hela landet. Då testas varningssystemet…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New alarm tested – all phones to ring now",
-          "summary": "On Monday 7 December, every mobile phone across the country will ring. The warning system will be tested…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T14:31:05+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3bcd2842f64d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/PvRwXR/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
-          "published_at": "2026-12-05T14:27:01+01:00",
-          "sv": {
-            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
-          },
-          "en": {
-            "title": "New alarm tested – all phones to ring now"
-          }
-        },
-        {
-          "id": "2ad0e3bb0e46",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLAnla/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
-          "published_at": "2026-12-05T14:27:01+01:00",
-          "sv": {
-            "title": "Nya larmet testas – nu ska alla telefoner tjuta"
-          },
-          "en": {
-            "title": "New alarm tested – all phones to ring now"
           }
         }
       ]
