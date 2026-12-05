@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-05T02:45:52+01:00",
+  "generated_at": "2026-12-05T03:01:17+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4efff5711b26",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/stort-brak-pa-mollevangen-man-skuren",
+      "guid": "472fe689-eaa2-4b56-aaaf-8b997df9833b",
+      "published_at": "2026-12-05T03:01:02+01:00",
+      "fetched_at": "2026-12-05T03:01:13+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/ba908372-6622-4b3f-bd4b-34f64d1734a1.jpeg?width=600",
+      "sv": {
+        "title": "Stort bråk på Möllevången – man skuren",
+        "summary": "Strax före midnatt natten mot lördagen larmades polisen till Sofielundsvägen på Möllevången efter uppgifter om ett stort bråk. En man hade skurits med ett vasst föremål.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Major brawl in Möllevången – man cut",
+        "summary": "Shortly before midnight on the night towards Saturday, police were called to Sofielundsvägen in Möllevången following reports of a major brawl. A man had been cut with a sharp object."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T03:01:15+01:00"
+      }
+    },
     {
       "id": "842042c363fd",
       "schema_version": 1,
@@ -5380,32 +5407,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T10:31:13+01:00"
-      }
-    },
-    {
-      "id": "1ff9792572be",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/bevisen-som--pekar-ut-vilma-andersson-27",
-      "guid": "https://www.expressen.se/nyheter/sverige/bevisen-som--pekar-ut-vilma-andersson-27/",
-      "published_at": "2026-12-01T09:53:22+01:00",
-      "fetched_at": "2026-12-01T10:01:27+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Bevisen som pekar ut Vilma Andersson, 27",
-        "summary": "Hammare, buntband och kläder med DNA-spår och anteckningar om mordförberedelser. Ett vittne som hört kvinnoskrik och en väktare som sett den misstänkta bilen. Det är några av bevisen mot 27-åringen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The evidence pointing to Vilma Andersson, 27",
-        "summary": "Hammer, cable ties and clothing with DNA traces and notes about murder preparations. A witness who heard women screaming and a security guard who saw the suspected car. These are some of the evidence against the 27-year-old."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T10:01:33+01:00"
       }
     }
   ]
