@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T05:01:20+01:00",
+  "generated_at": "2026-12-05T05:15:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d16ffc49c950",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9356730",
+      "guid": "rss:sr.se/article/9356730",
+      "published_at": "2026-12-05T05:08:00+01:00",
+      "fetched_at": "2026-12-05T05:15:42+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Uppgifter: Kraschat USA-flyg kan ha blivit nedskjutet",
+        "summary": "Ett amerikanskt stridsflygplan har kraschat vid Hormuzsundet i Persiska viken. Enligt uppgifter till CNN och CBS News kan F16-planet ha skjutits ned, men det har inte bekräftats. Piloten kunde räddas av den amerikanska militären.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Reports: Crashed US aircraft may have been shot down",
+        "summary": "A American fighter jet has crashed near the Strait of Hormuz in the Persian Gulf. According to reports to CNN and CBS News, the F16 may have been shot down, but this has not been confirmed. The pilot was rescued by the US military."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T05:15:51+01:00"
+      }
+    },
     {
       "id": "f0ce1c3560f4",
       "schema_version": 1,
@@ -5318,32 +5344,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T05:31:19+01:00"
-      }
-    },
-    {
-      "id": "1f4f8778b1db",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9354420",
-      "guid": "rss:sr.se/article/9354420",
-      "published_at": "2026-12-03T04:00:00+01:00",
-      "fetched_at": "2026-12-03T04:01:11+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Datacenter är dåligt skyddade – har blivit militära mål",
-        "summary": "Krigen i Ukraina och Mellanöstern har visat hur datacenter blivit militära mål, konstaterar en ny rapport från den australiska tankesmedjan Lowy Institute.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Data centres are poorly protected – have become military targets",
-        "summary": "The wars in Ukraine and the Middle East have shown how data centres have become military targets, notes a new report from the Australian think tank Lowy Institute."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T04:01:16+01:00"
       }
     }
   ]

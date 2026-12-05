@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-05T05:01:20+01:00",
+  "generated_at": "2026-12-05T05:15:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d16ffc49c950",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9356730",
+      "guid": "rss:sr.se/article/9356730",
+      "published_at": "2026-12-05T05:08:00+01:00",
+      "fetched_at": "2026-12-05T05:15:42+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Uppgifter: Kraschat USA-flyg kan ha blivit nedskjutet",
+        "summary": "Ett amerikanskt stridsflygplan har kraschat vid Hormuzsundet i Persiska viken. Enligt uppgifter till CNN och CBS News kan F16-planet ha skjutits ned, men det har inte bekräftats. Piloten kunde räddas av den amerikanska militären.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Reports: Crashed US aircraft may have been shot down",
+        "summary": "A American fighter jet has crashed near the Strait of Hormuz in the Persian Gulf. According to reports to CNN and CBS News, the F16 may have been shot down, but this has not been confirmed. The pilot was rescued by the US military."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T05:15:51+01:00"
+      }
+    },
     {
       "id": "29aba53a20a5",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T09:15:56+01:00"
-      }
-    },
-    {
-      "id": "f61b6aca24d7",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9351578",
-      "guid": "rss:sr.se/article/9351578",
-      "published_at": "2026-11-30T08:31:00+01:00",
-      "fetched_at": "2026-11-30T08:39:20+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Tusentals migranter till Kreta – libysk krigsherre pekas ut",
-        "summary": "Minst 2 000 flyktingar och migranter kom till Kreta mellan lördagen och söndagen. Det är det hittills högsta antalet nyanlända under ett dygn till den grekiska ön och många frågar sig nu varför antalet båtmigranter ökar så snabbt.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Thousands of migrants to Crete – Libyan warlord named",
-        "summary": "At least 2,000 refugees and migrants arrived on Crete between Saturday and Sunday. This is the highest number of new arrivals to the Greek island in a single day so far, and many are now asking why the number of boat migrants is increasing so rapidly."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T08:39:30+01:00"
       }
     }
   ]
