@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-05T06:45:54+01:00",
+  "generated_at": "2026-12-05T07:01:23+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "477ee3203114",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/paarup-petersen-hittade-snabbaste-vagen-fran-kylskapet-till-rosenbad",
+      "guid": "571d92c1-67d8-4425-bbff-925bad4a030a",
+      "published_at": "2026-12-05T07:00:00+01:00",
+      "fetched_at": "2026-12-05T07:01:14+01:00",
+      "category": "politics",
+      "image_url": "https://static.bonniernews.se/ba/6846cf7d-e6f6-4de1-b619-139f403c5480.jpeg?width=600",
+      "sv": {
+        "title": "Paarup-Petersen hittade snabbaste vägen från kylskåpet till Rosenbad"
+      },
+      "en": {
+        "title": "Paarup-Petersen found the quickest route from the fridge to Rosenbad"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T07:01:19+01:00"
+      }
+    },
+    {
+      "id": "92f1e8316a7f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/politik/fortroendet-for-andersson-s-stortdyker-",
+      "guid": "https://www.expressen.se/nyheter/politik/fortroendet-for-andersson-s-stortdyker-/",
+      "published_at": "2026-12-05T06:50:19+01:00",
+      "fetched_at": "2026-12-05T07:01:12+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Förtroendet för Andersson (S) störtdyker",
+        "summary": "Väljarnas förtroende för Magdalena Andersson störtdyker. I en ny mätning från GP/Novus uppger endast 23 procent av väljarna att de har förtroende för henne. S-ledarens förtroendesiffror har därmed halverats sedan valet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trust in Andersson (S) plummets",
+        "summary": "Voters' trust in Magdalena Andersson plummets. In a new GP/Novus poll, only 23 percent of voters say they have confidence in her. The S leader's trust figures have therefore halved since the election."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T07:01:19+01:00"
+      }
+    },
     {
       "id": "adfd5073e83e",
       "schema_version": 1,
@@ -5382,59 +5432,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T17:46:10+01:00"
-      }
-    },
-    {
-      "id": "00074a421b80",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/podd/alskade-politik/sds-maktdrag-far-c-att-slita-sitt-har",
-      "guid": "https://www.dn.se/podd/alskade-politik/sds-maktdrag-far-c-att-slita-sitt-har/",
-      "published_at": "2026-12-03T17:27:03+01:00",
-      "fetched_at": "2026-12-03T17:31:08+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/gcs/bilder/podspace/4veh3ih4hbe6den7bpijsfhh4m7ro2wm2vkz7yoomyq5unxu7dkq.png?io=1&width=1000",
-      "sv": {
-        "title": "SD:s maktdrag får C att slita sitt hår",
-        "summary": "Sverigedemokraterna har – sin vana trogen – rört om i grytan och nobbar M, KD och L:s budget. Vill Moderaterna samarbeta med Socialdemokraterna om budgeten i stället, eller är allt bara teater? Med: Annie Reuterskiöld och Tomas Ramberg Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The Sweden Democrats' power play makes the Centre Party tear its hair out",
-        "summary": "The Sweden Democrats have – true to form – stirred the pot and snubbed the Moderates, Christian Democrats and Liberals' budget. Will the Moderates cooperate with the Social Democrats on the budget instead, or is it all just theatre? With: Annie Reuterskiöld and Tomas Ramberg Responsible publisher: Peter Wolodarski, Dagens Nyheter AB."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T17:31:19+01:00"
-      }
-    },
-    {
-      "id": "ce2955f74ecd",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/inrikes/sd-markerar-sin-makt-over-budgeten",
-      "guid": "https://www.svt.se/nyheter/inrikes/sd-markerar-sin-makt-over-budgeten",
-      "published_at": "2026-12-03T17:17:44+01:00",
-      "fetched_at": "2026-12-03T17:31:06+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "SD markerar sin makt över budgeten",
-        "summary": "Innan regeringen ens tillträtt väljer Sverigedemokraterna att markera att deras stöd är nödvändigt för att få igenom den ekonomiska politiken. Det borde inte överraska någon men att SD i praktiken kommer att vara budgetpartner till den den borgerliga fyrklövern är något Centerpartiet har försökt…",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "SD asserts its power over the budget",
-        "summary": "Before the government has even taken office, the Sweden Democrats choose to make clear that their support is necessary to push through the economic policy. This should surprise no one, but that the SD will in practice be budget partner to the bourgeois four-leaf clover is something the Centre Party has tried…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T17:31:19+01:00"
       }
     }
   ]
