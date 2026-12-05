@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-05T09:15:49+01:00",
+  "generated_at": "2026-12-05T09:31:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "30a4fd5fac7e",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/6kO4Fd1qBtnXblWFwxUzTV/baka-saffransbullar-utan-att-snurra",
+      "guid": "6kO4Fd1qBtnXblWFwxUzTV",
+      "published_at": "2026-12-05T09:17:45+01:00",
+      "fetched_at": "2026-12-05T09:30:58+01:00",
+      "category": "culture",
+      "feed_categories": [
+        "Mat"
+      ],
+      "sv": {
+        "title": "Baka saffransbullar utan att snurra",
+        "summary": "I dagens helgtips visar Roy Fares hur du bakar saftiga och fluffiga saffransbullar. Genom att baka bullarna tätt tillsammans i en långpanna slipper du både kavla och snurra degen. Efter gräddningen penslas bullarna med smält smör och toppas med strösocker. Se Roy Fares recept",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Bake saffron buns without twisting",
+        "summary": "In today's weekend tip, Roy Fares shows how to bake juicy, fluffy saffron buns. By baking the buns tightly together in a baking tray, you avoid both rolling out and twisting the dough. After baking, the buns are brushed with melted butter and topped with granulated sugar. See Roy Fares' recipe"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T09:31:01+01:00"
+      }
+    },
     {
       "id": "4f05dd3df711",
       "schema_version": 1,
@@ -5735,35 +5764,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-27T19:01:25+01:00"
-      }
-    },
-    {
-      "id": "0dca6dd182eb",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/34L9iCnVVgNO7yoIK0No2s/uppgifter-doeende-patient-valdtagen-pa-vardhem",
-      "guid": "34L9iCnVVgNO7yoIK0No2s",
-      "published_at": "2026-11-27T17:29:25+01:00",
-      "fetched_at": "2026-11-27T17:31:05+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Brott och straff"
-      ],
-      "sv": {
-        "title": "Uppgifter: Döende patient våldtagen på vårdhem",
-        "summary": "Polisen larmades till vårdhemmet på Lidingö i tisdags och hade en stor insats på platsen. Enligt uppgifter till TV4 Nyheterna utreder polisen en våldtäkt mot en kvinnlig patient på boendet. Hon ska ha vårdats i livets slutskede. Misstankarna riktades mot en annan patient, en man i 80-årsåldern.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Reports: Dying patient raped at care home",
-        "summary": "Police were alerted to the care home on Lidingö on Tuesday and had a large operation on site. According to TV4 Nyheterna, police are investigating a rape of a female patient at the facility. She is said to have been receiving care at the end of life. Suspicion was directed at another patient, a man in his 80s."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-27T17:31:18+01:00"
       }
     }
   ]
