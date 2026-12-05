@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:01:24+01:00",
+  "generated_at": "2026-12-05T06:16:03+01:00",
   "count": 30,
   "stories": [
     {
@@ -1013,6 +1013,81 @@
       ]
     },
     {
+      "id": "8b54769fca14",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "sr"
+      ],
+      "first_published_at": "2026-12-05T05:45:43+01:00",
+      "last_published_at": "2026-12-05T06:01:00+01:00",
+      "lead": {
+        "id": "8b54769fca14",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/varlden/michael-waltz-blir-vita-husets-nye-pressekreterare",
+        "guid": "https://www.expressen.se/nyheter/varlden/michael-waltz-blir-vita-husets-nye-pressekreterare/",
+        "published_at": "2026-12-05T05:45:43+01:00",
+        "fetched_at": "2026-12-05T06:01:14+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Michael Waltz blir Vita husets nye pressekreterare",
+          "summary": "Förra personen på positionen blev en superflopp. Nu har Trump utsett Vita husets nye pressekreterare. ”Han har alltid satt Amerika först”, skriver Trump.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Michael Waltz becomes the White House's new press secretary",
+          "summary": "The previous person in the position was a superflop. Now Trump has appointed the White House's new press secretary. \"He has always put America first\", Trump writes."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-05T06:01:21+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8850a99fea7a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356733",
+          "published_at": "2026-12-05T06:01:00+01:00",
+          "sv": {
+            "title": "Mike Waltz blir Vita husets nya pressekreterare"
+          },
+          "en": {
+            "title": "Mike Waltz becomes the White House's new press secretary"
+          }
+        },
+        {
+          "id": "d59759304efa",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/KLy1oG/fn-ambassador-blir-ny-talesperson-i-vita-huset",
+          "published_at": "2026-12-05T05:52:06+01:00",
+          "sv": {
+            "title": "FN-ambassadör blir ny talesperson i Vita huset"
+          },
+          "en": {
+            "title": "UN ambassador becomes new spokesperson at the White House"
+          }
+        },
+        {
+          "id": "8b54769fca14",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/michael-waltz-blir-vita-husets-nye-pressekreterare",
+          "published_at": "2026-12-05T05:45:43+01:00",
+          "sv": {
+            "title": "Michael Waltz blir Vita husets nye pressekreterare"
+          },
+          "en": {
+            "title": "Michael Waltz becomes the White House's new press secretary"
+          }
+        }
+      ]
+    },
+    {
       "id": "d7e501a5667e",
       "source_count": 3,
       "sources": [
@@ -1782,68 +1857,6 @@
           },
           "en": {
             "title": "Success for Frida Westman – takes first World Cup win"
-          }
-        }
-      ]
-    },
-    {
-      "id": "8b54769fca14",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-05T05:45:43+01:00",
-      "last_published_at": "2026-12-05T05:52:06+01:00",
-      "lead": {
-        "id": "8b54769fca14",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/varlden/michael-waltz-blir-vita-husets-nye-pressekreterare",
-        "guid": "https://www.expressen.se/nyheter/varlden/michael-waltz-blir-vita-husets-nye-pressekreterare/",
-        "published_at": "2026-12-05T05:45:43+01:00",
-        "fetched_at": "2026-12-05T06:01:14+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Michael Waltz blir Vita husets nye pressekreterare",
-          "summary": "Förra personen på positionen blev en superflopp. Nu har Trump utsett Vita husets nye pressekreterare. ”Han har alltid satt Amerika först”, skriver Trump.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Michael Waltz becomes the White House's new press secretary",
-          "summary": "The previous person in the position was a superflop. Now Trump has appointed the White House's new press secretary. \"He has always put America first\", Trump writes."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T06:01:21+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d59759304efa",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/KLy1oG/fn-ambassador-blir-ny-talesperson-i-vita-huset",
-          "published_at": "2026-12-05T05:52:06+01:00",
-          "sv": {
-            "title": "FN-ambassadör blir ny talesperson i Vita huset"
-          },
-          "en": {
-            "title": "UN ambassador becomes new spokesperson at the White House"
-          }
-        },
-        {
-          "id": "8b54769fca14",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/michael-waltz-blir-vita-husets-nye-pressekreterare",
-          "published_at": "2026-12-05T05:45:43+01:00",
-          "sv": {
-            "title": "Michael Waltz blir Vita husets nye pressekreterare"
-          },
-          "en": {
-            "title": "Michael Waltz becomes the White House's new press secretary"
           }
         }
       ]

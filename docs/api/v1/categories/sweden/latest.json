@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-05T06:01:24+01:00",
+  "generated_at": "2026-12-05T06:16:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ca81ad6123ac",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/opinion/studenter-lamnas-ensamma-i-avgorande-vagval",
+      "guid": "8f0b4c83-b0eb-4e33-ad7f-bf40d47034f6",
+      "published_at": "2026-12-05T06:05:00+01:00",
+      "fetched_at": "2026-12-05T06:15:47+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/716f6b18-1afe-43ee-b0fc-2a9a6da78502.jpeg?width=600",
+      "sv": {
+        "title": "”Studenter lämnas ensamma i avgörande vägval.”",
+        "summary": "Dagens situation är orimlig. Studenttiden ska självklart vara en period då studenter får möjlighet att anta nya utmaningar, växa som personer – och också våga misslyckas och lära sig av sina misstag, skriver Akademikerförbundet SSR:s studentråd.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "“Students are left alone at decisive life choices.”",
+        "summary": "Today's situation is unreasonable. Student life should of course be a period when students get the chance to take on new challenges and grow as people – and also dare to fail and learn from their mistakes, writes the student council of the Akademikerförbundet SSR."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-05T06:16:01+01:00"
+      }
+    },
     {
       "id": "8c72d4f2e0cc",
       "schema_version": 1,
@@ -5439,32 +5466,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T00:30:59+01:00"
-      }
-    },
-    {
-      "id": "7ce155626bda",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d387a144-5a8d-46e8-a2d6-252a5fa27a44",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d387a144-5a8d-46e8-a2d6-252a5fa27a44",
-      "published_at": "2026-11-29T23:47:51+01:00",
-      "fetched_at": "2026-11-29T23:52:28+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Bil voltade i Uddevalla: ”Bekymmersamt väglag”",
-        "summary": "”Bekymmersamt väglag”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Car overturns in Uddevalla: ”Worrying road conditions”",
-        "summary": "”Worrying road conditions”"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T23:52:32+01:00"
       }
     }
   ]
