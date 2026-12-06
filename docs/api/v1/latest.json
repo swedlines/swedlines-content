@@ -1,7 +1,60 @@
 {
-  "generated_at": "2026-12-06T12:15:47+01:00",
+  "generated_at": "2026-12-06T12:31:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e82a68f92f64",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=97c01a0b-1b78-4b5f-90af-0ac8695b22c8",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=97c01a0b-1b78-4b5f-90af-0ac8695b22c8",
+      "published_at": "2026-12-06T12:18:05+01:00",
+      "fetched_at": "2026-12-06T12:30:56+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Döms för miljonstöld mot Svenska kyrkan i New York",
+        "summary": "Svenska mannen jobbade i kyrkans kafé i New York",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Convicted of million-kronor theft from the Church of Sweden in New York",
+        "summary": "Swedish man worked in the church's café in New York"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T12:31:00+01:00"
+      }
+    },
+    {
+      "id": "dce2301784df",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/sa-falldes-ericssons-superrival-i-usa",
+      "guid": "e0a5fb08-9a52-4579-b259-c331790cca6a",
+      "published_at": "2026-12-06T12:15:09+01:00",
+      "fetched_at": "2026-12-06T12:30:57+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/877e42e3-722d-431d-808e-48b2dcbfa641.jpeg?width=600",
+      "sv": {
+        "title": "Så fälldes Ericssons superrival i USA",
+        "summary": "Förra veckans dom mot Huawei är en märkeshändelse i en mångårig storpolitisk batalj, där teknikjättens så kallade ”prinsessa” haft en nyckelroll. Di reder ut hur svenska telekomutrustaren Ericssons kinesiska superrival kom att fällas på tio av tolv åtalspunkter i USA – och vad som väntar härnäst.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "This is how Ericsson's rival in the US was convicted",
+        "summary": "Last week's verdict against Huawei is a landmark event in a long-running geopolitical battle, in which the tech giant's so-called \"princess\" has played a key role. They unpack how the Swedish telecom equipment maker Ericsson's Chinese super-rival came to be convicted on ten of twelve charges in the US – and what comes next."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T12:31:00+01:00"
+      }
+    },
     {
       "id": "a6bda10d0d2b",
       "schema_version": 1,
@@ -5370,68 +5423,6 @@
       "en": {
         "title": "Notable execution in Texas carried out",
         "summary": "Convicted mass murderer Nidal Hasan has been executed by firing squad, according to the news agency AP."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T20:31:10+01:00"
-      }
-    },
-    {
-      "id": "b8bd8bfb78e0",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/varlden/massmordaren-nidal-hasan-avrattad-forsta-arkebuseringen-pa-decennier.e1003567-40e5-55cd-b606-8e590b36c40e",
-      "guid": "e1003567-40e5-55cd-b606-8e590b36c40e",
-      "published_at": "2026-12-05T20:25:58+01:00",
-      "fetched_at": "2026-12-05T20:45:52+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Världen",
-        "Tagg: Världen",
-        "Tagg: Texas",
-        "Tagg: Donald Trump"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/dff3c470-d0ff-3de5-b6f3-d992df80e6df",
-      "sv": {
-        "title": "Första arkebuseringen på årtionden",
-        "summary": "Massmördaren Nidal Hasan har avrättats i Texas. Han blev därmed den första personen att avrättas genom arkebusering i USA sedan andra världskriget.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "First shooting execution in decades",
-        "summary": "Mass murderer Nidal Hasan has been executed in Texas. He thereby became the first person to be executed by firing squad in the United States since World War II."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T20:46:13+01:00"
-      }
-    },
-    {
-      "id": "84a8a5021ade",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1QieFHxF18X9e5DDaV205V/massmoerdaren-nidal-hasan-avraettad",
-      "guid": "1QieFHxF18X9e5DDaV205V",
-      "published_at": "2026-12-05T20:25:40+01:00",
-      "fetched_at": "2026-12-05T20:31:01+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Utrikesnyheter"
-      ],
-      "sv": {
-        "title": "Massmördaren Nidal Hasan avrättad",
-        "summary": "Den dömde mördaren Nidal Hasan har avrättats genom arkebusering på militäranläggningen Fort Hood i Texas, rapporterar Fox News, som tilläts se avrättningen tillsammans med anhöriga och överlevare.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Mass murderer Nidal Hasan executed",
-        "summary": "Convicted murderer Nidal Hasan has been executed by firing squad at the Fort Hood military facility in Texas, reports Fox News, which was allowed to watch the execution together with relatives and survivors."
       },
       "translation": {
         "status": "done",

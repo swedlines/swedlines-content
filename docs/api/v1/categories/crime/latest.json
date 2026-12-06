@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-06T12:15:47+01:00",
+  "generated_at": "2026-12-06T12:31:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e82a68f92f64",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=97c01a0b-1b78-4b5f-90af-0ac8695b22c8",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=97c01a0b-1b78-4b5f-90af-0ac8695b22c8",
+      "published_at": "2026-12-06T12:18:05+01:00",
+      "fetched_at": "2026-12-06T12:30:56+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Döms för miljonstöld mot Svenska kyrkan i New York",
+        "summary": "Svenska mannen jobbade i kyrkans kafé i New York",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Convicted of million-kronor theft from the Church of Sweden in New York",
+        "summary": "Swedish man worked in the church's café in New York"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T12:31:00+01:00"
+      }
+    },
     {
       "id": "11b0ee57f34f",
       "schema_version": 1,
@@ -5386,33 +5412,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T20:26:55+01:00"
-      }
-    },
-    {
-      "id": "09893c94043d",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/johans-ladcykel-blev-stulen-av-polisen",
-      "guid": "510ee1c0-ded4-415c-af64-d057815d4109",
-      "published_at": "2026-12-01T20:00:00+01:00",
-      "fetched_at": "2026-12-01T20:01:25+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/b5172cab-5dad-47c4-9df7-e1f8c3ba056f.jpeg?width=600",
-      "sv": {
-        "title": "Johans lådcykel blev stulen – av polisen",
-        "summary": "Johan Stors lådcykel försvann från innergården trots dubbellås. Tjuven var polisen. Nästan ett halvår senare har cykeln fortfarande inte kommit hem, eftersom Johan Stors själv behöver hämta ut den från polisens beslag.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Johan's cargo bike was stolen – by the police",
-        "summary": "Johan Stor's cargo bike disappeared from the courtyard despite a double lock. The thief was the police. Almost half a year later, the bike still has not come home, because Johan Stor himself needs to collect it from police seizure."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T20:01:31+01:00"
       }
     }
   ]
