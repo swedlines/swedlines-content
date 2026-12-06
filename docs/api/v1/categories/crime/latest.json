@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-06T07:15:47+01:00",
+  "generated_at": "2026-12-06T07:31:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "209ba19624d9",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2958b845-6d31-4d31-b483-4c62251dc7c5",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2958b845-6d31-4d31-b483-4c62251dc7c5",
+      "published_at": "2026-12-06T07:16:32+01:00",
+      "fetched_at": "2026-12-06T07:30:58+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Larmet: Man död efter hajattack",
+        "summary": "Polisens larm efter fyndet vid paradisstranden",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Alert: Man dead after shark attack",
+        "summary": "Police alert after the find at the paradise beach"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T07:31:02+01:00"
+      }
+    },
     {
       "id": "4e8c6296daba",
       "schema_version": 1,
@@ -5374,32 +5400,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T17:01:30+01:00"
-      }
-    },
-    {
-      "id": "bc458f9cec37",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/sodertalje/60-sekunder-det-har-ar-ronningefallet",
-      "guid": "https://www.svt.se/nyheter/lokalt/sodertalje/60-sekunder-det-har-ar-ronningefallet",
-      "published_at": "2026-12-01T16:34:34+01:00",
-      "fetched_at": "2026-12-01T16:45:46+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "60 sekunder: Det här är Rönningefallet",
-        "summary": "En 25-årig kvinna försvann vid Rönninge station natten till annandag jul i fjol. Två dagar senare hittades hon död. Nu är Vilma Andersson misstänkt för mord och grovt gravfridsbrott.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "60 seconds: This is the Rönninge case",
-        "summary": "A 25-year-old woman disappeared from Rönninge station on the night of Boxing Day last year. Two days later she was found dead. Vilma Andersson is now suspected of murder and aggravated gross violation of a grave site."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T16:45:56+01:00"
       }
     }
   ]
