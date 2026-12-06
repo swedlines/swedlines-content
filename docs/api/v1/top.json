@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T18:01:20+01:00",
-  "count": 29,
+  "generated_at": "2026-12-06T18:15:57+01:00",
+  "count": 28,
   "stories": [
     {
       "id": "4f1a23ab4a1b",
@@ -760,6 +760,82 @@
       ]
     },
     {
+      "id": "4f9db221b3c7",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-06T16:57:59+01:00",
+      "last_published_at": "2026-12-06T17:59:03+01:00",
+      "lead": {
+        "id": "4f9db221b3c7",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin",
+        "guid": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin?utm_medium=rss",
+        "published_at": "2026-12-06T16:57:59+01:00",
+        "fetched_at": "2026-12-06T17:01:11+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/c2eeb28b-f17c-3990-87c9-d61ab02a64f8?format=auto&s=0354615f1823363e3e0ef970e2a66b219a4da38b&w=1000",
+        "sv": {
+          "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?",
+          "summary": "Volodymyr Zelenskyj är kritisk till USA:s välvilliga inställning till Ryssland och anser att…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Zelenskyj: Who decides, Trump or Putin?",
+          "summary": "Volodymyr Zelenskyj is critical of the USA’s lenient attitude toward Russia and believes that…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T17:01:19+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "1df20b783927",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/zelenskyj-vem-bestammer-trump-eller-putin",
+          "published_at": "2026-12-06T17:59:03+01:00",
+          "sv": {
+            "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?"
+          },
+          "en": {
+            "title": "Zelensky: Who decides, Trump or Putin?"
+          }
+        },
+        {
+          "id": "cc83392f294a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/lMEm9G/zelenskyj-vem-bestammer-trump-eller-putin",
+          "published_at": "2026-12-06T16:57:59+01:00",
+          "sv": {
+            "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?"
+          },
+          "en": {
+            "title": "Zelenskyj: Who decides, Trump or Putin?"
+          }
+        },
+        {
+          "id": "4f9db221b3c7",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin",
+          "published_at": "2026-12-06T16:57:59+01:00",
+          "sv": {
+            "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?"
+          },
+          "en": {
+            "title": "Zelenskyj: Who decides, Trump or Putin?"
+          }
+        }
+      ]
+    },
+    {
       "id": "c87666b06736",
       "source_count": 3,
       "sources": [
@@ -1332,69 +1408,6 @@
           },
           "en": {
             "title": "Sweden gets revenge – wins easy European Championship victory"
-          }
-        }
-      ]
-    },
-    {
-      "id": "4f9db221b3c7",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-06T16:57:59+01:00",
-      "last_published_at": "2026-12-06T16:57:59+01:00",
-      "lead": {
-        "id": "4f9db221b3c7",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin",
-        "guid": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin?utm_medium=rss",
-        "published_at": "2026-12-06T16:57:59+01:00",
-        "fetched_at": "2026-12-06T17:01:11+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/c2eeb28b-f17c-3990-87c9-d61ab02a64f8?format=auto&s=0354615f1823363e3e0ef970e2a66b219a4da38b&w=1000",
-        "sv": {
-          "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?",
-          "summary": "Volodymyr Zelenskyj är kritisk till USA:s välvilliga inställning till Ryssland och anser att…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Zelenskyj: Who decides, Trump or Putin?",
-          "summary": "Volodymyr Zelenskyj is critical of the USA’s lenient attitude toward Russia and believes that…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T17:01:19+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cc83392f294a",
-          "source": "svd",
-          "url": "https://www.svd.se/a/lMEm9G/zelenskyj-vem-bestammer-trump-eller-putin",
-          "published_at": "2026-12-06T16:57:59+01:00",
-          "sv": {
-            "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?"
-          },
-          "en": {
-            "title": "Zelenskyj: Who decides, Trump or Putin?"
-          }
-        },
-        {
-          "id": "4f9db221b3c7",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin",
-          "published_at": "2026-12-06T16:57:59+01:00",
-          "sv": {
-            "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?"
-          },
-          "en": {
-            "title": "Zelenskyj: Who decides, Trump or Putin?"
           }
         }
       ]
@@ -2286,69 +2299,6 @@
           },
           "en": {
             "title": "Man dies in fire in Östhammar municipality"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0896bbbacb58",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-06T06:15:56+01:00",
-      "last_published_at": "2026-12-06T06:15:56+01:00",
-      "lead": {
-        "id": "0896bbbacb58",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/3B9eKv/ai-bolag-hittat-svagheter-i-kryptering",
-        "guid": "https://www.aftonbladet.se/nyheter/a/3B9eKv/ai-bolag-hittat-svagheter-i-kryptering?utm_medium=rss",
-        "published_at": "2026-12-06T06:15:56+01:00",
-        "fetched_at": "2026-12-06T06:31:00+01:00",
-        "category": "science_tech",
-        "image_url": "https://akamai.vgc.no/v2/images/e2c503b2-2c7f-36c9-b091-b7922bcf950d?format=auto&s=7ce8d0a10f89f51e8ad0521dfd1bbb073b17384d&w=1000",
-        "sv": {
-          "title": "AI-bolag: Hittat svagheter i kryptering",
-          "summary": "Open AI och Anthropic säger sig ha upptäckt brister i kryptografiska protokoll, som är en form av…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "AI companies: Found weaknesses in encryption",
-          "summary": "OpenAI and Anthropic say they have discovered flaws in cryptographic protocols, which are a form of…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T06:31:06+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "24cb3f25a086",
-          "source": "svd",
-          "url": "https://www.svd.se/a/j3Bxno/ai-bolag-hittat-svagheter-i-kryptering",
-          "published_at": "2026-12-06T06:15:56+01:00",
-          "sv": {
-            "title": "AI-bolag: Hittat svagheter i kryptering"
-          },
-          "en": {
-            "title": "AI companies: Found weaknesses in encryption"
-          }
-        },
-        {
-          "id": "0896bbbacb58",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/3B9eKv/ai-bolag-hittat-svagheter-i-kryptering",
-          "published_at": "2026-12-06T06:15:56+01:00",
-          "sv": {
-            "title": "AI-bolag: Hittat svagheter i kryptering"
-          },
-          "en": {
-            "title": "AI companies: Found weaknesses in encryption"
           }
         }
       ]
