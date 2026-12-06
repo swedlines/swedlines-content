@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:31:04+01:00",
+  "generated_at": "2026-12-06T07:45:56+01:00",
   "count": 16,
   "stories": [
     {
@@ -531,15 +531,16 @@
     },
     {
       "id": "f755f3032971",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "aftonbladet",
         "svd",
         "svt",
-        "expressen"
+        "expressen",
+        "sydsvenskan"
       ],
       "first_published_at": "2026-12-06T03:17:24+01:00",
-      "last_published_at": "2026-12-06T07:16:32+01:00",
+      "last_published_at": "2026-12-06T07:35:43+01:00",
       "lead": {
         "id": "f755f3032971",
         "schema_version": 1,
@@ -568,6 +569,18 @@
         }
       },
       "items": [
+        {
+          "id": "eaae90d26841",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/surfare-befaras-dod-efter-hajattack-i-australien",
+          "published_at": "2026-12-06T07:35:43+01:00",
+          "sv": {
+            "title": "Surfare befaras död efter hajattack i Australien"
+          },
+          "en": {
+            "title": "Surfer feared dead after shark attack in Australia"
+          }
+        },
         {
           "id": "209ba19624d9",
           "source": "expressen",
@@ -632,15 +645,16 @@
     },
     {
       "id": "3b58c4a6b45c",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "svd",
         "aftonbladet",
         "svt",
-        "sr"
+        "sr",
+        "sydsvenskan"
       ],
       "first_published_at": "2026-12-06T02:28:54+01:00",
-      "last_published_at": "2026-12-06T03:42:00+01:00",
+      "last_published_at": "2026-12-06T07:34:01+01:00",
       "lead": {
         "id": "3b58c4a6b45c",
         "schema_version": 1,
@@ -669,6 +683,18 @@
         }
       },
       "items": [
+        {
+          "id": "d0c86146d5de",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/fredspristagare-attackerad-med-sten",
+          "published_at": "2026-12-06T07:34:01+01:00",
+          "sv": {
+            "title": "Fredspristagare attackerad med sten"
+          },
+          "en": {
+            "title": "Nobel Peace Prize laureate attacked with stone"
+          }
+        },
         {
           "id": "cc1547fd4da1",
           "source": "sr",
@@ -912,97 +938,6 @@
       ]
     },
     {
-      "id": "1ba13d14103f",
-      "source_count": 4,
-      "sources": [
-        "tv4",
-        "dn",
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-05T12:44:18+01:00",
-      "last_published_at": "2026-12-05T19:38:00+01:00",
-      "lead": {
-        "id": "1ba13d14103f",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/6Ni8j17lC3wegKmEtYKJgP/ebba-buschs-gamla-idf-bild-sprids-i-israel-nya-utrikesministern-tar-avstand",
-        "guid": "6Ni8j17lC3wegKmEtYKJgP",
-        "published_at": "2026-12-05T12:44:18+01:00",
-        "fetched_at": "2026-12-05T13:01:06+01:00",
-        "category": "world",
-        "feed_categories": [
-          "/"
-        ],
-        "sv": {
-          "title": "Buschs gamla IDF-bild sprids i Israel – nya utrikesministern tar avstånd",
-          "summary": "Delas av Netanyahus son • KD-ledaren: Skett en radikalisering i Irsael",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Busch's old IDF photo spreads in Israel – new foreign minister distances himself",
-          "summary": "Shared by Netanyahu's son • KD leader: Radicalisation has taken place in Israel"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T13:01:18+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "834fc51316ba",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/r8g3Xw/nya-utrikesministern-ebba-busch-hyllas-av-israeliska-medier",
-          "published_at": "2026-12-05T19:38:00+01:00",
-          "sv": {
-            "title": "Busch hyllas i Israel: ”En av landets mest framträdande Israelvänner”"
-          },
-          "en": {
-            "title": "Busch praised in Israel: \"One of the country's most prominent friends of Israel\""
-          }
-        },
-        {
-          "id": "589145b07458",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/busch-kd-beskrivs-som-israelvan-i-utlandska-medier-",
-          "published_at": "2026-12-05T19:26:45+01:00",
-          "sv": {
-            "title": "Busch (KD) beskrivs som Israelvän i utländska medier"
-          },
-          "en": {
-            "title": "Busch (KD) described as a friend of Israel in foreign media"
-          }
-        },
-        {
-          "id": "2b3eaebad56c",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/nya-utrikesministern-hyllas-i-israel-efter-bilden-israelvan",
-          "published_at": "2026-12-05T15:12:25+01:00",
-          "sv": {
-            "title": "Nya utrikesministern hyllas i Israel efter bilden: ”Israelvän”"
-          },
-          "en": {
-            "title": "New foreign minister praised in Israel after photo: \"Israel friend\""
-          }
-        },
-        {
-          "id": "1ba13d14103f",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/6Ni8j17lC3wegKmEtYKJgP/ebba-buschs-gamla-idf-bild-sprids-i-israel-nya-utrikesministern-tar-avstand",
-          "published_at": "2026-12-05T12:44:18+01:00",
-          "sv": {
-            "title": "Buschs gamla IDF-bild sprids i Israel – nya utrikesministern tar avstånd"
-          },
-          "en": {
-            "title": "Busch's old IDF photo spreads in Israel – new foreign minister distances himself"
-          }
-        }
-      ]
-    },
-    {
       "id": "21776cd4750c",
       "source_count": 3,
       "sources": [
@@ -1073,6 +1008,69 @@
           },
           "en": {
             "title": "Suspicious dangerous object in Märsta – area cordoned off"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ff30c8b63b32",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-06T05:13:01+01:00",
+      "last_published_at": "2026-12-06T07:45:00+01:00",
+      "lead": {
+        "id": "ff30c8b63b32",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/vkAGy5/cia-osannolikt-med-krigsslut-i-vinter",
+        "guid": "https://www.aftonbladet.se/nyheter/a/vkAGy5/cia-osannolikt-med-krigsslut-i-vinter?utm_medium=rss",
+        "published_at": "2026-12-06T05:13:01+01:00",
+        "fetched_at": "2026-12-06T05:15:36+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/dd4d0ff1-dd39-3aa1-a184-b6d9a4177b3b?format=auto&s=7fae821ea1e2cb3ee0512f0aca1fa33ef2aad878&w=1000",
+        "sv": {
+          "title": "CIA: Osannolikt med krigsslut i vinter",
+          "summary": "Det är inte sannolikt att Ryssland avslutar sitt krig mot Ukraina den här vintern, den bedömningen…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "CIA: Peace before winter unlikely",
+          "summary": "It is not likely that Russia will end its war against Ukraine this winter, the assessment…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T05:15:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "bc61a4917d22",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/cia-osannolikt-med-krigsslut-i-vinter",
+          "published_at": "2026-12-06T07:45:00+01:00",
+          "sv": {
+            "title": "CIA: Osannolikt med krigsslut i vinter"
+          },
+          "en": {
+            "title": "CIA: Unlikely that war will end this winter"
+          }
+        },
+        {
+          "id": "ff30c8b63b32",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/vkAGy5/cia-osannolikt-med-krigsslut-i-vinter",
+          "published_at": "2026-12-06T05:13:01+01:00",
+          "sv": {
+            "title": "CIA: Osannolikt med krigsslut i vinter"
+          },
+          "en": {
+            "title": "CIA: Peace before winter unlikely"
           }
         }
       ]
