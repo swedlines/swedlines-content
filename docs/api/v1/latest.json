@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-07T00:01:19+01:00",
+  "generated_at": "2026-12-07T00:15:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "93c63d208fec",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/cia-putin-kommer-att-tvingas-till-att-sluta-ett-fredsavtal",
+      "guid": "https://www.expressen.se/nyheter/varlden/cia-putin-kommer-att-tvingas-till-att-sluta-ett-fredsavtal/",
+      "published_at": "2026-12-07T00:06:40+01:00",
+      "fetched_at": "2026-12-07T00:15:41+01:00",
+      "category": "world",
+      "sv": {
+        "title": "CIA: Putin kommer att tvingas till att sluta ett fredsavtal",
+        "summary": "CIA-chefen John Ratcliffe hävdar att Putin ”kommer att tvingas till förhandlingsbordet och sluta ett fredsavtal med Ukraina efter vintern”, enligt Daily Mail. Zelenskyj uppmanar Trump att ”pressa Putin till förhandlingar”.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "CIA: Putin will be forced to sign a peace agreement",
+        "summary": "CIA director John Ratcliffe claims that Putin \"will be forced to the negotiating table and sign a peace agreement with Ukraine after the winter\", according to the Daily Mail. Zelenskyy urges Trump to \"pressure Putin into negotiations\"."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T00:15:46+01:00"
+      }
+    },
+    {
+      "id": "4975a13982d9",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9357157",
+      "guid": "rss:sr.se/article/9357157",
+      "published_at": "2026-12-07T00:00:00+01:00",
+      "fetched_at": "2026-12-07T00:15:38+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Norsk budgetkris – klockan tickar för Gahr Störe",
+        "summary": "I Norge tickar klockan mot det som kan bli en regeringskris för statsminister Jonas Gahr Störe. Miljöpartiet har vägrat ställa sig bakom regeringens budget. Miljöpartiet har varit tydliga med att de inte tänker rösta på en budget som inte gör mer för att få ned utsläppen av växthusgaser.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Norwegian budget crisis – the clock is ticking for Gahr Störe",
+        "summary": "In Norway, the clock is ticking toward what could become a government crisis for Prime Minister Jonas Gahr Störe. The Green Party has refused to back the government's budget. The Green Party has been clear that it will not vote for a budget that does not do more to reduce emissions of greenhouse gases."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T00:15:46+01:00"
+      }
+    },
     {
       "id": "bf829dc5a8b8",
       "schema_version": 1,
@@ -5385,60 +5437,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T14:15:54+01:00"
-      }
-    },
-    {
-      "id": "115581643283",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/debatt/sa-skapar-vi-tillvaxt",
-      "guid": "8c20c2ed-a80c-46a9-b8d7-cd07ced2a6fd",
-      "published_at": "2026-12-06T14:00:00+01:00",
-      "fetched_at": "2026-12-06T14:15:45+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/9e1edddb-bbe1-477a-8c68-418e4830e8ab.jpeg?width=600",
-      "sv": {
-        "title": "Så skapar vi tillväxt",
-        "summary": "Alliansregeringen har satt tillväxt högst upp på agendan. Det bästa de kan göra är att undanröja hinder och låta företagen göra jobbet. Nedan finns några konkreta förslag på vad som bör göras de kommande fyra åren, skriver Staffan Salén, Ordförande i Stockholms Handelskammare och Salénia AB.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "How we create growth",
-        "summary": "The Alliance government has put growth at the top of the agenda. The best thing they can do is remove obstacles and let companies do the job. Below are some concrete proposals for what should be done in the coming four years, writes Staffan Salén, Chairman of the Stockholm Chamber of Commerce and Salénia AB."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T14:15:54+01:00"
-      }
-    },
-    {
-      "id": "2ff1d1a9cec4",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/vetenskap/sa-ska-alzheimer-bli-lattare-att-upptacka-och-bedoma",
-      "guid": "6fd589b2-d93a-4c11-ade8-63d8ef54accc",
-      "published_at": "2026-12-06T14:00:00+01:00",
-      "fetched_at": "2026-12-06T14:01:05+01:00",
-      "category": "science_tech",
-      "image_url": "https://static.bonniernews.se/ba/5530f859-69e5-42ea-a839-df652194f114.jpeg?width=600",
-      "sv": {
-        "title": "Så ska alzheimer bli lättare att upptäcka",
-        "summary": "Blodbaserade tester används redan för att upptäcka tecken på alzheimer i hjärnan. Nu utvecklar forskare i Lund ett nytt test som kan göra det lättare att ställa rätt diagnos, bedöma prognosen och välja behandling.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "This is how Alzheimer's could become easier to detect",
-        "summary": "Blood-based tests are already used to detect signs of Alzheimer's in the brain. Now researchers in Lund are developing a new test that could make it easier to make the right diagnosis, assess the prognosis and choose treatment."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T14:01:08+01:00"
       }
     }
   ]

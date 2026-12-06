@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-07T00:01:19+01:00",
+  "generated_at": "2026-12-07T00:15:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "93c63d208fec",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/cia-putin-kommer-att-tvingas-till-att-sluta-ett-fredsavtal",
+      "guid": "https://www.expressen.se/nyheter/varlden/cia-putin-kommer-att-tvingas-till-att-sluta-ett-fredsavtal/",
+      "published_at": "2026-12-07T00:06:40+01:00",
+      "fetched_at": "2026-12-07T00:15:41+01:00",
+      "category": "world",
+      "sv": {
+        "title": "CIA: Putin kommer att tvingas till att sluta ett fredsavtal",
+        "summary": "CIA-chefen John Ratcliffe hävdar att Putin ”kommer att tvingas till förhandlingsbordet och sluta ett fredsavtal med Ukraina efter vintern”, enligt Daily Mail. Zelenskyj uppmanar Trump att ”pressa Putin till förhandlingar”.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "CIA: Putin will be forced to sign a peace agreement",
+        "summary": "CIA director John Ratcliffe claims that Putin \"will be forced to the negotiating table and sign a peace agreement with Ukraine after the winter\", according to the Daily Mail. Zelenskyy urges Trump to \"pressure Putin into negotiations\"."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T00:15:46+01:00"
+      }
+    },
+    {
+      "id": "4975a13982d9",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9357157",
+      "guid": "rss:sr.se/article/9357157",
+      "published_at": "2026-12-07T00:00:00+01:00",
+      "fetched_at": "2026-12-07T00:15:38+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Norsk budgetkris – klockan tickar för Gahr Störe",
+        "summary": "I Norge tickar klockan mot det som kan bli en regeringskris för statsminister Jonas Gahr Störe. Miljöpartiet har vägrat ställa sig bakom regeringens budget. Miljöpartiet har varit tydliga med att de inte tänker rösta på en budget som inte gör mer för att få ned utsläppen av växthusgaser.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Norwegian budget crisis – the clock is ticking for Gahr Störe",
+        "summary": "In Norway, the clock is ticking toward what could become a government crisis for Prime Minister Jonas Gahr Störe. The Green Party has refused to back the government's budget. The Green Party has been clear that it will not vote for a budget that does not do more to reduce emissions of greenhouse gases."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T00:15:46+01:00"
+      }
+    },
     {
       "id": "c18232557fe7",
       "schema_version": 1,
@@ -5287,59 +5339,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T19:45:56+01:00"
-      }
-    },
-    {
-      "id": "f2a802a46135",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/utrikes/tidigare-trump-radgivaren-john-bolton-doms",
-      "guid": "https://www.svt.se/nyheter/utrikes/tidigare-trump-radgivaren-john-bolton-doms",
-      "published_at": "2026-12-04T19:30:56+01:00",
-      "fetched_at": "2026-12-04T20:45:44+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Tidigare Trump-rådgivaren John Bolton döms",
-        "summary": "I juni erkände Trumps tidigare säkerhetsrådgivare John Bolton att han hanterat hemligstämplade uppgifter felaktigt. Nu döms han till sex månaders fängelse, rapporterar AP.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Former Trump adviser John Bolton sentenced",
-        "summary": "In June, Trump's former national security adviser John Bolton admitted to mishandling classified information. He is now sentenced to six months in prison, reports AP."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T20:45:54+01:00"
-      }
-    },
-    {
-      "id": "b1c4eea39405",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/ezKm7M/ryssland-lavrov-leder-ryska-g20-delegation",
-      "guid": "https://www.aftonbladet.se/nyheter/a/ezKm7M/ryssland-lavrov-leder-ryska-g20-delegation?utm_medium=rss",
-      "published_at": "2026-12-04T18:57:48+01:00",
-      "fetched_at": "2026-12-04T19:01:10+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/7cbc830b-f655-3aed-9d8b-6286c31e24bd?format=auto&s=dcefe8a0553b8fef00bd259e88542cfeb7cf5f9e&w=1000",
-      "sv": {
-        "title": "Ryssland: Lavrov leder ryska G20-delegation",
-        "summary": "Rysslands president Vladimir Putin ser inte ut att åka till USA och delta i G20-mötet i Miami.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Russia: Lavrov leads Russian G20 delegation",
-        "summary": "Russian President Vladimir Putin does not appear set to travel to the US to attend the G20 meeting in Miami."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T19:01:18+01:00"
       }
     }
   ]
