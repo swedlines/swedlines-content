@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T03:31:06+01:00",
-  "count": 21,
+  "generated_at": "2026-12-06T03:45:54+01:00",
+  "count": 19,
   "stories": [
     {
       "id": "4f1a23ab4a1b",
@@ -728,6 +728,95 @@
       ]
     },
     {
+      "id": "3b58c4a6b45c",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "svt",
+        "sr"
+      ],
+      "first_published_at": "2026-12-06T02:28:54+01:00",
+      "last_published_at": "2026-12-06T03:42:00+01:00",
+      "lead": {
+        "id": "3b58c4a6b45c",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/R19XEJ/fredspristagare-attackerad-med-sten",
+        "guid": "https://www.svd.se/a/R19XEJ/fredspristagare-attackerad-med-sten?utm_medium=rss",
+        "published_at": "2026-12-06T02:28:54+01:00",
+        "fetched_at": "2026-12-06T02:31:07+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/ba3bb6f4-b5ec-3aa3-9ae4-1ed7988c38a6?format=auto&s=defcc844ab42ddd135d35b31ab83b5576f0e6a2b&w=1000",
+        "sv": {
+          "title": "Fredspristagare attackerad med sten",
+          "summary": "María Corina Machado, som tilldelades Nobels fredspris 2025, uppges ha attackerats av stenkastare i…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Nobel Peace laureate attacked with stone",
+          "summary": "María Corina Machado, who was awarded the 2025 Nobel Peace Prize, is reported to have been attacked by stone throwers in…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T02:31:15+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cc1547fd4da1",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356952",
+          "published_at": "2026-12-06T03:42:00+01:00",
+          "sv": {
+            "title": "Fredspristagare attackerad med sten"
+          },
+          "en": {
+            "title": "Peace Prize laureate attacked with stones"
+          }
+        },
+        {
+          "id": "c1d127184893",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/maria-corina-machado-attackerad-med-sten",
+          "published_at": "2026-12-06T03:31:28+01:00",
+          "sv": {
+            "title": "María Corina Machado attackerad med sten"
+          },
+          "en": {
+            "title": "María Corina Machado attacked with stones"
+          }
+        },
+        {
+          "id": "a705a5681926",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/g3WxR5/fredspristagare-attackerad-med-sten",
+          "published_at": "2026-12-06T02:28:54+01:00",
+          "sv": {
+            "title": "Fredspristagare attackerad med sten"
+          },
+          "en": {
+            "title": "Nobel Peace laureate attacked with stone"
+          }
+        },
+        {
+          "id": "3b58c4a6b45c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/R19XEJ/fredspristagare-attackerad-med-sten",
+          "published_at": "2026-12-06T02:28:54+01:00",
+          "sv": {
+            "title": "Fredspristagare attackerad med sten"
+          },
+          "en": {
+            "title": "Nobel Peace laureate attacked with stone"
+          }
+        }
+      ]
+    },
+    {
       "id": "d4139151bff3",
       "source_count": 4,
       "sources": [
@@ -1111,6 +1200,82 @@
       ]
     },
     {
+      "id": "f755f3032971",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "svt"
+      ],
+      "first_published_at": "2026-12-06T03:17:24+01:00",
+      "last_published_at": "2026-12-06T03:32:11+01:00",
+      "lead": {
+        "id": "f755f3032971",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/kMRxyj/surfare-befaras-dod-efter-hajattack",
+        "guid": "https://www.aftonbladet.se/nyheter/a/kMRxyj/surfare-befaras-dod-efter-hajattack?utm_medium=rss",
+        "published_at": "2026-12-06T03:17:24+01:00",
+        "fetched_at": "2026-12-06T03:30:58+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/15f3d298-f4a5-328a-b991-7fe90cb64b70?format=auto&s=a769608ec38467818530fa6c9b5ca6c26578fed9&w=1000",
+        "sv": {
+          "title": "Surfare befaras död efter hajattack",
+          "summary": "En surfare bedöms ha dödats av en haj i östra Australien under söndagen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Surfer feared dead after shark attack",
+          "summary": "A surfer is believed to have been killed by a shark in eastern Australia on Sunday."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T03:31:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "78cd93cb9c4c",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/surfare-befaras-dod-efter-hajattack-i-australien",
+          "published_at": "2026-12-06T03:32:11+01:00",
+          "sv": {
+            "title": "Surfare befaras död efter hajattack i Australien"
+          },
+          "en": {
+            "title": "Surfer feared dead after shark attack in Australia"
+          }
+        },
+        {
+          "id": "ab33a8c16edc",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJlab1/surfare-befaras-dod-efter-hajattack",
+          "published_at": "2026-12-06T03:17:25+01:00",
+          "sv": {
+            "title": "Surfare befaras död efter hajattack"
+          },
+          "en": {
+            "title": "Surfer feared dead after shark attack"
+          }
+        },
+        {
+          "id": "f755f3032971",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kMRxyj/surfare-befaras-dod-efter-hajattack",
+          "published_at": "2026-12-06T03:17:24+01:00",
+          "sv": {
+            "title": "Surfare befaras död efter hajattack"
+          },
+          "en": {
+            "title": "Surfer feared dead after shark attack"
+          }
+        }
+      ]
+    },
+    {
       "id": "4e1d67c9ea44",
       "source_count": 3,
       "sources": [
@@ -1258,207 +1423,6 @@
           },
           "en": {
             "title": "Household work more equal than ever"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a8435206e880",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-05T14:57:44+01:00",
-      "last_published_at": "2026-12-05T15:33:35+01:00",
-      "lead": {
-        "id": "a8435206e880",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3d7cab06-741e-460d-86ab-fae4cc066412",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d7cab06-741e-460d-86ab-fae4cc066412",
-        "published_at": "2026-12-05T14:57:44+01:00",
-        "fetched_at": "2026-12-05T15:01:14+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Skärmflygolycka i Kungsbacka",
-          "summary": "Man till sjukhus efter olycka utanför Kungsbacka",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Paragliding accident in Kungsbacka",
-          "summary": "Man taken to hospital after accident outside Kungsbacka"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T15:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9fb0134b9747",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/skarmflygare-till-sjukhus-efter-olycka",
-          "published_at": "2026-12-05T15:33:35+01:00",
-          "sv": {
-            "title": "Skärmflygare till sjukhus efter olycka"
-          },
-          "en": {
-            "title": "Paraglider taken to hospital after accident"
-          }
-        },
-        {
-          "id": "e0321bb3945c",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/536kl1/skarmflygare-till-sjukhus-efter-olycka",
-          "published_at": "2026-12-05T15:22:16+01:00",
-          "sv": {
-            "title": "Skärmflygare till sjukhus efter olycka"
-          },
-          "en": {
-            "title": "Paraglider taken to hospital after accident"
-          }
-        },
-        {
-          "id": "a8435206e880",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3d7cab06-741e-460d-86ab-fae4cc066412",
-          "published_at": "2026-12-05T14:57:44+01:00",
-          "sv": {
-            "title": "Skärmflygolycka i Kungsbacka"
-          },
-          "en": {
-            "title": "Paragliding accident in Kungsbacka"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f755f3032971",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-06T03:17:24+01:00",
-      "last_published_at": "2026-12-06T03:17:25+01:00",
-      "lead": {
-        "id": "f755f3032971",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/kMRxyj/surfare-befaras-dod-efter-hajattack",
-        "guid": "https://www.aftonbladet.se/nyheter/a/kMRxyj/surfare-befaras-dod-efter-hajattack?utm_medium=rss",
-        "published_at": "2026-12-06T03:17:24+01:00",
-        "fetched_at": "2026-12-06T03:30:58+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/15f3d298-f4a5-328a-b991-7fe90cb64b70?format=auto&s=a769608ec38467818530fa6c9b5ca6c26578fed9&w=1000",
-        "sv": {
-          "title": "Surfare befaras död efter hajattack",
-          "summary": "En surfare bedöms ha dödats av en haj i östra Australien under söndagen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Surfer feared dead after shark attack",
-          "summary": "A surfer is believed to have been killed by a shark in eastern Australia on Sunday."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T03:31:03+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ab33a8c16edc",
-          "source": "svd",
-          "url": "https://www.svd.se/a/dJlab1/surfare-befaras-dod-efter-hajattack",
-          "published_at": "2026-12-06T03:17:25+01:00",
-          "sv": {
-            "title": "Surfare befaras död efter hajattack"
-          },
-          "en": {
-            "title": "Surfer feared dead after shark attack"
-          }
-        },
-        {
-          "id": "f755f3032971",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/kMRxyj/surfare-befaras-dod-efter-hajattack",
-          "published_at": "2026-12-06T03:17:24+01:00",
-          "sv": {
-            "title": "Surfare befaras död efter hajattack"
-          },
-          "en": {
-            "title": "Surfer feared dead after shark attack"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3b58c4a6b45c",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-06T02:28:54+01:00",
-      "last_published_at": "2026-12-06T02:28:54+01:00",
-      "lead": {
-        "id": "3b58c4a6b45c",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/R19XEJ/fredspristagare-attackerad-med-sten",
-        "guid": "https://www.svd.se/a/R19XEJ/fredspristagare-attackerad-med-sten?utm_medium=rss",
-        "published_at": "2026-12-06T02:28:54+01:00",
-        "fetched_at": "2026-12-06T02:31:07+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/ba3bb6f4-b5ec-3aa3-9ae4-1ed7988c38a6?format=auto&s=defcc844ab42ddd135d35b31ab83b5576f0e6a2b&w=1000",
-        "sv": {
-          "title": "Fredspristagare attackerad med sten",
-          "summary": "María Corina Machado, som tilldelades Nobels fredspris 2025, uppges ha attackerats av stenkastare i…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Nobel Peace laureate attacked with stone",
-          "summary": "María Corina Machado, who was awarded the 2025 Nobel Peace Prize, is reported to have been attacked by stone throwers in…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T02:31:15+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a705a5681926",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/g3WxR5/fredspristagare-attackerad-med-sten",
-          "published_at": "2026-12-06T02:28:54+01:00",
-          "sv": {
-            "title": "Fredspristagare attackerad med sten"
-          },
-          "en": {
-            "title": "Nobel Peace laureate attacked with stone"
-          }
-        },
-        {
-          "id": "3b58c4a6b45c",
-          "source": "svd",
-          "url": "https://www.svd.se/a/R19XEJ/fredspristagare-attackerad-med-sten",
-          "published_at": "2026-12-06T02:28:54+01:00",
-          "sv": {
-            "title": "Fredspristagare attackerad med sten"
-          },
-          "en": {
-            "title": "Nobel Peace laureate attacked with stone"
           }
         }
       ]
@@ -1834,69 +1798,6 @@
           },
           "en": {
             "title": "Centre ministers' harsh words about their new colleagues"
-          }
-        }
-      ]
-    },
-    {
-      "id": "cf1d6e5e9638",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-05T14:25:49+01:00",
-      "last_published_at": "2026-12-05T15:36:27+01:00",
-      "lead": {
-        "id": "cf1d6e5e9638",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/1vB88Q/protest-stoppar-manchester-uniteds-spelarbuss",
-        "guid": "https://www.svd.se/a/1vB88Q/protest-stoppar-manchester-uniteds-spelarbuss?utm_medium=rss",
-        "published_at": "2026-12-05T14:25:49+01:00",
-        "fetched_at": "2026-12-05T15:01:14+01:00",
-        "category": "sports",
-        "image_url": "https://akamai.vgc.no/v2/images/1888201f-98f9-3037-a915-10db7b5ef028?format=auto&s=e328844dbd154dae74d097c29625150195db9a94&w=1000",
-        "sv": {
-          "title": "Protest stoppar Manchester Uniteds spelarbuss",
-          "summary": "Arga Manchester United-supportrar har samlats utanför den krisande klubbens träningsanläggning och…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Protest stops Manchester United's player bus",
-          "summary": "Angry Manchester United supporters have gathered outside the struggling club's training ground and…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T15:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "53191c2548cd",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/manchester-uniteds-match-skjuts-upp-efter-protest",
-          "published_at": "2026-12-05T15:36:27+01:00",
-          "sv": {
-            "title": "Manchester Uniteds match skjuts upp efter protest"
-          },
-          "en": {
-            "title": "Manchester United match postponed after protest"
-          }
-        },
-        {
-          "id": "cf1d6e5e9638",
-          "source": "svd",
-          "url": "https://www.svd.se/a/1vB88Q/protest-stoppar-manchester-uniteds-spelarbuss",
-          "published_at": "2026-12-05T14:25:49+01:00",
-          "sv": {
-            "title": "Protest stoppar Manchester Uniteds spelarbuss"
-          },
-          "en": {
-            "title": "Protest stops Manchester United's player bus"
           }
         }
       ]
