@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T08:15:53+01:00",
-  "count": 16,
+  "generated_at": "2026-12-06T08:31:02+01:00",
+  "count": 15,
   "stories": [
     {
       "id": "4f1a23ab4a1b",
@@ -938,6 +938,82 @@
       ]
     },
     {
+      "id": "ff30c8b63b32",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-06T05:13:01+01:00",
+      "last_published_at": "2026-12-06T08:11:42+01:00",
+      "lead": {
+        "id": "ff30c8b63b32",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/vkAGy5/cia-osannolikt-med-krigsslut-i-vinter",
+        "guid": "https://www.aftonbladet.se/nyheter/a/vkAGy5/cia-osannolikt-med-krigsslut-i-vinter?utm_medium=rss",
+        "published_at": "2026-12-06T05:13:01+01:00",
+        "fetched_at": "2026-12-06T05:15:36+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/dd4d0ff1-dd39-3aa1-a184-b6d9a4177b3b?format=auto&s=7fae821ea1e2cb3ee0512f0aca1fa33ef2aad878&w=1000",
+        "sv": {
+          "title": "CIA: Osannolikt med krigsslut i vinter",
+          "summary": "Det är inte sannolikt att Ryssland avslutar sitt krig mot Ukraina den här vintern, den bedömningen…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "CIA: Peace before winter unlikely",
+          "summary": "It is not likely that Russia will end its war against Ukraine this winter, the assessment…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T05:15:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9a50de0fb434",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/cia-osannolikt-med-krigsslut-i-vinter",
+          "published_at": "2026-12-06T08:11:42+01:00",
+          "sv": {
+            "title": "CIA: Osannolikt med krigsslut i vinter"
+          },
+          "en": {
+            "title": "CIA: End of war unlikely this winter"
+          }
+        },
+        {
+          "id": "bc61a4917d22",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/cia-osannolikt-med-krigsslut-i-vinter",
+          "published_at": "2026-12-06T07:45:00+01:00",
+          "sv": {
+            "title": "CIA: Osannolikt med krigsslut i vinter"
+          },
+          "en": {
+            "title": "CIA: Unlikely that war will end this winter"
+          }
+        },
+        {
+          "id": "ff30c8b63b32",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/vkAGy5/cia-osannolikt-med-krigsslut-i-vinter",
+          "published_at": "2026-12-06T05:13:01+01:00",
+          "sv": {
+            "title": "CIA: Osannolikt med krigsslut i vinter"
+          },
+          "en": {
+            "title": "CIA: Peace before winter unlikely"
+          }
+        }
+      ]
+    },
+    {
       "id": "21776cd4750c",
       "source_count": 3,
       "sources": [
@@ -1008,69 +1084,6 @@
           },
           "en": {
             "title": "Suspicious dangerous object in Märsta – area cordoned off"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ff30c8b63b32",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-06T05:13:01+01:00",
-      "last_published_at": "2026-12-06T07:45:00+01:00",
-      "lead": {
-        "id": "ff30c8b63b32",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/vkAGy5/cia-osannolikt-med-krigsslut-i-vinter",
-        "guid": "https://www.aftonbladet.se/nyheter/a/vkAGy5/cia-osannolikt-med-krigsslut-i-vinter?utm_medium=rss",
-        "published_at": "2026-12-06T05:13:01+01:00",
-        "fetched_at": "2026-12-06T05:15:36+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/dd4d0ff1-dd39-3aa1-a184-b6d9a4177b3b?format=auto&s=7fae821ea1e2cb3ee0512f0aca1fa33ef2aad878&w=1000",
-        "sv": {
-          "title": "CIA: Osannolikt med krigsslut i vinter",
-          "summary": "Det är inte sannolikt att Ryssland avslutar sitt krig mot Ukraina den här vintern, den bedömningen…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "CIA: Peace before winter unlikely",
-          "summary": "It is not likely that Russia will end its war against Ukraine this winter, the assessment…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T05:15:46+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "bc61a4917d22",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/cia-osannolikt-med-krigsslut-i-vinter",
-          "published_at": "2026-12-06T07:45:00+01:00",
-          "sv": {
-            "title": "CIA: Osannolikt med krigsslut i vinter"
-          },
-          "en": {
-            "title": "CIA: Unlikely that war will end this winter"
-          }
-        },
-        {
-          "id": "ff30c8b63b32",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/vkAGy5/cia-osannolikt-med-krigsslut-i-vinter",
-          "published_at": "2026-12-06T05:13:01+01:00",
-          "sv": {
-            "title": "CIA: Osannolikt med krigsslut i vinter"
-          },
-          "en": {
-            "title": "CIA: Peace before winter unlikely"
           }
         }
       ]
@@ -1458,69 +1471,6 @@
           },
           "en": {
             "title": "Sources: Investigating whether plane was shot down"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a25603ec6dd5",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svt"
-      ],
-      "first_published_at": "2026-12-05T20:17:15+01:00",
-      "last_published_at": "2026-12-05T20:21:22+01:00",
-      "lead": {
-        "id": "a25603ec6dd5",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/LonX5p/svantesson-regeringen-overrens",
-        "guid": "https://www.aftonbladet.se/nyheter/a/LonX5p/svantesson-regeringen-overrens?utm_medium=rss",
-        "published_at": "2026-12-05T20:17:15+01:00",
-        "fetched_at": "2026-12-05T20:45:49+01:00",
-        "category": "politics",
-        "image_url": "https://akamai.vgc.no/v2/images/d3956ddd-af61-3347-aa91-3bef7adf9f87?format=auto&s=95521ae5e743eda4da606e8c7780abf0e02ce44f&w=1000",
-        "sv": {
-          "title": "Svantesson (M): Regeringen överens om budgeten",
-          "summary": "Svantesson (M): ”Goda förutsättningar”",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Svantesson (M): Government agrees on budget",
-          "summary": "Svantesson (M): \"Good prospects\""
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T20:46:13+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "98396dc45d8f",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
-          "published_at": "2026-12-05T20:21:22+01:00",
-          "sv": {
-            "title": "Regeringen överens om budget"
-          },
-          "en": {
-            "title": "Government agrees on budget"
-          }
-        },
-        {
-          "id": "a25603ec6dd5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/LonX5p/svantesson-regeringen-overrens",
-          "published_at": "2026-12-05T20:17:15+01:00",
-          "sv": {
-            "title": "Svantesson (M): Regeringen överens om budgeten"
-          },
-          "en": {
-            "title": "Svantesson (M): Government agrees on budget"
           }
         }
       ]
