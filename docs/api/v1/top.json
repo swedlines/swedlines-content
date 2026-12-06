@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T12:31:02+01:00",
-  "count": 20,
+  "generated_at": "2026-12-06T12:45:50+01:00",
+  "count": 21,
   "stories": [
     {
       "id": "4f1a23ab4a1b",
@@ -472,14 +472,15 @@
     },
     {
       "id": "b103c44e8a35",
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         "svt",
         "aftonbladet",
-        "expressen"
+        "expressen",
+        "sydsvenskan"
       ],
       "first_published_at": "2026-12-06T08:04:16+01:00",
-      "last_published_at": "2026-12-06T12:18:05+01:00",
+      "last_published_at": "2026-12-06T12:36:52+01:00",
       "lead": {
         "id": "b103c44e8a35",
         "schema_version": 1,
@@ -507,6 +508,18 @@
         }
       },
       "items": [
+        {
+          "id": "645f144fbee9",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/insider-forskingrade-40-miljoner-fran-svenska-kyrkan-i-new-york",
+          "published_at": "2026-12-06T12:36:52+01:00",
+          "sv": {
+            "title": "Insider förskingrade 40 miljoner från Svenska kyrkan i New York"
+          },
+          "en": {
+            "title": "Insider embezzles 40 million from the Church of Sweden in New York"
+          }
+        },
         {
           "id": "e82a68f92f64",
           "source": "expressen",
@@ -867,6 +880,69 @@
           },
           "en": {
             "title": "CIA: Peace before winter unlikely"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a6bda10d0d2b",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-06T12:08:05+01:00",
+      "last_published_at": "2026-12-06T12:35:35+01:00",
+      "lead": {
+        "id": "a6bda10d0d2b",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/oMAx40/toppdemokraten-schumer-staller-inte-upp-for-omval",
+        "guid": "https://www.aftonbladet.se/nyheter/a/oMAx40/toppdemokraten-schumer-staller-inte-upp-for-omval?utm_medium=rss",
+        "published_at": "2026-12-06T12:08:05+01:00",
+        "fetched_at": "2026-12-06T12:15:39+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/a8b81182-d8ff-32ad-9f48-b6c0d77e566f?format=auto&s=f558c55384ccbd0945c736b0c28a5fb37d915571&w=1000",
+        "sv": {
+          "title": "Toppdemokraten Schumer ställer inte upp för omval",
+          "summary": "Demokraternas ledare i den amerikanska senaten, Charles ”Chuck” Schumer, ställer inte upp för omval.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Top Democrat Schumer will not seek re-election",
+          "summary": "Democratic leader in the US Senate, Charles \"Chuck\" Schumer, will not seek re-election."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T12:15:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "233af667e912",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/toppdemokraten-staller-inte-upp-for-omval",
+          "published_at": "2026-12-06T12:35:35+01:00",
+          "sv": {
+            "title": "Toppdemokraten ställer inte upp för omval"
+          },
+          "en": {
+            "title": "Top Democrat will not seek re-election"
+          }
+        },
+        {
+          "id": "a6bda10d0d2b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/oMAx40/toppdemokraten-schumer-staller-inte-upp-for-omval",
+          "published_at": "2026-12-06T12:08:05+01:00",
+          "sv": {
+            "title": "Toppdemokraten Schumer ställer inte upp för omval"
+          },
+          "en": {
+            "title": "Top Democrat Schumer will not seek re-election"
           }
         }
       ]
