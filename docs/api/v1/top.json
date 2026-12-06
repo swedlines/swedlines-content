@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:15:48+01:00",
+  "generated_at": "2026-12-06T05:31:03+01:00",
   "count": 19,
   "stories": [
     {
@@ -1401,6 +1401,69 @@
       ]
     },
     {
+      "id": "540d89b19753",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svt"
+      ],
+      "first_published_at": "2026-12-06T05:14:42+01:00",
+      "last_published_at": "2026-12-06T05:22:40+01:00",
+      "lead": {
+        "id": "540d89b19753",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/nLAlnL/en-person-dod-i-villabrand-misstankt-mordbrand",
+        "guid": "https://www.aftonbladet.se/nyheter/a/nLAlnL/en-person-dod-i-villabrand-misstankt-mordbrand?utm_medium=rss",
+        "published_at": "2026-12-06T05:14:42+01:00",
+        "fetched_at": "2026-12-06T05:15:36+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/48bcd843-c77a-352b-a160-148e93eba724?format=auto&s=2de6b6255a00dee3ad92e571a1730faadebd7d18&w=1000",
+        "sv": {
+          "title": "En person död i villabrand – misstänkt mordbrand",
+          "summary": "En äldre man har omkommit i en villabrand i Östhammars kommun.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "One person dies in villa fire – suspected arson",
+          "summary": "An elderly man has died in a house fire in Östhammar Municipality."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T05:15:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f0ec5380a27c",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/uppsala/en-person-dod-i-villabrand-i-osthammar-misstankt-mordbrand",
+          "published_at": "2026-12-06T05:22:40+01:00",
+          "sv": {
+            "title": "En person död i villabrand i Östhammar"
+          },
+          "en": {
+            "title": "One person dead in house fire in Östhammar"
+          }
+        },
+        {
+          "id": "540d89b19753",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/nLAlnL/en-person-dod-i-villabrand-misstankt-mordbrand",
+          "published_at": "2026-12-06T05:14:42+01:00",
+          "sv": {
+            "title": "En person död i villabrand – misstänkt mordbrand"
+          },
+          "en": {
+            "title": "One person dies in villa fire – suspected arson"
+          }
+        }
+      ]
+    },
+    {
       "id": "04b655d399cb",
       "source_count": 2,
       "sources": [
@@ -1709,68 +1772,6 @@
           },
           "en": {
             "title": "Sweden through to football World Cup – despite defeat"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0d739418c95e",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-05T16:58:46+01:00",
-      "last_published_at": "2026-12-05T17:21:29+01:00",
-      "lead": {
-        "id": "0d739418c95e",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/politik/c-ministrarnas-harda-ord-om-nya-kollegerna",
-        "guid": "https://www.expressen.se/nyheter/politik/c-ministrarnas-harda-ord-om-nya-kollegerna/",
-        "published_at": "2026-12-05T16:58:46+01:00",
-        "fetched_at": "2026-12-05T17:01:14+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "C-ministrarnas hårda ord om nya kollegerna",
-          "summary": "Flera Centerministrar riktade under den förra mandatperioden skarp kritik mot Tidöregeringen. Nu sitter de i regering med samma personer de tidigare sågat. ”Det finns uppenbarligen kvinnor som inte förstår hur man driver en regering”, skrev Niels Paarup-Petersen i en pik till Simona Mohamsson (L).",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Centre ministers' harsh words about their new colleagues",
-          "summary": "Several Centre ministers strongly criticised the Tidö government during the previous term. Now they sit in government with the same people they previously savaged. \"There are obviously women who do not understand how to run a government,\" Niels Paarup-Petersen wrote in a jab at Simona Mohamsson (L)."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T17:01:22+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "728de775f2bc",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/2vd4la/paarup-och-bohlin-dagisbrakade-nu-sitter-de-i-samma-regering",
-          "published_at": "2026-12-05T17:21:29+01:00",
-          "sv": {
-            "title": "Ministrarna dagisbråkade efter hånet – nu är de kollegor"
-          },
-          "en": {
-            "title": "Ministers squabbled like kindergarten children after the mockery – now they are colleagues"
-          }
-        },
-        {
-          "id": "0d739418c95e",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/c-ministrarnas-harda-ord-om-nya-kollegerna",
-          "published_at": "2026-12-05T16:58:46+01:00",
-          "sv": {
-            "title": "C-ministrarnas hårda ord om nya kollegerna"
-          },
-          "en": {
-            "title": "Centre ministers' harsh words about their new colleagues"
           }
         }
       ]
