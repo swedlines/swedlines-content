@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T11:45:54+01:00",
-  "count": 18,
+  "generated_at": "2026-12-06T12:01:21+01:00",
+  "count": 19,
   "stories": [
     {
       "id": "4f1a23ab4a1b",
@@ -17,7 +17,7 @@
         "dn"
       ],
       "first_published_at": "2026-12-05T10:28:45+01:00",
-      "last_published_at": "2026-12-06T09:07:10+01:00",
+      "last_published_at": "2026-12-06T11:50:22+01:00",
       "lead": {
         "id": "4f1a23ab4a1b",
         "schema_version": 1,
@@ -48,6 +48,18 @@
         }
       },
       "items": [
+        {
+          "id": "6c649093690b",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/29wBzKjWwEeGuCoVk6KUVx/detaljer-fran-avraettningen-av-nidal-hasan-kunde-knappt-se-hans-oegon",
+          "published_at": "2026-12-06T11:50:22+01:00",
+          "sv": {
+            "title": "Detaljer från avrättningen av Nidal Hasan: ”Kunde knappt se hans ögon”"
+          },
+          "en": {
+            "title": "Details from the execution of Nidal Hasan: \"I could barely see his eyes\""
+          }
+        },
         {
           "id": "dda8fe17b5d6",
           "source": "expressen",
@@ -773,6 +785,143 @@
       ]
     },
     {
+      "id": "b103c44e8a35",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-06T08:04:16+01:00",
+      "last_published_at": "2026-12-06T11:57:53+01:00",
+      "lead": {
+        "id": "b103c44e8a35",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
+        "guid": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
+        "published_at": "2026-12-06T08:04:16+01:00",
+        "fetched_at": "2026-12-06T08:15:41+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Svensken erkänner: Stal nära 40 miljoner från kyrka i New York",
+          "summary": "En svensk man som arbetat som bagare på Svenska kyrkans café stal under sex års tid från kyrkan. Enligt åtalet användes pengarna som till personliga utgifter och ett misslyckat affärsprojekt. Mannen har nu dömts skyldig.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Swede confesses: Stole nearly SEK 40 million from church in New York",
+          "summary": "A Swedish man who worked as a baker at the Church of Sweden café stole from the church over a period of six years. According to the charges, the money was used for personal expenses and a failed business project. The man has now been convicted."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T08:15:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "11b0ee57f34f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/JnJXjj/doms-for-miljonstold-mot-svenska-kyrkan-i-new-york",
+          "published_at": "2026-12-06T11:57:53+01:00",
+          "sv": {
+            "title": "Döms för miljonstöld mot Svenska kyrkan i New York"
+          },
+          "en": {
+            "title": "Sentenced for million-scale theft from the Church of Sweden in New York"
+          }
+        },
+        {
+          "id": "af5893b3b700",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/PvRXGR/jattestold-fran-svenska-kyrkan-i-new-york",
+          "published_at": "2026-12-06T10:56:34+01:00",
+          "sv": {
+            "title": "Svensk bagare döms – stal miljonbelopp från Svenska kyrkan"
+          },
+          "en": {
+            "title": "Swedish baker convicted – stole millions from the Church of Sweden"
+          }
+        },
+        {
+          "id": "b103c44e8a35",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
+          "published_at": "2026-12-06T08:04:16+01:00",
+          "sv": {
+            "title": "Svensken erkänner: Stal nära 40 miljoner från kyrka i New York"
+          },
+          "en": {
+            "title": "Swede confesses: Stole nearly SEK 40 million from church in New York"
+          }
+        }
+      ]
+    },
+    {
+      "id": "126eb18f748e",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-06T06:30:00+01:00",
+      "last_published_at": "2026-12-06T11:48:10+01:00",
+      "lead": {
+        "id": "126eb18f748e",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/malmo/atmosfar-bluffare-pa-flykt-fran-fangelsestraff-i-norge",
+        "guid": "6b7f17a3-3a2a-4dd2-8968-624ef87bb326",
+        "published_at": "2026-12-06T06:30:00+01:00",
+        "fetched_at": "2026-12-06T06:31:02+01:00",
+        "category": "crime",
+        "image_url": "https://static.bonniernews.se/ba/0628a6a6-4e6a-4f7a-80eb-fc25d15c7fa3.jpeg?width=600",
+        "sv": {
+          "title": "Atmosfär-bluffare på flykt från fängelsestraff i Norge",
+          "summary": "Den 45-årige mannen beskrivs som hjärnan bakom bedrägerierna som avslöjades efter en springnota från restaurang Atmosfär i Malmö. Efter att ha släppts på fri fot åkte han till Norge och begick nya blåsningar. Han dömdes igen – men har nu rymt från fängelsestraffet.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Atmosfär scammer on the run from prison sentence in Norway",
+          "summary": "The 45-year-old man is described as the mastermind behind the frauds that were exposed after an unpaid bill from the restaurant Atmosfär in Malmö. After being released, he travelled to Norway and committed new scams. He was convicted again – but has now escaped the prison sentence."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T06:31:06+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ee7d1f930ff8",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/domdes-efter-springnotan-i-malmo-har-flytt-fangelset",
+          "published_at": "2026-12-06T11:48:10+01:00",
+          "sv": {
+            "title": "Dömdes efter springnotan i Malmö – har flytt fängelset"
+          },
+          "en": {
+            "title": "Convicted over the spring bill in Malmö – has fled prison"
+          }
+        },
+        {
+          "id": "126eb18f748e",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/malmo/atmosfar-bluffare-pa-flykt-fran-fangelsestraff-i-norge",
+          "published_at": "2026-12-06T06:30:00+01:00",
+          "sv": {
+            "title": "Atmosfär-bluffare på flykt från fängelsestraff i Norge"
+          },
+          "en": {
+            "title": "Atmosfär scammer on the run from prison sentence in Norway"
+          }
+        }
+      ]
+    },
+    {
       "id": "4f2d6abb68c0",
       "source_count": 2,
       "sources": [
@@ -831,68 +980,6 @@
           },
           "en": {
             "title": "Gabrielsson (V) praises C leader: Better than I am myself"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b103c44e8a35",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-06T08:04:16+01:00",
-      "last_published_at": "2026-12-06T10:56:34+01:00",
-      "lead": {
-        "id": "b103c44e8a35",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
-        "guid": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
-        "published_at": "2026-12-06T08:04:16+01:00",
-        "fetched_at": "2026-12-06T08:15:41+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Svensken erkänner: Stal nära 40 miljoner från kyrka i New York",
-          "summary": "En svensk man som arbetat som bagare på Svenska kyrkans café stal under sex års tid från kyrkan. Enligt åtalet användes pengarna som till personliga utgifter och ett misslyckat affärsprojekt. Mannen har nu dömts skyldig.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Swede confesses: Stole nearly SEK 40 million from church in New York",
-          "summary": "A Swedish man who worked as a baker at the Church of Sweden café stole from the church over a period of six years. According to the charges, the money was used for personal expenses and a failed business project. The man has now been convicted."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T08:15:51+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "af5893b3b700",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/PvRXGR/jattestold-fran-svenska-kyrkan-i-new-york",
-          "published_at": "2026-12-06T10:56:34+01:00",
-          "sv": {
-            "title": "Svensk bagare döms – stal miljonbelopp från Svenska kyrkan"
-          },
-          "en": {
-            "title": "Swedish baker convicted – stole millions from the Church of Sweden"
-          }
-        },
-        {
-          "id": "b103c44e8a35",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york",
-          "published_at": "2026-12-06T08:04:16+01:00",
-          "sv": {
-            "title": "Svensken erkänner: Stal nära 40 miljoner från kyrka i New York"
-          },
-          "en": {
-            "title": "Swede confesses: Stole nearly SEK 40 million from church in New York"
           }
         }
       ]
