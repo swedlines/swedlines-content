@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-06T11:31:02+01:00",
+  "generated_at": "2026-12-06T11:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5bff1a826060",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9356950",
+      "guid": "rss:sr.se/article/9356950",
+      "published_at": "2026-12-06T11:28:00+01:00",
+      "fetched_at": "2026-12-06T11:45:44+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Fredspristagaren: Netanyahu bör ställas inför rätta",
+        "summary": "På torsdag delas Nobels Fredspris ut i Oslo. Årets fredspristagare Navi Pillay har kritiserat Israel och omvärlden för kriget i Gaza – och till Ekot säger hon att Israels premiärminister Natanyahu borde ställas inför rätta.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Peace prize laureate: Netanyahu should be brought to justice",
+        "summary": "The Nobel Peace Prize is awarded in Oslo on Thursday. This year's laureate Navi Pillay has criticised Israel and the world over the war in Gaza – and tells Ekot that Israel's prime minister Natanyahu should be brought to justice."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T11:45:52+01:00"
+      }
+    },
     {
       "id": "9f9393a7b6d2",
       "schema_version": 1,
@@ -5305,32 +5331,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T05:31:03+01:00"
-      }
-    },
-    {
-      "id": "a232a9331218",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/KLyl44/afp-hongkongaktivist-overklagar-fangelsedom",
-      "guid": "https://www.aftonbladet.se/nyheter/a/KLyl44/afp-hongkongaktivist-overklagar-fangelsedom?utm_medium=rss",
-      "published_at": "2026-12-04T04:28:04+01:00",
-      "fetched_at": "2026-12-04T04:31:01+01:00",
-      "category": "world",
-      "sv": {
-        "title": "AFP: Hongkongaktivist överklagar fängelsedom",
-        "summary": "Joshua Wong var en av ledarna i demokratirörelsen i Hongkong under 2020.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "AFP: Hong Kong activist appeals prison sentence",
-        "summary": "Joshua Wong was one of the leaders of the pro-democracy movement in Hong Kong in 2020."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T04:31:05+01:00"
       }
     }
   ]
