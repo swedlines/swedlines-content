@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-06T08:45:46+01:00",
+  "generated_at": "2026-12-06T09:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "59c35a2546f8",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/krim/misstankt-farligt-foremal-sakrat-i-marsta",
+      "guid": "https://www.expressen.se/nyheter/krim/misstankt-farligt-foremal-sakrat-i-marsta/",
+      "published_at": "2026-12-06T08:44:55+01:00",
+      "fetched_at": "2026-12-06T09:01:13+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Misstänkt farligt föremål säkrat i Märsta",
+        "summary": "En stor polisinsats har pågått i Märsta under natten efter att ett misstänkt farligt föremål hittades utomhus. Polisen har nu säkrat föremålet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspicious dangerous object secured in Märsta",
+        "summary": "A large police operation has been under way in Märsta overnight after a suspected dangerous object was found outdoors. The police have now secured the object."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T09:01:18+01:00"
+      }
+    },
     {
       "id": "3ff48f39ca79",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:17:34+01:00"
-      }
-    },
-    {
-      "id": "84cbd59c6019",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/varningen-spetsade-mdma-tabletter-i-sverige",
-      "guid": "https://www.expressen.se/nyheter/sverige/varningen-spetsade-mdma-tabletter-i-sverige/",
-      "published_at": "2026-12-02T13:55:49+01:00",
-      "fetched_at": "2026-12-02T14:01:16+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Varningen: Spetsade MDMA-tabletter i Sverige",
-        "summary": "Tullverket har gjort sitt första större tillslag där man hittat PMMA i stället för MDMA i ecstasytabletter. Nu vill man varna brukare. – Den är mycket giftigare och mer svårdoserad, säger Jenny Åberg som är sakkunnig på Tullverkets laboratorium.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Warning: Spiked MDMA tablets in Sweden",
-        "summary": "Customs has made its first large seizure in which PMMA was found instead of MDMA in ecstasy tablets. Now it wants to warn users. – It is much more toxic and harder to dose, says Jenny Åberg, an expert at Customs' laboratory."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:18:16+01:00"
       }
     }
   ]
