@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-06T06:15:52+01:00",
+  "generated_at": "2026-12-06T06:31:10+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "219c9790f9dd",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/trumps-forvirring-glommer-bort-att-valet-agt-rum",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/trumps-forvirring-glommer-bort-att-valet-agt-rum",
+      "published_at": "2026-12-06T06:17:16+01:00",
+      "fetched_at": "2026-12-06T06:31:00+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trumps förvirring",
+        "summary": "Förvirringen efter orden om egna valet: ”Om vi vinner ...”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump's confusion",
+        "summary": "The confusion after the words about his own election: \"If we win ...\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T06:31:06+01:00"
+      }
+    },
     {
       "id": "27d295a4de67",
       "schema_version": 1,
@@ -5304,33 +5330,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T21:01:33+01:00"
-      }
-    },
-    {
-      "id": "96c7082b85b4",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/varlden/aguijon-stred-i-roren-i-en-manad-ryssarna-anvande-sina-doda-som-skydd",
-      "guid": "https://www.dn.se/varlden/aguijon-stred-i-roren-i-en-manad-ryssarna-anvande-sina-doda-som-skydd/",
-      "published_at": "2026-12-03T20:45:22+01:00",
-      "fetched_at": "2026-12-03T20:45:52+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/261ea243-1e9e-4025-be89-bccf0c3596b8.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Aguijón stred i rören i en månad: ”Ryssarna använde sina döda som skydd”",
-        "summary": "CHARKIVS LÄN. I en månad stred den colombianske soldaten Aguijón, 24, i mörkret och gasångorna i rören under Kupjansk. En tillvaro i ständig oro över att ryska soldater kan vänta bakom nästa sandsäck.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Aguijón fought in the pipes for a month: \"The Russians used their dead as cover\"",
-        "summary": "KHARKIV COUNTY. For a month, Colombian soldier Aguijón, 24, fought in the darkness and gas fumes in the pipes under Kupiansk. A life of constant worry that Russian soldiers may be waiting behind the next sandbag."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T20:46:02+01:00"
       }
     }
   ]
