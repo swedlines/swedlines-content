@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-06T04:45:54+01:00",
+  "generated_at": "2026-12-06T05:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cbb7fdfacc1e",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/stockholm/misstankt-farligt-foremal-hittat-i-marsta",
+      "guid": "https://www.svt.se/nyheter/lokalt/stockholm/misstankt-farligt-foremal-hittat-i-marsta",
+      "published_at": "2026-12-06T04:53:31+01:00",
+      "fetched_at": "2026-12-06T05:01:08+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Misstänkt farligt föremål hittat i Märsta",
+        "summary": "Ett misstänkt farligt föremål har hittats utomhus i Märsta, norr om Stockholm. Området kring föremålet har spärrats av.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspicious dangerous object found in Märsta",
+        "summary": "A suspicious dangerous object has been found outdoors in Märsta, north of Stockholm. The area around the object has been cordoned off."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T05:01:17+01:00"
+      }
+    },
     {
       "id": "1eb2e6686540",
       "schema_version": 1,
@@ -5460,33 +5486,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T20:53:40+01:00"
-      }
-    },
-    {
-      "id": "250eb6d4c2b8",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/ekonomi/forskarna-darfor-fungerar-vissa-skolor-battre-an-andra",
-      "guid": "https://www.dn.se/ekonomi/forskarna-darfor-fungerar-vissa-skolor-battre-an-andra/",
-      "published_at": "2026-11-30T20:11:44+01:00",
-      "fetched_at": "2026-11-30T20:15:48+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/c021ab2d-1d09-4188-8190-ccb1a79d63b9.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Forskarna: Därför fungerar vissa skolor bättre än andra",
-        "summary": "Vad är det som gör vissa skolor i särskilt utsatta områden mer framgångsrika än andra? En forskargrupp har undersökt skolors kulturer och strategier och kommit till överraskande slutsatser.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Researchers: This is why some schools work better than others",
-        "summary": "What makes some schools in particularly disadvantaged areas more successful than others? A research group has examined school cultures and strategies and reached surprising conclusions."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T20:15:56+01:00"
       }
     }
   ]

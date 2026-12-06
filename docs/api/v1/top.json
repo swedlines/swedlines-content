@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:45:54+01:00",
+  "generated_at": "2026-12-06T05:01:20+01:00",
   "count": 20,
   "stories": [
     {
@@ -1200,6 +1200,81 @@
       ]
     },
     {
+      "id": "21776cd4750c",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "svt"
+      ],
+      "first_published_at": "2026-12-06T04:18:09+01:00",
+      "last_published_at": "2026-12-06T04:53:31+01:00",
+      "lead": {
+        "id": "21776cd4750c",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5898f16c-252a-48d6-ba03-4ead2278c5db",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5898f16c-252a-48d6-ba03-4ead2278c5db",
+        "published_at": "2026-12-06T04:18:09+01:00",
+        "fetched_at": "2026-12-06T04:30:59+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Misstänkt farligt föremål i Märsta – område avspärrat",
+          "summary": "Polisinsats norr om Stockholm",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Suspicious dangerous object in Märsta – area cordoned off",
+          "summary": "Police operation north of Stockholm"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T04:31:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cbb7fdfacc1e",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/stockholm/misstankt-farligt-foremal-hittat-i-marsta",
+          "published_at": "2026-12-06T04:53:31+01:00",
+          "sv": {
+            "title": "Misstänkt farligt föremål hittat i Märsta"
+          },
+          "en": {
+            "title": "Suspicious dangerous object found in Märsta"
+          }
+        },
+        {
+          "id": "ca42763127c6",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/WmOX3Q/misstankt-farligt-foremal-hittat-i-marsta",
+          "published_at": "2026-12-06T04:26:47+01:00",
+          "sv": {
+            "title": "Misstänkt farligt föremål hittat i Märsta"
+          },
+          "en": {
+            "title": "Suspicious dangerous object found in Märsta"
+          }
+        },
+        {
+          "id": "21776cd4750c",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5898f16c-252a-48d6-ba03-4ead2278c5db",
+          "published_at": "2026-12-06T04:18:09+01:00",
+          "sv": {
+            "title": "Misstänkt farligt föremål i Märsta – område avspärrat"
+          },
+          "en": {
+            "title": "Suspicious dangerous object in Märsta – area cordoned off"
+          }
+        }
+      ]
+    },
+    {
       "id": "f755f3032971",
       "source_count": 3,
       "sources": [
@@ -1423,68 +1498,6 @@
           },
           "en": {
             "title": "Household work more equal than ever"
-          }
-        }
-      ]
-    },
-    {
-      "id": "21776cd4750c",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-06T04:18:09+01:00",
-      "last_published_at": "2026-12-06T04:26:47+01:00",
-      "lead": {
-        "id": "21776cd4750c",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5898f16c-252a-48d6-ba03-4ead2278c5db",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5898f16c-252a-48d6-ba03-4ead2278c5db",
-        "published_at": "2026-12-06T04:18:09+01:00",
-        "fetched_at": "2026-12-06T04:30:59+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Misstänkt farligt föremål i Märsta – område avspärrat",
-          "summary": "Polisinsats norr om Stockholm",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Suspicious dangerous object in Märsta – area cordoned off",
-          "summary": "Police operation north of Stockholm"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T04:31:03+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ca42763127c6",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/WmOX3Q/misstankt-farligt-foremal-hittat-i-marsta",
-          "published_at": "2026-12-06T04:26:47+01:00",
-          "sv": {
-            "title": "Misstänkt farligt föremål hittat i Märsta"
-          },
-          "en": {
-            "title": "Suspicious dangerous object found in Märsta"
-          }
-        },
-        {
-          "id": "21776cd4750c",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5898f16c-252a-48d6-ba03-4ead2278c5db",
-          "published_at": "2026-12-06T04:18:09+01:00",
-          "sv": {
-            "title": "Misstänkt farligt föremål i Märsta – område avspärrat"
-          },
-          "en": {
-            "title": "Suspicious dangerous object in Märsta – area cordoned off"
           }
         }
       ]
