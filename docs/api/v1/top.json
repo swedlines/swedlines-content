@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T06:45:57+01:00",
-  "count": 19,
+  "generated_at": "2026-12-06T07:01:17+01:00",
+  "count": 18,
   "stories": [
     {
       "id": "4f1a23ab4a1b",
-      "source_count": 8,
+      "source_count": 9,
       "sources": [
         "tv4",
         "expressen",
@@ -13,6 +13,7 @@
         "gp",
         "svd",
         "sydsvenskan",
+        "svt",
         "dn"
       ],
       "first_published_at": "2026-12-05T10:28:45+01:00",
@@ -81,6 +82,18 @@
           },
           "en": {
             "title": "Fort Hood shooter Nidal Hasan executed in the USA"
+          }
+        },
+        {
+          "id": "efaf9adb633b",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/uppmarksammad-avrattning-i-texas-genomford",
+          "published_at": "2026-12-05T20:32:01+01:00",
+          "sv": {
+            "title": "Uppmärksammad avrättning i Texas genomförd"
+          },
+          "en": {
+            "title": "Much-noted execution carried out in Texas"
           }
         },
         {
@@ -1352,6 +1365,69 @@
       ]
     },
     {
+      "id": "0896bbbacb58",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-06T06:15:56+01:00",
+      "last_published_at": "2026-12-06T06:15:56+01:00",
+      "lead": {
+        "id": "0896bbbacb58",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/3B9eKv/ai-bolag-hittat-svagheter-i-kryptering",
+        "guid": "https://www.aftonbladet.se/nyheter/a/3B9eKv/ai-bolag-hittat-svagheter-i-kryptering?utm_medium=rss",
+        "published_at": "2026-12-06T06:15:56+01:00",
+        "fetched_at": "2026-12-06T06:31:00+01:00",
+        "category": "science_tech",
+        "image_url": "https://akamai.vgc.no/v2/images/e2c503b2-2c7f-36c9-b091-b7922bcf950d?format=auto&s=7ce8d0a10f89f51e8ad0521dfd1bbb073b17384d&w=1000",
+        "sv": {
+          "title": "AI-bolag: Hittat svagheter i kryptering",
+          "summary": "Open AI och Anthropic säger sig ha upptäckt brister i kryptografiska protokoll, som är en form av…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "AI companies: Found weaknesses in encryption",
+          "summary": "OpenAI and Anthropic say they have discovered flaws in cryptographic protocols, which are a form of…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T06:31:06+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "24cb3f25a086",
+          "source": "svd",
+          "url": "https://www.svd.se/a/j3Bxno/ai-bolag-hittat-svagheter-i-kryptering",
+          "published_at": "2026-12-06T06:15:56+01:00",
+          "sv": {
+            "title": "AI-bolag: Hittat svagheter i kryptering"
+          },
+          "en": {
+            "title": "AI companies: Found weaknesses in encryption"
+          }
+        },
+        {
+          "id": "0896bbbacb58",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/3B9eKv/ai-bolag-hittat-svagheter-i-kryptering",
+          "published_at": "2026-12-06T06:15:56+01:00",
+          "sv": {
+            "title": "AI-bolag: Hittat svagheter i kryptering"
+          },
+          "en": {
+            "title": "AI companies: Found weaknesses in encryption"
+          }
+        }
+      ]
+    },
+    {
       "id": "38d489258cfb",
       "source_count": 2,
       "sources": [
@@ -1598,131 +1674,6 @@
           },
           "en": {
             "title": "Svantesson (M): Government agrees on budget"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7ec357bfbfe9",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-05T18:59:09+01:00",
-      "last_published_at": "2026-12-05T19:00:18+01:00",
-      "lead": {
-        "id": "7ec357bfbfe9",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/8P6VlQ/alg-med-pil-magen-jagas-i-sodertalje",
-        "guid": "https://www.aftonbladet.se/nyheter/a/8P6VlQ/alg-med-pil-magen-jagas-i-sodertalje?utm_medium=rss",
-        "published_at": "2026-12-05T18:59:09+01:00",
-        "fetched_at": "2026-12-05T19:01:12+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Älg med pil magen jagas i Södertälje",
-          "summary": "Polisen i Södertälje har fått in flera larm om att en älg med en pil i kroppen har synts i ett…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Moose with arrow in belly hunted in Södertälje",
-          "summary": "Police in Södertälje have received several reports that a moose with an arrow in its body has been seen in a…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T19:01:21+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "566f682fc6c1",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/alg-med-pil-magen-jagas-i-sodertalje",
-          "published_at": "2026-12-05T19:00:18+01:00",
-          "sv": {
-            "title": "Älg med pil magen jagas i Södertälje"
-          },
-          "en": {
-            "title": "Moose with arrow in belly hunted in Södertälje"
-          }
-        },
-        {
-          "id": "7ec357bfbfe9",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/8P6VlQ/alg-med-pil-magen-jagas-i-sodertalje",
-          "published_at": "2026-12-05T18:59:09+01:00",
-          "sv": {
-            "title": "Älg med pil magen jagas i Södertälje"
-          },
-          "en": {
-            "title": "Moose with arrow in belly hunted in Södertälje"
-          }
-        }
-      ]
-    },
-    {
-      "id": "784f937d3a5b",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-05T18:22:43+01:00",
-      "last_published_at": "2026-12-05T18:57:44+01:00",
-      "lead": {
-        "id": "784f937d3a5b",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/wde57P/corgis-i-jultrojor-hedrade-drottning-elizabeth-ii",
-        "guid": "https://www.aftonbladet.se/nyheter/a/wde57P/corgis-i-jultrojor-hedrade-drottning-elizabeth-ii?utm_medium=rss",
-        "published_at": "2026-12-05T18:22:43+01:00",
-        "fetched_at": "2026-12-05T18:31:04+01:00",
-        "category": "culture",
-        "image_url": "https://akamai.vgc.no/v2/images/d4271f23-fd53-32a6-8710-54c83947af50?format=auto&s=6ff9b5ba41cff76b96a959b5a8c53416296f2f74&w=1000",
-        "sv": {
-          "title": "Corgis i jultröjor hedrade drottning Elizabeth II",
-          "summary": "Runt 150 corgis klädda i jultröjor paraderade i London på lördagen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Corgis in Christmas sweaters honour Queen Elizabeth II",
-          "summary": "Around 150 corgis dressed in Christmas sweaters paraded in London on Saturday."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-05T18:31:10+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "54f3c529ca5d",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/corgis-i-jultrojor-hedrade-elizabeth-ii",
-          "published_at": "2026-12-05T18:57:44+01:00",
-          "sv": {
-            "title": "Corgis i jultröjor hedrade Elizabeth II"
-          },
-          "en": {
-            "title": "Corgis in Christmas jumpers honoured Elizabeth II"
-          }
-        },
-        {
-          "id": "784f937d3a5b",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/wde57P/corgis-i-jultrojor-hedrade-drottning-elizabeth-ii",
-          "published_at": "2026-12-05T18:22:43+01:00",
-          "sv": {
-            "title": "Corgis i jultröjor hedrade drottning Elizabeth II"
-          },
-          "en": {
-            "title": "Corgis in Christmas sweaters honour Queen Elizabeth II"
           }
         }
       ]

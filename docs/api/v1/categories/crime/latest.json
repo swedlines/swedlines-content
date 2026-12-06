@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-06T06:45:57+01:00",
+  "generated_at": "2026-12-06T07:01:17+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4e8c6296daba",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/man-gripen-misstankt-grov-misshandel-pa-sodervarn",
+      "guid": "1b154aeb-a417-49e4-8356-7c23b0d31238",
+      "published_at": "2026-12-06T06:54:45+01:00",
+      "fetched_at": "2026-12-06T07:01:13+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man gripen – misstänkt grov misshandel på Södervärn",
+        "summary": "En man i 30-årsåldern greps strax innan midnatt mot söndag misstänkt för grov misshandel efter en händelse på Södervärn i Malmö.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man arrested – suspected of aggravated assault at Södervärn",
+        "summary": "A man in his thirties was arrested just before midnight on Saturday suspected of aggravated assault following an incident at Södervärn in Malmö."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T07:01:15+01:00"
+      }
+    },
     {
       "id": "bc79bacb9fe8",
       "schema_version": 1,
@@ -240,6 +266,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T23:31:02+01:00"
+      }
+    },
+    {
+      "id": "efaf9adb633b",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/utrikes/uppmarksammad-avrattning-i-texas-genomford",
+      "guid": "https://www.svt.se/nyheter/utrikes/uppmarksammad-avrattning-i-texas-genomford",
+      "published_at": "2026-12-05T20:32:01+01:00",
+      "fetched_at": "2026-12-06T07:01:09+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Uppmärksammad avrättning i Texas genomförd",
+        "summary": "Den dömde massmördaren Nidal Hasan har avrättats genom arkebusering, uppger nyhetsbyrån AP.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Much-noted execution carried out in Texas",
+        "summary": "The convicted mass murderer Nidal Hasan has been executed by firing squad, according to the news agency AP."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T07:01:15+01:00"
       }
     },
     {
@@ -5350,59 +5402,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T16:31:16+01:00"
-      }
-    },
-    {
-      "id": "69cef4ed7c0f",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/svenskar-greps-i-spanien-misstankt-manniskohandel",
-      "guid": "201d9620-d963-4a55-a5e5-0c11690197c9",
-      "published_at": "2026-12-01T16:15:08+01:00",
-      "fetched_at": "2026-12-01T16:15:46+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/86198bc5-bf67-4051-b634-cbc8c3de94f4.jpg?width=600",
-      "sv": {
-        "title": "Svenskar greps i Spanien – misstänkt människohandel",
-        "summary": "Två svenska män i 20-årsåldern har gripits i Spanien sedan de häktats i sin utevaro vid Uppsala tingsrätt. De är misstänkta för bland annat människohandel och grov misshandel.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Swedes arrested in Spain on suspicion of human trafficking",
-        "summary": "Two Swedish men in their 20s have been arrested in Spain after being remanded in custody in their absence by the Uppsala district court. They are suspected of, among other things, human trafficking and aggravated assault."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T16:15:51+01:00"
-      }
-    },
-    {
-      "id": "949dfad39de4",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/sormland/aklagaren-vilma-andersson-letade-offer-i-nykoping",
-      "guid": "https://www.svt.se/nyheter/lokalt/sormland/aklagaren-vilma-andersson-letade-offer-i-nykoping",
-      "published_at": "2026-12-01T16:11:07+01:00",
-      "fetched_at": "2026-12-01T16:15:42+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Åklagaren: Vilma Andersson letade offer i Nyköping",
-        "summary": "Under tisdagen väcktes åtal mot 27 år gamla Vilma Andersson som misstänks för mord på en 25-årig kvinna i Rönninge på annandag jul förra året. Enligt polis och åklagare var Vilma Andersson i Nyköping strax innan mordet för att leta offer.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Prosecutor: Vilma Andersson scouted victims in Nyköping",
-        "summary": "On Tuesday, charges were brought against 27-year-old Vilma Andersson, who is suspected of murdering a 25-year-old woman in Rönninge on Boxing Day last year. According to police and prosecutors, Vilma Andersson was in Nyköping shortly before the murder to look for victims."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T16:15:51+01:00"
       }
     }
   ]

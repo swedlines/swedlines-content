@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-06T06:45:57+01:00",
+  "generated_at": "2026-12-06T07:01:17+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4e8c6296daba",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/man-gripen-misstankt-grov-misshandel-pa-sodervarn",
+      "guid": "1b154aeb-a417-49e4-8356-7c23b0d31238",
+      "published_at": "2026-12-06T06:54:45+01:00",
+      "fetched_at": "2026-12-06T07:01:13+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man gripen – misstänkt grov misshandel på Södervärn",
+        "summary": "En man i 30-årsåldern greps strax innan midnatt mot söndag misstänkt för grov misshandel efter en händelse på Södervärn i Malmö.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man arrested – suspected of aggravated assault at Södervärn",
+        "summary": "A man in his thirties was arrested just before midnight on Saturday suspected of aggravated assault following an incident at Södervärn in Malmö."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T07:01:15+01:00"
+      }
+    },
     {
       "id": "c8bfc684050a",
       "schema_version": 1,
@@ -5246,29 +5272,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T13:15:53+01:00"
-      }
-    },
-    {
-      "id": "b32e16811f73",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/fastighetsaffarer/nya-agare-till-villa-L4Cta",
-      "guid": "4b9edf68-80a9-4263-a395-4abc1404ce9c",
-      "published_at": "2026-12-03T12:31:51+01:00",
-      "fetched_at": "2026-12-03T12:45:48+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Nya ägare till villa"
-      },
-      "en": {
-        "title": "New owners of villa"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T12:45:57+01:00"
       }
     }
   ]
