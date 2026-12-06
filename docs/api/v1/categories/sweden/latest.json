@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-06T15:46:08+01:00",
+  "generated_at": "2026-12-06T16:01:27+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "dc4e3062019e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=ed551a1c-9c08-4f4b-bd87-4bfa44022856",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=ed551a1c-9c08-4f4b-bd87-4bfa44022856",
+      "published_at": "2026-12-06T15:57:47+01:00",
+      "fetched_at": "2026-12-06T16:01:11+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Nytt sjukdomsfall på SSAB",
+        "summary": "Fyra fick uppsöka sjukhusvård",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New case of illness at SSAB",
+        "summary": "Four had to seek hospital care"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T16:01:25+01:00"
+      }
+    },
     {
       "id": "281f567bd20a",
       "schema_version": 1,
@@ -5450,32 +5476,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T12:15:58+01:00"
-      }
-    },
-    {
-      "id": "b045026f156e",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9353551",
-      "guid": "rss:sr.se/article/9353551",
-      "published_at": "2026-12-01T11:53:00+01:00",
-      "fetched_at": "2026-12-01T12:01:22+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Bara hälften av Sveriges kärnkraftsreaktorer igång",
-        "summary": "I natt upptäcktes en läcka på reaktorkylpump på Ringhals kärnkraftverk. Reaktor 4 fick tas ur drift, vilket innebär att just nu är bara hälften av de sex svenska kärnkraftsreaktorerna igång.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Only half of Sweden's nuclear reactors running",
-        "summary": "A leak was discovered overnight in a reactor cooling pump at the Ringhals nuclear power plant. Reactor 4 had to be taken out of operation, which means that only half of the six Swedish nuclear reactors are currently running."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T12:01:31+01:00"
       }
     }
   ]
