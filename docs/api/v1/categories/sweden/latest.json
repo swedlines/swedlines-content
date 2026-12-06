@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-06T03:15:48+01:00",
+  "generated_at": "2026-12-06T03:31:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "71031cee43df",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/containerbrand-vid-entre-slacktes-i-tre-timmar",
+      "guid": "db9b724f-b919-4436-8b1c-798a0a0b0111",
+      "published_at": "2026-12-06T03:19:55+01:00",
+      "fetched_at": "2026-12-06T03:31:00+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/6f99fd7f-e55d-4995-bf50-b2ff50e0561f.jpeg?width=600",
+      "sv": {
+        "title": "Containerbrand vid Entré – släcktes i tre timmar",
+        "summary": "Vid midnatt natten mot söndag fick räddningstjänsten larm om en containerbrand vid köpcentrumet Entré. Ett släckningsarbete som pågick i tre timmar.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Container fire at Entré – extinguished after three hours",
+        "summary": "At midnight on Saturday night, the rescue service was alerted to a container fire at the Entré shopping centre. The firefighting operation lasted three hours."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T03:31:03+01:00"
+      }
+    },
     {
       "id": "78e87fe6eda5",
       "schema_version": 1,
@@ -5461,33 +5488,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T20:01:24+01:00"
-      }
-    },
-    {
-      "id": "24ee4eeda412",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/aGPlJd/skola-i-brand-aldreboende-utrymt",
-      "guid": "https://www.aftonbladet.se/nyheter/a/aGPlJd/skola-i-brand-aldreboende-utrymt?utm_medium=rss",
-      "published_at": "2026-11-30T19:14:07+01:00",
-      "fetched_at": "2026-11-30T19:15:50+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/1c72ffec-2dcd-341d-a187-497589eb8202?format=auto&s=78e1123e95bab89ba5a8ff6015f6c2945f935083&w=1000",
-      "sv": {
-        "title": "Skola i brand – äldreboende utrymt",
-        "summary": "Det brinner kraftigt i en skola i Gnarp i Hälsingland. Såväl skolan som ett närliggande äldreboende…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "School on fire – care home evacuated",
-        "summary": "A school in Gnarp in Hälsingland is burning fiercely. Both the school and a nearby care home…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T19:15:56+01:00"
       }
     }
   ]
