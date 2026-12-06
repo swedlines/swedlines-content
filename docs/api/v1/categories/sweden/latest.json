@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-06T17:31:15+01:00",
+  "generated_at": "2026-12-06T17:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "df825c62efbd",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/olycka-pa-e6-vid-svagertorp",
+      "guid": "bc36932c-752f-4206-8507-e0499ea4e46a",
+      "published_at": "2026-12-06T17:40:25+01:00",
+      "fetched_at": "2026-12-06T17:45:48+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Olycka på E6 vid Svågertorp"
+      },
+      "en": {
+        "title": "Accident on the E6 at Svågertorp"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T17:45:51+01:00"
+      }
+    },
     {
       "id": "7d5952610c3a",
       "schema_version": 1,
@@ -5458,32 +5481,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T14:01:27+01:00"
-      }
-    },
-    {
-      "id": "4d77b99ca8b8",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9350767",
-      "guid": "rss:sr.se/article/9350767",
-      "published_at": "2026-12-01T12:40:00+01:00",
-      "fetched_at": "2026-12-01T12:45:43+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Man fick amputera benet – info om hans sår hade missats",
-        "summary": "En orsak till att äldre farit illa på det kommunala boendet Dragonen i Umeå är att personal inte läst eller skrivit vilken vård de boende ska få, ett problem som återkommit gång på gång enligt Ekots granskning Vanvården och tystnaden. En man på boendet fick amputera benet.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Man had leg amputated – information about his wound had been missed",
-        "summary": "One reason older people have suffered at the Dragonen municipal care home in Umeå is that staff have not read or written down which care residents are to receive, a problem that has recurred again and again, according to Ekot's investigation Vanvården och tystnaden. A man at the home had his leg amputated."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T12:45:52+01:00"
       }
     }
   ]

@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-06T17:31:15+01:00",
+  "generated_at": "2026-12-06T17:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "df825c62efbd",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/olycka-pa-e6-vid-svagertorp",
+      "guid": "bc36932c-752f-4206-8507-e0499ea4e46a",
+      "published_at": "2026-12-06T17:40:25+01:00",
+      "fetched_at": "2026-12-06T17:45:48+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Olycka på E6 vid Svågertorp"
+      },
+      "en": {
+        "title": "Accident on the E6 at Svågertorp"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-06T17:45:51+01:00"
+      }
+    },
     {
       "id": "8b44077b2a07",
       "schema_version": 1,
@@ -5278,33 +5301,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T22:01:19+01:00"
-      }
-    },
-    {
-      "id": "f08c83a4854b",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sport/helt-oppet-i-kvalet-resultatet-ar-okej",
-      "guid": "9e3b8e2f-9a15-4cbf-9e4b-10cf7c938ef7",
-      "published_at": "2026-12-03T21:02:14+01:00",
-      "fetched_at": "2026-12-03T21:15:48+01:00",
-      "category": "sports",
-      "image_url": "https://static.bonniernews.se/ba/a0a3422a-571a-408e-9e55-ae89ccb2fd9b.jpg?width=600",
-      "sv": {
-        "title": "Helt öppet i kvalet: ”Resultatet är okej”",
-        "summary": "Allt att spela för på söndag. Varberg och Örgryte spelade 1–1 i det allsvenska kvalet. – Resultatet är okej i halvtid, säger tränaren Victor Salwén i TV4 Play.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Wide open in the play-off: \"The result is okay\"",
-        "summary": "Everything to play for on Sunday. Varberg and Örgryte drew 1–1 in the Allsvenskan play-off. \"The result is okay at half-time,\" says coach Victor Salwén on TV4 Play."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T21:15:52+01:00"
       }
     }
   ]
