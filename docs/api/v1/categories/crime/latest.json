@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T17:31:14+01:00",
+  "generated_at": "2026-12-07T17:46:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b60afb31ba24",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9357798",
+      "guid": "rss:sr.se/article/9357798",
+      "published_at": "2026-12-07T17:35:00+01:00",
+      "fetched_at": "2026-12-07T17:45:51+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man i Tyskland fick 13-åring i USA att begå självmord",
+        "summary": "En 22-årig tysk man har dömts till närmre tio års fängelse för mord efter att ha övertalat en 13-åring i USA att ta sitt liv, rapporterar AFP. Tonåringen livesände självmordet.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Man in Germany caused 13-year-old in USA to take their own life",
+        "summary": "A 22-year-old German man has been convicted of murder and sentenced to nearly ten years in prison for persuading a 13-year-old in the USA to take their life, reports AFP. The teenager livestreamed the suicide."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T17:45:58+01:00"
+      }
+    },
     {
       "id": "ee05b16ef71f",
       "schema_version": 1,
@@ -5398,32 +5424,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T05:45:48+01:00"
-      }
-    },
-    {
-      "id": "8d60a0acefd3",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/brist-pa-arrestvakter-i-norrbotten-mordmisstankt-fick-koras-nonstop",
-      "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/brist-pa-arrestvakter-i-norrbotten-mordmisstankt-fick-koras-nonstop",
-      "published_at": "2026-12-04T05:30:05+01:00",
-      "fetched_at": "2026-12-04T08:15:44+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Brist på arrestvakter i Norrbotten – mordmisstänkt fick köras nonstop",
-        "summary": "I våras tog polisregion Nord över vakthållningen av arrester i egen regi. Det har inte avhjälpt bristen på vakter, vilket märktes tydligt i samband med en mordrättegång i Gällivare förra veckan. – Någon borde skaffa sig en Sverigekarta, säger advokaten Magnus Müchler.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Shortage of custody guards in Norrbotten – murder suspect was driven nonstop",
-        "summary": "Earlier this spring, Police Region North took over custody of detention cells in-house. This has not remedied the shortage of guards, which became clear in connection with a murder trial in Gällivare last week. – Someone should get a map of Sweden, says attorney Magnus Müchler."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T08:15:56+01:00"
       }
     }
   ]

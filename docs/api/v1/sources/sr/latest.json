@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T17:31:14+01:00",
+  "generated_at": "2026-12-07T17:46:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b60afb31ba24",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9357798",
+      "guid": "rss:sr.se/article/9357798",
+      "published_at": "2026-12-07T17:35:00+01:00",
+      "fetched_at": "2026-12-07T17:45:51+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man i Tyskland fick 13-åring i USA att begå självmord",
+        "summary": "En 22-årig tysk man har dömts till närmre tio års fängelse för mord efter att ha övertalat en 13-åring i USA att ta sitt liv, rapporterar AFP. Tonåringen livesände självmordet.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Man in Germany caused 13-year-old in USA to take their own life",
+        "summary": "A 22-year-old German man has been convicted of murder and sentenced to nearly ten years in prison for persuading a 13-year-old in the USA to take their life, reports AFP. The teenager livestreamed the suicide."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T17:45:58+01:00"
+      }
+    },
     {
       "id": "242198d80b94",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T17:01:30+01:00"
-      }
-    },
-    {
-      "id": "f0d0cef13f19",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9353928",
-      "guid": "rss:sr.se/article/9353928",
-      "published_at": "2026-12-01T15:32:00+01:00",
-      "fetched_at": "2026-12-01T15:45:50+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Forssell (M) i Irak: Samarbetet går väldigt bra",
-        "summary": "För första gången sedan 2021 besöker en svensk minister Bagdad. Besöket är ett steg i allt tätare kontakter mellan länderna, säger migrationsminister Johan Forssell (M) till Ekot på plats i Irak.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Forssell (M) in Iraq: Cooperation is going very well",
-        "summary": "For the first time since 2021, a Swedish minister is visiting Baghdad. The visit is a step in increasingly close contacts between the countries, says Migration Minister Johan Forssell (M) to Ekot on location in Iraq."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T15:45:58+01:00"
       }
     }
   ]
