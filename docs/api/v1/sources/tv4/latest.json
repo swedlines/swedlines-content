@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-07T17:01:27+01:00",
+  "generated_at": "2026-12-07T19:01:28+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "941911267eb4",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/7g98H5ccSUhGBiXMKui6MZ/efter-nya-skabbutbrottet-pa-chalmers-sa-sprids-smittan",
+      "guid": "7g98H5ccSUhGBiXMKui6MZ",
+      "published_at": "2026-12-07T18:18:32+01:00",
+      "fetched_at": "2026-12-07T19:01:18+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Efter fem"
+      ],
+      "sv": {
+        "title": "Nytt skabbutbrott på Chalmers – så sprids sjukdomen",
+        "summary": "Skabb är en smittsam hudsjukdom som orsakas av ett mikroskopiskt litet kvalster som gräver gångar i hudens yttersta lager och lägger ägg. Det är andra gången som Chalmers drabbas av skabb. I somras stängdes högskolan ner efter att flera medarbetare fått hudbesvär.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "New scabies outbreak at Chalmers – how the disease spreads",
+        "summary": "Scabies is a contagious skin disease caused by a microscopic mite that burrows tunnels in the outermost layer of the skin and lays eggs. It is the second time Chalmers has been hit by scabies. Last summer the university was shut down after several staff members developed skin problems."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T19:01:25+01:00"
+      }
+    },
     {
       "id": "6421b31568d5",
       "schema_version": 1,
@@ -5735,35 +5764,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T07:45:59+01:00"
-      }
-    },
-    {
-      "id": "cedde20e5982",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1E8Tcg8BV3gewL9OmE2BVn/svarta-boken-avsloejar-lang-tradition-av-kamratuppfostran",
-      "guid": "1E8Tcg8BV3gewL9OmE2BVn",
-      "published_at": "2026-11-30T06:55:37+01:00",
-      "fetched_at": "2026-11-30T07:01:10+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "”Svarta boken” avslöjar lång tradition av kamratuppfostran",
-        "summary": "De kallade sig för ”Himmelrikets övre grischare” i en gruppchatt där några av de misstänkta eleverna på Sigtunaskolan kommunicerade. Totalt sex tonåringar står åtalade för brott mot yngre elever på internatskolan. I dag inleds rättegången som väntas hållas helt bakom stängda dörrar.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "“The Black Book” reveals long tradition of peer bullying",
-        "summary": "They called themselves “Himmelrikets övre grischare” (the Upper Pigs of Heaven) in a group chat where some of the suspected pupils at Sigtunaskolan communicated. In total, six teenagers are charged with crimes against younger pupils at the boarding school. The trial, which is expected to be held entirely behind closed doors, begins today."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T07:01:23+01:00"
       }
     }
   ]
