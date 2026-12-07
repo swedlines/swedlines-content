@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:31:12+01:00",
+  "generated_at": "2026-12-07T10:45:55+01:00",
   "count": 25,
   "stories": [
     {
@@ -426,7 +426,7 @@
         "gp"
       ],
       "first_published_at": "2026-12-06T21:09:20+01:00",
-      "last_published_at": "2026-12-07T09:14:21+01:00",
+      "last_published_at": "2026-12-07T10:36:34+01:00",
       "lead": {
         "id": "952cc7d886b5",
         "schema_version": 1,
@@ -454,6 +454,18 @@
         }
       },
       "items": [
+        {
+          "id": "25e734bb2892",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/GPa274/jordbro-tonarspojke-skjuten-till-dods-kellie-vill-hedra-honom",
+          "published_at": "2026-12-07T10:36:34+01:00",
+          "sv": {
+            "title": "Tonårspojke skjuten till döds i Jordbro: ”Det är förjävligt”"
+          },
+          "en": {
+            "title": "Teenage boy shot dead in Jordbro: \"It is awful\""
+          }
+        },
         {
           "id": "94ae29a8beb6",
           "source": "sydsvenskan",
@@ -572,6 +584,117 @@
           },
           "en": {
             "title": "Police: One person shot in Jordbro south of Stockholm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bfc823140a18",
+      "source_count": 6,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "expressen",
+        "svt",
+        "tv4",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-07T09:10:48+01:00",
+      "last_published_at": "2026-12-07T10:31:54+01:00",
+      "lead": {
+        "id": "bfc823140a18",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910&utm_medium=rss",
+        "published_at": "2026-12-07T09:10:48+01:00",
+        "fetched_at": "2026-12-07T09:15:50+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Uppgifter: Man skjuten av polis i Surahammar"
+        },
+        "en": {
+          "title": "Reports: Man shot by police in Surahammar"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T09:15:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "62f95eae5129",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/man-skjuten-av-polis-i-surahammar",
+          "published_at": "2026-12-07T10:31:54+01:00",
+          "sv": {
+            "title": "Man skjuten av polis i Surahammar"
+          },
+          "en": {
+            "title": "Man shot by police in Surahammar"
+          }
+        },
+        {
+          "id": "03e6aece38db",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/3r4O44z41wAdwLq9NjSOUe/man-skjuten-av-polis-i-surahammar",
+          "published_at": "2026-12-07T09:51:28+01:00",
+          "sv": {
+            "title": "Man skjuten av polis i Surahammar"
+          },
+          "en": {
+            "title": "Man shot by police in Surahammar"
+          }
+        },
+        {
+          "id": "b5f660b666bb",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/uppgifter-man-skjuten-av-polisen-i-surahammar",
+          "published_at": "2026-12-07T09:19:05+01:00",
+          "sv": {
+            "title": "Man skjuten av polisen i Surahammar"
+          },
+          "en": {
+            "title": "Man shot by police in Surahammar"
+          }
+        },
+        {
+          "id": "dd25459f9095",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=880e4e3d-f455-4d60-8a56-4dc9c47240be",
+          "published_at": "2026-12-07T09:13:54+01:00",
+          "sv": {
+            "title": "Man skjuten av polis i Surahammar"
+          },
+          "en": {
+            "title": "Man shot by police in Surahammar"
+          }
+        },
+        {
+          "id": "a505403ff7e0",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kMRLkv/uppgifter-man-skjuten-av-polis",
+          "published_at": "2026-12-07T09:11:44+01:00",
+          "sv": {
+            "title": "Uppgifter: Man skjuten av polis"
+          },
+          "en": {
+            "title": "Reports: Man shot by police"
+          }
+        },
+        {
+          "id": "bfc823140a18",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910",
+          "published_at": "2026-12-07T09:10:48+01:00",
+          "sv": {
+            "title": "Uppgifter: Man skjuten av polis i Surahammar"
+          },
+          "en": {
+            "title": "Reports: Man shot by police in Surahammar"
           }
         }
       ]
@@ -737,104 +860,6 @@
           },
           "en": {
             "title": "C top Martin Ådahl gives up double posts"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bfc823140a18",
-      "source_count": 5,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "expressen",
-        "svt",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-07T09:10:48+01:00",
-      "last_published_at": "2026-12-07T09:51:28+01:00",
-      "lead": {
-        "id": "bfc823140a18",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910&utm_medium=rss",
-        "published_at": "2026-12-07T09:10:48+01:00",
-        "fetched_at": "2026-12-07T09:15:50+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Uppgifter: Man skjuten av polis i Surahammar"
-        },
-        "en": {
-          "title": "Reports: Man shot by police in Surahammar"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T09:15:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "03e6aece38db",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/3r4O44z41wAdwLq9NjSOUe/man-skjuten-av-polis-i-surahammar",
-          "published_at": "2026-12-07T09:51:28+01:00",
-          "sv": {
-            "title": "Man skjuten av polis i Surahammar"
-          },
-          "en": {
-            "title": "Man shot by police in Surahammar"
-          }
-        },
-        {
-          "id": "b5f660b666bb",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/uppgifter-man-skjuten-av-polisen-i-surahammar",
-          "published_at": "2026-12-07T09:19:05+01:00",
-          "sv": {
-            "title": "Man skjuten av polisen i Surahammar"
-          },
-          "en": {
-            "title": "Man shot by police in Surahammar"
-          }
-        },
-        {
-          "id": "dd25459f9095",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=880e4e3d-f455-4d60-8a56-4dc9c47240be",
-          "published_at": "2026-12-07T09:13:54+01:00",
-          "sv": {
-            "title": "Man skjuten av polis i Surahammar"
-          },
-          "en": {
-            "title": "Man shot by police in Surahammar"
-          }
-        },
-        {
-          "id": "a505403ff7e0",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/kMRLkv/uppgifter-man-skjuten-av-polis",
-          "published_at": "2026-12-07T09:11:44+01:00",
-          "sv": {
-            "title": "Uppgifter: Man skjuten av polis"
-          },
-          "en": {
-            "title": "Reports: Man shot by police"
-          }
-        },
-        {
-          "id": "bfc823140a18",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910",
-          "published_at": "2026-12-07T09:10:48+01:00",
-          "sv": {
-            "title": "Uppgifter: Man skjuten av polis i Surahammar"
-          },
-          "en": {
-            "title": "Reports: Man shot by police in Surahammar"
           }
         }
       ]
