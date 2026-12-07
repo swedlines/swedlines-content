@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T16:01:33+01:00",
+  "generated_at": "2026-12-07T16:46:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b403d9b597fc",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9357728",
+      "guid": "rss:sr.se/article/9357728",
+      "published_at": "2026-12-07T16:30:00+01:00",
+      "fetched_at": "2026-12-07T16:45:47+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Därför dröjde varningslarmet: ”Loggades ut”",
+        "summary": "I dag skickades mobilvarningen SE-Alert ut för första gången i ett skarpt test i hela landet. Larmet skulle ha gått ut prick klockan 15, men började inte ljuda förrän omkring en minut senare.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "This is why the warning alarm was delayed: \"Logged out\"",
+        "summary": "Today the SE-Alert mobile warning was sent out for the first time in a live test across the whole country. The alarm was supposed to go off at exactly 15:00, but did not start sounding until about a minute later."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T16:45:57+01:00"
+      }
+    },
     {
       "id": "c08989586da6",
       "schema_version": 1,
@@ -5429,33 +5455,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:20:05+01:00"
-      }
-    },
-    {
-      "id": "343fd29cd116",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/brand-i-radhus-i-hyllieby-en-person-till-sjukhus",
-      "guid": "f944818c-079b-4825-b862-aff34d2b9596",
-      "published_at": "2026-12-02T09:45:07+01:00",
-      "fetched_at": "2026-12-02T09:45:51+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/f8513f36-8e36-4c6c-bfff-3b7a58c8a038.jpeg?width=600",
-      "sv": {
-        "title": "Brand i radhus i Hyllieby – en person till sjukhus",
-        "summary": "Det brann i ett radhus i Hyllieby på onsdagsmorgonen. Grannar larmade räddningstjänsten efter att ha sett lågor slå ut från fönstret.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Fire in Terraced House in Hyllieby – One Person to Hospital",
-        "summary": "A terraced house caught fire in Hyllieby on Wednesday morning. Neighbours alerted the rescue service after seeing flames shoot out of a window."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:20:23+01:00"
       }
     }
   ]
