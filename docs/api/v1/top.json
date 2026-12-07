@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:01:27+01:00",
+  "generated_at": "2026-12-07T17:16:02+01:00",
   "count": 30,
   "stories": [
     {
@@ -1501,7 +1501,7 @@
         "tv4"
       ],
       "first_published_at": "2026-12-07T05:52:30+01:00",
-      "last_published_at": "2026-12-07T16:50:05+01:00",
+      "last_published_at": "2026-12-07T17:13:39+01:00",
       "lead": {
         "id": "6263420db681",
         "schema_version": 1,
@@ -1529,6 +1529,18 @@
         }
       },
       "items": [
+        {
+          "id": "d60c496baaff",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/krim/vilma-anderssons-strid-om-dockorna",
+          "published_at": "2026-12-07T17:13:39+01:00",
+          "sv": {
+            "title": "Vilma Anderssons strid om dockorna"
+          },
+          "en": {
+            "title": "Vilma Andersson's fight over the dolls"
+          }
+        },
         {
           "id": "6421b31568d5",
           "source": "tv4",
@@ -1926,6 +1938,95 @@
           },
           "en": {
             "title": "School staff eat Christmas buffet – 27 get stomach bug"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a963d174201d",
+      "source_count": 4,
+      "sources": [
+        "dn",
+        "sr",
+        "aftonbladet",
+        "svt"
+      ],
+      "first_published_at": "2026-12-07T15:37:07+01:00",
+      "last_published_at": "2026-12-07T17:04:48+01:00",
+      "lead": {
+        "id": "a963d174201d",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sverige/darfor-drojde-vma-larmet-i-telefonerna",
+        "guid": "https://www.dn.se/sverige/darfor-drojde-vma-larmet-i-telefonerna/",
+        "published_at": "2026-12-07T15:37:07+01:00",
+        "fetched_at": "2026-12-07T15:45:43+01:00",
+        "category": "sweden",
+        "image_url": "https://static.bonniernews.se/ba/25d0a897-db9d-4925-9be7-d30a439e8972.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Därför dröjde VMA-larmet i telefonerna",
+          "summary": "Larmet kom – men med någon minuts fördröjning. Inför testet var SOS Alarm inloggad i systemet för länge, vilket gjorde att de kastades ut när det väl var dags. – Vi var väl för ivriga, säger Henrik Larsson vid MCF.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "This is why the VMA alert was delayed on phones",
+          "summary": "The alert came – but with a delay of a minute. Ahead of the test, SOS Alarm was logged into the system for too long, which caused it to be kicked out when it was time. – We were perhaps too eager, says Henrik Larsson at MCF."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T15:45:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "094d179ac877",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/varmland/se-nar-larmet-ljod-i-karlstad",
+          "published_at": "2026-12-07T17:04:48+01:00",
+          "sv": {
+            "title": "Se när larmet ljöd i Karlstad"
+          },
+          "en": {
+            "title": "Watch when the alarm sounded in Karlstad"
+          }
+        },
+        {
+          "id": "a8b244ea650b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/JnJ4lj/se-alert-uteblev-aterigen-for-manga-flera-fick-ingen-larm",
+          "published_at": "2026-12-07T17:02:39+01:00",
+          "sv": {
+            "title": "Larmet uteblev igen: ”Jag fick ingenting”"
+          },
+          "en": {
+            "title": "The alarm failed again: \"I got nothing\""
+          }
+        },
+        {
+          "id": "b403d9b597fc",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357728",
+          "published_at": "2026-12-07T16:30:00+01:00",
+          "sv": {
+            "title": "Därför dröjde varningslarmet: ”Loggades ut”"
+          },
+          "en": {
+            "title": "This is why the warning alarm was delayed: \"Logged out\""
+          }
+        },
+        {
+          "id": "a963d174201d",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/darfor-drojde-vma-larmet-i-telefonerna",
+          "published_at": "2026-12-07T15:37:07+01:00",
+          "sv": {
+            "title": "Därför dröjde VMA-larmet i telefonerna"
+          },
+          "en": {
+            "title": "This is why the VMA alert was delayed on phones"
           }
         }
       ]
@@ -3172,95 +3273,31 @@
       ]
     },
     {
-      "id": "a963d174201d",
+      "id": "394c29823457",
       "source_count": 2,
       "sources": [
-        "dn",
-        "sr"
+        "expressen",
+        "aftonbladet"
       ],
-      "first_published_at": "2026-12-07T15:37:07+01:00",
-      "last_published_at": "2026-12-07T16:30:00+01:00",
+      "first_published_at": "2026-12-07T16:01:25+01:00",
+      "last_published_at": "2026-12-07T17:11:25+01:00",
       "lead": {
-        "id": "a963d174201d",
+        "id": "394c29823457",
         "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sverige/darfor-drojde-vma-larmet-i-telefonerna",
-        "guid": "https://www.dn.se/sverige/darfor-drojde-vma-larmet-i-telefonerna/",
-        "published_at": "2026-12-07T15:37:07+01:00",
-        "fetched_at": "2026-12-07T15:45:43+01:00",
-        "category": "sweden",
-        "image_url": "https://static.bonniernews.se/ba/25d0a897-db9d-4925-9be7-d30a439e8972.jpeg?io=1&width=1000",
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/politik/c-ledarens-skjorta-sald--till-politisk-motstandare",
+        "guid": "https://www.expressen.se/nyheter/politik/c-ledarens-skjorta-sald--till-politisk-motstandare/",
+        "published_at": "2026-12-07T16:01:25+01:00",
+        "fetched_at": "2026-12-07T16:15:51+01:00",
+        "category": "politics",
         "sv": {
-          "title": "Därför dröjde VMA-larmet i telefonerna",
-          "summary": "Larmet kom – men med någon minuts fördröjning. Inför testet var SOS Alarm inloggad i systemet för länge, vilket gjorde att de kastades ut när det väl var dags. – Vi var väl för ivriga, säger Henrik Larsson vid MCF.",
+          "title": "C-ledarens skjorta såld till politisk motståndare",
+          "summary": "Elisabeth Thand Ringqvists (C) valskjorta har nu sålts för 20 500 kronor till förmån för Musikhjälpen. Köparen är vänsterorienterade Skiftet – som ser skjortan som en symbol för Centerpartiets svek. – Vi ska hitta på någonting roligt, säger kanslichefen Robin Zachari.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "This is why the VMA alert was delayed on phones",
-          "summary": "The alert came – but with a delay of a minute. Ahead of the test, SOS Alarm was logged into the system for too long, which caused it to be kicked out when it was time. – We were perhaps too eager, says Henrik Larsson at MCF."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T15:45:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "b403d9b597fc",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357728",
-          "published_at": "2026-12-07T16:30:00+01:00",
-          "sv": {
-            "title": "Därför dröjde varningslarmet: ”Loggades ut”"
-          },
-          "en": {
-            "title": "This is why the warning alarm was delayed: \"Logged out\""
-          }
-        },
-        {
-          "id": "a963d174201d",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/darfor-drojde-vma-larmet-i-telefonerna",
-          "published_at": "2026-12-07T15:37:07+01:00",
-          "sv": {
-            "title": "Därför dröjde VMA-larmet i telefonerna"
-          },
-          "en": {
-            "title": "This is why the VMA alert was delayed on phones"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c6155debcbc5",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-07T16:09:08+01:00",
-      "last_published_at": "2026-12-07T16:14:33+01:00",
-      "lead": {
-        "id": "c6155debcbc5",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/g3WGyk/iran-khamenei-tillater-inte-samtal-om-karnavtal",
-        "guid": "https://www.aftonbladet.se/nyheter/a/g3WGyk/iran-khamenei-tillater-inte-samtal-om-karnavtal?utm_medium=rss",
-        "published_at": "2026-12-07T16:09:08+01:00",
-        "fetched_at": "2026-12-07T16:15:50+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/d7d71944-5426-3d95-91ba-a979fdad09c9?format=auto&s=25d6c1f31b3625e51b4385ebb92f0ae760a42328&w=1000",
-        "sv": {
-          "title": "Iran: Khamenei tillåter inte samtal om kärnavtal",
-          "summary": "Irans högste ledare aytalloa Mojtaba Khamenei har inte gett grönt ljus för förhandlingar om landets…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Iran: Khamenei does not allow talks on nuclear deal",
-          "summary": "Iran's supreme leader, Ayatollah Mojtaba Khamenei, has not given the green light for negotiations on the country's…"
+          "title": "C leader's shirt sold to political opponent",
+          "summary": "Elisabeth Thand Ringqvist's (C) election shirt has now been sold for SEK 20,500 in aid of Musikhjälpen. The buyer is the left-leaning Skiftet – which sees the shirt as a symbol of the Centre Party's betrayal. \"We are going to come up with something fun,\" says office manager Robin Zachari."
         },
         "translation": {
           "status": "done",
@@ -3272,27 +3309,27 @@
       },
       "items": [
         {
-          "id": "4e27f3002f82",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/iran-khamenei-avvisar-samtal-om-karnavtal",
-          "published_at": "2026-12-07T16:14:33+01:00",
+          "id": "8513e8106bba",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Brl46l/vice-statsministerns-skjorta-kopt-av-aktivistgrupp-c-vekskjortan",
+          "published_at": "2026-12-07T17:11:25+01:00",
           "sv": {
-            "title": "Iran: Khamenei avvisar samtal om kärnavtal"
+            "title": "Vice statsministerns skjorta köpt av aktivistgrupp: ”(C)vekskjortan”"
           },
           "en": {
-            "title": "Iran: Khamenei rejects talks on nuclear deal"
+            "title": "Deputy prime minister's shirt bought by activist group: \"(C)vekskjortan\""
           }
         },
         {
-          "id": "c6155debcbc5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/g3WGyk/iran-khamenei-tillater-inte-samtal-om-karnavtal",
-          "published_at": "2026-12-07T16:09:08+01:00",
+          "id": "394c29823457",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/c-ledarens-skjorta-sald--till-politisk-motstandare",
+          "published_at": "2026-12-07T16:01:25+01:00",
           "sv": {
-            "title": "Iran: Khamenei tillåter inte samtal om kärnavtal"
+            "title": "C-ledarens skjorta såld till politisk motståndare"
           },
           "en": {
-            "title": "Iran: Khamenei does not allow talks on nuclear deal"
+            "title": "C leader's shirt sold to political opponent"
           }
         }
       ]
