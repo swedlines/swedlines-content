@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T10:31:12+01:00",
+  "generated_at": "2026-12-07T11:01:32+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c7030af09cd5",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=68b73900-97e9-4696-b051-9208797e5b01",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=68b73900-97e9-4696-b051-9208797e5b01",
+      "published_at": "2026-12-07T10:53:58+01:00",
+      "fetched_at": "2026-12-07T11:01:15+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Brandlarm på T-centralen",
+        "summary": "Meddelandet: \"Gå ej in i byggnaden\"",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire alarm at T-Centralen",
+        "summary": "The message: \"Do not enter the building\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T11:01:30+01:00"
+      }
+    },
     {
       "id": "a97d1d1506b0",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T16:15:59+01:00"
-      }
-    },
-    {
-      "id": "517d5fdcc6fa",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d0dfcf46-3a2c-4cb8-a220-e1fe5b6f499c",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d0dfcf46-3a2c-4cb8-a220-e1fe5b6f499c",
-      "published_at": "2026-12-03T15:44:05+01:00",
-      "fetched_at": "2026-12-03T16:01:24+01:00",
-      "category": "other",
-      "sv": {
-        "title": "Polisens skrikvarning",
-        "summary": "Snorhalt: ”SE UPP”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Police warning shout",
-        "summary": "Snorhalt: \"WATCH OUT\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T16:01:31+01:00"
       }
     }
   ]
