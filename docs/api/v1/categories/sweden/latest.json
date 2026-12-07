@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T14:46:00+01:00",
+  "generated_at": "2026-12-07T15:15:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ba9037ed6330",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/fick-du-larmet",
+      "guid": "https://www.expressen.se/nyheter/sverige/fick-du-larmet/",
+      "published_at": "2026-12-07T15:12:41+01:00",
+      "fetched_at": "2026-12-07T15:15:44+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Fick du larmet?",
+        "summary": "Sveriges nya varningslarm testades",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Did you get the alert?",
+        "summary": "Sweden's new warning alert was tested"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T15:15:54+01:00"
+      }
+    },
     {
       "id": "5ebb703438de",
       "schema_version": 1,
@@ -5435,29 +5461,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:20:23+01:00"
-      }
-    },
-    {
-      "id": "80e1f6449003",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80765",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80765&utm_medium=rss",
-      "published_at": "2026-12-02T07:55:50+01:00",
-      "fetched_at": "2026-12-02T08:01:11+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Stopp på gröna linjen under morgonrusningen"
-      },
-      "en": {
-        "title": "Stop on the green line during the morning rush"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:20:42+01:00"
       }
     }
   ]

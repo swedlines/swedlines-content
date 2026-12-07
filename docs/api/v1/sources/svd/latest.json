@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-07T15:01:24+01:00",
+  "generated_at": "2026-12-07T15:15:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6d661eda2dfc",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80921",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80921&utm_medium=rss",
+      "published_at": "2026-12-07T15:10:30+01:00",
+      "fetched_at": "2026-12-07T15:15:43+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Ebba Busch om intrånget: ”Väldigt tufft”"
+      },
+      "en": {
+        "title": "Ebba Busch on the intrusion: \"Very tough\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T15:15:54+01:00"
+      }
+    },
     {
       "id": "9f0f4f42b812",
       "schema_version": 1,
@@ -5199,33 +5222,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T06:31:15+01:00"
-      }
-    },
-    {
-      "id": "20e6e2a90f14",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/6Pz5pL/ronningemordet-den-misstankte-ar-en-man",
-      "guid": "https://www.svd.se/a/6Pz5pL/ronningemordet-den-misstankte-ar-en-man?utm_medium=rss",
-      "published_at": "2026-12-04T06:00:00+01:00",
-      "fetched_at": "2026-12-04T06:01:21+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/f7a2149f-131e-334b-acf8-841da38c8e27?format=auto&s=564fd852f109874d15ed091a4a32fbc8580c9a86&w=1000",
-      "sv": {
-        "title": "Rönningemordet ställer krav på medierna",
-        "summary": "Den misstänkte mannen bör inte beskrivas som en kvinna.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The Rönninge murder raises demands on the media",
-        "summary": "The suspect should not be described as a woman."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T06:01:29+01:00"
       }
     }
   ]
