@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T17:31:14+01:00",
+  "generated_at": "2026-12-07T18:01:26+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f9ca4f33c205",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/sverige/larmet-mitt-i-lektionen-oh-my-god",
+      "guid": "https://www.expressen.se/tv/nyheter/sverige/larmet-mitt-i-lektionen-oh-my-god",
+      "published_at": "2026-12-07T17:57:59+01:00",
+      "fetched_at": "2026-12-07T18:01:16+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Larmet tjöt mitt under lektionen",
+        "summary": "”Oh my god”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Alarm blared in the middle of the lesson",
+        "summary": "”Oh my god”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T18:01:23+01:00"
+      }
+    },
     {
       "id": "ee05b16ef71f",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T05:15:49+01:00"
-      }
-    },
-    {
-      "id": "baf75190e3e7",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/topprepublikanernas-likgiltighet-infor-trumps-hallning",
-      "guid": "https://www.expressen.se/nyheter/varlden/topprepublikanernas-likgiltighet-infor-trumps-hallning/",
-      "published_at": "2026-12-04T01:44:19+01:00",
-      "fetched_at": "2026-12-04T01:45:59+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Topprepublikanernas ”likgiltighet inför Trumps hållning”",
-        "summary": "Trump möter motstånd från egna leden om Jensen Huang. Presidenten vill att Nvidia-skandalen ”ska försvinna, men senatens republikaner kommer inte att tillåta det”, enligt Politico. Det finns en ”likgiltighet inför Trumps hållning” från topprepublikanerna.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Top Republicans' \"indifference to Trump's stance\"",
-        "summary": "Trump faces resistance from within his own ranks over Jensen Huang. The president wants the Nvidia scandal to \"disappear, but Senate Republicans will not allow it,\" according to Politico. There is \"indifference to Trump's stance\" among top Republicans."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T01:46:03+01:00"
       }
     }
   ]
