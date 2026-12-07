@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T01:45:54+01:00",
-  "count": 27,
+  "generated_at": "2026-12-07T02:15:50+01:00",
+  "count": 25,
   "stories": [
     {
       "id": "134b4df1074d",
@@ -908,6 +908,81 @@
       ]
     },
     {
+      "id": "191928cb4db6",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sr"
+      ],
+      "first_published_at": "2026-12-07T01:03:51+01:00",
+      "last_published_at": "2026-12-07T02:01:00+01:00",
+      "lead": {
+        "id": "191928cb4db6",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/dJl0dX/23-dodade-i-dronarattack-i-sudan",
+        "guid": "https://www.aftonbladet.se/nyheter/a/dJl0dX/23-dodade-i-dronarattack-i-sudan?utm_medium=rss",
+        "published_at": "2026-12-07T01:03:51+01:00",
+        "fetched_at": "2026-12-07T01:15:44+01:00",
+        "category": "world",
+        "sv": {
+          "title": "23 dödade i drönarattack i Sudan",
+          "summary": "Minst 23 civila personer har dödats i en drönarattack i delstaten Västra Kordofan i Sudan, uppger en…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "23 killed in drone attack in Sudan",
+          "summary": "At least 23 civilians have been killed in a drone attack in the state of West Kordofan in Sudan, according to…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T01:15:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4f50ba70b6e5",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357163",
+          "published_at": "2026-12-07T02:01:00+01:00",
+          "sv": {
+            "title": "Drönarattack i Sudan – minst 23 döda"
+          },
+          "en": {
+            "title": "Drone attack in Sudan – at least 23 dead"
+          }
+        },
+        {
+          "id": "0785e9d9b38d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/JnJ21j/23-dodade-i-dronarattack-i-sudan",
+          "published_at": "2026-12-07T01:03:52+01:00",
+          "sv": {
+            "title": "23 dödade i drönarattack i Sudan"
+          },
+          "en": {
+            "title": "23 killed in drone attack in Sudan"
+          }
+        },
+        {
+          "id": "191928cb4db6",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJl0dX/23-dodade-i-dronarattack-i-sudan",
+          "published_at": "2026-12-07T01:03:51+01:00",
+          "sv": {
+            "title": "23 dödade i drönarattack i Sudan"
+          },
+          "en": {
+            "title": "23 killed in drone attack in Sudan"
+          }
+        }
+      ]
+    },
+    {
       "id": "a92834ccafb9",
       "source_count": 3,
       "sources": [
@@ -1289,68 +1364,6 @@
           },
           "en": {
             "title": "Boy injured in motocross accident"
-          }
-        }
-      ]
-    },
-    {
-      "id": "191928cb4db6",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-07T01:03:51+01:00",
-      "last_published_at": "2026-12-07T01:03:52+01:00",
-      "lead": {
-        "id": "191928cb4db6",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/dJl0dX/23-dodade-i-dronarattack-i-sudan",
-        "guid": "https://www.aftonbladet.se/nyheter/a/dJl0dX/23-dodade-i-dronarattack-i-sudan?utm_medium=rss",
-        "published_at": "2026-12-07T01:03:51+01:00",
-        "fetched_at": "2026-12-07T01:15:44+01:00",
-        "category": "world",
-        "sv": {
-          "title": "23 dödade i drönarattack i Sudan",
-          "summary": "Minst 23 civila personer har dödats i en drönarattack i delstaten Västra Kordofan i Sudan, uppger en…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "23 killed in drone attack in Sudan",
-          "summary": "At least 23 civilians have been killed in a drone attack in the state of West Kordofan in Sudan, according to…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T01:15:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0785e9d9b38d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/JnJ21j/23-dodade-i-dronarattack-i-sudan",
-          "published_at": "2026-12-07T01:03:52+01:00",
-          "sv": {
-            "title": "23 dödade i drönarattack i Sudan"
-          },
-          "en": {
-            "title": "23 killed in drone attack in Sudan"
-          }
-        },
-        {
-          "id": "191928cb4db6",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/dJl0dX/23-dodade-i-dronarattack-i-sudan",
-          "published_at": "2026-12-07T01:03:51+01:00",
-          "sv": {
-            "title": "23 dödade i drönarattack i Sudan"
-          },
-          "en": {
-            "title": "23 killed in drone attack in Sudan"
           }
         }
       ]
@@ -2139,132 +2152,6 @@
           },
           "en": {
             "title": "Trump's confusion"
-          }
-        }
-      ]
-    },
-    {
-      "id": "419d936f6f69",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-06T13:44:25+01:00",
-      "last_published_at": "2026-12-06T14:08:31+01:00",
-      "lead": {
-        "id": "419d936f6f69",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/nLArg5/varnar-ebolan-kan-bli-omojlig-att-stoppa",
-        "guid": "https://www.aftonbladet.se/nyheter/a/nLArg5/varnar-ebolan-kan-bli-omojlig-att-stoppa?utm_medium=rss",
-        "published_at": "2026-12-06T13:44:25+01:00",
-        "fetched_at": "2026-12-06T13:45:39+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/61fd8b2c-3c6d-3aed-b2a6-a14816aceb10?format=auto&s=256cbdf9da60b6476bc55cf385b571671843fa12&w=1000",
-        "sv": {
-          "title": "Varnar: Ebolan kan bli omöjlig att stoppa",
-          "summary": "Eskalerande våld i Kongo-Kinshasa har nu nått en punkt som gör det nästan omöjligt att stoppa…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Warns: Ebola could become impossible to stop",
-          "summary": "Escalating violence in the Democratic Republic of the Congo has now reached a point that makes it almost impossible to stop…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T13:45:44+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a4fa17b47097",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80889",
-          "published_at": "2026-12-06T14:08:31+01:00",
-          "sv": {
-            "title": "Varnar: Ebolan kan bli omöjlig att stoppa"
-          },
-          "en": {
-            "title": "Warns: Ebola may become impossible to stop"
-          }
-        },
-        {
-          "id": "419d936f6f69",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLArg5/varnar-ebolan-kan-bli-omojlig-att-stoppa",
-          "published_at": "2026-12-06T13:44:25+01:00",
-          "sv": {
-            "title": "Varnar: Ebolan kan bli omöjlig att stoppa"
-          },
-          "en": {
-            "title": "Warns: Ebola could become impossible to stop"
-          }
-        }
-      ]
-    },
-    {
-      "id": "5f2577fa0b59",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-06T06:17:00+01:00",
-      "last_published_at": "2026-12-06T14:01:59+01:00",
-      "lead": {
-        "id": "5f2577fa0b59",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sport/storklubbarna-faller-i-europa-kan-inte-ga-runt-och-oroa-sig",
-        "guid": "e7839b93-016e-4794-80bf-b7b899d81310",
-        "published_at": "2026-12-06T06:17:00+01:00",
-        "fetched_at": "2026-12-06T06:31:02+01:00",
-        "category": "sports",
-        "image_url": "https://static.bonniernews.se/ba/2cf77ca9-8fc7-43c6-8d11-d07a49cc399e.jpeg?width=600",
-        "sv": {
-          "title": "Storklubbarna faller i Europa: ”Kan inte gå runt och oroa sig”",
-          "summary": "Europeiska storklubbar hamnar på ruinens brant – ofta med svenska landslagsspelare i truppen. Tyra Axnér känner med de drabbade samtidigt som hon själv gjort ett klubbyte till en kommunalt finansierad storklubb i Rumänien. – Det är ju otroligt hemskt om de försvinner, säger hon.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Big clubs falling in Europe: \"Can't walk around worrying\"",
-          "summary": "European big clubs are teetering on the edge of ruin – often with Swedish national team players in the squad. Tyra Axnér feels for those affected while she herself has switched to a municipally financed big club in Romania. – It would be incredibly terrible if they disappear, she says."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T06:31:06+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "b6dcda458607",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/storklubbarna-faller-i-europa-kan-inte-ga-runt-och-oroa-sig",
-          "published_at": "2026-12-06T14:01:59+01:00",
-          "sv": {
-            "title": "Storklubbarna faller i Europa: ”Kan inte gå runt och oroa sig”"
-          },
-          "en": {
-            "title": "Big clubs fall in Europe: \"Can't keep worrying\""
-          }
-        },
-        {
-          "id": "5f2577fa0b59",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/storklubbarna-faller-i-europa-kan-inte-ga-runt-och-oroa-sig",
-          "published_at": "2026-12-06T06:17:00+01:00",
-          "sv": {
-            "title": "Storklubbarna faller i Europa: ”Kan inte gå runt och oroa sig”"
-          },
-          "en": {
-            "title": "Big clubs falling in Europe: \"Can't walk around worrying\""
           }
         }
       ]

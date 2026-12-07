@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T01:15:50+01:00",
+  "generated_at": "2026-12-07T02:15:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4f50ba70b6e5",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9357163",
+      "guid": "rss:sr.se/article/9357163",
+      "published_at": "2026-12-07T02:01:00+01:00",
+      "fetched_at": "2026-12-07T02:15:42+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Drönarattack i Sudan – minst 23 döda",
+        "summary": "I Sudan har minst 23 personer dött i en drönarattack i delstaten Västra Kordofan, uppger en människorättsgrupp i landet. Attacken skedde i fredags men dödstalet blev inte känt förrän senare. Bland de dödade finns fem barn.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Drone attack in Sudan – at least 23 dead",
+        "summary": "At least 23 people have died in a drone attack in the state of West Kordofan in Sudan, a human rights group in the country reports. The attack took place on Friday, but the death toll was not known until later. Among the dead are five children."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T02:15:47+01:00"
+      }
+    },
     {
       "id": "0785e9d9b38d",
       "schema_version": 1,
@@ -5299,35 +5325,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T20:15:56+01:00"
-      }
-    },
-    {
-      "id": "2b8685b3847f",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/2ybR4wi5ZAmFm5F9ZiQSrK/svensk-forskare-greps-i-paris-ska-ha-utvisats-pa-oklara-grunder",
-      "guid": "2ybR4wi5ZAmFm5F9ZiQSrK",
-      "published_at": "2026-12-04T19:59:56+01:00",
-      "fetched_at": "2026-12-04T20:31:03+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Utrikesnyheter"
-      ],
-      "sv": {
-        "title": "Svensk forskare utvisas från Frankrike: ”Hotar allmän ordning”",
-        "summary": "Andreas Malm, universitetslektor vid Lunds universitet, författare och klimataktivist, greps på torsdagskvällen efter att ha deltagit i ett politiskt möte i stadsdelen Ménilmontant i östra Paris.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Swedish researcher expelled from France: \"Threatens public order\"",
-        "summary": "Andreas Malm, senior lecturer at Lund University, author and climate activist, was arrested on Thursday evening after taking part in a political meeting in the Ménilmontant district of eastern Paris."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T20:31:10+01:00"
       }
     }
   ]
