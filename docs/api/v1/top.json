@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:01:22+01:00",
+  "generated_at": "2026-12-07T23:15:56+01:00",
   "count": 30,
   "stories": [
     {
@@ -2871,6 +2871,69 @@
       ]
     },
     {
+      "id": "aa6642ef8c65",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "sr"
+      ],
+      "first_published_at": "2026-12-07T22:49:42+01:00",
+      "last_published_at": "2026-12-07T23:07:00+01:00",
+      "lead": {
+        "id": "aa6642ef8c65",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/1vBb6Q/michael-jacksons-ikoniska-plagg-klubbat-for-miljonbelopp",
+        "guid": "https://www.svd.se/a/1vBb6Q/michael-jacksons-ikoniska-plagg-klubbat-for-miljonbelopp?utm_medium=rss",
+        "published_at": "2026-12-07T22:49:42+01:00",
+        "fetched_at": "2026-12-07T23:01:14+01:00",
+        "category": "culture",
+        "image_url": "https://akamai.vgc.no/v2/images/edfa287c-0909-3c17-9fd2-9b85f20e2be6?format=auto&s=50e2822b6320171729c98a7df66f4c0f81cac96a&w=1000",
+        "sv": {
+          "title": "Michael Jacksons ikoniska plagg klubbat för miljonbelopp",
+          "summary": "Den röda skinnjacka som Michael Jackson bar i musikvideon till ”Thriller” har sålts för rekordsumman…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Michael Jackson's iconic garment auctioned for millions",
+          "summary": "The red leather jacket that Michael Jackson wore in the music video for \"Thriller\" has been sold for a record sum…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T23:01:19+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "dbd5c550d1a2",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357918",
+          "published_at": "2026-12-07T23:07:00+01:00",
+          "sv": {
+            "title": "Michael Jacksons ikoniska plagg såld för miljonbelopp"
+          },
+          "en": {
+            "title": "Michael Jackson's iconic jacket sold for millions"
+          }
+        },
+        {
+          "id": "aa6642ef8c65",
+          "source": "svd",
+          "url": "https://www.svd.se/a/1vBb6Q/michael-jacksons-ikoniska-plagg-klubbat-for-miljonbelopp",
+          "published_at": "2026-12-07T22:49:42+01:00",
+          "sv": {
+            "title": "Michael Jacksons ikoniska plagg klubbat för miljonbelopp"
+          },
+          "en": {
+            "title": "Michael Jackson's iconic garment auctioned for millions"
+          }
+        }
+      ]
+    },
+    {
       "id": "a51ab599d3ed",
       "source_count": 2,
       "sources": [
@@ -3180,69 +3243,6 @@
           },
           "en": {
             "title": "Opposition united – aims to keep AfD from power"
-          }
-        }
-      ]
-    },
-    {
-      "id": "988f36e5c194",
-      "source_count": 2,
-      "sources": [
-        "dn",
-        "svd"
-      ],
-      "first_published_at": "2026-12-07T19:37:40+01:00",
-      "last_published_at": "2026-12-07T20:52:46+01:00",
-      "lead": {
-        "id": "988f36e5c194",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/varlden/nu-tillats-brollop-vid-varldsarvet-den-mest-unika-platsen",
-        "guid": "https://www.dn.se/varlden/nu-tillats-brollop-vid-varldsarvet-den-mest-unika-platsen/",
-        "published_at": "2026-12-07T19:37:40+01:00",
-        "fetched_at": "2026-12-07T19:45:44+01:00",
-        "category": "culture",
-        "image_url": "https://static.bonniernews.se/ba/c99f1f5d-2451-4adb-b744-3f3be6c30c4e.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Nu tillåts bröllop vid världsarvet: Den mest unika platsen",
-          "summary": "Par kan nu ingå juridiskt bindande äktenskap vid världsarvet Stonehenge i södra Storbritannien. Möjligheten att säga ja till varandra finns vid fyra tillfällen under 2027, men för ett högt pris.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Weddings now allowed at World Heritage Site: The most unique venue",
-          "summary": "Couples can now enter legally binding marriages at the Stonehenge World Heritage Site in southern Great Britain. The opportunity to say yes to each other is available on four occasions during 2027, but at a high price."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T19:45:51+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "37593dd25956",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Ebp9qo/gift-dig-vid-stonehenge-for-200-000-kronor",
-          "published_at": "2026-12-07T20:52:46+01:00",
-          "sv": {
-            "title": "Mytomspunna platsen öppnar nu för bröllop"
-          },
-          "en": {
-            "title": "Mythical site now opens for weddings"
-          }
-        },
-        {
-          "id": "988f36e5c194",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/nu-tillats-brollop-vid-varldsarvet-den-mest-unika-platsen",
-          "published_at": "2026-12-07T19:37:40+01:00",
-          "sv": {
-            "title": "Nu tillåts bröllop vid världsarvet: Den mest unika platsen"
-          },
-          "en": {
-            "title": "Weddings now allowed at World Heritage Site: The most unique venue"
           }
         }
       ]

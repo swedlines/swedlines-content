@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T23:01:22+01:00",
+  "generated_at": "2026-12-07T23:15:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "dbd5c550d1a2",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9357918",
+      "guid": "rss:sr.se/article/9357918",
+      "published_at": "2026-12-07T23:07:00+01:00",
+      "fetched_at": "2026-12-07T23:15:48+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Michael Jacksons ikoniska plagg såld för miljonbelopp",
+        "summary": "Den röda skinnjacka som Michael Jackson bar i musikvideon Thriller från 1983 har sålts för motsvarande närmare 140 miljoner kronor, rapporterar CNN. Jackan, som bars i videons scener innan Jackson förvandlades till zombie, såldes via ett auktionshus i Abu Dhabi och köparen är okänd.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Michael Jackson's iconic jacket sold for millions",
+        "summary": "The red leather jacket Michael Jackson wore in the 1983 music video Thriller has been sold for the equivalent of nearly SEK 140 million, CNN reports. The jacket, which was worn in the video's scenes before Jackson transformed into a zombie, was sold via an auction house in Abu Dhabi and the buyer is unknown."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T23:15:53+01:00"
+      }
+    },
     {
       "id": "aa6642ef8c65",
       "schema_version": 1,
@@ -5594,42 +5620,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T13:31:16+01:00"
-      }
-    },
-    {
-      "id": "f57f7c73b0ff",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/kultur/restaurang/recension-gp-testar-hoze-pa-stigbergsliden.31d354ba-552e-5cb0-9cfe-1f210a7264ac",
-      "guid": "31d354ba-552e-5cb0-9cfe-1f210a7264ac",
-      "published_at": "2026-12-04T13:16:09+01:00",
-      "fetched_at": "2026-12-04T13:45:49+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Restaurang",
-        "Tagg: Uteätarna",
-        "Tagg: Restauranger",
-        "Tagg: Två Dagar",
-        "Tagg: Krogar",
-        "Tagg: Guide Michelin",
-        "Tagg: Mat"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/a9a32ab8-79f8-3fe7-b47e-cb5abe281a1c",
-      "sv": {
-        "title": "Så bra är Göteborgs dyraste restaurang – Uteätarna testar Hoze",
-        "summary": "Mat och dryck är ren perfektion, men stämningen är inte för alla.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "How good is Göteborg's most expensive restaurant – Uteätarna tests Hoze",
-        "summary": "Food and drink are pure perfection, but the atmosphere is not for everyone."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T13:46:01+01:00"
       }
     }
   ]
