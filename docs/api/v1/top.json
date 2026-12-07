@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:31:15+01:00",
+  "generated_at": "2026-12-07T09:01:45+01:00",
   "count": 27,
   "stories": [
     {
@@ -276,6 +276,156 @@
       ]
     },
     {
+      "id": "952cc7d886b5",
+      "source_count": 6,
+      "sources": [
+        "svt",
+        "sydsvenskan",
+        "aftonbladet",
+        "svd",
+        "tv4",
+        "gp"
+      ],
+      "first_published_at": "2026-12-06T21:09:20+01:00",
+      "last_published_at": "2026-12-07T08:31:42+01:00",
+      "lead": {
+        "id": "952cc7d886b5",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
+        "guid": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
+        "published_at": "2026-12-06T21:09:20+01:00",
+        "fetched_at": "2026-12-06T23:15:37+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Polisen: En person skjuten i Jordbro söder om Stockholm",
+          "summary": "En person har blivit skjuten vid en butik i Jordbro söder om Stockholm enligt polisen. – Jag kan bekräfta att vi varit på plats och bistått med sjukvårdsinsatser, säger Ludwig Taylor, vakthavande befäl på Södertörns brandförsvarsförbund.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Police: One person shot in Jordbro south of Stockholm",
+          "summary": "One person has been shot outside a shop in Jordbro south of Stockholm, according to police. \"I can confirm that we have been on site and assisted with medical care,\" says Ludwig Taylor, duty officer at the Södertörn fire and rescue association."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T23:15:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "fda307dada4e",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/sverige/tonarspojke-ihjalskjuten-soder-om-stockholm.b96d74c9-e0f4-5a42-9ae1-5b0c72312ea4",
+          "published_at": "2026-12-07T08:31:42+01:00",
+          "sv": {
+            "title": "Tonårspojke död i skjutning i Jordbro"
+          },
+          "en": {
+            "title": "Teenage boy dead in shooting in Jordbro"
+          }
+        },
+        {
+          "id": "8cc37d26cec2",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/6lBv6egKZ9B7GKHoI3JAV9/pojke-i-15-arsaldern-skjuten-till-doeds",
+          "published_at": "2026-12-07T06:28:45+01:00",
+          "sv": {
+            "title": "Pojke i 15-årsåldern skjuten till döds"
+          },
+          "en": {
+            "title": "Boy aged 15 shot dead"
+          }
+        },
+        {
+          "id": "c14a57c2efa6",
+          "source": "svd",
+          "url": "https://www.svd.se/a/nLAPLL/tonarspojke-skjuten-till-dods-i-jordbro",
+          "published_at": "2026-12-07T06:11:11+01:00",
+          "sv": {
+            "title": "Tonårspojke död efter skjutning i Jordbro"
+          },
+          "en": {
+            "title": "Teenage boy dead after shooting in Jordbro"
+          }
+        },
+        {
+          "id": "e99b2af1a848",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/tonarspojke-dodad-i-skjutning-soder-om-stockholm",
+          "published_at": "2026-12-07T06:05:47+01:00",
+          "sv": {
+            "title": "Tonårspojke dödad i skjutning söder om Stockholm"
+          },
+          "en": {
+            "title": "Teenage boy killed in shooting south of Stockholm"
+          }
+        },
+        {
+          "id": "83cefcc40119",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80904",
+          "published_at": "2026-12-07T05:23:41+01:00",
+          "sv": {
+            "title": "Tonårspojke död i skjutning"
+          },
+          "en": {
+            "title": "Teenage boy dead in shooting"
+          }
+        },
+        {
+          "id": "4ccc75b988a8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/M532gR/tonarspojke-dodad-i-skjutning",
+          "published_at": "2026-12-07T00:40:45+01:00",
+          "sv": {
+            "title": "Tonårspojke dödad i skjutning"
+          },
+          "en": {
+            "title": "Teenage boy killed in shooting"
+          }
+        },
+        {
+          "id": "465bca0f205f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/vkApmm/tonarspojke-dodad-i-skjutning",
+          "published_at": "2026-12-07T00:40:44+01:00",
+          "sv": {
+            "title": "Tonårspojke dödad i skjutning"
+          },
+          "en": {
+            "title": "Teenage boy killed in shooting"
+          }
+        },
+        {
+          "id": "dd4e3e4c4cd9",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/person-skjuten-soder-om-stockholm",
+          "published_at": "2026-12-06T23:25:43+01:00",
+          "sv": {
+            "title": "Person skjuten söder om Stockholm"
+          },
+          "en": {
+            "title": "Person shot south of Stockholm"
+          }
+        },
+        {
+          "id": "952cc7d886b5",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
+          "published_at": "2026-12-06T21:09:20+01:00",
+          "sv": {
+            "title": "Polisen: En person skjuten i Jordbro söder om Stockholm"
+          },
+          "en": {
+            "title": "Police: One person shot in Jordbro south of Stockholm"
+          }
+        }
+      ]
+    },
+    {
       "id": "0b527a572636",
       "source_count": 6,
       "sources": [
@@ -436,143 +586,6 @@
           },
           "en": {
             "title": "C top Martin Ådahl gives up double posts"
-          }
-        }
-      ]
-    },
-    {
-      "id": "952cc7d886b5",
-      "source_count": 5,
-      "sources": [
-        "svt",
-        "sydsvenskan",
-        "aftonbladet",
-        "svd",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-06T21:09:20+01:00",
-      "last_published_at": "2026-12-07T06:28:45+01:00",
-      "lead": {
-        "id": "952cc7d886b5",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
-        "guid": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
-        "published_at": "2026-12-06T21:09:20+01:00",
-        "fetched_at": "2026-12-06T23:15:37+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Polisen: En person skjuten i Jordbro söder om Stockholm",
-          "summary": "En person har blivit skjuten vid en butik i Jordbro söder om Stockholm enligt polisen. – Jag kan bekräfta att vi varit på plats och bistått med sjukvårdsinsatser, säger Ludwig Taylor, vakthavande befäl på Södertörns brandförsvarsförbund.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Police: One person shot in Jordbro south of Stockholm",
-          "summary": "One person has been shot outside a shop in Jordbro south of Stockholm, according to police. \"I can confirm that we have been on site and assisted with medical care,\" says Ludwig Taylor, duty officer at the Södertörn fire and rescue association."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T23:15:45+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "8cc37d26cec2",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/6lBv6egKZ9B7GKHoI3JAV9/pojke-i-15-arsaldern-skjuten-till-doeds",
-          "published_at": "2026-12-07T06:28:45+01:00",
-          "sv": {
-            "title": "Pojke i 15-årsåldern skjuten till döds"
-          },
-          "en": {
-            "title": "Boy aged 15 shot dead"
-          }
-        },
-        {
-          "id": "c14a57c2efa6",
-          "source": "svd",
-          "url": "https://www.svd.se/a/nLAPLL/tonarspojke-skjuten-till-dods-i-jordbro",
-          "published_at": "2026-12-07T06:11:11+01:00",
-          "sv": {
-            "title": "Tonårspojke död efter skjutning i Jordbro"
-          },
-          "en": {
-            "title": "Teenage boy dead after shooting in Jordbro"
-          }
-        },
-        {
-          "id": "e99b2af1a848",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/tonarspojke-dodad-i-skjutning-soder-om-stockholm",
-          "published_at": "2026-12-07T06:05:47+01:00",
-          "sv": {
-            "title": "Tonårspojke dödad i skjutning söder om Stockholm"
-          },
-          "en": {
-            "title": "Teenage boy killed in shooting south of Stockholm"
-          }
-        },
-        {
-          "id": "83cefcc40119",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80904",
-          "published_at": "2026-12-07T05:23:41+01:00",
-          "sv": {
-            "title": "Tonårspojke död i skjutning"
-          },
-          "en": {
-            "title": "Teenage boy dead in shooting"
-          }
-        },
-        {
-          "id": "4ccc75b988a8",
-          "source": "svd",
-          "url": "https://www.svd.se/a/M532gR/tonarspojke-dodad-i-skjutning",
-          "published_at": "2026-12-07T00:40:45+01:00",
-          "sv": {
-            "title": "Tonårspojke dödad i skjutning"
-          },
-          "en": {
-            "title": "Teenage boy killed in shooting"
-          }
-        },
-        {
-          "id": "465bca0f205f",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/vkApmm/tonarspojke-dodad-i-skjutning",
-          "published_at": "2026-12-07T00:40:44+01:00",
-          "sv": {
-            "title": "Tonårspojke dödad i skjutning"
-          },
-          "en": {
-            "title": "Teenage boy killed in shooting"
-          }
-        },
-        {
-          "id": "dd4e3e4c4cd9",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/person-skjuten-soder-om-stockholm",
-          "published_at": "2026-12-06T23:25:43+01:00",
-          "sv": {
-            "title": "Person skjuten söder om Stockholm"
-          },
-          "en": {
-            "title": "Person shot south of Stockholm"
-          }
-        },
-        {
-          "id": "952cc7d886b5",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
-          "published_at": "2026-12-06T21:09:20+01:00",
-          "sv": {
-            "title": "Polisen: En person skjuten i Jordbro söder om Stockholm"
-          },
-          "en": {
-            "title": "Police: One person shot in Jordbro south of Stockholm"
           }
         }
       ]
@@ -951,6 +964,89 @@
           },
           "en": {
             "title": "Zelenskyj: Who decides, Trump or Putin?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e72f783e00a7",
+      "source_count": 3,
+      "sources": [
+        "gp",
+        "di",
+        "dn"
+      ],
+      "first_published_at": "2026-12-07T08:26:06+01:00",
+      "last_published_at": "2026-12-07T08:50:17+01:00",
+      "lead": {
+        "id": "e72f783e00a7",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/politik/martin-adahl-c-lamnar-dubbla-uppdrag.6bf3fc72-e7d1-597c-b9eb-398b857ecd83",
+        "guid": "6bf3fc72-e7d1-597c-b9eb-398b857ecd83",
+        "published_at": "2026-12-07T08:26:06+01:00",
+        "fetched_at": "2026-12-07T09:01:25+01:00",
+        "category": "politics",
+        "feed_categories": [
+          "Politik",
+          "Tagg: Martin Ådahl",
+          "Tagg: Centerpartiet",
+          "Tagg: Nyhetsmorgon",
+          "Tagg: breaking-GP"
+        ],
+        "image_url": "https://vcdn.polarismedia.no/19df77a6-ec74-3c11-8a65-90814073ec7f",
+        "sv": {
+          "title": "C-toppen Martin Ådahl lämnar sina uppdrag",
+          "summary": "Vill inte förhandla om budgeten med Sverigedemokraterna.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Centre top figure Martin Ådahl steps down from his posts",
+          "summary": "Does not want to negotiate the budget with the Sweden Democrats."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T09:01:37+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ae178c349cc1",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/adahl-c-lamnar-politiska-uppdrag",
+          "published_at": "2026-12-07T08:50:17+01:00",
+          "sv": {
+            "title": "Ådahl (C) lämnar politiska uppdrag"
+          },
+          "en": {
+            "title": "Ådahl (C) steps down from political posts"
+          }
+        },
+        {
+          "id": "24694efeff91",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/c-profilen-adahl-lamnar-som-talesperson",
+          "published_at": "2026-12-07T08:47:46+01:00",
+          "sv": {
+            "title": "C-profilen Ådahl lämnar som talesperson"
+          },
+          "en": {
+            "title": "Centre figure Ådahl steps down as spokesperson"
+          }
+        },
+        {
+          "id": "e72f783e00a7",
+          "source": "gp",
+          "url": "https://www.gp.se/politik/martin-adahl-c-lamnar-dubbla-uppdrag.6bf3fc72-e7d1-597c-b9eb-398b857ecd83",
+          "published_at": "2026-12-07T08:26:06+01:00",
+          "sv": {
+            "title": "C-toppen Martin Ådahl lämnar sina uppdrag"
+          },
+          "en": {
+            "title": "Centre top figure Martin Ådahl steps down from his posts"
           }
         }
       ]
@@ -1580,78 +1676,6 @@
           },
           "en": {
             "title": "S-förening wants congress on new leadership"
-          }
-        }
-      ]
-    },
-    {
-      "id": "acfea2138d74",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "sydsvenskan",
-        "gp"
-      ],
-      "first_published_at": "2026-12-06T20:51:06+01:00",
-      "last_published_at": "2026-12-06T20:55:20+01:00",
-      "lead": {
-        "id": "acfea2138d74",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80897",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80897&utm_medium=rss",
-        "published_at": "2026-12-06T20:51:06+01:00",
-        "fetched_at": "2026-12-06T21:01:11+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "Över 71 miljoner insamlade under Musikhjälpen"
-        },
-        "en": {
-          "title": "Over 71 million raised during Musikhjälpen"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T21:01:18+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "bd9395d073b4",
-          "source": "gp",
-          "url": "https://www.gp.se/kultur/musikhjalpen-gar-i-mal-samlade-in-71-586-556-kronor.8e498bd5-a0e4-5409-99b6-bed73d1a2a90",
-          "published_at": "2026-12-06T20:55:20+01:00",
-          "sv": {
-            "title": "Musikhjälpen samlade in 71 586 556 kronor"
-          },
-          "en": {
-            "title": "Musikhjälpen Raised SEK 71,586,556"
-          }
-        },
-        {
-          "id": "31ce4e8a59e0",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/noje/musikhjalpen-i-mal-71-5-miljoner-samlades-in",
-          "published_at": "2026-12-06T20:53:30+01:00",
-          "sv": {
-            "title": "”Musikhjälpen” i mål – 71,5 miljoner samlades in"
-          },
-          "en": {
-            "title": "\"Musikhjälpen\" reaches its goal – SEK 71.5 million raised"
-          }
-        },
-        {
-          "id": "acfea2138d74",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80897",
-          "published_at": "2026-12-06T20:51:06+01:00",
-          "sv": {
-            "title": "Över 71 miljoner insamlade under Musikhjälpen"
-          },
-          "en": {
-            "title": "Over 71 million raised during Musikhjälpen"
           }
         }
       ]
