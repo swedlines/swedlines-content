@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-07T18:16:07+01:00",
+  "generated_at": "2026-12-07T18:31:11+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "dbb331f02b82",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80926",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80926&utm_medium=rss",
+      "published_at": "2026-12-07T18:28:40+01:00",
+      "fetched_at": "2026-12-07T18:31:03+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Zelenskyj: Trump är inte min vän"
+      },
+      "en": {
+        "title": "Zelenskyy: Trump is not my friend"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T18:31:08+01:00"
+      }
+    },
     {
       "id": "d598b3f078e7",
       "schema_version": 1,
@@ -5337,32 +5360,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T06:45:52+01:00"
-      }
-    },
-    {
-      "id": "8103491b6036",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9356170",
-      "guid": "rss:sr.se/article/9356170",
-      "published_at": "2026-12-05T06:22:00+01:00",
-      "fetched_at": "2026-12-05T06:30:55+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Expert: Trump har hjälpt Kina öka sitt inflytande",
-        "summary": "Kinakännaren Steve Tsang menar att Kina redan bygger en ny världsordning, bland annat genom att vinna stöd från utvecklingsländer för att påverka FN:s agenda. Målet är att stärka Kinas globala makt, minska västvärldens inflytande och skapa en internationell ordning som gynnar auktoritära stater.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Expert: Trump has helped China increase its influence",
-        "summary": "China expert Steve Tsang argues that China is already building a new world order, among other things by winning support from developing countries to influence the UN agenda. The aim is to strengthen China's global power, reduce the influence of the West and create an international order that benefits authoritarian states."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T06:31:03+01:00"
       }
     }
   ]
