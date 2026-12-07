@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T23:01:22+01:00",
+  "generated_at": "2026-12-07T23:45:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "10e67e5b566e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/flydde-fran-fangelset-utkladd-till-sin-dotter",
+      "guid": "https://www.expressen.se/nyheter/varlden/flydde-fran-fangelset-utkladd-till-sin-dotter/",
+      "published_at": "2026-12-07T23:41:48+01:00",
+      "fetched_at": "2026-12-07T23:45:47+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Flydde från fängelset utklädd till sin dotter",
+        "summary": "Jessica Lancini, 44, är dömd till 30 års fängelse för mord i Belgien. På söndagen flydde hon – genom att klä ut sig till sin dotter. – Flykten var noggrant planerad, säger en talesperson för Belgiens fängelsemyndighet till AFP.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Escaped from prison disguised as her daughter",
+        "summary": "Jessica Lancini, 44, is convicted and sentenced to 30 years in prison for murder in Belgium. On Sunday she escaped by disguising herself as her daughter. \"The escape was carefully planned,\" says a spokesperson for Belgium's prison authority to AFP."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T23:45:52+01:00"
+      }
+    },
     {
       "id": "8fb01d260df2",
       "schema_version": 1,
@@ -5412,33 +5438,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T14:15:50+01:00"
-      }
-    },
-    {
-      "id": "011b19d590da",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/tva-svenskar-gripna-for-mordplaner-pa-cypern",
-      "guid": "26f21b7e-34ab-49ff-b106-b58b3fc8952a",
-      "published_at": "2026-12-04T11:42:06+01:00",
-      "fetched_at": "2026-12-04T11:45:48+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/fb13fff7-17e5-44e7-ad39-98572385a937.jpg?width=600",
-      "sv": {
-        "title": "Två svenskar gripna för mordplaner på Cypern",
-        "summary": "Två svenskar har gripits på Cypern misstänkta för planer på att mörda flera personer, rapporterar TV4 Nyheterna med hänvisning till lokala medier.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Two Swedes arrested for murder plots in Cyprus",
-        "summary": "Two Swedes have been arrested in Cyprus on suspicion of plotting to murder several people, TV4 Nyheterna reports, citing local media."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T11:45:54+01:00"
       }
     }
   ]
