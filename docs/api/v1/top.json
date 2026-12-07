@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:45:56+01:00",
+  "generated_at": "2026-12-07T13:01:47+01:00",
   "count": 30,
   "stories": [
     {
@@ -1318,6 +1318,81 @@
       ]
     },
     {
+      "id": "6b5584a38fb2",
+      "source_count": 3,
+      "sources": [
+        "sydsvenskan",
+        "svd",
+        "dn"
+      ],
+      "first_published_at": "2026-12-07T10:11:49+01:00",
+      "last_published_at": "2026-12-07T12:47:37+01:00",
+      "lead": {
+        "id": "6b5584a38fb2",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/noje/varldskulturmuseerna-far-35-miljoner",
+        "guid": "6f03c0f3-ab7c-4afa-b685-44a16dacd27e",
+        "published_at": "2026-12-07T10:11:49+01:00",
+        "fetched_at": "2026-12-07T10:15:45+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Världskulturmuseerna får 35 miljoner",
+          "summary": "Världskulturmuseerna får 35 extra miljoner nästa år för att inte behöva stänga Medelhavsmuseet och Östasiatiska museet. Det uppger Henrik Vinge, SD-ledamot i finansutskottet, för TT.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "World culture museums to get SEK 35 million",
+          "summary": "The World Culture Museums will receive an extra SEK 35 million next year so that they do not have to close the Medelhavsmuseet and the Östasiatiska museet. Henrik Vinge, SD member of the Finance Committee, told TT."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T10:15:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9e5aae6e023a",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/varldskulturmuseerna-far-35-miljoner-kronor",
+          "published_at": "2026-12-07T12:47:37+01:00",
+          "sv": {
+            "title": "Världskulturmuseerna får 35 miljoner kronor"
+          },
+          "en": {
+            "title": "World culture museums get SEK 35 million"
+          }
+        },
+        {
+          "id": "6cf24cae154b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/QrmB8x/varldskulturmuseerna-far-35-miljoner-kronor",
+          "published_at": "2026-12-07T11:06:54+01:00",
+          "sv": {
+            "title": "Världskulturmuseerna får 35 miljoner kronor"
+          },
+          "en": {
+            "title": "World culture museums get SEK 35 million"
+          }
+        },
+        {
+          "id": "6b5584a38fb2",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/varldskulturmuseerna-far-35-miljoner",
+          "published_at": "2026-12-07T10:11:49+01:00",
+          "sv": {
+            "title": "Världskulturmuseerna får 35 miljoner"
+          },
+          "en": {
+            "title": "World culture museums to get SEK 35 million"
+          }
+        }
+      ]
+    },
+    {
       "id": "6263420db681",
       "source_count": 3,
       "sources": [
@@ -2243,63 +2318,64 @@
       ]
     },
     {
-      "id": "6b5584a38fb2",
+      "id": "de978c2d2ede",
       "source_count": 2,
       "sources": [
-        "sydsvenskan",
-        "svd"
+        "di",
+        "gp"
       ],
-      "first_published_at": "2026-12-07T10:11:49+01:00",
-      "last_published_at": "2026-12-07T11:06:54+01:00",
+      "first_published_at": "2026-12-07T11:10:33+01:00",
+      "last_published_at": "2026-12-07T12:30:45+01:00",
       "lead": {
-        "id": "6b5584a38fb2",
+        "id": "de978c2d2ede",
         "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/noje/varldskulturmuseerna-far-35-miljoner",
-        "guid": "6f03c0f3-ab7c-4afa-b685-44a16dacd27e",
-        "published_at": "2026-12-07T10:11:49+01:00",
-        "fetched_at": "2026-12-07T10:15:45+01:00",
-        "category": "politics",
+        "source": "di",
+        "url": "https://www.di.se/nyheter/forsta-etappen-av-forbifart-stockholm-oppnad",
+        "guid": "94da6645-ddc0-4d2d-be47-38105611b6ba",
+        "published_at": "2026-12-07T11:10:33+01:00",
+        "fetched_at": "2026-12-07T11:31:05+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/6027cb21-d877-4d68-8061-6390e366f927.jpeg?width=600",
         "sv": {
-          "title": "Världskulturmuseerna får 35 miljoner",
-          "summary": "Världskulturmuseerna får 35 extra miljoner nästa år för att inte behöva stänga Medelhavsmuseet och Östasiatiska museet. Det uppger Henrik Vinge, SD-ledamot i finansutskottet, för TT.",
+          "title": "Första etappen av Förbifart Stockholm öppnad",
+          "summary": "Förbifart Stockholm har öppnat för trafik. Det är en första etapp mellan Hjulsta och Häggvik som invigs. Trafikverket varnar för köbildning under söndagen. ”Det är självklart att det finns en risk för det eftersom intresset är så stort”, säger Camilla Magnusson, projektchef på Trafikverket.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "World culture museums to get SEK 35 million",
-          "summary": "The World Culture Museums will receive an extra SEK 35 million next year so that they do not have to close the Medelhavsmuseet and the Östasiatiska museet. Henrik Vinge, SD member of the Finance Committee, told TT."
+          "title": "First stage of Förbifart Stockholm opened",
+          "summary": "Förbifart Stockholm has opened to traffic. It is a first stage between Hjulsta and Häggvik that is being inaugurated. The Transport Administration warns of queues forming on Sunday. \"It is obvious that there is a risk of that since interest is so great,\" says Camilla Magnusson, project manager at the Transport Administration."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T10:15:51+01:00"
+          "translated_at": "2026-12-07T11:31:11+01:00"
         }
       },
       "items": [
         {
-          "id": "6cf24cae154b",
-          "source": "svd",
-          "url": "https://www.svd.se/a/QrmB8x/varldskulturmuseerna-far-35-miljoner-kronor",
-          "published_at": "2026-12-07T11:06:54+01:00",
+          "id": "892a754fd47e",
+          "source": "gp",
+          "url": "https://www.gp.se/kultur/varldens-gang/det-ar-tur-att-tunneln-har-oppnat-for-det-hander-for-mycket-nar-den-ar-stangd.77413287-33c2-5e80-a349-dc2382b73319",
+          "published_at": "2026-12-07T12:30:45+01:00",
           "sv": {
-            "title": "Världskulturmuseerna får 35 miljoner kronor"
+            "title": "Det är tur att tunneln har öppnat (för det händer för mycket när den är stängd)"
           },
           "en": {
-            "title": "World culture museums get SEK 35 million"
+            "title": "It is good the tunnel has opened (because a lot happens when it is closed)"
           }
         },
         {
-          "id": "6b5584a38fb2",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/noje/varldskulturmuseerna-far-35-miljoner",
-          "published_at": "2026-12-07T10:11:49+01:00",
+          "id": "de978c2d2ede",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/forsta-etappen-av-forbifart-stockholm-oppnad",
+          "published_at": "2026-12-07T11:10:33+01:00",
           "sv": {
-            "title": "Världskulturmuseerna får 35 miljoner"
+            "title": "Första etappen av Förbifart Stockholm öppnad"
           },
           "en": {
-            "title": "World culture museums to get SEK 35 million"
+            "title": "First stage of Förbifart Stockholm opened"
           }
         }
       ]
@@ -2775,69 +2851,6 @@
           },
           "en": {
             "title": "Demands new leadership in the Social Democrats"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1ca6334b4b07",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-07T05:45:17+01:00",
-      "last_published_at": "2026-12-07T05:45:17+01:00",
-      "lead": {
-        "id": "1ca6334b4b07",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/Xo82oB/expert-tidig-hjalp-avgorande-for-att-stoppa-dad",
-        "guid": "https://www.svd.se/a/Xo82oB/expert-tidig-hjalp-avgorande-for-att-stoppa-dad?utm_medium=rss",
-        "published_at": "2026-12-07T05:45:17+01:00",
-        "fetched_at": "2026-12-07T06:01:18+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/57f63a19-7c3c-3f0d-a9cd-0043359dd92d?format=auto&s=902384841fa13b81a897c63e509edf531fae5acb&w=1000",
-        "sv": {
-          "title": "Expert: Tidig hjälp avgörande för att stoppa dåd",
-          "summary": "27-åringen som är åtalad för mordet i Rönninge tros ha drivits av fantasier och sexuella…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Expert: Early help crucial to stop attacks",
-          "summary": "The 27-year-old charged with the murder in Rönninge is believed to have been driven by fantasies and sexual…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T06:01:37+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c96e885b7561",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/ARl9R5/expert-tidig-hjalp-avgorande-for-att-stoppa-dad",
-          "published_at": "2026-12-07T05:45:17+01:00",
-          "sv": {
-            "title": "Expert: Tidig hjälp avgörande för att stoppa dåd"
-          },
-          "en": {
-            "title": "Expert: Early help crucial to stop attacks"
-          }
-        },
-        {
-          "id": "1ca6334b4b07",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Xo82oB/expert-tidig-hjalp-avgorande-for-att-stoppa-dad",
-          "published_at": "2026-12-07T05:45:17+01:00",
-          "sv": {
-            "title": "Expert: Tidig hjälp avgörande för att stoppa dåd"
-          },
-          "en": {
-            "title": "Expert: Early help crucial to stop attacks"
           }
         }
       ]
