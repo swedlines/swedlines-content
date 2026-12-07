@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T10:15:54+01:00",
-  "count": 27,
+  "generated_at": "2026-12-07T10:31:12+01:00",
+  "count": 25,
   "stories": [
     {
       "id": "134b4df1074d",
@@ -277,17 +277,18 @@
     },
     {
       "id": "0cdac183785e",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "expressen",
         "tv4",
         "gp",
         "aftonbladet",
         "svd",
-        "svt"
+        "svt",
+        "sydsvenskan"
       ],
       "first_published_at": "2026-12-07T06:37:32+01:00",
-      "last_published_at": "2026-12-07T09:50:45+01:00",
+      "last_published_at": "2026-12-07T10:21:35+01:00",
       "lead": {
         "id": "0cdac183785e",
         "schema_version": 1,
@@ -315,6 +316,30 @@
         }
       },
       "items": [
+        {
+          "id": "9111b8b6665b",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/misstankt-for-ronningemordet-nekar-i-ratten",
+          "published_at": "2026-12-07T10:21:35+01:00",
+          "sv": {
+            "title": "Misstänkt för Rönningemordet nekar i rätten"
+          },
+          "en": {
+            "title": "Suspect in Rönninge murder denies charges in court"
+          }
+        },
+        {
+          "id": "1a4f2ffeb87b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/ezKBMO/misstankt-for-ronningemordet-nekar-i-ratten",
+          "published_at": "2026-12-07T10:21:23+01:00",
+          "sv": {
+            "title": "Misstänkt för Rönningemordet nekar i rätten"
+          },
+          "en": {
+            "title": "Suspect in Rönninge murder denies charges in court"
+          }
+        },
         {
           "id": "b89d8d027f11",
           "source": "svt",
@@ -1892,82 +1917,6 @@
       ]
     },
     {
-      "id": "f7146702a4be",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "di",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-06T22:19:50+01:00",
-      "last_published_at": "2026-12-06T22:30:35+01:00",
-      "lead": {
-        "id": "f7146702a4be",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/PvRLM0/s-forening-onskar-kongress-om-nytt-ledarskap",
-        "guid": "https://www.aftonbladet.se/nyheter/a/PvRLM0/s-forening-onskar-kongress-om-nytt-ledarskap?utm_medium=rss",
-        "published_at": "2026-12-06T22:19:50+01:00",
-        "fetched_at": "2026-12-06T22:30:54+01:00",
-        "category": "politics",
-        "image_url": "https://akamai.vgc.no/v2/images/e3dcf080-0fa5-349b-8cda-3a788f94ada0?format=auto&s=faa7edfea1d652f54d890d5829872adf116b8221&w=1000",
-        "sv": {
-          "title": "S-förening önskar kongress om nytt ledarskap",
-          "summary": "Socialdemokratiska föreningen Reformisterna vill att S-ledningen kallar till en extra kongress för…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "S-förening wants congress on new leadership",
-          "summary": "The Social Democratic association Reformisterna wants the S leadership to call an extraordinary congress for…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T22:31:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "1b42ce85df8b",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/s-forening-onskar-kongress-om-nytt-ledarskap",
-          "published_at": "2026-12-06T22:30:35+01:00",
-          "sv": {
-            "title": "S-förening önskar kongress om nytt ledarskap"
-          },
-          "en": {
-            "title": "S-förening wants congress on new leadership"
-          }
-        },
-        {
-          "id": "525c470aa2b9",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/s-forening-onskar-kongress-om-nytt-ledarskap",
-          "published_at": "2026-12-06T22:24:35+01:00",
-          "sv": {
-            "title": "S-förening önskar kongress om nytt ledarskap"
-          },
-          "en": {
-            "title": "S-förening wants congress on new leadership"
-          }
-        },
-        {
-          "id": "f7146702a4be",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/PvRLM0/s-forening-onskar-kongress-om-nytt-ledarskap",
-          "published_at": "2026-12-06T22:19:50+01:00",
-          "sv": {
-            "title": "S-förening önskar kongress om nytt ledarskap"
-          },
-          "en": {
-            "title": "S-förening wants congress on new leadership"
-          }
-        }
-      ]
-    },
-    {
       "id": "2c200509ccb4",
       "source_count": 2,
       "sources": [
@@ -2438,68 +2387,6 @@
           },
           "en": {
             "title": "Suspected dangerous object in Landskrona"
-          }
-        }
-      ]
-    },
-    {
-      "id": "533cb629c0be",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "dn"
-      ],
-      "first_published_at": "2026-12-06T21:47:19+01:00",
-      "last_published_at": "2026-12-06T22:22:18+01:00",
-      "lead": {
-        "id": "533cb629c0be",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3886aafd-accc-47da-ac3a-efa6319255b6",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3886aafd-accc-47da-ac3a-efa6319255b6",
-        "published_at": "2026-12-06T21:47:19+01:00",
-        "fetched_at": "2026-12-06T22:01:11+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Beskedet: Alla i C-röstar ja till budgeten",
-          "summary": "C-ministerns besked om budgeten",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "The announcement: Everyone in C votes yes to the budget",
-          "summary": "C minister's announcement on the budget"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T22:01:20+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "29e4915b0763",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/sd-och-c-vantas-saga-ja-till-samma-budget",
-          "published_at": "2026-12-06T22:22:18+01:00",
-          "sv": {
-            "title": "SD och C väntas säga ja till samma budget"
-          },
-          "en": {
-            "title": "SD and C expected to say yes to the same budget"
-          }
-        },
-        {
-          "id": "533cb629c0be",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3886aafd-accc-47da-ac3a-efa6319255b6",
-          "published_at": "2026-12-06T21:47:19+01:00",
-          "sv": {
-            "title": "Beskedet: Alla i C-röstar ja till budgeten"
-          },
-          "en": {
-            "title": "The announcement: Everyone in C votes yes to the budget"
           }
         }
       ]
