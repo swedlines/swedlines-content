@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T14:46:00+01:00",
+  "generated_at": "2026-12-07T15:01:24+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4de6ca0182ed",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e5ab0a23-42c4-400c-b506-0c4712e7a9ba",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e5ab0a23-42c4-400c-b506-0c4712e7a9ba",
+      "published_at": "2026-12-07T14:45:35+01:00",
+      "fetched_at": "2026-12-07T15:01:13+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Misstänkt terrorfinansiering",
+        "summary": "Säpo: Tre gripna",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected terrorist financing",
+        "summary": "Security Service: Three arrested"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T15:01:19+01:00"
+      }
+    },
     {
       "id": "5ebb703438de",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T19:45:52+01:00"
-      }
-    },
-    {
-      "id": "8cb287b6dcaa",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/varlden/huang-grillas-i-senaten-tror-du-att-elvis-lever",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/huang-grillas-i-senaten-tror-du-att-elvis-lever",
-      "published_at": "2026-12-03T19:22:19+01:00",
-      "fetched_at": "2026-12-03T19:31:15+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Grillas i senaten: \"Tror du att Elvis lever?\"",
-        "summary": "Huang grillas i senaten • Skrattet efter senatorn fråga",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Huang grilled in the Senate: \"Do you think Elvis is alive?\"",
-        "summary": "Huang grilled in the Senate • Laughter after the senator's question"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T19:31:21+01:00"
       }
     }
   ]
