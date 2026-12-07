@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T08:01:24+01:00",
-  "count": 26,
+  "generated_at": "2026-12-07T08:31:15+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "134b4df1074d",
@@ -277,16 +277,17 @@
     },
     {
       "id": "0b527a572636",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "tv4",
         "aftonbladet",
         "svd",
         "expressen",
-        "sydsvenskan"
+        "sydsvenskan",
+        "sr"
       ],
       "first_published_at": "2026-12-07T07:22:42+01:00",
-      "last_published_at": "2026-12-07T07:42:05+01:00",
+      "last_published_at": "2026-12-07T08:23:00+01:00",
       "lead": {
         "id": "0b527a572636",
         "schema_version": 1,
@@ -317,6 +318,30 @@
         }
       },
       "items": [
+        {
+          "id": "da396509d3ab",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357203",
+          "published_at": "2026-12-07T08:23:00+01:00",
+          "sv": {
+            "title": "Martin Ådahl (C) lämnar uppdrag: Kan inte samarbeta med SD"
+          },
+          "en": {
+            "title": "Martin Ådahl (C) gives up assignment: Cannot work with SD"
+          }
+        },
+        {
+          "id": "00936ff46b59",
+          "source": "svd",
+          "url": "https://www.svd.se/a/aGPdk7/martin-adahl-c-lamnar-tunga-uppdrag-for-partiet",
+          "published_at": "2026-12-07T08:17:02+01:00",
+          "sv": {
+            "title": "SD-kritikern lämnar tunga uppdrag för C"
+          },
+          "en": {
+            "title": "SD critic gives up major assignments for C"
+          }
+        },
         {
           "id": "4b8df99c23c2",
           "source": "expressen",
@@ -661,6 +686,94 @@
           },
           "en": {
             "title": "Thand Ringqvist (C): Agreed on budget"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4975a13982d9",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-07T00:00:00+01:00",
+      "last_published_at": "2026-12-07T08:22:10+01:00",
+      "lead": {
+        "id": "4975a13982d9",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9357157",
+        "guid": "rss:sr.se/article/9357157",
+        "published_at": "2026-12-07T00:00:00+01:00",
+        "fetched_at": "2026-12-07T00:15:38+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Norsk budgetkris – klockan tickar för Gahr Störe",
+          "summary": "I Norge tickar klockan mot det som kan bli en regeringskris för statsminister Jonas Gahr Störe. Miljöpartiet har vägrat ställa sig bakom regeringens budget. Miljöpartiet har varit tydliga med att de inte tänker rösta på en budget som inte gör mer för att få ned utsläppen av växthusgaser.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Norwegian budget crisis – the clock is ticking for Gahr Störe",
+          "summary": "In Norway, the clock is ticking toward what could become a government crisis for Prime Minister Jonas Gahr Störe. The Green Party has refused to back the government's budget. The Green Party has been clear that it will not vote for a budget that does not do more to reduce emissions of greenhouse gases."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T00:15:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b68ec4ffef6f",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/trots-nattmanglingen-klockan-tickar-mot-norsk-budgetkris",
+          "published_at": "2026-12-07T08:22:10+01:00",
+          "sv": {
+            "title": "Trots nattmanglingen – klockan tickar mot norsk budgetkris"
+          },
+          "en": {
+            "title": "Despite the all-night talks – clock ticks towards Norwegian budget crisis"
+          }
+        },
+        {
+          "id": "4cc93de5f001",
+          "source": "svd",
+          "url": "https://www.svd.se/a/3B9wge/fortfarande-ingen-losning-pa-norsk-budgetkris",
+          "published_at": "2026-12-07T08:16:32+01:00",
+          "sv": {
+            "title": "Fortfarande ingen lösning på norsk budgetkris"
+          },
+          "en": {
+            "title": "Still no solution to Norwegian budget crisis"
+          }
+        },
+        {
+          "id": "4fd4b7da9f69",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Xo82Bn/fortfarande-ingen-losning-pa-norsk-budgetkris",
+          "published_at": "2026-12-07T08:16:31+01:00",
+          "sv": {
+            "title": "Fortfarande ingen lösning på norsk budgetkris"
+          },
+          "en": {
+            "title": "Still no solution to Norwegian budget crisis"
+          }
+        },
+        {
+          "id": "4975a13982d9",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357157",
+          "published_at": "2026-12-07T00:00:00+01:00",
+          "sv": {
+            "title": "Norsk budgetkris – klockan tickar för Gahr Störe"
+          },
+          "en": {
+            "title": "Norwegian budget crisis – the clock is ticking for Gahr Störe"
           }
         }
       ]
