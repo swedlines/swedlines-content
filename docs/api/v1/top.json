@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T11:16:08+01:00",
-  "count": 29,
+  "generated_at": "2026-12-07T11:31:15+01:00",
+  "count": 28,
   "stories": [
     {
       "id": "134b4df1074d",
@@ -276,6 +276,146 @@
       ]
     },
     {
+      "id": "928d9bee232b",
+      "source_count": 8,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "svd",
+        "svt",
+        "sydsvenskan",
+        "tv4",
+        "dn",
+        "di"
+      ],
+      "first_published_at": "2026-12-07T11:04:00+01:00",
+      "last_published_at": "2026-12-07T11:13:03+01:00",
+      "lead": {
+        "id": "928d9bee232b",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9357346",
+        "guid": "rss:sr.se/article/9357346",
+        "published_at": "2026-12-07T11:04:00+01:00",
+        "fetched_at": "2026-12-07T11:15:48+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Åklagare bekräftar misstänkt brott mot Ebba Busch",
+          "summary": "Åklagaren bekräftar att utrikesminister Ebba Busch (KD) utsatts för ett misstänkt hemfridsbrott i helgen. SVT och Aftonbladet rapporterade i söndags med hänvisning till uppgifter att en man under lördagskvällen ska ha tagit sig in hemma hos utrikesminister Ebba Busch (KD) utanför Uppsala.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Prosecutor confirms suspected offence against Ebba Busch",
+          "summary": "The prosecutor confirms that Foreign Minister Ebba Busch (KD) was subjected to a suspected trespassing offence over the weekend. SVT and Aftonbladet reported on Sunday, citing information that a man is said to have entered the home of Foreign Minister Ebba Busch (KD) outside Uppsala on Saturday evening."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T11:16:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "dcdb508a5755",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
+          "published_at": "2026-12-07T11:13:03+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms the trespassing offence involves Busch"
+          }
+        },
+        {
+          "id": "ad36cae4fe12",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
+          "published_at": "2026-12-07T11:12:15+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms trespassing offence involves Busch"
+          }
+        },
+        {
+          "id": "2fc140bb5c4a",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/3bpiKxMRLqJqLGFKclfAUW/experten-sagar-saepo-efter-intranget-hos-busch-haller-inte-nivan",
+          "published_at": "2026-12-07T11:10:38+01:00",
+          "sv": {
+            "title": "Experten sågar Säpo efter intrång hos Busch: ”Håller inte nivån”"
+          },
+          "en": {
+            "title": "Expert slams Security Service after break-in at Busch's home: \"Doesn't live up to the standard\""
+          }
+        },
+        {
+          "id": "ea619ee8a777",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
+          "published_at": "2026-12-07T11:05:16+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms trespassing offence involves Busch"
+          }
+        },
+        {
+          "id": "50b6c49125d2",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
+          "published_at": "2026-12-07T11:05:11+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms trespassing offence involves Busch"
+          }
+        },
+        {
+          "id": "75ab9b73e81e",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80914",
+          "published_at": "2026-12-07T11:04:42+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar misstänkt brott mot Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms suspected offence against Busch"
+          }
+        },
+        {
+          "id": "37e201190f2f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/WmOBJg/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
+          "published_at": "2026-12-07T11:04:06+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms trespassing offence involves Busch"
+          }
+        },
+        {
+          "id": "928d9bee232b",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357346",
+          "published_at": "2026-12-07T11:04:00+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar misstänkt brott mot Ebba Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms suspected offence against Ebba Busch"
+          }
+        }
+      ]
+    },
+    {
       "id": "952cc7d886b5",
       "source_count": 7,
       "sources": [
@@ -458,133 +598,6 @@
           },
           "en": {
             "title": "Police: One person shot in Jordbro south of Stockholm"
-          }
-        }
-      ]
-    },
-    {
-      "id": "928d9bee232b",
-      "source_count": 7,
-      "sources": [
-        "sr",
-        "aftonbladet",
-        "svd",
-        "svt",
-        "sydsvenskan",
-        "tv4",
-        "dn"
-      ],
-      "first_published_at": "2026-12-07T11:04:00+01:00",
-      "last_published_at": "2026-12-07T11:12:15+01:00",
-      "lead": {
-        "id": "928d9bee232b",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9357346",
-        "guid": "rss:sr.se/article/9357346",
-        "published_at": "2026-12-07T11:04:00+01:00",
-        "fetched_at": "2026-12-07T11:15:48+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Åklagare bekräftar misstänkt brott mot Ebba Busch",
-          "summary": "Åklagaren bekräftar att utrikesminister Ebba Busch (KD) utsatts för ett misstänkt hemfridsbrott i helgen. SVT och Aftonbladet rapporterade i söndags med hänvisning till uppgifter att en man under lördagskvällen ska ha tagit sig in hemma hos utrikesminister Ebba Busch (KD) utanför Uppsala.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Prosecutor confirms suspected offence against Ebba Busch",
-          "summary": "The prosecutor confirms that Foreign Minister Ebba Busch (KD) was subjected to a suspected trespassing offence over the weekend. SVT and Aftonbladet reported on Sunday, citing information that a man is said to have entered the home of Foreign Minister Ebba Busch (KD) outside Uppsala on Saturday evening."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T11:16:03+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ad36cae4fe12",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
-          "published_at": "2026-12-07T11:12:15+01:00",
-          "sv": {
-            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
-          },
-          "en": {
-            "title": "Prosecutor confirms trespassing offence involves Busch"
-          }
-        },
-        {
-          "id": "2fc140bb5c4a",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/3bpiKxMRLqJqLGFKclfAUW/experten-sagar-saepo-efter-intranget-hos-busch-haller-inte-nivan",
-          "published_at": "2026-12-07T11:10:38+01:00",
-          "sv": {
-            "title": "Experten sågar Säpo efter intrång hos Busch: ”Håller inte nivån”"
-          },
-          "en": {
-            "title": "Expert slams Security Service after break-in at Busch's home: \"Doesn't live up to the standard\""
-          }
-        },
-        {
-          "id": "ea619ee8a777",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
-          "published_at": "2026-12-07T11:05:16+01:00",
-          "sv": {
-            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
-          },
-          "en": {
-            "title": "Prosecutor confirms trespassing offence involves Busch"
-          }
-        },
-        {
-          "id": "50b6c49125d2",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
-          "published_at": "2026-12-07T11:05:11+01:00",
-          "sv": {
-            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
-          },
-          "en": {
-            "title": "Prosecutor confirms trespassing offence involves Busch"
-          }
-        },
-        {
-          "id": "75ab9b73e81e",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80914",
-          "published_at": "2026-12-07T11:04:42+01:00",
-          "sv": {
-            "title": "Åklagare bekräftar misstänkt brott mot Busch"
-          },
-          "en": {
-            "title": "Prosecutor confirms suspected offence against Busch"
-          }
-        },
-        {
-          "id": "37e201190f2f",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/WmOBJg/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
-          "published_at": "2026-12-07T11:04:06+01:00",
-          "sv": {
-            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
-          },
-          "en": {
-            "title": "Prosecutor confirms trespassing offence involves Busch"
-          }
-        },
-        {
-          "id": "928d9bee232b",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357346",
-          "published_at": "2026-12-07T11:04:00+01:00",
-          "sv": {
-            "title": "Åklagare bekräftar misstänkt brott mot Ebba Busch"
-          },
-          "en": {
-            "title": "Prosecutor confirms suspected offence against Ebba Busch"
           }
         }
       ]
@@ -1276,95 +1289,6 @@
           },
           "en": {
             "title": "Battery giant halts production after cyberattack"
-          }
-        }
-      ]
-    },
-    {
-      "id": "4f9db221b3c7",
-      "source_count": 4,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "di",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-06T16:57:59+01:00",
-      "last_published_at": "2026-12-06T23:29:13+01:00",
-      "lead": {
-        "id": "4f9db221b3c7",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin",
-        "guid": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin?utm_medium=rss",
-        "published_at": "2026-12-06T16:57:59+01:00",
-        "fetched_at": "2026-12-06T17:01:11+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/c2eeb28b-f17c-3990-87c9-d61ab02a64f8?format=auto&s=0354615f1823363e3e0ef970e2a66b219a4da38b&w=1000",
-        "sv": {
-          "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?",
-          "summary": "Volodymyr Zelenskyj är kritisk till USA:s välvilliga inställning till Ryssland och anser att…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Zelenskyj: Who decides, Trump or Putin?",
-          "summary": "Volodymyr Zelenskyj is critical of the USA’s lenient attitude toward Russia and believes that…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T17:01:19+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "4314c4b2521b",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/zelenskyj-nobbas-pa-g-20-vem-bestammer",
-          "published_at": "2026-12-06T23:29:13+01:00",
-          "sv": {
-            "title": "Zelenskyj nobbas på G 20: ”Vem bestämmer?”"
-          },
-          "en": {
-            "title": "Zelensky snubbed at G20: \"Who decides?\""
-          }
-        },
-        {
-          "id": "1df20b783927",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/zelenskyj-vem-bestammer-trump-eller-putin",
-          "published_at": "2026-12-06T17:59:03+01:00",
-          "sv": {
-            "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?"
-          },
-          "en": {
-            "title": "Zelensky: Who decides, Trump or Putin?"
-          }
-        },
-        {
-          "id": "cc83392f294a",
-          "source": "svd",
-          "url": "https://www.svd.se/a/lMEm9G/zelenskyj-vem-bestammer-trump-eller-putin",
-          "published_at": "2026-12-06T16:57:59+01:00",
-          "sv": {
-            "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?"
-          },
-          "en": {
-            "title": "Zelenskyj: Who decides, Trump or Putin?"
-          }
-        },
-        {
-          "id": "4f9db221b3c7",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin",
-          "published_at": "2026-12-06T16:57:59+01:00",
-          "sv": {
-            "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?"
-          },
-          "en": {
-            "title": "Zelenskyj: Who decides, Trump or Putin?"
           }
         }
       ]
