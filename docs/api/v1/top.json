@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:01:30+01:00",
+  "generated_at": "2026-12-07T14:15:58+01:00",
   "count": 30,
   "stories": [
     {
@@ -1143,6 +1143,106 @@
       ]
     },
     {
+      "id": "4e273a7ce26c",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "expressen",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-07T03:05:00+01:00",
+      "last_published_at": "2026-12-07T14:11:02+01:00",
+      "lead": {
+        "id": "4e273a7ce26c",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9356191",
+        "guid": "rss:sr.se/article/9356191",
+        "published_at": "2026-12-07T03:05:00+01:00",
+        "fetched_at": "2026-12-07T03:15:49+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "I dag tjuter mobilen – nytt larmsystem testas",
+          "summary": "Måndagen den 7 december skickas mobilvarningen SE-Alert ut för första gången över hela landet i ett skarpt test. SE-Alert ska blixtsnabbt kunna nå mobilanvändare och vara ett komplement till andra varningssystem vid extrema händelser som till exempel flyglarm, allvarliga utsläpp eller olyckor med…",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Mobile phones buzz today – new alert system tested",
+          "summary": "On Monday 7 December, the SE-Alert mobile warning will be sent out for the first time across the whole country in a live test. SE-Alert is meant to reach mobile users in a flash and complement other warning systems in extreme events such as air raid alarms, serious leaks or accidents with…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T03:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3de4b3a066fa",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/nu-ska-mobilerna-tjuta-igen",
+          "published_at": "2026-12-07T14:11:02+01:00",
+          "sv": {
+            "title": "Nu ska mobilerna tjuta igen"
+          },
+          "en": {
+            "title": "Mobile phones to blare again"
+          }
+        },
+        {
+          "id": "83ba4575ac38",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/4E1Jjo/nu-ska-mobilerna-tjuta-igen",
+          "published_at": "2026-12-07T14:05:14+01:00",
+          "sv": {
+            "title": "Nu ska mobilerna tjuta igen"
+          },
+          "en": {
+            "title": "Mobile phones to blare again"
+          }
+        },
+        {
+          "id": "4134e3bc6e87",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/idag-tjuter-alla-telefoner-i-sverige",
+          "published_at": "2026-12-07T13:44:24+01:00",
+          "sv": {
+            "title": "I dag tjuter alla telefoner i Sverige"
+          },
+          "en": {
+            "title": "Today every phone in Sweden will ring"
+          }
+        },
+        {
+          "id": "f7a945ecdddf",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/tech/a/7PKMwK/se-alert-darfor-kan-din-mobil-missa-dagens-larm",
+          "published_at": "2026-12-07T12:44:22+01:00",
+          "sv": {
+            "title": "Mobilerna missar nya krislarmet – så kollar du din"
+          },
+          "en": {
+            "title": "Phones miss new crisis alert – here's how to check yours"
+          }
+        },
+        {
+          "id": "4e273a7ce26c",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356191",
+          "published_at": "2026-12-07T03:05:00+01:00",
+          "sv": {
+            "title": "I dag tjuter mobilen – nytt larmsystem testas"
+          },
+          "en": {
+            "title": "Mobile phones buzz today – new alert system tested"
+          }
+        }
+      ]
+    },
+    {
       "id": "6263420db681",
       "source_count": 4,
       "sources": [
@@ -1590,81 +1690,6 @@
           },
           "en": {
             "title": "Battery giant halts production after cyberattack"
-          }
-        }
-      ]
-    },
-    {
-      "id": "4e273a7ce26c",
-      "source_count": 3,
-      "sources": [
-        "sr",
-        "aftonbladet",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-07T03:05:00+01:00",
-      "last_published_at": "2026-12-07T13:44:24+01:00",
-      "lead": {
-        "id": "4e273a7ce26c",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9356191",
-        "guid": "rss:sr.se/article/9356191",
-        "published_at": "2026-12-07T03:05:00+01:00",
-        "fetched_at": "2026-12-07T03:15:49+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "I dag tjuter mobilen – nytt larmsystem testas",
-          "summary": "Måndagen den 7 december skickas mobilvarningen SE-Alert ut för första gången över hela landet i ett skarpt test. SE-Alert ska blixtsnabbt kunna nå mobilanvändare och vara ett komplement till andra varningssystem vid extrema händelser som till exempel flyglarm, allvarliga utsläpp eller olyckor med…",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Mobile phones buzz today – new alert system tested",
-          "summary": "On Monday 7 December, the SE-Alert mobile warning will be sent out for the first time across the whole country in a live test. SE-Alert is meant to reach mobile users in a flash and complement other warning systems in extreme events such as air raid alarms, serious leaks or accidents with…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T03:15:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "4134e3bc6e87",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/idag-tjuter-alla-telefoner-i-sverige",
-          "published_at": "2026-12-07T13:44:24+01:00",
-          "sv": {
-            "title": "I dag tjuter alla telefoner i Sverige"
-          },
-          "en": {
-            "title": "Today every phone in Sweden will ring"
-          }
-        },
-        {
-          "id": "f7a945ecdddf",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/tech/a/7PKMwK/se-alert-darfor-kan-din-mobil-missa-dagens-larm",
-          "published_at": "2026-12-07T12:44:22+01:00",
-          "sv": {
-            "title": "Mobilerna missar nya krislarmet – så kollar du din"
-          },
-          "en": {
-            "title": "Phones miss new crisis alert – here's how to check yours"
-          }
-        },
-        {
-          "id": "4e273a7ce26c",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9356191",
-          "published_at": "2026-12-07T03:05:00+01:00",
-          "sv": {
-            "title": "I dag tjuter mobilen – nytt larmsystem testas"
-          },
-          "en": {
-            "title": "Mobile phones buzz today – new alert system tested"
           }
         }
       ]
@@ -2546,6 +2571,134 @@
       ]
     },
     {
+      "id": "824a8e0b81a5",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-07T14:01:09+01:00",
+      "last_published_at": "2026-12-07T14:03:54+01:00",
+      "lead": {
+        "id": "824a8e0b81a5",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/tt-261207-goldenglobe1-0fea63ca/golden-globe-nominering-till-ludwig-goransson",
+        "guid": "tt-261207-goldenglobe1-0fea63ca",
+        "published_at": "2026-12-07T14:01:09+01:00",
+        "fetched_at": "2026-12-07T14:15:48+01:00",
+        "category": "culture",
+        "feed_categories": [
+          "Nöje"
+        ],
+        "sv": {
+          "title": "Golden Globe-nominering till Ludwig Göransson",
+          "summary": "Ludwig Göransson har vunnit två Golden Globe-statyetter, senast i fjol för musiken till ”Sinners”. Han har varit nominerad ytterligare fyra gånger tidigare. Den första delen av nomineringslistan presenterades klockan 13.55. Flera nominerade avslöjas klockan 14.15.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Golden Globe nomination for Ludwig Göransson",
+          "summary": "Ludwig Göransson has won two Golden Globe statuettes, most recently last year for the music to \"Sinners\". He has been nominated four more times previously. The first part of the nomination list was presented at 13:55. Several nominees will be revealed at 14:15."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T14:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "308e8077739b",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/golden-globe-nominering-till-ludwig-goransson",
+          "published_at": "2026-12-07T14:03:54+01:00",
+          "sv": {
+            "title": "Golden Globe-nominering till Ludwig Göransson"
+          },
+          "en": {
+            "title": "Golden Globe nomination for Ludwig Göransson"
+          }
+        },
+        {
+          "id": "824a8e0b81a5",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261207-goldenglobe1-0fea63ca/golden-globe-nominering-till-ludwig-goransson",
+          "published_at": "2026-12-07T14:01:09+01:00",
+          "sv": {
+            "title": "Golden Globe-nominering till Ludwig Göransson"
+          },
+          "en": {
+            "title": "Golden Globe nomination for Ludwig Göransson"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f3a760082c82",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-07T13:48:14+01:00",
+      "last_published_at": "2026-12-07T14:03:21+01:00",
+      "lead": {
+        "id": "f3a760082c82",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/OyQBGV/ebolan-spred-sig-inte-i-nigeria",
+        "guid": "https://www.aftonbladet.se/nyheter/a/OyQBGV/ebolan-spred-sig-inte-i-nigeria?utm_medium=rss",
+        "published_at": "2026-12-07T13:48:14+01:00",
+        "fetched_at": "2026-12-07T14:01:14+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/de183685-6b12-3729-a6b6-63c76ca387db?format=auto&s=c0176125de0a393e28e3fc15d43a71f2188d5822&w=1000",
+        "sv": {
+          "title": "Ebolan spred sig inte i Nigeria",
+          "summary": "Oron var stor när ebolautbrottet i höstas nådde Afrikas folkrikaste land.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ebola did not spread in Nigeria",
+          "summary": "Concern was great when the Ebola outbreak this autumn reached Africa's most populous country."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T14:01:24+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "459bb9908a20",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/ebolan-spred-sig-inte-i-nigeria",
+          "published_at": "2026-12-07T14:03:21+01:00",
+          "sv": {
+            "title": "Ebolan spred sig inte i Nigeria"
+          },
+          "en": {
+            "title": "Ebola did not spread in Nigeria"
+          }
+        },
+        {
+          "id": "f3a760082c82",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/OyQBGV/ebolan-spred-sig-inte-i-nigeria",
+          "published_at": "2026-12-07T13:48:14+01:00",
+          "sv": {
+            "title": "Ebolan spred sig inte i Nigeria"
+          },
+          "en": {
+            "title": "Ebola did not spread in Nigeria"
+          }
+        }
+      ]
+    },
+    {
       "id": "2dd5656733a9",
       "source_count": 2,
       "sources": [
@@ -2792,132 +2945,6 @@
           },
           "en": {
             "title": "After the defeat – Sweden could get a nightmare draw at the World Cup"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6e270351f296",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-07T11:00:18+01:00",
-      "last_published_at": "2026-12-07T11:00:18+01:00",
-      "lead": {
-        "id": "6e270351f296",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/Ebpgvj/arla-sager-upp-ekobonder-men-han-ger-inte-upp",
-        "guid": "https://www.svd.se/a/Ebpgvj/arla-sager-upp-ekobonder-men-han-ger-inte-upp?utm_medium=rss",
-        "published_at": "2026-12-07T11:00:18+01:00",
-        "fetched_at": "2026-12-07T11:15:50+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/1fbf4d8d-4964-39e3-bc45-889d341222e9?format=auto&s=3e75d5e03bd141cf440eab1ad53d4dee091bf882&w=1000",
-        "sv": {
-          "title": "Arla säger upp ekobönder - men han ger inte upp",
-          "summary": "Minskad efterfrågan på ekologisk mjölk tvingar ekobönder att tänka om.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Arla lays off organic farmers – but he won't give up",
-          "summary": "Falling demand for organic milk is forcing organic farmers to rethink."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T11:16:03+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9fff27be92a7",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/mMBdzL/arla-sager-upp-ekobonder-men-han-ger-inte-upp",
-          "published_at": "2026-12-07T11:00:18+01:00",
-          "sv": {
-            "title": "Arla säger upp ekobönder - men han ger inte upp"
-          },
-          "en": {
-            "title": "Arla lays off organic farmers – but he won't give up"
-          }
-        },
-        {
-          "id": "6e270351f296",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Ebpgvj/arla-sager-upp-ekobonder-men-han-ger-inte-upp",
-          "published_at": "2026-12-07T11:00:18+01:00",
-          "sv": {
-            "title": "Arla säger upp ekobönder - men han ger inte upp"
-          },
-          "en": {
-            "title": "Arla lays off organic farmers – but he won't give up"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2c200509ccb4",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "svd"
-      ],
-      "first_published_at": "2026-12-07T07:39:05+01:00",
-      "last_published_at": "2026-12-07T07:54:00+01:00",
-      "lead": {
-        "id": "2c200509ccb4",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sport/sveriges-beslut-em-kvalar-inte-hemma-mot-belarus",
-        "guid": "678be24b-5eec-490c-a3ec-e8200b725be6",
-        "published_at": "2026-12-07T07:39:05+01:00",
-        "fetched_at": "2026-12-07T07:45:45+01:00",
-        "category": "sports",
-        "image_url": "https://static.bonniernews.se/ba/8c4041f5-9b16-427e-b84e-b966ada087aa.jpg?width=600",
-        "sv": {
-          "title": "Sveriges beslut: EM-kvalar inte hemma mot Belarus",
-          "summary": "Sveriges EM-kvalmatch hemma mot Belarus ska inte spelas i Sverige, skriver Aftonbladet. – Vi har ett styrelsebeslut sedan 2023 som säger att vi inte ska möta belarusiska lag på svensk mark, säger Simon Åström, ordförande i Svenska fotbollförbundet.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Sweden's decision: EM qualifier not at home against Belarus",
-          "summary": "Sweden's home EM qualifying match against Belarus will not be played in Sweden, Aftonbladet writes. – We have a board decision from 2023 saying we should not meet Belarusian teams on Swedish soil, says Simon Åström, chairman of the Swedish Football Association."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T07:45:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2fa31521bbcf",
-          "source": "svd",
-          "url": "https://www.svd.se/a/8P61VW/sveriges-em-kval-stalls-mot-england-rumanien-och-belarus",
-          "published_at": "2026-12-07T07:54:00+01:00",
-          "sv": {
-            "title": "Sverige EM-kvalar inte hemma mot Belarus"
-          },
-          "en": {
-            "title": "Sweden won't host Belarus in Euro qualifier"
-          }
-        },
-        {
-          "id": "2c200509ccb4",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/sveriges-beslut-em-kvalar-inte-hemma-mot-belarus",
-          "published_at": "2026-12-07T07:39:05+01:00",
-          "sv": {
-            "title": "Sveriges beslut: EM-kvalar inte hemma mot Belarus"
-          },
-          "en": {
-            "title": "Sweden's decision: EM qualifier not at home against Belarus"
           }
         }
       ]
