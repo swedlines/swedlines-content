@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:46:02+01:00",
+  "generated_at": "2026-12-07T10:01:26+01:00",
   "count": 27,
   "stories": [
     {
@@ -271,6 +271,120 @@
           },
           "en": {
             "title": "Eisenkot running out of time – has until tonight"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0cdac183785e",
+      "source_count": 6,
+      "sources": [
+        "expressen",
+        "tv4",
+        "gp",
+        "aftonbladet",
+        "svd",
+        "svt"
+      ],
+      "first_published_at": "2026-12-07T06:37:32+01:00",
+      "last_published_at": "2026-12-07T09:50:45+01:00",
+      "lead": {
+        "id": "0cdac183785e",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge",
+        "guid": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge/",
+        "published_at": "2026-12-07T06:37:32+01:00",
+        "fetched_at": "2026-12-07T06:45:45+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Direktrapport: Rättegången efter mordet i Rönninge",
+          "summary": "Vilma Andersson står åtalad för mordet i Rönninge den 26 december 2025. Han medger att han dödat den unga kvinnan – men nekar till mord. I dag inleds rättegången.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Live: Trial over the murder in Rönninge",
+          "summary": "Vilma Andersson is charged with the murder in Rönninge on 26 December 2025. He admits to killing the young woman – but denies murder. The trial opens today."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T06:45:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b89d8d027f11",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/sodertalje/nu-inleds-rattegangen-for-mordet-i-ronninge-svt-ar-pa-plats",
+          "published_at": "2026-12-07T09:50:45+01:00",
+          "sv": {
+            "title": "Nu inleds rättegången för mordet i Rönninge – SVT är på plats"
+          },
+          "en": {
+            "title": "Trial for the Rönninge murder begins – SVT is on site"
+          }
+        },
+        {
+          "id": "1011ee13b15a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80912",
+          "published_at": "2026-12-07T09:50:17+01:00",
+          "sv": {
+            "title": "Rättegången om Rönningemordet inledd"
+          },
+          "en": {
+            "title": "Trial over the Rönninge murder opens"
+          }
+        },
+        {
+          "id": "96f950dfc829",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/j3B1Ez/rattegangen-mot-vilma-andersson-aftonbladet-direktrapporterar",
+          "published_at": "2026-12-07T09:41:06+01:00",
+          "sv": {
+            "title": "Nu börjar rättegången mot Vilma Andersson"
+          },
+          "en": {
+            "title": "Trial of Vilma Andersson begins"
+          }
+        },
+        {
+          "id": "5360146dd9de",
+          "source": "gp",
+          "url": "https://www.gp.se/krim/rattegangen-inleds-mot-vilma-andersson.83ff762e-f2ff-5c0a-8907-d2f05c4416ad",
+          "published_at": "2026-12-07T09:39:29+01:00",
+          "sv": {
+            "title": "Rättegången inleds mot Vilma Andersson"
+          },
+          "en": {
+            "title": "Trial begins against Vilma Andersson"
+          }
+        },
+        {
+          "id": "6dfcd6e5af64",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/7lFz1WKeMB3bPGP3ljdSMR/i-dag-inleds-raettegangen-mot-vilma-andersson",
+          "published_at": "2026-12-07T06:38:30+01:00",
+          "sv": {
+            "title": "I dag inleds rättegången mot Vilma Andersson"
+          },
+          "en": {
+            "title": "Trial of Vilma Andersson opens today"
+          }
+        },
+        {
+          "id": "0cdac183785e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge",
+          "published_at": "2026-12-07T06:37:32+01:00",
+          "sv": {
+            "title": "Direktrapport: Rättegången efter mordet i Rönninge"
+          },
+          "en": {
+            "title": "Live: Trial over the murder in Rönninge"
           }
         }
       ]
@@ -604,15 +718,16 @@
     },
     {
       "id": "bfc823140a18",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "svd",
         "aftonbladet",
         "expressen",
-        "svt"
+        "svt",
+        "tv4"
       ],
       "first_published_at": "2026-12-07T09:10:48+01:00",
-      "last_published_at": "2026-12-07T09:19:05+01:00",
+      "last_published_at": "2026-12-07T09:51:28+01:00",
       "lead": {
         "id": "bfc823140a18",
         "schema_version": 1,
@@ -637,6 +752,18 @@
         }
       },
       "items": [
+        {
+          "id": "03e6aece38db",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/3r4O44z41wAdwLq9NjSOUe/man-skjuten-av-polis-i-surahammar",
+          "published_at": "2026-12-07T09:51:28+01:00",
+          "sv": {
+            "title": "Man skjuten av polis i Surahammar"
+          },
+          "en": {
+            "title": "Man shot by police in Surahammar"
+          }
+        },
         {
           "id": "b5f660b666bb",
           "source": "svt",
@@ -692,8 +819,8 @@
       "source_count": 4,
       "sources": [
         "svt",
-        "svd",
         "aftonbladet",
+        "svd",
         "expressen"
       ],
       "first_published_at": "2026-12-07T09:03:10+01:00",
@@ -759,6 +886,18 @@
           },
           "en": {
             "title": "All schools in Fagersta remain closed after threat"
+          }
+        },
+        {
+          "id": "5da80fe807cc",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/r8gy6A/alla-skolor-i-fagersta-stangda",
+          "published_at": "2026-12-07T09:03:28+01:00",
+          "sv": {
+            "title": "Alla skolor i Fagersta stängda efter hot"
+          },
+          "en": {
+            "title": "All schools in Fagersta closed after threats"
           }
         },
         {
@@ -1036,81 +1175,6 @@
           },
           "en": {
             "title": "Zelenskyj: Who decides, Trump or Putin?"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0cdac183785e",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "tv4",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-07T06:37:32+01:00",
-      "last_published_at": "2026-12-07T09:41:06+01:00",
-      "lead": {
-        "id": "0cdac183785e",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge",
-        "guid": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge/",
-        "published_at": "2026-12-07T06:37:32+01:00",
-        "fetched_at": "2026-12-07T06:45:45+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Direktrapport: Rättegången efter mordet i Rönninge",
-          "summary": "Vilma Andersson står åtalad för mordet i Rönninge den 26 december 2025. Han medger att han dödat den unga kvinnan – men nekar till mord. I dag inleds rättegången.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Live: Trial over the murder in Rönninge",
-          "summary": "Vilma Andersson is charged with the murder in Rönninge on 26 December 2025. He admits to killing the young woman – but denies murder. The trial opens today."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T06:45:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "96f950dfc829",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/j3B1Ez/rattegangen-mot-vilma-andersson-aftonbladet-direktrapporterar",
-          "published_at": "2026-12-07T09:41:06+01:00",
-          "sv": {
-            "title": "Nu börjar rättegången mot Vilma Andersson"
-          },
-          "en": {
-            "title": "Trial of Vilma Andersson begins"
-          }
-        },
-        {
-          "id": "6dfcd6e5af64",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/7lFz1WKeMB3bPGP3ljdSMR/i-dag-inleds-raettegangen-mot-vilma-andersson",
-          "published_at": "2026-12-07T06:38:30+01:00",
-          "sv": {
-            "title": "I dag inleds rättegången mot Vilma Andersson"
-          },
-          "en": {
-            "title": "Trial of Vilma Andersson opens today"
-          }
-        },
-        {
-          "id": "0cdac183785e",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge",
-          "published_at": "2026-12-07T06:37:32+01:00",
-          "sv": {
-            "title": "Direktrapport: Rättegången efter mordet i Rönninge"
-          },
-          "en": {
-            "title": "Live: Trial over the murder in Rönninge"
           }
         }
       ]
