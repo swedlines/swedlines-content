@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T14:31:21+01:00",
+  "generated_at": "2026-12-07T14:46:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5ebb703438de",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/har-flyger-pilot-for--nara-havererar",
+      "guid": "https://www.expressen.se/nyheter/varlden/har-flyger-pilot-for--nara-havererar/",
+      "published_at": "2026-12-07T14:43:52+01:00",
+      "fetched_at": "2026-12-07T14:45:47+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Här flyger pilot för nära – havererar",
+        "summary": "Piloterna drogs ut i sista sekund",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Pilot flies too close – crashes",
+        "summary": "The pilots were pulled out in the last second"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T14:45:57+01:00"
+      }
+    },
     {
       "id": "09e9a2f61381",
       "schema_version": 1,
@@ -5432,32 +5458,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:20:42+01:00"
-      }
-    },
-    {
-      "id": "a2dbf0e873a0",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/stopp-pa-grona-linjen-5ang2",
-      "guid": "https://www.expressen.se/nyheter/sverige/stopp-pa-grona-linjen-5ang2/",
-      "published_at": "2026-12-02T07:25:36+01:00",
-      "fetched_at": "2026-12-02T07:31:00+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Stopp på gröna linjen",
-        "summary": "Efter ett strömavbrott på tunnelbanan råder smått kaos och rejäl trängsel på delar av gröna linje.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Stoppage on the green line",
-        "summary": "After a power outage on the metro, there is minor chaos and severe crowding on parts of the green line."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:20:52+01:00"
       }
     }
   ]
