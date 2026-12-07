@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:15:56+01:00",
+  "generated_at": "2026-12-07T12:31:19+01:00",
   "count": 30,
   "stories": [
     {
@@ -1306,6 +1306,81 @@
       ]
     },
     {
+      "id": "6263420db681",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "dn",
+        "svd"
+      ],
+      "first_published_at": "2026-12-07T05:52:30+01:00",
+      "last_published_at": "2026-12-07T12:28:38+01:00",
+      "lead": {
+        "id": "6263420db681",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/nu-ska-vilma-anderssons-egna-ord-provas-livstid-hotar",
+        "guid": "https://www.expressen.se/nyheter/sverige/nu-ska-vilma-anderssons-egna-ord-provas-livstid-hotar/",
+        "published_at": "2026-12-07T05:52:30+01:00",
+        "fetched_at": "2026-12-07T06:01:21+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Nu ska Vilma Anderssons egna ord prövas – livstid hotar",
+          "summary": "Vilma Andersson riskerar livstids fängelse i styckmordsrättegången som inleds på måndagen. Nu ska hans egna ord ställas mot åklagarens bevisning. Här är de viktigaste punkterna under de fem rättegångsdagarna.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Vilma Andersson's own words to be tested now – life sentence threatened",
+          "summary": "Vilma Andersson faces a possible life sentence in the dismemberment murder trial that opens on Monday. Now his own words will be weighed against the prosecutor's evidence. Here are the key points from the five trial days."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T06:01:37+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8f446e2c8a43",
+          "source": "svd",
+          "url": "https://www.svd.se/a/OyQ2dE/rattegangen-mot-vilma-andersson-inledd-erkanner-styckning",
+          "published_at": "2026-12-07T12:28:38+01:00",
+          "sv": {
+            "title": "Yrkar på livstid efter mordet i Rönninge"
+          },
+          "en": {
+            "title": "Seeks life sentence over murder in Rönninge"
+          }
+        },
+        {
+          "id": "c6b2c85d7ec6",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/vilma-andersson-kallar-mordet-impulsgrej-aklagaren-yrkar-pa-livstid",
+          "published_at": "2026-12-07T11:51:39+01:00",
+          "sv": {
+            "title": "Vilma Andersson kallar mordet ”impulsgrej” – åklagaren yrkar på livstid"
+          },
+          "en": {
+            "title": "Vilma Andersson calls the murder an \"impulse thing\" – prosecutor seeks life sentence"
+          }
+        },
+        {
+          "id": "6263420db681",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/nu-ska-vilma-anderssons-egna-ord-provas-livstid-hotar",
+          "published_at": "2026-12-07T05:52:30+01:00",
+          "sv": {
+            "title": "Nu ska Vilma Anderssons egna ord prövas – livstid hotar"
+          },
+          "en": {
+            "title": "Vilma Andersson's own words to be tested now – life sentence threatened"
+          }
+        }
+      ]
+    },
+    {
       "id": "42f1124d15fc",
       "source_count": 3,
       "sources": [
@@ -2089,68 +2164,6 @@
           },
           "en": {
             "title": "23 killed in drone attack in Sudan"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6263420db681",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "dn"
-      ],
-      "first_published_at": "2026-12-07T05:52:30+01:00",
-      "last_published_at": "2026-12-07T11:51:39+01:00",
-      "lead": {
-        "id": "6263420db681",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/sverige/nu-ska-vilma-anderssons-egna-ord-provas-livstid-hotar",
-        "guid": "https://www.expressen.se/nyheter/sverige/nu-ska-vilma-anderssons-egna-ord-provas-livstid-hotar/",
-        "published_at": "2026-12-07T05:52:30+01:00",
-        "fetched_at": "2026-12-07T06:01:21+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Nu ska Vilma Anderssons egna ord prövas – livstid hotar",
-          "summary": "Vilma Andersson riskerar livstids fängelse i styckmordsrättegången som inleds på måndagen. Nu ska hans egna ord ställas mot åklagarens bevisning. Här är de viktigaste punkterna under de fem rättegångsdagarna.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Vilma Andersson's own words to be tested now – life sentence threatened",
-          "summary": "Vilma Andersson faces a possible life sentence in the dismemberment murder trial that opens on Monday. Now his own words will be weighed against the prosecutor's evidence. Here are the key points from the five trial days."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T06:01:37+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c6b2c85d7ec6",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/vilma-andersson-kallar-mordet-impulsgrej-aklagaren-yrkar-pa-livstid",
-          "published_at": "2026-12-07T11:51:39+01:00",
-          "sv": {
-            "title": "Vilma Andersson kallar mordet ”impulsgrej” – åklagaren yrkar på livstid"
-          },
-          "en": {
-            "title": "Vilma Andersson calls the murder an \"impulse thing\" – prosecutor seeks life sentence"
-          }
-        },
-        {
-          "id": "6263420db681",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/nu-ska-vilma-anderssons-egna-ord-provas-livstid-hotar",
-          "published_at": "2026-12-07T05:52:30+01:00",
-          "sv": {
-            "title": "Nu ska Vilma Anderssons egna ord prövas – livstid hotar"
-          },
-          "en": {
-            "title": "Vilma Andersson's own words to be tested now – life sentence threatened"
           }
         }
       ]
