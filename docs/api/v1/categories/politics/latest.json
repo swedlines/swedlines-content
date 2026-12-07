@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-07T13:01:47+01:00",
+  "generated_at": "2026-12-07T13:15:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a5abbcc40758",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9357454",
+      "guid": "rss:sr.se/article/9357454",
+      "published_at": "2026-12-07T13:06:00+01:00",
+      "fetched_at": "2026-12-07T13:15:45+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Regeringen har stöd för sitt budgetförslag",
+        "summary": "Regeringspartierna har stöd för sitt budgetförslag. I fredags meddelade Sverigedemokraterna att de kommit överens med M, KD och L om ett tillägg på drygt tre miljarder. Det var dock oklart hur Centerpartiet ställde sig till det.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Government has support for its budget proposal",
+        "summary": "The government parties have support for their budget proposal. Last Friday the Sweden Democrats announced they had agreed with the Moderates, the Christian Democrats and the Liberals on an addition of just over SEK 3 billion. It was, however, unclear how the Centre Party stood on it."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T13:15:54+01:00"
+      }
+    },
+    {
+      "id": "b72f353d6cc6",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/prislappen-som-fick-over-c-och-sd",
+      "guid": "https://www.expressen.se/nyheter/sverige/prislappen-som-fick-over-c-och-sd/",
+      "published_at": "2026-12-07T13:00:42+01:00",
+      "fetched_at": "2026-12-07T13:15:47+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Prislappen som fick över C och SD",
+        "summary": "Strax över tre miljarder kronor. Det är prislappen på förslagen som vann C:s och SD:s stöd i budgetkampen. Bland elprisstöd och sänkt skatt för jordbruksdiesel trängs stöd till regionalt flyg, museer och Gotland.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The price tag that won over the Centre Party and the Sweden Democrats",
+        "summary": "Just over SEK 3 billion. That is the price tag on the proposals that won the Centre Party's and the Sweden Democrats' support in the budget battle. Among electricity price subsidies and reduced tax on agricultural diesel, support for regional aviation, museums and Gotland jostles for space."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T13:15:54+01:00"
+      }
+    },
     {
       "id": "934825cc714d",
       "schema_version": 1,
@@ -5339,60 +5391,6 @@
       "en": {
         "title": "SD agrees with M, KD and L on budget",
         "summary": "SD, M, KD and L agree. All four parties will vote for the transitional budget, not the proposal the government put forward. This comes after the Sweden Democrats rejected the government's motion."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T12:46:03+01:00"
-      }
-    },
-    {
-      "id": "74074d6f09ab",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/nya-klimatministern-inga-illusioner-om-sd",
-      "guid": "75a2439f-3876-455f-9abc-8ba92d7c38f3",
-      "published_at": "2026-12-04T12:36:16+01:00",
-      "fetched_at": "2026-12-04T12:45:49+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/365df471-510e-4f77-9974-9cdbe8f52881.jpg?width=600",
-      "sv": {
-        "title": "Nya klimatministern: Inga illusioner om SD",
-        "summary": "EU-parlamentarikern Emma Ytterell (C) blir ny miljö- och klimatminister. Nu blir hon kollega med ministrar hon har kritiserat hårt de senaste fyra åren. – Ja, det är ju inte någon hemlighet att jag har varit en skarp kritiker till Tidös klimatpolitik, säger hon.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New climate minister: No illusions about SD",
-        "summary": "EU parliamentarian Emma Ytterell (C) becomes new environment and climate minister. Now she will be colleagues with ministers she has criticised harshly over the past four years. “Yes, it's no secret that I have been a sharp critic of Tidö's climate policy,” she says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T12:46:03+01:00"
-      }
-    },
-    {
-      "id": "14ceff9d9cea",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/4E1079/tidopartierna-overens-om-budget",
-      "guid": "https://www.aftonbladet.se/nyheter/a/4E1079/tidopartierna-overens-om-budget?utm_medium=rss",
-      "published_at": "2026-12-04T12:34:41+01:00",
-      "fetched_at": "2026-12-04T12:45:48+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/09ce8497-b804-39b3-8925-9e7cf854de1e?format=auto&s=aefbe1056495318c2141797d3126b316ebe35c2c&w=1000",
-      "sv": {
-        "title": "Tidöpartierna överens om budget",
-        "summary": "De tidigare Tidöpartierna, SD, M, KD och L, har enats om en budgetöverenskommelse, skriver Expressen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Tidö parties agree on budget",
-        "summary": "The former Tidö parties, SD, M, KD and L, have agreed a budget deal, Expressen writes."
       },
       "translation": {
         "status": "done",
