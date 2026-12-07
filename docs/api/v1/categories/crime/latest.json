@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-07T20:34:30+01:00",
+  "generated_at": "2026-12-07T21:01:19+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0be30c8127dd",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/varlden/rymde-fran-fangelset-i-dotterns-klader.ebddccf1-85ed-5b92-8f4d-a6c3e72d0d2e",
+      "guid": "ebddccf1-85ed-5b92-8f4d-a6c3e72d0d2e",
+      "published_at": "2026-12-07T20:28:41+01:00",
+      "fetched_at": "2026-12-07T21:01:11+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Världen",
+        "Tagg: breaking-GP",
+        "Tagg: Fängelse",
+        "Tagg: BBC"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/5c34af31-9def-3183-b3ef-8fc199efcbe0",
+      "sv": {
+        "title": "Mördare rymde i dotterns kläder",
+        "summary": "Knepet: Bytte med 15-åring.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Murderer escaped in daughter's clothes",
+        "summary": "The trick: swapped with a 15-year-old."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T21:01:15+01:00"
+      }
+    },
     {
       "id": "0c1a2bb01827",
       "schema_version": 1,
@@ -5402,33 +5435,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T08:31:07+01:00"
-      }
-    },
-    {
-      "id": "47c6df834550",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/dodliga-kraschen-vid-triangeln-taxichaufforen-infor-ratta",
-      "guid": "54cd5fe3-4f6d-4728-b011-10a2e6aa4cb5",
-      "published_at": "2026-12-04T08:00:00+01:00",
-      "fetched_at": "2026-12-04T08:01:20+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/606d64b0-3843-4f28-a49d-9eeb8ec2c0c1.jpeg?width=600",
-      "sv": {
-        "title": "Dödliga kraschen vid Triangeln – taxichauffören inför rätta",
-        "summary": "En kvinna dog och två män blev svårt skadade efter att han kört på dem med sin taxi vid Triangeln förra våren. Bilen hade inga tekniska fel. I dag ska taxichauffören förklara sig i rätten – efter att ha skyllt på gaspedalen, på en cykel och till sist på att han inte minns.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Fatal crashes at Triangeln – taxi driver goes on trial",
-        "summary": "A woman died and two men were seriously injured after he drove into them with his taxi at Triangeln last spring. The car had no technical faults. Today the taxi driver is to explain himself in court – after blaming the accelerator pedal, a bicycle and, finally, not remembering."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T08:01:23+01:00"
       }
     }
   ]
