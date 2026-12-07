@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T06:01:42+01:00",
+  "generated_at": "2026-12-07T06:31:07+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1b4a0f632981",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/familj/10-cc-grundaren-dod",
+      "guid": "14845fd1-f53a-4b0e-8c43-f30a3e683ab8",
+      "published_at": "2026-12-07T06:23:21+01:00",
+      "fetched_at": "2026-12-07T06:31:01+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "10 CC-grundaren död",
+        "summary": "Kevin Godley, trummis och sångare tillika en av grundarna av rockbandet 10 CC, har gått bort, rapporterar flera medier.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "10 CC co-founder dead",
+        "summary": "Kevin Godley, drummer and vocalist and one of the founders of the rock band 10 CC, has died, according to several media outlets."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T06:31:05+01:00"
+      }
+    },
     {
       "id": "03b0eda22e30",
       "schema_version": 1,
@@ -5611,35 +5637,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T21:15:52+01:00"
-      }
-    },
-    {
-      "id": "b64df6978f35",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1pen8jgdPugNrmKKU0TgHv/mariannes-vulgaera-budskap-pa-koppar-goer-succe",
-      "guid": "1pen8jgdPugNrmKKU0TgHv",
-      "published_at": "2026-12-03T20:03:55+01:00",
-      "fetched_at": "2026-12-03T21:01:29+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Efter fem"
-      ],
-      "sv": {
-        "title": "Marianne gör succé med vulgära muggar: ”Arg på mänskligheten”",
-        "summary": "Bakgrunden till Mariannes keramiksatsning är både personlig och humoristisk. När hon fyllde 50 fick hon en drejskiva av familjen, och snart blev drejandet ett sätt att hantera frustration och livets utmaningar. – Jag hamnade i klimakteriet, blev arg på mänskligheten och började dreja.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Marianne's vulgar mugs are a hit: \"Angry at humanity\"",
-        "summary": "The background to Marianne's ceramics venture is both personal and humorous. When she turned 50, her family gave her a potter's wheel, and soon throwing became a way to handle frustration and life's challenges. – I went through menopause, became angry at humanity and started throwing pots."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T21:01:33+01:00"
       }
     }
   ]

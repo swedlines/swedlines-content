@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-07T06:15:58+01:00",
+  "generated_at": "2026-12-07T06:31:07+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8cc37d26cec2",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/6lBv6egKZ9B7GKHoI3JAV9/pojke-i-15-arsaldern-skjuten-till-doeds",
+      "guid": "6lBv6egKZ9B7GKHoI3JAV9",
+      "published_at": "2026-12-07T06:28:45+01:00",
+      "fetched_at": "2026-12-07T06:30:59+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Pojke i 15-årsåldern skjuten till döds",
+        "summary": "En omfattande polisinsats inleddes vid 20.30-tiden på söndagskvällen efter ett larm om en skottlossning i Jordbro i Haninge kommun. Efter midnatt bekräftade polisen att en pojke i 15-årsåldern dött och att hans anhöriga har underrättats.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Boy aged 15 shot dead",
+        "summary": "A large-scale police operation began around 8:30 p.m. on Sunday evening after an alarm about gunfire in Jordbro in Haninge Municipality. After midnight, police confirmed that a 15-year-old boy had died and that his relatives had been notified."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T06:31:05+01:00"
+      }
+    },
     {
       "id": "c14a57c2efa6",
       "schema_version": 1,
@@ -5393,33 +5422,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:17:34+01:00"
-      }
-    },
-    {
-      "id": "b498852b3102",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/R19OAJ/hyresgast-far-tillbaka-halv-miljon-fran-boo-bolagen",
-      "guid": "https://www.aftonbladet.se/nyheter/a/R19OAJ/hyresgast-far-tillbaka-halv-miljon-fran-boo-bolagen?utm_medium=rss",
-      "published_at": "2026-12-02T15:45:00+01:00",
-      "fetched_at": "2026-12-02T15:45:47+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/46051341-0482-347a-b96f-a5c3645d20a5?format=auto&s=d1f677487336cd1bda0bb7ce937bc37ae171b5ca&w=1000",
-      "sv": {
-        "title": "Ökänd hyresvärd tvingas betala tillbaka över en halv miljon",
-        "summary": "Göteborgaren vann mot hyresvärdens trick",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Notorious landlord ordered to repay over half a million",
-        "summary": "Göteborg resident wins against the landlord's tricks"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:17:45+01:00"
       }
     }
   ]
