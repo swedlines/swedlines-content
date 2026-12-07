@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T09:31:13+01:00",
-  "count": 28,
+  "generated_at": "2026-12-07T09:46:02+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "134b4df1074d",
@@ -603,6 +603,91 @@
       ]
     },
     {
+      "id": "bfc823140a18",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "expressen",
+        "svt"
+      ],
+      "first_published_at": "2026-12-07T09:10:48+01:00",
+      "last_published_at": "2026-12-07T09:19:05+01:00",
+      "lead": {
+        "id": "bfc823140a18",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910&utm_medium=rss",
+        "published_at": "2026-12-07T09:10:48+01:00",
+        "fetched_at": "2026-12-07T09:15:50+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Uppgifter: Man skjuten av polis i Surahammar"
+        },
+        "en": {
+          "title": "Reports: Man shot by police in Surahammar"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T09:15:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b5f660b666bb",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/uppgifter-man-skjuten-av-polisen-i-surahammar",
+          "published_at": "2026-12-07T09:19:05+01:00",
+          "sv": {
+            "title": "Man skjuten av polisen i Surahammar"
+          },
+          "en": {
+            "title": "Man shot by police in Surahammar"
+          }
+        },
+        {
+          "id": "dd25459f9095",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=880e4e3d-f455-4d60-8a56-4dc9c47240be",
+          "published_at": "2026-12-07T09:13:54+01:00",
+          "sv": {
+            "title": "Man skjuten av polis i Surahammar"
+          },
+          "en": {
+            "title": "Man shot by police in Surahammar"
+          }
+        },
+        {
+          "id": "a505403ff7e0",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kMRLkv/uppgifter-man-skjuten-av-polis",
+          "published_at": "2026-12-07T09:11:44+01:00",
+          "sv": {
+            "title": "Uppgifter: Man skjuten av polis"
+          },
+          "en": {
+            "title": "Reports: Man shot by police"
+          }
+        },
+        {
+          "id": "bfc823140a18",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910",
+          "published_at": "2026-12-07T09:10:48+01:00",
+          "sv": {
+            "title": "Uppgifter: Man skjuten av polis i Surahammar"
+          },
+          "en": {
+            "title": "Reports: Man shot by police in Surahammar"
+          }
+        }
+      ]
+    },
+    {
       "id": "a54a279b5d4e",
       "source_count": 4,
       "sources": [
@@ -956,73 +1041,76 @@
       ]
     },
     {
-      "id": "bfc823140a18",
+      "id": "0cdac183785e",
       "source_count": 3,
       "sources": [
-        "svd",
-        "aftonbladet",
-        "expressen"
+        "expressen",
+        "tv4",
+        "aftonbladet"
       ],
-      "first_published_at": "2026-12-07T09:10:48+01:00",
-      "last_published_at": "2026-12-07T09:13:54+01:00",
+      "first_published_at": "2026-12-07T06:37:32+01:00",
+      "last_published_at": "2026-12-07T09:41:06+01:00",
       "lead": {
-        "id": "bfc823140a18",
+        "id": "0cdac183785e",
         "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910&utm_medium=rss",
-        "published_at": "2026-12-07T09:10:48+01:00",
-        "fetched_at": "2026-12-07T09:15:50+01:00",
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge",
+        "guid": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge/",
+        "published_at": "2026-12-07T06:37:32+01:00",
+        "fetched_at": "2026-12-07T06:45:45+01:00",
         "category": "crime",
         "sv": {
-          "title": "Uppgifter: Man skjuten av polis i Surahammar"
+          "title": "Direktrapport: Rättegången efter mordet i Rönninge",
+          "summary": "Vilma Andersson står åtalad för mordet i Rönninge den 26 december 2025. Han medger att han dödat den unga kvinnan – men nekar till mord. I dag inleds rättegången.",
+          "summary_origin": "feed"
         },
         "en": {
-          "title": "Reports: Man shot by police in Surahammar"
+          "title": "Live: Trial over the murder in Rönninge",
+          "summary": "Vilma Andersson is charged with the murder in Rönninge on 26 December 2025. He admits to killing the young woman – but denies murder. The trial opens today."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T09:15:57+01:00"
+          "translated_at": "2026-12-07T06:45:52+01:00"
         }
       },
       "items": [
         {
-          "id": "dd25459f9095",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=880e4e3d-f455-4d60-8a56-4dc9c47240be",
-          "published_at": "2026-12-07T09:13:54+01:00",
-          "sv": {
-            "title": "Man skjuten av polis i Surahammar"
-          },
-          "en": {
-            "title": "Man shot by police in Surahammar"
-          }
-        },
-        {
-          "id": "a505403ff7e0",
+          "id": "96f950dfc829",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/kMRLkv/uppgifter-man-skjuten-av-polis",
-          "published_at": "2026-12-07T09:11:44+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/j3B1Ez/rattegangen-mot-vilma-andersson-aftonbladet-direktrapporterar",
+          "published_at": "2026-12-07T09:41:06+01:00",
           "sv": {
-            "title": "Uppgifter: Man skjuten av polis"
+            "title": "Nu börjar rättegången mot Vilma Andersson"
           },
           "en": {
-            "title": "Reports: Man shot by police"
+            "title": "Trial of Vilma Andersson begins"
           }
         },
         {
-          "id": "bfc823140a18",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80910",
-          "published_at": "2026-12-07T09:10:48+01:00",
+          "id": "6dfcd6e5af64",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/7lFz1WKeMB3bPGP3ljdSMR/i-dag-inleds-raettegangen-mot-vilma-andersson",
+          "published_at": "2026-12-07T06:38:30+01:00",
           "sv": {
-            "title": "Uppgifter: Man skjuten av polis i Surahammar"
+            "title": "I dag inleds rättegången mot Vilma Andersson"
           },
           "en": {
-            "title": "Reports: Man shot by police in Surahammar"
+            "title": "Trial of Vilma Andersson opens today"
+          }
+        },
+        {
+          "id": "0cdac183785e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge",
+          "published_at": "2026-12-07T06:37:32+01:00",
+          "sv": {
+            "title": "Direktrapport: Rättegången efter mordet i Rönninge"
+          },
+          "en": {
+            "title": "Live: Trial over the murder in Rönninge"
           }
         }
       ]
@@ -1803,68 +1891,6 @@
       ]
     },
     {
-      "id": "0cdac183785e",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-07T06:37:32+01:00",
-      "last_published_at": "2026-12-07T06:38:30+01:00",
-      "lead": {
-        "id": "0cdac183785e",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge",
-        "guid": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge/",
-        "published_at": "2026-12-07T06:37:32+01:00",
-        "fetched_at": "2026-12-07T06:45:45+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Direktrapport: Rättegången efter mordet i Rönninge",
-          "summary": "Vilma Andersson står åtalad för mordet i Rönninge den 26 december 2025. Han medger att han dödat den unga kvinnan – men nekar till mord. I dag inleds rättegången.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Live: Trial over the murder in Rönninge",
-          "summary": "Vilma Andersson is charged with the murder in Rönninge on 26 December 2025. He admits to killing the young woman – but denies murder. The trial opens today."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T06:45:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6dfcd6e5af64",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/7lFz1WKeMB3bPGP3ljdSMR/i-dag-inleds-raettegangen-mot-vilma-andersson",
-          "published_at": "2026-12-07T06:38:30+01:00",
-          "sv": {
-            "title": "I dag inleds rättegången mot Vilma Andersson"
-          },
-          "en": {
-            "title": "Trial of Vilma Andersson opens today"
-          }
-        },
-        {
-          "id": "0cdac183785e",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/krim/direktrapport-rattegangen-efter-mordet-i-ronninge",
-          "published_at": "2026-12-07T06:37:32+01:00",
-          "sv": {
-            "title": "Direktrapport: Rättegången efter mordet i Rönninge"
-          },
-          "en": {
-            "title": "Live: Trial over the murder in Rönninge"
-          }
-        }
-      ]
-    },
-    {
       "id": "6015f041d7b5",
       "source_count": 2,
       "sources": [
@@ -2408,80 +2434,6 @@
           },
           "en": {
             "title": "Confusion over budget: \"Very odd process\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "15f54267e024",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "sr"
-      ],
-      "first_published_at": "2026-12-06T19:01:21+01:00",
-      "last_published_at": "2026-12-06T21:37:00+01:00",
-      "lead": {
-        "id": "15f54267e024",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/gt/nytt-utbrott-av-skabb-pa-chalmers-valdigt-konstigt",
-        "guid": "https://www.expressen.se/gt/nytt-utbrott-av-skabb-pa-chalmers-valdigt-konstigt/",
-        "published_at": "2026-12-06T19:01:21+01:00",
-        "fetched_at": "2026-12-06T19:15:40+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Nytt utbrott av skabb på Chalmers: ”Väldigt konstigt”",
-          "summary": "I somras brottades Chalmers med ett utbrott av skabb. Nu har ett nytt fall upptäckts. Men hur hudsjukdomen kan spridas förbryllar både högskolan och experter. – Det låter väldigt konstigt, säger hudläkaren Petra Verga Kan.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New scabies outbreak at Chalmers: \"Very strange\"",
-          "summary": "Chalmers struggled with a scabies outbreak last summer. Now a new case has been detected. How the skin disease can spread puzzles both the university and experts. \"It sounds very strange,\" says dermatologist Petra Verga Kan."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T19:15:45+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "bc27fd37058c",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357133",
-          "published_at": "2026-12-06T21:37:00+01:00",
-          "sv": {
-            "title": "Experten om skabbutbrottet: ”Väldigt ovanligt”"
-          },
-          "en": {
-            "title": "Expert on scabies outbreak: \"Very unusual\""
-          }
-        },
-        {
-          "id": "daa975d54bb9",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/nytt-utbrott-av-skabb-pa-chalmers-valdigt-konstigt",
-          "published_at": "2026-12-06T19:01:21+01:00",
-          "sv": {
-            "title": "Nytt utbrott av skabb på Chalmers: ”Väldigt konstigt”"
-          },
-          "en": {
-            "title": "New scabies outbreak at Chalmers: ”Very strange”"
-          }
-        },
-        {
-          "id": "15f54267e024",
-          "source": "expressen",
-          "url": "https://www.expressen.se/gt/nytt-utbrott-av-skabb-pa-chalmers-valdigt-konstigt",
-          "published_at": "2026-12-06T19:01:21+01:00",
-          "sv": {
-            "title": "Nytt utbrott av skabb på Chalmers: ”Väldigt konstigt”"
-          },
-          "en": {
-            "title": "New scabies outbreak at Chalmers: \"Very strange\""
           }
         }
       ]

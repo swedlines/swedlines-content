@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T09:01:45+01:00",
+  "generated_at": "2026-12-07T09:46:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "719cf372bc45",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/politik/orden-om-sd-borta-fran-centerpartiets-hemsida",
+      "guid": "https://www.expressen.se/nyheter/politik/orden-om-sd-borta-fran-centerpartiets-hemsida/",
+      "published_at": "2026-12-07T09:32:12+01:00",
+      "fetched_at": "2026-12-07T09:45:51+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Orden om SD borta från Centerpartiets hemsida",
+        "summary": "”Centerpartiet kommer inte sitta i en regering som behöver stöd av SD för att tillträda”. Det har partiet självt skrivit på sin hemsida. Nu har det ändrats.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Statements on the SD removed from Centre Party website",
+        "summary": "”The Centre Party will not sit in a government that needs the support of the SD to take office”. The party itself wrote this on its website. Now it has been changed."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T09:45:59+01:00"
+      }
+    },
     {
       "id": "ae178c349cc1",
       "schema_version": 1,
@@ -5372,33 +5398,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T12:15:50+01:00"
-      }
-    },
-    {
-      "id": "38d16da06e9b",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/kulturlivet-om-nya-ministern-kanske-talar-for-oss",
-      "guid": "231808b4-050f-4491-8098-f0966a106d63",
-      "published_at": "2026-12-04T11:59:36+01:00",
-      "fetched_at": "2026-12-04T12:01:23+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/1ee9870b-c289-4369-80db-1c0dbe1cb7d4.jpeg?width=600",
-      "sv": {
-        "title": "Kulturlivet om nya ministern: ”Kanske talar för oss”",
-        "summary": "Sverige har drygt tre månader efter valdagen fått en ny regering, och med det en ny kulturminister i Malmöpolitikern Niels Paarup-Petersen (C). Så här tycker tre skånska kulturprofiler om stadsrådet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Cultural world on the new minister: \"Maybe speaks for us\"",
-        "summary": "Just over three months after election day, Sweden has a new government, and with it a new culture minister in Malmö politician Niels Paarup-Petersen (C). Here three cultural figures from Skåne give their views on the city councillor."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T12:01:27+01:00"
       }
     }
   ]
