@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-07T05:15:53+01:00",
+  "generated_at": "2026-12-07T05:31:12+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "83cefcc40119",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80904",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80904&utm_medium=rss",
+      "published_at": "2026-12-07T05:23:41+01:00",
+      "fetched_at": "2026-12-07T05:31:01+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Tonårspojke död i skjutning"
+      },
+      "en": {
+        "title": "Teenage boy dead in shooting"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T05:31:09+01:00"
+      }
+    },
     {
       "id": "53eb8aac562a",
       "schema_version": 1,
@@ -5398,35 +5421,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:17:54+01:00"
-      }
-    },
-    {
-      "id": "0cef9d085853",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/5niTzpVJOiYO7FsLdedOPr/tullverket-varnar-gift-hittat-i-ecstasy",
-      "guid": "5niTzpVJOiYO7FsLdedOPr",
-      "published_at": "2026-12-02T14:08:13+01:00",
-      "fetched_at": "2026-12-02T14:12:42+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Tullverket varnar: Gift hittat i ecstasy",
-        "summary": "Tullverket har gjort ett större beslag av ecstasytabletter från Nederländerna. Efter analys hittades substansen PMMA i tabletterna. – PMMA är en substans som kemiskt sett påminner om MDMA, men den är mycket giftigare och svårare att dosera.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Customs warns: Poison found in ecstasy",
-        "summary": "Customs has made a large seizure of ecstasy tablets from the Netherlands. After analysis, the substance PMMA was found in the tablets. – PMMA is a substance that is chemically reminiscent of MDMA, but it is much more toxic and harder to dose."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:18:16+01:00"
       }
     }
   ]
