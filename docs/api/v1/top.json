@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:45:50+01:00",
+  "generated_at": "2026-12-07T14:01:30+01:00",
   "count": 30,
   "stories": [
     {
@@ -1043,15 +1043,16 @@
     },
     {
       "id": "1ecfbf5ce250",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "expressen",
         "sr",
         "svd",
-        "sydsvenskan"
+        "sydsvenskan",
+        "dn"
       ],
       "first_published_at": "2026-12-07T13:35:26+01:00",
-      "last_published_at": "2026-12-07T13:44:57+01:00",
+      "last_published_at": "2026-12-07T13:59:14+01:00",
       "lead": {
         "id": "1ecfbf5ce250",
         "schema_version": 1,
@@ -1079,6 +1080,18 @@
         }
       },
       "items": [
+        {
+          "id": "6fd081cb61f3",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/skadespelaren-yvonne-lombard-ar-dod",
+          "published_at": "2026-12-07T13:59:14+01:00",
+          "sv": {
+            "title": "Skådespelaren Yvonne Lombard är död"
+          },
+          "en": {
+            "title": "Actress Yvonne Lombard has died"
+          }
+        },
         {
           "id": "625beb53fc64",
           "source": "sydsvenskan",
@@ -1577,6 +1590,81 @@
           },
           "en": {
             "title": "Battery giant halts production after cyberattack"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4e273a7ce26c",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-07T03:05:00+01:00",
+      "last_published_at": "2026-12-07T13:44:24+01:00",
+      "lead": {
+        "id": "4e273a7ce26c",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9356191",
+        "guid": "rss:sr.se/article/9356191",
+        "published_at": "2026-12-07T03:05:00+01:00",
+        "fetched_at": "2026-12-07T03:15:49+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "I dag tjuter mobilen – nytt larmsystem testas",
+          "summary": "Måndagen den 7 december skickas mobilvarningen SE-Alert ut för första gången över hela landet i ett skarpt test. SE-Alert ska blixtsnabbt kunna nå mobilanvändare och vara ett komplement till andra varningssystem vid extrema händelser som till exempel flyglarm, allvarliga utsläpp eller olyckor med…",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Mobile phones buzz today – new alert system tested",
+          "summary": "On Monday 7 December, the SE-Alert mobile warning will be sent out for the first time across the whole country in a live test. SE-Alert is meant to reach mobile users in a flash and complement other warning systems in extreme events such as air raid alarms, serious leaks or accidents with…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T03:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4134e3bc6e87",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/idag-tjuter-alla-telefoner-i-sverige",
+          "published_at": "2026-12-07T13:44:24+01:00",
+          "sv": {
+            "title": "I dag tjuter alla telefoner i Sverige"
+          },
+          "en": {
+            "title": "Today every phone in Sweden will ring"
+          }
+        },
+        {
+          "id": "f7a945ecdddf",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/tech/a/7PKMwK/se-alert-darfor-kan-din-mobil-missa-dagens-larm",
+          "published_at": "2026-12-07T12:44:22+01:00",
+          "sv": {
+            "title": "Mobilerna missar nya krislarmet – så kollar du din"
+          },
+          "en": {
+            "title": "Phones miss new crisis alert – here's how to check yours"
+          }
+        },
+        {
+          "id": "4e273a7ce26c",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9356191",
+          "published_at": "2026-12-07T03:05:00+01:00",
+          "sv": {
+            "title": "I dag tjuter mobilen – nytt larmsystem testas"
+          },
+          "en": {
+            "title": "Mobile phones buzz today – new alert system tested"
           }
         }
       ]
@@ -2458,138 +2546,126 @@
       ]
     },
     {
-      "id": "191928cb4db6",
-      "source_count": 3,
+      "id": "2dd5656733a9",
+      "source_count": 2,
       "sources": [
         "aftonbladet",
-        "svd",
-        "sr"
+        "expressen"
       ],
-      "first_published_at": "2026-12-07T01:03:51+01:00",
-      "last_published_at": "2026-12-07T02:01:00+01:00",
+      "first_published_at": "2026-12-07T12:15:54+01:00",
+      "last_published_at": "2026-12-07T13:49:26+01:00",
       "lead": {
-        "id": "191928cb4db6",
+        "id": "2dd5656733a9",
         "schema_version": 1,
         "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/dJl0dX/23-dodade-i-dronarattack-i-sudan",
-        "guid": "https://www.aftonbladet.se/nyheter/a/dJl0dX/23-dodade-i-dronarattack-i-sudan?utm_medium=rss",
-        "published_at": "2026-12-07T01:03:51+01:00",
-        "fetched_at": "2026-12-07T01:15:44+01:00",
-        "category": "world",
+        "url": "https://www.aftonbladet.se/nyheter/a/aGPdad/sapo-lamnade-ebba-busch-i-tio-minuter-da-brot-sig-mannen-in",
+        "guid": "https://www.aftonbladet.se/nyheter/a/aGPdad/sapo-lamnade-ebba-busch-i-tio-minuter-da-brot-sig-mannen-in?utm_medium=rss",
+        "published_at": "2026-12-07T12:15:54+01:00",
+        "fetched_at": "2026-12-07T12:31:02+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/56f60ed5-51e6-33ab-8e0a-daec6988f3ba?format=auto&s=a568f1f06d401d85e177741133c42f8692e61d13&w=1000",
         "sv": {
-          "title": "23 dödade i drönarattack i Sudan",
-          "summary": "Minst 23 civila personer har dödats i en drönarattack i delstaten Västra Kordofan i Sudan, uppger en…",
+          "title": "Uppgifter: Säpo lämnade Ebba Busch i tio minuter – då bröt sig mannen in",
+          "summary": "Tog sig in hos Busch ✓ ”Ett haveri”",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "23 killed in drone attack in Sudan",
-          "summary": "At least 23 civilians have been killed in a drone attack in the state of West Kordofan in Sudan, according to…"
+          "title": "Reports: Security Service left Ebba Busch alone for ten minutes – then the man broke in",
+          "summary": "Got in to Busch ✓ “A disaster”"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T01:15:49+01:00"
+          "translated_at": "2026-12-07T12:31:16+01:00"
         }
       },
       "items": [
         {
-          "id": "4f50ba70b6e5",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357163",
-          "published_at": "2026-12-07T02:01:00+01:00",
+          "id": "e791e722af37",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/uppgifter-busch-lamnades-i-tio-minuter-da-brot-sig-mannen-in",
+          "published_at": "2026-12-07T13:49:26+01:00",
           "sv": {
-            "title": "Drönarattack i Sudan – minst 23 döda"
+            "title": "Uppgifter: Busch lämnades i tio minuter – då bröt sig mannen in"
           },
           "en": {
-            "title": "Drone attack in Sudan – at least 23 dead"
+            "title": "Reports: Busch left alone for ten minutes – then man broke in"
           }
         },
         {
-          "id": "0785e9d9b38d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/JnJ21j/23-dodade-i-dronarattack-i-sudan",
-          "published_at": "2026-12-07T01:03:52+01:00",
-          "sv": {
-            "title": "23 dödade i drönarattack i Sudan"
-          },
-          "en": {
-            "title": "23 killed in drone attack in Sudan"
-          }
-        },
-        {
-          "id": "191928cb4db6",
+          "id": "2dd5656733a9",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/dJl0dX/23-dodade-i-dronarattack-i-sudan",
-          "published_at": "2026-12-07T01:03:51+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/aGPdad/sapo-lamnade-ebba-busch-i-tio-minuter-da-brot-sig-mannen-in",
+          "published_at": "2026-12-07T12:15:54+01:00",
           "sv": {
-            "title": "23 dödade i drönarattack i Sudan"
+            "title": "Uppgifter: Säpo lämnade Ebba Busch i tio minuter – då bröt sig mannen in"
           },
           "en": {
-            "title": "23 killed in drone attack in Sudan"
+            "title": "Reports: Security Service left Ebba Busch alone for ten minutes – then the man broke in"
           }
         }
       ]
     },
     {
-      "id": "4e273a7ce26c",
+      "id": "858fbc6b0b1c",
       "source_count": 2,
       "sources": [
-        "sr",
-        "aftonbladet"
+        "svt",
+        "di"
       ],
-      "first_published_at": "2026-12-07T03:05:00+01:00",
-      "last_published_at": "2026-12-07T12:44:22+01:00",
+      "first_published_at": "2026-12-07T12:04:50+01:00",
+      "last_published_at": "2026-12-07T13:43:48+01:00",
       "lead": {
-        "id": "4e273a7ce26c",
+        "id": "858fbc6b0b1c",
         "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9356191",
-        "guid": "rss:sr.se/article/9356191",
-        "published_at": "2026-12-07T03:05:00+01:00",
-        "fetched_at": "2026-12-07T03:15:49+01:00",
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/norrbotten/stoppar-arbetet-pa-ssab-efter-nya-sjukdomsfall",
+        "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/stoppar-arbetet-pa-ssab-efter-nya-sjukdomsfall",
+        "published_at": "2026-12-07T12:04:50+01:00",
+        "fetched_at": "2026-12-07T12:15:45+01:00",
         "category": "sweden",
         "sv": {
-          "title": "I dag tjuter mobilen – nytt larmsystem testas",
-          "summary": "Måndagen den 7 december skickas mobilvarningen SE-Alert ut för första gången över hela landet i ett skarpt test. SE-Alert ska blixtsnabbt kunna nå mobilanvändare och vara ett komplement till andra varningssystem vid extrema händelser som till exempel flyglarm, allvarliga utsläpp eller olyckor med…",
-          "summary_origin": "truncated"
+          "title": "Stoppar arbetet på SSAB – efter nya sjukdomsfall",
+          "summary": "NCC stoppar arbete på SSAB:s stålverksbygge efter att fyra personer fått uppsöka sjukvård under helgen.",
+          "summary_origin": "feed"
         },
         "en": {
-          "title": "Mobile phones buzz today – new alert system tested",
-          "summary": "On Monday 7 December, the SE-Alert mobile warning will be sent out for the first time across the whole country in a live test. SE-Alert is meant to reach mobile users in a flash and complement other warning systems in extreme events such as air raid alarms, serious leaks or accidents with…"
+          "title": "Halts work at SSAB – after new cases of illness",
+          "summary": "NCC halts work on SSAB's steelworks construction after four people sought medical care over the weekend."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T03:15:54+01:00"
+          "translated_at": "2026-12-07T12:15:54+01:00"
         }
       },
       "items": [
         {
-          "id": "f7a945ecdddf",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/tech/a/7PKMwK/se-alert-darfor-kan-din-mobil-missa-dagens-larm",
-          "published_at": "2026-12-07T12:44:22+01:00",
+          "id": "b8663fc9031e",
+          "source": "di",
+          "url": "https://www.di.se/live/nya-sjukdomsfall-ncc-stoppar-arbete-vid-ssab-s-stalverk",
+          "published_at": "2026-12-07T13:43:48+01:00",
           "sv": {
-            "title": "Mobilerna missar nya krislarmet – så kollar du din"
+            "title": "Nya sjukdomsfall – NCC stoppar arbete vid SSAB:s stålverk"
           },
           "en": {
-            "title": "Phones miss new crisis alert – here's how to check yours"
+            "title": "New cases of illness – NCC halts work at SSAB's steel plant"
           }
         },
         {
-          "id": "4e273a7ce26c",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9356191",
-          "published_at": "2026-12-07T03:05:00+01:00",
+          "id": "858fbc6b0b1c",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/norrbotten/stoppar-arbetet-pa-ssab-efter-nya-sjukdomsfall",
+          "published_at": "2026-12-07T12:04:50+01:00",
           "sv": {
-            "title": "I dag tjuter mobilen – nytt larmsystem testas"
+            "title": "Stoppar arbetet på SSAB – efter nya sjukdomsfall"
           },
           "en": {
-            "title": "Mobile phones buzz today – new alert system tested"
+            "title": "Halts work at SSAB – after new cases of illness"
           }
         }
       ]
@@ -2842,69 +2918,6 @@
           },
           "en": {
             "title": "Sweden's decision: EM qualifier not at home against Belarus"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6015f041d7b5",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "di"
-      ],
-      "first_published_at": "2026-12-07T06:00:17+01:00",
-      "last_published_at": "2026-12-07T06:38:08+01:00",
-      "lead": {
-        "id": "6015f041d7b5",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/ekonomi/myndighet-varnar-en-andra-vag-av-natbedragerier",
-        "guid": "459fe3dc-5d6b-4ff9-a734-9df625fa2a47",
-        "published_at": "2026-12-07T06:00:17+01:00",
-        "fetched_at": "2026-12-07T06:01:23+01:00",
-        "category": "crime",
-        "image_url": "https://static.bonniernews.se/ba/36bdf195-2cbe-40a5-9459-6d79b5f7774e.jpg?width=600",
-        "sv": {
-          "title": "Myndighet varnar: En andra våg av nätbedrägerier",
-          "summary": "Företrädare för bland annat Tiktok samt Facebooks ägare Meta kallas nu till Finansinspektionen. Detta efter att tillsynsmyndigheten ser en andra våg av nätbedrägerier riktade mot till exempel äldre personer. – Det här är ett jätteproblem som slår riktigt brett.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Authority warns: A second wave of online fraud",
-          "summary": "Representatives of, among others, TikTok and Facebook owner Meta are now being summoned to the Financial Supervisory Authority. This after the regulator sees a second wave of online fraud aimed at, for example, elderly people. – This is a huge problem that affects a very broad range of people."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T06:01:37+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6a5dae56e46f",
-          "source": "di",
-          "url": "https://www.di.se/live/varnar-bedragare-har-stulit-915-miljoner-jatteproblem",
-          "published_at": "2026-12-07T06:38:08+01:00",
-          "sv": {
-            "title": "Varnar: Bedragare har stulit 915 miljoner – ”jätteproblem”"
-          },
-          "en": {
-            "title": "Warning: Fraudsters have stolen 915 million – \"a huge problem\""
-          }
-        },
-        {
-          "id": "6015f041d7b5",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/myndighet-varnar-en-andra-vag-av-natbedragerier",
-          "published_at": "2026-12-07T06:00:17+01:00",
-          "sv": {
-            "title": "Myndighet varnar: En andra våg av nätbedrägerier"
-          },
-          "en": {
-            "title": "Authority warns: A second wave of online fraud"
           }
         }
       ]

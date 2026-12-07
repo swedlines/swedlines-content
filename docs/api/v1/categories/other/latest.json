@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T13:01:47+01:00",
+  "generated_at": "2026-12-07T14:01:30+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4134e3bc6e87",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/idag-tjuter-alla-telefoner-i-sverige",
+      "guid": "https://www.expressen.se/nyheter/sverige/idag-tjuter-alla-telefoner-i-sverige/",
+      "published_at": "2026-12-07T13:44:24+01:00",
+      "fetched_at": "2026-12-07T14:01:15+01:00",
+      "category": "other",
+      "sv": {
+        "title": "I dag tjuter alla telefoner i Sverige",
+        "summary": "Efter höstens Teliafiasko är det dags för revansch. Klockan 15.00 tjuter alla telefoner – i hela Sverige.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Today every phone in Sweden will ring",
+        "summary": "After the autumn's Telia fiasco, it is time for revenge. At 15.00 every phone rings – across all of Sweden."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T14:01:24+01:00"
+      }
+    },
     {
       "id": "f7a945ecdddf",
       "schema_version": 1,
@@ -5517,33 +5543,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-26T21:31:10+01:00"
-      }
-    },
-    {
-      "id": "0269cefaf2a7",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/insandare/noterat-av-dns-lasare-den-26-november-3",
-      "guid": "https://www.dn.se/insandare/noterat-av-dns-lasare-den-26-november-3/",
-      "published_at": "2026-11-26T18:53:19+01:00",
-      "fetched_at": "2026-11-26T18:58:12+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/86e46845-58d9-4543-9e67-a08bf76aee89.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Insändare. Noterat av DN:s läsare den 26 november",
-        "summary": "INSÄNDARE. Dagens Nyheters läsare ger sin syn på läget i Sverige och världen samt DN:s innehåll torsdagen den 25 november.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Letters. Noted by DN readers on 26 November",
-        "summary": "LETTERS. Readers of Dagens Nyheter give their views on the situation in Sweden and the world, and on DN's content, Thursday 25 November."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-26T18:58:22+01:00"
       }
     }
   ]
