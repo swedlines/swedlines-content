@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T11:01:32+01:00",
+  "generated_at": "2026-12-07T11:16:08+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6b8bae1b454b",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/efter-dodsskjutningen-i-jordbro-sa-fruktansvart",
+      "guid": "https://www.expressen.se/nyheter/sverige/efter-dodsskjutningen-i-jordbro-sa-fruktansvart/",
+      "published_at": "2026-12-07T11:13:34+01:00",
+      "fetched_at": "2026-12-07T11:15:52+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Efter dödsskjutningen i Jordbro: ”Så fruktansvärt”",
+        "summary": "Under natten till måndagen sköts en pojke i 15-årsåldern sköts till döds i Jordbro, söder om Stockholm. Nu har en tonårspojke gripits misstänkt för mordet. – Det är så fruktansvärt, så hemskt, säger Kellie Rosales Moscoso som bor i området.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "After the Jordbro shooting: \"So terrible\"",
+        "summary": "During the night to Monday a 15-year-old boy was shot dead in Jordbro, south of Stockholm. A teenage boy has now been arrested on suspicion of the murder. – It's so terrible, so horrible, says Kellie Rosales Moscoso, who lives in the area."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T11:16:03+01:00"
+      }
+    },
     {
       "id": "c7030af09cd5",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T17:01:28+01:00"
-      }
-    },
-    {
-      "id": "5b3c35c7ba0e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/varlden/totala-forvirringen-nar-trump-trotsar-reglerna",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/totala-forvirringen-nar-trump-trotsar-reglerna",
-      "published_at": "2026-12-03T16:08:43+01:00",
-      "fetched_at": "2026-12-03T16:15:52+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Totala förvirringen efter Trumps trots",
-        "summary": "Struntar i reglerna • Ordförande uppgiven: ”Jag antar vi…”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Total confusion after Trump's defiance",
-        "summary": "Disregards the rules • Chairman despairing: \"I guess we...\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T16:15:59+01:00"
       }
     }
   ]

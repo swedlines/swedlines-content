@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T11:01:32+01:00",
-  "count": 24,
+  "generated_at": "2026-12-07T11:16:08+01:00",
+  "count": 29,
   "stories": [
     {
       "id": "134b4df1074d",
@@ -276,6 +276,320 @@
       ]
     },
     {
+      "id": "952cc7d886b5",
+      "source_count": 7,
+      "sources": [
+        "svt",
+        "sydsvenskan",
+        "aftonbladet",
+        "svd",
+        "tv4",
+        "gp",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-06T21:09:20+01:00",
+      "last_published_at": "2026-12-07T11:13:34+01:00",
+      "lead": {
+        "id": "952cc7d886b5",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
+        "guid": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
+        "published_at": "2026-12-06T21:09:20+01:00",
+        "fetched_at": "2026-12-06T23:15:37+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Polisen: En person skjuten i Jordbro söder om Stockholm",
+          "summary": "En person har blivit skjuten vid en butik i Jordbro söder om Stockholm enligt polisen. – Jag kan bekräfta att vi varit på plats och bistått med sjukvårdsinsatser, säger Ludwig Taylor, vakthavande befäl på Södertörns brandförsvarsförbund.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Police: One person shot in Jordbro south of Stockholm",
+          "summary": "One person has been shot outside a shop in Jordbro south of Stockholm, according to police. \"I can confirm that we have been on site and assisted with medical care,\" says Ludwig Taylor, duty officer at the Södertörn fire and rescue association."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-06T23:15:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6b8bae1b454b",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/efter-dodsskjutningen-i-jordbro-sa-fruktansvart",
+          "published_at": "2026-12-07T11:13:34+01:00",
+          "sv": {
+            "title": "Efter dödsskjutningen i Jordbro: ”Så fruktansvärt”"
+          },
+          "en": {
+            "title": "After the Jordbro shooting: \"So terrible\""
+          }
+        },
+        {
+          "id": "25e734bb2892",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/GPa274/jordbro-tonarspojke-skjuten-till-dods-kellie-vill-hedra-honom",
+          "published_at": "2026-12-07T10:36:34+01:00",
+          "sv": {
+            "title": "Tonårspojke skjuten till döds i Jordbro: ”Det är förjävligt”"
+          },
+          "en": {
+            "title": "Teenage boy shot dead in Jordbro: \"It is awful\""
+          }
+        },
+        {
+          "id": "94ae29a8beb6",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/malmo/uppgift-malmopojke-misstankt-for-mord-i-jordbo",
+          "published_at": "2026-12-07T09:14:21+01:00",
+          "sv": {
+            "title": "Uppgift: Malmöpojke misstänkt för mordet i Jordbo"
+          },
+          "en": {
+            "title": "Reports: Malmö boy suspected of murder in Jordbo"
+          }
+        },
+        {
+          "id": "fda307dada4e",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/sverige/tonarspojke-ihjalskjuten-soder-om-stockholm.b96d74c9-e0f4-5a42-9ae1-5b0c72312ea4",
+          "published_at": "2026-12-07T08:31:42+01:00",
+          "sv": {
+            "title": "Tonårspojke död i skjutning i Jordbro"
+          },
+          "en": {
+            "title": "Teenage boy dead in shooting in Jordbro"
+          }
+        },
+        {
+          "id": "8cc37d26cec2",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/6lBv6egKZ9B7GKHoI3JAV9/pojke-i-15-arsaldern-skjuten-till-doeds",
+          "published_at": "2026-12-07T06:28:45+01:00",
+          "sv": {
+            "title": "Pojke i 15-årsåldern skjuten till döds"
+          },
+          "en": {
+            "title": "Boy aged 15 shot dead"
+          }
+        },
+        {
+          "id": "c14a57c2efa6",
+          "source": "svd",
+          "url": "https://www.svd.se/a/nLAPLL/tonarspojke-skjuten-till-dods-i-jordbro",
+          "published_at": "2026-12-07T06:11:11+01:00",
+          "sv": {
+            "title": "Tonårspojke död efter skjutning i Jordbro"
+          },
+          "en": {
+            "title": "Teenage boy dead after shooting in Jordbro"
+          }
+        },
+        {
+          "id": "e99b2af1a848",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/tonarspojke-dodad-i-skjutning-soder-om-stockholm",
+          "published_at": "2026-12-07T06:05:47+01:00",
+          "sv": {
+            "title": "Tonårspojke dödad i skjutning söder om Stockholm"
+          },
+          "en": {
+            "title": "Teenage boy killed in shooting south of Stockholm"
+          }
+        },
+        {
+          "id": "83cefcc40119",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80904",
+          "published_at": "2026-12-07T05:23:41+01:00",
+          "sv": {
+            "title": "Tonårspojke död i skjutning"
+          },
+          "en": {
+            "title": "Teenage boy dead in shooting"
+          }
+        },
+        {
+          "id": "4ccc75b988a8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/M532gR/tonarspojke-dodad-i-skjutning",
+          "published_at": "2026-12-07T00:40:45+01:00",
+          "sv": {
+            "title": "Tonårspojke dödad i skjutning"
+          },
+          "en": {
+            "title": "Teenage boy killed in shooting"
+          }
+        },
+        {
+          "id": "465bca0f205f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/vkApmm/tonarspojke-dodad-i-skjutning",
+          "published_at": "2026-12-07T00:40:44+01:00",
+          "sv": {
+            "title": "Tonårspojke dödad i skjutning"
+          },
+          "en": {
+            "title": "Teenage boy killed in shooting"
+          }
+        },
+        {
+          "id": "dd4e3e4c4cd9",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/person-skjuten-soder-om-stockholm",
+          "published_at": "2026-12-06T23:25:43+01:00",
+          "sv": {
+            "title": "Person skjuten söder om Stockholm"
+          },
+          "en": {
+            "title": "Person shot south of Stockholm"
+          }
+        },
+        {
+          "id": "952cc7d886b5",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
+          "published_at": "2026-12-06T21:09:20+01:00",
+          "sv": {
+            "title": "Polisen: En person skjuten i Jordbro söder om Stockholm"
+          },
+          "en": {
+            "title": "Police: One person shot in Jordbro south of Stockholm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "928d9bee232b",
+      "source_count": 7,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "svd",
+        "svt",
+        "sydsvenskan",
+        "tv4",
+        "dn"
+      ],
+      "first_published_at": "2026-12-07T11:04:00+01:00",
+      "last_published_at": "2026-12-07T11:12:15+01:00",
+      "lead": {
+        "id": "928d9bee232b",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9357346",
+        "guid": "rss:sr.se/article/9357346",
+        "published_at": "2026-12-07T11:04:00+01:00",
+        "fetched_at": "2026-12-07T11:15:48+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Åklagare bekräftar misstänkt brott mot Ebba Busch",
+          "summary": "Åklagaren bekräftar att utrikesminister Ebba Busch (KD) utsatts för ett misstänkt hemfridsbrott i helgen. SVT och Aftonbladet rapporterade i söndags med hänvisning till uppgifter att en man under lördagskvällen ska ha tagit sig in hemma hos utrikesminister Ebba Busch (KD) utanför Uppsala.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Prosecutor confirms suspected offence against Ebba Busch",
+          "summary": "The prosecutor confirms that Foreign Minister Ebba Busch (KD) was subjected to a suspected trespassing offence over the weekend. SVT and Aftonbladet reported on Sunday, citing information that a man is said to have entered the home of Foreign Minister Ebba Busch (KD) outside Uppsala on Saturday evening."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T11:16:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ad36cae4fe12",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
+          "published_at": "2026-12-07T11:12:15+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms trespassing offence involves Busch"
+          }
+        },
+        {
+          "id": "2fc140bb5c4a",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/3bpiKxMRLqJqLGFKclfAUW/experten-sagar-saepo-efter-intranget-hos-busch-haller-inte-nivan",
+          "published_at": "2026-12-07T11:10:38+01:00",
+          "sv": {
+            "title": "Experten sågar Säpo efter intrång hos Busch: ”Håller inte nivån”"
+          },
+          "en": {
+            "title": "Expert slams Security Service after break-in at Busch's home: \"Doesn't live up to the standard\""
+          }
+        },
+        {
+          "id": "ea619ee8a777",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
+          "published_at": "2026-12-07T11:05:16+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms trespassing offence involves Busch"
+          }
+        },
+        {
+          "id": "50b6c49125d2",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
+          "published_at": "2026-12-07T11:05:11+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms trespassing offence involves Busch"
+          }
+        },
+        {
+          "id": "75ab9b73e81e",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80914",
+          "published_at": "2026-12-07T11:04:42+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar misstänkt brott mot Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms suspected offence against Busch"
+          }
+        },
+        {
+          "id": "37e201190f2f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/WmOBJg/aklagare-bekraftar-att-hemfridsbrottet-ror-busch",
+          "published_at": "2026-12-07T11:04:06+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar att hemfridsbrottet rör Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms trespassing offence involves Busch"
+          }
+        },
+        {
+          "id": "928d9bee232b",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357346",
+          "published_at": "2026-12-07T11:04:00+01:00",
+          "sv": {
+            "title": "Åklagare bekräftar misstänkt brott mot Ebba Busch"
+          },
+          "en": {
+            "title": "Prosecutor confirms suspected offence against Ebba Busch"
+          }
+        }
+      ]
+    },
+    {
       "id": "0cdac183785e",
       "source_count": 7,
       "sources": [
@@ -410,180 +724,6 @@
           },
           "en": {
             "title": "Live: Trial over the murder in Rönninge"
-          }
-        }
-      ]
-    },
-    {
-      "id": "952cc7d886b5",
-      "source_count": 6,
-      "sources": [
-        "svt",
-        "sydsvenskan",
-        "aftonbladet",
-        "svd",
-        "tv4",
-        "gp"
-      ],
-      "first_published_at": "2026-12-06T21:09:20+01:00",
-      "last_published_at": "2026-12-07T10:36:34+01:00",
-      "lead": {
-        "id": "952cc7d886b5",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
-        "guid": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
-        "published_at": "2026-12-06T21:09:20+01:00",
-        "fetched_at": "2026-12-06T23:15:37+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Polisen: En person skjuten i Jordbro söder om Stockholm",
-          "summary": "En person har blivit skjuten vid en butik i Jordbro söder om Stockholm enligt polisen. – Jag kan bekräfta att vi varit på plats och bistått med sjukvårdsinsatser, säger Ludwig Taylor, vakthavande befäl på Södertörns brandförsvarsförbund.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Police: One person shot in Jordbro south of Stockholm",
-          "summary": "One person has been shot outside a shop in Jordbro south of Stockholm, according to police. \"I can confirm that we have been on site and assisted with medical care,\" says Ludwig Taylor, duty officer at the Södertörn fire and rescue association."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-06T23:15:45+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "25e734bb2892",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPa274/jordbro-tonarspojke-skjuten-till-dods-kellie-vill-hedra-honom",
-          "published_at": "2026-12-07T10:36:34+01:00",
-          "sv": {
-            "title": "Tonårspojke skjuten till döds i Jordbro: ”Det är förjävligt”"
-          },
-          "en": {
-            "title": "Teenage boy shot dead in Jordbro: \"It is awful\""
-          }
-        },
-        {
-          "id": "94ae29a8beb6",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/malmo/uppgift-malmopojke-misstankt-for-mord-i-jordbo",
-          "published_at": "2026-12-07T09:14:21+01:00",
-          "sv": {
-            "title": "Uppgift: Malmöpojke misstänkt för mordet i Jordbo"
-          },
-          "en": {
-            "title": "Reports: Malmö boy suspected of murder in Jordbo"
-          }
-        },
-        {
-          "id": "fda307dada4e",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/sverige/tonarspojke-ihjalskjuten-soder-om-stockholm.b96d74c9-e0f4-5a42-9ae1-5b0c72312ea4",
-          "published_at": "2026-12-07T08:31:42+01:00",
-          "sv": {
-            "title": "Tonårspojke död i skjutning i Jordbro"
-          },
-          "en": {
-            "title": "Teenage boy dead in shooting in Jordbro"
-          }
-        },
-        {
-          "id": "8cc37d26cec2",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/6lBv6egKZ9B7GKHoI3JAV9/pojke-i-15-arsaldern-skjuten-till-doeds",
-          "published_at": "2026-12-07T06:28:45+01:00",
-          "sv": {
-            "title": "Pojke i 15-årsåldern skjuten till döds"
-          },
-          "en": {
-            "title": "Boy aged 15 shot dead"
-          }
-        },
-        {
-          "id": "c14a57c2efa6",
-          "source": "svd",
-          "url": "https://www.svd.se/a/nLAPLL/tonarspojke-skjuten-till-dods-i-jordbro",
-          "published_at": "2026-12-07T06:11:11+01:00",
-          "sv": {
-            "title": "Tonårspojke död efter skjutning i Jordbro"
-          },
-          "en": {
-            "title": "Teenage boy dead after shooting in Jordbro"
-          }
-        },
-        {
-          "id": "e99b2af1a848",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/tonarspojke-dodad-i-skjutning-soder-om-stockholm",
-          "published_at": "2026-12-07T06:05:47+01:00",
-          "sv": {
-            "title": "Tonårspojke dödad i skjutning söder om Stockholm"
-          },
-          "en": {
-            "title": "Teenage boy killed in shooting south of Stockholm"
-          }
-        },
-        {
-          "id": "83cefcc40119",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80904",
-          "published_at": "2026-12-07T05:23:41+01:00",
-          "sv": {
-            "title": "Tonårspojke död i skjutning"
-          },
-          "en": {
-            "title": "Teenage boy dead in shooting"
-          }
-        },
-        {
-          "id": "4ccc75b988a8",
-          "source": "svd",
-          "url": "https://www.svd.se/a/M532gR/tonarspojke-dodad-i-skjutning",
-          "published_at": "2026-12-07T00:40:45+01:00",
-          "sv": {
-            "title": "Tonårspojke dödad i skjutning"
-          },
-          "en": {
-            "title": "Teenage boy killed in shooting"
-          }
-        },
-        {
-          "id": "465bca0f205f",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/vkApmm/tonarspojke-dodad-i-skjutning",
-          "published_at": "2026-12-07T00:40:44+01:00",
-          "sv": {
-            "title": "Tonårspojke dödad i skjutning"
-          },
-          "en": {
-            "title": "Teenage boy killed in shooting"
-          }
-        },
-        {
-          "id": "dd4e3e4c4cd9",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/person-skjuten-soder-om-stockholm",
-          "published_at": "2026-12-06T23:25:43+01:00",
-          "sv": {
-            "title": "Person skjuten söder om Stockholm"
-          },
-          "en": {
-            "title": "Person shot south of Stockholm"
-          }
-        },
-        {
-          "id": "952cc7d886b5",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm",
-          "published_at": "2026-12-06T21:09:20+01:00",
-          "sv": {
-            "title": "Polisen: En person skjuten i Jordbro söder om Stockholm"
-          },
-          "en": {
-            "title": "Police: One person shot in Jordbro south of Stockholm"
           }
         }
       ]
@@ -1850,6 +1990,257 @@
           },
           "en": {
             "title": "23 killed in drone attack in Sudan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6b5584a38fb2",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "svd"
+      ],
+      "first_published_at": "2026-12-07T10:11:49+01:00",
+      "last_published_at": "2026-12-07T11:06:54+01:00",
+      "lead": {
+        "id": "6b5584a38fb2",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/noje/varldskulturmuseerna-far-35-miljoner",
+        "guid": "6f03c0f3-ab7c-4afa-b685-44a16dacd27e",
+        "published_at": "2026-12-07T10:11:49+01:00",
+        "fetched_at": "2026-12-07T10:15:45+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Världskulturmuseerna får 35 miljoner",
+          "summary": "Världskulturmuseerna får 35 extra miljoner nästa år för att inte behöva stänga Medelhavsmuseet och Östasiatiska museet. Det uppger Henrik Vinge, SD-ledamot i finansutskottet, för TT.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "World culture museums to get SEK 35 million",
+          "summary": "The World Culture Museums will receive an extra SEK 35 million next year so that they do not have to close the Medelhavsmuseet and the Östasiatiska museet. Henrik Vinge, SD member of the Finance Committee, told TT."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T10:15:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6cf24cae154b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/QrmB8x/varldskulturmuseerna-far-35-miljoner-kronor",
+          "published_at": "2026-12-07T11:06:54+01:00",
+          "sv": {
+            "title": "Världskulturmuseerna får 35 miljoner kronor"
+          },
+          "en": {
+            "title": "World culture museums get SEK 35 million"
+          }
+        },
+        {
+          "id": "6b5584a38fb2",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/varldskulturmuseerna-far-35-miljoner",
+          "published_at": "2026-12-07T10:11:49+01:00",
+          "sv": {
+            "title": "Världskulturmuseerna får 35 miljoner"
+          },
+          "en": {
+            "title": "World culture museums to get SEK 35 million"
+          }
+        }
+      ]
+    },
+    {
+      "id": "849ead147897",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-07T10:42:49+01:00",
+      "last_published_at": "2026-12-07T11:03:36+01:00",
+      "lead": {
+        "id": "849ead147897",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sport/efter-forlusten-sverige-kan-fa-mardromslott-i-vm",
+        "guid": "e59fee3d-565f-4ecc-86b1-1e358f6280c8",
+        "published_at": "2026-12-07T10:42:49+01:00",
+        "fetched_at": "2026-12-07T10:45:47+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/cd4a1c98-cade-4737-b9d9-0ec28ddeb88b.jpg?width=600",
+        "sv": {
+          "title": "Efter förlusten – Sverige kan få mardrömslott i VM",
+          "summary": "Förlusten mot Skottland blev kostsam. Fotbollsdamerna tappar på världsrankningen – och blir inte toppseedat i VM-lottningen på fredag.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "After the defeat – Sweden could get a nightmare draw at the World Cup",
+          "summary": "The defeat to Scotland was costly. The women's football team is dropping in the world rankings – and will not be seeded at the World Cup draw on Friday."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T10:45:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e9075bb0de1a",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/efter-forlusten-sverige-kan-fa-mardromslott-i-vm",
+          "published_at": "2026-12-07T11:03:36+01:00",
+          "sv": {
+            "title": "Efter förlusten – Sverige kan få mardrömslott i VM"
+          },
+          "en": {
+            "title": "After the defeat – Sweden could get a nightmare draw at the World Cup"
+          }
+        },
+        {
+          "id": "849ead147897",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/efter-forlusten-sverige-kan-fa-mardromslott-i-vm",
+          "published_at": "2026-12-07T10:42:49+01:00",
+          "sv": {
+            "title": "Efter förlusten – Sverige kan få mardrömslott i VM"
+          },
+          "en": {
+            "title": "After the defeat – Sweden could get a nightmare draw at the World Cup"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42f1124d15fc",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-07T11:00:22+01:00",
+      "last_published_at": "2026-12-07T11:00:23+01:00",
+      "lead": {
+        "id": "42f1124d15fc",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/9BOV8r/da-blir-islam-varldens-storsta-religion",
+        "guid": "https://www.aftonbladet.se/nyheter/a/9BOV8r/da-blir-islam-varldens-storsta-religion?utm_medium=rss",
+        "published_at": "2026-12-07T11:00:22+01:00",
+        "fetched_at": "2026-12-07T11:15:51+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/c85118a5-7e73-3053-af8e-6e62c3b84e1c?format=auto&s=9cb31f0d257eea1e41bae98ad7ac4bdabdac5ec6&w=1000",
+        "sv": {
+          "title": "Då blir islam världens största religion",
+          "summary": "2035 väntas islam gå om kristendomen och bli världens största tro. Båda religionerna växer – men…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Then Islam will become the world's largest religion",
+          "summary": "By 2035 Islam is expected to overtake Christianity and become the world's largest faith. Both religions are growing – but…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T11:16:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cd33c3f9a40d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/xJ3W5V/da-blir-islam-varldens-storsta-religion",
+          "published_at": "2026-12-07T11:00:23+01:00",
+          "sv": {
+            "title": "Då blir islam världens största religion"
+          },
+          "en": {
+            "title": "Then Islam will become the world's largest religion"
+          }
+        },
+        {
+          "id": "42f1124d15fc",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/9BOV8r/da-blir-islam-varldens-storsta-religion",
+          "published_at": "2026-12-07T11:00:22+01:00",
+          "sv": {
+            "title": "Då blir islam världens största religion"
+          },
+          "en": {
+            "title": "Then Islam will become the world's largest religion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6e270351f296",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-07T11:00:18+01:00",
+      "last_published_at": "2026-12-07T11:00:18+01:00",
+      "lead": {
+        "id": "6e270351f296",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/Ebpgvj/arla-sager-upp-ekobonder-men-han-ger-inte-upp",
+        "guid": "https://www.svd.se/a/Ebpgvj/arla-sager-upp-ekobonder-men-han-ger-inte-upp?utm_medium=rss",
+        "published_at": "2026-12-07T11:00:18+01:00",
+        "fetched_at": "2026-12-07T11:15:50+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/1fbf4d8d-4964-39e3-bc45-889d341222e9?format=auto&s=3e75d5e03bd141cf440eab1ad53d4dee091bf882&w=1000",
+        "sv": {
+          "title": "Arla säger upp ekobönder - men han ger inte upp",
+          "summary": "Minskad efterfrågan på ekologisk mjölk tvingar ekobönder att tänka om.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Arla lays off organic farmers – but he won't give up",
+          "summary": "Falling demand for organic milk is forcing organic farmers to rethink."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T11:16:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9fff27be92a7",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/mMBdzL/arla-sager-upp-ekobonder-men-han-ger-inte-upp",
+          "published_at": "2026-12-07T11:00:18+01:00",
+          "sv": {
+            "title": "Arla säger upp ekobönder - men han ger inte upp"
+          },
+          "en": {
+            "title": "Arla lays off organic farmers – but he won't give up"
+          }
+        },
+        {
+          "id": "6e270351f296",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Ebpgvj/arla-sager-upp-ekobonder-men-han-ger-inte-upp",
+          "published_at": "2026-12-07T11:00:18+01:00",
+          "sv": {
+            "title": "Arla säger upp ekobönder - men han ger inte upp"
+          },
+          "en": {
+            "title": "Arla lays off organic farmers – but he won't give up"
           }
         }
       ]
