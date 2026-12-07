@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T15:31:08+01:00",
+  "generated_at": "2026-12-07T16:01:33+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5c1ada3139d8",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9357693",
+      "guid": "rss:sr.se/article/9357693",
+      "published_at": "2026-12-07T15:57:00+01:00",
+      "fetched_at": "2026-12-07T16:01:14+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Brattåsdömd släpps ur häktet",
+        "summary": "Den man i 45-årsåldern som tidigare dömts till 14 års fängelse för medhjälp till dubbelmordet i Brattås 2005 släpps ur häktet. Han släpps i väntan på hovrättens dom i målet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Brattås convict released from remand",
+        "summary": "The man in his 45s previously convicted to 14 years in prison for aiding the 2005 double murder in Brattås is released from remand. He is released pending the court of appeal's verdict in the case."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T16:01:26+01:00"
+      }
+    },
     {
       "id": "e6616c8183b1",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T15:15:50+01:00"
-      }
-    },
-    {
-      "id": "34dc3d6a2ab3",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9353679",
-      "guid": "rss:sr.se/article/9353679",
-      "published_at": "2026-12-01T13:50:00+01:00",
-      "fetched_at": "2026-12-01T14:01:18+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Försäljningen av elbilar slår rekord",
-        "summary": "Under november registrerades drygt 24 000 personbilar, en ökning med 16 procent jämfört med samma månad i fjol. Hittills under hela året är ökningen 5 procent. Andelen rena elbilar har aldrig varit så stor, enligt branschorganisationen Mobility Sweden. ”Elbilarna slår rekord nu i november.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Electric car sales hit record",
-        "summary": "In November, just over 24,000 passenger cars were registered, an increase of 16 percent compared with the same month last year. So far this year, the increase is 5 percent. The share of pure electric cars has never been so large, according to the industry organisation Mobility Sweden. \"Electric cars are breaking records now in November."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T14:01:27+01:00"
       }
     }
   ]

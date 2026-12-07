@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-07T15:01:24+01:00",
+  "generated_at": "2026-12-07T16:01:33+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "89196766c962",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/kultur/anders-friden-nya-in-flames-plattan-ar-klar.10359b34-6be4-5062-81b8-f18a62ba477c",
+      "guid": "10359b34-6be4-5062-81b8-f18a62ba477c",
+      "published_at": "2026-12-07T15:30:03+01:00",
+      "fetched_at": "2026-12-07T16:01:18+01:00",
+      "category": "culture",
+      "feed_categories": [
+        "Kultur",
+        "Tagg: In Flames",
+        "Tagg: Göteborg",
+        "Tagg: Festivaler",
+        "Tagg: Metaltown"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/ea7f6655-fb75-3271-869d-6a69dc21bce4",
+      "sv": {
+        "title": "Anders Fridén: ”Nya In Flames-plattan är klar”",
+        "summary": "Det är inte mitt jobb att sätta betyg på den. Det får GP göra, ha ha.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Anders Fridén: \"New In Flames album is finished\"",
+        "summary": "It is not my job to grade it. That is for GP to do, ha ha."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-07T16:01:26+01:00"
+      }
+    },
     {
       "id": "43ca35e09dd2",
       "schema_version": 1,
@@ -6800,38 +6834,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:20:23+01:00"
-      }
-    },
-    {
-      "id": "4ae16bc3a2db",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/vastsverige/grovt-vapenbrott-i-uddevalla-tre-gripna.f6c59934-ab9f-53d5-9079-c864a5ed98e9",
-      "guid": "f6c59934-ab9f-53d5-9079-c864a5ed98e9",
-      "published_at": "2026-12-02T07:00:48+01:00",
-      "fetched_at": "2026-12-02T07:31:02+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Västsverige",
-        "Tagg: breaking-GP",
-        "Tagg: Uddevalla"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/1097a351-58a0-3658-9847-10decc1a07c7",
-      "sv": {
-        "title": "Smällar i Uddevalla – misstänkt grovt vapenbrott",
-        "summary": "Flera patruller har varit på plats och polisbilar har stått parkerade längs vägen i ett bostadsområde.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Bangs in Uddevalla – suspected aggravated weapons offence",
-        "summary": "Several patrols have been on site and police cars have been parked along the road in a residential area."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:20:52+01:00"
       }
     }
   ]
