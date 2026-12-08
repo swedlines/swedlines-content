@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:15:59+01:00",
+  "generated_at": "2026-12-08T19:31:11+01:00",
   "count": 30,
   "stories": [
     {
@@ -658,6 +658,94 @@
       ]
     },
     {
+      "id": "c610ed3b90cc",
+      "source_count": 4,
+      "sources": [
+        "svt",
+        "dn",
+        "expressen",
+        "di"
+      ],
+      "first_published_at": "2026-12-08T13:05:10+01:00",
+      "last_published_at": "2026-12-08T19:29:47+01:00",
+      "lead": {
+        "id": "c610ed3b90cc",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/norrbotten/polisen-kan-ta-till-bombgruppen-pa-ssab-bygget-i-lulea",
+        "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/polisen-kan-ta-till-bombgruppen-pa-ssab-bygget-i-lulea",
+        "published_at": "2026-12-08T13:05:10+01:00",
+        "fetched_at": "2026-12-08T13:15:44+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Polisen kan ta till bombgruppen på SSAB-bygget i Luleå",
+          "summary": "Ett femtiotal personer har insjuknat vid bygget av SSAB:s nya elektrostålverk i Luleå. Nu överväger polisen att ta hjälp av bombskyddsgruppen om det blir aktuellt att ta prover.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Police may call in bomb squad at SSAB construction site in Luleå",
+          "summary": "About fifty people have fallen ill at the construction site of SSAB's new electric steel mill in Luleå. Police are now considering calling in the bomb disposal unit if sampling becomes necessary."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T13:15:56+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "12484d7dffe4",
+          "source": "di",
+          "url": "https://www.di.se/live/uppgift-polisen-overvager-bombgrupp-pa-ssab-bygget",
+          "published_at": "2026-12-08T19:29:47+01:00",
+          "sv": {
+            "title": "Uppgift: Polisen överväger bombgrupp på SSAB-bygget"
+          },
+          "en": {
+            "title": "Tip-off: Police consider bomb squad at SSAB construction site"
+          }
+        },
+        {
+          "id": "d5b91baf9fa3",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/polis-om-nya-mystiska-fallen-pa-ssab-javligt-laskigt",
+          "published_at": "2026-12-08T18:20:13+01:00",
+          "sv": {
+            "title": "Polis om nya mystiska fallen på SSAB: ”Jävligt läskigt”"
+          },
+          "en": {
+            "title": "Police on new mysterious cases at SSAB: \"Damn creepy\""
+          }
+        },
+        {
+          "id": "8e262c18af5a",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/bombgruppen-kan-skickas-for-provtagning-vid-ssabs-bygge",
+          "published_at": "2026-12-08T18:18:17+01:00",
+          "sv": {
+            "title": "Bombgruppen kan skickas för provtagning vid SSAB:s bygge"
+          },
+          "en": {
+            "title": "Bomb squad may be sent for sampling at SSAB construction site"
+          }
+        },
+        {
+          "id": "c610ed3b90cc",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/norrbotten/polisen-kan-ta-till-bombgruppen-pa-ssab-bygget-i-lulea",
+          "published_at": "2026-12-08T13:05:10+01:00",
+          "sv": {
+            "title": "Polisen kan ta till bombgruppen på SSAB-bygget i Luleå"
+          },
+          "en": {
+            "title": "Police may call in bomb squad at SSAB construction site in Luleå"
+          }
+        }
+      ]
+    },
+    {
       "id": "5b56473429ee",
       "source_count": 4,
       "sources": [
@@ -1111,95 +1199,6 @@
       ]
     },
     {
-      "id": "0c35eebcf2c3",
-      "source_count": 4,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-08T07:00:15+01:00",
-      "last_published_at": "2026-12-08T07:22:30+01:00",
-      "lead": {
-        "id": "0c35eebcf2c3",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/2vdeAR/efter-kunskapsraset-mattehjalp-pa-tiktok",
-        "guid": "https://www.svd.se/a/2vdeAR/efter-kunskapsraset-mattehjalp-pa-tiktok?utm_medium=rss",
-        "published_at": "2026-12-08T07:00:15+01:00",
-        "fetched_at": "2026-12-08T07:01:13+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/6f896083-32b2-3bf1-a68d-3eb8b7e43ff3?format=auto&s=780a93336708fc4a861e107101622a74d876f63b&w=1000",
-        "sv": {
-          "title": "Efter kunskapsraset – mattehjälp på Tiktok",
-          "summary": "Svenska elever fick historiskt dåliga resultat i matematik i den senaste Pisamätningen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "After the skills collapse – maths help on TikTok",
-          "summary": "Swedish pupils achieved historically poor results in mathematics in the latest PISA survey."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T07:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "89178e530479",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/efter-raset-i-pisa-nu-ska-elever-fa-hjalp-pa-tiktok",
-          "published_at": "2026-12-08T07:22:30+01:00",
-          "sv": {
-            "title": "Efter raset i Pisa – nu ska elever få hjälp på Tiktok"
-          },
-          "en": {
-            "title": "After the Pisa crash – now pupils will get help on TikTok"
-          }
-        },
-        {
-          "id": "2c1a3229eeb5",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/efter-kunskapsraset-mattehjalp-pa-tiktok",
-          "published_at": "2026-12-08T07:10:16+01:00",
-          "sv": {
-            "title": "Efter kunskapsraset – mattehjälp på Tiktok"
-          },
-          "en": {
-            "title": "After the learning collapse – maths help on TikTok"
-          }
-        },
-        {
-          "id": "97624830fc38",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/oMAGaj/efter-kunskapsraset-mattehjalp-pa-tiktok",
-          "published_at": "2026-12-08T07:00:15+01:00",
-          "sv": {
-            "title": "Efter kunskapsraset – mattehjälp på Tiktok"
-          },
-          "en": {
-            "title": "After the learning collapse – maths help on TikTok"
-          }
-        },
-        {
-          "id": "0c35eebcf2c3",
-          "source": "svd",
-          "url": "https://www.svd.se/a/2vdeAR/efter-kunskapsraset-mattehjalp-pa-tiktok",
-          "published_at": "2026-12-08T07:00:15+01:00",
-          "sv": {
-            "title": "Efter kunskapsraset – mattehjälp på Tiktok"
-          },
-          "en": {
-            "title": "After the skills collapse – maths help on TikTok"
-          }
-        }
-      ]
-    },
-    {
       "id": "273f9e58ff83",
       "source_count": 3,
       "sources": [
@@ -1271,81 +1270,6 @@
           },
           "en": {
             "title": "British police: Thousands active in rape network"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c610ed3b90cc",
-      "source_count": 3,
-      "sources": [
-        "svt",
-        "dn",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-08T13:05:10+01:00",
-      "last_published_at": "2026-12-08T18:20:13+01:00",
-      "lead": {
-        "id": "c610ed3b90cc",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/norrbotten/polisen-kan-ta-till-bombgruppen-pa-ssab-bygget-i-lulea",
-        "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/polisen-kan-ta-till-bombgruppen-pa-ssab-bygget-i-lulea",
-        "published_at": "2026-12-08T13:05:10+01:00",
-        "fetched_at": "2026-12-08T13:15:44+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Polisen kan ta till bombgruppen på SSAB-bygget i Luleå",
-          "summary": "Ett femtiotal personer har insjuknat vid bygget av SSAB:s nya elektrostålverk i Luleå. Nu överväger polisen att ta hjälp av bombskyddsgruppen om det blir aktuellt att ta prover.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Police may call in bomb squad at SSAB construction site in Luleå",
-          "summary": "About fifty people have fallen ill at the construction site of SSAB's new electric steel mill in Luleå. Police are now considering calling in the bomb disposal unit if sampling becomes necessary."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T13:15:56+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d5b91baf9fa3",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/polis-om-nya-mystiska-fallen-pa-ssab-javligt-laskigt",
-          "published_at": "2026-12-08T18:20:13+01:00",
-          "sv": {
-            "title": "Polis om nya mystiska fallen på SSAB: ”Jävligt läskigt”"
-          },
-          "en": {
-            "title": "Police on new mysterious cases at SSAB: \"Damn creepy\""
-          }
-        },
-        {
-          "id": "8e262c18af5a",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/bombgruppen-kan-skickas-for-provtagning-vid-ssabs-bygge",
-          "published_at": "2026-12-08T18:18:17+01:00",
-          "sv": {
-            "title": "Bombgruppen kan skickas för provtagning vid SSAB:s bygge"
-          },
-          "en": {
-            "title": "Bomb squad may be sent for sampling at SSAB construction site"
-          }
-        },
-        {
-          "id": "c610ed3b90cc",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/norrbotten/polisen-kan-ta-till-bombgruppen-pa-ssab-bygget-i-lulea",
-          "published_at": "2026-12-08T13:05:10+01:00",
-          "sv": {
-            "title": "Polisen kan ta till bombgruppen på SSAB-bygget i Luleå"
-          },
-          "en": {
-            "title": "Police may call in bomb squad at SSAB construction site in Luleå"
           }
         }
       ]
@@ -2610,6 +2534,69 @@
           },
           "en": {
             "title": "Sandvik products have continued to be imported into Russia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5e747f520dc6",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-08T12:34:19+01:00",
+      "last_published_at": "2026-12-08T12:37:07+01:00",
+      "lead": {
+        "id": "5e747f520dc6",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/bknrle/svenskt-luftvarn-pa-plats-i-polen",
+        "guid": "https://www.aftonbladet.se/nyheter/a/bknrle/svenskt-luftvarn-pa-plats-i-polen?utm_medium=rss",
+        "published_at": "2026-12-08T12:34:19+01:00",
+        "fetched_at": "2026-12-08T12:45:45+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/a629681c-2bda-3d27-b110-fe63b2521b06?format=auto&s=182099e918f0bd6ae0f3aeac97689a5bf0bfb0a5&w=1000",
+        "sv": {
+          "title": "Svenskt luftvärn på plats i Polen",
+          "summary": "Svenska soldater ur luftvärnsregementet Lv i Halmstad är nu på plats i Polen, meddelar…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Swedish air defence in place in Poland",
+          "summary": "Swedish soldiers from air defence regiment Lv in Halmstad are now in place in Poland, the Armed Forces…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T12:45:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b9d6266a21ee",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/svenskt-luftvarn-pa-plats-i-polen-har-med-sig-patriot",
+          "published_at": "2026-12-08T12:37:07+01:00",
+          "sv": {
+            "title": "Svenskt luftvärn på plats i Polen – har med sig Patriot"
+          },
+          "en": {
+            "title": "Swedish air defence in place in Poland – brings Patriot"
+          }
+        },
+        {
+          "id": "5e747f520dc6",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/bknrle/svenskt-luftvarn-pa-plats-i-polen",
+          "published_at": "2026-12-08T12:34:19+01:00",
+          "sv": {
+            "title": "Svenskt luftvärn på plats i Polen"
+          },
+          "en": {
+            "title": "Swedish air defence in place in Poland"
           }
         }
       ]
