@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T12:01:32+01:00",
+  "generated_at": "2026-12-08T12:16:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6b6cb34e5510",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/jyske-bank-fyra-skal-att-kopa-novo",
+      "guid": "98be2725-d002-4d8b-93f7-b842a7334477",
+      "published_at": "2026-12-08T11:59:58+01:00",
+      "fetched_at": "2026-12-08T12:15:51+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Jyske Bank: Fyra skäl att köpa Novo",
+        "summary": "Jyske Bank anför fyra skäl till att banken har höjt sin rekommendation för det danska läkemedelsbolaget Novo till köp från behåll med en höjd riktkurs till 360 danska kronor från tidigare 330 danska kronor.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Jyske Bank: Four reasons to buy Novo",
+        "summary": "Jyske Bank gives four reasons why the bank has raised its recommendation for the Danish pharmaceutical company Novo from hold to buy, with a raised target price of DKK 360 from previously DKK 330."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T12:15:57+01:00"
+      }
+    },
     {
       "id": "d9955ff8d9c8",
       "schema_version": 1,
@@ -5313,32 +5339,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-07T09:15:57+01:00"
-      }
-    },
-    {
-      "id": "d3e34746b92f",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/ditv/borsmorgon/bostadsplattformen-klattrar-pa-blankningslistan",
-      "guid": "f786c17b-435c-58a5-bd45-7c001fdcbb74",
-      "published_at": "2026-12-07T08:57:16+01:00",
-      "fetched_at": "2026-12-07T09:01:25+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Bostadsplattformen klättrar på blankningslistan",
-        "summary": "Karolina Waligorska med den gångna veckans mest blankade aktier.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The housing platform climbs the short-seller list",
-        "summary": "Karolina Waligorska with the week's most shorted stocks"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T09:01:37+01:00"
       }
     }
   ]
