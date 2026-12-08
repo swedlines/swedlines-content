@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T16:16:01+01:00",
+  "generated_at": "2026-12-08T16:31:12+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ff1641a3d0fe",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=03a2e54c-5829-4605-8b50-e140ff5dcc63",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=03a2e54c-5829-4605-8b50-e140ff5dcc63",
+      "published_at": "2026-12-08T16:16:21+01:00",
+      "fetched_at": "2026-12-08T16:31:05+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Brand i Garage i centrala Stockholm",
+        "summary": "Stor insats mitt i centrala Stockholm",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire in garage in central Stockholm",
+        "summary": "Major response in central Stockholm"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T16:31:09+01:00"
+      }
+    },
     {
       "id": "9511827e3af3",
       "schema_version": 1,
@@ -5430,30 +5456,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T17:15:52+01:00"
-      }
-    },
-    {
-      "id": "f463b51309b0",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/skane/skanetrafiken-vad-haller-ni-egentligen-pa-med",
-      "guid": "4cb7afde-6d0f-411a-872e-162f7bd95973",
-      "published_at": "2026-12-03T14:00:00+01:00",
-      "fetched_at": "2026-12-03T14:01:17+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/2d4608b8-30e4-46e9-b8da-580bb72ad396.jpeg?width=600",
-      "sv": {
-        "title": "Skånetrafiken, vad håller ni egentligen på med?"
-      },
-      "en": {
-        "title": "Skånetrafiken, what on earth are you doing?"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T14:01:23+01:00"
       }
     }
   ]

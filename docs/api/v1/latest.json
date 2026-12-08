@@ -1,7 +1,89 @@
 {
-  "generated_at": "2026-12-08T16:16:01+01:00",
+  "generated_at": "2026-12-08T16:31:12+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4b90b922ed8e",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/5p7yaSKhtua1THsDtwLL7o/snoekanon-pa-vaeg-haer-drar-ovaedret-in-riktigt-stoekigt",
+      "guid": "5p7yaSKhtua1THsDtwLL7o",
+      "published_at": "2026-12-08T16:25:02+01:00",
+      "fetched_at": "2026-12-08T16:31:05+01:00",
+      "category": "weather",
+      "feed_categories": [
+        "Vädret"
+      ],
+      "sv": {
+        "title": "Snökanon på väg – här drar ovädret in: ”Riktigt stökigt”",
+        "summary": "Stora mängder snö kan falla på kort tid på torsdag. Det finns även risk att snökanoner bildas, alltså att kall luft drar in över det varmare Östersjön. Då bildas moln som kan ge kraftiga snöbyar när de når land.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Snow cannon on the way – here's where the bad weather moves in: \"Really messy\"",
+        "summary": "Large amounts of snow may fall in a short time on Thursday. There is also a risk that snow cannons form, meaning cold air moves in over the warmer Baltic Sea. Clouds then form that can bring heavy snow showers when they reach land."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T16:31:09+01:00"
+      }
+    },
+    {
+      "id": "ff1641a3d0fe",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=03a2e54c-5829-4605-8b50-e140ff5dcc63",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=03a2e54c-5829-4605-8b50-e140ff5dcc63",
+      "published_at": "2026-12-08T16:16:21+01:00",
+      "fetched_at": "2026-12-08T16:31:05+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Brand i Garage i centrala Stockholm",
+        "summary": "Stor insats mitt i centrala Stockholm",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire in garage in central Stockholm",
+        "summary": "Major response in central Stockholm"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T16:31:09+01:00"
+      }
+    },
+    {
+      "id": "5670fa4289fb",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/sverige/anton-sall-hur-manga-ideologiska-epitet-kan-rymmas-i-en-budgetdebatt",
+      "guid": "https://www.dn.se/sverige/anton-sall-hur-manga-ideologiska-epitet-kan-rymmas-i-en-budgetdebatt/",
+      "published_at": "2026-12-08T16:15:58+01:00",
+      "fetched_at": "2026-12-08T16:31:03+01:00",
+      "category": "politics",
+      "image_url": "https://static.bonniernews.se/ba/83a6bd24-9b94-47c0-a889-503bb26f09c3.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Anton Säll: Hur många ideologiska epitet kan rymmas i en budgetdebatt?",
+        "summary": "Vänsterpartiet kallar det nya styret för mittenkonservativt medan Moderaterna varnar för vänsterpolitik. Finansborgarrådet svarade på epiteten – med ett bibelcitat.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Anton Säll: How many ideological labels can fit into a budget debate?",
+        "summary": "The Left Party calls the new administration centre-conservative, while the Moderates warn of left-wing politics. The city finance commissioner responded to the labels – with a Bible quote."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T16:31:09+01:00"
+      }
+    },
     {
       "id": "a5791a1304ac",
       "schema_version": 1,
@@ -5311,86 +5393,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T10:45:44+01:00"
-      }
-    },
-    {
-      "id": "edacaf221987",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/26-aring-atalas-for-terrorplaner-mot-synagoga-i-malmo",
-      "guid": "https://www.dn.se/sverige/26-aring-atalas-for-terrorplaner-mot-synagoga-i-malmo/",
-      "published_at": "2026-12-08T09:56:07+01:00",
-      "fetched_at": "2026-12-08T10:01:23+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/a0fdeeba-7ba7-4be8-8bb7-f08d4861da1c.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "26-åring åtalas för terrorplaner mot synagoga i Malmö",
-        "summary": "En 26-årig irakisk medborgare hemmahörande i Belgien åtalas för förberedelse till terroristbrott och deltagande i terroristorganisation, skriver Åklagarmyndigheten i ett pressmeddelande. Mannen ska ha riktat in sig på en synagoga i Malmö.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "26-year-old charged over terror plans against synagogue in Malmö",
-        "summary": "A 26-year-old Iraqi citizen residing in Belgium is charged with preparation of terrorist offences and participation in a terrorist organisation, the Prosecution Authority writes in a press release. The man is reported to have targeted a synagogue in Malmö."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T10:01:33+01:00"
-      }
-    },
-    {
-      "id": "b1ceb053d8e7",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/ditv/borsmorgon/bratt-om-budgetten-det-blir-forandringarna-nasta-ar",
-      "guid": "0c51316f-7a18-5d19-8503-636e51ffc370",
-      "published_at": "2026-12-08T09:52:45+01:00",
-      "fetched_at": "2026-12-08T10:01:25+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Bratt om budgetten: Det blir förändringarna nästa år",
-        "summary": "Di:s och Privata affärers privatekonomiska expert Frida Bratt tipsar om hur du ska spara i ISK.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Bratt on the budget: The changes come next year",
-        "summary": "Di's and Privata affärer's personal finance expert Frida Bratt gives tips on how to save in an ISK."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T10:01:33+01:00"
-      }
-    },
-    {
-      "id": "8b895501f772",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/1vBbKe/en-stor-del-av-den-svenska-karnkraften-star-stilla-darfor-ar-det-dyrt-med-el",
-      "guid": "https://www.aftonbladet.se/nyheter/a/1vBbKe/en-stor-del-av-den-svenska-karnkraften-star-stilla-darfor-ar-det-dyrt-med-el?utm_medium=rss",
-      "published_at": "2026-12-08T09:50:31+01:00",
-      "fetched_at": "2026-12-08T10:01:24+01:00",
-      "category": "economy",
-      "image_url": "https://akamai.vgc.no/v2/images/53aa9610-e824-3521-b0dc-7376408dfaa0?format=auto&s=b9b2797e3209e352c40aa5ee49973cfa55db7c3d&w=1000",
-      "sv": {
-        "title": "Dyrare el hotar julklapparna",
-        "summary": "”Lägger pengar på el i stället”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Higher electricity costs threaten Christmas presents",
-        "summary": "\"Putting money into electricity instead\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T10:01:33+01:00"
       }
     }
   ]
