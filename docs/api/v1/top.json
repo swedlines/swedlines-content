@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T11:15:51+01:00",
-  "count": 24,
+  "generated_at": "2026-12-08T11:31:22+01:00",
+  "count": 25,
   "stories": [
     {
       "id": "fe8af5712403",
@@ -961,6 +961,82 @@
       ]
     },
     {
+      "id": "2a4423dfda1b",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-08T01:47:17+01:00",
+      "last_published_at": "2026-12-08T11:16:06+01:00",
+      "lead": {
+        "id": "2a4423dfda1b",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/KLy9Ge/zelenskyj-besoker-helsingfors",
+        "guid": "https://www.aftonbladet.se/nyheter/a/KLy9Ge/zelenskyj-besoker-helsingfors?utm_medium=rss",
+        "published_at": "2026-12-08T01:47:17+01:00",
+        "fetched_at": "2026-12-08T02:01:12+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/a41ad3f6-c933-332e-a4a1-453e29a421f1?format=auto&s=e5ad55cffc5a6eae5d1e01432399cd6b445870a3&w=1000",
+        "sv": {
+          "title": "Zelenskyj besöker Helsingfors",
+          "summary": "Ukrainas president Volodymyr Zelenskyj besöker på tisdagen Finlands huvudstad Helsingfors.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Zelenskyy visits Helsinki",
+          "summary": "Ukrainian President Volodymyr Zelenskyy visits the Finnish capital Helsinki on Tuesday."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T02:01:17+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a0f4a7d65a5a",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/zelenskyj-besoker-helsingfors",
+          "published_at": "2026-12-08T11:16:06+01:00",
+          "sv": {
+            "title": "Zelenskyj besöker Helsingfors"
+          },
+          "en": {
+            "title": "Zelenskyy visits Helsinki"
+          }
+        },
+        {
+          "id": "702cb1ebdfff",
+          "source": "svd",
+          "url": "https://www.svd.se/a/OyQAzq/zelenskyj-besoker-helsingfors",
+          "published_at": "2026-12-08T01:47:18+01:00",
+          "sv": {
+            "title": "Zelenskyj besöker Helsingfors"
+          },
+          "en": {
+            "title": "Zelenskyy visits Helsinki"
+          }
+        },
+        {
+          "id": "2a4423dfda1b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/KLy9Ge/zelenskyj-besoker-helsingfors",
+          "published_at": "2026-12-08T01:47:17+01:00",
+          "sv": {
+            "title": "Zelenskyj besöker Helsingfors"
+          },
+          "en": {
+            "title": "Zelenskyy visits Helsinki"
+          }
+        }
+      ]
+    },
+    {
       "id": "d09182fb2fc4",
       "source_count": 3,
       "sources": [
@@ -1334,6 +1410,69 @@
           },
           "en": {
             "title": "Nobel chef expects \"grim silence\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "8f9042ae915f",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-08T11:01:31+01:00",
+      "last_published_at": "2026-12-08T11:17:49+01:00",
+      "lead": {
+        "id": "8f9042ae915f",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/g3WeBq/okad-konkurrens-sanker-inte-priset-hos-tandlakaren",
+        "guid": "https://www.aftonbladet.se/nyheter/a/g3WeBq/okad-konkurrens-sanker-inte-priset-hos-tandlakaren?utm_medium=rss",
+        "published_at": "2026-12-08T11:01:31+01:00",
+        "fetched_at": "2026-12-08T11:15:42+01:00",
+        "category": "sweden",
+        "image_url": "https://akamai.vgc.no/v2/images/9d147b1e-00ae-3444-a67e-01bf5d12bcc0?format=auto&s=e52213fb4693ea46aeee0fde0a553dbaaf13e867&w=1000",
+        "sv": {
+          "title": "Ökad konkurrens sänker inte priset hos tandläkaren",
+          "summary": "Fler betalar mer för tandvård, visar en ny rapport från Tandvårds- och läkemedelsförmånsverket (TLV).",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Greater competition does not lower the price at the dentist",
+          "summary": "More people are paying more for dental care, according to a new report from the Dental and Pharmaceutical Benefits Agency (TLV)."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T11:15:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7fdab9be2c5a",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/okad-konkurrens-sanker-inte-priset-hos-tandlakaren",
+          "published_at": "2026-12-08T11:17:49+01:00",
+          "sv": {
+            "title": "Ökad konkurrens sänker inte priset hos tandläkaren"
+          },
+          "en": {
+            "title": "Increased competition does not lower dental prices"
+          }
+        },
+        {
+          "id": "8f9042ae915f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/g3WeBq/okad-konkurrens-sanker-inte-priset-hos-tandlakaren",
+          "published_at": "2026-12-08T11:01:31+01:00",
+          "sv": {
+            "title": "Ökad konkurrens sänker inte priset hos tandläkaren"
+          },
+          "en": {
+            "title": "Greater competition does not lower the price at the dentist"
           }
         }
       ]
@@ -1930,69 +2069,6 @@
           },
           "en": {
             "title": "Social media ban introduced"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2a4423dfda1b",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-08T01:47:17+01:00",
-      "last_published_at": "2026-12-08T01:47:18+01:00",
-      "lead": {
-        "id": "2a4423dfda1b",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/KLy9Ge/zelenskyj-besoker-helsingfors",
-        "guid": "https://www.aftonbladet.se/nyheter/a/KLy9Ge/zelenskyj-besoker-helsingfors?utm_medium=rss",
-        "published_at": "2026-12-08T01:47:17+01:00",
-        "fetched_at": "2026-12-08T02:01:12+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/a41ad3f6-c933-332e-a4a1-453e29a421f1?format=auto&s=e5ad55cffc5a6eae5d1e01432399cd6b445870a3&w=1000",
-        "sv": {
-          "title": "Zelenskyj besöker Helsingfors",
-          "summary": "Ukrainas president Volodymyr Zelenskyj besöker på tisdagen Finlands huvudstad Helsingfors.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Zelenskyy visits Helsinki",
-          "summary": "Ukrainian President Volodymyr Zelenskyy visits the Finnish capital Helsinki on Tuesday."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T02:01:17+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "702cb1ebdfff",
-          "source": "svd",
-          "url": "https://www.svd.se/a/OyQAzq/zelenskyj-besoker-helsingfors",
-          "published_at": "2026-12-08T01:47:18+01:00",
-          "sv": {
-            "title": "Zelenskyj besöker Helsingfors"
-          },
-          "en": {
-            "title": "Zelenskyy visits Helsinki"
-          }
-        },
-        {
-          "id": "2a4423dfda1b",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/KLy9Ge/zelenskyj-besoker-helsingfors",
-          "published_at": "2026-12-08T01:47:17+01:00",
-          "sv": {
-            "title": "Zelenskyj besöker Helsingfors"
-          },
-          "en": {
-            "title": "Zelenskyy visits Helsinki"
           }
         }
       ]
