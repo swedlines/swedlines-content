@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-08T11:15:51+01:00",
+  "generated_at": "2026-12-08T11:46:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bc15a43f5791",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/6ZoianbLo9CmxJYEHLUlWs/ytterligare-en-misstaenkt-efter-mordet",
+      "guid": "6ZoianbLo9CmxJYEHLUlWs",
+      "published_at": "2026-12-08T11:44:35+01:00",
+      "fetched_at": "2026-12-08T11:45:50+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Ytterligare en misstänkt efter mordet",
+        "summary": "En 15-årig pojke sköts till döds i Jordbro söder om Stockholm på söndagskvällen. Omkring en timme senare greps en pojke i övre tonåren misstänkt för mord, mordförsök och grovt vapenbrott. Enligt uppgifter till TV4 Nyheterna är den gripne pojken från Malmö.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Another suspect after murder",
+        "summary": "A 15-year-old boy was shot dead in Jordbro, south of Stockholm, on Sunday evening. About an hour later, a teenager in his late teens was arrested on suspicion of murder, attempted murder and aggravated weapons offence. According to information to TV4 Nyheterna, the arrested boy is from Malmö."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T11:45:57+01:00"
+      }
+    },
     {
       "id": "1d2230bc6c54",
       "schema_version": 1,
@@ -5382,33 +5411,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T05:45:52+01:00"
-      }
-    },
-    {
-      "id": "4efff5711b26",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/stort-brak-pa-mollevangen-man-skuren",
-      "guid": "472fe689-eaa2-4b56-aaaf-8b997df9833b",
-      "published_at": "2026-12-05T03:01:02+01:00",
-      "fetched_at": "2026-12-05T03:01:13+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/ba908372-6622-4b3f-bd4b-34f64d1734a1.jpeg?width=600",
-      "sv": {
-        "title": "Stort bråk på Möllevången – man skuren",
-        "summary": "Strax före midnatt natten mot lördagen larmades polisen till Sofielundsvägen på Möllevången efter uppgifter om ett stort bråk. En man hade skurits med ett vasst föremål.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Major brawl in Möllevången – man cut",
-        "summary": "Shortly before midnight on the night towards Saturday, police were called to Sofielundsvägen in Möllevången following reports of a major brawl. A man had been cut with a sharp object."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T03:01:15+01:00"
       }
     }
   ]
