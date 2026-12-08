@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T05:31:02+01:00",
-  "count": 26,
+  "generated_at": "2026-12-08T05:45:54+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "928d9bee232b",
@@ -2398,6 +2398,80 @@
           },
           "en": {
             "title": "News show 7 December*The seagull that refuses to leave Chalmers"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c5974f5ac0d5",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-07T13:28:36+01:00",
+      "last_published_at": "2026-12-07T17:48:52+01:00",
+      "lead": {
+        "id": "c5974f5ac0d5",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/sormland/se-nar-det-nya-varningslarmet-testas-runt-om-i-landet",
+        "guid": "https://www.svt.se/nyheter/lokalt/sormland/se-nar-det-nya-varningslarmet-testas-runt-om-i-landet",
+        "published_at": "2026-12-07T13:28:36+01:00",
+        "fetched_at": "2026-12-07T13:31:00+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Se när det nya varningslarmet testas – runt om i landet",
+          "summary": "Klockan 15.00 idag testas det nya varningslarmet SE-Alert. Då kommer miljontals mobiltelefoner att tjuta runt om i landet. Se och hör hur det låter i vår liverapportering nedan.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Watch as the new warning alarm is tested – across the country",
+          "summary": "At 15.00 today the new SE-Alert warning alarm is being tested. Millions of mobile phones will then sound across the country. See and hear how it sounds in our live reporting below."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T13:31:09+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d55e5b53939e",
+          "source": "aftonbladet",
+          "url": "https://tv.aftonbladet.se/video/412092",
+          "published_at": "2026-12-07T17:48:52+01:00",
+          "sv": {
+            "title": "Tyst väntan på varning: ”Inte så alert”"
+          },
+          "en": {
+            "title": "Silent wait for warning: \"Not so alert\""
+          }
+        },
+        {
+          "id": "cb48d21decab",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vast/sa-lat-vastsverige-nar-nya-larmsystemet-testades",
+          "published_at": "2026-12-07T17:48:19+01:00",
+          "sv": {
+            "title": "Så lät Västsverige när nya larmsystemet testades"
+          },
+          "en": {
+            "title": "This is what West Sweden sounded like when the new alarm system was tested"
+          }
+        },
+        {
+          "id": "c5974f5ac0d5",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/sormland/se-nar-det-nya-varningslarmet-testas-runt-om-i-landet",
+          "published_at": "2026-12-07T13:28:36+01:00",
+          "sv": {
+            "title": "Se när det nya varningslarmet testas – runt om i landet"
+          },
+          "en": {
+            "title": "Watch as the new warning alarm is tested – across the country"
           }
         }
       ]
