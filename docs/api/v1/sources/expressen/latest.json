@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T23:15:53+01:00",
+  "generated_at": "2026-12-09T00:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b933ad5bbd03",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=eef65a09-aca3-449d-a33f-282005c298cc",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=eef65a09-aca3-449d-a33f-282005c298cc",
+      "published_at": "2026-12-08T23:54:00+01:00",
+      "fetched_at": "2026-12-09T00:01:12+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Höga explosioner – skyskrapa träffad",
+        "summary": "Höga explosioner i Riyadh",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Loud explosions – skyscraper hit",
+        "summary": "Loud explosions in Riyadh"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T00:01:17+01:00"
+      }
+    },
     {
       "id": "6eed9a202ca6",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T13:31:06+01:00"
-      }
-    },
-    {
-      "id": "009c68465380",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/vader/sno-pa-julafton-sa-sager-oddsen",
-      "guid": "https://www.expressen.se/nyheter/vader/sno-pa-julafton-sa-sager-oddsen/",
-      "published_at": "2026-12-05T12:48:09+01:00",
-      "fetched_at": "2026-12-05T13:01:06+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Snö på julafton – så säger oddsen",
-        "summary": "Långt ifrån alla kan räkna med en vit jul, enligt Unibets oddslista. Men det finns städer där snön är nästan garanterad. – Det låter rimligt, säger Fanny Saarela, meteorolog på SMHI.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Snow on Christmas Eve – what the odds say",
-        "summary": "Far from everyone can count on a white Christmas, according to Unibet's odds list. But there are cities where snow is nearly guaranteed. – That sounds reasonable, says Fanny Saarela, meteorologist at SMHI."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T13:01:18+01:00"
       }
     }
   ]
