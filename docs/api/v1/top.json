@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T17:45:56+01:00",
+  "generated_at": "2026-12-08T18:01:37+01:00",
   "count": 30,
   "stories": [
     {
       "id": "68b1fe159414",
-      "source_count": 7,
+      "source_count": 8,
       "sources": [
         "svt",
         "expressen",
@@ -12,10 +12,11 @@
         "aftonbladet",
         "di",
         "tv4",
-        "dn"
+        "dn",
+        "sydsvenskan"
       ],
       "first_published_at": "2026-12-08T16:48:09+01:00",
-      "last_published_at": "2026-12-08T17:19:11+01:00",
+      "last_published_at": "2026-12-08T17:49:36+01:00",
       "lead": {
         "id": "68b1fe159414",
         "schema_version": 1,
@@ -43,6 +44,18 @@
         }
       },
       "items": [
+        {
+          "id": "c43c90528d88",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/liberalerna-utesluter-tidigare-partiledare",
+          "published_at": "2026-12-08T17:49:36+01:00",
+          "sv": {
+            "title": "Liberalerna utesluter tidigare partiledare"
+          },
+          "en": {
+            "title": "The Liberals expel former party leader"
+          }
+        },
         {
           "id": "844c4fc8c32a",
           "source": "dn",
@@ -1542,6 +1555,168 @@
       ]
     },
     {
+      "id": "9a743c4a73ef",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sr"
+      ],
+      "first_published_at": "2026-12-08T14:59:37+01:00",
+      "last_published_at": "2026-12-08T17:49:16+01:00",
+      "lead": {
+        "id": "9a743c4a73ef",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark",
+        "guid": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark?utm_medium=rss",
+        "published_at": "2026-12-08T14:59:37+01:00",
+        "fetched_at": "2026-12-08T15:01:22+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Svensk döms till livstid i Danmark",
+          "summary": "Två män, varav en svensk medborgare, döms till livstids fängelse för att ha rekryterat unga svenskar…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Swede sentenced to life in Denmark",
+          "summary": "Two men, one of them a Swedish citizen, are sentenced to life imprisonment for recruiting young Swedes…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T15:01:32+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "93a9f880335c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/OyQ90A/svensk-man-doms-till-livstids-fangelse-i-danmark-har-rekryterat-unga-for-morduppdrag",
+          "published_at": "2026-12-08T17:49:16+01:00",
+          "sv": {
+            "title": "Svensk döms till livstid – rekryterade för mord"
+          },
+          "en": {
+            "title": "Swede sentenced to life – recruited for murder"
+          }
+        },
+        {
+          "id": "44a291c9e64a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9358489",
+          "published_at": "2026-12-08T16:08:00+01:00",
+          "sv": {
+            "title": "Svensk döms till livstid i Danmark – rekryterade skyttar"
+          },
+          "en": {
+            "title": "Swede sentenced to life in Denmark – recruited shooters"
+          }
+        },
+        {
+          "id": "6fb2242a5649",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80949",
+          "published_at": "2026-12-08T15:05:46+01:00",
+          "sv": {
+            "title": "Svensk döms till livstid i Danmark"
+          },
+          "en": {
+            "title": "Swede sentenced to life in Denmark"
+          }
+        },
+        {
+          "id": "9a743c4a73ef",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark",
+          "published_at": "2026-12-08T14:59:37+01:00",
+          "sv": {
+            "title": "Svensk döms till livstid i Danmark"
+          },
+          "en": {
+            "title": "Swede sentenced to life in Denmark"
+          }
+        }
+      ]
+    },
+    {
+      "id": "368757fd7115",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-08T17:21:20+01:00",
+      "last_published_at": "2026-12-08T17:47:58+01:00",
+      "lead": {
+        "id": "368757fd7115",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/Vxq8JW/megaspeed-anklagas-for-smuggling-av-nvidia-chip",
+        "guid": "https://www.svd.se/a/Vxq8JW/megaspeed-anklagas-for-smuggling-av-nvidia-chip?utm_medium=rss",
+        "published_at": "2026-12-08T17:21:20+01:00",
+        "fetched_at": "2026-12-08T17:31:04+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Megaspeed anklagas för smuggling av Nvidia-chip",
+          "summary": "En kines som arbetade på uppdrag av Singaporebaserade företaget Megaspeed, som var en av techjätten…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Megaspeed charged with smuggling Nvidia chips",
+          "summary": "A Chinese national working on behalf of Singapore-based Megaspeed, one of tech giant Nvidia…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T17:31:13+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8b651bc41f81",
+          "source": "di",
+          "url": "https://www.di.se/live/nvidia-faller-megaspeed-anklagas-for-chipsmuggling",
+          "published_at": "2026-12-08T17:47:58+01:00",
+          "sv": {
+            "title": "Nvidia faller – Megaspeed anklagas för chipsmuggling"
+          },
+          "en": {
+            "title": "Nvidia falls – Megaspeed accused of chip smuggling"
+          }
+        },
+        {
+          "id": "51ae36162e71",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/megaspeed-anklagas-for-smuggling-av-nvidia-chip",
+          "published_at": "2026-12-08T17:21:31+01:00",
+          "sv": {
+            "title": "Megaspeed anklagas för smuggling av Nvidia-chip"
+          },
+          "en": {
+            "title": "Megaspeed charged with smuggling Nvidia chips"
+          }
+        },
+        {
+          "id": "368757fd7115",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Vxq8JW/megaspeed-anklagas-for-smuggling-av-nvidia-chip",
+          "published_at": "2026-12-08T17:21:20+01:00",
+          "sv": {
+            "title": "Megaspeed anklagas för smuggling av Nvidia-chip"
+          },
+          "en": {
+            "title": "Megaspeed charged with smuggling Nvidia chips"
+          }
+        }
+      ]
+    },
+    {
       "id": "beda77fc10f3",
       "source_count": 3,
       "sources": [
@@ -1718,81 +1893,6 @@
       ]
     },
     {
-      "id": "9a743c4a73ef",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sr"
-      ],
-      "first_published_at": "2026-12-08T14:59:37+01:00",
-      "last_published_at": "2026-12-08T16:08:00+01:00",
-      "lead": {
-        "id": "9a743c4a73ef",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark",
-        "guid": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark?utm_medium=rss",
-        "published_at": "2026-12-08T14:59:37+01:00",
-        "fetched_at": "2026-12-08T15:01:22+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Svensk döms till livstid i Danmark",
-          "summary": "Två män, varav en svensk medborgare, döms till livstids fängelse för att ha rekryterat unga svenskar…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Swede sentenced to life in Denmark",
-          "summary": "Two men, one of them a Swedish citizen, are sentenced to life imprisonment for recruiting young Swedes…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T15:01:32+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "44a291c9e64a",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9358489",
-          "published_at": "2026-12-08T16:08:00+01:00",
-          "sv": {
-            "title": "Svensk döms till livstid i Danmark – rekryterade skyttar"
-          },
-          "en": {
-            "title": "Swede sentenced to life in Denmark – recruited shooters"
-          }
-        },
-        {
-          "id": "6fb2242a5649",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80949",
-          "published_at": "2026-12-08T15:05:46+01:00",
-          "sv": {
-            "title": "Svensk döms till livstid i Danmark"
-          },
-          "en": {
-            "title": "Swede sentenced to life in Denmark"
-          }
-        },
-        {
-          "id": "9a743c4a73ef",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark",
-          "published_at": "2026-12-08T14:59:37+01:00",
-          "sv": {
-            "title": "Svensk döms till livstid i Danmark"
-          },
-          "en": {
-            "title": "Swede sentenced to life in Denmark"
-          }
-        }
-      ]
-    },
-    {
       "id": "54c1c52cda63",
       "source_count": 3,
       "sources": [
@@ -1939,6 +2039,93 @@
           },
           "en": {
             "title": "Budget deadlock: withdraw Ukraine aid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7f6c2dad399a",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-08T12:04:00+01:00",
+      "last_published_at": "2026-12-08T12:39:11+01:00",
+      "lead": {
+        "id": "7f6c2dad399a",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9357909",
+        "guid": "rss:sr.se/article/9357909",
+        "published_at": "2026-12-08T12:04:00+01:00",
+        "fetched_at": "2026-12-08T12:15:47+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Tysk delstat kan få regeringschef från ytterhögern",
+          "summary": "I dag kan en delstat i Tyskland för första gången sedan krigsslutet få en regeringschef från ytterhögern. Det var i september som ytterhögerpartiet AfD vann valet i delstaten Sachsen-Anhalt, under ledning av Ulrich Siegmund.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "German state may get far-right head of government",
+          "summary": "Today a German state could for the first time since the end of the war get a far-right head of government. In September the far-right party AfD won the election in the state of Saxony-Anhalt, led by Ulrich Siegmund."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T12:15:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e483e15a36cb",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/yzRjAr/afd-tar-makten-i-tysk-delstat",
+          "published_at": "2026-12-08T12:39:11+01:00",
+          "sv": {
+            "title": "AFD tar makten i tysk delstat – första gången hittills"
+          },
+          "en": {
+            "title": "AfD takes power in German state – first time so far"
+          }
+        },
+        {
+          "id": "6627b931d1ee",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80946",
+          "published_at": "2026-12-08T12:38:40+01:00",
+          "sv": {
+            "title": "Siegmund vald till delstatschef"
+          },
+          "en": {
+            "title": "Siegmund elected state premier"
+          }
+        },
+        {
+          "id": "8e7a22427c70",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357981",
+          "published_at": "2026-12-08T12:35:00+01:00",
+          "sv": {
+            "title": "Ulrich Siegmund AFD:s första regeringschef i en tysk delstat"
+          },
+          "en": {
+            "title": "Ulrich Siegmund the AFD's first head of government in a German state"
+          }
+        },
+        {
+          "id": "7f6c2dad399a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357909",
+          "published_at": "2026-12-08T12:04:00+01:00",
+          "sv": {
+            "title": "Tysk delstat kan få regeringschef från ytterhögern"
+          },
+          "en": {
+            "title": "German state may get far-right head of government"
           }
         }
       ]
@@ -2246,139 +2433,64 @@
       ]
     },
     {
-      "id": "c6c656ed9d15",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-08T06:00:12+01:00",
-      "last_published_at": "2026-12-08T06:00:18+01:00",
-      "lead": {
-        "id": "c6c656ed9d15",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/dJl2Q1/ivo-varden-missbedomer-riskerna-for-sjalvmord",
-        "guid": "https://www.aftonbladet.se/nyheter/a/dJl2Q1/ivo-varden-missbedomer-riskerna-for-sjalvmord?utm_medium=rss",
-        "published_at": "2026-12-08T06:00:12+01:00",
-        "fetched_at": "2026-12-08T06:01:14+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/4a7691e4-9320-3a79-8f48-21c54bf4aabf?format=auto&s=84c76c5e75e3e2526cf7127a7e680a5a8cd380ab&w=1000",
-        "sv": {
-          "title": "Ivo: Vården missbedömer riskerna för självmord",
-          "summary": "Bristfälliga bedömningar av suicidrisk och närstående som inte har involverats.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "IVO: Healthcare misjudges suicide risks",
-          "summary": "Deficient assessments of suicide risk and relatives who have not been involved."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T06:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "532308a1d99f",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/ivo-varden-missbedomer-riskerna-for-sjalvmord",
-          "published_at": "2026-12-08T06:00:18+01:00",
-          "sv": {
-            "title": "Ivo: Vården missbedömer riskerna för självmord"
-          },
-          "en": {
-            "title": "IVO: Healthcare misjudges suicide risks"
-          }
-        },
-        {
-          "id": "8d063a6a6945",
-          "source": "svd",
-          "url": "https://www.svd.se/a/z0g1wK/ivo-varden-missbedomer-riskerna-for-sjalvmord",
-          "published_at": "2026-12-08T06:00:13+01:00",
-          "sv": {
-            "title": "Ivo: Vården missbedömer riskerna för självmord"
-          },
-          "en": {
-            "title": "IVO: Healthcare misjudges suicide risks"
-          }
-        },
-        {
-          "id": "c6c656ed9d15",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/dJl2Q1/ivo-varden-missbedomer-riskerna-for-sjalvmord",
-          "published_at": "2026-12-08T06:00:12+01:00",
-          "sv": {
-            "title": "Ivo: Vården missbedömer riskerna för självmord"
-          },
-          "en": {
-            "title": "IVO: Healthcare misjudges suicide risks"
-          }
-        }
-      ]
-    },
-    {
-      "id": "368757fd7115",
+      "id": "999c43b65fff",
       "source_count": 2,
       "sources": [
-        "svd",
-        "sydsvenskan"
+        "dn",
+        "aftonbladet"
       ],
-      "first_published_at": "2026-12-08T17:21:20+01:00",
-      "last_published_at": "2026-12-08T17:21:31+01:00",
+      "first_published_at": "2026-12-08T11:41:38+01:00",
+      "last_published_at": "2026-12-08T17:49:34+01:00",
       "lead": {
-        "id": "368757fd7115",
+        "id": "999c43b65fff",
         "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/Vxq8JW/megaspeed-anklagas-for-smuggling-av-nvidia-chip",
-        "guid": "https://www.svd.se/a/Vxq8JW/megaspeed-anklagas-for-smuggling-av-nvidia-chip?utm_medium=rss",
-        "published_at": "2026-12-08T17:21:20+01:00",
-        "fetched_at": "2026-12-08T17:31:04+01:00",
-        "category": "world",
+        "source": "dn",
+        "url": "https://www.dn.se/sverige/henrik-vinge-det-slutade-precis-som-vi-ville",
+        "guid": "https://www.dn.se/sverige/henrik-vinge-det-slutade-precis-som-vi-ville/",
+        "published_at": "2026-12-08T11:41:38+01:00",
+        "fetched_at": "2026-12-08T11:45:48+01:00",
+        "category": "politics",
+        "image_url": "https://static.bonniernews.se/ba/56047ef8-7f32-4cd1-bc51-7184e39970b1.jpeg?io=1&width=1000",
         "sv": {
-          "title": "Megaspeed anklagas för smuggling av Nvidia-chip",
-          "summary": "En kines som arbetade på uppdrag av Singaporebaserade företaget Megaspeed, som var en av techjätten…",
+          "title": "Henrik Vinge: ”Det slutade precis som vi ville”",
+          "summary": "En majoritet i riksdagen ställer sig bakom förslaget till statsbudget för nästa år. – Det slutade precis som vi ville, säger Henrik Vinge (SD).",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Megaspeed charged with smuggling Nvidia chips",
-          "summary": "A Chinese national working on behalf of Singapore-based Megaspeed, one of tech giant Nvidia…"
+          "title": "Henrik Vinge: \"It ended exactly as we wanted\"",
+          "summary": "A majority in the Riksdag backs the proposed state budget for next year. – It ended exactly as we wanted, says Henrik Vinge (SD)."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T17:31:13+01:00"
+          "translated_at": "2026-12-08T11:45:57+01:00"
         }
       },
       "items": [
         {
-          "id": "51ae36162e71",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/megaspeed-anklagas-for-smuggling-av-nvidia-chip",
-          "published_at": "2026-12-08T17:21:31+01:00",
+          "id": "0c242f6348a5",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/PvRxop/splittring-i-c-gladje-i-sd-precis-som-vi-ville",
+          "published_at": "2026-12-08T17:49:34+01:00",
           "sv": {
-            "title": "Megaspeed anklagas för smuggling av Nvidia-chip"
+            "title": "Splittring i C – glädje i SD: ”Precis som vi ville”"
           },
           "en": {
-            "title": "Megaspeed charged with smuggling Nvidia chips"
+            "title": "Split in the Centre Party – joy in the Sweden Democrats: \"Just as we wanted\""
           }
         },
         {
-          "id": "368757fd7115",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Vxq8JW/megaspeed-anklagas-for-smuggling-av-nvidia-chip",
-          "published_at": "2026-12-08T17:21:20+01:00",
+          "id": "999c43b65fff",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/henrik-vinge-det-slutade-precis-som-vi-ville",
+          "published_at": "2026-12-08T11:41:38+01:00",
           "sv": {
-            "title": "Megaspeed anklagas för smuggling av Nvidia-chip"
+            "title": "Henrik Vinge: ”Det slutade precis som vi ville”"
           },
           "en": {
-            "title": "Megaspeed charged with smuggling Nvidia chips"
+            "title": "Henrik Vinge: \"It ended exactly as we wanted\""
           }
         }
       ]
@@ -2641,80 +2753,6 @@
           },
           "en": {
             "title": "Sandvik products have continued to be imported into Russia"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7f6c2dad399a",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "svd"
-      ],
-      "first_published_at": "2026-12-08T12:04:00+01:00",
-      "last_published_at": "2026-12-08T12:38:40+01:00",
-      "lead": {
-        "id": "7f6c2dad399a",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9357909",
-        "guid": "rss:sr.se/article/9357909",
-        "published_at": "2026-12-08T12:04:00+01:00",
-        "fetched_at": "2026-12-08T12:15:47+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Tysk delstat kan få regeringschef från ytterhögern",
-          "summary": "I dag kan en delstat i Tyskland för första gången sedan krigsslutet få en regeringschef från ytterhögern. Det var i september som ytterhögerpartiet AfD vann valet i delstaten Sachsen-Anhalt, under ledning av Ulrich Siegmund.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "German state may get far-right head of government",
-          "summary": "Today a German state could for the first time since the end of the war get a far-right head of government. In September the far-right party AfD won the election in the state of Saxony-Anhalt, led by Ulrich Siegmund."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T12:15:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6627b931d1ee",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80946",
-          "published_at": "2026-12-08T12:38:40+01:00",
-          "sv": {
-            "title": "Siegmund vald till delstatschef"
-          },
-          "en": {
-            "title": "Siegmund elected state premier"
-          }
-        },
-        {
-          "id": "8e7a22427c70",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357981",
-          "published_at": "2026-12-08T12:35:00+01:00",
-          "sv": {
-            "title": "Ulrich Siegmund AFD:s första regeringschef i en tysk delstat"
-          },
-          "en": {
-            "title": "Ulrich Siegmund the AFD's first head of government in a German state"
-          }
-        },
-        {
-          "id": "7f6c2dad399a",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357909",
-          "published_at": "2026-12-08T12:04:00+01:00",
-          "sv": {
-            "title": "Tysk delstat kan få regeringschef från ytterhögern"
-          },
-          "en": {
-            "title": "German state may get far-right head of government"
           }
         }
       ]
