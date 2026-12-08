@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T13:15:59+01:00",
+  "generated_at": "2026-12-08T14:15:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "aa75773a0dd3",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=425813c0-4213-40a2-856f-90140f5bbd99",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=425813c0-4213-40a2-856f-90140f5bbd99",
+      "published_at": "2026-12-08T14:04:41+01:00",
+      "fetched_at": "2026-12-08T14:15:47+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Carl-Oskar Bohlins ursäkt",
+        "summary": "Uttalandet uppmärksammades i Danmark",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Carl-Oskar Bohlin's apology",
+        "summary": "The statement attracted attention in Denmark"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T14:15:54+01:00"
+      }
+    },
     {
       "id": "a6b514312453",
       "schema_version": 1,
@@ -103,6 +129,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T12:31:06+01:00"
+      }
+    },
+    {
+      "id": "b77a499b22f6",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/klimat/a/4E1Ak9/ohelig-allians-kor-over-regeringen-om-fisket",
+      "guid": "https://www.aftonbladet.se/nyheter/klimat/a/4E1Ak9/ohelig-allians-kor-over-regeringen-om-fisket?utm_medium=rss",
+      "published_at": "2026-12-08T12:23:44+01:00",
+      "fetched_at": "2026-12-08T14:15:47+01:00",
+      "category": "politics",
+      "image_url": "https://akamai.vgc.no/v2/images/4ec18eda-cfde-3faa-808f-111ef49128ce?format=auto&s=2e745db2998cbd1968daceee61dd1ea53fc6e170&w=1000",
+      "sv": {
+        "title": "Ohelig allians kör över regeringen om fisket",
+        "summary": "Pressas flytta ut trålgränsen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Unholy alliance overrides the government on fishing",
+        "summary": "Pressured to move out the trawl limit"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T14:15:54+01:00"
       }
     },
     {
@@ -5350,60 +5403,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T18:15:58+01:00"
-      }
-    },
-    {
-      "id": "7831a6ef817c",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/nya-klimatministern-maste-samarbeta-med-alla-partier",
-      "guid": "https://www.dn.se/sverige/nya-klimatministern-maste-samarbeta-med-alla-partier/",
-      "published_at": "2026-12-04T18:02:07+01:00",
-      "fetched_at": "2026-12-04T18:15:49+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/78a09581-88f1-404e-80d7-62e019a77d59.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Nya klimatministern: Måste samarbeta med alla partier",
-        "summary": "Utsläppen ska minska snabbare med den nya regeringen, lovar Ulf Kristersson. Men SD har redan sagt nej till hans första budget och angett klimatpolitiken som skäl. – Jag kommer att behöva samarbeta med alla partier, säger nya klimatministern Emma Ytterell (C).",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New climate minister: Must cooperate with all parties",
-        "summary": "Emissions are to fall faster under the new government, promises Ulf Kristersson. But the Sweden Democrats have already said no to his first budget and cited climate policy as the reason. \"I will need to cooperate with all parties,\" says new climate minister Emma Ytterell (C)."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T18:15:58+01:00"
-      }
-    },
-    {
-      "id": "da67ea523427",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/tomas-ramberg-ingen-fredspipa-om-energin",
-      "guid": "https://www.dn.se/sverige/tomas-ramberg-ingen-fredspipa-om-energin/",
-      "published_at": "2026-12-04T18:00:57+01:00",
-      "fetched_at": "2026-12-04T18:01:21+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/29b81fe7-5805-4d61-9011-a67f24dc7820.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Tomas Ramberg: Ingen fredspipa om energin",
-        "summary": "Det finns en lucka i Ulf Kristerssons regeringsförklaring. Trots försäkringar om att vara en ”samarbetsregering” har ett viktigt löfte om samarbete lyfts bort. Genom att utse Carl-Oskar Bohlin till energiminister signalerar regeringen fortsatt konflikt i energipolitiken.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Tomas Ramberg: No peace pipe on energy",
-        "summary": "There is a gap in Ulf Kristersson's government declaration. Despite assurances of being a \"cooperation government\", an important promise of cooperation has been removed. By appointing Carl-Oskar Bohlin as energy minister, the government signals continued conflict in energy policy."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T18:01:28+01:00"
       }
     }
   ]
