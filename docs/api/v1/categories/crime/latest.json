@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T07:15:52+01:00",
+  "generated_at": "2026-12-08T07:45:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "874808eb52cb",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=63cc416c-38e1-4132-a5b6-abd2bbfc1d0c",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=63cc416c-38e1-4132-a5b6-abd2bbfc1d0c",
+      "published_at": "2026-12-08T07:32:07+01:00",
+      "fetched_at": "2026-12-08T07:45:45+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Skickade AI-video – greps",
+        "summary": "Man misstänks för hot och psykiskt våld",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Sent AI video – arrested",
+        "summary": "A man is suspected of threats and psychological violence"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T07:45:50+01:00"
+      }
+    },
     {
       "id": "f1fe42bbe665",
       "schema_version": 1,
@@ -5407,33 +5433,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T15:31:14+01:00"
-      }
-    },
-    {
-      "id": "68acece3b0f4",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/man-i-40-arsaldern-gripen-for-att-ha-valdtagit-flicka-i-malmo",
-      "guid": "5f5142ca-dcbe-4844-bad0-8e99eb81a00f",
-      "published_at": "2026-12-04T14:00:00+01:00",
-      "fetched_at": "2026-12-04T14:01:19+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/cc0b42e9-1bbc-4bfb-be6d-d952ca09df62.jpeg?width=600",
-      "sv": {
-        "title": "Man i 40-årsåldern gripen för att ha våldtagit flicka i Malmö",
-        "summary": "Polisen slog till mot en lägenhet på Nydala under torsdagen och grep en man i 40-årsåldern. Han misstänks för grov våldtäkt mot en tonårsflicka. – Den stora åldersskillnaden gör att vi ser det som grovt, säger åklagare Nan Kinnander.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Man in his 40s arrested for raping girl in Malmö",
-        "summary": "Police raided an apartment in Nydala on Thursday and arrested a man in his 40s. He is suspected of aggravated rape of a teenage girl. \"The large age difference means we see it as aggravated,\" says prosecutor Nan Kinnander."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T14:01:24+01:00"
       }
     }
   ]
