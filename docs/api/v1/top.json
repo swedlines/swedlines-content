@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:01:23+01:00",
+  "generated_at": "2026-12-08T04:15:52+01:00",
   "count": 30,
   "stories": [
     {
@@ -2184,6 +2184,68 @@
       ]
     },
     {
+      "id": "54c1c52cda63",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-08T03:39:00+01:00",
+      "last_published_at": "2026-12-08T04:01:51+01:00",
+      "lead": {
+        "id": "54c1c52cda63",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9357929",
+        "guid": "rss:sr.se/article/9357929",
+        "published_at": "2026-12-08T03:39:00+01:00",
+        "fetched_at": "2026-12-08T03:45:42+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Misstänkt kinesisk spion gripen i Australien",
+          "summary": "Polis i Australien har gripit en misstänkt kinesisk spion i Sydney under tisdagsmorgonen. Den 40-åriga mannen, en australisk medborgare född i Kina, anklagas ha spionerat på höga regeringstjänstemän, religiösa ledare och demokratiaktivister från Hongkong.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Suspected Chinese spy arrested in Australia",
+          "summary": "Police in Australia arrested a suspected Chinese spy in Sydney on Tuesday morning. The 40-year-old man, an Australian citizen born in China, is accused of spying on senior government officials, religious leaders and pro-democracy activists from Hong Kong."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T03:45:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0b208f050e4d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/6Pz788/misstanks-spionerat-for-kina-man-gripen-i-sydney",
+          "published_at": "2026-12-08T04:01:51+01:00",
+          "sv": {
+            "title": "Misstänks spionerat för Kina – man gripen i Sydney"
+          },
+          "en": {
+            "title": "Suspected of spying for China – man arrested in Sydney"
+          }
+        },
+        {
+          "id": "54c1c52cda63",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357929",
+          "published_at": "2026-12-08T03:39:00+01:00",
+          "sv": {
+            "title": "Misstänkt kinesisk spion gripen i Australien"
+          },
+          "en": {
+            "title": "Suspected Chinese spy arrested in Australia"
+          }
+        }
+      ]
+    },
+    {
       "id": "dbb331f02b82",
       "source_count": 2,
       "sources": [
@@ -2933,69 +2995,6 @@
           },
           "en": {
             "title": "C leader's shirt sold to political opponent"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c6155debcbc5",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-07T16:09:08+01:00",
-      "last_published_at": "2026-12-07T16:14:33+01:00",
-      "lead": {
-        "id": "c6155debcbc5",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/g3WGyk/iran-khamenei-tillater-inte-samtal-om-karnavtal",
-        "guid": "https://www.aftonbladet.se/nyheter/a/g3WGyk/iran-khamenei-tillater-inte-samtal-om-karnavtal?utm_medium=rss",
-        "published_at": "2026-12-07T16:09:08+01:00",
-        "fetched_at": "2026-12-07T16:15:50+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/d7d71944-5426-3d95-91ba-a979fdad09c9?format=auto&s=25d6c1f31b3625e51b4385ebb92f0ae760a42328&w=1000",
-        "sv": {
-          "title": "Iran: Khamenei tillåter inte samtal om kärnavtal",
-          "summary": "Irans högste ledare aytalloa Mojtaba Khamenei har inte gett grönt ljus för förhandlingar om landets…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Iran: Khamenei does not allow talks on nuclear deal",
-          "summary": "Iran's supreme leader, Ayatollah Mojtaba Khamenei, has not given the green light for negotiations on the country's…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T16:15:58+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "4e27f3002f82",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/iran-khamenei-avvisar-samtal-om-karnavtal",
-          "published_at": "2026-12-07T16:14:33+01:00",
-          "sv": {
-            "title": "Iran: Khamenei avvisar samtal om kärnavtal"
-          },
-          "en": {
-            "title": "Iran: Khamenei rejects talks on nuclear deal"
-          }
-        },
-        {
-          "id": "c6155debcbc5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/g3WGyk/iran-khamenei-tillater-inte-samtal-om-karnavtal",
-          "published_at": "2026-12-07T16:09:08+01:00",
-          "sv": {
-            "title": "Iran: Khamenei tillåter inte samtal om kärnavtal"
-          },
-          "en": {
-            "title": "Iran: Khamenei does not allow talks on nuclear deal"
           }
         }
       ]
