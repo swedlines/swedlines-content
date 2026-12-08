@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-08T18:01:37+01:00",
+  "generated_at": "2026-12-08T19:01:25+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ab70d997a0d3",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/67QGZqbPcx3Ugr4k2Pman1/haer-skrattar-vilma-andersson-med-kollegorna-dagen-efter-mordet",
+      "guid": "67QGZqbPcx3Ugr4k2Pman1",
+      "published_at": "2026-12-08T18:52:05+01:00",
+      "fetched_at": "2026-12-08T19:01:13+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Inrikes"
+      ],
+      "sv": {
+        "title": "Här skrattar Vilma Andersson med kollegorna – dagen efter mordet",
+        "summary": "Se nya filmerna från polisens spaningsinsats",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Here Vilma Andersson laughs with colleagues – the day after the murder",
+        "summary": "See new films from the police search operation"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T19:01:18+01:00"
+      }
+    },
     {
       "id": "c7d3a373d36b",
       "schema_version": 1,
@@ -5744,35 +5773,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T11:01:24+01:00"
-      }
-    },
-    {
-      "id": "01666671e59c",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1I7iDW2YGP6AfjnaRPEblu/i-dag-chockhoejs-bensin-och-diesel-skattesaenkning-borta",
-      "guid": "1I7iDW2YGP6AfjnaRPEblu",
-      "published_at": "2026-12-01T07:08:46+01:00",
-      "fetched_at": "2026-12-01T07:13:20+01:00",
-      "category": "economy",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "I dag chockhöjs bensin och diesel – skattesänkning borta",
-        "summary": "I somras införde Tidöpartierna en tillfällig skattesänkning på bensin och diesel med tre kronor per liter. Rabatten skulle löpa första juli till 30 november. Det innebär att den togs bort vid midnatt, och att det nu är tre kronor dyrare för varje liter man tankar i bilen.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Petrol and diesel prices jump today as tax cut ends",
-        "summary": "Over the summer, the Tidö Agreement parties introduced a temporary tax cut on petrol and diesel of three kronor per litre. The discount was to run from 1 July to 30 November. It was removed at midnight, meaning every litre you fill up in the car now costs three kronor more."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T07:13:25+01:00"
       }
     }
   ]
