@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T17:31:18+01:00",
+  "generated_at": "2026-12-08T17:45:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "61f77b7149d8",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9358575",
+      "guid": "rss:sr.se/article/9358575",
+      "published_at": "2026-12-08T17:39:00+01:00",
+      "fetched_at": "2026-12-08T17:45:45+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Malers: ”Tydligt steg för att begränsa Hizbollahs makt”",
+        "summary": "I Libanon växer ilskan mot regeringens försök att minska Iranstödda Hizbollahs inflytande. Efter över en vecka av protester har fler än 115 soldater och poliser skadats.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Malers: \"Clear step to limit Hizbollah's power\"",
+        "summary": "In Lebanon, anger is growing over the government's attempts to reduce the influence of Iran-backed Hizbollah. After more than a week of protests, more than 115 soldiers and police officers have been injured."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T17:45:54+01:00"
+      }
+    },
     {
       "id": "51ae36162e71",
       "schema_version": 1,
@@ -5339,32 +5365,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T07:45:54+01:00"
-      }
-    },
-    {
-      "id": "51599f7a5e6c",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/utrikes/surfare-befaras-dod-efter-hajattack-i-australien-btsln4",
-      "guid": "https://www.svt.se/nyheter/utrikes/surfare-befaras-dod-efter-hajattack-i-australien-btsln4",
-      "published_at": "2026-12-06T07:03:06+01:00",
-      "fetched_at": "2026-12-06T07:15:37+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Surfare befaras död efter hajattack i Australien",
-        "summary": "En surfare bedöms ha dödats av en haj i östra Australien under söndagen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Surfer feared dead after shark attack in Australia",
-        "summary": "A surfer is believed to have been killed by a shark in eastern Australia on Sunday."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T07:15:45+01:00"
       }
     }
   ]
