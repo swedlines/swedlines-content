@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T23:01:19+01:00",
+  "generated_at": "2026-12-08T23:15:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6eed9a202ca6",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/attack-mot-kiev",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/attack-mot-kiev",
+      "published_at": "2026-12-08T23:10:06+01:00",
+      "fetched_at": "2026-12-08T23:15:46+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Kiev under attack",
+        "summary": "Expressen på plats: ”Går extremt snabbt”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Kiev under attack",
+        "summary": "Expressen on the spot: \"Goes extremely fast\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T23:15:50+01:00"
+      }
+    },
     {
       "id": "c72232744599",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T13:01:18+01:00"
-      }
-    },
-    {
-      "id": "93849f2ebf0c",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/livsstil/halsa/micaela-41-sokte-vard--15-ganger-kunde-dott-av-lakarmiss",
-      "guid": "https://www.expressen.se/livsstil/halsa/micaela-41-sokte-vard--15-ganger-kunde-dott-av-lakarmiss/",
-      "published_at": "2026-12-05T12:01:54+01:00",
-      "fetched_at": "2026-12-05T12:15:46+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Micaela, 41, sökte vård 15 gånger – kunde dött av läkarmiss",
-        "summary": "Micaela, 41, sökte vård ett 15-tal gånger för svåra ryggsmärtor, kräkningar och halsbränna. Men blev misstrodd gång på gång: – Läkaren som räddade mitt liv, sade: Hade det gått en timme till så hade mitt hjärta slutat slå. Här hittar du mer om medicin, hälsa och forskning!",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Micaela, 41, sought care 15 times – could have died from medical error",
-        "summary": "Micaela, 41, sought care some 15 times for severe back pain, vomiting and heartburn. But she was disbelieved again and again: – The doctor who saved my life said: If another hour had passed, my heart would have stopped beating. Here you can find more about medicine, health and research!"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T12:15:52+01:00"
       }
     }
   ]
