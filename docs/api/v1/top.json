@@ -1,7 +1,143 @@
 {
-  "generated_at": "2026-12-08T08:15:55+01:00",
-  "count": 29,
+  "generated_at": "2026-12-08T08:31:05+01:00",
+  "count": 28,
   "stories": [
+    {
+      "id": "fe8af5712403",
+      "source_count": 7,
+      "sources": [
+        "svd",
+        "sr",
+        "aftonbladet",
+        "tv4",
+        "di",
+        "dn",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-07T23:27:03+01:00",
+      "last_published_at": "2026-12-08T06:04:48+01:00",
+      "lead": {
+        "id": "fe8af5712403",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80932",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80932&utm_medium=rss",
+        "published_at": "2026-12-07T23:27:03+01:00",
+        "fetched_at": "2026-12-07T23:31:00+01:00",
+        "category": "science_tech",
+        "sv": {
+          "title": "Se första bilden från Nasas nya superteleskop"
+        },
+        "en": {
+          "title": "See the first image from NASA's new super telescope"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-07T23:31:05+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "72b7475d3310",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/nasa-har-slappt-unika-rymdbilder",
+          "published_at": "2026-12-08T06:04:48+01:00",
+          "sv": {
+            "title": "Nasa har släppt unika rymdbilder"
+          },
+          "en": {
+            "title": "Nasa has released unique space images"
+          }
+        },
+        {
+          "id": "f6e746881f1f",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/nasa-har-slappt-unika-rymdbilder",
+          "published_at": "2026-12-08T05:29:49+01:00",
+          "sv": {
+            "title": "Nasa har släppt unika rymdbilder"
+          },
+          "en": {
+            "title": "Nasa releases unique space images"
+          }
+        },
+        {
+          "id": "428637155992",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/nasa-har-slappt-unika-rymdbilder",
+          "published_at": "2026-12-08T05:18:35+01:00",
+          "sv": {
+            "title": "Nasa har släppt unika rymdbilder"
+          },
+          "en": {
+            "title": "Nasa releases unique space images"
+          }
+        },
+        {
+          "id": "9e21206a0136",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261208-usanasa1-fddaf461/nasa-har-slappt-unika-rymdbilder",
+          "published_at": "2026-12-08T02:42:57+01:00",
+          "sv": {
+            "title": "Nasa har släppt unika rymdbilder"
+          },
+          "en": {
+            "title": "Nasa has released unique space images"
+          }
+        },
+        {
+          "id": "34008351ce58",
+          "source": "svd",
+          "url": "https://www.svd.se/a/mMB4vO/nasa-har-slappt-unika-rymdbilder",
+          "published_at": "2026-12-08T02:42:56+01:00",
+          "sv": {
+            "title": "Nasa har släppt unika rymdbilder"
+          },
+          "en": {
+            "title": "NASA has released unique space images"
+          }
+        },
+        {
+          "id": "1cb4080ff6bd",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/PvRAO7/nasa-har-slappt-unika-rymdbilder",
+          "published_at": "2026-12-08T02:42:56+01:00",
+          "sv": {
+            "title": "Nasa har släppt unika rymdbilder"
+          },
+          "en": {
+            "title": "NASA has released unique space images"
+          }
+        },
+        {
+          "id": "60b07e5b87d2",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357926",
+          "published_at": "2026-12-08T01:46:00+01:00",
+          "sv": {
+            "title": "Nasa släpper bilder från nytt rymdteleskop"
+          },
+          "en": {
+            "title": "Nasa releases images from new space telescope"
+          }
+        },
+        {
+          "id": "fe8af5712403",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80932",
+          "published_at": "2026-12-07T23:27:03+01:00",
+          "sv": {
+            "title": "Se första bilden från Nasas nya superteleskop"
+          },
+          "en": {
+            "title": "See the first image from NASA's new super telescope"
+          }
+        }
+      ]
+    },
     {
       "id": "952cc7d886b5",
       "source_count": 7,
@@ -214,181 +350,6 @@
       ]
     },
     {
-      "id": "40a7ebd8e0de",
-      "source_count": 7,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "expressen",
-        "sr",
-        "sydsvenskan",
-        "tv4",
-        "dn"
-      ],
-      "first_published_at": "2026-12-07T15:55:07+01:00",
-      "last_published_at": "2026-12-07T20:19:24+01:00",
-      "lead": {
-        "id": "40a7ebd8e0de",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/g3WGJ5/brattasdomd-slapps-ur-haktet",
-        "guid": "https://www.aftonbladet.se/nyheter/a/g3WGJ5/brattasdomd-slapps-ur-haktet?utm_medium=rss",
-        "published_at": "2026-12-07T15:55:07+01:00",
-        "fetched_at": "2026-12-07T16:01:16+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Brattåsdömd släpps ur häktet",
-          "summary": "Den 45-årige man som tidigare fällts till 14 års fängelse för medhjälp till dubbelmordet i Brattås…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Brattås convict released from remand",
-          "summary": "The 45-year-old man previously sentenced to 14 years in prison for aiding the 2005 double murder in Brattås…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T16:01:26+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0c1a2bb01827",
-          "source": "svd",
-          "url": "https://www.svd.se/a/oMAQxj/brattasfallet-45-aringen-slapps-fri-nytt-dna-spar-hittat",
-          "published_at": "2026-12-07T20:19:24+01:00",
-          "sv": {
-            "title": "Brattåsdömd släpps: ”Tyder på frikännande”"
-          },
-          "en": {
-            "title": "Brattå convict released: \"Suggests acquittal\""
-          }
-        },
-        {
-          "id": "4e130e51ca4e",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/johan-jacobsson-slapps-pa-fri-fot",
-          "published_at": "2026-12-07T16:42:38+01:00",
-          "sv": {
-            "title": "Johan Jacobsson släpps på fri fot"
-          },
-          "en": {
-            "title": "Johan Jacobsson released from custody"
-          }
-        },
-        {
-          "id": "328a7aee81b3",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/brattasdomd-slappt-ur-haktet",
-          "published_at": "2026-12-07T16:39:34+01:00",
-          "sv": {
-            "title": "Brattåsdömd släppt ur häktet"
-          },
-          "en": {
-            "title": "Brattås convict released from remand"
-          }
-        },
-        {
-          "id": "3921d8c38b34",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/13XS6OMxKSaKBa60kSvfTD/brattas-doemde-johan-jacobsson-slaepps",
-          "published_at": "2026-12-07T16:10:04+01:00",
-          "sv": {
-            "title": "Brattås-dömde Johan Jacobsson släpps"
-          },
-          "en": {
-            "title": "Johan Jacobsson, convicted in the Brattås case, released"
-          }
-        },
-        {
-          "id": "cee6dcfd6d4b",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80924",
-          "published_at": "2026-12-07T15:57:24+01:00",
-          "sv": {
-            "title": "Brattåsdömd släpps ur häktet"
-          },
-          "en": {
-            "title": "Brattås convict released from remand"
-          }
-        },
-        {
-          "id": "04d3b6368175",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/brattasdomd-slapps-ur-haktet",
-          "published_at": "2026-12-07T15:57:02+01:00",
-          "sv": {
-            "title": "Brattåsdömd släpps ur häktet"
-          },
-          "en": {
-            "title": "Brattås convict released from remand"
-          }
-        },
-        {
-          "id": "5c1ada3139d8",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357693",
-          "published_at": "2026-12-07T15:57:00+01:00",
-          "sv": {
-            "title": "Brattåsdömd släpps ur häktet"
-          },
-          "en": {
-            "title": "Brattås convict released from remand"
-          }
-        },
-        {
-          "id": "24807eae68bd",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b7b9fe96-7ecb-4fa0-9ff0-62492ec0ab52",
-          "published_at": "2026-12-07T15:56:54+01:00",
-          "sv": {
-            "title": "Dömd för Brattås-mord släpps"
-          },
-          "en": {
-            "title": "Convicted in Brattås murder released"
-          }
-        },
-        {
-          "id": "7e34b2a89b9f",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/3B9dx9/brattasdomd-slapps-ur-haktet",
-          "published_at": "2026-12-07T15:55:30+01:00",
-          "sv": {
-            "title": "Brattåsdömd släpps ur häktet"
-          },
-          "en": {
-            "title": "Brattås convict released from remand"
-          }
-        },
-        {
-          "id": "bd725a0fc236",
-          "source": "svd",
-          "url": "https://www.svd.se/a/lME0Q7/brattasdomd-slapps-ur-haktet",
-          "published_at": "2026-12-07T15:55:07+01:00",
-          "sv": {
-            "title": "Brattåsdömd släpps ur häktet"
-          },
-          "en": {
-            "title": "Brattås convict released from remand"
-          }
-        },
-        {
-          "id": "40a7ebd8e0de",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/g3WGJ5/brattasdomd-slapps-ur-haktet",
-          "published_at": "2026-12-07T15:55:07+01:00",
-          "sv": {
-            "title": "Brattåsdömd släpps ur häktet"
-          },
-          "en": {
-            "title": "Brattås convict released from remand"
-          }
-        }
-      ]
-    },
-    {
       "id": "e34fe15308cd",
       "source_count": 6,
       "sources": [
@@ -501,129 +462,6 @@
           },
           "en": {
             "title": "Voters punish the Centre Party after turbulence – plunges in new poll"
-          }
-        }
-      ]
-    },
-    {
-      "id": "fe8af5712403",
-      "source_count": 6,
-      "sources": [
-        "svd",
-        "sr",
-        "aftonbladet",
-        "di",
-        "dn",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-07T23:27:03+01:00",
-      "last_published_at": "2026-12-08T06:04:48+01:00",
-      "lead": {
-        "id": "fe8af5712403",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80932",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80932&utm_medium=rss",
-        "published_at": "2026-12-07T23:27:03+01:00",
-        "fetched_at": "2026-12-07T23:31:00+01:00",
-        "category": "science_tech",
-        "sv": {
-          "title": "Se första bilden från Nasas nya superteleskop"
-        },
-        "en": {
-          "title": "See the first image from NASA's new super telescope"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T23:31:05+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "72b7475d3310",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/nasa-har-slappt-unika-rymdbilder",
-          "published_at": "2026-12-08T06:04:48+01:00",
-          "sv": {
-            "title": "Nasa har släppt unika rymdbilder"
-          },
-          "en": {
-            "title": "Nasa has released unique space images"
-          }
-        },
-        {
-          "id": "f6e746881f1f",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/nasa-har-slappt-unika-rymdbilder",
-          "published_at": "2026-12-08T05:29:49+01:00",
-          "sv": {
-            "title": "Nasa har släppt unika rymdbilder"
-          },
-          "en": {
-            "title": "Nasa releases unique space images"
-          }
-        },
-        {
-          "id": "428637155992",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/nasa-har-slappt-unika-rymdbilder",
-          "published_at": "2026-12-08T05:18:35+01:00",
-          "sv": {
-            "title": "Nasa har släppt unika rymdbilder"
-          },
-          "en": {
-            "title": "Nasa releases unique space images"
-          }
-        },
-        {
-          "id": "34008351ce58",
-          "source": "svd",
-          "url": "https://www.svd.se/a/mMB4vO/nasa-har-slappt-unika-rymdbilder",
-          "published_at": "2026-12-08T02:42:56+01:00",
-          "sv": {
-            "title": "Nasa har släppt unika rymdbilder"
-          },
-          "en": {
-            "title": "NASA has released unique space images"
-          }
-        },
-        {
-          "id": "1cb4080ff6bd",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/PvRAO7/nasa-har-slappt-unika-rymdbilder",
-          "published_at": "2026-12-08T02:42:56+01:00",
-          "sv": {
-            "title": "Nasa har släppt unika rymdbilder"
-          },
-          "en": {
-            "title": "NASA has released unique space images"
-          }
-        },
-        {
-          "id": "60b07e5b87d2",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357926",
-          "published_at": "2026-12-08T01:46:00+01:00",
-          "sv": {
-            "title": "Nasa släpper bilder från nytt rymdteleskop"
-          },
-          "en": {
-            "title": "Nasa releases images from new space telescope"
-          }
-        },
-        {
-          "id": "fe8af5712403",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80932",
-          "published_at": "2026-12-07T23:27:03+01:00",
-          "sv": {
-            "title": "Se första bilden från Nasas nya superteleskop"
-          },
-          "en": {
-            "title": "See the first image from NASA's new super telescope"
           }
         }
       ]
