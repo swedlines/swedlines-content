@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T23:31:08+01:00",
+  "generated_at": "2026-12-08T02:01:19+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "60b07e5b87d2",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9357926",
+      "guid": "rss:sr.se/article/9357926",
+      "published_at": "2026-12-08T01:46:00+01:00",
+      "fetched_at": "2026-12-08T02:01:10+01:00",
+      "category": "science_tech",
+      "sv": {
+        "title": "Nasa släpper bilder från nytt rymdteleskop",
+        "summary": "Nasa har släppt de första bilderna från sitt nya rymdteleskop Roman, rapporterar AP. Teleskopet sköts upp i augusti och ska börja sitt vetenskapliga arbete nästa månad. Bilderna visar bland annat nebulosor och Vintergatans centrum med runt 300 miljoner stjärnor.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Nasa releases images from new space telescope",
+        "summary": "Nasa has released the first images from its new Roman space telescope, reports AP. The telescope was launched in August and will begin its scientific work next month. The images show, among other things, nebulae and the centre of the Milky Way with around 300 million stars."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T02:01:17+01:00"
+      }
+    },
     {
       "id": "fe8af5712403",
       "schema_version": 1,
@@ -5402,38 +5428,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-20T16:16:03+01:00"
-      }
-    },
-    {
-      "id": "48a9bbdea6d3",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/goteborg/universeum-utsatt-for-hackerattack.509fbf66-7d36-5f97-a089-3e0eded60c6a",
-      "guid": "509fbf66-7d36-5f97-a089-3e0eded60c6a",
-      "published_at": "2026-11-20T15:45:41+01:00",
-      "fetched_at": "2026-11-20T16:01:17+01:00",
-      "category": "science_tech",
-      "feed_categories": [
-        "Göteborg",
-        "Tagg: breaking-GP",
-        "Tagg: Universeum"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/c77f1da2-0436-3eab-b641-694d692b868e",
-      "sv": {
-        "title": "Universeum utsatt för hackerattack",
-        "summary": "Museet Universeum har blivit utsatt för en hackerattack.Enligt ett mejl till kunder skriver de att obehöriga kan ha kommit åt kunddata.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Universeum hit by hacker attack",
-        "summary": "The museum Universeum has been hit by a hacker attack. According to an email to customers, they write that unauthorised persons may have accessed customer data."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T16:01:24+01:00"
       }
     }
   ]
