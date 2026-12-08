@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-08T13:31:13+01:00",
+  "generated_at": "2026-12-08T13:45:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8f26f4bbe0db",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/uXVlMTNagA92m3kEktN83/haer-grips-vilma-andersson-se-filmen",
+      "guid": "uXVlMTNagA92m3kEktN83",
+      "published_at": "2026-12-08T13:35:55+01:00",
+      "fetched_at": "2026-12-08T13:45:47+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Inrikes"
+      ],
+      "sv": {
+        "title": "Här grips Vilma Andersson i skogen",
+        "summary": "Se polisens film • Togs på bar gärning – skulle gräva ner offret",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Vilma Andersson arrested in the forest",
+        "summary": "Watch the police video • Caught in the act – was about to bury the victim"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T13:45:53+01:00"
+      }
+    },
     {
       "id": "1b095101e54b",
       "schema_version": 1,
@@ -27,6 +56,41 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T13:31:10+01:00"
+      }
+    },
+    {
+      "id": "0728315ab65a",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/krim/sexovergrepp-under-tennisveckan-stjarnmaklaren-doms-igen.cfec2cdb-db00-597a-a450-b36560bc198f",
+      "guid": "cfec2cdb-db00-597a-a450-b36560bc198f",
+      "published_at": "2026-12-08T13:21:33+01:00",
+      "fetched_at": "2026-12-08T13:45:48+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Krim",
+        "Tagg: Brott och straff",
+        "Tagg: Polisen",
+        "Tagg: Uppdatera mig - BEHOV",
+        "Tagg: Båstad",
+        "Tagg: Göteborg"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/29dc047c-02d9-33c1-9cac-7a5b5422be50",
+      "sv": {
+        "title": "Stjärnmäklare döms igen för sexövergrepp i Båstad",
+        "summary": "Får fängelse och förlorar licensen • Stack ner handen innanför den unga kvinnans byxor.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Star broker convicted again of sexual abuse in Båstad",
+        "summary": "Gets prison sentence and loses licence • Put his hand inside the young woman's trousers."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T13:45:53+01:00"
       }
     },
     {
@@ -5349,66 +5413,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T20:31:10+01:00"
-      }
-    },
-    {
-      "id": "21c8636bc5e5",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/krim/tappade-sprangkapsel-framfor-ogonen-pa-polisen.e416a2ef-cfdf-5540-8fcb-df1c5bbbc0fe",
-      "guid": "e416a2ef-cfdf-5540-8fcb-df1c5bbbc0fe",
-      "published_at": "2026-12-05T20:12:26+01:00",
-      "fetched_at": "2026-12-05T20:15:48+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Krim",
-        "Tagg: Brott och straff",
-        "Tagg: Polisen",
-        "Tagg: Göteborg",
-        "Tagg: Hisingen"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/52433ebe-fe19-3af8-9ef6-2e5a491518fa",
-      "sv": {
-        "title": "Tappade sprängkapsel – framför ögonen på polisen",
-        "summary": "Bombman döms till flera års fängelse efter avgörande misstaget.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Dropped detonator cap – in front of the police",
-        "summary": "Bomb man sentenced to several years in prison after decisive mistake."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T20:15:53+01:00"
-      }
-    },
-    {
-      "id": "b179a4522363",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/krim/motet-med-vilma-andersson-skulle-aldrig-slappts",
-      "guid": "https://www.expressen.se/nyheter/krim/motet-med-vilma-andersson-skulle-aldrig-slappts/",
-      "published_at": "2026-12-05T19:42:26+01:00",
-      "fetched_at": "2026-12-05T19:45:44+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Mötet med Vilma Andersson: ”Skulle aldrig släppts”",
-        "summary": "Sonny Centio försökte sätta stopp för Vilma Andersson och dömdes för olaga hot. Nu undrar han hur samhället kunde släppa taget om en person som försökt kidnappa ett barn och var dokumenterat farlig.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "The meeting with Vilma Andersson: \"Should never have been released\"",
-        "summary": "Sonny Centio tried to stop Vilma Andersson and was convicted of unlawful threats. Now he wonders how society could let go of a person who tried to kidnap a child and was documented as dangerous."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T19:45:48+01:00"
       }
     }
   ]
