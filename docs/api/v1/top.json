@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:31:23+01:00",
+  "generated_at": "2026-12-08T21:45:59+01:00",
   "count": 30,
   "stories": [
     {
@@ -556,103 +556,125 @@
       ]
     },
     {
-      "id": "58237e90f33e",
-      "source_count": 5,
+      "id": "7f6c2dad399a",
+      "source_count": 4,
       "sources": [
-        "di",
         "sr",
         "svd",
-        "sydsvenskan",
-        "expressen"
+        "aftonbladet",
+        "sydsvenskan"
       ],
-      "first_published_at": "2026-12-08T09:34:58+01:00",
-      "last_published_at": "2026-12-08T09:38:45+01:00",
+      "first_published_at": "2026-12-08T12:04:00+01:00",
+      "last_published_at": "2026-12-08T21:40:38+01:00",
       "lead": {
-        "id": "58237e90f33e",
+        "id": "7f6c2dad399a",
         "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/riksbankens-it-chef-avgar-efter-skandalresorna",
-        "guid": "7cec4fd1-5906-40c4-81ce-0158b605f0b6",
-        "published_at": "2026-12-08T09:34:58+01:00",
-        "fetched_at": "2026-12-08T09:45:43+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/22d9e5a8-2f85-482c-bd43-0e20f139f0f8.jpeg?width=600",
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9357909",
+        "guid": "rss:sr.se/article/9357909",
+        "published_at": "2026-12-08T12:04:00+01:00",
+        "fetched_at": "2026-12-08T12:15:47+01:00",
+        "category": "world",
         "sv": {
-          "title": "Riksbankens it-chef avgår efter skandalresorna",
-          "summary": "Riksbankens it-chef Mats Eklund har sagt upp sig efter att en serie skandaler med bjudresor uppdagats. Det skriver Riksbanken i ett pressmeddelande.",
-          "summary_origin": "feed"
+          "title": "Tysk delstat kan få regeringschef från ytterhögern",
+          "summary": "I dag kan en delstat i Tyskland för första gången sedan krigsslutet få en regeringschef från ytterhögern. Det var i september som ytterhögerpartiet AfD vann valet i delstaten Sachsen-Anhalt, under ledning av Ulrich Siegmund.",
+          "summary_origin": "truncated"
         },
         "en": {
-          "title": "The Riksbank's IT chief resigns over scandal trips",
-          "summary": "Riksbank IT chief Mats Eklund has resigned after a series of scandals involving hospitality trips came to light. The Riksbank writes in a press release."
+          "title": "German state may get far-right head of government",
+          "summary": "Today a German state could for the first time since the end of the war get a far-right head of government. In September the far-right party AfD won the election in the state of Saxony-Anhalt, led by Ulrich Siegmund."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T09:45:48+01:00"
+          "translated_at": "2026-12-08T12:15:57+01:00"
         }
       },
       "items": [
         {
-          "id": "966b8d4276e2",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c6f023bf-d519-44f0-9410-22fc19d8c08d",
-          "published_at": "2026-12-08T09:38:45+01:00",
-          "sv": {
-            "title": "Riksbankstopp lämnar"
-          },
-          "en": {
-            "title": "Riksbank stop leaves"
-          }
-        },
-        {
-          "id": "c924d97eeb8a",
+          "id": "61c966a2c897",
           "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/riksbankens-kritiserade-it-chef-slutar",
-          "published_at": "2026-12-08T09:37:37+01:00",
+          "url": "https://www.sydsvenskan.se/varlden/extremhogern-vid-makten-har-ar-ulrich-siegmund",
+          "published_at": "2026-12-08T21:40:38+01:00",
           "sv": {
-            "title": "Riksbankens kritiserade it-chef slutar"
+            "title": "Extremhögern vid makten – här är Ulrich Siegmund"
           },
           "en": {
-            "title": "The Riksbank's criticised IT chief resigns"
+            "title": "Far-right in power – here is Ulrich Siegmund"
           }
         },
         {
-          "id": "8fe235391743",
+          "id": "96bdecf5b749",
           "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80941",
-          "published_at": "2026-12-08T09:37:09+01:00",
+          "url": "https://www.svd.se/a/xJ32MQ/extremhogern-vid-makten-har-ar-ulrich-siegmund",
+          "published_at": "2026-12-08T21:11:13+01:00",
           "sv": {
-            "title": "Riksbankens it-chef avgår efter granskning"
+            "title": "Extremhögern vid makten – här är Ulrich Siegmund"
           },
           "en": {
-            "title": "The Riksbank's IT chief resigns after review"
+            "title": "Far-right in power – this is Ulrich Siegmund"
           }
         },
         {
-          "id": "c29656fc8205",
+          "id": "f09e3744e786",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/9BO1bq/extremhogern-vid-makten-har-ar-ulrich-siegmund",
+          "published_at": "2026-12-08T21:11:12+01:00",
+          "sv": {
+            "title": "Extremhögern vid makten – här är Ulrich Siegmund"
+          },
+          "en": {
+            "title": "Far-right in power – this is Ulrich Siegmund"
+          }
+        },
+        {
+          "id": "e483e15a36cb",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/yzRjAr/afd-tar-makten-i-tysk-delstat",
+          "published_at": "2026-12-08T12:39:11+01:00",
+          "sv": {
+            "title": "AFD tar makten i tysk delstat – första gången hittills"
+          },
+          "en": {
+            "title": "AfD takes power in German state – first time so far"
+          }
+        },
+        {
+          "id": "6627b931d1ee",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80946",
+          "published_at": "2026-12-08T12:38:40+01:00",
+          "sv": {
+            "title": "Siegmund vald till delstatschef"
+          },
+          "en": {
+            "title": "Siegmund elected state premier"
+          }
+        },
+        {
+          "id": "8e7a22427c70",
           "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9358080",
-          "published_at": "2026-12-08T09:36:00+01:00",
+          "url": "https://www.sverigesradio.se/artikel/9357981",
+          "published_at": "2026-12-08T12:35:00+01:00",
           "sv": {
-            "title": "Riksbankens it-chef Mats Eklund avgår efter Ekots granskning"
+            "title": "Ulrich Siegmund AFD:s första regeringschef i en tysk delstat"
           },
           "en": {
-            "title": "The Riksbank's IT chief Mats Eklund resigns after Ekot investigation"
+            "title": "Ulrich Siegmund the AFD's first head of government in a German state"
           }
         },
         {
-          "id": "58237e90f33e",
-          "source": "di",
-          "url": "https://www.di.se/live/riksbankens-it-chef-avgar-efter-skandalresorna",
-          "published_at": "2026-12-08T09:34:58+01:00",
+          "id": "7f6c2dad399a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357909",
+          "published_at": "2026-12-08T12:04:00+01:00",
           "sv": {
-            "title": "Riksbankens it-chef avgår efter skandalresorna"
+            "title": "Tysk delstat kan få regeringschef från ytterhögern"
           },
           "en": {
-            "title": "The Riksbank's IT chief resigns over scandal trips"
+            "title": "German state may get far-right head of government"
           }
         }
       ]
@@ -1387,117 +1409,6 @@
       ]
     },
     {
-      "id": "7f6c2dad399a",
-      "source_count": 3,
-      "sources": [
-        "sr",
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-08T12:04:00+01:00",
-      "last_published_at": "2026-12-08T21:11:13+01:00",
-      "lead": {
-        "id": "7f6c2dad399a",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9357909",
-        "guid": "rss:sr.se/article/9357909",
-        "published_at": "2026-12-08T12:04:00+01:00",
-        "fetched_at": "2026-12-08T12:15:47+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Tysk delstat kan få regeringschef från ytterhögern",
-          "summary": "I dag kan en delstat i Tyskland för första gången sedan krigsslutet få en regeringschef från ytterhögern. Det var i september som ytterhögerpartiet AfD vann valet i delstaten Sachsen-Anhalt, under ledning av Ulrich Siegmund.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "German state may get far-right head of government",
-          "summary": "Today a German state could for the first time since the end of the war get a far-right head of government. In September the far-right party AfD won the election in the state of Saxony-Anhalt, led by Ulrich Siegmund."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T12:15:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "96bdecf5b749",
-          "source": "svd",
-          "url": "https://www.svd.se/a/xJ32MQ/extremhogern-vid-makten-har-ar-ulrich-siegmund",
-          "published_at": "2026-12-08T21:11:13+01:00",
-          "sv": {
-            "title": "Extremhögern vid makten – här är Ulrich Siegmund"
-          },
-          "en": {
-            "title": "Far-right in power – this is Ulrich Siegmund"
-          }
-        },
-        {
-          "id": "f09e3744e786",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/9BO1bq/extremhogern-vid-makten-har-ar-ulrich-siegmund",
-          "published_at": "2026-12-08T21:11:12+01:00",
-          "sv": {
-            "title": "Extremhögern vid makten – här är Ulrich Siegmund"
-          },
-          "en": {
-            "title": "Far-right in power – this is Ulrich Siegmund"
-          }
-        },
-        {
-          "id": "e483e15a36cb",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/yzRjAr/afd-tar-makten-i-tysk-delstat",
-          "published_at": "2026-12-08T12:39:11+01:00",
-          "sv": {
-            "title": "AFD tar makten i tysk delstat – första gången hittills"
-          },
-          "en": {
-            "title": "AfD takes power in German state – first time so far"
-          }
-        },
-        {
-          "id": "6627b931d1ee",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80946",
-          "published_at": "2026-12-08T12:38:40+01:00",
-          "sv": {
-            "title": "Siegmund vald till delstatschef"
-          },
-          "en": {
-            "title": "Siegmund elected state premier"
-          }
-        },
-        {
-          "id": "8e7a22427c70",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357981",
-          "published_at": "2026-12-08T12:35:00+01:00",
-          "sv": {
-            "title": "Ulrich Siegmund AFD:s första regeringschef i en tysk delstat"
-          },
-          "en": {
-            "title": "Ulrich Siegmund the AFD's first head of government in a German state"
-          }
-        },
-        {
-          "id": "7f6c2dad399a",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357909",
-          "published_at": "2026-12-08T12:04:00+01:00",
-          "sv": {
-            "title": "Tysk delstat kan få regeringschef från ytterhögern"
-          },
-          "en": {
-            "title": "German state may get far-right head of government"
-          }
-        }
-      ]
-    },
-    {
       "id": "2b907d33ed63",
       "source_count": 3,
       "sources": [
@@ -2193,6 +2104,69 @@
           },
           "en": {
             "title": "AOC eyes Senate seat – not the presidency"
+          }
+        }
+      ]
+    },
+    {
+      "id": "86f3eadbeb7f",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-08T18:13:54+01:00",
+      "last_published_at": "2026-12-08T21:28:01+01:00",
+      "lead": {
+        "id": "86f3eadbeb7f",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/uppgifter-natos-luftforsvar-skulle-racka-en-vecka-mot-ryssland",
+        "guid": "e83b3b97-c3cd-43dc-9880-9ce6a066f613",
+        "published_at": "2026-12-08T18:13:54+01:00",
+        "fetched_at": "2026-12-08T18:31:01+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/3b76ba0d-283b-4698-b7d0-473ec30f5566.jpeg?width=600",
+        "sv": {
+          "title": "Uppgifter: Natos luftförsvar skulle räcka en vecka mot Ryssland",
+          "summary": "Europas luftförsvar skulle inte räcka länge i ett krig mot Ryssland. Det varnar Estlands försvarsminister Martin Herem, som menar att det är alldeles för dyrt att stoppa drönare med dagens vapen, enligt Financial Times.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Reports: NATO air defence would last one week against Russia",
+          "summary": "Europe's air defences would not last long in a war against Russia. That is the warning from Estonian Defence Minister Martin Herem, who argues that stopping drones with today's weapons is far too expensive, according to the Financial Times."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T18:31:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3bc64836d7c3",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/larmar-natos-luftforsvar-klarar--hogst-en-vecka-mot-ryssland",
+          "published_at": "2026-12-08T21:28:01+01:00",
+          "sv": {
+            "title": "Larmar: Natos luftförsvar klarar högst en vecka mot Ryssland"
+          },
+          "en": {
+            "title": "Alarm: NATO air defence can withstand Russia for one week at most"
+          }
+        },
+        {
+          "id": "86f3eadbeb7f",
+          "source": "di",
+          "url": "https://www.di.se/live/uppgifter-natos-luftforsvar-skulle-racka-en-vecka-mot-ryssland",
+          "published_at": "2026-12-08T18:13:54+01:00",
+          "sv": {
+            "title": "Uppgifter: Natos luftförsvar skulle räcka en vecka mot Ryssland"
+          },
+          "en": {
+            "title": "Reports: NATO air defence would last one week against Russia"
           }
         }
       ]
