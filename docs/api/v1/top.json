@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T10:45:49+01:00",
-  "count": 25,
+  "generated_at": "2026-12-08T11:01:32+01:00",
+  "count": 24,
   "stories": [
     {
       "id": "fe8af5712403",
@@ -699,6 +699,94 @@
       ]
     },
     {
+      "id": "f1c71a2070aa",
+      "source_count": 4,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-08T10:27:18+01:00",
+      "last_published_at": "2026-12-08T10:51:40+01:00",
+      "lead": {
+        "id": "f1c71a2070aa",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
+        "published_at": "2026-12-08T10:27:18+01:00",
+        "fetched_at": "2026-12-08T10:31:03+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Ny person misstänks efter dödskjutningen i Jordbro",
+          "summary": "Pojke sköts till döds i Jordbro",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New person suspected after fatal shooting in Jordbro",
+          "summary": "Boy shot dead in Jordbro"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T10:31:08+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "72e9b774545b",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/annu-en-person-misstankt-efter-skjutning-i-jordbro",
+          "published_at": "2026-12-08T10:51:40+01:00",
+          "sv": {
+            "title": "Ännu en person misstänkt efter skjutning i Jordbro"
+          },
+          "en": {
+            "title": "Another person suspected after shooting in Jordbro"
+          }
+        },
+        {
+          "id": "13b0049ef926",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80943",
+          "published_at": "2026-12-08T10:30:50+01:00",
+          "sv": {
+            "title": "Ytterligare en misstänkt efter Jordbro-skjutning"
+          },
+          "en": {
+            "title": "One more suspect after Jordbro shooting"
+          }
+        },
+        {
+          "id": "67e84b9b318d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/9BOArp/annu-en-misstankt-efter-dodsskjutning",
+          "published_at": "2026-12-08T10:29:41+01:00",
+          "sv": {
+            "title": "Ännu en misstänkt efter dödsskjutning"
+          },
+          "en": {
+            "title": "Another suspect after fatal shooting"
+          }
+        },
+        {
+          "id": "f1c71a2070aa",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
+          "published_at": "2026-12-08T10:27:18+01:00",
+          "sv": {
+            "title": "Ny person misstänks efter dödskjutningen i Jordbro"
+          },
+          "en": {
+            "title": "New person suspected after fatal shooting in Jordbro"
+          }
+        }
+      ]
+    },
+    {
       "id": "2152ea094062",
       "source_count": 4,
       "sources": [
@@ -868,81 +956,6 @@
           },
           "en": {
             "title": "After the skills collapse – maths help on TikTok"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f1c71a2070aa",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-08T10:27:18+01:00",
-      "last_published_at": "2026-12-08T10:30:50+01:00",
-      "lead": {
-        "id": "f1c71a2070aa",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
-        "published_at": "2026-12-08T10:27:18+01:00",
-        "fetched_at": "2026-12-08T10:31:03+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Ny person misstänks efter dödskjutningen i Jordbro",
-          "summary": "Pojke sköts till döds i Jordbro",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New person suspected after fatal shooting in Jordbro",
-          "summary": "Boy shot dead in Jordbro"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T10:31:08+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "13b0049ef926",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80943",
-          "published_at": "2026-12-08T10:30:50+01:00",
-          "sv": {
-            "title": "Ytterligare en misstänkt efter Jordbro-skjutning"
-          },
-          "en": {
-            "title": "One more suspect after Jordbro shooting"
-          }
-        },
-        {
-          "id": "67e84b9b318d",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/9BOArp/annu-en-misstankt-efter-dodsskjutning",
-          "published_at": "2026-12-08T10:29:41+01:00",
-          "sv": {
-            "title": "Ännu en misstänkt efter dödsskjutning"
-          },
-          "en": {
-            "title": "Another suspect after fatal shooting"
-          }
-        },
-        {
-          "id": "f1c71a2070aa",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
-          "published_at": "2026-12-08T10:27:18+01:00",
-          "sv": {
-            "title": "Ny person misstänks efter dödskjutningen i Jordbro"
-          },
-          "en": {
-            "title": "New person suspected after fatal shooting in Jordbro"
           }
         }
       ]
@@ -1402,6 +1415,105 @@
       ]
     },
     {
+      "id": "8b7d8f10c0cf",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-08T07:08:27+01:00",
+      "last_published_at": "2026-12-08T10:42:05+01:00",
+      "lead": {
+        "id": "8b7d8f10c0cf",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/rustas-intakter-hogre-an-vantat-arbetat-disciplinerat",
+        "guid": "48fc50d2-63c1-45e8-b783-415835d9401d",
+        "published_at": "2026-12-08T07:08:27+01:00",
+        "fetched_at": "2026-12-08T07:15:42+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/374bd27c-7c87-4fe0-8e12-2e5d83de364f.jpeg?width=600",
+        "sv": {
+          "title": "Rustas intäkter högre än väntat: ”Arbetat disciplinerat”",
+          "summary": "Rusta levererade en stark tillväxt under det senaste kvartalet samtidigt som lönsamheten stärktes. ”Julförsäljningen tog fart redan i oktober”, uppger varuhuskedjans vd Cathrine Wigzell.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Rusta's revenue higher than expected: \"Worked disciplined\"",
+          "summary": "Rusta delivered strong growth in the latest quarter while profitability strengthened. \"The Christmas sales took off already in October\", says the discount chain's CEO Cathrine Wigzell."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T07:15:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "1d781b9be9ff",
+          "source": "di",
+          "url": "https://www.di.se/live/butiksboom-for-rusta-fler-kunder-i-vara-varuhus",
+          "published_at": "2026-12-08T10:42:05+01:00",
+          "sv": {
+            "title": "Butiksboom för Rusta: ”Fler kunder i våra varuhus”"
+          },
+          "en": {
+            "title": "Retail boom for Rusta: \"More customers in our stores\""
+          }
+        },
+        {
+          "id": "344ff0c97cb9",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/forsaljningslyft-for-rusta",
+          "published_at": "2026-12-08T08:09:45+01:00",
+          "sv": {
+            "title": "Försäljningslyft för Rusta"
+          },
+          "en": {
+            "title": "Sales boost for Rusta"
+          }
+        },
+        {
+          "id": "34b44bfe0a6d",
+          "source": "di",
+          "url": "https://www.di.se/ditv/vd-intervjuer/rustas-vd-nojd-ett-bevis-pa-att-vi-kan-oppna-manga-varuhus",
+          "published_at": "2026-12-08T07:59:06+01:00",
+          "sv": {
+            "title": "Rustas vd nöjd: Ett bevis på att vi kan öppna många varuhus"
+          },
+          "en": {
+            "title": "Rusta CEO pleased: A proof that we can open many stores"
+          }
+        },
+        {
+          "id": "f386937244b0",
+          "source": "di",
+          "url": "https://www.di.se/ditv/morgonkoll/meta-lyfte-efter-lansering-rusta-over-esimat",
+          "published_at": "2026-12-08T07:42:55+01:00",
+          "sv": {
+            "title": "Meta lyfte efter lansering – Rusta över esimat"
+          },
+          "en": {
+            "title": "Meta rose after launch – Rusta over estimate"
+          }
+        },
+        {
+          "id": "8b7d8f10c0cf",
+          "source": "di",
+          "url": "https://www.di.se/live/rustas-intakter-hogre-an-vantat-arbetat-disciplinerat",
+          "published_at": "2026-12-08T07:08:27+01:00",
+          "sv": {
+            "title": "Rustas intäkter högre än väntat: ”Arbetat disciplinerat”"
+          },
+          "en": {
+            "title": "Rusta's revenue higher than expected: \"Worked disciplined\""
+          }
+        }
+      ]
+    },
+    {
       "id": "4b59ab8dbb43",
       "source_count": 2,
       "sources": [
@@ -1459,93 +1571,6 @@
           },
           "en": {
             "title": "Qatar: Iran has attacked tanker"
-          }
-        }
-      ]
-    },
-    {
-      "id": "8b7d8f10c0cf",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-08T07:08:27+01:00",
-      "last_published_at": "2026-12-08T08:09:45+01:00",
-      "lead": {
-        "id": "8b7d8f10c0cf",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/rustas-intakter-hogre-an-vantat-arbetat-disciplinerat",
-        "guid": "48fc50d2-63c1-45e8-b783-415835d9401d",
-        "published_at": "2026-12-08T07:08:27+01:00",
-        "fetched_at": "2026-12-08T07:15:42+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/374bd27c-7c87-4fe0-8e12-2e5d83de364f.jpeg?width=600",
-        "sv": {
-          "title": "Rustas intäkter högre än väntat: ”Arbetat disciplinerat”",
-          "summary": "Rusta levererade en stark tillväxt under det senaste kvartalet samtidigt som lönsamheten stärktes. ”Julförsäljningen tog fart redan i oktober”, uppger varuhuskedjans vd Cathrine Wigzell.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Rusta's revenue higher than expected: \"Worked disciplined\"",
-          "summary": "Rusta delivered strong growth in the latest quarter while profitability strengthened. \"The Christmas sales took off already in October\", says the discount chain's CEO Cathrine Wigzell."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T07:15:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "344ff0c97cb9",
-          "source": "expressen",
-          "url": "https://www.expressen.se/ekonomi/forsaljningslyft-for-rusta",
-          "published_at": "2026-12-08T08:09:45+01:00",
-          "sv": {
-            "title": "Försäljningslyft för Rusta"
-          },
-          "en": {
-            "title": "Sales boost for Rusta"
-          }
-        },
-        {
-          "id": "34b44bfe0a6d",
-          "source": "di",
-          "url": "https://www.di.se/ditv/vd-intervjuer/rustas-vd-nojd-ett-bevis-pa-att-vi-kan-oppna-manga-varuhus",
-          "published_at": "2026-12-08T07:59:06+01:00",
-          "sv": {
-            "title": "Rustas vd nöjd: Ett bevis på att vi kan öppna många varuhus"
-          },
-          "en": {
-            "title": "Rusta CEO pleased: A proof that we can open many stores"
-          }
-        },
-        {
-          "id": "f386937244b0",
-          "source": "di",
-          "url": "https://www.di.se/ditv/morgonkoll/meta-lyfte-efter-lansering-rusta-over-esimat",
-          "published_at": "2026-12-08T07:42:55+01:00",
-          "sv": {
-            "title": "Meta lyfte efter lansering – Rusta över esimat"
-          },
-          "en": {
-            "title": "Meta rose after launch – Rusta over estimate"
-          }
-        },
-        {
-          "id": "8b7d8f10c0cf",
-          "source": "di",
-          "url": "https://www.di.se/live/rustas-intakter-hogre-an-vantat-arbetat-disciplinerat",
-          "published_at": "2026-12-08T07:08:27+01:00",
-          "sv": {
-            "title": "Rustas intäkter högre än väntat: ”Arbetat disciplinerat”"
-          },
-          "en": {
-            "title": "Rusta's revenue higher than expected: \"Worked disciplined\""
           }
         }
       ]
@@ -1981,69 +2006,6 @@
           },
           "en": {
             "title": "Michael Jackson's iconic garment auctioned for millions"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a51ab599d3ed",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-07T15:14:19+01:00",
-      "last_published_at": "2026-12-07T23:00:00+01:00",
-      "lead": {
-        "id": "a51ab599d3ed",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/GPab0J/allt-eller-inget-i-ny-jakt-pa-mh370",
-        "guid": "https://www.aftonbladet.se/nyheter/a/GPab0J/allt-eller-inget-i-ny-jakt-pa-mh370?utm_medium=rss",
-        "published_at": "2026-12-07T15:14:19+01:00",
-        "fetched_at": "2026-12-07T15:15:44+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/1e8a7fb5-5adc-385a-9dbe-531a258c3a22?format=auto&s=1cd8dd590b94e05e7645afd5f4913759af456bd5&w=1000",
-        "sv": {
-          "title": "Allt eller inget i ny jakt på MH370",
-          "summary": "Sökandet efter det försvunna planet MH370 har återupptagits, meddelade Malaysias regering…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "All or nothing in new hunt for MH370",
-          "summary": "The search for the missing plane MH370 has resumed, Malaysia's government announced…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-07T15:15:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cc1cbca3c63a",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/allt-eller-inget-i-ny-jakt-pa-mh370",
-          "published_at": "2026-12-07T23:00:00+01:00",
-          "sv": {
-            "title": "Allt eller inget i ny jakt på MH370"
-          },
-          "en": {
-            "title": "All or nothing in new search for MH370"
-          }
-        },
-        {
-          "id": "a51ab599d3ed",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPab0J/allt-eller-inget-i-ny-jakt-pa-mh370",
-          "published_at": "2026-12-07T15:14:19+01:00",
-          "sv": {
-            "title": "Allt eller inget i ny jakt på MH370"
-          },
-          "en": {
-            "title": "All or nothing in new hunt for MH370"
           }
         }
       ]
