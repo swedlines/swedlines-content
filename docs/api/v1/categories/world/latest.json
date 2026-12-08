@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-09T00:01:20+01:00",
+  "generated_at": "2026-12-09T00:16:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8bcc165899a9",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/varlden/afp-skyskrapa-i-riyad-attackerad",
+      "guid": "76a565dd-b565-47ba-a306-fabaeff71b38",
+      "published_at": "2026-12-09T00:10:02+01:00",
+      "fetched_at": "2026-12-09T00:16:00+01:00",
+      "category": "world",
+      "image_url": "https://static.bonniernews.se/ba/36d62896-ee54-4487-a6f1-50901148e024.jpg?width=600",
+      "sv": {
+        "title": "AFP: Skyskrapa i Riyad attackerad"
+      },
+      "en": {
+        "title": "AFP: Skyscraper in Riyadh attacked"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T00:16:05+01:00"
+      }
+    },
     {
       "id": "fcf1ff448287",
       "schema_version": 1,
@@ -5327,33 +5351,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T17:15:51+01:00"
-      }
-    },
-    {
-      "id": "4f9db221b3c7",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin",
-      "guid": "https://www.aftonbladet.se/nyheter/a/R19noW/zelenskyj-vem-bestammer-trump-eller-putin?utm_medium=rss",
-      "published_at": "2026-12-06T16:57:59+01:00",
-      "fetched_at": "2026-12-06T17:01:11+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/c2eeb28b-f17c-3990-87c9-d61ab02a64f8?format=auto&s=0354615f1823363e3e0ef970e2a66b219a4da38b&w=1000",
-      "sv": {
-        "title": "Zelenskyj: Vem bestämmer, Trump eller Putin?",
-        "summary": "Volodymyr Zelenskyj är kritisk till USA:s välvilliga inställning till Ryssland och anser att…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Zelenskyj: Who decides, Trump or Putin?",
-        "summary": "Volodymyr Zelenskyj is critical of the USA’s lenient attitude toward Russia and believes that…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T17:01:19+01:00"
       }
     }
   ]
