@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T19:31:11+01:00",
+  "generated_at": "2026-12-08T20:01:34+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "71fab24b9370",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/kungligt/kungliga-missen-fel-prins-pa-galan",
+      "guid": "https://www.expressen.se/nyheter/kungligt/kungliga-missen-fel-prins-pa-galan/",
+      "published_at": "2026-12-08T19:45:06+01:00",
+      "fetched_at": "2026-12-08T20:01:14+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Kungliga missen – fel prins på galan",
+        "summary": "Prins Oscar ska gå på Idrottsgalan, meddelade hovet. Några timmar senare ändrades det. En annan prins hade tagit hans plats.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Royal miss – wrong prince at the gala",
+        "summary": "Prince Oscar is set to attend the Idrottsgalan, the Royal Court announced. A few hours later it changed. Another prince had taken his place."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T20:01:27+01:00"
+      }
+    },
     {
       "id": "da2a7f59758d",
       "schema_version": 1,
@@ -5560,33 +5586,6 @@
       "en": {
         "title": "Here are Malmö's best restaurants for families with children: \"The staff are absolutely lovely\"",
         "summary": "The classic with child-friendly staff, the restaurant in the middle of the park and the unexpectedly family-friendly wine bar. Sydsvenskan's restaurant podcast Stammisbordet recommends restaurants in Malmö that both small and big can enjoy."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T07:01:19+01:00"
-      }
-    },
-    {
-      "id": "f5d4efcb126e",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/kultur/jag-blandas-av-kopenhamns-nya-landmarke-ett-spa-for-folket",
-      "guid": "ff12bc74-ca4b-4551-bdc0-7355c6bb7314",
-      "published_at": "2026-12-05T07:00:00+01:00",
-      "fetched_at": "2026-12-05T07:01:14+01:00",
-      "category": "culture",
-      "image_url": "https://static.bonniernews.se/ba/7ac7852e-7b4f-4db0-8b61-e035df56c526.jpeg?width=600",
-      "sv": {
-        "title": "Jag bländas av Köpenhamns nya landmärke – ett spa för folket",
-        "summary": "Kom igen Malmö – satsa på ett liknande badhus vid Varvsbassängen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "I am dazzled by Copenhagen's new landmark – a spa for the people",
-        "summary": "Come on Malmö – invest in a similar bathhouse at Varvsbassängen."
       },
       "translation": {
         "status": "done",
