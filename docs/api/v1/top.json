@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:45:56+01:00",
+  "generated_at": "2026-12-08T14:01:30+01:00",
   "count": 30,
   "stories": [
     {
@@ -1605,6 +1605,69 @@
       ]
     },
     {
+      "id": "7cee85261dcc",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-08T07:03:09+01:00",
+      "last_published_at": "2026-12-08T14:00:00+01:00",
+      "lead": {
+        "id": "7cee85261dcc",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/staten-taljer-guld-pa-rusande-elpriser",
+        "guid": "5e2f8704-58eb-413c-ac32-676735dd2dbb",
+        "published_at": "2026-12-08T07:03:09+01:00",
+        "fetched_at": "2026-12-08T07:15:42+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/3821c907-266c-42c2-bbc8-7c86099f1036.jpeg?width=600",
+        "sv": {
+          "title": "Staten täljer guld på rusande elpriser",
+          "summary": "Tyskland och Danmark har i praktiken avskaffat elskatten på senare tid. Sverige sticker därmed ut ännu mer i Europa – med kontinentens högsta elskatter. Statens momsinbetalningar på el ser ut att sätta nytt rekord i år efter att elpriserna återigen rusat.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "State gathers gold on soaring electricity prices",
+          "summary": "Germany and Denmark have in practice abolished the electricity tax recently. Sweden thereby stands out even more in Europe – with the continent's highest electricity taxes. The state's VAT receipts on electricity are set to hit a new record this year after electricity prices have again soared."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T07:15:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ded6183fd04f",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/nio-aktorer-som-tjanar-storkovan-pa-skyhoga-elpriser",
+          "published_at": "2026-12-08T14:00:00+01:00",
+          "sv": {
+            "title": "Nio aktörer som tjänar storkovan på skyhöga elpriser"
+          },
+          "en": {
+            "title": "Nine players profiting big on sky-high electricity prices"
+          }
+        },
+        {
+          "id": "7cee85261dcc",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/staten-taljer-guld-pa-rusande-elpriser",
+          "published_at": "2026-12-08T07:03:09+01:00",
+          "sv": {
+            "title": "Staten täljer guld på rusande elpriser"
+          },
+          "en": {
+            "title": "State gathers gold on soaring electricity prices"
+          }
+        }
+      ]
+    },
+    {
       "id": "fef6ecf61db1",
       "source_count": 2,
       "sources": [
@@ -2413,69 +2476,6 @@
           },
           "en": {
             "title": "Qatar: Iran has attacked tanker"
-          }
-        }
-      ]
-    },
-    {
-      "id": "12cf9a1eaddb",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-08T05:58:19+01:00",
-      "last_published_at": "2026-12-08T07:17:20+01:00",
-      "lead": {
-        "id": "12cf9a1eaddb",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/budgethotet-dra-tillbaka-ukrainastod",
-        "guid": "83a58561-8628-4f1f-9c85-c65519a9c200",
-        "published_at": "2026-12-08T05:58:19+01:00",
-        "fetched_at": "2026-12-08T06:01:15+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/cdd59b7c-704f-47c2-9490-df08e54c3735.jpeg?width=600",
-        "sv": {
-          "title": "Budgethotet: Dra tillbaka Ukrainastöd",
-          "summary": "USA:s försvarsminister Pete Hegseth förbereder sig på att stoppa allt stöd till Ukraina och dra tillbaka tusentals amerikanska soldater från Europa om kongressen inte lyckas nå en överenskommelse om statens budgetutgifter. Det skriver Wall Street Journal som läst ett utkast om detta.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Budget deadlock: withdraw Ukraine aid",
-          "summary": "US Defence Secretary Pete Hegseth is preparing to halt all aid to Ukraine and withdraw thousands of American soldiers from Europe if Congress fails to reach an agreement on state budget spending. The Wall Street Journal reports, having read a draft of this."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T06:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2c077a6e8301",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/O8cpNpURp7UkvzjX1fXIs/nya-ordern-efter-trumps-hot-da-kan-allt-stoed-till-ukraina-dras-in",
-          "published_at": "2026-12-08T07:17:20+01:00",
-          "sv": {
-            "title": "Nya ordern efter Trumps hot: Då kan allt stöd till Ukraina dras in"
-          },
-          "en": {
-            "title": "New orders after Trump's threat: All support for Ukraine can then be cut"
-          }
-        },
-        {
-          "id": "12cf9a1eaddb",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/budgethotet-dra-tillbaka-ukrainastod",
-          "published_at": "2026-12-08T05:58:19+01:00",
-          "sv": {
-            "title": "Budgethotet: Dra tillbaka Ukrainastöd"
-          },
-          "en": {
-            "title": "Budget deadlock: withdraw Ukraine aid"
           }
         }
       ]
