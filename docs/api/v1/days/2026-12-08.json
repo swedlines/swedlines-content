@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T18:31:09+01:00",
-  "count": 487,
+  "generated_at": "2026-12-08T18:45:53+01:00",
+  "count": 489,
   "items": [
     {
       "id": "6807c2d63fe3",
@@ -30,6 +30,32 @@
       }
     },
     {
+      "id": "80e593f5e7a4",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/vader/snosmocka-pa-torsdag-smhi-diskuterar-vadervarning",
+      "guid": "https://www.expressen.se/nyheter/vader/snosmocka-pa-torsdag-smhi-diskuterar-vadervarning/",
+      "published_at": "2026-12-08T18:29:25+01:00",
+      "fetched_at": "2026-12-08T18:45:45+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Snösmocka på torsdag – SMHI diskuterar vädervarning",
+        "summary": "En snösmocka är på ingång. Nu diskuterar SMHI om det ska utfärdas vädervarningar. – Här ser det ut som intensiva inslag och de ser framför allt ut att stanna kvar, säger Erik Höjgård-Olsen, meteorolog på SMHI.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Snow slush on Thursday – SMHI discusses weather warning",
+        "summary": "A slushy snowfall is on its way. SMHI is now discussing whether weather warnings should be issued. – Here it looks like intense spells, and they appear to mainly persist, says Erik Höjgård-Olsen, meteorologist at SMHI."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T18:45:50+01:00"
+      }
+    },
+    {
       "id": "074661838c0c",
       "schema_version": 1,
       "source": "di",
@@ -54,6 +80,42 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T18:31:07+01:00"
+      }
+    },
+    {
+      "id": "dae40abc458a",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/skolans-varning-bilforare-forsokte-locka-till-sig-barn.307a2c56-9ae6-5e56-9b84-4175d7a99756",
+      "guid": "307a2c56-9ae6-5e56-9b84-4175d7a99756",
+      "published_at": "2026-12-08T18:26:12+01:00",
+      "fetched_at": "2026-12-08T18:45:46+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Göteborg",
+        "Tagg: Torslanda",
+        "Tagg: Barn",
+        "Tagg: Lärare",
+        "Tagg: Polisen",
+        "Tagg: Skola",
+        "Tagg: breaking-GP"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/ef4361cd-770f-37ae-8057-4eaf3251564c",
+      "sv": {
+        "title": "Skolans larm om okänd bilförare",
+        "summary": "En förare i en mörk bil ska ha försökt locka in en elev på Hjuviksskolan i sin bil.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "School warns about unknown car driver",
+        "summary": "A driver in a dark car is said to have tried to lure a pupil at Hjuviksskolan into their car."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T18:45:50+01:00"
       }
     },
     {
