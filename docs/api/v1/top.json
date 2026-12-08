@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:31:14+01:00",
+  "generated_at": "2026-12-08T10:45:49+01:00",
   "count": 25,
   "stories": [
     {
@@ -873,6 +873,81 @@
       ]
     },
     {
+      "id": "f1c71a2070aa",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-08T10:27:18+01:00",
+      "last_published_at": "2026-12-08T10:30:50+01:00",
+      "lead": {
+        "id": "f1c71a2070aa",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
+        "published_at": "2026-12-08T10:27:18+01:00",
+        "fetched_at": "2026-12-08T10:31:03+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Ny person misstänks efter dödskjutningen i Jordbro",
+          "summary": "Pojke sköts till döds i Jordbro",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New person suspected after fatal shooting in Jordbro",
+          "summary": "Boy shot dead in Jordbro"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T10:31:08+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "13b0049ef926",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80943",
+          "published_at": "2026-12-08T10:30:50+01:00",
+          "sv": {
+            "title": "Ytterligare en misstänkt efter Jordbro-skjutning"
+          },
+          "en": {
+            "title": "One more suspect after Jordbro shooting"
+          }
+        },
+        {
+          "id": "67e84b9b318d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/9BOArp/annu-en-misstankt-efter-dodsskjutning",
+          "published_at": "2026-12-08T10:29:41+01:00",
+          "sv": {
+            "title": "Ännu en misstänkt efter dödsskjutning"
+          },
+          "en": {
+            "title": "Another suspect after fatal shooting"
+          }
+        },
+        {
+          "id": "f1c71a2070aa",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
+          "published_at": "2026-12-08T10:27:18+01:00",
+          "sv": {
+            "title": "Ny person misstänks efter dödskjutningen i Jordbro"
+          },
+          "en": {
+            "title": "New person suspected after fatal shooting in Jordbro"
+          }
+        }
+      ]
+    },
+    {
       "id": "d09182fb2fc4",
       "source_count": 3,
       "sources": [
@@ -1322,68 +1397,6 @@
           },
           "en": {
             "title": "Global expert panel to combat antibiotic resistance"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f1c71a2070aa",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-08T10:27:18+01:00",
-      "last_published_at": "2026-12-08T10:29:41+01:00",
-      "lead": {
-        "id": "f1c71a2070aa",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
-        "published_at": "2026-12-08T10:27:18+01:00",
-        "fetched_at": "2026-12-08T10:31:03+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Ny person misstänks efter dödskjutningen i Jordbro",
-          "summary": "Pojke sköts till döds i Jordbro",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New person suspected after fatal shooting in Jordbro",
-          "summary": "Boy shot dead in Jordbro"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T10:31:08+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "67e84b9b318d",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/9BOArp/annu-en-misstankt-efter-dodsskjutning",
-          "published_at": "2026-12-08T10:29:41+01:00",
-          "sv": {
-            "title": "Ännu en misstänkt efter dödsskjutning"
-          },
-          "en": {
-            "title": "Another suspect after fatal shooting"
-          }
-        },
-        {
-          "id": "f1c71a2070aa",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=22c91e6a-267e-4eb5-8f4a-19c0604ac5f7",
-          "published_at": "2026-12-08T10:27:18+01:00",
-          "sv": {
-            "title": "Ny person misstänks efter dödskjutningen i Jordbro"
-          },
-          "en": {
-            "title": "New person suspected after fatal shooting in Jordbro"
           }
         }
       ]
