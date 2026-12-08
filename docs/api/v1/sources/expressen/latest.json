@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T19:15:59+01:00",
+  "generated_at": "2026-12-08T19:46:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d41257414092",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/trumps-ord-om-mordet-i-tunnelbanan-ungen-ar-ett-djur",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/trumps-ord-om-mordet-i-tunnelbanan-ungen-ar-ett-djur",
+      "published_at": "2026-12-08T19:28:02+01:00",
+      "fetched_at": "2026-12-08T19:45:51+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Rasar efter mordet: ”Ungen är ett djur”",
+        "summary": "Trump om dådet som skakar New York",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Outrage after murder: \"The kid is an animal\"",
+        "summary": "Trump on the act that shakes New York"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T19:45:57+01:00"
+      }
+    },
     {
       "id": "84ddf5f8ab4a",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T07:01:19+01:00"
-      }
-    },
-    {
-      "id": "adfd5073e83e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/lind-mp-darfor-sprack-forhandlingarna",
-      "guid": "https://www.expressen.se/nyheter/politik/lind-mp-darfor-sprack-forhandlingarna/",
-      "published_at": "2026-12-05T06:37:52+01:00",
-      "fetched_at": "2026-12-05T06:45:47+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Lind (MP): Därför sprack förhandlingarna",
-        "summary": "De rödgröna misslyckades med att bilda regering. Hela processen var ”ganska märklig”, säger Miljöpartiets språkrör Amanda Lind i Ekots lördagsintervju. – Det dröjde flera veckor innan vi ens kunde kunde komma till bordet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Lind (MP): This is why the negotiations broke down",
-        "summary": "The red-greens failed to form a government. The whole process was \"rather strange\", says Green Party spokesperson Amanda Lind in Ekot's Saturday interview. – It took several weeks before we could even get to the table."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T06:45:52+01:00"
       }
     }
   ]

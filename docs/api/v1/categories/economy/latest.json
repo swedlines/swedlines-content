@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-08T19:31:11+01:00",
+  "generated_at": "2026-12-08T19:46:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8082dfc50159",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/uppgifter-polisen-overvager-bombgrupp-pa-ssab-bygget",
+      "guid": "be1bd555-12a7-4b21-9280-497de7db57b1",
+      "published_at": "2026-12-08T19:32:24+01:00",
+      "fetched_at": "2026-12-08T19:45:52+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/bec0e0c1-21b3-44f6-ac15-ff4329dc975a.jpeg?width=600",
+      "sv": {
+        "title": "Uppgifter: Polisen överväger bombgrupp på SSAB-bygget",
+        "summary": "Ett 50-tal personer har insjuknat vid bygget av SSAB:s nya elektrostålverk i Luleå. Nu överväger polisen att ta hjälp av bombskyddsgruppen, rapporterar SVT Norrbotten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Reports: Police considering bomb squad at SSAB construction site",
+        "summary": "Around 50 people have fallen ill at the construction site of SSAB's new electric steel mill in Luleå. Police are now considering calling in the bomb disposal unit, reports SVT Norrbotten."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T19:45:57+01:00"
+      }
+    },
     {
       "id": "12484d7dffe4",
       "schema_version": 1,
@@ -5272,32 +5299,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-07T21:45:55+01:00"
-      }
-    },
-    {
-      "id": "215ee2803d23",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9357710",
-      "guid": "rss:sr.se/article/9357710",
-      "published_at": "2026-12-07T21:26:00+01:00",
-      "fetched_at": "2026-12-07T21:31:00+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Svenska pensionspengar i Ryssland: ”Komplex situation”",
-        "summary": "Tredje och Fjärde AP-fonden, som förvaltar svenska pensionspengar, äger genom Polhem Infra ett bolag som fortsätter sin verksamhet i Ryssland, trots att kriget pågått i snart fem år.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Swedish pension money in Russia: \"Complex situation\"",
-        "summary": "The Third and Fourth AP Funds, which manage Swedish pension money, own through Polhem Infra a company that continues its operations in Russia, even though the war has lasted for almost five years."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T21:31:08+01:00"
       }
     }
   ]

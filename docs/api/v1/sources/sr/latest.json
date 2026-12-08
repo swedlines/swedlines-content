@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T17:45:56+01:00",
+  "generated_at": "2026-12-08T19:46:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3bc756835312",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9358641",
+      "guid": "rss:sr.se/article/9358641",
+      "published_at": "2026-12-08T19:42:00+01:00",
+      "fetched_at": "2026-12-08T19:45:48+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Gul varning för snö i Stockholm",
+        "summary": "SMHI har utfärdat en gul varning för snöfall i stora delar av Stockholms län från natten mot torsdag. Varningen gäller mellan klockan 02 och 16 på torsdagen och omfattar hela länet, förutom kustnära områden vid Upplandskusten. Snöfallet kan ge 10–15 centimeter snö fram till torsdag eftermiddag.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Yellow warning for snow in Stockholm",
+        "summary": "SMHI has issued a yellow warning for snowfall across large parts of Stockholm County from the night to Thursday. The warning applies between 02:00 and 16:00 on Thursday and covers the entire county, except coastal areas along the Upplands coast. The snowfall may bring 10–15 centimetres of snow until Thursday afternoon."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T19:45:57+01:00"
+      }
+    },
     {
       "id": "61f77b7149d8",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:18:40+01:00"
-      }
-    },
-    {
-      "id": "6ced43f593e3",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9354443",
-      "guid": "rss:sr.se/article/9354443",
-      "published_at": "2026-12-02T12:45:00+01:00",
-      "fetched_at": "2026-12-02T13:01:12+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Forskaren: Riskfyllt att sälja fjärrvärmen till utlandet",
-        "summary": "I veckan blev det klart att statliga Vattenfall säljer sin fjärrvärmeverksamhet i Sverige till det nederländska investeringsbolaget CVC DIF. Försäljningen väcker frågor ur beredskapssynpunkt, säger Christine Grosse som forskar om kritisk infrastruktur vid Mittuniversitetet.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Researcher: Risky to sell district heating abroad",
-        "summary": "This week it became clear that state-owned Vattenfall is selling its district heating business in Sweden to the Dutch investment firm CVC DIF. The sale raises preparedness concerns, says Christine Grosse, who researches critical infrastructure at Mid Sweden University."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:18:59+01:00"
       }
     }
   ]

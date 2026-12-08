@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T19:15:59+01:00",
+  "generated_at": "2026-12-08T19:46:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "647a9e331344",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/JnJ81m/gul-varning-for-snofall-i-stockholm",
+      "guid": "https://www.aftonbladet.se/nyheter/a/JnJ81m/gul-varning-for-snofall-i-stockholm?utm_medium=rss",
+      "published_at": "2026-12-08T19:42:35+01:00",
+      "fetched_at": "2026-12-08T19:45:50+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Gul varning för snöfall i Stockholm",
+        "summary": "SMHI har utfärdat en gul varning för snöfall i Stockholms län på torsdagen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Yellow warning for snowfall in Stockholm",
+        "summary": "SMHI has issued a yellow warning for snowfall in Stockholm County on Thursday."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T19:45:57+01:00"
+      }
+    },
     {
       "id": "4baa62de8312",
       "schema_version": 1,
@@ -5343,32 +5369,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T18:01:30+01:00"
-      }
-    },
-    {
-      "id": "e0321bb3945c",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/536kl1/skarmflygare-till-sjukhus-efter-olycka",
-      "guid": "https://www.aftonbladet.se/nyheter/a/536kl1/skarmflygare-till-sjukhus-efter-olycka?utm_medium=rss",
-      "published_at": "2026-12-05T15:22:16+01:00",
-      "fetched_at": "2026-12-05T15:31:05+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Skärmflygare till sjukhus efter olycka",
-        "summary": "En skärmflygare har förts till sjukhus efter att han kraschat vid ett berg utanför…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Paraglider taken to hospital after accident",
-        "summary": "A paraglider has been taken to hospital after crashing near a mountain outside…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T15:31:10+01:00"
       }
     }
   ]
