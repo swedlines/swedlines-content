@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T16:01:35+01:00",
+  "generated_at": "2026-12-08T16:16:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9511827e3af3",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3eacd571-a051-45ed-8dfb-50a81a10d2e2",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3eacd571-a051-45ed-8dfb-50a81a10d2e2",
+      "published_at": "2026-12-08T16:00:53+01:00",
+      "fetched_at": "2026-12-08T16:15:51+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Ung man skadad på jobbet i Örnsköldsvik– fick ström i kroppen",
+        "summary": "Fick ström genom kroppen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Young man injured at work in Örnsköldsvik – electrocuted",
+        "summary": "Electricity passed through the body"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T16:15:59+01:00"
+      }
+    },
     {
       "id": "55f0e0a4409f",
       "schema_version": 1,
@@ -5428,40 +5454,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T14:01:23+01:00"
-      }
-    },
-    {
-      "id": "3dcf4d81a517",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/vastsverige/over-100-000-salda-manadskort-pa-en-dag-varldsrekord.9317b2f5-a65a-5036-88c3-c4f02bfeee3b",
-      "guid": "9317b2f5-a65a-5036-88c3-c4f02bfeee3b",
-      "published_at": "2026-12-03T13:53:07+01:00",
-      "fetched_at": "2026-12-03T14:15:48+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Västsverige",
-        "Tagg: Samhällsredaktionen",
-        "Tagg: Västtrafik",
-        "Tagg: Spårvagnar",
-        "Tagg: Bussar"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/dfa0b11b-2428-36ce-bff7-ce161caa968b",
-      "sv": {
-        "title": "Västtrafiks ”världsrekord” – 100 000 på ett dygn",
-        "summary": "Nu är det stopp • Baksmälla väntas i januari.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Västtrafik's \"world record\" – 100,000 in one day",
-        "summary": "Now it is stop • Hangover expected in January."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T14:15:57+01:00"
       }
     }
   ]

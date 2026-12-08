@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:01:35+01:00",
+  "generated_at": "2026-12-08T16:16:01+01:00",
   "count": 30,
   "stories": [
     {
@@ -1314,6 +1314,81 @@
       ]
     },
     {
+      "id": "9a743c4a73ef",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sr"
+      ],
+      "first_published_at": "2026-12-08T14:59:37+01:00",
+      "last_published_at": "2026-12-08T16:08:00+01:00",
+      "lead": {
+        "id": "9a743c4a73ef",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark",
+        "guid": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark?utm_medium=rss",
+        "published_at": "2026-12-08T14:59:37+01:00",
+        "fetched_at": "2026-12-08T15:01:22+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Svensk döms till livstid i Danmark",
+          "summary": "Två män, varav en svensk medborgare, döms till livstids fängelse för att ha rekryterat unga svenskar…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Swede sentenced to life in Denmark",
+          "summary": "Two men, one of them a Swedish citizen, are sentenced to life imprisonment for recruiting young Swedes…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-08T15:01:32+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "44a291c9e64a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9358489",
+          "published_at": "2026-12-08T16:08:00+01:00",
+          "sv": {
+            "title": "Svensk döms till livstid i Danmark – rekryterade skyttar"
+          },
+          "en": {
+            "title": "Swede sentenced to life in Denmark – recruited shooters"
+          }
+        },
+        {
+          "id": "6fb2242a5649",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80949",
+          "published_at": "2026-12-08T15:05:46+01:00",
+          "sv": {
+            "title": "Svensk döms till livstid i Danmark"
+          },
+          "en": {
+            "title": "Swede sentenced to life in Denmark"
+          }
+        },
+        {
+          "id": "9a743c4a73ef",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark",
+          "published_at": "2026-12-08T14:59:37+01:00",
+          "sv": {
+            "title": "Svensk döms till livstid i Danmark"
+          },
+          "en": {
+            "title": "Swede sentenced to life in Denmark"
+          }
+        }
+      ]
+    },
+    {
       "id": "54c1c52cda63",
       "source_count": 3,
       "sources": [
@@ -1926,68 +2001,6 @@
           },
           "en": {
             "title": "IVO: Healthcare misjudges suicide risks"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9a743c4a73ef",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-08T14:59:37+01:00",
-      "last_published_at": "2026-12-08T15:05:46+01:00",
-      "lead": {
-        "id": "9a743c4a73ef",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark",
-        "guid": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark?utm_medium=rss",
-        "published_at": "2026-12-08T14:59:37+01:00",
-        "fetched_at": "2026-12-08T15:01:22+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Svensk döms till livstid i Danmark",
-          "summary": "Två män, varav en svensk medborgare, döms till livstids fängelse för att ha rekryterat unga svenskar…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Swede sentenced to life in Denmark",
-          "summary": "Two men, one of them a Swedish citizen, are sentenced to life imprisonment for recruiting young Swedes…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T15:01:32+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6fb2242a5649",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80949",
-          "published_at": "2026-12-08T15:05:46+01:00",
-          "sv": {
-            "title": "Svensk döms till livstid i Danmark"
-          },
-          "en": {
-            "title": "Swede sentenced to life in Denmark"
-          }
-        },
-        {
-          "id": "9a743c4a73ef",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/j3BEmA/svensk-doms-till-livstid-i-danmark",
-          "published_at": "2026-12-08T14:59:37+01:00",
-          "sv": {
-            "title": "Svensk döms till livstid i Danmark"
-          },
-          "en": {
-            "title": "Swede sentenced to life in Denmark"
           }
         }
       ]
