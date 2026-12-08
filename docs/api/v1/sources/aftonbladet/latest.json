@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-08T19:01:25+01:00",
+  "generated_at": "2026-12-08T19:15:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4baa62de8312",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/r8gjww/gunnar-strommer-om-dodsskjutningen-i-jordbro-forfarligt",
+      "guid": "https://www.aftonbladet.se/nyheter/a/r8gjww/gunnar-strommer-om-dodsskjutningen-i-jordbro-forfarligt?utm_medium=rss",
+      "published_at": "2026-12-08T19:04:56+01:00",
+      "fetched_at": "2026-12-08T19:15:49+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/e8c04608-fd49-3656-8c14-5d3c6554f1b5?format=auto&s=f3ae8bffdb1a54fae50def4dd790c7aa55ac1eb2&w=1000",
+      "sv": {
+        "title": "Strömmer om dödsskjutningen: ”Förfärligt”",
+        "summary": "Gunnar Strömmer om dödsskjutningen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Strömmer on fatal shooting: \"Terrible\"",
+        "summary": "Gunnar Strömmer on the fatal shooting"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T19:15:56+01:00"
+      }
+    },
     {
       "id": "273f9e58ff83",
       "schema_version": 1,
@@ -5342,33 +5369,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T15:31:10+01:00"
-      }
-    },
-    {
-      "id": "0abcf4567fd4",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/GPa82l/skyskrapor-bombas-saudiarabien-tonar-ner-kriget",
-      "guid": "https://www.aftonbladet.se/nyheter/a/GPa82l/skyskrapor-bombas-saudiarabien-tonar-ner-kriget?utm_medium=rss",
-      "published_at": "2026-12-05T14:57:09+01:00",
-      "fetched_at": "2026-12-05T15:01:14+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/5e6cbd80-e7ec-35d8-8dd0-58c4152b302b?format=auto&s=1d5d3af9bdc5319d61007f55d1f5b283862d6a97&w=1000",
-      "sv": {
-        "title": "Skyskrapor bombas – Saudiarabien tonar ner kriget",
-        "summary": "När huvudstadens jätteskrapor bombas är det svårt att dölja att landet ligger i fullt krig.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Skyscrapers bombed – Saudi Arabia downplays the war",
-        "summary": "When the capital's skyscrapers are bombed, it is hard to hide that the country is in full-scale war."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T15:01:23+01:00"
       }
     }
   ]
