@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-08T12:01:32+01:00",
+  "generated_at": "2026-12-08T13:01:24+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8adf05e7a876",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9d7596a9-4254-4a1a-8dad-ddb9b728ed07",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=9d7596a9-4254-4a1a-8dad-ddb9b728ed07",
+      "published_at": "2026-12-08T12:51:33+01:00",
+      "fetched_at": "2026-12-08T13:01:16+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Olycka – kvinna död",
+        "summary": "Bil hamnade i diket i Linköping",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Accident – woman dead",
+        "summary": "Car ended up in ditch in Linköping"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-08T13:01:21+01:00"
+      }
+    },
     {
       "id": "3be2d25b0195",
       "schema_version": 1,
@@ -5423,35 +5449,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T11:16:14+01:00"
-      }
-    },
-    {
-      "id": "d32388a25254",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/512vQHO18JVI4JVIddR0d/kolmarden-anklagas-foer-att-inte-behandla-delfiner-doedsdom",
-      "guid": "512vQHO18JVI4JVIddR0d",
-      "published_at": "2026-12-03T10:18:39+01:00",
-      "fetched_at": "2026-12-03T12:01:21+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Nyhetsmorgon"
-      ],
-      "sv": {
-        "title": "Kolmården anklagas för att inte behandla delfiner: ”Dödsdom”",
-        "summary": "Delfinariet på Kolmården har länge varit omdiskuterat. Sedan beslutet om avveckling för fyra år sedan har flera delfiner dött och många har smittats av bakterien Mycobacterium marinium. Bakterien orsakar hudinfektioner som kan leda till sepsis och organsvikt.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Kolmården accused of not treating dolphins: \"Death sentence\"",
-        "summary": "The dolphinarium at Kolmården has long been controversial. Since the decision to phase it out four years ago, several dolphins have died and many have been infected with the bacterium Mycobacterium marinium. The bacterium causes skin infections that can lead to sepsis and organ failure."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T12:01:40+01:00"
       }
     }
   ]
