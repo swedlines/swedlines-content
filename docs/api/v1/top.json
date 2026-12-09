@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:45:59+01:00",
+  "generated_at": "2026-12-09T23:01:50+01:00",
   "count": 30,
   "stories": [
     {
@@ -694,7 +694,7 @@
         "dn"
       ],
       "first_published_at": "2026-12-09T20:00:58+01:00",
-      "last_published_at": "2026-12-09T22:14:56+01:00",
+      "last_published_at": "2026-12-09T22:45:11+01:00",
       "lead": {
         "id": "57f9b0b52e4b",
         "schema_version": 1,
@@ -722,6 +722,18 @@
         }
       },
       "items": [
+        {
+          "id": "c264271bea64",
+          "source": "di",
+          "url": "https://www.di.se/live/wall-street-vande-upp-efter-fed-beskedet",
+          "published_at": "2026-12-09T22:45:11+01:00",
+          "sv": {
+            "title": "Wall Street vände upp efter Fed-beskedet"
+          },
+          "en": {
+            "title": "Wall Street turns higher after Fed decision"
+          }
+        },
         {
           "id": "c2e0da8d09b1",
           "source": "dn",
@@ -2643,6 +2655,142 @@
       ]
     },
     {
+      "id": "e41823fa5e84",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-09T20:31:33+01:00",
+      "last_published_at": "2026-12-09T22:52:37+01:00",
+      "lead": {
+        "id": "e41823fa5e84",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/tv/nyheter/varlden/usas-harda-ord-om-zelenskyj-gillar-det-inte",
+        "guid": "https://www.expressen.se/tv/nyheter/varlden/usas-harda-ord-om-zelenskyj-gillar-det-inte",
+        "published_at": "2026-12-09T20:31:33+01:00",
+        "fetched_at": "2026-12-09T20:45:46+01:00",
+        "category": "world",
+        "sv": {
+          "title": "USA:s hårda ord om Zelenskyj",
+          "summary": "Hårda orden om Zelenskyj: ”Gillar det inte”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "US harsh words about Zelenskyy",
+          "summary": "Harsh words about Zelenskyy: \"Don't like it\""
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T20:45:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "83c41c091ff9",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJlA1X/rubio-anklagar-zelenskyj-for-att-otacksamhet",
+          "published_at": "2026-12-09T22:52:37+01:00",
+          "sv": {
+            "title": "Rubio anklagar Zelenskyj för att otacksamhet"
+          },
+          "en": {
+            "title": "Rubio accuses Zelenskyy of ingratitude"
+          }
+        },
+        {
+          "id": "e41823fa5e84",
+          "source": "expressen",
+          "url": "https://www.expressen.se/tv/nyheter/varlden/usas-harda-ord-om-zelenskyj-gillar-det-inte",
+          "published_at": "2026-12-09T20:31:33+01:00",
+          "sv": {
+            "title": "USA:s hårda ord om Zelenskyj"
+          },
+          "en": {
+            "title": "US harsh words about Zelenskyy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d63344b7991d",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-09T08:57:54+01:00",
+      "last_published_at": "2026-12-09T22:49:22+01:00",
+      "lead": {
+        "id": "d63344b7991d",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/ditv/borsmorgon/rantebesked-stundar-fed-vantas-trotsa-trump",
+        "guid": "c0eef1af-2ea8-5168-8894-0c144e6b86b6",
+        "published_at": "2026-12-09T08:57:54+01:00",
+        "fetched_at": "2026-12-09T09:01:20+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Räntebesked stundar: Fed väntas trotsa Trump",
+          "summary": "Så ser förväntningarna ut inför Feds räntebesked",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Rate decision looms: Fed expected to defy Trump",
+          "summary": "This is what expectations look like ahead of the Fed's rate decision"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T09:01:26+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "5603160d1ca7",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/trump-rasande-efter--nya-rantebeskedet",
+          "published_at": "2026-12-09T22:49:22+01:00",
+          "sv": {
+            "title": "Trump rasande efter nya räntebeskedet"
+          },
+          "en": {
+            "title": "Trump furious after new interest rate decision"
+          }
+        },
+        {
+          "id": "462677f86263",
+          "source": "di",
+          "url": "https://www.di.se/live/rantebeskedet-en-hokaktig-touche",
+          "published_at": "2026-12-09T20:39:01+01:00",
+          "sv": {
+            "title": "Räntebeskedet en ”hökaktig touche”"
+          },
+          "en": {
+            "title": "Interest rate decision a \"hawkish touch\""
+          }
+        },
+        {
+          "id": "d63344b7991d",
+          "source": "di",
+          "url": "https://www.di.se/ditv/borsmorgon/rantebesked-stundar-fed-vantas-trotsa-trump",
+          "published_at": "2026-12-09T08:57:54+01:00",
+          "sv": {
+            "title": "Räntebesked stundar: Fed väntas trotsa Trump"
+          },
+          "en": {
+            "title": "Rate decision looms: Fed expected to defy Trump"
+          }
+        }
+      ]
+    },
+    {
       "id": "6011c988cb21",
       "source_count": 2,
       "sources": [
@@ -2826,131 +2974,6 @@
           },
           "en": {
             "title": "Hunt for man-eating tiger – elephants deployed"
-          }
-        }
-      ]
-    },
-    {
-      "id": "cfa889267ba5",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-09T15:44:27+01:00",
-      "last_published_at": "2026-12-09T20:53:25+01:00",
-      "lead": {
-        "id": "cfa889267ba5",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/R19AMA/slut-pa-slakt-av-smatuppar-i-eu",
-        "guid": "https://www.svd.se/a/R19AMA/slut-pa-slakt-av-smatuppar-i-eu?utm_medium=rss",
-        "published_at": "2026-12-09T15:44:27+01:00",
-        "fetched_at": "2026-12-09T16:01:25+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/943fbaae-bbfd-3f49-93dc-dbeec7c79970?format=auto&s=0d52f3a4769819c0c274dec9db22bce5be184847&w=1000",
-        "sv": {
-          "title": "Slut på slakt av småtuppar i EU",
-          "summary": "Massdödande av miljontals nyfödda tuppkycklingar måste upphöra och burhöns förbjudas i EU – men…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "End to culling of male chicks in the EU",
-          "summary": "The mass killing of millions of newborn male chicks must stop and battery hens be banned in the EU – but…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T16:01:33+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "87f8dddce639",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/slut-pa-slakt-av-smatuppar-i-eu",
-          "published_at": "2026-12-09T20:53:25+01:00",
-          "sv": {
-            "title": "Slut på slakt av småtuppar i EU"
-          },
-          "en": {
-            "title": "End to slaughter of male chicks in EU"
-          }
-        },
-        {
-          "id": "cfa889267ba5",
-          "source": "svd",
-          "url": "https://www.svd.se/a/R19AMA/slut-pa-slakt-av-smatuppar-i-eu",
-          "published_at": "2026-12-09T15:44:27+01:00",
-          "sv": {
-            "title": "Slut på slakt av småtuppar i EU"
-          },
-          "en": {
-            "title": "End to culling of male chicks in the EU"
-          }
-        }
-      ]
-    },
-    {
-      "id": "985341be1635",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-09T11:29:56+01:00",
-      "last_published_at": "2026-12-09T20:25:46+01:00",
-      "lead": {
-        "id": "985341be1635",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/jamtland/doms-for-grovt-djurplageri-lat-grisar-svalta-och-kultingar-frysa-ihjal",
-        "guid": "https://www.svt.se/nyheter/lokalt/jamtland/doms-for-grovt-djurplageri-lat-grisar-svalta-och-kultingar-frysa-ihjal",
-        "published_at": "2026-12-09T11:29:56+01:00",
-        "fetched_at": "2026-12-09T11:45:43+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Döms för grovt djurplågeri – lät grisar svälta och kultingar frysa ihjäl",
-          "summary": "Grisarna utsattes för långvarig svält. De hölls i hyddor utan skydd mot vinterkyla och snö. Kultingar lämnades att frysa ihjäl vid sin avlivade mamma. Nu döms djurägaren för grovt djurplågeri.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Convicted of aggravated animal cruelty – let pigs starve and piglets freeze to death",
-          "summary": "The pigs were subjected to prolonged starvation. They were kept in huts without protection against winter cold and snow. Piglets were left to freeze to death beside their dead mother. Now the animal owner is convicted of aggravated animal cruelty."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T11:46:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "1bb345c58613",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/mMBop1/grisar-fros-ihjal-man-doms-for-grovt-djurplageri",
-          "published_at": "2026-12-09T20:25:46+01:00",
-          "sv": {
-            "title": "Grisar frös ihjäl – man döms för grovt djurplågeri"
-          },
-          "en": {
-            "title": "Pigs freeze to death – man convicted of aggravated animal cruelty"
-          }
-        },
-        {
-          "id": "985341be1635",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/jamtland/doms-for-grovt-djurplageri-lat-grisar-svalta-och-kultingar-frysa-ihjal",
-          "published_at": "2026-12-09T11:29:56+01:00",
-          "sv": {
-            "title": "Döms för grovt djurplågeri – lät grisar svälta och kultingar frysa ihjäl"
-          },
-          "en": {
-            "title": "Convicted of aggravated animal cruelty – let pigs starve and piglets freeze to death"
           }
         }
       ]

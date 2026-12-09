@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-09T22:45:59+01:00",
+  "generated_at": "2026-12-09T23:01:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bcbb11dc8fa7",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/412102",
+      "guid": "https://tv.aftonbladet.se/video/412102?utm_medium=rss",
+      "published_at": "2026-12-09T22:56:46+01:00",
+      "fetched_at": "2026-12-09T23:01:29+01:00",
+      "category": "crime",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/e4fa11805312c9fec37dbf63b82adc69.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Här grips revisor – misstänkt spion",
+        "summary": "Samlade uppgifter i hemlighet",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Auditor arrested – suspected spy",
+        "summary": "Collected information in secret"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T23:01:45+01:00"
+      }
+    },
     {
       "id": "0aa9d5bdd824",
       "schema_version": 1,
@@ -5370,33 +5397,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-07T09:45:59+01:00"
-      }
-    },
-    {
-      "id": "94ae29a8beb6",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/uppgift-malmopojke-misstankt-for-mord-i-jordbo",
-      "guid": "022ba9c4-adbc-49b8-b75e-0167a702f11b",
-      "published_at": "2026-12-07T09:14:21+01:00",
-      "fetched_at": "2026-12-07T09:15:52+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/82c4e6c1-0ce2-4563-90d6-8bb26bcf1736.jpeg?width=600",
-      "sv": {
-        "title": "Uppgift: Malmöpojke misstänkt för mordet i Jordbo",
-        "summary": "En tonårspojke sköts ihjäl söder om Stockholm på söndagskvällen. Den misstänkte skytten är en ung Malmöbo, enligt uppgift till Sydsvenskan. Vid midnatt slog polisen till mot hans föräldrahem i Malmö.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Reports: Malmö boy suspected of murder in Jordbo",
-        "summary": "A teenage boy was shot dead south of Stockholm on Sunday evening. The suspected shooter is a young man from Malmö, according to Sydsvenskan. At midnight police raided his parents' home in Malmö."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T09:15:57+01:00"
       }
     }
   ]
