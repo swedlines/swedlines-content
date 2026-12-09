@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T08:01:32+01:00",
+  "generated_at": "2026-12-09T08:31:28+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "dac6a6793113",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/klart-da-oppnar-lisebergs-vattenpark-oceana",
+      "guid": "https://www.expressen.se/nyheter/sverige/klart-da-oppnar-lisebergs-vattenpark-oceana/",
+      "published_at": "2026-12-09T08:15:47+01:00",
+      "fetched_at": "2026-12-09T08:31:06+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Klart: Då öppnar Lisebergs vattenpark Oceana",
+        "summary": "Nu står det klart: Den 23 januari öppnar Lisebergs vattenpark Oceana. – Jag tror att intresset kommer att vara stort, säger Lisebergs vd Andreas Andersen till Göteborgs-Posten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Confirmed: Then Liseberg's water park Oceana opens",
+        "summary": "It's now confirmed: Oceana, Liseberg's water park, opens on 23 January. – I think interest will be high, says Liseberg CEO Andreas Andersen to Göteborgs-Posten."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T08:31:21+01:00"
+      }
+    },
     {
       "id": "6f01eecd0359",
       "schema_version": 1,
@@ -5551,33 +5577,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T16:45:49+01:00"
-      }
-    },
-    {
-      "id": "5c727c26d723",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/dygnet-runt-kopenhamn/danske-kungen-invigde-kopenhamns-nya-miljardbad",
-      "guid": "65df48da-23d2-4611-b911-67cf15b4becb",
-      "published_at": "2026-12-05T16:00:00+01:00",
-      "fetched_at": "2026-12-05T16:01:26+01:00",
-      "category": "culture",
-      "image_url": "https://static.bonniernews.se/ba/1d894213-c341-45d3-8320-6a18b6b860db.jpeg?width=600",
-      "sv": {
-        "title": "Danske kungen invigde Köpenhamns nya miljardbad",
-        "summary": "Iklädd svarta skoskydd i plast invigde kung Frederik X Kai – Köpenhamns nya vattenkulturhus. Från och med idag kommer allmänheten att kunna ta del av ett lyxigt bad till ett billigt pris.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Danish king opens Copenhagen's new billion-kronor bath",
-        "summary": "Wearing black plastic shoe covers, King Frederik X opened Köpenhamn's new water culture house. From today, the public can enjoy a luxurious bath at a low price."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T16:01:30+01:00"
       }
     }
   ]
