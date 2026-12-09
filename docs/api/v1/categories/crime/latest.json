@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-09T17:16:06+01:00",
+  "generated_at": "2026-12-09T17:31:37+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ce101051096f",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/67bf9FAQx9Y0fIwfEA4H9q/vilma-anderssons-egna-ord-jag-var-ganska-iskall-och-malinriktad",
+      "guid": "67bf9FAQx9Y0fIwfEA4H9q",
+      "published_at": "2026-12-09T17:15:00+01:00",
+      "fetched_at": "2026-12-09T17:31:20+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Brott och straff"
+      ],
+      "sv": {
+        "title": "Vilma Anderssons egna ord: ”Jag var ganska iskall och målinriktad”",
+        "summary": "Förhördes under fem timmar i rätten – påstår att han inte ville döda",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Vilma Andersson's own words: \"I was quite ice-cold and goal-oriented\"",
+        "summary": "Questioned for five hours in court – claims he did not want to kill"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T17:31:32+01:00"
+      }
+    },
     {
       "id": "ebe5355ed9b6",
       "schema_version": 1,
@@ -5344,33 +5373,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-07T06:31:05+01:00"
-      }
-    },
-    {
-      "id": "c14a57c2efa6",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/nLAPLL/tonarspojke-skjuten-till-dods-i-jordbro",
-      "guid": "https://www.svd.se/a/nLAPLL/tonarspojke-skjuten-till-dods-i-jordbro?utm_medium=rss",
-      "published_at": "2026-12-07T06:11:11+01:00",
-      "fetched_at": "2026-12-07T06:15:44+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/d9c578d4-c798-3b85-bb91-24a3098d3a17?format=auto&s=f89d2670f1f901143b3511721c6cc200d413f60c&w=1000",
-      "sv": {
-        "title": "Tonårspojke död efter skjutning i Jordbro",
-        "summary": "En tonårspojke sköts ihjäl i Jordbro, söder om Stockholm, på söndagskvällen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Teenage boy dead after shooting in Jordbro",
-        "summary": "A teenage boy was shot dead in Jordbro, south of Stockholm, on Sunday evening."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T06:15:53+01:00"
       }
     }
   ]

@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-09T17:16:06+01:00",
+  "generated_at": "2026-12-09T17:31:37+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ce101051096f",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/67bf9FAQx9Y0fIwfEA4H9q/vilma-anderssons-egna-ord-jag-var-ganska-iskall-och-malinriktad",
+      "guid": "67bf9FAQx9Y0fIwfEA4H9q",
+      "published_at": "2026-12-09T17:15:00+01:00",
+      "fetched_at": "2026-12-09T17:31:20+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Brott och straff"
+      ],
+      "sv": {
+        "title": "Vilma Anderssons egna ord: ”Jag var ganska iskall och målinriktad”",
+        "summary": "Förhördes under fem timmar i rätten – påstår att han inte ville döda",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Vilma Andersson's own words: \"I was quite ice-cold and goal-oriented\"",
+        "summary": "Questioned for five hours in court – claims he did not want to kill"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T17:31:32+01:00"
+      }
+    },
     {
       "id": "c2e065041330",
       "schema_version": 1,
@@ -5741,35 +5770,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T19:31:15+01:00"
-      }
-    },
-    {
-      "id": "bb63b86d514c",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/tt-261201-vmkvalsverige1-0aea1081/doldisen-ger-sverige-ledningen-mot-skottland",
-      "guid": "tt-261201-vmkvalsverige1-0aea1081",
-      "published_at": "2026-12-01T19:17:03+01:00",
-      "fetched_at": "2026-12-01T23:01:21+01:00",
-      "category": "sports",
-      "feed_categories": [
-        "Sport"
-      ],
-      "sv": {
-        "title": "Sverige tog ett stort kliv mot VM: ”Jätteskönt”",
-        "summary": "Inför den första playoff-matchen borta mot Skottland handlade det mesta om vädret i Glasgowförorten Paisley. En gul varning var utfärdad och under hela tisdagen regnade det, det blåste – och regnade lite till.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Sweden takes a big step towards the World Cup: \"Jätteskönt\"",
-        "summary": "Ahead of the first play-off match away against Scotland, the focus was mostly on the weather in the Glasgow suburb of Paisley. A yellow warning was issued and it rained all day Tuesday, it was windy – and rained a little more."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T23:01:26+01:00"
       }
     }
   ]
