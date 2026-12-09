@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:46:02+01:00",
+  "generated_at": "2026-12-09T16:01:39+01:00",
   "count": 30,
   "stories": [
     {
@@ -1255,6 +1255,81 @@
       ]
     },
     {
+      "id": "17ad4397a61d",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "dn",
+        "sr"
+      ],
+      "first_published_at": "2026-12-09T14:16:26+01:00",
+      "last_published_at": "2026-12-09T15:54:00+01:00",
+      "lead": {
+        "id": "17ad4397a61d",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/mannen-berattar-varfor--han-sokte-upp-ebba-busch",
+        "guid": "https://www.expressen.se/nyheter/sverige/mannen-berattar-varfor--han-sokte-upp-ebba-busch/",
+        "published_at": "2026-12-09T14:16:26+01:00",
+        "fetched_at": "2026-12-09T14:31:17+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Mannen berättar varför han sökte upp Ebba Busch",
+          "summary": "Den man som misstänks ha tagit sig in i utrikesminister Ebba Buschs bostad har berättat varför han sökte upp henne. – Han har ju en förklaring till detta, så klart, säger senior åklagare Mats Ljungqvist.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Man explains why he sought out Ebba Busch",
+          "summary": "The man suspected of having broken into Foreign Minister Ebba Busch's home has explained why he sought her out. – He has an explanation for this, of course, says senior prosecutor Mats Ljungqvist."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T14:31:29+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "565b3f691ea3",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9359364",
+          "published_at": "2026-12-09T15:54:00+01:00",
+          "sv": {
+            "title": "Mannen som tog sin in hos Busch ville bjuda på fika"
+          },
+          "en": {
+            "title": "Man who gained access to Busch wanted to offer her coffee"
+          }
+        },
+        {
+          "id": "6071777f4d36",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/uppgifter-pastar-att-han-ville-bjuda-ebba-busch-pa-bakverk",
+          "published_at": "2026-12-09T15:38:49+01:00",
+          "sv": {
+            "title": "Uppgifter: Påstår att han ville bjuda Ebba Busch på bakverk"
+          },
+          "en": {
+            "title": "Reports: Claims he wanted to offer Ebba Busch pastries"
+          }
+        },
+        {
+          "id": "17ad4397a61d",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/mannen-berattar-varfor--han-sokte-upp-ebba-busch",
+          "published_at": "2026-12-09T14:16:26+01:00",
+          "sv": {
+            "title": "Mannen berättar varför han sökte upp Ebba Busch"
+          },
+          "en": {
+            "title": "Man explains why he sought out Ebba Busch"
+          }
+        }
+      ]
+    },
+    {
       "id": "9eb6992a5567",
       "source_count": 3,
       "sources": [
@@ -2218,63 +2293,78 @@
       ]
     },
     {
-      "id": "17ad4397a61d",
+      "id": "0247a826a3f6",
       "source_count": 2,
       "sources": [
-        "expressen",
-        "dn"
+        "tv4",
+        "expressen"
       ],
-      "first_published_at": "2026-12-09T14:16:26+01:00",
-      "last_published_at": "2026-12-09T15:38:49+01:00",
+      "first_published_at": "2026-12-09T06:00:05+01:00",
+      "last_published_at": "2026-12-09T15:53:46+01:00",
       "lead": {
-        "id": "17ad4397a61d",
+        "id": "0247a826a3f6",
         "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/sverige/mannen-berattar-varfor--han-sokte-upp-ebba-busch",
-        "guid": "https://www.expressen.se/nyheter/sverige/mannen-berattar-varfor--han-sokte-upp-ebba-busch/",
-        "published_at": "2026-12-09T14:16:26+01:00",
-        "fetched_at": "2026-12-09T14:31:17+01:00",
-        "category": "crime",
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/tt-261209-budget1-b3125e57/budgeten-klubbas-men-valloften-far-vanta",
+        "guid": "tt-261209-budget1-b3125e57",
+        "published_at": "2026-12-09T06:00:05+01:00",
+        "fetched_at": "2026-12-09T08:01:21+01:00",
+        "category": "politics",
+        "feed_categories": [
+          "Liberalerna"
+        ],
         "sv": {
-          "title": "Mannen berättar varför han sökte upp Ebba Busch",
-          "summary": "Den man som misstänks ha tagit sig in i utrikesminister Ebba Buschs bostad har berättat varför han sökte upp henne. – Han har ju en förklaring till detta, så klart, säger senior åklagare Mats Ljungqvist.",
+          "title": "Budgeten klubbas – men vallöften får vänta",
+          "summary": "Lovade sänkt skatt och avskaffad förskoleavgift • Kan dyka upp i ändringsbudget",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Man explains why he sought out Ebba Busch",
-          "summary": "The man suspected of having broken into Foreign Minister Ebba Busch's home has explained why he sought her out. – He has an explanation for this, of course, says senior prosecutor Mats Ljungqvist."
+          "title": "Budget passed – but election promises must wait",
+          "summary": "Promised lower tax and abolished preschool fee • May appear in amending budget"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T14:31:29+01:00"
+          "translated_at": "2026-12-09T08:01:27+01:00"
         }
       },
       "items": [
         {
-          "id": "6071777f4d36",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/uppgifter-pastar-att-han-ville-bjuda-ebba-busch-pa-bakverk",
-          "published_at": "2026-12-09T15:38:49+01:00",
+          "id": "f60070747a11",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/riksdagen-rostar-om-budgeten",
+          "published_at": "2026-12-09T15:53:46+01:00",
           "sv": {
-            "title": "Uppgifter: Påstår att han ville bjuda Ebba Busch på bakverk"
+            "title": "Riksdagen röstar om budgeten"
           },
           "en": {
-            "title": "Reports: Claims he wanted to offer Ebba Busch pastries"
+            "title": "Riksdag votes on the budget"
           }
         },
         {
-          "id": "17ad4397a61d",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/mannen-berattar-varfor--han-sokte-upp-ebba-busch",
-          "published_at": "2026-12-09T14:16:26+01:00",
+          "id": "a684f45709db",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/14D1OvQI1ts2148xl7c8bf/kyliga-staemningen-efter-budgetbraket-om-julfrid",
+          "published_at": "2026-12-09T11:47:09+01:00",
           "sv": {
-            "title": "Mannen berättar varför han sökte upp Ebba Busch"
+            "title": "Kyliga stämningen – efter budgetbråket om ”julfrid”"
           },
           "en": {
-            "title": "Man explains why he sought out Ebba Busch"
+            "title": "Frosty mood – after the budget row over \"Christmas peace\""
+          }
+        },
+        {
+          "id": "0247a826a3f6",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261209-budget1-b3125e57/budgeten-klubbas-men-valloften-far-vanta",
+          "published_at": "2026-12-09T06:00:05+01:00",
+          "sv": {
+            "title": "Budgeten klubbas – men vallöften får vänta"
+          },
+          "en": {
+            "title": "Budget passed – but election promises must wait"
           }
         }
       ]
@@ -2652,69 +2742,6 @@
           },
           "en": {
             "title": "”South Africans see my prize as a victory over Trump”"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bd4961566258",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-09T13:41:48+01:00",
-      "last_published_at": "2026-12-09T13:46:53+01:00",
-      "lead": {
-        "id": "bd4961566258",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/xJ3Bel/tidigare-misstankt-fartyg-far-lamna-sverige",
-        "guid": "https://www.aftonbladet.se/nyheter/a/xJ3Bel/tidigare-misstankt-fartyg-far-lamna-sverige?utm_medium=rss",
-        "published_at": "2026-12-09T13:41:48+01:00",
-        "fetched_at": "2026-12-09T13:45:43+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/355bdc10-fc53-3bcd-a186-61604a037da0?format=auto&s=3069cd88a866d8413eecad7617640b05f21b0308&w=1000",
-        "sv": {
-          "title": "Tidigare misstänkt fartyg får lämna Sverige",
-          "summary": "Fartyget Jin Hui bordades av svenska myndigheter i maj efter misstankar om falsk flagg.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Former suspect vessel allowed to leave Sweden",
-          "summary": "The vessel Jin Hui was boarded by Swedish authorities in May on suspicion of false flagging."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T13:45:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2e68f0073ea9",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/tidigare-misstankt-fartyg-far-lamna-sverige",
-          "published_at": "2026-12-09T13:46:53+01:00",
-          "sv": {
-            "title": "Tidigare misstänkt fartyg får lämna Sverige"
-          },
-          "en": {
-            "title": "Previously suspected vessel allowed to leave Sweden"
-          }
-        },
-        {
-          "id": "bd4961566258",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/xJ3Bel/tidigare-misstankt-fartyg-far-lamna-sverige",
-          "published_at": "2026-12-09T13:41:48+01:00",
-          "sv": {
-            "title": "Tidigare misstänkt fartyg får lämna Sverige"
-          },
-          "en": {
-            "title": "Former suspect vessel allowed to leave Sweden"
           }
         }
       ]
