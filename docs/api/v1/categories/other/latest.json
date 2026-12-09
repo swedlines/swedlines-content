@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-09T08:31:28+01:00",
+  "generated_at": "2026-12-09T08:46:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c2187874d7da",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/M53lLr/det-har-googlade-svenskarna-pa-i-ar",
+      "guid": "https://www.aftonbladet.se/nyheter/a/M53lLr/det-har-googlade-svenskarna-pa-i-ar?utm_medium=rss",
+      "published_at": "2026-12-09T08:43:41+01:00",
+      "fetched_at": "2026-12-09T08:45:55+01:00",
+      "category": "other",
+      "image_url": "https://akamai.vgc.no/v2/images/c0a4e039-72e4-33a0-943e-b6063f65018f?format=auto&s=0a039632e19ca668f048e7549d519da2937dd51c&w=1000",
+      "sv": {
+        "title": "Det här googlade svenskarna på i år",
+        "summary": "Fotbolls-VM, valresultat och Dolly Parton. Det är vad svenskarna har googlat på under året som gått.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "This is what Swedes googled this year",
+        "summary": "The World Cup, election results and Dolly Parton. That is what Swedes have googled over the past year."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T08:46:01+01:00"
+      }
+    },
     {
       "id": "e284e089c568",
       "schema_version": 1,
@@ -5492,36 +5519,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T11:15:50+01:00"
-      }
-    },
-    {
-      "id": "8ccd1c581561",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/asikt-och-debatt/fria-ord/kollektivtrafiken-ger-mig-hela-tiden-anledningar-att-valja-bilen.bd05bfe3-113e-51cc-8b05-60875afc7eda",
-      "guid": "bd05bfe3-113e-51cc-8b05-60875afc7eda",
-      "published_at": "2026-11-28T09:13:47+01:00",
-      "fetched_at": "2026-11-28T09:45:41+01:00",
-      "category": "other",
-      "feed_categories": [
-        "Fria ord"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/6a0df275-2e0c-352d-bd40-48f7b7b655cb",
-      "sv": {
-        "title": "Kollektivtrafiken ger mig hela tiden anledningar att välja bilen",
-        "summary": "Jag vill kunna ha kollektivtrafik som jag kan lita på och känna att jag blir besviken vid varje försening, inte uppgiven eftersom det redan var väntat, skriver insändarskribenten.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Public transport keeps giving me reasons to choose the car",
-        "summary": "I want to be able to rely on public transport and feel disappointed at every delay, not resigned because it was already expected, writes the letter writer."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T09:45:47+01:00"
       }
     }
   ]
