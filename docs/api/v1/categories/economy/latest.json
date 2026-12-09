@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-09T14:45:56+01:00",
+  "generated_at": "2026-12-09T15:01:33+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6c70ecc51f20",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/svenskt-googlebygge-stoppas-dynamit-upptackt-i-marken",
+      "guid": "31f2a455-b255-45ef-92f5-52f985db7464",
+      "published_at": "2026-12-09T14:59:52+01:00",
+      "fetched_at": "2026-12-09T15:01:21+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/ff33220d-865b-4ceb-a85a-45a2cc35eb13.jpg?width=600",
+      "sv": {
+        "title": "Svenskt Googlebygge stoppas – dynamit upptäckt i marken",
+        "summary": "Bygget av Googles nya datacenter i Horndal norr om Avesta har stoppats. Odetonerad dynamit har hittats i marken, rapporterar Byggnadsarbetaren.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Swedish Google construction halted – unexploded dynamite found in the ground",
+        "summary": "Construction of Google's new data centre in Horndal, north of Avesta, has been halted. Undetonated dynamite has been found in the ground, reports Byggnadsarbetaren."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T15:01:28+01:00"
+      }
+    },
+    {
+      "id": "61d975cb8402",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/debatt/ai-passivitet-kostar-foretag-bygger-upp-teknisk-skuld",
+      "guid": "d0fd7cf4-f4e3-4a03-a5a6-e284ac613ab8",
+      "published_at": "2026-12-09T14:52:56+01:00",
+      "fetched_at": "2026-12-09T15:01:21+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/0957a417-cd69-441b-a4e6-903f2e473406.jpeg?width=600",
+      "sv": {
+        "title": "AI-passivitet kostar – företag bygger upp teknisk skuld",
+        "summary": "När AI går från experiment till affärskritisk nödvändighet öppnas ett nytt gap: inte mellan de som har modern teknik och de som inte har det, utan mellan de organisationer som bygger förmåga att använda AI och de som fortfarande tvekar, skriver Adam Spearing, Servicenow.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "AI passivity comes at a cost – companies build up technical debt",
+        "summary": "As AI moves from experiment to business-critical necessity, a new gap opens: not between those who have modern technology and those who don't, but between organisations that build the capacity to use AI and those that still hesitate, writes Adam Spearing, Servicenow."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T15:01:28+01:00"
+      }
+    },
     {
       "id": "7b684299bbc4",
       "schema_version": 1,
@@ -5232,59 +5286,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T16:46:02+01:00"
-      }
-    },
-    {
-      "id": "f63e14e499ab",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/nyheter/skf-deltar-i-di-s-julkampanj-man-blir-valdigt-berord",
-      "guid": "2c4c7355-8e38-42c6-b2f7-4401f6710068",
-      "published_at": "2026-12-08T16:15:09+01:00",
-      "fetched_at": "2026-12-08T16:45:48+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/019208e8-afe4-4395-ad69-56eac391d08e.jpeg?width=600",
-      "sv": {
-        "title": "SKF deltar i Di:s julkampanj: ”Man blir väldigt berörd”",
-        "summary": "För tre år sedan dog tre SKF-medarbetare i en missilattack i Ukraina. Men långt innan dess var stöd till Ukraina en självklarhet på SKF. Nu skänker bolaget pengar till Di:s julinsamling för att hålla Ukraina varmt.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "SKF takes part in Di's Christmas campaign: \"One becomes very moved\"",
-        "summary": "Three years ago, three SKF employees died in a missile attack in Ukraine. But long before that, support for Ukraine was a given at SKF. Now the company is donating money to Di's Christmas fundraiser to keep Ukraine warm."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T16:46:02+01:00"
-      }
-    },
-    {
-      "id": "b4d6ebb94824",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/thule-stanger-produktionsanlaggning-i-usa",
-      "guid": "efca92c5-3a49-439b-a0f1-5120abe245ed",
-      "published_at": "2026-12-08T16:08:25+01:00",
-      "fetched_at": "2026-12-08T16:15:52+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Thule stänger produktionsanläggning i USA",
-        "summary": "Friluftsbolaget Thule kommer att stänga sin amerikanska produktionsanläggning i Seymour, Connecticut, i slutet av 2027.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Thule to close US production facility",
-        "summary": "The outdoor company Thule will close its American production facility in Seymour, Connecticut, at the end of 2027."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T16:15:59+01:00"
       }
     }
   ]
