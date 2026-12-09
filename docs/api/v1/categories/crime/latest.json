@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T09:31:17+01:00",
+  "generated_at": "2026-12-09T09:46:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bd7e003d642f",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/inrikes/bra-dodliga-valdet-minskar",
+      "guid": "https://www.svt.se/nyheter/inrikes/bra-dodliga-valdet-minskar",
+      "published_at": "2026-12-09T09:28:04+01:00",
+      "fetched_at": "2026-12-09T09:45:41+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Brå: Dödliga våldet minskar",
+        "summary": "Det dödliga våldet i Sverige minskade med nästan en tredjedel mellan åren 2022 till 2025. Det visar en ny rapport från Brottsförebyggande rådet, Brå.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Brå: Lethal violence decreases",
+        "summary": "Lethal violence in Sweden fell by almost a third between 2022 and 2025. This is shown by a new report from the Swedish National Council for Crime Prevention, Brå."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T09:45:58+01:00"
+      }
+    },
     {
       "id": "1cfbd1770eab",
       "schema_version": 1,
@@ -5353,32 +5379,6 @@
       "en": {
         "title": "Man broke into Busch's home",
         "summary": "According to information to SVT • Arrested on Saturday"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T15:46:02+01:00"
-      }
-    },
-    {
-      "id": "e51472403fdd",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9357068",
-      "guid": "rss:sr.se/article/9357068",
-      "published_at": "2026-12-06T15:35:00+01:00",
-      "fetched_at": "2026-12-06T15:45:47+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Uppgifter: Man ska ha tagit sig in hos Ebba Busch",
-        "summary": "En man ska ha tagit sig in hemma hos utrikesministern Ebba Busch (KD) under lördagskvällen, det enligt uppgifter till SVT Nyheter. Polisen bekräftar till SVT att ett hemfridsbrott anmäldes utanför Uppsala under lördagskvällen. Mannen greps senare i Stockholmsområdet misstänkt för hemfridsbrott.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Reports: Man reportedly broke into Ebba Busch's home",
-        "summary": "A man reportedly broke into the home of Foreign Minister Ebba Busch (KD) on Saturday evening, according to information to SVT News. Police confirm to SVT that a report of home trespassing was filed outside Uppsala on Saturday evening. The man was later arrested in the Stockholm area on suspicion of home trespassing."
       },
       "translation": {
         "status": "done",
