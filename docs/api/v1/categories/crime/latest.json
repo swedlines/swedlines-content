@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-09T13:01:32+01:00",
+  "generated_at": "2026-12-09T13:45:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f3853298c275",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80988",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80988&utm_medium=rss",
+      "published_at": "2026-12-09T13:36:28+01:00",
+      "fetched_at": "2026-12-09T13:45:43+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Pojke häktas misstänkt för mordet i Jordbro"
+      },
+      "en": {
+        "title": "Boy remanded in custody on suspicion of murder in Jordbro"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T13:45:49+01:00"
+      }
+    },
     {
       "id": "396b9137f629",
       "schema_version": 1,
@@ -435,6 +458,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T11:15:51+01:00"
+      }
+    },
+    {
+      "id": "fb220481c232",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/3B9GaX/tonarspojke-haktad-misstankt-for-skjutningen-i-jordbro",
+      "guid": "https://www.aftonbladet.se/nyheter/a/3B9GaX/tonarspojke-haktad-misstankt-for-skjutningen-i-jordbro?utm_medium=rss",
+      "published_at": "2026-12-09T11:11:53+01:00",
+      "fetched_at": "2026-12-09T13:45:43+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/795a26c8-5556-3f36-89ce-7988a47f19ea?format=auto&s=7d44cddccd3c21f7c7ad9b740eb2456651e56130&w=1000",
+      "sv": {
+        "title": "Mordmisstänkt tonårspojke erkänner skjutningen i Jordbro: ”Blivit tvingad”",
+        "summary": "Misstänkt för skjutningen i Jordbro",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Teenage boy suspected of murder admits to Jordbro shooting: ”Been forced”",
+        "summary": "Suspected of the shooting in Jordbro"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T13:45:49+01:00"
       }
     },
     {
@@ -5327,55 +5377,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T21:45:57+01:00"
-      }
-    },
-    {
-      "id": "cb1add247dca",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80899",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80899&utm_medium=rss",
-      "published_at": "2026-12-06T21:22:45+01:00",
-      "fetched_at": "2026-12-06T21:30:54+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Larm om skjutning söder om Stockholm"
-      },
-      "en": {
-        "title": "Alarm Over Shooting South of Stockholm"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T21:31:08+01:00"
-      }
-    },
-    {
-      "id": "673b4f7b57d6",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/ezKvnl/larm-om-skjuten-person-i-jordbro",
-      "guid": "https://www.aftonbladet.se/nyheter/a/ezKvnl/larm-om-skjuten-person-i-jordbro?utm_medium=rss",
-      "published_at": "2026-12-06T21:18:47+01:00",
-      "fetched_at": "2026-12-06T21:30:55+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Larm om skjuten person i Jordbro",
-        "summary": "En person uppges ha blivit skjuten i Jordbro söder om Stockholm, rapporterar P4 Stockholm som…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Alarm Over Person Shot in Jordbro",
-        "summary": "A person is reported to have been shot in Jordbro south of Stockholm, P4 Stockholm reports as…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T21:31:08+01:00"
       }
     }
   ]

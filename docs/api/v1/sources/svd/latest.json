@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-09T13:31:11+01:00",
+  "generated_at": "2026-12-09T13:45:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f3853298c275",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80988",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80988&utm_medium=rss",
+      "published_at": "2026-12-09T13:36:28+01:00",
+      "fetched_at": "2026-12-09T13:45:43+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Pojke häktas misstänkt för mordet i Jordbro"
+      },
+      "en": {
+        "title": "Boy remanded in custody on suspicion of murder in Jordbro"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T13:45:49+01:00"
+      }
+    },
     {
       "id": "5d0c099b4c4f",
       "schema_version": 1,
@@ -5175,33 +5198,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T13:45:44+01:00"
-      }
-    },
-    {
-      "id": "b15b1ab91c2c",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/BrlvOw/vi-behover-inte-avdrag-for-att-ge",
-      "guid": "https://www.svd.se/a/BrlvOw/vi-behover-inte-avdrag-for-att-ge?utm_medium=rss",
-      "published_at": "2026-12-06T11:00:00+01:00",
-      "fetched_at": "2026-12-06T11:15:49+01:00",
-      "category": "other",
-      "image_url": "https://akamai.vgc.no/v2/images/96103d6e-2e94-3f70-be39-d46ac87975a7?format=auto&s=a7c92ba4b91b81bbd4eaf7451142b055aefb0d25&w=1000",
-      "sv": {
-        "title": "Vi behöver inte avdrag för att ge",
-        "summary": "Svenskarna hjälper Ukraina ändå.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "We don't need tax deductions to give",
-        "summary": "Swedes help Ukraine anyway."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T11:15:56+01:00"
       }
     }
   ]
