@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-09T12:16:08+01:00",
+  "generated_at": "2026-12-09T12:31:14+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "18363cbcb2d4",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/412162/vilma-anderssons-foersta-ord",
+      "guid": "https://tv.aftonbladet.se/video/412162/vilma-anderssons-foersta-ord?utm_medium=rss",
+      "published_at": "2026-12-09T12:21:13+01:00",
+      "fetched_at": "2026-12-09T12:31:05+01:00",
+      "category": "culture",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/35bb0334f31016b72f35cdb79d7ae803.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Vilma Anderssons första ord",
+        "summary": "Frågas ut",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Vilma Andersson's first words",
+        "summary": "Interviewed"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T12:31:09+01:00"
+      }
+    },
     {
       "id": "d61210592a1d",
       "schema_version": 1,
@@ -5583,33 +5610,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T00:31:05+01:00"
-      }
-    },
-    {
-      "id": "e40fd51f0366",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/M53q0r/arkets-kreativa-chef-ella-soccorsi-om-mode-och-design",
-      "guid": "https://www.svd.se/a/M53q0r/arkets-kreativa-chef-ella-soccorsi-om-mode-och-design?utm_medium=rss",
-      "published_at": "2026-12-06T00:15:00+01:00",
-      "fetched_at": "2026-12-06T00:15:47+01:00",
-      "category": "culture",
-      "image_url": "https://akamai.vgc.no/v2/images/1da20f22-473f-3adc-9b58-519e591a4cb3?format=auto&s=9ef373adc83f77837d8b77c8fcdb8e9deabe2eaa&w=1000",
-      "sv": {
-        "title": "”Naturen gör byggnaden levande”",
-        "summary": "Arkets kreativa chef Ella Soccorsi om skulpturala stolar, små museer och fynd i Moçambique.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "”Nature makes the building come alive”",
-        "summary": "Ark's creative director Ella Soccorsi on sculptural chairs, small museums and finds in Mozambique."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T00:15:53+01:00"
       }
     }
   ]
