@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T09:46:03+01:00",
-  "count": 28,
+  "generated_at": "2026-12-09T10:01:30+01:00",
+  "count": 29,
   "stories": [
     {
       "id": "baabda3031b7",
@@ -600,7 +600,7 @@
         "di"
       ],
       "first_published_at": "2026-12-09T09:35:34+01:00",
-      "last_published_at": "2026-12-09T09:39:32+01:00",
+      "last_published_at": "2026-12-09T09:52:10+01:00",
       "lead": {
         "id": "a0c048ccabd8",
         "schema_version": 1,
@@ -629,6 +629,18 @@
         }
       },
       "items": [
+        {
+          "id": "67b2ee279f80",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ssab-stanger-hela-byggomradet-i-lulea",
+          "published_at": "2026-12-09T09:52:10+01:00",
+          "sv": {
+            "title": "SSAB stänger hela byggområdet i Luleå"
+          },
+          "en": {
+            "title": "SSAB closes entire construction site in Luleå"
+          }
+        },
         {
           "id": "a4657f7d8c82",
           "source": "di",
@@ -1510,6 +1522,168 @@
       ]
     },
     {
+      "id": "e08f74a7d1b0",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "dn"
+      ],
+      "first_published_at": "2026-12-09T05:52:05+01:00",
+      "last_published_at": "2026-12-09T09:53:14+01:00",
+      "lead": {
+        "id": "e08f74a7d1b0",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/trumps-assistens-mejlade-fed",
+        "guid": "59ff35d3-a4e3-4bc2-84b6-8bc9a05cbcc7",
+        "published_at": "2026-12-09T05:52:05+01:00",
+        "fetched_at": "2026-12-09T06:01:20+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/7d627316-9c9a-4b63-a19d-5af3b3f53894.jpeg?width=600",
+        "sv": {
+          "title": "Trumps assistens mejlade Fed",
+          "summary": "Donald Trumps assistent Natalie Harp ska ha mejlat Federal Reserves styrelse och framfört presidentens budskap om att han vill att räntorna sänks. Det rapporterar CNBC.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trump's aide emailed the Fed",
+          "summary": "Donald Trump's aide Natalie Harp reportedly emailed the Federal Reserve's board and conveyed the president's message that he wants interest rates cut. CNBC reports this."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T06:01:28+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "59bba96e6074",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/trumpradgivaren-natalie-harps-krav-i-mejlet-till-fed",
+          "published_at": "2026-12-09T09:53:14+01:00",
+          "sv": {
+            "title": "Trumprådgivaren Natalie Harps krav i mejlet till Fed"
+          },
+          "en": {
+            "title": "Trump adviser Natalie Harp's demands in email to Fed"
+          }
+        },
+        {
+          "id": "5fbb23c929b7",
+          "source": "di",
+          "url": "https://www.di.se/live/trumps-assistent-mejlade-fed-med-rantekrav",
+          "published_at": "2026-12-09T06:15:15+01:00",
+          "sv": {
+            "title": "Trumps assistent mejlade Fed med räntekrav"
+          },
+          "en": {
+            "title": "Trump's assistant emailed the Fed with interest rate demands"
+          }
+        },
+        {
+          "id": "c154413aaf26",
+          "source": "di",
+          "url": "https://www.di.se/live/trumps-assistent-mejlade-fed",
+          "published_at": "2026-12-09T06:08:38+01:00",
+          "sv": {
+            "title": "Trumps assistent mejlade Fed"
+          },
+          "en": {
+            "title": "Trump's assistant emailed the Fed"
+          }
+        },
+        {
+          "id": "e08f74a7d1b0",
+          "source": "di",
+          "url": "https://www.di.se/live/trumps-assistens-mejlade-fed",
+          "published_at": "2026-12-09T05:52:05+01:00",
+          "sv": {
+            "title": "Trumps assistens mejlade Fed"
+          },
+          "en": {
+            "title": "Trump's aide emailed the Fed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9ec35fa3ea16",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-09T08:38:19+01:00",
+      "last_published_at": "2026-12-09T09:45:50+01:00",
+      "lead": {
+        "id": "9ec35fa3ea16",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/M53GzB/smhi-varnar-for-snofall-i-stockholm-risk-for-trafikproblem",
+        "guid": "https://www.aftonbladet.se/nyheter/a/M53GzB/smhi-varnar-for-snofall-i-stockholm-risk-for-trafikproblem?utm_medium=rss",
+        "published_at": "2026-12-09T08:38:19+01:00",
+        "fetched_at": "2026-12-09T08:45:55+01:00",
+        "category": "weather",
+        "image_url": "https://akamai.vgc.no/v2/images/4eef6ba8-31a6-3027-8522-4a1bc3d39c10?format=auto&s=eaa62478d9814162b89bca690bf06c6c9046be05&w=610",
+        "sv": {
+          "title": "Stockholm varnas för snöfall: ”Besvärligt på vägarna”",
+          "summary": "Gul varning i Stockholm",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Stockholm warned of snowfall: \"Difficult on the roads\"",
+          "summary": "Yellow warning in Stockholm"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T08:46:01+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "683d68292438",
+          "source": "svd",
+          "url": "https://www.svd.se/a/kMRgy6/gul-varning-for-snofall-allman-forsiktighet",
+          "published_at": "2026-12-09T09:45:50+01:00",
+          "sv": {
+            "title": "Gul varning för snöfall: ”Allmän försiktighet”"
+          },
+          "en": {
+            "title": "Yellow warning for snowfall: \"General caution\""
+          }
+        },
+        {
+          "id": "5e449ad21ef1",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/GPa9nQ/gul-varning-for-snofall-allman-forsiktighet",
+          "published_at": "2026-12-09T09:45:50+01:00",
+          "sv": {
+            "title": "Gul varning för snöfall: ”Allmän försiktighet”"
+          },
+          "en": {
+            "title": "Yellow warning for snowfall: \"General caution\""
+          }
+        },
+        {
+          "id": "9ec35fa3ea16",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/M53GzB/smhi-varnar-for-snofall-i-stockholm-risk-for-trafikproblem",
+          "published_at": "2026-12-09T08:38:19+01:00",
+          "sv": {
+            "title": "Stockholm varnas för snöfall: ”Besvärligt på vägarna”"
+          },
+          "en": {
+            "title": "Stockholm warned of snowfall: \"Difficult on the roads\""
+          }
+        }
+      ]
+    },
+    {
       "id": "4b7f82a310e4",
       "source_count": 2,
       "sources": [
@@ -2271,69 +2445,6 @@
           },
           "en": {
             "title": "She was claimed to have had sexsomnia – man acquitted of rape"
-          }
-        }
-      ]
-    },
-    {
-      "id": "85d8b731ab2c",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-08T21:27:38+01:00",
-      "last_published_at": "2026-12-08T21:51:58+01:00",
-      "lead": {
-        "id": "85d8b731ab2c",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/QrmzPR/estland-nato-star-emot-ryska-attacker-i-en-vecka",
-        "guid": "https://www.aftonbladet.se/nyheter/a/QrmzPR/estland-nato-star-emot-ryska-attacker-i-en-vecka?utm_medium=rss",
-        "published_at": "2026-12-08T21:27:38+01:00",
-        "fetched_at": "2026-12-08T21:31:15+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/e639c686-3ee7-3166-9bca-9d15576b6c68?format=auto&s=461212b32cbb33994925049766efa4f27eb758d2&w=1000",
-        "sv": {
-          "title": "Estland: Nato står emot ryska attacker i en vecka",
-          "summary": "Vid ett potentiellt krig med Ryssland skulle försvarsalliansen Nato kunna stå emot ryska luftangrepp…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Estonia: NATO can withstand Russian attacks for a week",
-          "summary": "In a potential war with Russia, the defence alliance NATO could withstand Russian air strikes…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T21:31:20+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "24b3c0b3b402",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80959",
-          "published_at": "2026-12-08T21:51:58+01:00",
-          "sv": {
-            "title": "Estland: Nato står bara emot en vecka"
-          },
-          "en": {
-            "title": "Estonia: NATO holds out only a week"
-          }
-        },
-        {
-          "id": "85d8b731ab2c",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/QrmzPR/estland-nato-star-emot-ryska-attacker-i-en-vecka",
-          "published_at": "2026-12-08T21:27:38+01:00",
-          "sv": {
-            "title": "Estland: Nato står emot ryska attacker i en vecka"
-          },
-          "en": {
-            "title": "Estonia: NATO can withstand Russian attacks for a week"
           }
         }
       ]
