@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T13:01:32+01:00",
+  "generated_at": "2026-12-09T13:31:11+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e8b33d181dbb",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/kungligt/sverige-far-nya-riddare",
+      "guid": "https://www.expressen.se/nyheter/kungligt/sverige-far-nya-riddare/",
+      "published_at": "2026-12-09T13:20:36+01:00",
+      "fetched_at": "2026-12-09T13:31:00+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Sverige får nya riddare",
+        "summary": "Sverige får i dag ett 20-tal nya riddare. För första gången tilldelas bland annat Serafimerorden ut till en svensk som inte är en del av kungahuset.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Sweden gets new knights",
+        "summary": "Sweden today gets around 20 new knights. For the first time, the Order of the Seraphim is among those awarded to a Swede who is not part of the royal family."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T13:31:08+01:00"
+      }
+    },
     {
       "id": "396b9137f629",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T09:01:18+01:00"
-      }
-    },
-    {
-      "id": "3ff48f39ca79",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/annicka-raknar-med-elrakning-pa-40-000",
-      "guid": "https://www.expressen.se/nyheter/sverige/annicka-raknar-med-elrakning-pa-40-000/",
-      "published_at": "2026-12-06T08:25:26+01:00",
-      "fetched_at": "2026-12-06T08:30:55+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Annicka räknar med elräkning på 40 000",
-        "summary": "Elpriserna är på rekordnivåer. Bagaren Annicka Öst i Borås räknar med en elräkning på 40 000 kronor för november. – Om jag ska vara helt brutalt ärlig så kommer jag ju att behöva säga upp personal om det fortsätter, säger hon.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Annicka expects electricity bill of 40,000",
-        "summary": "Electricity prices are at record levels. Baker Annicka Öst in Borås expects an electricity bill of SEK 40,000 for November. \"If I'm being completely brutally honest, I'm going to have to lay off staff if this continues,\" she says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T08:30:59+01:00"
       }
     }
   ]
