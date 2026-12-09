@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-09T09:46:03+01:00",
+  "generated_at": "2026-12-09T10:31:19+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e7d81256bd85",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80980",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80980&utm_medium=rss",
+      "published_at": "2026-12-09T10:27:24+01:00",
+      "fetched_at": "2026-12-09T10:31:04+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Vilma Anderssons första ord om mordet"
+      },
+      "en": {
+        "title": "Vilma Andersson's first words about the murder"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T10:31:12+01:00"
+      }
+    },
     {
       "id": "bd7e003d642f",
       "schema_version": 1,
@@ -1704,6 +1727,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T10:31:08+01:00"
+      }
+    },
+    {
+      "id": "dec00f1107b5",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/stockholm/ytterligare-en-misstankt-for-mordet-i-jordbro",
+      "guid": "https://www.svt.se/nyheter/lokalt/stockholm/ytterligare-en-misstankt-for-mordet-i-jordbro",
+      "published_at": "2026-12-08T10:27:29+01:00",
+      "fetched_at": "2026-12-09T10:31:02+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Ytterligare en gripen efter mordet i Jordbro",
+        "summary": "Ytterligare en minderårig pojke är misstänkt för inblandning i mordet på en pojke i Jordbro, söder om Stockholm, i söndags.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "One more arrested after the murder in Jordbro",
+        "summary": "One more underage boy is suspected of involvement in the murder of a boy in Jordbro, south of Stockholm, on Sunday."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T10:31:12+01:00"
       }
     },
     {
@@ -5327,58 +5376,6 @@
       },
       "en": {
         "title": "Man broke into Ebba Busch's home"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T15:46:02+01:00"
-      }
-    },
-    {
-      "id": "7663fd3d4dca",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/yzR05a/uppgift-man-tog-sig-in-hos-ebba-busch",
-      "guid": "https://www.aftonbladet.se/nyheter/a/yzR05a/uppgift-man-tog-sig-in-hos-ebba-busch?utm_medium=rss",
-      "published_at": "2026-12-06T15:37:03+01:00",
-      "fetched_at": "2026-12-06T15:45:49+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Uppgift: Man tog sig in hos Ebba Busch",
-        "summary": "En man ska under lördagskvällen ha tagit sig in hemma hos utrikesminister Ebba Busch (KD) utanför…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Report: Man broke into Ebba Busch's home",
-        "summary": "A man reportedly broke into the home of Foreign Minister Ebba Busch (KD) outside…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T15:46:02+01:00"
-      }
-    },
-    {
-      "id": "8b8f333078c4",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=76e03140-5dd7-495f-b357-79a2c13e6646",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=76e03140-5dd7-495f-b357-79a2c13e6646",
-      "published_at": "2026-12-06T15:36:06+01:00",
-      "fetched_at": "2026-12-06T15:45:49+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Man tog sig in hos Busch",
-        "summary": "Enligt uppgifter till SVT • Greps på lördagen",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Man broke into Busch's home",
-        "summary": "According to information to SVT • Arrested on Saturday"
       },
       "translation": {
         "status": "done",
