@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:31:15+01:00",
+  "generated_at": "2026-12-09T15:46:02+01:00",
   "count": 30,
   "stories": [
     {
@@ -1263,7 +1263,7 @@
         "svd"
       ],
       "first_published_at": "2026-12-09T15:19:23+01:00",
-      "last_published_at": "2026-12-09T15:25:10+01:00",
+      "last_published_at": "2026-12-09T15:30:25+01:00",
       "lead": {
         "id": "9eb6992a5567",
         "schema_version": 1,
@@ -1292,6 +1292,18 @@
         }
       },
       "items": [
+        {
+          "id": "44c6c5bf79fa",
+          "source": "svd",
+          "url": "https://www.svd.se/a/pMAR8E/forfattaren-torbjorn-safve-ar-dod",
+          "published_at": "2026-12-09T15:30:25+01:00",
+          "sv": {
+            "title": "Författaren Torbjörn Säfve är död"
+          },
+          "en": {
+            "title": "Author Torbjörn Säfve has died"
+          }
+        },
         {
           "id": "64e105d76a79",
           "source": "svd",
@@ -2206,6 +2218,68 @@
       ]
     },
     {
+      "id": "17ad4397a61d",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "dn"
+      ],
+      "first_published_at": "2026-12-09T14:16:26+01:00",
+      "last_published_at": "2026-12-09T15:38:49+01:00",
+      "lead": {
+        "id": "17ad4397a61d",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/mannen-berattar-varfor--han-sokte-upp-ebba-busch",
+        "guid": "https://www.expressen.se/nyheter/sverige/mannen-berattar-varfor--han-sokte-upp-ebba-busch/",
+        "published_at": "2026-12-09T14:16:26+01:00",
+        "fetched_at": "2026-12-09T14:31:17+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Mannen berättar varför han sökte upp Ebba Busch",
+          "summary": "Den man som misstänks ha tagit sig in i utrikesminister Ebba Buschs bostad har berättat varför han sökte upp henne. – Han har ju en förklaring till detta, så klart, säger senior åklagare Mats Ljungqvist.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Man explains why he sought out Ebba Busch",
+          "summary": "The man suspected of having broken into Foreign Minister Ebba Busch's home has explained why he sought her out. – He has an explanation for this, of course, says senior prosecutor Mats Ljungqvist."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T14:31:29+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6071777f4d36",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/uppgifter-pastar-att-han-ville-bjuda-ebba-busch-pa-bakverk",
+          "published_at": "2026-12-09T15:38:49+01:00",
+          "sv": {
+            "title": "Uppgifter: Påstår att han ville bjuda Ebba Busch på bakverk"
+          },
+          "en": {
+            "title": "Reports: Claims he wanted to offer Ebba Busch pastries"
+          }
+        },
+        {
+          "id": "17ad4397a61d",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/mannen-berattar-varfor--han-sokte-upp-ebba-busch",
+          "published_at": "2026-12-09T14:16:26+01:00",
+          "sv": {
+            "title": "Mannen berättar varför han sökte upp Ebba Busch"
+          },
+          "en": {
+            "title": "Man explains why he sought out Ebba Busch"
+          }
+        }
+      ]
+    },
+    {
       "id": "111f49e8ba5b",
       "source_count": 2,
       "sources": [
@@ -2641,68 +2715,6 @@
           },
           "en": {
             "title": "Former suspect vessel allowed to leave Sweden"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3d9490661071",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-09T13:25:05+01:00",
-      "last_published_at": "2026-12-09T13:46:30+01:00",
-      "lead": {
-        "id": "3d9490661071",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/GPaE0q/iran-stanger-ned-kriget-skapar-branslebrist",
-        "guid": "https://www.aftonbladet.se/nyheter/a/GPaE0q/iran-stanger-ned-kriget-skapar-branslebrist?utm_medium=rss",
-        "published_at": "2026-12-09T13:25:05+01:00",
-        "fetched_at": "2026-12-09T13:30:59+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Iran stänger ned – kriget skapar bränslebrist",
-          "summary": "Iran stänger den offentliga verksamheten under onsdagen för att spara bränsle.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Iran shuts down – war causes fuel shortage",
-          "summary": "Iran is closing public services on Wednesday to save fuel."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T13:31:08+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ee654daed7f1",
-          "source": "di",
-          "url": "https://www.di.se/live/iran-stanger-offentliga-verksamheter-maste-spara-bransle",
-          "published_at": "2026-12-09T13:46:30+01:00",
-          "sv": {
-            "title": "Iran stänger offentliga verksamheter – måste spara bränsle"
-          },
-          "en": {
-            "title": "Iran shuts public services – must save fuel"
-          }
-        },
-        {
-          "id": "3d9490661071",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPaE0q/iran-stanger-ned-kriget-skapar-branslebrist",
-          "published_at": "2026-12-09T13:25:05+01:00",
-          "sv": {
-            "title": "Iran stänger ned – kriget skapar bränslebrist"
-          },
-          "en": {
-            "title": "Iran shuts down – war causes fuel shortage"
           }
         }
       ]
