@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T04:15:52+01:00",
+  "generated_at": "2026-12-09T05:31:13+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "22726995ac98",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9358722",
+      "guid": "rss:sr.se/article/9358722",
+      "published_at": "2026-12-09T05:21:00+01:00",
+      "fetched_at": "2026-12-09T05:30:59+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Miljoners personuppgifter läckta efter hackerattack",
+        "summary": "I Australien håller regeringen krismöte efter en hackerattack mot livsmedelsjätten Woolworths. Attacken inträffade förra veckan men nu har det visat sig att personuppgifter från omkring fem miljoner kunder i medlemsprogrammet och tusentals anställda har läckt.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Millions of personal data leaked after hacker attack",
+        "summary": "In Australia, the government is holding a crisis meeting after a hacker attack on the food giant Woolworths. The attack took place last week, but it has now emerged that personal data from around five million customers in the membership programme and thousands of employees has leaked."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T05:31:09+01:00"
+      }
+    },
     {
       "id": "91c2b71051d5",
       "schema_version": 1,
@@ -5384,33 +5410,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T13:01:12+01:00"
-      }
-    },
-    {
-      "id": "645f144fbee9",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/insider-forskingrade-40-miljoner-fran-svenska-kyrkan-i-new-york",
-      "guid": "c0c56bfa-d27c-4be9-aaaa-7e555111f688",
-      "published_at": "2026-12-06T12:36:52+01:00",
-      "fetched_at": "2026-12-06T12:45:44+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/4a1990a4-7869-4b49-aba5-15d1ce8c8594.jpg?width=600",
-      "sv": {
-        "title": "Insider förskingrade 40 miljoner från Svenska kyrkan i New York",
-        "summary": "En svensk man döms för att ha förskingrat nästan 40 miljoner kronor från Svenska kyrkan i New York, skriver DN.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Insider embezzles 40 million from the Church of Sweden in New York",
-        "summary": "A Swedish man is convicted of embezzling nearly SEK 40 million from the Church of Sweden in New York, according to DN."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T12:45:47+01:00"
       }
     }
   ]

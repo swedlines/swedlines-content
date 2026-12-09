@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:15:51+01:00",
+  "generated_at": "2026-12-09T05:31:13+01:00",
   "count": 30,
   "stories": [
     {
@@ -180,17 +180,18 @@
     },
     {
       "id": "baabda3031b7",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "svd",
         "sr",
         "aftonbladet",
         "expressen",
         "sydsvenskan",
-        "gp"
+        "gp",
+        "di"
       ],
       "first_published_at": "2026-12-08T23:35:17+01:00",
-      "last_published_at": "2026-12-09T04:37:07+01:00",
+      "last_published_at": "2026-12-09T05:15:53+01:00",
       "lead": {
         "id": "baabda3031b7",
         "schema_version": 1,
@@ -215,6 +216,18 @@
         }
       },
       "items": [
+        {
+          "id": "fd9f05fd2bfe",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/skyskrapa-i-riyad-attackerad",
+          "published_at": "2026-12-09T05:15:53+01:00",
+          "sv": {
+            "title": "Skyskrapa i Riyad attackerad"
+          },
+          "en": {
+            "title": "Skyscraper in Riyadh attacked"
+          }
+        },
         {
           "id": "96db966a6e1e",
           "source": "gp",
@@ -1068,102 +1081,77 @@
       ]
     },
     {
-      "id": "5b56473429ee",
-      "source_count": 4,
+      "id": "ae1d9e947a51",
+      "source_count": 3,
       "sources": [
-        "aftonbladet",
+        "svd",
         "di",
-        "sr",
-        "expressen"
+        "sr"
       ],
-      "first_published_at": "2026-12-08T12:23:44+01:00",
-      "last_published_at": "2026-12-08T17:20:00+01:00",
+      "first_published_at": "2026-12-09T04:37:01+01:00",
+      "last_published_at": "2026-12-09T05:21:00+01:00",
       "lead": {
-        "id": "5b56473429ee",
+        "id": "ae1d9e947a51",
         "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/4E1Ak9/ohelig-allians-kor-over-regeringen-om-fisket",
-        "guid": "https://www.aftonbladet.se/nyheter/a/4E1Ak9/ohelig-allians-kor-over-regeringen-om-fisket?utm_medium=rss",
-        "published_at": "2026-12-08T12:23:44+01:00",
-        "fetched_at": "2026-12-08T12:30:58+01:00",
-        "category": "politics",
-        "image_url": "https://akamai.vgc.no/v2/images/de5ad073-ec5e-3ddc-a222-7fe57307f047?format=auto&s=7a525996f94ca19e4842cabc1ce55805c4362bfc&w=1000",
+        "source": "svd",
+        "url": "https://www.svd.se/a/1vBJ9q/krismote-i-australien-efter-hackerattack",
+        "guid": "https://www.svd.se/a/1vBJ9q/krismote-i-australien-efter-hackerattack?utm_medium=rss",
+        "published_at": "2026-12-09T04:37:01+01:00",
+        "fetched_at": "2026-12-09T04:45:42+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/5cd0645d-9d79-32df-8280-643614e1697d?format=auto&s=163e847f8499c02fbddbd93e03fc2c49774d4189&w=1000",
         "sv": {
-          "title": "Ohelig allians kör över regeringen om fisket",
-          "summary": "En ohelig allians i form av S, V, MP och SD har gjort gemensam sak i miljö- och jordbruksutskottet.",
+          "title": "Krismöte i Australien efter hackerattack",
+          "summary": "Australiens regering håller krismöte efter att en hackerattack läckt personuppgifter från miljontals…",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Unholy Alliance Overrides Government on Fishing",
-          "summary": "An unholy alliance of the Social Democrats, the Left Party, the Green Party and the Sweden Democrats has joined forces in the Environment and Agriculture Committee."
+          "title": "Crisis meeting in Australia after hacker attack",
+          "summary": "Australia's government holds a crisis meeting after a hacker attack leaked personal data from millions of…"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T12:31:06+01:00"
+          "translated_at": "2026-12-09T04:45:46+01:00"
         }
       },
       "items": [
         {
-          "id": "70230c44e5a5",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/rodgrona-kor-over-regeringen-tillsammans-med-sd",
-          "published_at": "2026-12-08T17:20:00+01:00",
-          "sv": {
-            "title": "Rödgröna kör över regeringen – tillsammans med SD"
-          },
-          "en": {
-            "title": "Red-greens overrule government – together with the Sweden Democrats"
-          }
-        },
-        {
-          "id": "1e60bae6677e",
+          "id": "22726995ac98",
           "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9358383",
-          "published_at": "2026-12-08T15:06:00+01:00",
+          "url": "https://www.sverigesradio.se/artikel/9358722",
+          "published_at": "2026-12-09T05:21:00+01:00",
           "sv": {
-            "title": "Oppositionen kör över regeringen om trålgränsen i Östersjön"
+            "title": "Miljoners personuppgifter läckta efter hackerattack"
           },
           "en": {
-            "title": "Opposition overrides government on bottom-trawling limit in the Baltic Sea"
+            "title": "Millions of personal data leaked after hacker attack"
           }
         },
         {
-          "id": "fa9f719d7900",
+          "id": "5e6c51941d48",
           "source": "di",
-          "url": "https://www.di.se/live/ohelig-allians-kor-over-regeringen-om-fisket",
-          "published_at": "2026-12-08T12:28:38+01:00",
+          "url": "https://www.di.se/nyheter/krismote-i-australien-efter-hackerattack",
+          "published_at": "2026-12-09T05:17:53+01:00",
           "sv": {
-            "title": "Ohelig allians kör över regeringen om fisket"
+            "title": "Krismöte i Australien efter hackerattack"
           },
           "en": {
-            "title": "Unholy Alliance Overrides Government on Fishing"
+            "title": "Crisis meeting in Australia after hacker attack"
           }
         },
         {
-          "id": "b77a499b22f6",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/klimat/a/4E1Ak9/ohelig-allians-kor-over-regeringen-om-fisket",
-          "published_at": "2026-12-08T12:23:44+01:00",
+          "id": "ae1d9e947a51",
+          "source": "svd",
+          "url": "https://www.svd.se/a/1vBJ9q/krismote-i-australien-efter-hackerattack",
+          "published_at": "2026-12-09T04:37:01+01:00",
           "sv": {
-            "title": "Ohelig allians kör över regeringen om fisket"
+            "title": "Krismöte i Australien efter hackerattack"
           },
           "en": {
-            "title": "Unholy alliance overrides the government on fishing"
-          }
-        },
-        {
-          "id": "5b56473429ee",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/4E1Ak9/ohelig-allians-kor-over-regeringen-om-fisket",
-          "published_at": "2026-12-08T12:23:44+01:00",
-          "sv": {
-            "title": "Ohelig allians kör över regeringen om fisket"
-          },
-          "en": {
-            "title": "Unholy Alliance Overrides Government on Fishing"
+            "title": "Crisis meeting in Australia after hacker attack"
           }
         }
       ]
@@ -1625,6 +1613,69 @@
           },
           "en": {
             "title": "Confirmed: this is when the bus terminal at Slussen opens"
+          }
+        }
+      ]
+    },
+    {
+      "id": "57cdda54f494",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-09T05:20:25+01:00",
+      "last_published_at": "2026-12-09T05:25:28+01:00",
+      "lead": {
+        "id": "57cdda54f494",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/g3Wllq/ranteoro-ger-borsnedgangar",
+        "guid": "https://www.svd.se/a/g3Wllq/ranteoro-ger-borsnedgangar?utm_medium=rss",
+        "published_at": "2026-12-09T05:20:25+01:00",
+        "fetched_at": "2026-12-09T05:31:01+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/cd7885f3-a89b-3f66-a5c8-bff600f129e7?format=auto&s=24ea22c7c6f504f5671b8166be26e5f08c9408a0&w=1000",
+        "sv": {
+          "title": "Ränteoro ger börsnedgångar",
+          "summary": "Inför att den amerikanska centralbanken (Fed) ger sitt räntebesked pekar många stora index nedåt i…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Interest rate worries drive stock market declines",
+          "summary": "Ahead of the US central bank's (Fed) interest rate decision, many major indices point downward in early trading on Wednesday…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T05:31:09+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4709715ecd82",
+          "source": "di",
+          "url": "https://www.di.se/live/ranteoro-ger-borsnedgangar",
+          "published_at": "2026-12-09T05:25:28+01:00",
+          "sv": {
+            "title": "Ränteoro ger börsnedgångar"
+          },
+          "en": {
+            "title": "Interest rate worries drive stock market declines"
+          }
+        },
+        {
+          "id": "57cdda54f494",
+          "source": "svd",
+          "url": "https://www.svd.se/a/g3Wllq/ranteoro-ger-borsnedgangar",
+          "published_at": "2026-12-09T05:20:25+01:00",
+          "sv": {
+            "title": "Ränteoro ger börsnedgångar"
+          },
+          "en": {
+            "title": "Interest rate worries drive stock market declines"
           }
         }
       ]
@@ -2479,69 +2530,6 @@
           },
           "en": {
             "title": "Subway murder shocking New York – 12-year-old identified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "999c43b65fff",
-      "source_count": 2,
-      "sources": [
-        "dn",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-08T11:41:38+01:00",
-      "last_published_at": "2026-12-08T17:49:34+01:00",
-      "lead": {
-        "id": "999c43b65fff",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sverige/henrik-vinge-det-slutade-precis-som-vi-ville",
-        "guid": "https://www.dn.se/sverige/henrik-vinge-det-slutade-precis-som-vi-ville/",
-        "published_at": "2026-12-08T11:41:38+01:00",
-        "fetched_at": "2026-12-08T11:45:48+01:00",
-        "category": "politics",
-        "image_url": "https://static.bonniernews.se/ba/56047ef8-7f32-4cd1-bc51-7184e39970b1.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Henrik Vinge: ”Det slutade precis som vi ville”",
-          "summary": "En majoritet i riksdagen ställer sig bakom förslaget till statsbudget för nästa år. – Det slutade precis som vi ville, säger Henrik Vinge (SD).",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Henrik Vinge: \"It ended exactly as we wanted\"",
-          "summary": "A majority in the Riksdag backs the proposed state budget for next year. – It ended exactly as we wanted, says Henrik Vinge (SD)."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T11:45:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0c242f6348a5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/PvRxop/splittring-i-c-gladje-i-sd-precis-som-vi-ville",
-          "published_at": "2026-12-08T17:49:34+01:00",
-          "sv": {
-            "title": "Splittring i C – glädje i SD: ”Precis som vi ville”"
-          },
-          "en": {
-            "title": "Split in the Centre Party – joy in the Sweden Democrats: \"Just as we wanted\""
-          }
-        },
-        {
-          "id": "999c43b65fff",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/henrik-vinge-det-slutade-precis-som-vi-ville",
-          "published_at": "2026-12-08T11:41:38+01:00",
-          "sv": {
-            "title": "Henrik Vinge: ”Det slutade precis som vi ville”"
-          },
-          "en": {
-            "title": "Henrik Vinge: \"It ended exactly as we wanted\""
           }
         }
       ]
