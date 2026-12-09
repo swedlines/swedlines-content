@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T07:01:27+01:00",
+  "generated_at": "2026-12-09T07:16:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f4914e6cb4b6",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3731d1d8-fc42-4fa4-b5a5-0251f2e94327",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3731d1d8-fc42-4fa4-b5a5-0251f2e94327",
+      "published_at": "2026-12-09T06:59:59+01:00",
+      "fetched_at": "2026-12-09T07:15:52+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Svantessons känga till S",
+        "summary": "”Nu har man mage”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Svantesson's jab at the Social Democrats",
+        "summary": "”Nu har man mage”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T07:15:58+01:00"
+      }
+    },
     {
       "id": "4d17f89e582a",
       "schema_version": 1,
@@ -5355,35 +5381,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T11:01:28+01:00"
-      }
-    },
-    {
-      "id": "d2e18a835aa1",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/42x8hqylBCZzCK9SGCeNnq/oppositionen-slar-tillbaka-mot-c-pagar-inga-budgetfoerhandlingar",
-      "guid": "42x8hqylBCZzCK9SGCeNnq",
-      "published_at": "2026-12-05T10:37:31+01:00",
-      "fetched_at": "2026-12-05T10:45:50+01:00",
-      "category": "politics",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Oppositionen slår tillbaka mot C: Pågår inga budgetförhandlingar",
-        "summary": "S: ”Det här är teater” • MP: Enda C förhandlar med är SD",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Opposition Hits Back at C: No Budget Negotiations Under Way",
-        "summary": "S: \"This is theatre\" • MP: The only one C is negotiating with is the Sweden Democrats"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T10:45:55+01:00"
       }
     }
   ]
