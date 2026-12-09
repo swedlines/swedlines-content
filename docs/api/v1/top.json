@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:15:56+01:00",
+  "generated_at": "2026-12-09T11:31:14+01:00",
   "count": 30,
   "stories": [
     {
@@ -721,6 +721,91 @@
       ]
     },
     {
+      "id": "295d1ba05f81",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "expressen",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-09T11:12:34+01:00",
+      "last_published_at": "2026-12-09T11:25:17+01:00",
+      "lead": {
+        "id": "295d1ba05f81",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80982",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80982&utm_medium=rss",
+        "published_at": "2026-12-09T11:12:34+01:00",
+        "fetched_at": "2026-12-09T11:15:42+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Tonårspojke häktas efter dödsskjutning i Jordbro"
+        },
+        "en": {
+          "title": "Teenager remanded in custody after fatal shooting in Jordbro"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T11:15:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d16d78f1fe87",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/tonaring-begars-haktad-for-dodsskjutning",
+          "published_at": "2026-12-09T11:25:17+01:00",
+          "sv": {
+            "title": "Tonåring begärs häktad för dödsskjutning"
+          },
+          "en": {
+            "title": "Teen remanded in custody over fatal shooting"
+          }
+        },
+        {
+          "id": "6b264454716a",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/yzRwAK/tonaring-begars-haktad-for-dodsskjutning",
+          "published_at": "2026-12-09T11:15:16+01:00",
+          "sv": {
+            "title": "Tonåring begärs häktad för dödsskjutning"
+          },
+          "en": {
+            "title": "Teen remanded in custody over fatal shooting"
+          }
+        },
+        {
+          "id": "73e452aa58c0",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f8865b71-5127-4521-8c94-bfde9181ca0d",
+          "published_at": "2026-12-09T11:14:09+01:00",
+          "sv": {
+            "title": "Begärs häktad efter skotten"
+          },
+          "en": {
+            "title": "Sought for remand in custody after the shots"
+          }
+        },
+        {
+          "id": "295d1ba05f81",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80982",
+          "published_at": "2026-12-09T11:12:34+01:00",
+          "sv": {
+            "title": "Tonårspojke häktas efter dödsskjutning i Jordbro"
+          },
+          "en": {
+            "title": "Teenager remanded in custody after fatal shooting in Jordbro"
+          }
+        }
+      ]
+    },
+    {
       "id": "9cc7fa36760e",
       "source_count": 4,
       "sources": [
@@ -912,78 +997,6 @@
           },
           "en": {
             "title": "Järvaveckan cancelled next year"
-          }
-        }
-      ]
-    },
-    {
-      "id": "295d1ba05f81",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-09T11:12:34+01:00",
-      "last_published_at": "2026-12-09T11:15:16+01:00",
-      "lead": {
-        "id": "295d1ba05f81",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80982",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80982&utm_medium=rss",
-        "published_at": "2026-12-09T11:12:34+01:00",
-        "fetched_at": "2026-12-09T11:15:42+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Tonårspojke häktas efter dödsskjutning i Jordbro"
-        },
-        "en": {
-          "title": "Teenager remanded in custody after fatal shooting in Jordbro"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T11:15:51+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6b264454716a",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/yzRwAK/tonaring-begars-haktad-for-dodsskjutning",
-          "published_at": "2026-12-09T11:15:16+01:00",
-          "sv": {
-            "title": "Tonåring begärs häktad för dödsskjutning"
-          },
-          "en": {
-            "title": "Teen remanded in custody over fatal shooting"
-          }
-        },
-        {
-          "id": "73e452aa58c0",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f8865b71-5127-4521-8c94-bfde9181ca0d",
-          "published_at": "2026-12-09T11:14:09+01:00",
-          "sv": {
-            "title": "Begärs häktad efter skotten"
-          },
-          "en": {
-            "title": "Sought for remand in custody after the shots"
-          }
-        },
-        {
-          "id": "295d1ba05f81",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80982",
-          "published_at": "2026-12-09T11:12:34+01:00",
-          "sv": {
-            "title": "Tonårspojke häktas efter dödsskjutning i Jordbro"
-          },
-          "en": {
-            "title": "Teenager remanded in custody after fatal shooting in Jordbro"
           }
         }
       ]

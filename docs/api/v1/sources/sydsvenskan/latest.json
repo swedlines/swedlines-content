@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T11:01:38+01:00",
+  "generated_at": "2026-12-09T11:31:14+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d16d78f1fe87",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/tonaring-begars-haktad-for-dodsskjutning",
+      "guid": "fbbcf24f-f435-4397-99c3-a43c1c68c181",
+      "published_at": "2026-12-09T11:25:17+01:00",
+      "fetched_at": "2026-12-09T11:31:07+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Tonåring begärs häktad för dödsskjutning",
+        "summary": "En tonårspojke begärs häktad misstänkt för dödsskjutningen av en pojke i 15-årsåldern i Jordbro i söndags kväll, rapporterar SVT Nyheter.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Teen remanded in custody over fatal shooting",
+        "summary": "A teenage boy is to be remanded in custody on suspicion of the fatal shooting of a boy aged 15 in Jordbro on Sunday evening, SVT Nyheter reports."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T11:31:11+01:00"
+      }
+    },
     {
       "id": "8943c970b4ca",
       "schema_version": 1,
@@ -5230,33 +5256,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T16:01:25+01:00"
-      }
-    },
-    {
-      "id": "960aa61775d0",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/har-ar-den-viktigaste-maten-pa-julbordet",
-      "guid": "3135c3bb-61a2-411b-b752-a3f75fd477c7",
-      "published_at": "2026-12-06T15:45:43+01:00",
-      "fetched_at": "2026-12-06T15:45:52+01:00",
-      "category": "culture",
-      "image_url": "https://static.bonniernews.se/ba/11727eb7-c449-4832-9129-d52588b91d73.jpeg?width=600",
-      "sv": {
-        "title": "Här är den viktigaste maten på julbordet",
-        "summary": "Vi ställer den kanske viktigaste frågan i december på Saluhallens julmarknad: den om julbordet. Alltså maten. Vilken är den viktigaste rätten?",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Here is the most important food on the Christmas buffet",
-        "summary": "We ask perhaps the most important question in December at Saluhallen's Christmas market: the one about the Christmas buffet. That is, the food. Which is the most important dish?"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T15:46:02+01:00"
       }
     }
   ]
