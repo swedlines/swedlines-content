@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:31:10+01:00",
+  "generated_at": "2026-12-09T01:45:51+01:00",
   "count": 30,
   "stories": [
     {
@@ -1471,6 +1471,81 @@
       ]
     },
     {
+      "id": "6e765f00bc4b",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sr"
+      ],
+      "first_published_at": "2026-12-09T01:21:46+01:00",
+      "last_published_at": "2026-12-09T01:40:00+01:00",
+      "lead": {
+        "id": "6e765f00bc4b",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/4E1wQo/afghanistan-attacker-mot-pakistan",
+        "guid": "https://www.svd.se/a/4E1wQo/afghanistan-attacker-mot-pakistan?utm_medium=rss",
+        "published_at": "2026-12-09T01:21:46+01:00",
+        "fetched_at": "2026-12-09T01:31:02+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Afghanistan: Attacker mot Pakistan",
+          "summary": "Talibanregimen i Afghanistan påstår sig ha genomfört luftangrepp mot sydvästra Pakistan sent…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Afghanistan: Attacks on Pakistan",
+          "summary": "The Taliban regime in Afghanistan claims to have carried out airstrikes against southwestern Pakistan late…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T01:31:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "99f4d8b121ec",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9358713",
+          "published_at": "2026-12-09T01:40:00+01:00",
+          "sv": {
+            "title": "Uppgifter: Afghanistan attackerar Pakistan"
+          },
+          "en": {
+            "title": "Reports: Afghanistan attacks Pakistan"
+          }
+        },
+        {
+          "id": "ce08d9641ec6",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/8P6MLQ/afghanistan-attacker-mot-pakistan",
+          "published_at": "2026-12-09T01:21:46+01:00",
+          "sv": {
+            "title": "Afghanistan: Attacker mot Pakistan"
+          },
+          "en": {
+            "title": "Afghanistan: Attacks on Pakistan"
+          }
+        },
+        {
+          "id": "6e765f00bc4b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/4E1wQo/afghanistan-attacker-mot-pakistan",
+          "published_at": "2026-12-09T01:21:46+01:00",
+          "sv": {
+            "title": "Afghanistan: Attacker mot Pakistan"
+          },
+          "en": {
+            "title": "Afghanistan: Attacks on Pakistan"
+          }
+        }
+      ]
+    },
+    {
       "id": "86f3eadbeb7f",
       "source_count": 3,
       "sources": [
@@ -2103,68 +2178,6 @@
           },
           "en": {
             "title": "Budget deadlock: withdraw Ukraine aid"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6e765f00bc4b",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-09T01:21:46+01:00",
-      "last_published_at": "2026-12-09T01:21:46+01:00",
-      "lead": {
-        "id": "6e765f00bc4b",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/4E1wQo/afghanistan-attacker-mot-pakistan",
-        "guid": "https://www.svd.se/a/4E1wQo/afghanistan-attacker-mot-pakistan?utm_medium=rss",
-        "published_at": "2026-12-09T01:21:46+01:00",
-        "fetched_at": "2026-12-09T01:31:02+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Afghanistan: Attacker mot Pakistan",
-          "summary": "Talibanregimen i Afghanistan påstår sig ha genomfört luftangrepp mot sydvästra Pakistan sent…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Afghanistan: Attacks on Pakistan",
-          "summary": "The Taliban regime in Afghanistan claims to have carried out airstrikes against southwestern Pakistan late…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T01:31:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ce08d9641ec6",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/8P6MLQ/afghanistan-attacker-mot-pakistan",
-          "published_at": "2026-12-09T01:21:46+01:00",
-          "sv": {
-            "title": "Afghanistan: Attacker mot Pakistan"
-          },
-          "en": {
-            "title": "Afghanistan: Attacks on Pakistan"
-          }
-        },
-        {
-          "id": "6e765f00bc4b",
-          "source": "svd",
-          "url": "https://www.svd.se/a/4E1wQo/afghanistan-attacker-mot-pakistan",
-          "published_at": "2026-12-09T01:21:46+01:00",
-          "sv": {
-            "title": "Afghanistan: Attacker mot Pakistan"
-          },
-          "en": {
-            "title": "Afghanistan: Attacks on Pakistan"
           }
         }
       ]
