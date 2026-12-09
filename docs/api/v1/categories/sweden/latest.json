@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T18:31:25+01:00",
+  "generated_at": "2026-12-09T19:01:32+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "210d18c0b72d",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/jonkoping/personbil-krockade-med-alg-pa-vag-27",
+      "guid": "https://www.svt.se/nyheter/lokalt/jonkoping/personbil-krockade-med-alg-pa-vag-27",
+      "published_at": "2026-12-09T18:54:10+01:00",
+      "fetched_at": "2026-12-09T19:01:17+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Personbil krockade med älg – väg 27 avstängd",
+        "summary": "På väg 27 mellan Bredaryd och Forsheda har en personbil krockat med en älg. Vägen är avstängd medan räddningstjänsten arbetar på platsen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Car collides with moose – Road 27 closed",
+        "summary": "On Road 27 between Bredaryd and Forsheda, a car has collided with a moose. The road is closed while the rescue service works at the scene."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T19:01:29+01:00"
+      }
+    },
     {
       "id": "cd0ce2e594fb",
       "schema_version": 1,
@@ -5384,33 +5410,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T18:15:58+01:00"
-      }
-    },
-    {
-      "id": "b3b04b715d8f",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/ordningsvakten-blev-av-med-jobbet-via-tidningen-livsfarligt-att-p-vakter-tar-over",
-      "guid": "ca5db457-c139-49a0-b595-252621f9cf05",
-      "published_at": "2026-12-04T18:00:00+01:00",
-      "fetched_at": "2026-12-04T18:01:24+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/1d886da7-125d-4d42-b380-1c1df1666dc7.jpeg?width=600",
-      "sv": {
-        "title": "Ordningsvakten blev av med jobbet via tidningen: ”Livsfarligt att p-vakter tar över”",
-        "summary": "Det är farligt att låta parkeringsvakter ta över ordningsvakternas jobb och bli trygghetsvärdar. Det menar ordningsvakten Stefan Andreasson på Avarn Security som jobbar som kommunal ordningsvakt. – Om det är farligt? Det är livsfarligt, säger han.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Security guard lost job after going to the press: \"Life-threatening for parking attendants to take over\"",
-        "summary": "It is dangerous to let parking attendants take over the jobs of security guards and become safety hosts. That is the view of security guard Stefan Andreasson at Avarn Security, who works as a municipal security guard. – Is it dangerous? It is life-threatening, he says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T18:01:28+01:00"
       }
     }
   ]
