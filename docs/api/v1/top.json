@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:01:33+01:00",
+  "generated_at": "2026-12-09T15:31:15+01:00",
   "count": 30,
   "stories": [
     {
@@ -505,6 +505,144 @@
       ]
     },
     {
+      "id": "46117110eacf",
+      "source_count": 6,
+      "sources": [
+        "sr",
+        "svd",
+        "di",
+        "tv4",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-09T08:23:00+01:00",
+      "last_published_at": "2026-12-09T15:20:07+01:00",
+      "lead": {
+        "id": "46117110eacf",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9358775",
+        "guid": "rss:sr.se/article/9358775",
+        "published_at": "2026-12-09T08:23:00+01:00",
+        "fetched_at": "2026-12-09T08:31:03+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Spotify säger upp fem procent av personalen",
+          "summary": "Musiktjänsten Spotify säger upp fem procent av personalen. Totalt ska det röra sig om 400 tjänster, rapporterar Reuters. Enligt nyhetsbyrån ska bolaget göra en bredare omorganisering. Artikeln uppdateras.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Spotify lays off five percent of staff",
+          "summary": "Music service Spotify is laying off five percent of its staff. In total, it is about 400 jobs, Reuters reports. According to the news agency, the company will carry out a broader reorganisation. The article is being updated."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T08:31:21+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "43d3e4de9553",
+          "source": "dn",
+          "url": "https://www.dn.se/ekonomi/fackets-kritik-mot-spotify-nar-400-anstallda-sparkas",
+          "published_at": "2026-12-09T15:20:07+01:00",
+          "sv": {
+            "title": "Fackets kritik mot Spotify – när 400 anställda sparkas"
+          },
+          "en": {
+            "title": "Union criticises Spotify – as 400 employees are fired"
+          }
+        },
+        {
+          "id": "2148d88f1447",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/priset-for-spotifys-sparpaket-en-halv-miljard-kronor",
+          "published_at": "2026-12-09T12:50:26+01:00",
+          "sv": {
+            "title": "Priset för Spotifys sparpaket: En halv miljard kronor"
+          },
+          "en": {
+            "title": "The price of Spotify's cost-cutting package: SEK 500 million"
+          }
+        },
+        {
+          "id": "40a0199038b3",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/spotify-varslar-400-anstallda-ska-bort",
+          "published_at": "2026-12-09T08:41:22+01:00",
+          "sv": {
+            "title": "Spotify varslar – 400 anställda ska bort"
+          },
+          "en": {
+            "title": "Spotify lays off – 400 employees to go"
+          }
+        },
+        {
+          "id": "461d2e818730",
+          "source": "svd",
+          "url": "https://www.svd.se/a/7PKzd3/spotify-varslar-400-anstallda-ska-bort",
+          "published_at": "2026-12-09T08:39:10+01:00",
+          "sv": {
+            "title": "Spotify varslar – 400 anställda ska bort"
+          },
+          "en": {
+            "title": "Spotify issues redundancies – 400 employees to go"
+          }
+        },
+        {
+          "id": "77d86c44c528",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261209-spotify1-4550534b/spotify-varslar-400-anstallda-ska-bort",
+          "published_at": "2026-12-09T08:39:03+01:00",
+          "sv": {
+            "title": "Spotify varslar – 400 anställda ska bort"
+          },
+          "en": {
+            "title": "Spotify issues redundancies – 400 employees to go"
+          }
+        },
+        {
+          "id": "98e0365677f7",
+          "source": "di",
+          "url": "https://www.di.se/live/spotify-kapar-omkring-400-tjanster",
+          "published_at": "2026-12-09T08:27:48+01:00",
+          "sv": {
+            "title": "Spotify kapar omkring 400 tjänster"
+          },
+          "en": {
+            "title": "Spotify cuts around 400 jobs"
+          }
+        },
+        {
+          "id": "cdc96252c683",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80969",
+          "published_at": "2026-12-09T08:25:37+01:00",
+          "sv": {
+            "title": "Spotify varslar – 400 får gå"
+          },
+          "en": {
+            "title": "Spotify issues layoffs – 400 to go"
+          }
+        },
+        {
+          "id": "46117110eacf",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9358775",
+          "published_at": "2026-12-09T08:23:00+01:00",
+          "sv": {
+            "title": "Spotify säger upp fem procent av personalen"
+          },
+          "en": {
+            "title": "Spotify lays off five percent of staff"
+          }
+        }
+      ]
+    },
+    {
       "id": "295d1ba05f81",
       "source_count": 5,
       "sources": [
@@ -622,131 +760,6 @@
           },
           "en": {
             "title": "Teenager remanded in custody after fatal shooting in Jordbro"
-          }
-        }
-      ]
-    },
-    {
-      "id": "46117110eacf",
-      "source_count": 5,
-      "sources": [
-        "sr",
-        "svd",
-        "di",
-        "tv4",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-09T08:23:00+01:00",
-      "last_published_at": "2026-12-09T12:50:26+01:00",
-      "lead": {
-        "id": "46117110eacf",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9358775",
-        "guid": "rss:sr.se/article/9358775",
-        "published_at": "2026-12-09T08:23:00+01:00",
-        "fetched_at": "2026-12-09T08:31:03+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Spotify säger upp fem procent av personalen",
-          "summary": "Musiktjänsten Spotify säger upp fem procent av personalen. Totalt ska det röra sig om 400 tjänster, rapporterar Reuters. Enligt nyhetsbyrån ska bolaget göra en bredare omorganisering. Artikeln uppdateras.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Spotify lays off five percent of staff",
-          "summary": "Music service Spotify is laying off five percent of its staff. In total, it is about 400 jobs, Reuters reports. According to the news agency, the company will carry out a broader reorganisation. The article is being updated."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T08:31:21+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2148d88f1447",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/priset-for-spotifys-sparpaket-en-halv-miljard-kronor",
-          "published_at": "2026-12-09T12:50:26+01:00",
-          "sv": {
-            "title": "Priset för Spotifys sparpaket: En halv miljard kronor"
-          },
-          "en": {
-            "title": "The price of Spotify's cost-cutting package: SEK 500 million"
-          }
-        },
-        {
-          "id": "40a0199038b3",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/spotify-varslar-400-anstallda-ska-bort",
-          "published_at": "2026-12-09T08:41:22+01:00",
-          "sv": {
-            "title": "Spotify varslar – 400 anställda ska bort"
-          },
-          "en": {
-            "title": "Spotify lays off – 400 employees to go"
-          }
-        },
-        {
-          "id": "461d2e818730",
-          "source": "svd",
-          "url": "https://www.svd.se/a/7PKzd3/spotify-varslar-400-anstallda-ska-bort",
-          "published_at": "2026-12-09T08:39:10+01:00",
-          "sv": {
-            "title": "Spotify varslar – 400 anställda ska bort"
-          },
-          "en": {
-            "title": "Spotify issues redundancies – 400 employees to go"
-          }
-        },
-        {
-          "id": "77d86c44c528",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/tt-261209-spotify1-4550534b/spotify-varslar-400-anstallda-ska-bort",
-          "published_at": "2026-12-09T08:39:03+01:00",
-          "sv": {
-            "title": "Spotify varslar – 400 anställda ska bort"
-          },
-          "en": {
-            "title": "Spotify issues redundancies – 400 employees to go"
-          }
-        },
-        {
-          "id": "98e0365677f7",
-          "source": "di",
-          "url": "https://www.di.se/live/spotify-kapar-omkring-400-tjanster",
-          "published_at": "2026-12-09T08:27:48+01:00",
-          "sv": {
-            "title": "Spotify kapar omkring 400 tjänster"
-          },
-          "en": {
-            "title": "Spotify cuts around 400 jobs"
-          }
-        },
-        {
-          "id": "cdc96252c683",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80969",
-          "published_at": "2026-12-09T08:25:37+01:00",
-          "sv": {
-            "title": "Spotify varslar – 400 får gå"
-          },
-          "en": {
-            "title": "Spotify issues layoffs – 400 to go"
-          }
-        },
-        {
-          "id": "46117110eacf",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9358775",
-          "published_at": "2026-12-09T08:23:00+01:00",
-          "sv": {
-            "title": "Spotify säger upp fem procent av personalen"
-          },
-          "en": {
-            "title": "Spotify lays off five percent of staff"
           }
         }
       ]
@@ -1237,6 +1250,82 @@
           },
           "en": {
             "title": "Järvaveckan cancelled next year"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9eb6992a5567",
+      "source_count": 3,
+      "sources": [
+        "sydsvenskan",
+        "dn",
+        "svd"
+      ],
+      "first_published_at": "2026-12-09T15:19:23+01:00",
+      "last_published_at": "2026-12-09T15:25:10+01:00",
+      "lead": {
+        "id": "9eb6992a5567",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/noje/forfattaren-torbjorn-safve-ar-dod",
+        "guid": "ab33f641-f894-47d7-b5f3-baf33f7ab0eb",
+        "published_at": "2026-12-09T15:19:23+01:00",
+        "fetched_at": "2026-12-09T15:31:03+01:00",
+        "category": "culture",
+        "image_url": "https://static.bonniernews.se/ba/984a2a5c-36ba-4abd-8113-778fcd9daa4d.jpg?width=600",
+        "sv": {
+          "title": "Författaren Torbjörn Säfve är död",
+          "summary": "Författaren och dramatikern Torbjörn Säfve är död. Det meddelar familjen till TT. Säfve var bland annat känd för sina romaner om Vladimir Majakovskij och Ivan Aguéli.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Author Torbjörn Säfve has died",
+          "summary": "Author and playwright Torbjörn Säfve has died. The family told TT. Säfve was known, among other things, for his novels about Vladimir Mayakovsky and Ivan Aguéli."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T15:31:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "64e105d76a79",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80993",
+          "published_at": "2026-12-09T15:25:10+01:00",
+          "sv": {
+            "title": "Författaren Torbjörn Säfve är död"
+          },
+          "en": {
+            "title": "Author Torbjörn Säfve has died"
+          }
+        },
+        {
+          "id": "f7f785af6579",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/forfattaren-torbjorn-safve-ar-dod-blev-85-ar",
+          "published_at": "2026-12-09T15:21:18+01:00",
+          "sv": {
+            "title": "Författaren Torbjörn Säfve är död – blev 85 år"
+          },
+          "en": {
+            "title": "Author Torbjörn Säfve has died – aged 85"
+          }
+        },
+        {
+          "id": "9eb6992a5567",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/forfattaren-torbjorn-safve-ar-dod",
+          "published_at": "2026-12-09T15:19:23+01:00",
+          "sv": {
+            "title": "Författaren Torbjörn Säfve är död"
+          },
+          "en": {
+            "title": "Author Torbjörn Säfve has died"
           }
         }
       ]
@@ -2117,6 +2206,132 @@
       ]
     },
     {
+      "id": "111f49e8ba5b",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-09T15:20:46+01:00",
+      "last_published_at": "2026-12-09T15:20:47+01:00",
+      "lead": {
+        "id": "111f49e8ba5b",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/g3Wmlk/tartmakaren-jag-slackte-ljuset-pa-nobelfesten",
+        "guid": "https://www.aftonbladet.se/nyheter/a/g3Wmlk/tartmakaren-jag-slackte-ljuset-pa-nobelfesten?utm_medium=rss",
+        "published_at": "2026-12-09T15:20:46+01:00",
+        "fetched_at": "2026-12-09T15:31:01+01:00",
+        "category": "culture",
+        "image_url": "https://akamai.vgc.no/v2/images/5e765a0f-851a-372c-bee6-50c3da788098?format=auto&s=e2df8a8ab7e876bd0514afd27b3e450e672197df&w=1000",
+        "sv": {
+          "title": "Tårtmakaren: Jag släckte ljuset på Nobelfesten",
+          "summary": "När ljuset tonas ned i Blå hallen vet gästerna att det är dags för Nobelbankettens klimax – paraden…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "The cake maker: I turned off the lights at the Nobel dinner",
+          "summary": "When the lights dim in the Blue Hall, guests know the climax of the Nobel Banquet has arrived – the parade…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T15:31:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d56571916b50",
+          "source": "svd",
+          "url": "https://www.svd.se/a/R19A05/tartmakaren-jag-slackte-ljuset-pa-nobelfesten",
+          "published_at": "2026-12-09T15:20:47+01:00",
+          "sv": {
+            "title": "Tårtmakaren: Jag släckte ljuset på Nobelfesten"
+          },
+          "en": {
+            "title": "The cake maker: I turned off the lights at the Nobel dinner"
+          }
+        },
+        {
+          "id": "111f49e8ba5b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/g3Wmlk/tartmakaren-jag-slackte-ljuset-pa-nobelfesten",
+          "published_at": "2026-12-09T15:20:46+01:00",
+          "sv": {
+            "title": "Tårtmakaren: Jag släckte ljuset på Nobelfesten"
+          },
+          "en": {
+            "title": "The cake maker: I turned off the lights at the Nobel dinner"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6c70ecc51f20",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-09T14:59:52+01:00",
+      "last_published_at": "2026-12-09T15:17:58+01:00",
+      "lead": {
+        "id": "6c70ecc51f20",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/svenskt-googlebygge-stoppas-dynamit-upptackt-i-marken",
+        "guid": "31f2a455-b255-45ef-92f5-52f985db7464",
+        "published_at": "2026-12-09T14:59:52+01:00",
+        "fetched_at": "2026-12-09T15:01:21+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/ff33220d-865b-4ceb-a85a-45a2cc35eb13.jpg?width=600",
+        "sv": {
+          "title": "Svenskt Googlebygge stoppas – dynamit upptäckt i marken",
+          "summary": "Bygget av Googles nya datacenter i Horndal norr om Avesta har stoppats. Odetonerad dynamit har hittats i marken, rapporterar Byggnadsarbetaren.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Swedish Google construction halted – unexploded dynamite found in the ground",
+          "summary": "Construction of Google's new data centre in Horndal, north of Avesta, has been halted. Undetonated dynamite has been found in the ground, reports Byggnadsarbetaren."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T15:01:28+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6c343f283f53",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f05d1368-6fa4-437a-a920-670334f06213",
+          "published_at": "2026-12-09T15:17:58+01:00",
+          "sv": {
+            "title": "Googlebygge stoppas – dynamit upptäckt i marken"
+          },
+          "en": {
+            "title": "Google construction halted – dynamite discovered in the ground"
+          }
+        },
+        {
+          "id": "6c70ecc51f20",
+          "source": "di",
+          "url": "https://www.di.se/live/svenskt-googlebygge-stoppas-dynamit-upptackt-i-marken",
+          "published_at": "2026-12-09T14:59:52+01:00",
+          "sv": {
+            "title": "Svenskt Googlebygge stoppas – dynamit upptäckt i marken"
+          },
+          "en": {
+            "title": "Swedish Google construction halted – unexploded dynamite found in the ground"
+          }
+        }
+      ]
+    },
+    {
       "id": "30ce0ae2c2ee",
       "source_count": 2,
       "sources": [
@@ -2488,202 +2703,6 @@
           },
           "en": {
             "title": "Iran shuts down – war causes fuel shortage"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e7d81256bd85",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-09T10:27:24+01:00",
-      "last_published_at": "2026-12-09T12:21:13+01:00",
-      "lead": {
-        "id": "e7d81256bd85",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80980",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80980&utm_medium=rss",
-        "published_at": "2026-12-09T10:27:24+01:00",
-        "fetched_at": "2026-12-09T10:31:04+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Vilma Anderssons första ord om mordet"
-        },
-        "en": {
-          "title": "Vilma Andersson's first words about the murder"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T10:31:12+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "18363cbcb2d4",
-          "source": "aftonbladet",
-          "url": "https://tv.aftonbladet.se/video/412162/vilma-anderssons-foersta-ord",
-          "published_at": "2026-12-09T12:21:13+01:00",
-          "sv": {
-            "title": "Vilma Anderssons första ord"
-          },
-          "en": {
-            "title": "Vilma Andersson's first words"
-          }
-        },
-        {
-          "id": "62a9583a4bbb",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Qrm4A8/vilma-andersson-forhors-i-ratten-valet-av-kvinna-var-slumpmassigt",
-          "published_at": "2026-12-09T12:01:03+01:00",
-          "sv": {
-            "title": "Vilma Anderssons första ord: ”Slumpmässigt”"
-          },
-          "en": {
-            "title": "Vilma Andersson's first words: \"Random\""
-          }
-        },
-        {
-          "id": "e7d81256bd85",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80980",
-          "published_at": "2026-12-09T10:27:24+01:00",
-          "sv": {
-            "title": "Vilma Anderssons första ord om mordet"
-          },
-          "en": {
-            "title": "Vilma Andersson's first words about the murder"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6d9588090f0a",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "dn"
-      ],
-      "first_published_at": "2026-12-09T10:29:00+01:00",
-      "last_published_at": "2026-12-09T12:13:45+01:00",
-      "lead": {
-        "id": "6d9588090f0a",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9358898",
-        "guid": "rss:sr.se/article/9358898",
-        "published_at": "2026-12-09T10:29:00+01:00",
-        "fetched_at": "2026-12-09T10:45:49+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Vilma Andersson förhörs – ljudinspelningar fick stoppas",
-          "summary": "I dag förhörs Vilma Andersson, som står inför rätta för det uppmärksammade mordet på en ung kvinna i Rönninge, under julhelgen förra året. Innan förhöret beslutade rätten att medier inte fick ta upp ljud från förhöret, eftersom försvaret menar att det skulle påverka den tilltalade möjlighet att…",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Vilma Andersson questioned – audio recordings were banned",
-          "summary": "Today Vilma Andersson, who is on trial for the high-profile murder of a young woman in Rönninge over last Christmas holiday, is being questioned. Before the interrogation, the court decided that media may not record audio from the questioning, as the defence argues that this would affect the accused's ability to…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T10:45:59+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a67e30609667",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/vilma-anderssons-egna-ord-i-ratten-var-desperat-efter-att-hitta-nagon",
-          "published_at": "2026-12-09T12:13:45+01:00",
-          "sv": {
-            "title": "Vilma Anderssons egna ord i rätten: ”Var desperat efter att hitta någon”"
-          },
-          "en": {
-            "title": "Vilma Andersson's own words in court: “Was desperate to find someone”"
-          }
-        },
-        {
-          "id": "6d9588090f0a",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9358898",
-          "published_at": "2026-12-09T10:29:00+01:00",
-          "sv": {
-            "title": "Vilma Andersson förhörs – ljudinspelningar fick stoppas"
-          },
-          "en": {
-            "title": "Vilma Andersson questioned – audio recordings were banned"
-          }
-        }
-      ]
-    },
-    {
-      "id": "d40cf612c4be",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-09T10:55:52+01:00",
-      "last_published_at": "2026-12-09T10:58:40+01:00",
-      "lead": {
-        "id": "d40cf612c4be",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/nLA6xo/nato-vard-for-nya-usa-samtal-om-ukraina",
-        "guid": "https://www.aftonbladet.se/nyheter/a/nLA6xo/nato-vard-for-nya-usa-samtal-om-ukraina?utm_medium=rss",
-        "published_at": "2026-12-09T10:55:52+01:00",
-        "fetched_at": "2026-12-09T11:01:20+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/8add8bdb-c50c-39ea-a328-a7aec8f50dd9?format=auto&s=8009ab729f8e41b4e35b13d8123b30dd5b9b0c36&w=1000",
-        "sv": {
-          "title": "Nato värd för nya USA-samtal om Ukraina",
-          "summary": "Nato står värd för veckans USA-ledda samtal om hur säkerhetsgarantier kan ordnas för Ukraina vid en…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "NATO to host new US talks on Ukraine",
-          "summary": "NATO is hosting this week's US-led talks on how security guarantees for Ukraine can be arranged in a peace settlement…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T11:01:33+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "637cab74a137",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/nato-vard-for-nya-usa-samtal-om-ukraina",
-          "published_at": "2026-12-09T10:58:40+01:00",
-          "sv": {
-            "title": "Nato värd för nya USA-samtal om Ukraina"
-          },
-          "en": {
-            "title": "NATO to host new US talks on Ukraine"
-          }
-        },
-        {
-          "id": "d40cf612c4be",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLA6xo/nato-vard-for-nya-usa-samtal-om-ukraina",
-          "published_at": "2026-12-09T10:55:52+01:00",
-          "sv": {
-            "title": "Nato värd för nya USA-samtal om Ukraina"
-          },
-          "en": {
-            "title": "NATO to host new US talks on Ukraine"
           }
         }
       ]
