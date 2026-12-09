@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-09T17:01:49+01:00",
+  "generated_at": "2026-12-09T17:16:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d1c992535cff",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/magdalena-andersson-avfardar-avgangskrav",
+      "guid": "81f42225-34e5-4ec9-8086-de4f7e1cbdfb",
+      "published_at": "2026-12-09T17:08:13+01:00",
+      "fetched_at": "2026-12-09T17:15:51+01:00",
+      "category": "politics",
+      "image_url": "https://static.bonniernews.se/ba/98e36ea0-0095-429b-bef5-3337279fa801.jpg?width=600",
+      "sv": {
+        "title": "Magdalena Andersson avfärdar avgångskrav",
+        "summary": "S-ledaren Magdalena Andersson är fokuserad på att bilda en ”stark opposition” mot regeringen. Hon tänker inte avgå. – Nu kommer jag att sitta kvar, säger Andersson.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Magdalena Andersson rejects calls to resign",
+        "summary": "S leader Magdalena Andersson is focused on forming a ”strong opposition” against the government. She does not intend to resign. – Now I'm staying on, Andersson says."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T17:16:03+01:00"
+      }
+    },
     {
       "id": "23639a45959b",
       "schema_version": 1,
@@ -5223,33 +5250,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T21:01:18+01:00"
-      }
-    },
-    {
-      "id": "2a29178beeec",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/eisenkot-har-lyckats-fa-ihop-en-regering",
-      "guid": "d4532459-60c3-4496-b845-cf94f490cf8c",
-      "published_at": "2026-12-06T20:28:14+01:00",
-      "fetched_at": "2026-12-06T20:31:07+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/579534a3-f7dd-40eb-b029-c0ab24ab0677.jpg?width=600",
-      "sv": {
-        "title": "Eisenkot: Har lyckats få ihop en regering",
-        "summary": "Gadi Eisenkot har lyckats få ihop en israelisk regering och har meddelat detta till president Isaac Herzog.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Eisenkot: Has managed to form a government",
-        "summary": "Gadi Eisenkot has managed to form an Israeli government and has informed President Isaac Herzog of this."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T20:31:12+01:00"
       }
     }
   ]
