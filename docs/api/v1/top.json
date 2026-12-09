@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:31:19+01:00",
+  "generated_at": "2026-12-09T10:46:03+01:00",
   "count": 28,
   "stories": [
     {
@@ -190,17 +190,18 @@
     },
     {
       "id": "a0c048ccabd8",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "aftonbladet",
         "svd",
         "expressen",
         "di",
         "svt",
-        "sydsvenskan"
+        "sydsvenskan",
+        "dn"
       ],
       "first_published_at": "2026-12-09T09:35:34+01:00",
-      "last_published_at": "2026-12-09T10:30:04+01:00",
+      "last_published_at": "2026-12-09T10:33:44+01:00",
       "lead": {
         "id": "a0c048ccabd8",
         "schema_version": 1,
@@ -229,6 +230,18 @@
         }
       },
       "items": [
+        {
+          "id": "39103ca2a03d",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/staljatten-ssab-pausar-arbetet-igen",
+          "published_at": "2026-12-09T10:33:44+01:00",
+          "sv": {
+            "title": "Ståljätten SSAB pausar arbetet – igen"
+          },
+          "en": {
+            "title": "Steel giant SSAB pauses work – again"
+          }
+        },
         {
           "id": "e2ab30a3228c",
           "source": "sydsvenskan",
@@ -338,7 +351,7 @@
         "svd"
       ],
       "first_published_at": "2026-12-09T07:30:33+01:00",
-      "last_published_at": "2026-12-09T10:24:53+01:00",
+      "last_published_at": "2026-12-09T10:45:11+01:00",
       "lead": {
         "id": "073dd4e1469f",
         "schema_version": 1,
@@ -369,6 +382,18 @@
         }
       },
       "items": [
+        {
+          "id": "7b0cf221607c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/WmOz8r/vm-och-os-i-topp-det-googlades-mest-2026",
+          "published_at": "2026-12-09T10:45:11+01:00",
+          "sv": {
+            "title": "VM och OS i topp – det googlades mest 2026"
+          },
+          "en": {
+            "title": "World Cup and Olympics top the list – most Googled in 2026"
+          }
+        },
         {
           "id": "ac462b4138b4",
           "source": "svd",
@@ -427,6 +452,107 @@
           },
           "en": {
             "title": "This is what Swedes googled the most this year"
+          }
+        }
+      ]
+    },
+    {
+      "id": "472b9d2f701c",
+      "source_count": 5,
+      "sources": [
+        "sr",
+        "svd",
+        "expressen",
+        "sydsvenskan",
+        "gp"
+      ],
+      "first_published_at": "2026-12-09T09:59:00+01:00",
+      "last_published_at": "2026-12-09T10:20:20+01:00",
+      "lead": {
+        "id": "472b9d2f701c",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9358853",
+        "guid": "rss:sr.se/article/9358853",
+        "published_at": "2026-12-09T09:59:00+01:00",
+        "fetched_at": "2026-12-09T10:01:16+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Då kommer David Druid tillbaka till Morgonpasset",
+          "summary": "Efter en dryg månads paus från Morgonpasset i P3, meddelar David Druid på sociala medier att han kommer tillbaka till radioprogrammet imorgon den 10 december.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "David Druid returns to Morgonpasset",
+          "summary": "After just over a month's break from Morgonpasset on P3, David Druid announces on social media that he is returning to the radio programme tomorrow, 10 December."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T10:01:25+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3fce33e63346",
+          "source": "gp",
+          "url": "https://www.gp.se/kultur/david-druid-atervander-till-morgonpasset.5df48e93-ee85-582b-be45-d1f0199401c7",
+          "published_at": "2026-12-09T10:20:20+01:00",
+          "sv": {
+            "title": "Då återvänder David Druid till ”Morgonpasset i P3”"
+          },
+          "en": {
+            "title": "David Druid returns to \"Morgonpasset i P3\""
+          }
+        },
+        {
+          "id": "d37dbfc1ca4a",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/david-druid-tillbaka-i-radio-i-morgon",
+          "published_at": "2026-12-09T10:08:22+01:00",
+          "sv": {
+            "title": "David Druid tillbaka i radio i morgon"
+          },
+          "en": {
+            "title": "David Druid back on radio tomorrow"
+          }
+        },
+        {
+          "id": "2317dfb08d42",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8fb66fce-218a-47b8-b7fb-07e82e76a312",
+          "published_at": "2026-12-09T10:02:40+01:00",
+          "sv": {
+            "title": "Då kommer Druid tillbaka"
+          },
+          "en": {
+            "title": "Then Druid is coming back"
+          }
+        },
+        {
+          "id": "e472a8032228",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80977",
+          "published_at": "2026-12-09T10:02:06+01:00",
+          "sv": {
+            "title": "David Druid tillbaka i Morgonpasset"
+          },
+          "en": {
+            "title": "David Druid back on Morgonpasset"
+          }
+        },
+        {
+          "id": "472b9d2f701c",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9358853",
+          "published_at": "2026-12-09T09:59:00+01:00",
+          "sv": {
+            "title": "Då kommer David Druid tillbaka till Morgonpasset"
+          },
+          "en": {
+            "title": "David Druid returns to Morgonpasset"
           }
         }
       ]
@@ -540,94 +666,6 @@
           },
           "en": {
             "title": "Spotify lays off five percent of staff"
-          }
-        }
-      ]
-    },
-    {
-      "id": "472b9d2f701c",
-      "source_count": 4,
-      "sources": [
-        "sr",
-        "svd",
-        "expressen",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-09T09:59:00+01:00",
-      "last_published_at": "2026-12-09T10:08:22+01:00",
-      "lead": {
-        "id": "472b9d2f701c",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9358853",
-        "guid": "rss:sr.se/article/9358853",
-        "published_at": "2026-12-09T09:59:00+01:00",
-        "fetched_at": "2026-12-09T10:01:16+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "Då kommer David Druid tillbaka till Morgonpasset",
-          "summary": "Efter en dryg månads paus från Morgonpasset i P3, meddelar David Druid på sociala medier att han kommer tillbaka till radioprogrammet imorgon den 10 december.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "David Druid returns to Morgonpasset",
-          "summary": "After just over a month's break from Morgonpasset on P3, David Druid announces on social media that he is returning to the radio programme tomorrow, 10 December."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T10:01:25+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d37dbfc1ca4a",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/noje/david-druid-tillbaka-i-radio-i-morgon",
-          "published_at": "2026-12-09T10:08:22+01:00",
-          "sv": {
-            "title": "David Druid tillbaka i radio i morgon"
-          },
-          "en": {
-            "title": "David Druid back on radio tomorrow"
-          }
-        },
-        {
-          "id": "2317dfb08d42",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8fb66fce-218a-47b8-b7fb-07e82e76a312",
-          "published_at": "2026-12-09T10:02:40+01:00",
-          "sv": {
-            "title": "Då kommer Druid tillbaka"
-          },
-          "en": {
-            "title": "Then Druid is coming back"
-          }
-        },
-        {
-          "id": "e472a8032228",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80977",
-          "published_at": "2026-12-09T10:02:06+01:00",
-          "sv": {
-            "title": "David Druid tillbaka i Morgonpasset"
-          },
-          "en": {
-            "title": "David Druid back on Morgonpasset"
-          }
-        },
-        {
-          "id": "472b9d2f701c",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9358853",
-          "published_at": "2026-12-09T09:59:00+01:00",
-          "sv": {
-            "title": "Då kommer David Druid tillbaka till Morgonpasset"
-          },
-          "en": {
-            "title": "David Druid returns to Morgonpasset"
           }
         }
       ]
@@ -829,6 +867,94 @@
       ]
     },
     {
+      "id": "51024cfcebdd",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-09T06:00:11+01:00",
+      "last_published_at": "2026-12-09T10:39:50+01:00",
+      "lead": {
+        "id": "51024cfcebdd",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/Brl9aw/budgeten-klubbas-men-valloften-far-vanta",
+        "guid": "https://www.svd.se/a/Brl9aw/budgeten-klubbas-men-valloften-far-vanta?utm_medium=rss",
+        "published_at": "2026-12-09T06:00:11+01:00",
+        "fetched_at": "2026-12-09T06:01:17+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/09588a74-55ca-3796-9a0c-ce55ffd15592?format=auto&s=9583c5b7921d11d2cdff86b2a8a9252d375bfca9&w=1000",
+        "sv": {
+          "title": "Budgeten klubbas – men vallöften får vänta",
+          "summary": "Många vallöften utfärdades inför valet, inte minst till hushållen. De finns inte med i budgeten som…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Budget passed – but campaign promises must wait",
+          "summary": "Many campaign promises were made before the election, not least to households. They are not included in the budget…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T06:01:28+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "acaf7fb8cc04",
+          "source": "di",
+          "url": "https://www.di.se/ditv/borsmorgon/budgeten-ska-klubbas-wikstrom-om-satsningarna",
+          "published_at": "2026-12-09T10:39:50+01:00",
+          "sv": {
+            "title": "Budgeten ska klubbas: Wikström om satsningarna"
+          },
+          "en": {
+            "title": "Budget to be passed: Wikström on the investments"
+          }
+        },
+        {
+          "id": "b09bc9523e3d",
+          "source": "di",
+          "url": "https://www.di.se/ditv/borsmorgon/live-budgetdebatt-i-riksdagen",
+          "published_at": "2026-12-09T08:55:00+01:00",
+          "sv": {
+            "title": "LIVE: Budgetdebatt i riksdagen"
+          },
+          "en": {
+            "title": "LIVE: Budget debate in the Riksdag"
+          }
+        },
+        {
+          "id": "5b490df6d775",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/budgeten-klubbas-men-valloften-far-vanta",
+          "published_at": "2026-12-09T06:00:17+01:00",
+          "sv": {
+            "title": "Budgeten klubbas – men vallöften får vänta"
+          },
+          "en": {
+            "title": "Budget passed – but campaign promises must wait"
+          }
+        },
+        {
+          "id": "51024cfcebdd",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Brl9aw/budgeten-klubbas-men-valloften-far-vanta",
+          "published_at": "2026-12-09T06:00:11+01:00",
+          "sv": {
+            "title": "Budgeten klubbas – men vallöften får vänta"
+          },
+          "en": {
+            "title": "Budget passed – but campaign promises must wait"
+          }
+        }
+      ]
+    },
+    {
       "id": "1a3a5ff7ee7e",
       "source_count": 3,
       "sources": [
@@ -976,82 +1102,6 @@
           },
           "en": {
             "title": "Deadly violence falls"
-          }
-        }
-      ]
-    },
-    {
-      "id": "51024cfcebdd",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "sydsvenskan",
-        "di"
-      ],
-      "first_published_at": "2026-12-09T06:00:11+01:00",
-      "last_published_at": "2026-12-09T08:55:00+01:00",
-      "lead": {
-        "id": "51024cfcebdd",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/Brl9aw/budgeten-klubbas-men-valloften-far-vanta",
-        "guid": "https://www.svd.se/a/Brl9aw/budgeten-klubbas-men-valloften-far-vanta?utm_medium=rss",
-        "published_at": "2026-12-09T06:00:11+01:00",
-        "fetched_at": "2026-12-09T06:01:17+01:00",
-        "category": "politics",
-        "image_url": "https://akamai.vgc.no/v2/images/09588a74-55ca-3796-9a0c-ce55ffd15592?format=auto&s=9583c5b7921d11d2cdff86b2a8a9252d375bfca9&w=1000",
-        "sv": {
-          "title": "Budgeten klubbas – men vallöften får vänta",
-          "summary": "Många vallöften utfärdades inför valet, inte minst till hushållen. De finns inte med i budgeten som…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Budget passed – but campaign promises must wait",
-          "summary": "Many campaign promises were made before the election, not least to households. They are not included in the budget…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T06:01:28+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "b09bc9523e3d",
-          "source": "di",
-          "url": "https://www.di.se/ditv/borsmorgon/live-budgetdebatt-i-riksdagen",
-          "published_at": "2026-12-09T08:55:00+01:00",
-          "sv": {
-            "title": "LIVE: Budgetdebatt i riksdagen"
-          },
-          "en": {
-            "title": "LIVE: Budget debate in the Riksdag"
-          }
-        },
-        {
-          "id": "5b490df6d775",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/budgeten-klubbas-men-valloften-far-vanta",
-          "published_at": "2026-12-09T06:00:17+01:00",
-          "sv": {
-            "title": "Budgeten klubbas – men vallöften får vänta"
-          },
-          "en": {
-            "title": "Budget passed – but campaign promises must wait"
-          }
-        },
-        {
-          "id": "51024cfcebdd",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Brl9aw/budgeten-klubbas-men-valloften-far-vanta",
-          "published_at": "2026-12-09T06:00:11+01:00",
-          "sv": {
-            "title": "Budgeten klubbas – men vallöften får vänta"
-          },
-          "en": {
-            "title": "Budget passed – but campaign promises must wait"
           }
         }
       ]
