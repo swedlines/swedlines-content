@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:31:25+01:00",
+  "generated_at": "2026-12-09T18:45:54+01:00",
   "count": 30,
   "stories": [
     {
@@ -1095,6 +1095,94 @@
       ]
     },
     {
+      "id": "02e347bc8fed",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "expressen",
+        "sr"
+      ],
+      "first_published_at": "2026-12-09T13:15:41+01:00",
+      "last_published_at": "2026-12-09T18:43:00+01:00",
+      "lead": {
+        "id": "02e347bc8fed",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/ezKnGg/flera-dodade-i-ukrainsk-attack-tragedi",
+        "guid": "https://www.aftonbladet.se/nyheter/a/ezKnGg/flera-dodade-i-ukrainsk-attack-tragedi?utm_medium=rss",
+        "published_at": "2026-12-09T13:15:41+01:00",
+        "fetched_at": "2026-12-09T13:30:59+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Flera dödade i ukrainsk attack: ”Tragedi”",
+          "summary": "Flera personer har dödats i ett ukrainskt robot- och drönarangrepp mot ryska Taganrog, uppger lokala…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Several killed in Ukrainian attack: \"Tragedy\"",
+          "summary": "Several people have been killed in a Ukrainian missile and drone attack on Russia's Taganrog, local sources report."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T13:31:08+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7e839a4e2e0a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9359538",
+          "published_at": "2026-12-09T18:43:00+01:00",
+          "sv": {
+            "title": "Åtta döda och 77 skadade i attack mot rysk stad"
+          },
+          "en": {
+            "title": "Eight dead and 77 injured in attack on Russian city"
+          }
+        },
+        {
+          "id": "9d5862eca25b",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d6d15df2-55cf-4dbe-aa53-4b0a367a6ab5",
+          "published_at": "2026-12-09T18:29:52+01:00",
+          "sv": {
+            "title": "Ryska medier: Åtta dödade och 78 skadade i ukrainskt anfall"
+          },
+          "en": {
+            "title": "Russian media: Eight killed and 78 injured in Ukrainian attack"
+          }
+        },
+        {
+          "id": "680a27d4c941",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80998",
+          "published_at": "2026-12-09T18:24:15+01:00",
+          "sv": {
+            "title": "Åtta döda i ukrainsk attack mot Ryssland"
+          },
+          "en": {
+            "title": "Eight killed in Ukrainian attack on Russia"
+          }
+        },
+        {
+          "id": "02e347bc8fed",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/ezKnGg/flera-dodade-i-ukrainsk-attack-tragedi",
+          "published_at": "2026-12-09T13:15:41+01:00",
+          "sv": {
+            "title": "Flera dödade i ukrainsk attack: ”Tragedi”"
+          },
+          "en": {
+            "title": "Several killed in Ukrainian attack: \"Tragedy\""
+          }
+        }
+      ]
+    },
+    {
       "id": "18d2b2c02d8a",
       "source_count": 4,
       "sources": [
@@ -1642,81 +1730,6 @@
           },
           "en": {
             "title": "Järvaveckan cancelled next year"
-          }
-        }
-      ]
-    },
-    {
-      "id": "02e347bc8fed",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-09T13:15:41+01:00",
-      "last_published_at": "2026-12-09T18:29:52+01:00",
-      "lead": {
-        "id": "02e347bc8fed",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/ezKnGg/flera-dodade-i-ukrainsk-attack-tragedi",
-        "guid": "https://www.aftonbladet.se/nyheter/a/ezKnGg/flera-dodade-i-ukrainsk-attack-tragedi?utm_medium=rss",
-        "published_at": "2026-12-09T13:15:41+01:00",
-        "fetched_at": "2026-12-09T13:30:59+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Flera dödade i ukrainsk attack: ”Tragedi”",
-          "summary": "Flera personer har dödats i ett ukrainskt robot- och drönarangrepp mot ryska Taganrog, uppger lokala…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Several killed in Ukrainian attack: \"Tragedy\"",
-          "summary": "Several people have been killed in a Ukrainian missile and drone attack on Russia's Taganrog, local sources report."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T13:31:08+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9d5862eca25b",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d6d15df2-55cf-4dbe-aa53-4b0a367a6ab5",
-          "published_at": "2026-12-09T18:29:52+01:00",
-          "sv": {
-            "title": "Ryska medier: Åtta dödade och 78 skadade i ukrainskt anfall"
-          },
-          "en": {
-            "title": "Russian media: Eight killed and 78 injured in Ukrainian attack"
-          }
-        },
-        {
-          "id": "680a27d4c941",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80998",
-          "published_at": "2026-12-09T18:24:15+01:00",
-          "sv": {
-            "title": "Åtta döda i ukrainsk attack mot Ryssland"
-          },
-          "en": {
-            "title": "Eight killed in Ukrainian attack on Russia"
-          }
-        },
-        {
-          "id": "02e347bc8fed",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/ezKnGg/flera-dodade-i-ukrainsk-attack-tragedi",
-          "published_at": "2026-12-09T13:15:41+01:00",
-          "sv": {
-            "title": "Flera dödade i ukrainsk attack: ”Tragedi”"
-          },
-          "en": {
-            "title": "Several killed in Ukrainian attack: \"Tragedy\""
           }
         }
       ]
