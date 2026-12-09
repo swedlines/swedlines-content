@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T04:45:47+01:00",
+  "generated_at": "2026-12-09T05:01:19+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7ca797a7d49b",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/detta-hander-onsdag-9-december-u3Efh",
+      "guid": "579dbdab-f7f5-46a9-92ec-46174867456b",
+      "published_at": "2026-12-09T05:00:00+01:00",
+      "fetched_at": "2026-12-09T05:01:13+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Detta händer onsdag 9 december",
+        "summary": "Marknadens fokus ligger på kvällens räntebesked från den amerikanska centralbanken Federal Reserve. I övrigt anordnar fönstertillverkaren Inwido kapitalmarknadsdag. Här är dagens agenda.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "What happens on Wednesday 9 December",
+        "summary": "Markets are focused on tonight's interest rate decision from the US central bank, the Federal Reserve. Elsewhere, window manufacturer Inwido is holding a capital markets day. Here is today's agenda."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T05:01:16+01:00"
+      }
+    },
     {
       "id": "ae1d9e947a51",
       "schema_version": 1,
@@ -5364,35 +5390,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T16:46:02+01:00"
-      }
-    },
-    {
-      "id": "4b90b922ed8e",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/5p7yaSKhtua1THsDtwLL7o/snoekanon-pa-vaeg-haer-drar-ovaedret-in-riktigt-stoekigt",
-      "guid": "5p7yaSKhtua1THsDtwLL7o",
-      "published_at": "2026-12-08T16:25:02+01:00",
-      "fetched_at": "2026-12-08T16:31:05+01:00",
-      "category": "weather",
-      "feed_categories": [
-        "Vädret"
-      ],
-      "sv": {
-        "title": "Snökanon på väg – här drar ovädret in: ”Riktigt stökigt”",
-        "summary": "Stora mängder snö kan falla på kort tid på torsdag. Det finns även risk att snökanoner bildas, alltså att kall luft drar in över det varmare Östersjön. Då bildas moln som kan ge kraftiga snöbyar när de når land.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Snow cannon on the way – here's where the bad weather moves in: \"Really messy\"",
-        "summary": "Large amounts of snow may fall in a short time on Thursday. There is also a risk that snow cannons form, meaning cold air moves in over the warmer Baltic Sea. Clouds then form that can bring heavy snow showers when they reach land."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T16:31:09+01:00"
       }
     }
   ]
