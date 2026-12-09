@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-09T06:15:56+01:00",
+  "generated_at": "2026-12-09T06:31:22+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "30a7cc816cd6",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/noje/ny-dokumentar-om-prinsessan-lilian",
+      "guid": "d036cf0b-679e-4be4-a0f4-a050d5207c61",
+      "published_at": "2026-12-09T06:21:29+01:00",
+      "fetched_at": "2026-12-09T06:31:01+01:00",
+      "category": "culture",
+      "image_url": "https://static.bonniernews.se/ba/37f2b8c6-414e-430f-918b-c4bcdfbafc89.jpg?width=600",
+      "sv": {
+        "title": "Ny dokumentär om prinsessan Lilian",
+        "summary": "Brittiska public service-bolaget BBC har släppt en radiodokumentär om prinsessan Lilian. I ”The Swansea princess” intervjuas bland annat medarbetare vid hovet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New documentary about Princess Lilian",
+        "summary": "The British public service broadcaster BBC has released a radio documentary about Princess Lilian. In “The Swansea princess”, court staff, among others, are interviewed."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T06:31:17+01:00"
+      }
+    },
     {
       "id": "0ed0f76692cc",
       "schema_version": 1,
@@ -5574,33 +5601,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T15:15:52+01:00"
-      }
-    },
-    {
-      "id": "b19f96e51127",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/pMAmBX/det-har-blev-faktiskt-inte-alls-underbart",
-      "guid": "https://www.svd.se/a/pMAmBX/det-har-blev-faktiskt-inte-alls-underbart?utm_medium=rss",
-      "published_at": "2026-12-05T10:38:50+01:00",
-      "fetched_at": "2026-12-05T10:45:48+01:00",
-      "category": "culture",
-      "image_url": "https://akamai.vgc.no/v2/images/ee0befa0-0e84-3c52-b42b-a555e94eb9f5?format=auto&s=10bd5fee7e823b14a3490f64d5ea0e9a1573166b&w=1000",
-      "sv": {
-        "title": "Det här blev faktiskt inte alls underbart",
-        "summary": "När filmklassikern ”Livet är underbart!” blir teater i Göteborg faller allt platt till marken.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "That Turned Out Not Wonderful at All",
-        "summary": "When the film classic \"It's a Wonderful Life\" becomes a play in Göteborg, everything falls flat."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T10:45:55+01:00"
       }
     }
   ]
