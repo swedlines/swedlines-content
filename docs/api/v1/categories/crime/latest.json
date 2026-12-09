@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T17:45:57+01:00",
+  "generated_at": "2026-12-09T18:01:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7c1c40819b15",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9359509",
+      "guid": "rss:sr.se/article/9359509",
+      "published_at": "2026-12-09T17:46:00+01:00",
+      "fetched_at": "2026-12-09T18:01:31+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Andrew Tate åtalas misstänkt för att ha utnyttjat 15-åring",
+        "summary": "Den kontroversielle profilen Andrew Tate åtalas nu för sexuellt utnyttjande av en 15-åriga flicka efter händelser som ska ha skett 2012, enligt uppgifter till TT.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Andrew Tate charged with allegedly sexually exploiting 15-year-old",
+        "summary": "The controversial figure Andrew Tate is now being charged with sexual exploitation of a 15-year-old girl after events that allegedly took place in 2012, according to information given to TT."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T18:01:42+01:00"
+      }
+    },
     {
       "id": "93d1abf92665",
       "schema_version": 1,
@@ -5358,35 +5384,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-07T09:01:37+01:00"
-      }
-    },
-    {
-      "id": "6dfcd6e5af64",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/7lFz1WKeMB3bPGP3ljdSMR/i-dag-inleds-raettegangen-mot-vilma-andersson",
-      "guid": "7lFz1WKeMB3bPGP3ljdSMR",
-      "published_at": "2026-12-07T06:38:30+01:00",
-      "fetched_at": "2026-12-07T06:45:45+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "I dag inleds rättegången mot Vilma Andersson",
-        "summary": "Utebliven behandling • Experten efterlyser en starkare vårdkedja",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trial of Vilma Andersson opens today",
-        "summary": "Failure to receive treatment • Expert calls for a stronger care chain"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T06:45:52+01:00"
       }
     }
   ]
