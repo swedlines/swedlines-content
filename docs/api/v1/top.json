@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:01:30+01:00",
+  "generated_at": "2026-12-09T10:15:58+01:00",
   "count": 29,
   "stories": [
     {
@@ -365,6 +365,132 @@
       ]
     },
     {
+      "id": "a0c048ccabd8",
+      "source_count": 5,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "expressen",
+        "di",
+        "svt"
+      ],
+      "first_published_at": "2026-12-09T09:35:34+01:00",
+      "last_published_at": "2026-12-09T09:52:10+01:00",
+      "lead": {
+        "id": "a0c048ccabd8",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/PvR8ap/ssab-stanger-byggomrade",
+        "guid": "https://www.aftonbladet.se/nyheter/a/PvR8ap/ssab-stanger-byggomrade?utm_medium=rss",
+        "published_at": "2026-12-09T09:35:34+01:00",
+        "fetched_at": "2026-12-09T09:45:44+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/36ab7c08-f06f-300e-b307-396cca1a2926?format=auto&s=53b429ea79c92320e4d27b4fe56db48fd2388364&w=1000",
+        "sv": {
+          "title": "Efter sjukdomsfallen – SSAB stänger byggområde",
+          "summary": "SSAB stänger ner hela området på Svartön där det nya stålverket byggs, rapporterar NSD.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "After the illness cases – SSAB closes construction area",
+          "summary": "SSAB is closing down the entire area at Svartön where the new steelworks is being built, NSD reports."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T09:45:58+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "67b2ee279f80",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ssab-stanger-hela-byggomradet-i-lulea",
+          "published_at": "2026-12-09T09:52:10+01:00",
+          "sv": {
+            "title": "SSAB stänger hela byggområdet i Luleå"
+          },
+          "en": {
+            "title": "SSAB closes entire construction site in Luleå"
+          }
+        },
+        {
+          "id": "9a5a6822986a",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/norrbotten/ssab-stanger-ned-arbetet-med-nya-stalverket",
+          "published_at": "2026-12-09T09:45:59+01:00",
+          "sv": {
+            "title": "SSAB stänger ned arbetet med nya stålverket i Luleå"
+          },
+          "en": {
+            "title": "SSAB halts work on new steel plant in Luleå"
+          }
+        },
+        {
+          "id": "a4657f7d8c82",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ssab-stanger-byggomrade",
+          "published_at": "2026-12-09T09:39:32+01:00",
+          "sv": {
+            "title": "SSAB stänger byggområde"
+          },
+          "en": {
+            "title": "SSAB closes construction area"
+          }
+        },
+        {
+          "id": "26a4012319d8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80974",
+          "published_at": "2026-12-09T09:38:47+01:00",
+          "sv": {
+            "title": "SSAB stänger byggområde efter sjukdomslarm"
+          },
+          "en": {
+            "title": "SSAB closes construction area after illness alarm"
+          }
+        },
+        {
+          "id": "5d230288d815",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=62d547ae-4911-4826-91bd-cfa3fbdde60f",
+          "published_at": "2026-12-09T09:38:41+01:00",
+          "sv": {
+            "title": "Stänger efter sjukdomslarm"
+          },
+          "en": {
+            "title": "Closes after illness alarm"
+          }
+        },
+        {
+          "id": "38c49a316b64",
+          "source": "svd",
+          "url": "https://www.svd.se/a/mMBlV0/ssab-stanger-byggomrade",
+          "published_at": "2026-12-09T09:35:35+01:00",
+          "sv": {
+            "title": "SSAB stänger byggområde"
+          },
+          "en": {
+            "title": "SSAB closes construction area"
+          }
+        },
+        {
+          "id": "a0c048ccabd8",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/PvR8ap/ssab-stanger-byggomrade",
+          "published_at": "2026-12-09T09:35:34+01:00",
+          "sv": {
+            "title": "Efter sjukdomsfallen – SSAB stänger byggområde"
+          },
+          "en": {
+            "title": "After the illness cases – SSAB closes construction area"
+          }
+        }
+      ]
+    },
+    {
       "id": "46117110eacf",
       "source_count": 5,
       "sources": [
@@ -591,114 +717,89 @@
       ]
     },
     {
-      "id": "a0c048ccabd8",
+      "id": "472b9d2f701c",
       "source_count": 4,
       "sources": [
-        "aftonbladet",
+        "sr",
         "svd",
         "expressen",
-        "di"
+        "sydsvenskan"
       ],
-      "first_published_at": "2026-12-09T09:35:34+01:00",
-      "last_published_at": "2026-12-09T09:52:10+01:00",
+      "first_published_at": "2026-12-09T09:59:00+01:00",
+      "last_published_at": "2026-12-09T10:08:22+01:00",
       "lead": {
-        "id": "a0c048ccabd8",
+        "id": "472b9d2f701c",
         "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/PvR8ap/ssab-stanger-byggomrade",
-        "guid": "https://www.aftonbladet.se/nyheter/a/PvR8ap/ssab-stanger-byggomrade?utm_medium=rss",
-        "published_at": "2026-12-09T09:35:34+01:00",
-        "fetched_at": "2026-12-09T09:45:44+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/36ab7c08-f06f-300e-b307-396cca1a2926?format=auto&s=53b429ea79c92320e4d27b4fe56db48fd2388364&w=1000",
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9358853",
+        "guid": "rss:sr.se/article/9358853",
+        "published_at": "2026-12-09T09:59:00+01:00",
+        "fetched_at": "2026-12-09T10:01:16+01:00",
+        "category": "culture",
         "sv": {
-          "title": "Efter sjukdomsfallen – SSAB stänger byggområde",
-          "summary": "SSAB stänger ner hela området på Svartön där det nya stålverket byggs, rapporterar NSD.",
-          "summary_origin": "feed"
+          "title": "Då kommer David Druid tillbaka till Morgonpasset",
+          "summary": "Efter en dryg månads paus från Morgonpasset i P3, meddelar David Druid på sociala medier att han kommer tillbaka till radioprogrammet imorgon den 10 december.",
+          "summary_origin": "truncated"
         },
         "en": {
-          "title": "After the illness cases – SSAB closes construction area",
-          "summary": "SSAB is closing down the entire area at Svartön where the new steelworks is being built, NSD reports."
+          "title": "David Druid returns to Morgonpasset",
+          "summary": "After just over a month's break from Morgonpasset on P3, David Druid announces on social media that he is returning to the radio programme tomorrow, 10 December."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T09:45:58+01:00"
+          "translated_at": "2026-12-09T10:01:25+01:00"
         }
       },
       "items": [
         {
-          "id": "67b2ee279f80",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/ssab-stanger-hela-byggomradet-i-lulea",
-          "published_at": "2026-12-09T09:52:10+01:00",
+          "id": "d37dbfc1ca4a",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/david-druid-tillbaka-i-radio-i-morgon",
+          "published_at": "2026-12-09T10:08:22+01:00",
           "sv": {
-            "title": "SSAB stänger hela byggområdet i Luleå"
+            "title": "David Druid tillbaka i radio i morgon"
           },
           "en": {
-            "title": "SSAB closes entire construction site in Luleå"
+            "title": "David Druid back on radio tomorrow"
           }
         },
         {
-          "id": "a4657f7d8c82",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/ssab-stanger-byggomrade",
-          "published_at": "2026-12-09T09:39:32+01:00",
-          "sv": {
-            "title": "SSAB stänger byggområde"
-          },
-          "en": {
-            "title": "SSAB closes construction area"
-          }
-        },
-        {
-          "id": "26a4012319d8",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80974",
-          "published_at": "2026-12-09T09:38:47+01:00",
-          "sv": {
-            "title": "SSAB stänger byggområde efter sjukdomslarm"
-          },
-          "en": {
-            "title": "SSAB closes construction area after illness alarm"
-          }
-        },
-        {
-          "id": "5d230288d815",
+          "id": "2317dfb08d42",
           "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=62d547ae-4911-4826-91bd-cfa3fbdde60f",
-          "published_at": "2026-12-09T09:38:41+01:00",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8fb66fce-218a-47b8-b7fb-07e82e76a312",
+          "published_at": "2026-12-09T10:02:40+01:00",
           "sv": {
-            "title": "Stänger efter sjukdomslarm"
+            "title": "Då kommer Druid tillbaka"
           },
           "en": {
-            "title": "Closes after illness alarm"
+            "title": "Then Druid is coming back"
           }
         },
         {
-          "id": "38c49a316b64",
+          "id": "e472a8032228",
           "source": "svd",
-          "url": "https://www.svd.se/a/mMBlV0/ssab-stanger-byggomrade",
-          "published_at": "2026-12-09T09:35:35+01:00",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80977",
+          "published_at": "2026-12-09T10:02:06+01:00",
           "sv": {
-            "title": "SSAB stänger byggområde"
+            "title": "David Druid tillbaka i Morgonpasset"
           },
           "en": {
-            "title": "SSAB closes construction area"
+            "title": "David Druid back on Morgonpasset"
           }
         },
         {
-          "id": "a0c048ccabd8",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/PvR8ap/ssab-stanger-byggomrade",
-          "published_at": "2026-12-09T09:35:34+01:00",
+          "id": "472b9d2f701c",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9358853",
+          "published_at": "2026-12-09T09:59:00+01:00",
           "sv": {
-            "title": "Efter sjukdomsfallen – SSAB stänger byggområde"
+            "title": "Då kommer David Druid tillbaka till Morgonpasset"
           },
           "en": {
-            "title": "After the illness cases – SSAB closes construction area"
+            "title": "David Druid returns to Morgonpasset"
           }
         }
       ]
@@ -986,6 +1087,82 @@
           },
           "en": {
             "title": "Järvaveckan cancelled next year"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1a3a5ff7ee7e",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-09T10:06:20+01:00",
+      "last_published_at": "2026-12-09T10:10:05+01:00",
+      "lead": {
+        "id": "1a3a5ff7ee7e",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/M53lJB/skatten-pa-el-hojs-igen-folk-lamnas-i-sticket",
+        "guid": "https://www.aftonbladet.se/nyheter/a/M53lJB/skatten-pa-el-hojs-igen-folk-lamnas-i-sticket?utm_medium=rss",
+        "published_at": "2026-12-09T10:06:20+01:00",
+        "fetched_at": "2026-12-09T10:15:47+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/d7b017a6-4579-3af1-9cab-fb305ca4d5b8?format=auto&s=885d5098e8a9dbb4c7dc0f1c1e6e1a014de5bad2&w=1000",
+        "sv": {
+          "title": "Skatten på el höjs igen: ”Folk lämnas i sticket”",
+          "summary": "Socialdemokraterna kräver fler åtgärder för dem som drabbas av höga elpriser.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Electricity tax raised again: \"People are being left in the lurch\"",
+          "summary": "The Social Democrats demand more measures for those hit by high electricity prices."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-09T10:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e2922de33321",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/skatten-pa-el-hojs-igen-folk-lamnas-i-sticket",
+          "published_at": "2026-12-09T10:10:05+01:00",
+          "sv": {
+            "title": "Skatten på el höjs igen: ”Folk lämnas i sticket”"
+          },
+          "en": {
+            "title": "Electricity tax raised again: \"People are being left in the lurch\""
+          }
+        },
+        {
+          "id": "7e5c6792297c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/LonRdx/skatten-pa-el-hojs-igen-folk-lamnas-i-sticket",
+          "published_at": "2026-12-09T10:06:20+01:00",
+          "sv": {
+            "title": "Skatten på el höjs igen: ”Folk lämnas i sticket”"
+          },
+          "en": {
+            "title": "Electricity tax raised again: \"People are being left in the lurch\""
+          }
+        },
+        {
+          "id": "1a3a5ff7ee7e",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/M53lJB/skatten-pa-el-hojs-igen-folk-lamnas-i-sticket",
+          "published_at": "2026-12-09T10:06:20+01:00",
+          "sv": {
+            "title": "Skatten på el höjs igen: ”Folk lämnas i sticket”"
+          },
+          "en": {
+            "title": "Electricity tax raised again: \"People are being left in the lurch\""
           }
         }
       ]
@@ -1441,82 +1618,6 @@
           },
           "en": {
             "title": "Afghanistan: Attacks on Pakistan"
-          }
-        }
-      ]
-    },
-    {
-      "id": "86f3eadbeb7f",
-      "source_count": 3,
-      "sources": [
-        "di",
-        "expressen",
-        "dn"
-      ],
-      "first_published_at": "2026-12-08T18:13:54+01:00",
-      "last_published_at": "2026-12-08T22:09:58+01:00",
-      "lead": {
-        "id": "86f3eadbeb7f",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/uppgifter-natos-luftforsvar-skulle-racka-en-vecka-mot-ryssland",
-        "guid": "e83b3b97-c3cd-43dc-9880-9ce6a066f613",
-        "published_at": "2026-12-08T18:13:54+01:00",
-        "fetched_at": "2026-12-08T18:31:01+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/3b76ba0d-283b-4698-b7d0-473ec30f5566.jpeg?width=600",
-        "sv": {
-          "title": "Uppgifter: Natos luftförsvar skulle räcka en vecka mot Ryssland",
-          "summary": "Europas luftförsvar skulle inte räcka länge i ett krig mot Ryssland. Det varnar Estlands försvarsminister Martin Herem, som menar att det är alldeles för dyrt att stoppa drönare med dagens vapen, enligt Financial Times.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Reports: NATO air defence would last one week against Russia",
-          "summary": "Europe's air defences would not last long in a war against Russia. That is the warning from Estonian Defence Minister Martin Herem, who argues that stopping drones with today's weapons is far too expensive, according to the Financial Times."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T18:31:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "14ceb1f6f010",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/estland-nato-kan-sta-emot-ryssland-i-hogst-en-vecka",
-          "published_at": "2026-12-08T22:09:58+01:00",
-          "sv": {
-            "title": "Estland: Nato kan stå emot Ryssland i högst en vecka"
-          },
-          "en": {
-            "title": "Estonia: NATO can withstand Russia for at most a week"
-          }
-        },
-        {
-          "id": "3bc64836d7c3",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/larmar-natos-luftforsvar-klarar--hogst-en-vecka-mot-ryssland",
-          "published_at": "2026-12-08T21:28:01+01:00",
-          "sv": {
-            "title": "Larmar: Natos luftförsvar klarar högst en vecka mot Ryssland"
-          },
-          "en": {
-            "title": "Alarm: NATO air defence can withstand Russia for one week at most"
-          }
-        },
-        {
-          "id": "86f3eadbeb7f",
-          "source": "di",
-          "url": "https://www.di.se/live/uppgifter-natos-luftforsvar-skulle-racka-en-vecka-mot-ryssland",
-          "published_at": "2026-12-08T18:13:54+01:00",
-          "sv": {
-            "title": "Uppgifter: Natos luftförsvar skulle räcka en vecka mot Ryssland"
-          },
-          "en": {
-            "title": "Reports: NATO air defence would last one week against Russia"
           }
         }
       ]
@@ -2371,80 +2472,6 @@
           },
           "en": {
             "title": "Haaland's 63rd goal not enough – fell to Barça"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ccd8abbd849c",
-      "source_count": 2,
-      "sources": [
-        "gp",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-08T17:09:38+01:00",
-      "last_published_at": "2026-12-08T22:15:56+01:00",
-      "lead": {
-        "id": "ccd8abbd849c",
-        "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/krim/hon-pastods-ha-sexsomni-man-friades-fran-valdtakt.25ff7544-1fb0-50b2-8e44-7b3b92765127",
-        "guid": "25ff7544-1fb0-50b2-8e44-7b3b92765127",
-        "published_at": "2026-12-08T17:09:38+01:00",
-        "fetched_at": "2026-12-08T17:45:48+01:00",
-        "category": "crime",
-        "feed_categories": [
-          "Krim",
-          "Tagg: Domar",
-          "Tagg: Rättegångar",
-          "Tagg: Våldtäkt",
-          "Tagg: Nina Rung",
-          "Tagg: Instagram",
-          "Tagg: Tingsrätten",
-          "Tagg: Rättsfall",
-          "Tagg: Polisen"
-        ],
-        "image_url": "https://vcdn.polarismedia.no/37ec5ecc-aa82-33fb-b8fe-6e4caedea925",
-        "sv": {
-          "title": "Hon påstods ha sexsomni – man friad från våldtäkt",
-          "summary": "Kvinnan: ”Rädd för vad det kan få för påverkan på andra rättsfall”.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "She was claimed to have had sexsomnia – man acquitted of rape",
-          "summary": "The woman: \"Afraid of what effect it may have on other legal cases\"."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-08T17:45:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "076bacf0c795",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/kvinna-pastods-ha-sexsomni-man-friades-fran-valdtakt",
-          "published_at": "2026-12-08T22:15:56+01:00",
-          "sv": {
-            "title": "Kvinna påstods ha sexsomni – man friades från våldtäkt"
-          },
-          "en": {
-            "title": "Woman was said to have sexsomnia – man acquitted of rape"
-          }
-        },
-        {
-          "id": "ccd8abbd849c",
-          "source": "gp",
-          "url": "https://www.gp.se/krim/hon-pastods-ha-sexsomni-man-friades-fran-valdtakt.25ff7544-1fb0-50b2-8e44-7b3b92765127",
-          "published_at": "2026-12-08T17:09:38+01:00",
-          "sv": {
-            "title": "Hon påstods ha sexsomni – man friad från våldtäkt"
-          },
-          "en": {
-            "title": "She was claimed to have had sexsomnia – man acquitted of rape"
           }
         }
       ]
