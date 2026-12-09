@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T19:01:32+01:00",
+  "generated_at": "2026-12-09T19:45:57+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "dbeabee5cf82",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/sverige/foraldrarna-om-avslutningsgavorna",
+      "guid": "https://www.expressen.se/tv/nyheter/sverige/foraldrarna-om-avslutningsgavorna",
+      "published_at": "2026-12-09T19:27:49+01:00",
+      "fetched_at": "2026-12-09T19:45:46+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Är det rätt att ge gåvor till förskolepedagoger?",
+        "summary": "Flera förskolor avråder i en kommun – föräldrarnas svar",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Is it right to give gifts to preschool teachers?",
+        "summary": "Several preschools in one municipality advise against it – parents' responses"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T19:45:52+01:00"
+      }
+    },
     {
       "id": "210d18c0b72d",
       "schema_version": 1,
@@ -5383,33 +5409,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T19:01:18+01:00"
-      }
-    },
-    {
-      "id": "18fe51ea1344",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/KLy1z6/blatunga-hittad-i-kalvfoster",
-      "guid": "https://www.aftonbladet.se/nyheter/a/KLy1z6/blatunga-hittad-i-kalvfoster?utm_medium=rss",
-      "published_at": "2026-12-04T18:07:44+01:00",
-      "fetched_at": "2026-12-04T18:15:50+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/35add3bf-f813-3786-ac86-3fcb712bd044?format=auto&s=6be978fda3653b286a26e56ae1a6e5dcaa4e84d3&w=1000",
-      "sv": {
-        "title": "Blåtunga hittad i kalvfoster",
-        "summary": "Ett fall av blåtungevirus har nyligen hittats hos ett kalvfoster i Södermanland, meddelar Statens…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Bluetongue found in calf foetus",
-        "summary": "A case of bluetongue virus has recently been found in a calf foetus in Södermanland, the Statens…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T18:15:58+01:00"
       }
     }
   ]
