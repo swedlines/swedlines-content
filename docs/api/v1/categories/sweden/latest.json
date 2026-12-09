@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-09T10:01:30+01:00",
+  "generated_at": "2026-12-09T11:01:38+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8943c970b4ca",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/skane/vi-maste-ga-pa-djupet-med-forseningarna",
+      "guid": "1a93f07a-96f7-44a0-9297-ea06f3e5ed55",
+      "published_at": "2026-12-09T11:00:00+01:00",
+      "fetched_at": "2026-12-09T11:01:22+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/ec2c72ed-5af9-4bdd-a5ed-3b69b25f5ef1.jpeg?width=600",
+      "sv": {
+        "title": "Vi måste gå på djupet med förseningarna!"
+      },
+      "en": {
+        "title": "We must get to the bottom of the delays!"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T11:01:33+01:00"
+      }
+    },
     {
       "id": "4a6e80c61857",
       "schema_version": 1,
@@ -372,6 +396,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T20:31:11+01:00"
+      }
+    },
+    {
+      "id": "62a7fc55b1d2",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/412056/trottoaren-kollapsar-faller-rakt-ner-i-hal",
+      "guid": "https://tv.aftonbladet.se/video/412056/trottoaren-kollapsar-faller-rakt-ner-i-hal?utm_medium=rss",
+      "published_at": "2026-12-08T19:47:55+01:00",
+      "fetched_at": "2026-12-09T11:01:20+01:00",
+      "category": "sweden",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/41c04778bee617aa977a5189f766bf5a.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Trottoaren kollapsar – faller rakt ner i hål",
+        "summary": "Trottoaren kollapsar",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Pavement collapses – falls straight into hole",
+        "summary": "Pavement collapses"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T11:01:33+01:00"
       }
     },
     {
@@ -5382,59 +5433,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T10:31:07+01:00"
-      }
-    },
-    {
-      "id": "e65e51ae1974",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/lund/farre-bussar-till-brunnshog-nar-bussarna-redan-ar-fulla",
-      "guid": "ff0fa4e3-e758-4930-ad83-f53b92748e89",
-      "published_at": "2026-12-04T10:10:00+01:00",
-      "fetched_at": "2026-12-04T10:15:43+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Färre bussar till Brunnshög – när bussarna redan är fulla",
-        "summary": "Buss 169 ska inte längre gå via Brunnshög. Skånetrafiken behöver visa att förändringen faktiskt är en förbättring, inte bara en omfördelning av försämringarna. Det skriver en man som pendlar från Malmö till Brunnshög.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Fewer buses to Brunnshög – when buses are already full",
-        "summary": "Bus 169 will no longer go via Brunnshög. Skånetrafiken needs to show that the change is actually an improvement, not just a redistribution of cuts. So writes a man who commutes from Malmö to Brunnshög."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T10:15:52+01:00"
-      }
-    },
-    {
-      "id": "bec83ad6743c",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/lomma/100-miljoner-till-utemiljoer-men-skejtbroderna-far-vanta-pa-ny-bana",
-      "guid": "49320348-3cd3-4c02-ba4d-7e30dacfacd1",
-      "published_at": "2026-12-04T10:00:00+01:00",
-      "fetched_at": "2026-12-04T10:01:23+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/2b4f63d5-1db0-48c6-8cb0-5ad343046138.jpeg?width=600",
-      "sv": {
-        "title": "100 miljoner till utemiljöer – men bröderna får vänta på ny skejtpark",
-        "summary": "Lomma kommun ska satsa 100 miljoner kronor på motionsanläggningar och park- och utemiljöer under tio år. August, 7 år, och Valter Törngren, 9 år, hade hoppats på en ny skejtpark i Bjärred. Men beskedet blev nej.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SEK 100 million for outdoor areas – but the brothers must wait for a new skate park",
-        "summary": "Lomma Municipality will spend SEK 100 million on exercise facilities and park and outdoor environments over ten years. August, 7, and Valter Törngren, 9, had hoped for a new skate park in Bjärred. But the answer was no."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T10:01:28+01:00"
       }
     }
   ]
