@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-09T20:15:58+01:00",
+  "generated_at": "2026-12-09T20:31:21+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d16e250b17b8",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/wdeo0L/drottning-sonja-forkyld-missar-nobelpriset",
+      "guid": "https://www.aftonbladet.se/nyheter/a/wdeo0L/drottning-sonja-forkyld-missar-nobelpriset?utm_medium=rss",
+      "published_at": "2026-12-09T20:21:47+01:00",
+      "fetched_at": "2026-12-09T20:31:08+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Drottning Sonja förkyld – missar Nobelpriset",
+        "summary": "Drottning Sonja kommer inte att närvara vid Nobelprisceremonin i Oslo i morgon, rapporterar NRK.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Queen Sonja has a cold – misses the Nobel Prize",
+        "summary": "Queen Sonja will not attend the Nobel Prize ceremony in Oslo tomorrow, NRK reports."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-09T20:31:16+01:00"
+      }
+    },
     {
       "id": "b0b95fde8dec",
       "schema_version": 1,
@@ -5591,33 +5617,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T21:31:08+01:00"
-      }
-    },
-    {
-      "id": "31ce4e8a59e0",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/noje/musikhjalpen-i-mal-71-5-miljoner-samlades-in",
-      "guid": "eb4b6d49-9f7d-4482-b590-9fb724d4008c",
-      "published_at": "2026-12-06T20:53:30+01:00",
-      "fetched_at": "2026-12-06T21:01:14+01:00",
-      "category": "culture",
-      "image_url": "https://static.bonniernews.se/ba/4b4a3614-cd81-46bf-ae89-50544941eae6.jpg?width=600",
-      "sv": {
-        "title": "”Musikhjälpen” i mål – 71,5 miljoner samlades in",
-        "summary": "”Musikhjälpen” har gått i mål. 71 586 556 kronor har samlats in för årets tema ”psykisk hälsa i krig och kris”.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "\"Musikhjälpen\" reaches its goal – SEK 71.5 million raised",
-        "summary": "\"Musikhjälpen\" has reached its goal. SEK 71,586,556 has been raised for this year's theme \"mental health in war and crisis\"."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T21:01:18+01:00"
       }
     }
   ]
