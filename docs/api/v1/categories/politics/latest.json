@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T06:16:24+01:00",
+  "generated_at": "2026-12-10T06:31:18+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1fe0f17afbb0",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/sverigedemokraternas-kvinnofientliga-skandaler",
+      "guid": "https://www.expressen.se/nyheter/sverige/sverigedemokraternas-kvinnofientliga-skandaler/",
+      "published_at": "2026-12-10T06:28:26+01:00",
+      "fetched_at": "2026-12-10T06:31:04+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Sverigedemokraternas kvinnofientliga skandaler",
+        "summary": "Tunga SD-politiker har gång på gång genom åren avslöjats med kvinnoförnedrande och kvinnofientliga uttalanden och beteenden. Det handlar om allt från uttalanden om ”skit i den här lilla horan” under järnrörsskandalen till sexuella övergrepp och hån av våldtäktsoffer.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The Sweden Democrats' misogynistic scandals",
+        "summary": "Prominent SD politicians have repeatedly over the years been exposed for demeaning and misogynistic statements and behaviour. It covers everything from statements about \"skit i den här lilla horan\" during the iron pipe scandal to sexual abuse and mockery of rape victims."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T06:31:13+01:00"
+      }
+    },
     {
       "id": "2a2412e13778",
       "schema_version": 1,
@@ -5401,32 +5427,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T22:31:00+01:00"
-      }
-    },
-    {
-      "id": "005b184b8fa8",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/svantesson-vagrar-svara-om-forvirringen-kring-budgeten",
-      "guid": "https://www.expressen.se/nyheter/politik/svantesson-vagrar-svara-om-forvirringen-kring-budgeten/",
-      "published_at": "2026-12-06T22:13:26+01:00",
-      "fetched_at": "2026-12-06T22:15:46+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Svantesson vägrar svara om förvirringen kring budgeten",
-        "summary": "Tidöpartierna enades om att rösta på övergångsbudgeten med några tillägg. Sedan kom regeringspartierna överens om en budget. Men är det samma uppgörelse?",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Svantesson refuses to answer about confusion over the budget",
-        "summary": "The Tidö parties agreed to vote for the transitional budget with some additions. Then the government parties reached agreement on a budget. But is it the same agreement?"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T22:15:53+01:00"
       }
     }
   ]
