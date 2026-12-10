@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T09:31:17+01:00",
+  "generated_at": "2026-12-10T09:46:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1f0207a81ac5",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=19fe34a0-a552-41d3-99cd-1cb85dc9ddde",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=19fe34a0-a552-41d3-99cd-1cb85dc9ddde",
+      "published_at": "2026-12-10T09:36:54+01:00",
+      "fetched_at": "2026-12-10T09:45:50+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Olycka – stopp på E4",
+        "summary": "Flera bilar inblandade",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Accident – E4 blocked",
+        "summary": "Several cars involved"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T09:45:59+01:00"
+      }
+    },
     {
       "id": "e10470099837",
       "schema_version": 1,
@@ -5368,35 +5394,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T15:31:10+01:00"
-      }
-    },
-    {
-      "id": "d6d8f183fcdd",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/tt-261205-varningssystem1-e5c030e9/nya-larmet-testas-nu-ska-alla-telefoner-tjuta",
-      "guid": "tt-261205-varningssystem1-e5c030e9",
-      "published_at": "2026-12-05T15:07:30+01:00",
-      "fetched_at": "2026-12-05T15:15:46+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Trafikverket"
-      ],
-      "sv": {
-        "title": "Nya larmet testas – nu ska alla telefoner tjuta",
-        "summary": "Den 7 september skulle alla i Stockholms och Gotlands län ha fått ett varningsmeddelande i telefonen klockan 15. Men för många var det helt tyst. En uppdatering hos en operatör gjorde att systemen inte var kompatibla, förklarar Henrik Larsson, tjänsteförrättande avdelningschef vid avdelningen för…",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "New alarm tested – now all phones will ring",
-        "summary": "On 7 September, everyone in Stockholm and Gotland counties should have received a warning message on their phone at 15:00. But for many it was completely silent. An update at one operator meant the systems were not compatible, explains Henrik Larsson, acting department head at the department for…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T15:15:52+01:00"
       }
     }
   ]
