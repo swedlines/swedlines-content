@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T13:16:05+01:00",
+  "generated_at": "2026-12-10T14:01:36+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "87f30400194f",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9360080",
+      "guid": "rss:sr.se/article/9360080",
+      "published_at": "2026-12-10T13:57:00+01:00",
+      "fetched_at": "2026-12-10T14:01:22+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "SMHI vädervarnar inför helgen: Snö i kombination med hård vind",
+        "summary": "Det snöar och är halt på sina håll i landet. Och enligt SMHI kan det komma nya vädervarningar för snö i kombination med hård vind, på östkusten i helgen. Snöfallet och kylan har också ställt till det i trafiken.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "SMHI weather warnings ahead of the weekend: Snow combined with strong wind",
+        "summary": "It is snowing and slippery in places across the country. And according to SMHI, new weather warnings for snow combined with strong wind may be issued for the east coast over the weekend. The snowfall and cold have also caused problems in traffic."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T14:01:33+01:00"
+      }
+    },
     {
       "id": "9bd4c957d548",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T06:45:55+01:00"
-      }
-    },
-    {
-      "id": "f98617452bea",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9354772",
-      "guid": "rss:sr.se/article/9354772",
-      "published_at": "2026-12-04T06:20:00+01:00",
-      "fetched_at": "2026-12-04T06:31:03+01:00",
-      "category": "world",
-      "sv": {
-        "title": "”Katastrofalt” – drönarattacker förvärrar krisen i Sudan",
-        "summary": "I Sudan lever 20 miljoner människor under svältliknande förhållanden. Nu förvärras den humanitära situationen på grund av ökade drönarattacker i inbördeskriget.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "\"Catastrophic\" – drone attacks worsen the crisis in Sudan",
-        "summary": "In Sudan, 20 million people live under famine-like conditions. The humanitarian situation is now worsening due to increased drone attacks in the civil war."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T06:31:15+01:00"
       }
     }
   ]
