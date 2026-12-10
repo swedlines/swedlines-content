@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-10T17:01:32+01:00",
+  "generated_at": "2026-12-10T17:15:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c6121893fa5d",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/sverige/smittspridningen-okar-kraftigt-i-sverige",
+      "guid": "https://www.dn.se/sverige/smittspridningen-okar-kraftigt-i-sverige/",
+      "published_at": "2026-12-10T17:13:38+01:00",
+      "fetched_at": "2026-12-10T17:15:42+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/ca9138ca-be68-43a5-9547-259d3bba79a9.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Folkhälsomyndigheten: Smittspridningen ökar kraftigt i Sverige",
+        "summary": "Smittspridningen av covid-19 och influensa ökar kraftigt i Sverige, meddelar Folkhälsomyndigheten. Den senaste veckan ökade antalet influensafall nästan fördubblats.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Public Health Agency: Infections rising sharply in Sweden",
+        "summary": "Covid-19 and influenza transmission is rising sharply in Sweden, the Public Health Agency announces. Over the past week, the number of influenza cases has nearly doubled."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T17:15:50+01:00"
+      }
+    },
     {
       "id": "0390ca9504ea",
       "schema_version": 1,
@@ -102,6 +129,40 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T17:01:29+01:00"
+      }
+    },
+    {
+      "id": "efac895f650c",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/sverige/ny-covidvariant-och-influensan-okar-kraftigt.46ce6d25-268c-5bb2-b66f-eac7ffce8404",
+      "guid": "46ce6d25-268c-5bb2-b66f-eac7ffce8404",
+      "published_at": "2026-12-10T16:54:01+01:00",
+      "fetched_at": "2026-12-10T17:15:44+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Sverige",
+        "Tagg: Samhällsredaktionen",
+        "Tagg: Vård",
+        "Tagg: Covid-19",
+        "Tagg: Influensa"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/163682f0-2f47-3e9d-a16e-c600c19d31d3",
+      "sv": {
+        "title": "Ny covidvariant ökar – samtidigt som influensan",
+        "summary": "Besvärlig julhelg kan vänta – så skyddar du dig.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New Covid variant rising – as influenza also",
+        "summary": "A difficult Christmas holiday may lie ahead – here is how to protect yourself."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T17:15:50+01:00"
       }
     },
     {
@@ -5336,58 +5397,6 @@
       "en": {
         "title": "Nature that disappeared: 1,000 football pitches have been developed in Västmanland",
         "summary": "How much forest, arable land and other land is actually being developed in Sweden? SVT, in a survey using AI, analysed satellite images from 2018 and 2023. In Västmanland, an area equivalent to around 1,000 football pitches has been developed."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T05:46:21+01:00"
-      }
-    },
-    {
-      "id": "af29c50857da",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/jamtland/se-forandringen-i-storhogna-fran-vardefull-gammelskog-till-fjallstugeomrade",
-      "guid": "https://www.svt.se/nyheter/lokalt/jamtland/se-forandringen-i-storhogna-fran-vardefull-gammelskog-till-fjallstugeomrade",
-      "published_at": "2026-12-06T05:30:06+01:00",
-      "fetched_at": "2026-12-06T05:45:45+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Se förändringen i Storhogna – från värdefull gammelskog till fjällstugeområde",
-        "summary": "När Storhogna, en knapp mil från Vemdalsskalet, byggdes ut ersattes gammelskog med höga naturvärden av fritidshus. Även i områden med de högsta naturvärdena, med urskogsliknande skog, sa kommunen ja till exploatering. Flerhundraåriga träd höggs ned. Det visar SVT:s granskning.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "See the change at Storhogna – from valuable old-growth forest to mountain cabin area",
-        "summary": "When Storhogna, a little under 10 km from Vemdalsskalet, was developed, old-growth forest with high natural values was replaced by holiday homes. Even in areas with the highest natural values, with primeval-forest-like forest, the municipality said yes to development. Trees several hundred years old were felled. This is shown by SVT's investigation."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T05:46:21+01:00"
-      }
-    },
-    {
-      "id": "cb2c06834732",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/jamtland/bybor-om-utbyggnaden-av-storhogna-kommunen-blev-fartblind",
-      "guid": "https://www.svt.se/nyheter/lokalt/jamtland/bybor-om-utbyggnaden-av-storhogna-kommunen-blev-fartblind",
-      "published_at": "2026-12-06T05:30:06+01:00",
-      "fetched_at": "2026-12-06T05:45:45+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Bybor om utbyggnaden av Storhogna: Kommunen blev fartblind",
-        "summary": "Från ett område med få fjällstugor omgärdat av fjällnära skog med höga naturvärden till ett tätbebyggt villaområde. Så beskrivs förvandlingen av Storhogna av ortsbor som följt exploateringen på nära håll. – Här fanns torrakor och gamla tallar och tjäder. Jag brukade dra upp skidspår här.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Locals on the expansion of Storhogna: The municipality became speed-blind",
-        "summary": "From an area with few mountain cabins, surrounded by mountain-near forest with high natural values, to a densely built villa area. This is how locals who followed the development up close describe the transformation of Storhogna. \"There were dead trees and old pines and black grouse here. I used to ski tracks here.\""
       },
       "translation": {
         "status": "done",

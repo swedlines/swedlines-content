@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:01:32+01:00",
+  "generated_at": "2026-12-10T17:15:54+01:00",
   "count": 30,
   "stories": [
     {
@@ -1321,6 +1321,90 @@
       ]
     },
     {
+      "id": "8949e906aa34",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "dn"
+      ],
+      "first_published_at": "2026-12-10T16:56:06+01:00",
+      "last_published_at": "2026-12-10T17:13:38+01:00",
+      "lead": {
+        "id": "8949e906aa34",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81038",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81038&utm_medium=rss",
+        "published_at": "2026-12-10T16:56:06+01:00",
+        "fetched_at": "2026-12-10T17:01:18+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "FHM: Smittspridningen ökar kraftigt"
+        },
+        "en": {
+          "title": "Public Health Agency: Spread of infection rises sharply"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T17:01:29+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c6121893fa5d",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/smittspridningen-okar-kraftigt-i-sverige",
+          "published_at": "2026-12-10T17:13:38+01:00",
+          "sv": {
+            "title": "Folkhälsomyndigheten: Smittspridningen ökar kraftigt i Sverige"
+          },
+          "en": {
+            "title": "Public Health Agency: Infections rising sharply in Sweden"
+          }
+        },
+        {
+          "id": "ef0e4936a722",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/wdeW04/fhm-varnar-kraftig-okning-av-influensa-och-covid",
+          "published_at": "2026-12-10T16:57:42+01:00",
+          "sv": {
+            "title": "FHM varnar: Kraftig ökning av influensa och covid"
+          },
+          "en": {
+            "title": "Public Health Agency warns: Sharp rise in influenza and covid"
+          }
+        },
+        {
+          "id": "0390ca9504ea",
+          "source": "svd",
+          "url": "https://www.svd.se/a/KLywee/fhm-varnar-kraftig-okning-av-influensa-och-covid",
+          "published_at": "2026-12-10T16:57:42+01:00",
+          "sv": {
+            "title": "FHM varnar: Kraftig ökning av influensa och covid"
+          },
+          "en": {
+            "title": "Public Health Agency warns: Sharp rise in influenza and covid"
+          }
+        },
+        {
+          "id": "8949e906aa34",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81038",
+          "published_at": "2026-12-10T16:56:06+01:00",
+          "sv": {
+            "title": "FHM: Smittspridningen ökar kraftigt"
+          },
+          "en": {
+            "title": "Public Health Agency: Spread of infection rises sharply"
+          }
+        }
+      ]
+    },
+    {
       "id": "d940b108eadf",
       "source_count": 3,
       "sources": [
@@ -2306,77 +2390,6 @@
           },
           "en": {
             "title": "Snow storm: Red traffic warning in Västerås"
-          }
-        }
-      ]
-    },
-    {
-      "id": "8949e906aa34",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-10T16:56:06+01:00",
-      "last_published_at": "2026-12-10T16:57:42+01:00",
-      "lead": {
-        "id": "8949e906aa34",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81038",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81038&utm_medium=rss",
-        "published_at": "2026-12-10T16:56:06+01:00",
-        "fetched_at": "2026-12-10T17:01:18+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "FHM: Smittspridningen ökar kraftigt"
-        },
-        "en": {
-          "title": "Public Health Agency: Spread of infection rises sharply"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T17:01:29+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ef0e4936a722",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/wdeW04/fhm-varnar-kraftig-okning-av-influensa-och-covid",
-          "published_at": "2026-12-10T16:57:42+01:00",
-          "sv": {
-            "title": "FHM varnar: Kraftig ökning av influensa och covid"
-          },
-          "en": {
-            "title": "Public Health Agency warns: Sharp rise in influenza and covid"
-          }
-        },
-        {
-          "id": "0390ca9504ea",
-          "source": "svd",
-          "url": "https://www.svd.se/a/KLywee/fhm-varnar-kraftig-okning-av-influensa-och-covid",
-          "published_at": "2026-12-10T16:57:42+01:00",
-          "sv": {
-            "title": "FHM varnar: Kraftig ökning av influensa och covid"
-          },
-          "en": {
-            "title": "Public Health Agency warns: Sharp rise in influenza and covid"
-          }
-        },
-        {
-          "id": "8949e906aa34",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81038",
-          "published_at": "2026-12-10T16:56:06+01:00",
-          "sv": {
-            "title": "FHM: Smittspridningen ökar kraftigt"
-          },
-          "en": {
-            "title": "Public Health Agency: Spread of infection rises sharply"
           }
         }
       ]
