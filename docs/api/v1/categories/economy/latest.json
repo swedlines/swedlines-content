@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-10T13:16:05+01:00",
+  "generated_at": "2026-12-10T13:31:14+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "892cecf6602f",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/dataintrang-hos-modebolag",
+      "guid": "59f8c309-9855-4cb4-a2cf-86c062248397",
+      "published_at": "2026-12-10T13:17:32+01:00",
+      "fetched_at": "2026-12-10T13:31:05+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/5959aee7-9524-4f1f-89a6-71e82a051ce1.jpg?width=600",
+      "sv": {
+        "title": "Dataintrång hos modebolag",
+        "summary": "Ett dataintrång har skett mot modeföretaget Gudrun Sjödén. Kunduppgifter har hämtats från bolagets e-handelsplattform.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Data breach at fashion company",
+        "summary": "A data breach has occurred at the fashion company Gudrun Sjödén. Customer data has been taken from the company's e-commerce platform."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T13:31:12+01:00"
+      }
+    },
     {
       "id": "77752d9e86c6",
       "schema_version": 1,
@@ -241,6 +268,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T13:01:52+01:00"
+      }
+    },
+    {
+      "id": "897be9043d47",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/klimat/a/3B9n79/oro-for-att-tralgrans-flyttas-narmare-land",
+      "guid": "https://www.aftonbladet.se/nyheter/klimat/a/3B9n79/oro-for-att-tralgrans-flyttas-narmare-land?utm_medium=rss",
+      "published_at": "2026-12-10T12:46:31+01:00",
+      "fetched_at": "2026-12-10T13:31:04+01:00",
+      "category": "economy",
+      "image_url": "https://akamai.vgc.no/v2/images/89601e55-4d49-3162-b81f-5852f8109162?format=auto&s=29c22e1e9938b758fd45813e190b57ffde874fef&w=1000",
+      "sv": {
+        "title": "Oro för att trålgräns flyttas närmare land",
+        "summary": "Pressar på i förhandlingarna",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Concern that trawling limit will be moved closer to shore",
+        "summary": "Pressing in the negotiations"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T13:31:12+01:00"
       }
     },
     {
@@ -5207,59 +5261,6 @@
       "en": {
         "title": "Watch list: Systemair report and key macro data",
         "summary": "Sam Bornstein goes through the market's most important events tomorrow"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T17:01:43+01:00"
-      }
-    },
-    {
-      "id": "cce6e43f7692",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9359458",
-      "guid": "rss:sr.se/article/9359458",
-      "published_at": "2026-12-09T16:56:00+01:00",
-      "fetched_at": "2026-12-09T17:01:23+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Här är de största elbovarna i hemmen",
-        "summary": "De skyhöga elpriserna får många att försöka spara på allt från duschen till matlagning - men det är inte alltid där de stora utgifterna finns. Emilia Blixt driver ett kafé och bageri i Limhamn, och gör allt för att få ned kostnaderna.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Here are the biggest power guzzlers in the home",
-        "summary": "Sky-high electricity prices make many people try to save on everything from showers to cooking – but the biggest expenses are not always where they are thought to be. Emilia Blixt runs a café and bakery in Limhamn and is doing everything she can to cut costs."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T17:01:43+01:00"
-      }
-    },
-    {
-      "id": "85fda8418654",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/nyheter/topprekord-for-svensk-konstnar",
-      "guid": "72a2eade-f27b-4858-86a5-d55bf3798b2d",
-      "published_at": "2026-12-09T16:46:12+01:00",
-      "fetched_at": "2026-12-09T17:01:27+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/ef2c7bc5-d4a3-42ae-86ef-8b683c3fe927.jpeg?width=600",
-      "sv": {
-        "title": "Topprekord för svensk konstnär",
-        "summary": "På onsdagen sattes ett nytt världsrekord på Stockholms Auktionsverk. Säljaren av Isaac Grünewalds ”Apachedansen” kan glädja sig åt en värdeökning på 684 procent.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Top record for Swedish artist",
-        "summary": "On Wednesday a new world record was set at Stockholms Auktionsverk. The seller of Isaac Grünewald's “Apachedansen” can celebrate a value increase of 684 percent."
       },
       "translation": {
         "status": "done",
