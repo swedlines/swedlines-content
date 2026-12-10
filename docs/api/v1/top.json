@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:46:00+01:00",
+  "generated_at": "2026-12-10T22:01:32+01:00",
   "count": 30,
   "stories": [
     {
@@ -163,16 +163,17 @@
     },
     {
       "id": "0ec49ec2df5c",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "aftonbladet",
         "svd",
         "sydsvenskan",
         "di",
-        "expressen"
+        "expressen",
+        "dn"
       ],
       "first_published_at": "2026-12-10T10:46:00+01:00",
-      "last_published_at": "2026-12-10T12:53:27+01:00",
+      "last_published_at": "2026-12-10T21:54:01+01:00",
       "lead": {
         "id": "0ec49ec2df5c",
         "schema_version": 1,
@@ -201,6 +202,18 @@
         }
       },
       "items": [
+        {
+          "id": "d239506078c2",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/putin-okad-militar-narvaro-i-kaliningrad",
+          "published_at": "2026-12-10T21:54:01+01:00",
+          "sv": {
+            "title": "Putin: Ökad militär närvaro i Kaliningrad"
+          },
+          "en": {
+            "title": "Putin: Increased military presence in Kaliningrad"
+          }
+        },
         {
           "id": "a16e5ec2244e",
           "source": "expressen",
@@ -264,16 +277,131 @@
       ]
     },
     {
+      "id": "6aa3348cd0bd",
+      "source_count": 5,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan",
+        "gp",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-10T06:10:14+01:00",
+      "last_published_at": "2026-12-10T21:55:34+01:00",
+      "lead": {
+        "id": "6aa3348cd0bd",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/WmOpj2/fyra-fragor-om-israels-nya-styre-ohelig-allians",
+        "guid": "https://www.aftonbladet.se/nyheter/a/WmOpj2/fyra-fragor-om-israels-nya-styre-ohelig-allians?utm_medium=rss",
+        "published_at": "2026-12-10T06:10:14+01:00",
+        "fetched_at": "2026-12-10T06:15:51+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/346247be-7678-32ea-85c5-bacb6919eb2d?format=auto&s=ce4413dea724e248015c778849e8a94b77c095aa&w=1000",
+        "sv": {
+          "title": "Fyra frågor om Israels nya styre: ”Ohelig allians”",
+          "summary": "En ”ohelig allians”. Så beskriver Mellanösternkännaren Anders Persson den minoritetsregering Gadi…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Four questions about Israel's new government: \"Unholy alliance\"",
+          "summary": "An \"unholy alliance\". That is how Middle East expert Anders Persson describes the minority government Gadi…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T06:16:13+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7117ccf3ada1",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/2gsWf7DVyFQrZEXKmvxSSS/eisenkot-vald-till-premiaerminister-i-israel",
+          "published_at": "2026-12-10T21:55:34+01:00",
+          "sv": {
+            "title": "Eisenkot vald till premiärminister i Israel"
+          },
+          "en": {
+            "title": "Eisenkot elected prime minister of Israel"
+          }
+        },
+        {
+          "id": "6063753fbe69",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/klart-gadi-eisenkot-vald-till-premiarminister-i-israel.1778bc99-6a0e-5e32-a97f-0cdd1ec1c862",
+          "published_at": "2026-12-10T21:21:04+01:00",
+          "sv": {
+            "title": "Gadi Eisenkot vald till premiärminister i Israel"
+          },
+          "en": {
+            "title": "Gadi Eisenkot elected prime minister of Israel"
+          }
+        },
+        {
+          "id": "c47f2671b63a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Qrme7q/gadi-eisenkots-nya-regering-netayahu-kan-forlora-makten-i-dag",
+          "published_at": "2026-12-10T10:33:49+01:00",
+          "sv": {
+            "title": "Israels nya regering – en ”ohelig allians”"
+          },
+          "en": {
+            "title": "Israel's new government – an \"unholy alliance\""
+          }
+        },
+        {
+          "id": "b7a48147bd58",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/fyra-fragor-om-israels-nya-styre-ohelig-allians",
+          "published_at": "2026-12-10T06:12:45+01:00",
+          "sv": {
+            "title": "Fyra frågor om Israels nya styre: ”Ohelig allians”"
+          },
+          "en": {
+            "title": "Four questions about Israel's new government: \"Unholy alliance\""
+          }
+        },
+        {
+          "id": "a54ecc45052d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/PvRboz/fyra-fragor-om-israels-nya-styre-ohelig-allians",
+          "published_at": "2026-12-10T06:10:14+01:00",
+          "sv": {
+            "title": "Fyra frågor om Israels nya styre: ”Ohelig allians”"
+          },
+          "en": {
+            "title": "Four questions about Israel's new government: \"Unholy alliance\""
+          }
+        },
+        {
+          "id": "6aa3348cd0bd",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/WmOpj2/fyra-fragor-om-israels-nya-styre-ohelig-allians",
+          "published_at": "2026-12-10T06:10:14+01:00",
+          "sv": {
+            "title": "Fyra frågor om Israels nya styre: ”Ohelig allians”"
+          },
+          "en": {
+            "title": "Four questions about Israel's new government: \"Unholy alliance\""
+          }
+        }
+      ]
+    },
+    {
       "id": "4dffd8809e3d",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "sr",
         "svd",
         "aftonbladet",
-        "sydsvenskan"
+        "sydsvenskan",
+        "svt"
       ],
       "first_published_at": "2026-12-10T17:24:00+01:00",
-      "last_published_at": "2026-12-10T19:35:25+01:00",
+      "last_published_at": "2026-12-10T21:50:36+01:00",
       "lead": {
         "id": "4dffd8809e3d",
         "schema_version": 1,
@@ -301,6 +429,18 @@
         }
       },
       "items": [
+        {
+          "id": "c3e9ae90741c",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/sa-tillagas-nobelmiddagen-2026",
+          "published_at": "2026-12-10T21:50:36+01:00",
+          "sv": {
+            "title": "Så tillagas Nobelmiddagen 2026"
+          },
+          "en": {
+            "title": "How the Nobel dinner 2026 is prepared"
+          }
+        },
         {
           "id": "2baa1282d307",
           "source": "sydsvenskan",
@@ -359,6 +499,192 @@
           },
           "en": {
             "title": "Halland crab and southern Swedish quail on the Nobel menu"
+          }
+        }
+      ]
+    },
+    {
+      "id": "895afdf1dbff",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "expressen",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-10T20:59:00+01:00",
+      "last_published_at": "2026-12-10T21:58:16+01:00",
+      "lead": {
+        "id": "895afdf1dbff",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9360465",
+        "guid": "rss:sr.se/article/9360465",
+        "published_at": "2026-12-10T20:59:00+01:00",
+        "fetched_at": "2026-12-10T21:15:43+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Journalisten Bengt Therner är död",
+          "summary": "Den prisbelönte journalisten och tidigare utrikeskorrespondenten Bengt Therner är död. Bengt Therner har varit korrespondent för Sveriges Radio i Afrika och Asien. Han rapporterade under sin karrär från ett 70-tal länder, bland annat från Sydafrika då Nelson Mandela släpptes från fängelset 1990.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Journalist Bengt Therner is dead",
+          "summary": "Award-winning journalist and former foreign correspondent Bengt Therner is dead. Bengt Therner was a Sveriges Radio correspondent in Africa and Asia. During his career he reported from some 70 countries, including from South Africa when Nelson Mandela was released from prison in 1990."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T21:15:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8cc2a6577b96",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/journalisten-bengt-therner-ar-dod",
+          "published_at": "2026-12-10T21:58:16+01:00",
+          "sv": {
+            "title": "Journalisten Bengt Therner är död"
+          },
+          "en": {
+            "title": "Journalist Bengt Therner has died"
+          }
+        },
+        {
+          "id": "4eb153b16728",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/3B9y9e/journalisten-bengt-therner-ar-dod",
+          "published_at": "2026-12-10T21:31:54+01:00",
+          "sv": {
+            "title": "Journalisten Bengt Therner är död"
+          },
+          "en": {
+            "title": "Journalist Bengt Therner has died"
+          }
+        },
+        {
+          "id": "2a4eced5986b",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8334587a-a982-4335-b8cf-47073bb286d9",
+          "published_at": "2026-12-10T21:08:26+01:00",
+          "sv": {
+            "title": "Bengt Therner död"
+          },
+          "en": {
+            "title": "Bengt Therner dead"
+          }
+        },
+        {
+          "id": "895afdf1dbff",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9360465",
+          "published_at": "2026-12-10T20:59:00+01:00",
+          "sv": {
+            "title": "Journalisten Bengt Therner är död"
+          },
+          "en": {
+            "title": "Journalist Bengt Therner is dead"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7472afa2ef95",
+      "source_count": 4,
+      "sources": [
+        "gp",
+        "tv4",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-10T17:18:31+01:00",
+      "last_published_at": "2026-12-10T21:48:30+01:00",
+      "lead": {
+        "id": "7472afa2ef95",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/kultur/nu-anlander-gasterna-till-nobelfesten.72dedc69-a295-5973-99e3-62b9e1f24907",
+        "guid": "72dedc69-a295-5973-99e3-62b9e1f24907",
+        "published_at": "2026-12-10T17:18:31+01:00",
+        "fetched_at": "2026-12-10T17:45:47+01:00",
+        "category": "culture",
+        "feed_categories": [
+          "Kultur",
+          "Tagg: Anne Carson",
+          "Tagg: Jacob Holmström",
+          "Tagg: Nobelkommittén",
+          "Tagg: Nobelfesten",
+          "Tagg: Navi Pillay",
+          "Tagg: breaking-GP"
+        ],
+        "image_url": "https://vcdn.polarismedia.no/e468d180-8bd6-35b1-87cd-6e9aa1a35168",
+        "sv": {
+          "title": "Här anländer gästerna till Nobelfesten",
+          "summary": "Frackar och balklänningar halkar omkring i Vinterstockholm.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Here the guests arrive at the Nobel banquet",
+          "summary": "Tailcoats and ball gowns slip about in wintry Stockholm."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T17:45:58+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ad977fa3304f",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/bildspel-nobelpriset",
+          "published_at": "2026-12-10T21:48:30+01:00",
+          "sv": {
+            "title": "Bildspel: Nobelpriset"
+          },
+          "en": {
+            "title": "Slideshow: The Nobel Prize"
+          }
+        },
+        {
+          "id": "667cb8943b67",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/har-ar-alla-bilder-fran-nobelfesten",
+          "published_at": "2026-12-10T20:01:13+01:00",
+          "sv": {
+            "title": "Här är alla bilder från Nobelfesten"
+          },
+          "en": {
+            "title": "Here are all the photos from the Nobel Banquet"
+          }
+        },
+        {
+          "id": "daeaf776d9b6",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261210-nobel1-95c13fd9/nobelfesten-aer-igang-sa-klaer-sig-kaendisarna",
+          "published_at": "2026-12-10T18:23:09+01:00",
+          "sv": {
+            "title": "Nobelfesten är igång – så klär sig gästerna"
+          },
+          "en": {
+            "title": "The Nobel festivities are under way – this is what the guests are wearing"
+          }
+        },
+        {
+          "id": "7472afa2ef95",
+          "source": "gp",
+          "url": "https://www.gp.se/kultur/nu-anlander-gasterna-till-nobelfesten.72dedc69-a295-5973-99e3-62b9e1f24907",
+          "published_at": "2026-12-10T17:18:31+01:00",
+          "sv": {
+            "title": "Här anländer gästerna till Nobelfesten"
+          },
+          "en": {
+            "title": "Here the guests arrive at the Nobel banquet"
           }
         }
       ]
@@ -1143,76 +1469,77 @@
       ]
     },
     {
-      "id": "895afdf1dbff",
+      "id": "4e1f1dac165f",
       "source_count": 3,
       "sources": [
-        "sr",
+        "sydsvenskan",
         "expressen",
-        "aftonbladet"
+        "sr"
       ],
-      "first_published_at": "2026-12-10T20:59:00+01:00",
-      "last_published_at": "2026-12-10T21:31:54+01:00",
+      "first_published_at": "2026-12-10T15:35:28+01:00",
+      "last_published_at": "2026-12-10T21:52:00+01:00",
       "lead": {
-        "id": "895afdf1dbff",
+        "id": "4e1f1dac165f",
         "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9360465",
-        "guid": "rss:sr.se/article/9360465",
-        "published_at": "2026-12-10T20:59:00+01:00",
-        "fetched_at": "2026-12-10T21:15:43+01:00",
-        "category": "culture",
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/skane/presentkorten-kraschade-mitt-i-julruschen",
+        "guid": "8d084163-eb46-4372-8562-07e6a048e690",
+        "published_at": "2026-12-10T15:35:28+01:00",
+        "fetched_at": "2026-12-10T15:45:51+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/4e3e08eb-b3a9-49e9-9031-a5add99d1c7f.jpeg?width=600",
         "sv": {
-          "title": "Journalisten Bengt Therner är död",
-          "summary": "Den prisbelönte journalisten och tidigare utrikeskorrespondenten Bengt Therner är död. Bengt Therner har varit korrespondent för Sveriges Radio i Afrika och Asien. Han rapporterade under sin karrär från ett 70-tal länder, bland annat från Sydafrika då Nelson Mandela släpptes från fängelset 1990.",
-          "summary_origin": "truncated"
+          "title": "Presentkorten kraschade – mitt i julruschen",
+          "summary": "Systembolaget är drabbat, liksom en lång rad andra butikskedjor. En it-incident gör att presentkort varken kan köpas som julklappar eller användas för betalning. Sydsvenskan har mött frustrerade handlare på Triangeln i Malmö.",
+          "summary_origin": "feed"
         },
         "en": {
-          "title": "Journalist Bengt Therner is dead",
-          "summary": "Award-winning journalist and former foreign correspondent Bengt Therner is dead. Bengt Therner was a Sveriges Radio correspondent in Africa and Asia. During his career he reported from some 70 countries, including from South Africa when Nelson Mandela was released from prison in 1990."
+          "title": "Gift cards crash – in the middle of the Christmas rush",
+          "summary": "Systembolaget is affected, as are a long list of other retail chains. An IT incident means gift cards can be neither bought as Christmas presents nor used for payment. Sydsvenskan has spoken to frustrated retailers at Triangeln in Malmö."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T21:15:52+01:00"
+          "translated_at": "2026-12-10T15:45:56+01:00"
         }
       },
       "items": [
         {
-          "id": "4eb153b16728",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/3B9y9e/journalisten-bengt-therner-ar-dod",
-          "published_at": "2026-12-10T21:31:54+01:00",
-          "sv": {
-            "title": "Journalisten Bengt Therner är död"
-          },
-          "en": {
-            "title": "Journalist Bengt Therner has died"
-          }
-        },
-        {
-          "id": "2a4eced5986b",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8334587a-a982-4335-b8cf-47073bb286d9",
-          "published_at": "2026-12-10T21:08:26+01:00",
-          "sv": {
-            "title": "Bengt Therner död"
-          },
-          "en": {
-            "title": "Bengt Therner dead"
-          }
-        },
-        {
-          "id": "895afdf1dbff",
+          "id": "78b6cc720ce4",
           "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9360465",
-          "published_at": "2026-12-10T20:59:00+01:00",
+          "url": "https://www.sverigesradio.se/artikel/9360468",
+          "published_at": "2026-12-10T21:52:00+01:00",
           "sv": {
-            "title": "Journalisten Bengt Therner är död"
+            "title": "Presentkort fungerar inte – mitt i julhandeln: ”Totalt hackat”"
           },
           "en": {
-            "title": "Journalist Bengt Therner is dead"
+            "title": "Gift cards not working – in the middle of Christmas shopping: \"Totally hacked\""
+          }
+        },
+        {
+          "id": "a38fd3d64cf0",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/presentkort-slutade-fungera-i-julruschen",
+          "published_at": "2026-12-10T21:21:57+01:00",
+          "sv": {
+            "title": "Presentkort slutade fungera i julruschen"
+          },
+          "en": {
+            "title": "Gift cards stopped working during the Christmas rush"
+          }
+        },
+        {
+          "id": "4e1f1dac165f",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/skane/presentkorten-kraschade-mitt-i-julruschen",
+          "published_at": "2026-12-10T15:35:28+01:00",
+          "sv": {
+            "title": "Presentkorten kraschade – mitt i julruschen"
+          },
+          "en": {
+            "title": "Gift cards crash – in the middle of the Christmas rush"
           }
         }
       ]
@@ -1289,91 +1616,6 @@
           },
           "en": {
             "title": "Netanyahu loses power"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7472afa2ef95",
-      "source_count": 3,
-      "sources": [
-        "gp",
-        "tv4",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-10T17:18:31+01:00",
-      "last_published_at": "2026-12-10T20:01:13+01:00",
-      "lead": {
-        "id": "7472afa2ef95",
-        "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/kultur/nu-anlander-gasterna-till-nobelfesten.72dedc69-a295-5973-99e3-62b9e1f24907",
-        "guid": "72dedc69-a295-5973-99e3-62b9e1f24907",
-        "published_at": "2026-12-10T17:18:31+01:00",
-        "fetched_at": "2026-12-10T17:45:47+01:00",
-        "category": "culture",
-        "feed_categories": [
-          "Kultur",
-          "Tagg: Anne Carson",
-          "Tagg: Jacob Holmström",
-          "Tagg: Nobelkommittén",
-          "Tagg: Nobelfesten",
-          "Tagg: Navi Pillay",
-          "Tagg: breaking-GP"
-        ],
-        "image_url": "https://vcdn.polarismedia.no/e468d180-8bd6-35b1-87cd-6e9aa1a35168",
-        "sv": {
-          "title": "Här anländer gästerna till Nobelfesten",
-          "summary": "Frackar och balklänningar halkar omkring i Vinterstockholm.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Here the guests arrive at the Nobel banquet",
-          "summary": "Tailcoats and ball gowns slip about in wintry Stockholm."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T17:45:58+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "667cb8943b67",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/har-ar-alla-bilder-fran-nobelfesten",
-          "published_at": "2026-12-10T20:01:13+01:00",
-          "sv": {
-            "title": "Här är alla bilder från Nobelfesten"
-          },
-          "en": {
-            "title": "Here are all the photos from the Nobel Banquet"
-          }
-        },
-        {
-          "id": "daeaf776d9b6",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/tt-261210-nobel1-95c13fd9/nobelfesten-aer-igang-sa-klaer-sig-kaendisarna",
-          "published_at": "2026-12-10T18:23:09+01:00",
-          "sv": {
-            "title": "Nobelfesten är igång – så klär sig gästerna"
-          },
-          "en": {
-            "title": "The Nobel festivities are under way – this is what the guests are wearing"
-          }
-        },
-        {
-          "id": "7472afa2ef95",
-          "source": "gp",
-          "url": "https://www.gp.se/kultur/nu-anlander-gasterna-till-nobelfesten.72dedc69-a295-5973-99e3-62b9e1f24907",
-          "published_at": "2026-12-10T17:18:31+01:00",
-          "sv": {
-            "title": "Här anländer gästerna till Nobelfesten"
-          },
-          "en": {
-            "title": "Here the guests arrive at the Nobel banquet"
           }
         }
       ]
@@ -1866,89 +2108,64 @@
       ]
     },
     {
-      "id": "6aa3348cd0bd",
-      "source_count": 3,
+      "id": "27ecd0b49461",
+      "source_count": 2,
       "sources": [
         "aftonbladet",
-        "svd",
-        "sydsvenskan"
+        "sr"
       ],
-      "first_published_at": "2026-12-10T06:10:14+01:00",
-      "last_published_at": "2026-12-10T10:33:49+01:00",
+      "first_published_at": "2026-12-10T16:50:06+01:00",
+      "last_published_at": "2026-12-10T21:53:00+01:00",
       "lead": {
-        "id": "6aa3348cd0bd",
+        "id": "27ecd0b49461",
         "schema_version": 1,
         "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/WmOpj2/fyra-fragor-om-israels-nya-styre-ohelig-allians",
-        "guid": "https://www.aftonbladet.se/nyheter/a/WmOpj2/fyra-fragor-om-israels-nya-styre-ohelig-allians?utm_medium=rss",
-        "published_at": "2026-12-10T06:10:14+01:00",
-        "fetched_at": "2026-12-10T06:15:51+01:00",
+        "url": "https://www.aftonbladet.se/nyheter/a/pMAq6E/dawod-svarar-israel-far-ny-regering-och-sen-da",
+        "guid": "https://www.aftonbladet.se/nyheter/a/pMAq6E/dawod-svarar-israel-far-ny-regering-och-sen-da?utm_medium=rss",
+        "published_at": "2026-12-10T16:50:06+01:00",
+        "fetched_at": "2026-12-10T17:01:20+01:00",
         "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/346247be-7678-32ea-85c5-bacb6919eb2d?format=auto&s=ce4413dea724e248015c778849e8a94b77c095aa&w=1000",
+        "image_url": "https://akamai.vgc.no/v2/images/f91deb5d-543a-3664-b0bd-bdc517bed438?format=auto&s=d236c72c3eda5128ce3b775b3ee985d19505c092&w=1000",
         "sv": {
-          "title": "Fyra frågor om Israels nya styre: ”Ohelig allians”",
-          "summary": "En ”ohelig allians”. Så beskriver Mellanösternkännaren Anders Persson den minoritetsregering Gadi…",
+          "title": "Dawod svarar: Israel får ny regering – och sen då?",
+          "summary": "Nivette Dawod Nya regeringens första steg",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Four questions about Israel's new government: \"Unholy alliance\"",
-          "summary": "An \"unholy alliance\". That is how Middle East expert Anders Persson describes the minority government Gadi…"
+          "title": "Dawod responds: Israel gets new government – and then what?",
+          "summary": "Nivette Dawod: The new government's first steps"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T06:16:13+01:00"
+          "translated_at": "2026-12-10T17:01:29+01:00"
         }
       },
       "items": [
         {
-          "id": "c47f2671b63a",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Qrme7q/gadi-eisenkots-nya-regering-netayahu-kan-forlora-makten-i-dag",
-          "published_at": "2026-12-10T10:33:49+01:00",
+          "id": "8cc94b438351",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9360502",
+          "published_at": "2026-12-10T21:53:00+01:00",
           "sv": {
-            "title": "Israels nya regering – en ”ohelig allians”"
+            "title": "Expert: Så kan regeringsskiftet påverka kriget i Gaza"
           },
           "en": {
-            "title": "Israel's new government – an \"unholy alliance\""
+            "title": "Expert: How the change of government may affect the war in Gaza"
           }
         },
         {
-          "id": "b7a48147bd58",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/fyra-fragor-om-israels-nya-styre-ohelig-allians",
-          "published_at": "2026-12-10T06:12:45+01:00",
-          "sv": {
-            "title": "Fyra frågor om Israels nya styre: ”Ohelig allians”"
-          },
-          "en": {
-            "title": "Four questions about Israel's new government: \"Unholy alliance\""
-          }
-        },
-        {
-          "id": "a54ecc45052d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/PvRboz/fyra-fragor-om-israels-nya-styre-ohelig-allians",
-          "published_at": "2026-12-10T06:10:14+01:00",
-          "sv": {
-            "title": "Fyra frågor om Israels nya styre: ”Ohelig allians”"
-          },
-          "en": {
-            "title": "Four questions about Israel's new government: \"Unholy alliance\""
-          }
-        },
-        {
-          "id": "6aa3348cd0bd",
+          "id": "27ecd0b49461",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/WmOpj2/fyra-fragor-om-israels-nya-styre-ohelig-allians",
-          "published_at": "2026-12-10T06:10:14+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/pMAq6E/dawod-svarar-israel-far-ny-regering-och-sen-da",
+          "published_at": "2026-12-10T16:50:06+01:00",
           "sv": {
-            "title": "Fyra frågor om Israels nya styre: ”Ohelig allians”"
+            "title": "Dawod svarar: Israel får ny regering – och sen då?"
           },
           "en": {
-            "title": "Four questions about Israel's new government: \"Unholy alliance\""
+            "title": "Dawod responds: Israel gets new government – and then what?"
           }
         }
       ]
@@ -2012,69 +2229,6 @@
           },
           "en": {
             "title": "Stockholm tightens requirements – new cars must run on electricity"
-          }
-        }
-      ]
-    },
-    {
-      "id": "4e1f1dac165f",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-10T15:35:28+01:00",
-      "last_published_at": "2026-12-10T21:21:57+01:00",
-      "lead": {
-        "id": "4e1f1dac165f",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/skane/presentkorten-kraschade-mitt-i-julruschen",
-        "guid": "8d084163-eb46-4372-8562-07e6a048e690",
-        "published_at": "2026-12-10T15:35:28+01:00",
-        "fetched_at": "2026-12-10T15:45:51+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/4e3e08eb-b3a9-49e9-9031-a5add99d1c7f.jpeg?width=600",
-        "sv": {
-          "title": "Presentkorten kraschade – mitt i julruschen",
-          "summary": "Systembolaget är drabbat, liksom en lång rad andra butikskedjor. En it-incident gör att presentkort varken kan köpas som julklappar eller användas för betalning. Sydsvenskan har mött frustrerade handlare på Triangeln i Malmö.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Gift cards crash – in the middle of the Christmas rush",
-          "summary": "Systembolaget is affected, as are a long list of other retail chains. An IT incident means gift cards can be neither bought as Christmas presents nor used for payment. Sydsvenskan has spoken to frustrated retailers at Triangeln in Malmö."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T15:45:56+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a38fd3d64cf0",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/presentkort-slutade-fungera-i-julruschen",
-          "published_at": "2026-12-10T21:21:57+01:00",
-          "sv": {
-            "title": "Presentkort slutade fungera i julruschen"
-          },
-          "en": {
-            "title": "Gift cards stopped working during the Christmas rush"
-          }
-        },
-        {
-          "id": "4e1f1dac165f",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/skane/presentkorten-kraschade-mitt-i-julruschen",
-          "published_at": "2026-12-10T15:35:28+01:00",
-          "sv": {
-            "title": "Presentkorten kraschade – mitt i julruschen"
-          },
-          "en": {
-            "title": "Gift cards crash – in the middle of the Christmas rush"
           }
         }
       ]
@@ -2458,80 +2612,6 @@
           },
           "en": {
             "title": "Best and worst dressed at the 2026 Nobel Banquet"
-          }
-        }
-      ]
-    },
-    {
-      "id": "fd75f5bad52e",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "svd"
-      ],
-      "first_published_at": "2026-12-10T16:34:42+01:00",
-      "last_published_at": "2026-12-10T17:50:16+01:00",
-      "lead": {
-        "id": "fd75f5bad52e",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/borsnedgangarna-tilltar-i-stockholm-och-new-york",
-        "guid": "f34b837b-206c-401f-9435-b81d61ae15b9",
-        "published_at": "2026-12-10T16:34:42+01:00",
-        "fetched_at": "2026-12-10T16:46:01+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Börsnedgångarna tilltar i Stockholm och New York",
-          "summary": "Förnyad ränte- och AI-oro tynger de amerikanska börserna en bit in i torsdagshandeln. Nedgångarna drar även med sig Stockholmsbörsen som surnat till inför stängning.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Stock market declines deepen in Stockholm and New York",
-          "summary": "Renewed interest-rate and AI concerns weigh on US stock markets a way into Thursday's trading. The declines are also dragging down the Stockholm stock exchange, which has soured ahead of closing."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T16:46:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e06f86a8bb7d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81046",
-          "published_at": "2026-12-10T17:50:16+01:00",
-          "sv": {
-            "title": "Stockholm och New York rejält nedåt på ny AI-oro"
-          },
-          "en": {
-            "title": "Stockholm and New York sharply down on fresh AI worries"
-          }
-        },
-        {
-          "id": "f6dbcf308712",
-          "source": "di",
-          "url": "https://www.di.se/live/borsfrossan-tilltar-i-new-york",
-          "published_at": "2026-12-10T17:45:13+01:00",
-          "sv": {
-            "title": "Börsfrossan tilltar i New York"
-          },
-          "en": {
-            "title": "Stock market rout deepens in New York"
-          }
-        },
-        {
-          "id": "fd75f5bad52e",
-          "source": "di",
-          "url": "https://www.di.se/live/borsnedgangarna-tilltar-i-stockholm-och-new-york",
-          "published_at": "2026-12-10T16:34:42+01:00",
-          "sv": {
-            "title": "Börsnedgångarna tilltar i Stockholm och New York"
-          },
-          "en": {
-            "title": "Stock market declines deepen in Stockholm and New York"
           }
         }
       ]
