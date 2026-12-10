@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-10T17:31:15+01:00",
+  "generated_at": "2026-12-10T17:46:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bf40c076437f",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/tung-torsdag-pa-borsen-bara-ett-omx30-bolag-pa-gront",
+      "guid": "df6a0491-b1fa-44f8-8b59-d6b78d430db4",
+      "published_at": "2026-12-10T17:37:20+01:00",
+      "fetched_at": "2026-12-10T17:45:47+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/d2fa330b-cb5f-4443-af9e-7f3f48aefe44.jpeg?width=600",
+      "sv": {
+        "title": "Tung torsdag på börsen – bara ett OMX30-bolag på grönt",
+        "summary": "Förnyad ränte- och AI-oro i USA satte press på Stockholmsbörsen som avslutade kring dagslägsta. Blott ett av bolagen på storbolagsindexet gick mot strömmen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Heavy Thursday on the stock exchange – only one OMX30 company in green",
+        "summary": "Renewed interest rate and AI worries in the US put pressure on the Stockholm Stock Exchange, which closed near its day low. Only one of the companies on the large-cap index moved against the tide."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T17:45:58+01:00"
+      }
+    },
     {
       "id": "3f592de264d4",
       "schema_version": 1,
@@ -26,6 +53,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T17:31:12+01:00"
+      }
+    },
+    {
+      "id": "83539da7b081",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/ukraina-godkanner-krigsbudget-for-2027",
+      "guid": "316c8500-25fd-41e2-a75f-707d4137446a",
+      "published_at": "2026-12-10T17:14:56+01:00",
+      "fetched_at": "2026-12-10T17:45:47+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/ca6384e2-407b-47d6-a558-1cdfdb3ecabf.jpg?width=600",
+      "sv": {
+        "title": "Ukraina godkänner krigsbudget för 2027",
+        "summary": "Ukrainas parlament har godkänt en omfattande budget för nästa år, där omkring två tredjedelar är öronmärkta för försvarsutgifter.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Ukraine approves war budget for 2027",
+        "summary": "Ukraine's parliament has approved a comprehensive budget for next year, of which around two-thirds is earmarked for defence spending."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T17:45:58+01:00"
       }
     },
     {
@@ -5237,59 +5291,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T22:16:04+01:00"
-      }
-    },
-    {
-      "id": "6055ea916e3e",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/analytikern-spar-fler-hojningar",
-      "guid": "ec3682b6-952c-473f-880e-f966251625a5",
-      "published_at": "2026-12-09T21:47:44+01:00",
-      "fetched_at": "2026-12-09T22:01:14+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/5e7e4111-d3ee-4e14-aed3-9142784f6f5f.jpeg?width=600",
-      "sv": {
-        "title": "Analytikern spår fler höjningar",
-        "summary": "Federal Reserve höjde som väntat räntan med 25 punkter under onsdagskvällen. Samtidigt ökar sannolikheten för ytterligare två räntehöjningar kommande år. ”Det var en hökaktig touche”, säger Nordeas chefsanalytiker Torbjörn Isaksson.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Analyst predicts more hikes",
-        "summary": "The Federal Reserve raised its interest rate by 25 basis points as expected on Wednesday evening. At the same time, the likelihood of two further rate hikes in the coming years is increasing. \"That was a hawkish touch,\" says Nordea's chief analyst Torbjörn Isaksson."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T22:01:19+01:00"
-      }
-    },
-    {
-      "id": "e4b386c810ca",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/experter-sa-far-vi-en-battre--elmarknad-med-lagre-priser",
-      "guid": "https://www.expressen.se/nyheter/sverige/experter-sa-far-vi-en-battre--elmarknad-med-lagre-priser/",
-      "published_at": "2026-12-09T21:33:28+01:00",
-      "fetched_at": "2026-12-09T21:45:46+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Experter: Så får vi en bättre elmarknad med lägre priser",
-        "summary": "Slopad energiskatt, energieffektivisering och mer elproduktion. Men framför allt: avskaffade elområden. Här är experternas förslag för en bättre elmarknad – med lägre priser. – Prissättningsmodellen är förkastlig, säger elmarknadsanalytikern Bengt Ekenstierna.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Experts: This is how we get a better electricity market with lower prices",
-        "summary": "Abolished energy tax, energy efficiency and more electricity production. But above all: abolished bidding zones. Here are the experts' proposals for a better electricity market – with lower prices. – The pricing model is flawed, says electricity market analyst Bengt Ekenstierna."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T21:45:53+01:00"
       }
     }
   ]
