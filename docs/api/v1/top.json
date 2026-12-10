@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-10T21:31:23+01:00",
+  "generated_at": "2026-12-10T21:46:00+01:00",
   "count": 30,
   "stories": [
     {
       "id": "7928b0aa5d84",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "gp",
         "dn",
         "svd",
         "sydsvenskan",
         "sr",
-        "di"
+        "di",
+        "expressen"
       ],
       "first_published_at": "2026-12-10T16:08:31+01:00",
-      "last_published_at": "2026-12-10T21:22:29+01:00",
+      "last_published_at": "2026-12-10T21:36:46+01:00",
       "lead": {
         "id": "7928b0aa5d84",
         "schema_version": 1,
@@ -50,6 +51,18 @@
         }
       },
       "items": [
+        {
+          "id": "febabf08848e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/eisenkot-ingen-fredsduva-hopp-om-normalisering",
+          "published_at": "2026-12-10T21:36:46+01:00",
+          "sv": {
+            "title": "Eisenkot ingen fredsduva: Hopp om normalisering"
+          },
+          "en": {
+            "title": "Eisenkot no dove: Hope for normalisation"
+          }
+        },
         {
           "id": "42b1cddf929d",
           "source": "dn",
@@ -1130,6 +1143,81 @@
       ]
     },
     {
+      "id": "895afdf1dbff",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-10T20:59:00+01:00",
+      "last_published_at": "2026-12-10T21:31:54+01:00",
+      "lead": {
+        "id": "895afdf1dbff",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9360465",
+        "guid": "rss:sr.se/article/9360465",
+        "published_at": "2026-12-10T20:59:00+01:00",
+        "fetched_at": "2026-12-10T21:15:43+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Journalisten Bengt Therner är död",
+          "summary": "Den prisbelönte journalisten och tidigare utrikeskorrespondenten Bengt Therner är död. Bengt Therner har varit korrespondent för Sveriges Radio i Afrika och Asien. Han rapporterade under sin karrär från ett 70-tal länder, bland annat från Sydafrika då Nelson Mandela släpptes från fängelset 1990.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Journalist Bengt Therner is dead",
+          "summary": "Award-winning journalist and former foreign correspondent Bengt Therner is dead. Bengt Therner was a Sveriges Radio correspondent in Africa and Asia. During his career he reported from some 70 countries, including from South Africa when Nelson Mandela was released from prison in 1990."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T21:15:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4eb153b16728",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/3B9y9e/journalisten-bengt-therner-ar-dod",
+          "published_at": "2026-12-10T21:31:54+01:00",
+          "sv": {
+            "title": "Journalisten Bengt Therner är död"
+          },
+          "en": {
+            "title": "Journalist Bengt Therner has died"
+          }
+        },
+        {
+          "id": "2a4eced5986b",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8334587a-a982-4335-b8cf-47073bb286d9",
+          "published_at": "2026-12-10T21:08:26+01:00",
+          "sv": {
+            "title": "Bengt Therner död"
+          },
+          "en": {
+            "title": "Bengt Therner dead"
+          }
+        },
+        {
+          "id": "895afdf1dbff",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9360465",
+          "published_at": "2026-12-10T20:59:00+01:00",
+          "sv": {
+            "title": "Journalisten Bengt Therner är död"
+          },
+          "en": {
+            "title": "Journalist Bengt Therner is dead"
+          }
+        }
+      ]
+    },
+    {
       "id": "4d4844ecc766",
       "source_count": 3,
       "sources": [
@@ -1866,6 +1954,69 @@
       ]
     },
     {
+      "id": "5c6725bb83d5",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-10T16:14:12+01:00",
+      "last_published_at": "2026-12-10T21:35:27+01:00",
+      "lead": {
+        "id": "5c6725bb83d5",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/stockholm-skarper-kraven-nya-bilar-ska-ga-pa-el",
+        "guid": "5331ffa4-cb00-4aec-a0d9-139604b2af0d",
+        "published_at": "2026-12-10T16:14:12+01:00",
+        "fetched_at": "2026-12-10T16:31:09+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/202cccc7-4f53-48df-a25a-1d3c1749ab4f.jpeg?width=600",
+        "sv": {
+          "title": "Stockholm skärper kraven – nya bilar ska gå på el",
+          "summary": "Stockholms stad inför en ny fordonspolicy där emissionsfria fordon blir norm vid alla nyinköp. Fokus läggs även på att köpa begagnat och att fordonen ska kunna fungera som mobila batterilager vid kris.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Stockholm tightens requirements – new cars must run on electricity",
+          "summary": "The City of Stockholm is introducing a new vehicle policy under which zero-emission vehicles become the norm for all new purchases. Focus is also placed on buying used vehicles and on vehicles being able to function as mobile battery storage in a crisis."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T16:31:14+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2906eeed9543",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/KLy0yE/stockholm-stads-krav-nya-bilar-ska-ga-pa-el",
+          "published_at": "2026-12-10T21:35:27+01:00",
+          "sv": {
+            "title": "Stockholm stads krav: Nya bilar ska gå på el"
+          },
+          "en": {
+            "title": "Stockholm city's demand: New cars must run on electricity"
+          }
+        },
+        {
+          "id": "5c6725bb83d5",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/stockholm-skarper-kraven-nya-bilar-ska-ga-pa-el",
+          "published_at": "2026-12-10T16:14:12+01:00",
+          "sv": {
+            "title": "Stockholm skärper kraven – nya bilar ska gå på el"
+          },
+          "en": {
+            "title": "Stockholm tightens requirements – new cars must run on electricity"
+          }
+        }
+      ]
+    },
+    {
       "id": "4e1f1dac165f",
       "source_count": 2,
       "sources": [
@@ -1924,68 +2075,6 @@
           },
           "en": {
             "title": "Gift cards crash – in the middle of the Christmas rush"
-          }
-        }
-      ]
-    },
-    {
-      "id": "895afdf1dbff",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-10T20:59:00+01:00",
-      "last_published_at": "2026-12-10T21:08:26+01:00",
-      "lead": {
-        "id": "895afdf1dbff",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9360465",
-        "guid": "rss:sr.se/article/9360465",
-        "published_at": "2026-12-10T20:59:00+01:00",
-        "fetched_at": "2026-12-10T21:15:43+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "Journalisten Bengt Therner är död",
-          "summary": "Den prisbelönte journalisten och tidigare utrikeskorrespondenten Bengt Therner är död. Bengt Therner har varit korrespondent för Sveriges Radio i Afrika och Asien. Han rapporterade under sin karrär från ett 70-tal länder, bland annat från Sydafrika då Nelson Mandela släpptes från fängelset 1990.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Journalist Bengt Therner is dead",
-          "summary": "Award-winning journalist and former foreign correspondent Bengt Therner is dead. Bengt Therner was a Sveriges Radio correspondent in Africa and Asia. During his career he reported from some 70 countries, including from South Africa when Nelson Mandela was released from prison in 1990."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T21:15:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2a4eced5986b",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8334587a-a982-4335-b8cf-47073bb286d9",
-          "published_at": "2026-12-10T21:08:26+01:00",
-          "sv": {
-            "title": "Bengt Therner död"
-          },
-          "en": {
-            "title": "Bengt Therner dead"
-          }
-        },
-        {
-          "id": "895afdf1dbff",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9360465",
-          "published_at": "2026-12-10T20:59:00+01:00",
-          "sv": {
-            "title": "Journalisten Bengt Therner är död"
-          },
-          "en": {
-            "title": "Journalist Bengt Therner is dead"
           }
         }
       ]
@@ -2443,69 +2532,6 @@
           },
           "en": {
             "title": "Stock market declines deepen in Stockholm and New York"
-          }
-        }
-      ]
-    },
-    {
-      "id": "86a9527fbd78",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-10T17:07:58+01:00",
-      "last_published_at": "2026-12-10T17:14:56+01:00",
-      "lead": {
-        "id": "86a9527fbd78",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/7PK2Qo/ukraina-godkanner-krigsbudget-for-2027",
-        "guid": "https://www.aftonbladet.se/nyheter/a/7PK2Qo/ukraina-godkanner-krigsbudget-for-2027?utm_medium=rss",
-        "published_at": "2026-12-10T17:07:58+01:00",
-        "fetched_at": "2026-12-10T17:15:43+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/2eed494f-65b8-3509-8b2e-c28371b09468?format=auto&s=050a2ff5be90b35e799f9d49555bd8a55c2bd311&w=1000",
-        "sv": {
-          "title": "Ukraina godkänner krigsbudget för 2027",
-          "summary": "Ukrainas parlament har godkänt en omfattande budget för nästa år, där omkring två tredjedelar är…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ukraine approves war budget for 2027",
-          "summary": "Ukraine's parliament has approved a comprehensive budget for next year, of which roughly two thirds are…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T17:15:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "83539da7b081",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/ukraina-godkanner-krigsbudget-for-2027",
-          "published_at": "2026-12-10T17:14:56+01:00",
-          "sv": {
-            "title": "Ukraina godkänner krigsbudget för 2027"
-          },
-          "en": {
-            "title": "Ukraine approves war budget for 2027"
-          }
-        },
-        {
-          "id": "86a9527fbd78",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/7PK2Qo/ukraina-godkanner-krigsbudget-for-2027",
-          "published_at": "2026-12-10T17:07:58+01:00",
-          "sv": {
-            "title": "Ukraina godkänner krigsbudget för 2027"
-          },
-          "en": {
-            "title": "Ukraine approves war budget for 2027"
           }
         }
       ]
