@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-10T11:01:39+01:00",
+  "generated_at": "2026-12-10T12:16:09+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4da5c9cc6e2d",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4GoUvgjMe9CX0DpC1WNoe/meteorologen-har-kommit-olycksnotiser-pa-loepande-band",
+      "guid": "4GoUvgjMe9CX0DpC1WNoe",
+      "published_at": "2026-12-10T12:07:19+01:00",
+      "fetched_at": "2026-12-10T12:15:53+01:00",
+      "category": "weather",
+      "feed_categories": [
+        "Inrikes"
+      ],
+      "sv": {
+        "title": "Meteorologen: ”Har kommit olycksnotiser på löpande band”",
+        "summary": "Det har inträffat flera trafikolyckor runtom i landet under torsdagsmorgonen. Enligt bärgare som TV4 Nyheterna pratat med har det varit rejält besvärligt i trafiken. I Skillingaryd stängdes E4 av efter dubbla olyckor och det finns ingen prognos för när vägen kan öppna igen.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Meteorologist: \"Accident reports coming in non-stop\"",
+        "summary": "Several traffic accidents have occurred across the country on Thursday morning. According to tow truck operators TV4 Nyheterna has spoken to, traffic has been seriously difficult. In Skillingaryd the E4 was closed after double accidents, and there is no forecast for when the road can reopen."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T12:16:02+01:00"
+      }
+    },
     {
       "id": "9420b8eaad2d",
       "schema_version": 1,
@@ -5741,35 +5770,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:19:34+01:00"
-      }
-    },
-    {
-      "id": "594164523cac",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1SxidOH03VLMtQmSLZp0qp/m-ledningen-foerbered-er-pa-extra-val-och-fika-med-c-och-sd",
-      "guid": "1SxidOH03VLMtQmSLZp0qp",
-      "published_at": "2026-12-02T10:55:22+01:00",
-      "fetched_at": "2026-12-02T11:01:20+01:00",
-      "category": "politics",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "M-ledningen: Förbered er på extra val – och fika med C och SD",
-        "summary": "Källor: Här är partitoppens uppmaning till medlemmarna • ”Redo att köra”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "M leadership: Prepare for snap election – and fika with C and SD",
-        "summary": "Sources: Here is the party leadership's call to members • \"Ready to drive\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:19:44+01:00"
       }
     }
   ]

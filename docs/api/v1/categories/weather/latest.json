@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-10T12:01:35+01:00",
-  "count": 142,
+  "generated_at": "2026-12-10T12:16:09+01:00",
+  "count": 144,
   "items": [
+    {
+      "id": "4da5c9cc6e2d",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4GoUvgjMe9CX0DpC1WNoe/meteorologen-har-kommit-olycksnotiser-pa-loepande-band",
+      "guid": "4GoUvgjMe9CX0DpC1WNoe",
+      "published_at": "2026-12-10T12:07:19+01:00",
+      "fetched_at": "2026-12-10T12:15:53+01:00",
+      "category": "weather",
+      "feed_categories": [
+        "Inrikes"
+      ],
+      "sv": {
+        "title": "Meteorologen: ”Har kommit olycksnotiser på löpande band”",
+        "summary": "Det har inträffat flera trafikolyckor runtom i landet under torsdagsmorgonen. Enligt bärgare som TV4 Nyheterna pratat med har det varit rejält besvärligt i trafiken. I Skillingaryd stängdes E4 av efter dubbla olyckor och det finns ingen prognos för när vägen kan öppna igen.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Meteorologist: \"Accident reports coming in non-stop\"",
+        "summary": "Several traffic accidents have occurred across the country on Thursday morning. According to tow truck operators TV4 Nyheterna has spoken to, traffic has been seriously difficult. In Skillingaryd the E4 was closed after double accidents, and there is no forecast for when the road can reopen."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T12:16:02+01:00"
+      }
+    },
     {
       "id": "2cf0232dbfc8",
       "schema_version": 1,
@@ -26,6 +55,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T12:01:32+01:00"
+      }
+    },
+    {
+      "id": "ab49552ca867",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/OyQxdk/stopp-pa-e4-efter-dubbla-olyckor",
+      "guid": "https://www.aftonbladet.se/nyheter/a/OyQxdk/stopp-pa-e4-efter-dubbla-olyckor?utm_medium=rss",
+      "published_at": "2026-12-10T09:39:18+01:00",
+      "fetched_at": "2026-12-10T12:15:53+01:00",
+      "category": "weather",
+      "image_url": "https://akamai.vgc.no/v2/images/d8df8af7-f32e-3e50-8c91-4141798305f1?format=auto&s=df76396c8fd5fd352a34784f71e4441ff4b00bce&w=1000",
+      "sv": {
+        "title": "Snö och halka ställer till det på flera håll",
+        "summary": "Flera trafikstopp efter halkan",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Snow and slush cause problems in several places",
+        "summary": "Several traffic stoppages after the slippery conditions"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T12:16:02+01:00"
       }
     },
     {

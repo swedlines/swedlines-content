@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:01:35+01:00",
+  "generated_at": "2026-12-10T12:16:09+01:00",
   "count": 30,
   "stories": [
     {
@@ -537,6 +537,95 @@
       ]
     },
     {
+      "id": "f82d8e376a91",
+      "source_count": 4,
+      "sources": [
+        "dn",
+        "aftonbladet",
+        "expressen",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-10T09:11:58+01:00",
+      "last_published_at": "2026-12-10T12:07:19+01:00",
+      "lead": {
+        "id": "f82d8e376a91",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sverige/flera-olyckor-pa-grund-av-sno-och-halka",
+        "guid": "https://www.dn.se/sverige/flera-olyckor-pa-grund-av-sno-och-halka/",
+        "published_at": "2026-12-10T09:11:58+01:00",
+        "fetched_at": "2026-12-10T09:15:40+01:00",
+        "category": "sweden",
+        "image_url": "https://static.bonniernews.se/ba/a40cfd15-17c3-43ed-924a-ecc73f0e4334.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Flera olyckor på grund av snö och halka",
+          "summary": "Trafikolyckor och köbildning – snön och halkan ställer till det på vägar runt om i landet. – Man får hålla koll på väglaget, säger Denny Josefsson vid Trafikverket.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Several accidents due to snow and icy roads",
+          "summary": "Traffic accidents and queues – snow and ice are causing problems on roads across the country. – You have to keep an eye on road conditions, says Denny Josefsson at the Transport Administration."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T09:15:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4da5c9cc6e2d",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/4GoUvgjMe9CX0DpC1WNoe/meteorologen-har-kommit-olycksnotiser-pa-loepande-band",
+          "published_at": "2026-12-10T12:07:19+01:00",
+          "sv": {
+            "title": "Meteorologen: ”Har kommit olycksnotiser på löpande band”"
+          },
+          "en": {
+            "title": "Meteorologist: \"Accident reports coming in non-stop\""
+          }
+        },
+        {
+          "id": "2cf0232dbfc8",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/vader/halt-pa-vagarna-manga-olyckor-runtom-i-landet",
+          "published_at": "2026-12-10T11:46:32+01:00",
+          "sv": {
+            "title": "Halt på vägarna – många olyckor runtom i landet"
+          },
+          "en": {
+            "title": "Roads at a standstill – many accidents across the country"
+          }
+        },
+        {
+          "id": "ab49552ca867",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/OyQxdk/stopp-pa-e4-efter-dubbla-olyckor",
+          "published_at": "2026-12-10T09:39:18+01:00",
+          "sv": {
+            "title": "Snö och halka ställer till det på flera håll"
+          },
+          "en": {
+            "title": "Snow and slush cause problems in several places"
+          }
+        },
+        {
+          "id": "f82d8e376a91",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/flera-olyckor-pa-grund-av-sno-och-halka",
+          "published_at": "2026-12-10T09:11:58+01:00",
+          "sv": {
+            "title": "Flera olyckor på grund av snö och halka"
+          },
+          "en": {
+            "title": "Several accidents due to snow and icy roads"
+          }
+        }
+      ]
+    },
+    {
       "id": "0ec49ec2df5c",
       "source_count": 4,
       "sources": [
@@ -621,6 +710,169 @@
           },
           "en": {
             "title": "Putin: Will increase military presence in Kaliningrad"
+          }
+        }
+      ]
+    },
+    {
+      "id": "97c5b60136dc",
+      "source_count": 3,
+      "sources": [
+        "dn",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-10T10:42:30+01:00",
+      "last_published_at": "2026-12-10T12:08:49+01:00",
+      "lead": {
+        "id": "97c5b60136dc",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/ekonomi/presentkortshaveri-i-julruschen-manga-butiker-drabbade-frustration-och-besvikelse",
+        "guid": "https://www.dn.se/ekonomi/presentkortshaveri-i-julruschen-manga-butiker-drabbade-frustration-och-besvikelse/",
+        "published_at": "2026-12-10T10:42:30+01:00",
+        "fetched_at": "2026-12-10T10:45:51+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/8c8f5b0b-a545-4441-a124-a440c58935e9.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Presentkortshaveri i julruschen – många butiker drabbade: ”Frustration och besvikelse”",
+          "summary": "Mitt i julhandel har en it-attack satt stopp för presentkort hos mängder av butiker. Över en vecka har systemet legat nere och leverantören kan inte säga när det hela väntas vara löst.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Gift card outage during Christmas rush – many shops affected: \"Frustration and disappointment\"",
+          "summary": "In the middle of the Christmas shopping season, an IT attack has halted gift cards at numerous shops. The system has been down for over a week, and the supplier cannot say when the problem is expected to be resolved."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T10:46:01+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b798fb6a1580",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/presentkortshaveri-drabbar-butiker-i-julhandeln",
+          "published_at": "2026-12-10T12:08:49+01:00",
+          "sv": {
+            "title": "Presentkortshaveri drabbar butiker i julhandeln"
+          },
+          "en": {
+            "title": "Gift card glitch hits shops during Christmas shopping"
+          }
+        },
+        {
+          "id": "053437aa94a1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/3B9nPq/presentkortshaveri-drabbar-butiker-i-julhandeln",
+          "published_at": "2026-12-10T12:05:08+01:00",
+          "sv": {
+            "title": "Presentkortshaveri drabbar butiker före jul"
+          },
+          "en": {
+            "title": "Gift card glitch hits shops before Christmas"
+          }
+        },
+        {
+          "id": "97c5b60136dc",
+          "source": "dn",
+          "url": "https://www.dn.se/ekonomi/presentkortshaveri-i-julruschen-manga-butiker-drabbade-frustration-och-besvikelse",
+          "published_at": "2026-12-10T10:42:30+01:00",
+          "sv": {
+            "title": "Presentkortshaveri i julruschen – många butiker drabbade: ”Frustration och besvikelse”"
+          },
+          "en": {
+            "title": "Gift card outage during Christmas rush – many shops affected: \"Frustration and disappointment\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "ae943463309f",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "svt",
+        "gp"
+      ],
+      "first_published_at": "2026-12-10T06:00:00+01:00",
+      "last_published_at": "2026-12-10T12:03:00+01:00",
+      "lead": {
+        "id": "ae943463309f",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9357491",
+        "guid": "rss:sr.se/article/9357491",
+        "published_at": "2026-12-10T06:00:00+01:00",
+        "fetched_at": "2026-12-10T06:15:50+01:00",
+        "category": "world",
+        "sv": {
+          "title": "CIA-utpekad för vapensmuggling till Saddam Hussein blev svensk medborgare",
+          "summary": "En känd syrisk affärsman, som av CIA pekats ut för att ha haft en ledande roll i vapensmuggling till Iraks förre diktator Saddam Hussein, har fått svenskt medborgarskap. Det kan P1-programmet Kaliber avslöja.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "CIA-named arms smuggler to Saddam Hussein becomes Swedish citizen",
+          "summary": "A well-known Syrian businessman, who was named by the CIA as having played a leading role in arms smuggling to Iraq's former dictator Saddam Hussein, has been granted Swedish citizenship. The P1 programme Kaliber can reveal this."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T06:16:13+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a1c03415cd34",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357498",
+          "published_at": "2026-12-10T12:03:00+01:00",
+          "sv": {
+            "title": "Assad-koppling var känd av polisen – fick ändå medborgarskap"
+          },
+          "en": {
+            "title": "Assad link was known to police – still granted citizenship"
+          }
+        },
+        {
+          "id": "e77b6d7f6284",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/kaliber-avslojar-syrisk-vapensmugglare-har-fatt-svenskt-medborgarskap.f9ab1161-7606-5be4-a56e-462a23a70558",
+          "published_at": "2026-12-10T06:48:46+01:00",
+          "sv": {
+            "title": "Syrisk vapensmugglare fick svenskt pass"
+          },
+          "en": {
+            "title": "Syrian arms smuggler was given Swedish passport"
+          }
+        },
+        {
+          "id": "1803f2115e61",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/utpekad-av-cia-men-fick-anda-svenskt-medborgarskap",
+          "published_at": "2026-12-10T06:04:32+01:00",
+          "sv": {
+            "title": "Utpekad av CIA – men fick ändå svenskt medborgarskap"
+          },
+          "en": {
+            "title": "Named by CIA – yet still got Swedish citizenship"
+          }
+        },
+        {
+          "id": "ae943463309f",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9357491",
+          "published_at": "2026-12-10T06:00:00+01:00",
+          "sv": {
+            "title": "CIA-utpekad för vapensmuggling till Saddam Hussein blev svensk medborgare"
+          },
+          "en": {
+            "title": "CIA-named arms smuggler to Saddam Hussein becomes Swedish citizen"
           }
         }
       ]
@@ -1532,81 +1784,6 @@
       ]
     },
     {
-      "id": "ae943463309f",
-      "source_count": 3,
-      "sources": [
-        "sr",
-        "svt",
-        "gp"
-      ],
-      "first_published_at": "2026-12-10T06:00:00+01:00",
-      "last_published_at": "2026-12-10T06:48:46+01:00",
-      "lead": {
-        "id": "ae943463309f",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9357491",
-        "guid": "rss:sr.se/article/9357491",
-        "published_at": "2026-12-10T06:00:00+01:00",
-        "fetched_at": "2026-12-10T06:15:50+01:00",
-        "category": "world",
-        "sv": {
-          "title": "CIA-utpekad för vapensmuggling till Saddam Hussein blev svensk medborgare",
-          "summary": "En känd syrisk affärsman, som av CIA pekats ut för att ha haft en ledande roll i vapensmuggling till Iraks förre diktator Saddam Hussein, har fått svenskt medborgarskap. Det kan P1-programmet Kaliber avslöja.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "CIA-named arms smuggler to Saddam Hussein becomes Swedish citizen",
-          "summary": "A well-known Syrian businessman, who was named by the CIA as having played a leading role in arms smuggling to Iraq's former dictator Saddam Hussein, has been granted Swedish citizenship. The P1 programme Kaliber can reveal this."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T06:16:13+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e77b6d7f6284",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/varlden/kaliber-avslojar-syrisk-vapensmugglare-har-fatt-svenskt-medborgarskap.f9ab1161-7606-5be4-a56e-462a23a70558",
-          "published_at": "2026-12-10T06:48:46+01:00",
-          "sv": {
-            "title": "Syrisk vapensmugglare fick svenskt pass"
-          },
-          "en": {
-            "title": "Syrian arms smuggler was given Swedish passport"
-          }
-        },
-        {
-          "id": "1803f2115e61",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/utpekad-av-cia-men-fick-anda-svenskt-medborgarskap",
-          "published_at": "2026-12-10T06:04:32+01:00",
-          "sv": {
-            "title": "Utpekad av CIA – men fick ändå svenskt medborgarskap"
-          },
-          "en": {
-            "title": "Named by CIA – yet still got Swedish citizenship"
-          }
-        },
-        {
-          "id": "ae943463309f",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9357491",
-          "published_at": "2026-12-10T06:00:00+01:00",
-          "sv": {
-            "title": "CIA-utpekad för vapensmuggling till Saddam Hussein blev svensk medborgare"
-          },
-          "en": {
-            "title": "CIA-named arms smuggler to Saddam Hussein becomes Swedish citizen"
-          }
-        }
-      ]
-    },
-    {
       "id": "4466b51c4b72",
       "source_count": 3,
       "sources": [
@@ -1683,64 +1860,64 @@
       ]
     },
     {
-      "id": "f82d8e376a91",
+      "id": "72195b575d62",
       "source_count": 2,
       "sources": [
-        "dn",
-        "expressen"
+        "svd",
+        "sydsvenskan"
       ],
-      "first_published_at": "2026-12-10T09:11:58+01:00",
-      "last_published_at": "2026-12-10T11:46:32+01:00",
+      "first_published_at": "2026-12-10T12:01:59+01:00",
+      "last_published_at": "2026-12-10T12:13:00+01:00",
       "lead": {
-        "id": "f82d8e376a91",
+        "id": "72195b575d62",
         "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sverige/flera-olyckor-pa-grund-av-sno-och-halka",
-        "guid": "https://www.dn.se/sverige/flera-olyckor-pa-grund-av-sno-och-halka/",
-        "published_at": "2026-12-10T09:11:58+01:00",
-        "fetched_at": "2026-12-10T09:15:40+01:00",
-        "category": "sweden",
-        "image_url": "https://static.bonniernews.se/ba/a40cfd15-17c3-43ed-924a-ecc73f0e4334.jpeg?io=1&width=1000",
+        "source": "svd",
+        "url": "https://www.svd.se/a/OyQVWq/ministern-inga-nya-besked-om-sankt-elskatt",
+        "guid": "https://www.svd.se/a/OyQVWq/ministern-inga-nya-besked-om-sankt-elskatt?utm_medium=rss",
+        "published_at": "2026-12-10T12:01:59+01:00",
+        "fetched_at": "2026-12-10T12:15:52+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/45b5a040-4077-347f-8942-05704ba5e098?format=auto&s=5bd38327c5149ec05a1fadd5fec76e3bc0adff40&w=1000",
         "sv": {
-          "title": "Flera olyckor på grund av snö och halka",
-          "summary": "Trafikolyckor och köbildning – snön och halkan ställer till det på vägar runt om i landet. – Man får hålla koll på väglaget, säger Denny Josefsson vid Trafikverket.",
+          "title": "Ministern: Inga nya besked om sänkt elskatt",
+          "summary": "Regeringen hoppas fortfarande få klartecken från EU om att använda flaskhalsintäkter till elstöd.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Several accidents due to snow and icy roads",
-          "summary": "Traffic accidents and queues – snow and ice are causing problems on roads across the country. – You have to keep an eye on road conditions, says Denny Josefsson at the Transport Administration."
+          "title": "Minister: No new word yet on cut in electricity tax",
+          "summary": "The government still hopes to get the green light from the EU to use congestion income for electricity support."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T09:15:50+01:00"
+          "translated_at": "2026-12-10T12:16:02+01:00"
         }
       },
       "items": [
         {
-          "id": "2cf0232dbfc8",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/vader/halt-pa-vagarna-manga-olyckor-runtom-i-landet",
-          "published_at": "2026-12-10T11:46:32+01:00",
+          "id": "23934bca0c47",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/ministern-inga-nya-besked-om-sankt-elskatt",
+          "published_at": "2026-12-10T12:13:00+01:00",
           "sv": {
-            "title": "Halt på vägarna – många olyckor runtom i landet"
+            "title": "Ministern: Inga nya besked om sänkt elskatt"
           },
           "en": {
-            "title": "Roads at a standstill – many accidents across the country"
+            "title": "Minister: No new word yet on cut in electricity tax"
           }
         },
         {
-          "id": "f82d8e376a91",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/flera-olyckor-pa-grund-av-sno-och-halka",
-          "published_at": "2026-12-10T09:11:58+01:00",
+          "id": "72195b575d62",
+          "source": "svd",
+          "url": "https://www.svd.se/a/OyQVWq/ministern-inga-nya-besked-om-sankt-elskatt",
+          "published_at": "2026-12-10T12:01:59+01:00",
           "sv": {
-            "title": "Flera olyckor på grund av snö och halka"
+            "title": "Ministern: Inga nya besked om sänkt elskatt"
           },
           "en": {
-            "title": "Several accidents due to snow and icy roads"
+            "title": "Minister: No new word yet on cut in electricity tax"
           }
         }
       ]
@@ -2407,131 +2584,6 @@
           },
           "en": {
             "title": "Record shark tagged off the US"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e6f3c6fd0b2d",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-10T03:50:10+01:00",
-      "last_published_at": "2026-12-10T05:37:47+01:00",
-      "lead": {
-        "id": "e6f3c6fd0b2d",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/z0goWw/bedrageriharva-pa-icas-lager-lurades-pa-miljoner",
-        "guid": "https://www.aftonbladet.se/nyheter/a/z0goWw/bedrageriharva-pa-icas-lager-lurades-pa-miljoner?utm_medium=rss",
-        "published_at": "2026-12-10T03:50:10+01:00",
-        "fetched_at": "2026-12-10T04:01:21+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/e7545d19-b766-3351-bb6d-dece1fbf42a7?format=auto&s=6b6b41dd7b0cb5adc517375497760fb246777ee6&w=1000",
-        "sv": {
-          "title": "Bedrägerihärva på Icas lager – lurades på miljoner",
-          "summary": "Åtta personer åtalas misstänks för att ha lurat Ica på över 3,7 miljoner, rapporterar VLT.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Fraud Scheme at Ica Warehouse – Duped Out of Millions",
-          "summary": "Eight people are charged, suspected of having duped Ica out of over 3.7 million, VLT reports."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T04:01:27+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "fe4d342f2212",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/bedrageriharva-pa-icas-lager-lurades-pa-miljoner",
-          "published_at": "2026-12-10T05:37:47+01:00",
-          "sv": {
-            "title": "Bedrägerihärva på Icas lager – lurades på miljoner"
-          },
-          "en": {
-            "title": "Fraud case at Ica's warehouse – duped out of millions"
-          }
-        },
-        {
-          "id": "e6f3c6fd0b2d",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/z0goWw/bedrageriharva-pa-icas-lager-lurades-pa-miljoner",
-          "published_at": "2026-12-10T03:50:10+01:00",
-          "sv": {
-            "title": "Bedrägerihärva på Icas lager – lurades på miljoner"
-          },
-          "en": {
-            "title": "Fraud Scheme at Ica Warehouse – Duped Out of Millions"
-          }
-        }
-      ]
-    },
-    {
-      "id": "923b85966505",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sr"
-      ],
-      "first_published_at": "2026-12-10T04:21:42+01:00",
-      "last_published_at": "2026-12-10T04:44:00+01:00",
-      "lead": {
-        "id": "923b85966505",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/bknl93/bevisrojande-krokodiler-beslagtagna",
-        "guid": "https://www.aftonbladet.se/nyheter/a/bknl93/bevisrojande-krokodiler-beslagtagna?utm_medium=rss",
-        "published_at": "2026-12-10T04:21:42+01:00",
-        "fetched_at": "2026-12-10T04:31:06+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Bevisröjande krokodiler beslagtagna",
-          "summary": "Ett tiotal krokodiler som misstänks ha använts till att få våldsoffer att ”försvinna” har…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Evidence-destroying crocodiles seized",
-          "summary": "About ten crocodiles suspected of having been used to make violence victims \"disappear\" have…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T04:31:12+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0360c3e53d9b",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9359664",
-          "published_at": "2026-12-10T04:44:00+01:00",
-          "sv": {
-            "title": "Misstanken: Krokodiler fick gängens offer att ”försvinna”"
-          },
-          "en": {
-            "title": "Suspicion: Crocodiles made gang victims \"disappear\""
-          }
-        },
-        {
-          "id": "923b85966505",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/bknl93/bevisrojande-krokodiler-beslagtagna",
-          "published_at": "2026-12-10T04:21:42+01:00",
-          "sv": {
-            "title": "Bevisröjande krokodiler beslagtagna"
-          },
-          "en": {
-            "title": "Evidence-destroying crocodiles seized"
           }
         }
       ]
