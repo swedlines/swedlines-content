@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T14:31:17+01:00",
+  "generated_at": "2026-12-10T15:01:41+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3cfec7016668",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/familj/minnesord-om-marianne-egberg",
+      "guid": "60e39d62-3437-4538-8d6b-26a8ff84ac8c",
+      "published_at": "2026-12-10T15:00:00+01:00",
+      "fetched_at": "2026-12-10T15:01:23+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Minnesord om Marianne Egberg",
+        "summary": "Specialistläkaren Marianne Egberg, Skegrie, avled den 19 november i en ålder av 80 år. Närmast sörjande är dottern Maria, syster, syskonbarn samt övrig släkt och vänner.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "In memory of Marianne Egberg",
+        "summary": "Specialist physician Marianne Egberg, Skegrie, passed away on 19 November at the age of 80. Survivors include daughter Maria, sister, nephews and nieces, and other relatives and friends."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T15:01:34+01:00"
+      }
+    },
     {
       "id": "3b0c1a454623",
       "schema_version": 1,
@@ -5457,42 +5483,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-01T06:01:36+01:00"
-      }
-    },
-    {
-      "id": "c7d24471cb47",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/asikt-och-debatt/debatt/oansvarigt-att-lara-barn-att-socker-ar-farligt-lat-barnen-baka-lussebullar.6c3c9b36-37f5-5933-99b5-645da9a6ba74",
-      "guid": "6c3c9b36-37f5-5933-99b5-645da9a6ba74",
-      "published_at": "2026-12-01T05:00:00+01:00",
-      "fetched_at": "2026-12-01T05:31:15+01:00",
-      "category": "other",
-      "feed_categories": [
-        "Debatt",
-        "Tagg: Matvanor",
-        "Tagg: Lussekatten",
-        "Tagg: Bullar",
-        "Tagg: Förskola",
-        "Tagg: Socker",
-        "Tagg: Ätstörning"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/b49607c2-f353-3f81-8d9e-a02e09b56e15",
-      "sv": {
-        "title": "Låt barnen baka lussebullar – hälsa handlar inte om förbud",
-        "summary": "Vi behöver lära våra barn att hälsosamma matvanor också rymmer njutning, traditioner och festliga tillfällen, skriver Petra Kindlund.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Let the children bake Lucia buns – health is not about prohibitions",
-        "summary": "We need to teach our children that healthy eating habits can also include enjoyment, traditions and festive occasions, writes Petra Kindlund."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-01T05:31:20+01:00"
       }
     }
   ]
