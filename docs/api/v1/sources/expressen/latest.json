@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T07:15:59+01:00",
+  "generated_at": "2026-12-10T07:31:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8311789b279f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6ce3de59-18ca-4a0f-918b-576f8935165d",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6ce3de59-18ca-4a0f-918b-576f8935165d",
+      "published_at": "2026-12-10T07:20:27+01:00",
+      "fetched_at": "2026-12-10T07:31:12+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man död efter brand",
+        "summary": "Misstänkt mordbrand i Västerås",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man dies after fire",
+        "summary": "Suspected arson in Västerås"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T07:31:18+01:00"
+      }
+    },
     {
       "id": "547580e9e760",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T23:01:07+01:00"
-      }
-    },
-    {
-      "id": "658e3bda393c",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/kronikorer/arne-lapidus/maktskiftet-i-israel-inte-klart-trots-eisenkots-besked",
-      "guid": "https://www.expressen.se/kronikorer/arne-lapidus/maktskiftet-i-israel-inte-klart-trots-eisenkots-besked/",
-      "published_at": "2026-12-06T22:42:13+01:00",
-      "fetched_at": "2026-12-06T22:45:41+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Maktskiftet i Israel inte klart – trots Eisenkots besked",
-        "summary": "Han är raka motsatsen till Benjamin Netanyahu ­och kan just därför bli Israels nye ledare. Den gamle generalen Gadi Eisenkot är lågmäld och saknar utstrålning, egenskaper som många israeler söker hos sin ledare efter många turbulenta år.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Power shift in Israel not yet clear – despite Eisenkot's announcement",
-        "summary": "He is the exact opposite of Benjamin Netanyahu and may therefore become Israel's new leader. The old general Gadi Eisenkot is low-key and lacks charisma, qualities many Israelis seek in their leader after many turbulent years."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T22:45:50+01:00"
       }
     }
   ]
