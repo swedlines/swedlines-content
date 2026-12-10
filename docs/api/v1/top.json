@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:01:35+01:00",
+  "generated_at": "2026-12-10T20:15:59+01:00",
   "count": 30,
   "stories": [
     {
@@ -1996,81 +1996,6 @@
       ]
     },
     {
-      "id": "691bd27a0078",
-      "source_count": 3,
-      "sources": [
-        "sr",
-        "di",
-        "svd"
-      ],
-      "first_published_at": "2026-12-10T01:03:00+01:00",
-      "last_published_at": "2026-12-10T08:13:25+01:00",
-      "lead": {
-        "id": "691bd27a0078",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9359656",
-        "guid": "rss:sr.se/article/9359656",
-        "published_at": "2026-12-10T01:03:00+01:00",
-        "fetched_at": "2026-12-10T01:15:40+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Jensen Huangs nya lön: En dollar",
-          "summary": "I USA har Jensen Huang fått en rejäl lönesänkning efter att han kommit tillbaka som vd för chiptillverkaren Nvidia. Fram till slutet av räkenskapsåret 2028 är Huangs årliga grundlön en dollar, rapporterar Reuters.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Jensen Huang's new salary: One dollar",
-          "summary": "In the US, Jensen Huang has received a drastic salary cut after returning as CEO of chipmaker Nvidia. Until the end of fiscal year 2028, Huang's annual base salary is one dollar, reports Reuters."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T01:15:45+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "7dd5499c4d4c",
-          "source": "svd",
-          "url": "https://www.svd.se/a/GPaW3B/ny-rapport-huangs-lon-sanks-till-1-dollar",
-          "published_at": "2026-12-10T08:13:25+01:00",
-          "sv": {
-            "title": "Ny rapport - Huangs lön sänks till 1 dollar"
-          },
-          "en": {
-            "title": "New report - Huang's salary cut to 1 dollar"
-          }
-        },
-        {
-          "id": "529e491d30db",
-          "source": "di",
-          "url": "https://www.di.se/live/jensen-huangs-nya-arslon-1-dollar",
-          "published_at": "2026-12-10T05:43:36+01:00",
-          "sv": {
-            "title": "Jensen Huangs nya årslön: 1 dollar"
-          },
-          "en": {
-            "title": "Jensen Huang's new annual salary: 1 dollar"
-          }
-        },
-        {
-          "id": "691bd27a0078",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9359656",
-          "published_at": "2026-12-10T01:03:00+01:00",
-          "sv": {
-            "title": "Jensen Huangs nya lön: En dollar"
-          },
-          "en": {
-            "title": "Jensen Huang's new salary: One dollar"
-          }
-        }
-      ]
-    },
-    {
       "id": "c264c303badd",
       "source_count": 2,
       "sources": [
@@ -2531,6 +2456,65 @@
           },
           "en": {
             "title": "New Parliamentary Ombudsman criticism of Migration Agency case handling"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4cb0d7adc447",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "sr"
+      ],
+      "first_published_at": "2026-12-10T15:35:23+01:00",
+      "last_published_at": "2026-12-10T15:40:00+01:00",
+      "lead": {
+        "id": "4cb0d7adc447",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81030",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81030&utm_medium=rss",
+        "published_at": "2026-12-10T15:35:23+01:00",
+        "fetched_at": "2026-12-10T15:45:49+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "David Druid sjukskriven på obestämd tid"
+        },
+        "en": {
+          "title": "David Druid on sick leave for an indefinite period"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T15:45:56+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ac6a6adf6c91",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9360238",
+          "published_at": "2026-12-10T15:40:00+01:00",
+          "sv": {
+            "title": "David Druid sjukskriven på ”obestämd tid”"
+          },
+          "en": {
+            "title": "David Druid on sick leave for an \"indefinite period\""
+          }
+        },
+        {
+          "id": "4cb0d7adc447",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81030",
+          "published_at": "2026-12-10T15:35:23+01:00",
+          "sv": {
+            "title": "David Druid sjukskriven på obestämd tid"
+          },
+          "en": {
+            "title": "David Druid on sick leave for an indefinite period"
           }
         }
       ]
