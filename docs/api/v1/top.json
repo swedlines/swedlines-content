@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:01:41+01:00",
+  "generated_at": "2026-12-10T15:15:57+01:00",
   "count": 30,
   "stories": [
     {
@@ -1095,6 +1095,94 @@
       ]
     },
     {
+      "id": "c816e64c2add",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-10T07:45:11+01:00",
+      "last_published_at": "2026-12-10T14:48:10+01:00",
+      "lead": {
+        "id": "c816e64c2add",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/oMArv0/nobel-det-har-hander-i-dag",
+        "guid": "https://www.aftonbladet.se/nyheter/a/oMArv0/nobel-det-har-hander-i-dag?utm_medium=rss",
+        "published_at": "2026-12-10T07:45:11+01:00",
+        "fetched_at": "2026-12-10T08:01:28+01:00",
+        "category": "culture",
+        "image_url": "https://akamai.vgc.no/v2/images/3ea628e0-4d56-31f2-b6e7-6cd28cab7a75?format=auto&s=66fa2c0ecf4542c90bd267f98f45ad945aef068b&w=1000",
+        "sv": {
+          "title": "Nobel: Det här händer i dag",
+          "summary": "Årets pampigaste dag är här. Här är hållpunkterna för prisutdelningen och ”festernas fest”.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Nobel: What happens today",
+          "summary": "This year's most lavish day is here. Here are the highlights of the prize ceremony and “the party of parties”."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T08:01:43+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a543019dd5ee",
+          "source": "svd",
+          "url": "https://www.svd.se/a/nLAqom/stan-har-grus-redo-pa-snoig-nobelkvall",
+          "published_at": "2026-12-10T14:48:10+01:00",
+          "sv": {
+            "title": "Senaste nytt om Nobelfesten"
+          },
+          "en": {
+            "title": "Latest news on the Nobel banquet"
+          }
+        },
+        {
+          "id": "f72405e544aa",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/nobelfesten-2026-det-har-hander-i-dag",
+          "published_at": "2026-12-10T07:51:24+01:00",
+          "sv": {
+            "title": "Nobelfesten 2026: Det här händer i dag"
+          },
+          "en": {
+            "title": "The Nobel Festivities 2026: What happens today"
+          }
+        },
+        {
+          "id": "5e4a1fd639ce",
+          "source": "svd",
+          "url": "https://www.svd.se/a/2vd6Pr/nobel-det-har-hander-i-dag",
+          "published_at": "2026-12-10T07:45:12+01:00",
+          "sv": {
+            "title": "Nobel: Det här händer i dag"
+          },
+          "en": {
+            "title": "Nobel: What happens today"
+          }
+        },
+        {
+          "id": "c816e64c2add",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/oMArv0/nobel-det-har-hander-i-dag",
+          "published_at": "2026-12-10T07:45:11+01:00",
+          "sv": {
+            "title": "Nobel: Det här händer i dag"
+          },
+          "en": {
+            "title": "Nobel: What happens today"
+          }
+        }
+      ]
+    },
+    {
       "id": "719379a120c2",
       "source_count": 3,
       "sources": [
@@ -1925,82 +2013,6 @@
       ]
     },
     {
-      "id": "c816e64c2add",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-10T07:45:11+01:00",
-      "last_published_at": "2026-12-10T07:51:24+01:00",
-      "lead": {
-        "id": "c816e64c2add",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/oMArv0/nobel-det-har-hander-i-dag",
-        "guid": "https://www.aftonbladet.se/nyheter/a/oMArv0/nobel-det-har-hander-i-dag?utm_medium=rss",
-        "published_at": "2026-12-10T07:45:11+01:00",
-        "fetched_at": "2026-12-10T08:01:28+01:00",
-        "category": "culture",
-        "image_url": "https://akamai.vgc.no/v2/images/3ea628e0-4d56-31f2-b6e7-6cd28cab7a75?format=auto&s=66fa2c0ecf4542c90bd267f98f45ad945aef068b&w=1000",
-        "sv": {
-          "title": "Nobel: Det här händer i dag",
-          "summary": "Årets pampigaste dag är här. Här är hållpunkterna för prisutdelningen och ”festernas fest”.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Nobel: What happens today",
-          "summary": "This year's most lavish day is here. Here are the highlights of the prize ceremony and “the party of parties”."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T08:01:43+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f72405e544aa",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/nobelfesten-2026-det-har-hander-i-dag",
-          "published_at": "2026-12-10T07:51:24+01:00",
-          "sv": {
-            "title": "Nobelfesten 2026: Det här händer i dag"
-          },
-          "en": {
-            "title": "The Nobel Festivities 2026: What happens today"
-          }
-        },
-        {
-          "id": "5e4a1fd639ce",
-          "source": "svd",
-          "url": "https://www.svd.se/a/2vd6Pr/nobel-det-har-hander-i-dag",
-          "published_at": "2026-12-10T07:45:12+01:00",
-          "sv": {
-            "title": "Nobel: Det här händer i dag"
-          },
-          "en": {
-            "title": "Nobel: What happens today"
-          }
-        },
-        {
-          "id": "c816e64c2add",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/oMArv0/nobel-det-har-hander-i-dag",
-          "published_at": "2026-12-10T07:45:11+01:00",
-          "sv": {
-            "title": "Nobel: Det här händer i dag"
-          },
-          "en": {
-            "title": "Nobel: What happens today"
-          }
-        }
-      ]
-    },
-    {
       "id": "1479bb33c73f",
       "source_count": 3,
       "sources": [
@@ -2072,6 +2084,69 @@
           },
           "en": {
             "title": "Snow storm: Red traffic warning in Västerås"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c39e8fee84d7",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-10T14:40:53+01:00",
+      "last_published_at": "2026-12-10T15:07:47+01:00",
+      "lead": {
+        "id": "c39e8fee84d7",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/mounjaro-passerar-3-miljarder-kronor-i-forsaljning",
+        "guid": "fcb0a221-dbf8-4347-8e84-949a20c37db5",
+        "published_at": "2026-12-10T14:40:53+01:00",
+        "fetched_at": "2026-12-10T14:45:48+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/c8213a68-c3f7-45d7-9aa7-27a8ed648b42.jpeg?width=600",
+        "sv": {
+          "title": "Mounjaro passerar 3 miljarder kronor i försäljning",
+          "summary": "I september blev obesitasläkemedlet Mounjaro (tirzepatid) det första läkemedlet att sälja för mer än 2 miljarder kronor under ett år i Sverige. För några dagar sedan passerades gränsen 3 miljarder kronor, skriver Di:s systertidning Dagens Medicin.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Mounjaro passes SEK 3 billion in sales",
+          "summary": "In September, the obesity drug Mounjaro (tirzepatide) became the first medicine to sell for more than SEK 2 billion in one year in Sweden. A few days ago the SEK 3 billion mark was passed, according to Dagens Medicin, sister publication of Di."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T14:45:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "116b15c627df",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0gmGb/mounjaro-slar-forsaljningsrekord-i-sverige",
+          "published_at": "2026-12-10T15:07:47+01:00",
+          "sv": {
+            "title": "Mounjaro slår försäljningsrekord i Sverige"
+          },
+          "en": {
+            "title": "Mounjaro sets sales record in Sweden"
+          }
+        },
+        {
+          "id": "c39e8fee84d7",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/mounjaro-passerar-3-miljarder-kronor-i-forsaljning",
+          "published_at": "2026-12-10T14:40:53+01:00",
+          "sv": {
+            "title": "Mounjaro passerar 3 miljarder kronor i försäljning"
+          },
+          "en": {
+            "title": "Mounjaro passes SEK 3 billion in sales"
           }
         }
       ]
@@ -2586,69 +2661,6 @@
           },
           "en": {
             "title": "Gotland ferries cancelled as gale sweeps across the Baltic Sea"
-          }
-        }
-      ]
-    },
-    {
-      "id": "892cecf6602f",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-10T13:17:32+01:00",
-      "last_published_at": "2026-12-10T13:32:49+01:00",
-      "lead": {
-        "id": "892cecf6602f",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/dataintrang-hos-modebolag",
-        "guid": "59f8c309-9855-4cb4-a2cf-86c062248397",
-        "published_at": "2026-12-10T13:17:32+01:00",
-        "fetched_at": "2026-12-10T13:31:05+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/5959aee7-9524-4f1f-89a6-71e82a051ce1.jpg?width=600",
-        "sv": {
-          "title": "Dataintrång hos modebolag",
-          "summary": "Ett dataintrång har skett mot modeföretaget Gudrun Sjödén. Kunduppgifter har hämtats från bolagets e-handelsplattform.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Data breach at fashion company",
-          "summary": "A data breach has occurred at the fashion company Gudrun Sjödén. Customer data has been taken from the company's e-commerce platform."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T13:31:12+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f333adc46b9c",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/dataintrang-hos-modeforetag",
-          "published_at": "2026-12-10T13:32:49+01:00",
-          "sv": {
-            "title": "Dataintrång hos modeföretag"
-          },
-          "en": {
-            "title": "Data breach at fashion company"
-          }
-        },
-        {
-          "id": "892cecf6602f",
-          "source": "di",
-          "url": "https://www.di.se/live/dataintrang-hos-modebolag",
-          "published_at": "2026-12-10T13:17:32+01:00",
-          "sv": {
-            "title": "Dataintrång hos modebolag"
-          },
-          "en": {
-            "title": "Data breach at fashion company"
           }
         }
       ]
