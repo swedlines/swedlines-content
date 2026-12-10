@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T19:46:06+01:00",
+  "generated_at": "2026-12-10T20:01:35+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0cd29826f627",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f982c76b-9160-42e8-ab57-2e26e9cb08fd",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f982c76b-9160-42e8-ab57-2e26e9cb08fd",
+      "published_at": "2026-12-10T19:55:30+01:00",
+      "fetched_at": "2026-12-10T20:01:22+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Person i vattnet",
+        "summary": "Räddningsinsats i centrala Stockholm",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Person in the water",
+        "summary": "Rescue operation in central Stockholm"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T20:01:30+01:00"
+      }
+    },
     {
       "id": "284118fc26c4",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-07T15:45:52+01:00"
-      }
-    },
-    {
-      "id": "59b6cd81738c",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=01f69e95-d7f8-4c46-87a2-e705437fde14",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=01f69e95-d7f8-4c46-87a2-e705437fde14",
-      "published_at": "2026-12-07T15:24:32+01:00",
-      "fetched_at": "2026-12-07T15:31:00+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "E6 avstängd i båda riktningar",
-        "summary": "Olycka utanför Strömstad",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "E6 closed in both directions",
-        "summary": "Accident outside Strömstad"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T15:31:06+01:00"
       }
     }
   ]
