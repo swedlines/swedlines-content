@@ -1,7 +1,58 @@
 {
-  "generated_at": "2026-12-10T16:16:07+01:00",
+  "generated_at": "2026-12-10T16:31:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4260c39f3dbc",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/opinion/halva-priset-saljer-vem-ar-forvanad",
+      "guid": "dbf51143-9bcb-4c59-92f8-9bb2e187bd0d",
+      "published_at": "2026-12-10T16:21:36+01:00",
+      "fetched_at": "2026-12-10T16:31:10+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/71870070-f82f-45fb-a82f-249365e9afec.jpeg?width=600",
+      "sv": {
+        "title": "Halva priset säljer, vem är förvånad?"
+      },
+      "en": {
+        "title": "Half-price sale, who is surprised?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T16:31:14+01:00"
+      }
+    },
+    {
+      "id": "5c6725bb83d5",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/stockholm-skarper-kraven-nya-bilar-ska-ga-pa-el",
+      "guid": "5331ffa4-cb00-4aec-a0d9-139604b2af0d",
+      "published_at": "2026-12-10T16:14:12+01:00",
+      "fetched_at": "2026-12-10T16:31:09+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/202cccc7-4f53-48df-a25a-1d3c1749ab4f.jpeg?width=600",
+      "sv": {
+        "title": "Stockholm skärper kraven – nya bilar ska gå på el",
+        "summary": "Stockholms stad inför en ny fordonspolicy där emissionsfria fordon blir norm vid alla nyinköp. Fokus läggs även på att köpa begagnat och att fordonen ska kunna fungera som mobila batterilager vid kris.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Stockholm tightens requirements – new cars must run on electricity",
+        "summary": "The City of Stockholm is introducing a new vehicle policy under which zero-emission vehicles become the norm for all new purchases. Focus is also placed on buying used vehicles and on vehicles being able to function as mobile battery storage in a crisis."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T16:31:14+01:00"
+      }
+    },
     {
       "id": "96f0e71286a3",
       "schema_version": 1,
@@ -5235,60 +5286,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T21:01:18+01:00"
-      }
-    },
-    {
-      "id": "462677f86263",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/rantebeskedet-en-hokaktig-touche",
-      "guid": "ec3682b6-952c-473f-880e-f966251625a5",
-      "published_at": "2026-12-09T20:39:01+01:00",
-      "fetched_at": "2026-12-09T20:45:47+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/5e7e4111-d3ee-4e14-aed3-9142784f6f5f.jpeg?width=600",
-      "sv": {
-        "title": "Räntebeskedet en ”hökaktig touche”",
-        "summary": "Federal Reserve höjde som väntat räntan med 25 punkter under onsdagskvällen. Samtidigt ökar sannolikheten för ytterligare två räntehöjningar kommande år. ”Det var en hökaktig touche”, säger Nordeas chefsanalytiker Torbjörn Isaksson.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Interest rate decision a \"hawkish touch\"",
-        "summary": "The Federal Reserve raised the interest rate by 25 basis points on Wednesday evening, as expected. At the same time, the probability of two further rate hikes in the coming years increases. \"It was a hawkish touch,\" says Torbjörn Isaksson, chief analyst at Nordea."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T20:45:51+01:00"
-      }
-    },
-    {
-      "id": "33d0798a81e4",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/nyheter/budgeten-klubbad-men-valloften-far-vanta",
-      "guid": "5d9eafdf-b74a-42a0-b5e2-32ac82c6046b",
-      "published_at": "2026-12-09T20:25:10+01:00",
-      "fetched_at": "2026-12-09T20:45:47+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/74d72782-ed2f-454f-a299-ef2b1151c15e.jpeg?width=600",
-      "sv": {
-        "title": "Budgeten klubbad – men vallöften får vänta",
-        "summary": "Många vallöften utfärdades inför valet, inte minst till hushållen. De finns inte i budgeten som riksdagen nu klubbat. Men flera kan komma i ändringsbudgetar i början av nästa år.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Budget passed – but election promises must wait",
-        "summary": "Many election promises were made ahead of the election, not least to households. They are not in the budget that the Riksdag has now passed. But several may come in amending budgets early next year."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T20:45:51+01:00"
       }
     }
   ]
