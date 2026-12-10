@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T05:16:00+01:00",
+  "generated_at": "2026-12-10T05:31:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a759559b2214",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/sverige/vilma-anderssons-ord-i-forhoret",
+      "guid": "https://www.expressen.se/tv/nyheter/sverige/vilma-anderssons-ord-i-forhoret/",
+      "published_at": "2026-12-10T05:24:11+01:00",
+      "fetched_at": "2026-12-10T05:31:05+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Berättar i rätten: ”Var inte mig själv”",
+        "summary": "Hör Vilma Anderssons ord om överfallet",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Testifies in court: “I wasn't myself”",
+        "summary": "Hear Vilma Andersson's words about the assault"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T05:31:12+01:00"
+      }
+    },
     {
       "id": "e028e8f0e339",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-06T21:01:18+01:00"
-      }
-    },
-    {
-      "id": "4e3fa7e7cd9a",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/sekunder-senare-forsvinner-alla",
-      "guid": "https://www.expressen.se/tv/nyheter/sekunder-senare-forsvinner-alla",
-      "published_at": "2026-12-06T20:43:18+01:00",
-      "fetched_at": "2026-12-06T20:45:42+01:00",
-      "category": "other",
-      "sv": {
-        "title": "Ute och går – då försvinner trottoaren",
-        "summary": "Ute och går – då sker det osannolika",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Out walking – and the pavement disappears",
-        "summary": "Out walking – and the unlikely happens"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T20:45:45+01:00"
       }
     }
   ]
