@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-10T09:15:57+01:00",
+  "generated_at": "2026-12-10T09:31:17+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e10470099837",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/skanetrafiken-svarar-svart-att-avgora-aldern-pa-resenarer",
+      "guid": "14f7fd50-0ebd-4bdb-badd-9962cedd0445",
+      "published_at": "2026-12-10T09:30:00+01:00",
+      "fetched_at": "2026-12-10T09:31:10+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/ce65ccc1-d90c-4407-9a37-f17b28586ce0.jpeg?width=600",
+      "sv": {
+        "title": "Skånetrafiken svarar: Svårt att avgöra åldern på resenärer"
+      },
+      "en": {
+        "title": "Skånetrafiken responds: Difficult to determine the age of passengers"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T09:31:14+01:00"
+      }
+    },
     {
       "id": "f82d8e376a91",
       "schema_version": 1,
@@ -5373,32 +5397,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T15:15:52+01:00"
-      }
-    },
-    {
-      "id": "a8435206e880",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3d7cab06-741e-460d-86ab-fae4cc066412",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d7cab06-741e-460d-86ab-fae4cc066412",
-      "published_at": "2026-12-05T14:57:44+01:00",
-      "fetched_at": "2026-12-05T15:01:14+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Skärmflygolycka i Kungsbacka",
-        "summary": "Man till sjukhus efter olycka utanför Kungsbacka",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Paragliding accident in Kungsbacka",
-        "summary": "Man taken to hospital after accident outside Kungsbacka"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T15:01:23+01:00"
       }
     }
   ]
