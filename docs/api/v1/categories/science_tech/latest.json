@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T20:31:09+01:00",
+  "generated_at": "2026-12-10T23:01:25+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "10cf80612cb5",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/kronprinsessan-victoria--i-stor-sakerhetslacka",
+      "guid": "https://www.expressen.se/nyheter/sverige/kronprinsessan-victoria--i-stor-sakerhetslacka/",
+      "published_at": "2026-12-10T22:48:26+01:00",
+      "fetched_at": "2026-12-10T23:01:15+01:00",
+      "category": "science_tech",
+      "sv": {
+        "title": "Kronprinsessan Victoria i stor säkerhetsläcka",
+        "summary": "Kungligheter, världsledare och techmiljardärer har drabbats av en stor säkerhetsläcka. En av de drabbade är kronprinsessan Victoria.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Crown Princess Victoria in major security leak",
+        "summary": "Royals, world leaders and tech billionaires have been affected by a major security leak. One of those affected is Crown Princess Victoria."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T23:01:22+01:00"
+      }
+    },
     {
       "id": "dffbb059d39b",
       "schema_version": 1,
@@ -5404,32 +5430,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-25T06:05:21+01:00"
-      }
-    },
-    {
-      "id": "efa379979b90",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/utrikes/pakistanier-ombord-pa-kinesisk-raket",
-      "guid": "https://www.svt.se/nyheter/utrikes/pakistanier-ombord-pa-kinesisk-raket",
-      "published_at": "2026-11-25T02:57:59+01:00",
-      "fetched_at": "2026-11-25T03:30:55+01:00",
-      "category": "science_tech",
-      "sv": {
-        "title": "Pakistanier ombord på kinesisk raket",
-        "summary": "Kina har för första gången skjutit upp en raket med en utländsk astronaut ombord.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Pakistani on board Chinese rocket",
-        "summary": "China has for the first time launched a rocket with a foreign astronaut on board."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-25T03:31:02+01:00"
       }
     }
   ]
