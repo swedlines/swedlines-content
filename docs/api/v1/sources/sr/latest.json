@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T12:16:09+01:00",
+  "generated_at": "2026-12-10T13:16:05+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9bd4c957d548",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9359991",
+      "guid": "rss:sr.se/article/9359991",
+      "published_at": "2026-12-10T13:02:00+01:00",
+      "fetched_at": "2026-12-10T13:15:48+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Putin håller frågestund: Oron hörs men svaren ger knappt något",
+        "summary": "I Moskva håller den ryske presidenten Vladimir Putin idag sin årliga presskonferens, där medborgarna bland annat får ställa frågor till presidenten om sin vardag. Det ses som en mångårig rysk tradition.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Putin holds Q&A: Concern is heard but the answers give almost nothing",
+        "summary": "In Moscow, Russian President Vladimir Putin is holding his annual press conference today, where citizens among other things get to ask the president questions about their everyday lives. It is seen as a long-standing Russian tradition."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T13:15:57+01:00"
+      }
+    },
     {
       "id": "a1c03415cd34",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T06:31:15+01:00"
-      }
-    },
-    {
-      "id": "fb2682eeb805",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9351850",
-      "guid": "rss:sr.se/article/9351850",
-      "published_at": "2026-12-04T06:10:00+01:00",
-      "fetched_at": "2026-12-04T06:15:45+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Över 70 procent som fått återvandringsbidraget är syrier",
-        "summary": "Det är framförallt syrier som söker och får det höjda återvandringsbidraget. Av de 244 personer som beviljats återvandringsbidrag sedan årsskiftet är över 70 procent från Syrien.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Over 70 percent of those who received the return grant are Syrians",
-        "summary": "It is mainly Syrians who apply for and receive the increased return grant. Of the 244 people granted return grants since the start of the year, over 70 percent are from Syria."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T06:16:06+01:00"
       }
     }
   ]
