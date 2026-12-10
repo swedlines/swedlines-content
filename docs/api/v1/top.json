@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:15:59+01:00",
+  "generated_at": "2026-12-10T19:31:15+01:00",
   "count": 30,
   "stories": [
     {
@@ -879,6 +879,93 @@
           },
           "en": {
             "title": "Several accidents due to snow and icy roads"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4dffd8809e3d",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-10T17:24:00+01:00",
+      "last_published_at": "2026-12-10T19:29:04+01:00",
+      "lead": {
+        "id": "4dffd8809e3d",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9360399",
+        "guid": "rss:sr.se/article/9360399",
+        "published_at": "2026-12-10T17:24:00+01:00",
+        "fetched_at": "2026-12-10T17:31:03+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Halländsk krabba och sydsvensk vaktel på Nobelmenyn",
+          "summary": "På Nobelbanketten i Stadshuset får de drygt 1 200 gästerna smaka svensk krabbtaska och vaktel från södra Sverige. Nobelkocken Jacob Holmström, som också lagade Nobelmiddagen 2023, vill höja ribban i år.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Halland crab and southern Swedish quail on the Nobel menu",
+          "summary": "At the Nobel Banquet in the City Hall, the more than 1,200 guests will taste Swedish crab tortellini and quail from southern Sweden. Nobel chef Jacob Holmström, who also cooked the 2023 Nobel dinner, wants to raise the bar this year."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T17:31:12+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3cb3b9b0d528",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/3B92bP/krabba-och-vaktel-pa-arets-nobelmeny-2026",
+          "published_at": "2026-12-10T19:29:04+01:00",
+          "sv": {
+            "title": "Krabba och vaktel på årets Nobelmeny 2026"
+          },
+          "en": {
+            "title": "Crayfish and quail at this year's Nobel menu 2026"
+          }
+        },
+        {
+          "id": "cfc0f9c14194",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0gmB4/krabbtaska-och-vaktel-pa-nobelbanketten",
+          "published_at": "2026-12-10T19:24:28+01:00",
+          "sv": {
+            "title": "Krabbtaska och vaktel på Nobelbanketten"
+          },
+          "en": {
+            "title": "Crayfish tart and quail at the Nobel Banquet"
+          }
+        },
+        {
+          "id": "6020301a0bc3",
+          "source": "svd",
+          "url": "https://www.svd.se/a/0vK26o/krabbtaska-och-vaktel-pa-nobelbanketten",
+          "published_at": "2026-12-10T19:24:28+01:00",
+          "sv": {
+            "title": "Krabbtaska och vaktel på Nobelbanketten"
+          },
+          "en": {
+            "title": "Crayfish tart and quail at the Nobel Banquet"
+          }
+        },
+        {
+          "id": "4dffd8809e3d",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9360399",
+          "published_at": "2026-12-10T17:24:00+01:00",
+          "sv": {
+            "title": "Halländsk krabba och sydsvensk vaktel på Nobelmenyn"
+          },
+          "en": {
+            "title": "Halland crab and southern Swedish quail on the Nobel menu"
           }
         }
       ]
@@ -2414,69 +2501,6 @@
           },
           "en": {
             "title": "David Druid on sick leave for an indefinite period"
-          }
-        }
-      ]
-    },
-    {
-      "id": "75af9f8699d8",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-10T15:11:58+01:00",
-      "last_published_at": "2026-12-10T15:26:40+01:00",
-      "lead": {
-        "id": "75af9f8699d8",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/z0gmgK/s-centern-sviker-sitt-lofte-om-stod-till-gaza",
-        "guid": "https://www.aftonbladet.se/nyheter/a/z0gmgK/s-centern-sviker-sitt-lofte-om-stod-till-gaza?utm_medium=rss",
-        "published_at": "2026-12-10T15:11:58+01:00",
-        "fetched_at": "2026-12-10T15:15:45+01:00",
-        "category": "politics",
-        "image_url": "https://akamai.vgc.no/v2/images/dbd52f6b-fd7b-3d87-b375-30ae1215a0ad?format=auto&s=291acc4ab8a2a1220dc44c9e2be416a19764e587&w=1000",
-        "sv": {
-          "title": "S: Centern sviker sitt löfte om stöd till Gaza",
-          "summary": "Socialdemokraterna anklagar Centern för att svika utsatta palestinier i Gaza.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "S: The Centre Party breaks its promise of support for Gaza",
-          "summary": "The Social Democrats accuse the Centre Party of betraying vulnerable Palestinians in Gaza."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T15:15:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2796c50f8d87",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/s-centern-sviker-sitt-lofte-om-stod-till-gaza",
-          "published_at": "2026-12-10T15:26:40+01:00",
-          "sv": {
-            "title": "S: Centern sviker sitt löfte om stöd till Gaza"
-          },
-          "en": {
-            "title": "S: Centre Party breaks its promise of support for Gaza"
-          }
-        },
-        {
-          "id": "75af9f8699d8",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/z0gmgK/s-centern-sviker-sitt-lofte-om-stod-till-gaza",
-          "published_at": "2026-12-10T15:11:58+01:00",
-          "sv": {
-            "title": "S: Centern sviker sitt löfte om stöd till Gaza"
-          },
-          "en": {
-            "title": "S: The Centre Party breaks its promise of support for Gaza"
           }
         }
       ]
