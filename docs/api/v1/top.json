@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T06:46:03+01:00",
-  "count": 29,
+  "generated_at": "2026-12-10T07:01:24+01:00",
+  "count": 30,
   "stories": [
     {
       "id": "c1eed5a685df",
@@ -1229,6 +1229,132 @@
       ]
     },
     {
+      "id": "1479bb33c73f",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-10T06:59:54+01:00",
+      "last_published_at": "2026-12-10T06:59:54+01:00",
+      "lead": {
+        "id": "1479bb33c73f",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/M53y70/snoovader-rod-trafikvarning-i-vasteras",
+        "guid": "https://www.aftonbladet.se/nyheter/a/M53y70/snoovader-rod-trafikvarning-i-vasteras?utm_medium=rss",
+        "published_at": "2026-12-10T06:59:54+01:00",
+        "fetched_at": "2026-12-10T07:01:14+01:00",
+        "category": "weather",
+        "image_url": "https://akamai.vgc.no/v2/images/a13580e6-f7d2-3b59-a542-8a203ac1be97?format=auto&s=da6ed798b0170d0d5bec23c7e3c0fc83c1982ea8&w=1000",
+        "sv": {
+          "title": "Snöoväder: Röd trafikvarning i Västerås",
+          "summary": "Snön drar in över östra Svealand. I Västerås varnar Trafikverket för besvärligt väglag och i…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Snow storm: Red traffic warning in Västerås",
+          "summary": "Snow is moving in over eastern Svealand. In Västerås, the Transport Administration warns of difficult road conditions and i…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T07:01:21+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "1eda16acdb51",
+          "source": "svd",
+          "url": "https://www.svd.se/a/1vBl6l/snoovader-rod-trafikvarning-i-vasteras",
+          "published_at": "2026-12-10T06:59:54+01:00",
+          "sv": {
+            "title": "Snöoväder: Röd trafikvarning i Västerås"
+          },
+          "en": {
+            "title": "Snow storm: Red traffic warning in Västerås"
+          }
+        },
+        {
+          "id": "1479bb33c73f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/M53y70/snoovader-rod-trafikvarning-i-vasteras",
+          "published_at": "2026-12-10T06:59:54+01:00",
+          "sv": {
+            "title": "Snöoväder: Röd trafikvarning i Västerås"
+          },
+          "en": {
+            "title": "Snow storm: Red traffic warning in Västerås"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3384b9bd0815",
+      "source_count": 2,
+      "sources": [
+        "dn",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-10T06:25:43+01:00",
+      "last_published_at": "2026-12-10T06:55:50+01:00",
+      "lead": {
+        "id": "3384b9bd0815",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/ekonomi/ekonomipristagaren-stora-effekter-av-ai-men-det-finns-osakerhet",
+        "guid": "https://www.dn.se/ekonomi/ekonomipristagaren-stora-effekter-av-ai-men-det-finns-osakerhet/",
+        "published_at": "2026-12-10T06:25:43+01:00",
+        "fetched_at": "2026-12-10T06:31:02+01:00",
+        "category": "science_tech",
+        "image_url": "https://static.bonniernews.se/ba/a3c1f9ec-1bd8-45af-9c9f-a721a794827b.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Ekonomipristagaren: Stora effekter av AI – men det finns osäkerhet",
+          "summary": "Ekonomipristagaren Michael Woodfords forskning har gett metoder för att stabilisera läget vid ekonomisk oro. Nu skänker han ett räkneverktyg till Nobelprismuseet och säger i en DN-intervju att han ser osäkerhet kring AI.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Economics laureate: Major effects of AI – but there is uncertainty",
+          "summary": "Economics laureate Michael Woodford's research has provided methods for stabilising the situation during economic turmoil. He is now donating a calculator to the Nobel Museum and says in a DN interview that he sees uncertainty surrounding AI."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T06:31:13+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b10ac9fc23d3",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/ekonomipristagaren-michael-woodford-jag-ar-besviken",
+          "published_at": "2026-12-10T06:55:50+01:00",
+          "sv": {
+            "title": "Ekonomipristagaren Michael Woodford: ”Jag är besviken”"
+          },
+          "en": {
+            "title": "Economics laureate Michael Woodford: \"I am disappointed\""
+          }
+        },
+        {
+          "id": "3384b9bd0815",
+          "source": "dn",
+          "url": "https://www.dn.se/ekonomi/ekonomipristagaren-stora-effekter-av-ai-men-det-finns-osakerhet",
+          "published_at": "2026-12-10T06:25:43+01:00",
+          "sv": {
+            "title": "Ekonomipristagaren: Stora effekter av AI – men det finns osäkerhet"
+          },
+          "en": {
+            "title": "Economics laureate: Major effects of AI – but there is uncertainty"
+          }
+        }
+      ]
+    },
+    {
       "id": "14b8507470cd",
       "source_count": 2,
       "sources": [
@@ -2296,71 +2422,6 @@
           },
           "en": {
             "title": "Convicted of aggravated animal cruelty – let pigs starve and piglets freeze to death"
-          }
-        }
-      ]
-    },
-    {
-      "id": "be1d530d5129",
-      "source_count": 2,
-      "sources": [
-        "tv4",
-        "sr"
-      ],
-      "first_published_at": "2026-12-09T19:15:45+01:00",
-      "last_published_at": "2026-12-09T20:19:00+01:00",
-      "lead": {
-        "id": "be1d530d5129",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/5RXDeRoxvKsinxZwtMTS0J/ny-covidvariant-sprids-man-ska-inte-vara-saerskilt-orolig",
-        "guid": "5RXDeRoxvKsinxZwtMTS0J",
-        "published_at": "2026-12-09T19:15:45+01:00",
-        "fetched_at": "2026-12-09T20:01:16+01:00",
-        "category": "science_tech",
-        "feed_categories": [
-          "Inrikes"
-        ],
-        "sv": {
-          "title": "Ny covidvariant sprids: ”Man ska inte vara särskilt orolig”",
-          "summary": "Covid-19-pandemin satte djupa spår i Sverige med hårda restriktioner kring juletid. Några år senare fortsätter nya versioner och mutationer av viruset att dyka upp.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "New covid variant spreading: \"You shouldn't be particularly worried\"",
-          "summary": "The Covid-19 pandemic left deep marks in Sweden, with strict restrictions around the Christmas period. A few years later, new versions and mutations of the virus continue to emerge."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T20:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "274025ebc4fc",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9359344",
-          "published_at": "2026-12-09T20:19:00+01:00",
-          "sv": {
-            "title": "”Kanadensisk covid” sprids i Sverige"
-          },
-          "en": {
-            "title": "“Canadian covid” spreads in Sweden"
-          }
-        },
-        {
-          "id": "be1d530d5129",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/5RXDeRoxvKsinxZwtMTS0J/ny-covidvariant-sprids-man-ska-inte-vara-saerskilt-orolig",
-          "published_at": "2026-12-09T19:15:45+01:00",
-          "sv": {
-            "title": "Ny covidvariant sprids: ”Man ska inte vara särskilt orolig”"
-          },
-          "en": {
-            "title": "New covid variant spreading: \"You shouldn't be particularly worried\""
           }
         }
       ]
