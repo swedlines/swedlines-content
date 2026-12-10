@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:31:14+01:00",
+  "generated_at": "2026-12-10T13:46:01+01:00",
   "count": 30,
   "stories": [
     {
@@ -912,6 +912,82 @@
           },
           "en": {
             "title": "Several accidents due to snow and icy roads"
+          }
+        }
+      ]
+    },
+    {
+      "id": "714b7d7643b8",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-10T13:33:27+01:00",
+      "last_published_at": "2026-12-10T13:37:06+01:00",
+      "lead": {
+        "id": "714b7d7643b8",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/EbpVAG/inget-budgetbeslut-pa-eu-toppmote",
+        "guid": "https://www.svd.se/a/EbpVAG/inget-budgetbeslut-pa-eu-toppmote?utm_medium=rss",
+        "published_at": "2026-12-10T13:33:27+01:00",
+        "fetched_at": "2026-12-10T13:45:53+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/4a09dc93-a8d9-3fe8-89be-66123526b5bc?format=auto&s=33276117d967b38319a0e0246baa713dedb06baa&w=1000",
+        "sv": {
+          "title": "Inget budgetbeslut på EU-toppmöte",
+          "summary": "EU-ländernas toppmöte nästa vecka kommer inte att kunna enas om en ny långtidsbudget.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "No budget decision at EU summit",
+          "summary": "The EU countries' summit next week will not be able to agree on a new long-term budget."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T13:45:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c6fd358dfb5e",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/inget-budgetbeslut-pa-eu-toppmote",
+          "published_at": "2026-12-10T13:37:06+01:00",
+          "sv": {
+            "title": "Inget budgetbeslut på EU-toppmöte"
+          },
+          "en": {
+            "title": "No budget decision at EU summit"
+          }
+        },
+        {
+          "id": "e67c59261bd9",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/mMBqjq/inget-budgetbeslut-pa-eu-toppmote",
+          "published_at": "2026-12-10T13:33:27+01:00",
+          "sv": {
+            "title": "Inget budgetbeslut på EU-toppmöte"
+          },
+          "en": {
+            "title": "No budget decision at EU summit"
+          }
+        },
+        {
+          "id": "714b7d7643b8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/EbpVAG/inget-budgetbeslut-pa-eu-toppmote",
+          "published_at": "2026-12-10T13:33:27+01:00",
+          "sv": {
+            "title": "Inget budgetbeslut på EU-toppmöte"
+          },
+          "en": {
+            "title": "No budget decision at EU summit"
           }
         }
       ]
@@ -1899,6 +1975,131 @@
       ]
     },
     {
+      "id": "fbb27147708f",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-10T13:19:03+01:00",
+      "last_published_at": "2026-12-10T13:38:43+01:00",
+      "lead": {
+        "id": "fbb27147708f",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/ost/farjor-stalls-in-nar-kuling-drar-in-over-ostersjon",
+        "guid": "https://www.svt.se/nyheter/lokalt/ost/farjor-stalls-in-nar-kuling-drar-in-over-ostersjon",
+        "published_at": "2026-12-10T13:19:03+01:00",
+        "fetched_at": "2026-12-10T13:31:02+01:00",
+        "category": "weather",
+        "sv": {
+          "title": "Gotlandsfärjor ställs in när kuling drar in över Östersjön",
+          "summary": "SMHI varnar för kuling i mellersta Östersjön. Hård vind och höga vågor väntas påverka färjetrafiken till och från Visby under fredagen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Gotland ferries cancelled as gale sweeps across the Baltic Sea",
+          "summary": "SMHI warns of a gale in the central Baltic Sea. Strong winds and high waves are expected to affect ferry traffic to and from Visby on Friday."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T13:31:12+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "84556634079a",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/gotlandsfarjor-stalls-in-n69ux",
+          "published_at": "2026-12-10T13:38:43+01:00",
+          "sv": {
+            "title": "Gotlandsfärjor ställs in"
+          },
+          "en": {
+            "title": "Gotland ferries cancelled"
+          }
+        },
+        {
+          "id": "fbb27147708f",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/ost/farjor-stalls-in-nar-kuling-drar-in-over-ostersjon",
+          "published_at": "2026-12-10T13:19:03+01:00",
+          "sv": {
+            "title": "Gotlandsfärjor ställs in när kuling drar in över Östersjön"
+          },
+          "en": {
+            "title": "Gotland ferries cancelled as gale sweeps across the Baltic Sea"
+          }
+        }
+      ]
+    },
+    {
+      "id": "892cecf6602f",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-10T13:17:32+01:00",
+      "last_published_at": "2026-12-10T13:32:49+01:00",
+      "lead": {
+        "id": "892cecf6602f",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/dataintrang-hos-modebolag",
+        "guid": "59f8c309-9855-4cb4-a2cf-86c062248397",
+        "published_at": "2026-12-10T13:17:32+01:00",
+        "fetched_at": "2026-12-10T13:31:05+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/5959aee7-9524-4f1f-89a6-71e82a051ce1.jpg?width=600",
+        "sv": {
+          "title": "Dataintrång hos modebolag",
+          "summary": "Ett dataintrång har skett mot modeföretaget Gudrun Sjödén. Kunduppgifter har hämtats från bolagets e-handelsplattform.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Data breach at fashion company",
+          "summary": "A data breach has occurred at the fashion company Gudrun Sjödén. Customer data has been taken from the company's e-commerce platform."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T13:31:12+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f333adc46b9c",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/dataintrang-hos-modeforetag",
+          "published_at": "2026-12-10T13:32:49+01:00",
+          "sv": {
+            "title": "Dataintrång hos modeföretag"
+          },
+          "en": {
+            "title": "Data breach at fashion company"
+          }
+        },
+        {
+          "id": "892cecf6602f",
+          "source": "di",
+          "url": "https://www.di.se/live/dataintrang-hos-modebolag",
+          "published_at": "2026-12-10T13:17:32+01:00",
+          "sv": {
+            "title": "Dataintrång hos modebolag"
+          },
+          "en": {
+            "title": "Data breach at fashion company"
+          }
+        }
+      ]
+    },
+    {
       "id": "a759559b2214",
       "source_count": 2,
       "sources": [
@@ -2434,219 +2635,6 @@
           },
           "en": {
             "title": "Fed raises rate – signals more hikes next year"
-          }
-        }
-      ]
-    },
-    {
-      "id": "d63344b7991d",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-09T08:57:54+01:00",
-      "last_published_at": "2026-12-10T07:40:15+01:00",
-      "lead": {
-        "id": "d63344b7991d",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/ditv/borsmorgon/rantebesked-stundar-fed-vantas-trotsa-trump",
-        "guid": "c0eef1af-2ea8-5168-8894-0c144e6b86b6",
-        "published_at": "2026-12-09T08:57:54+01:00",
-        "fetched_at": "2026-12-09T09:01:20+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Räntebesked stundar: Fed väntas trotsa Trump",
-          "summary": "Så ser förväntningarna ut inför Feds räntebesked",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Rate decision looms: Fed expected to defy Trump",
-          "summary": "This is what expectations look like ahead of the Fed's rate decision"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T09:01:26+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "03349a507906",
-          "source": "di",
-          "url": "https://www.di.se/live/metallpriserna-pressas-efter-feds-rantevarning",
-          "published_at": "2026-12-10T07:40:15+01:00",
-          "sv": {
-            "title": "Metallpriserna pressas efter Feds räntevarning"
-          },
-          "en": {
-            "title": "Metal prices pressured after Fed's rate warning"
-          }
-        },
-        {
-          "id": "5603160d1ca7",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/trump-rasande-efter--nya-rantebeskedet",
-          "published_at": "2026-12-09T22:49:22+01:00",
-          "sv": {
-            "title": "Trump rasande efter nya räntebeskedet"
-          },
-          "en": {
-            "title": "Trump furious after new interest rate decision"
-          }
-        },
-        {
-          "id": "462677f86263",
-          "source": "di",
-          "url": "https://www.di.se/live/rantebeskedet-en-hokaktig-touche",
-          "published_at": "2026-12-09T20:39:01+01:00",
-          "sv": {
-            "title": "Räntebeskedet en ”hökaktig touche”"
-          },
-          "en": {
-            "title": "Interest rate decision a \"hawkish touch\""
-          }
-        },
-        {
-          "id": "d63344b7991d",
-          "source": "di",
-          "url": "https://www.di.se/ditv/borsmorgon/rantebesked-stundar-fed-vantas-trotsa-trump",
-          "published_at": "2026-12-09T08:57:54+01:00",
-          "sv": {
-            "title": "Räntebesked stundar: Fed väntas trotsa Trump"
-          },
-          "en": {
-            "title": "Rate decision looms: Fed expected to defy Trump"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7486589686ef",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-10T07:19:57+01:00",
-      "last_published_at": "2026-12-10T07:24:05+01:00",
-      "lead": {
-        "id": "7486589686ef",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/vastmanland/man-dod-efter-lagenhetsbrand-i-vasteras",
-        "guid": "https://www.svt.se/nyheter/lokalt/vastmanland/man-dod-efter-lagenhetsbrand-i-vasteras",
-        "published_at": "2026-12-10T07:19:57+01:00",
-        "fetched_at": "2026-12-10T07:31:08+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Man död efter lägenhetsbrand i Västerås",
-          "summary": "En man i 75-årsåldern har dött efter en lägenhetsbrand i Bäckby i Västerås under natten mot torsdagen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Man dies after flat fire in Västerås",
-          "summary": "A man in his 70s has died after a flat fire in Bäckby in Västerås during the night to Thursday."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T07:31:18+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ce993e683395",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPaWPV/man-dod-i-lagenhetsbrand-i-vasteras",
-          "published_at": "2026-12-10T07:24:05+01:00",
-          "sv": {
-            "title": "Man död i lägenhetsbrand i Västerås"
-          },
-          "en": {
-            "title": "Man dies in flat fire in Västerås"
-          }
-        },
-        {
-          "id": "7486589686ef",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/man-dod-efter-lagenhetsbrand-i-vasteras",
-          "published_at": "2026-12-10T07:19:57+01:00",
-          "sv": {
-            "title": "Man död efter lägenhetsbrand i Västerås"
-          },
-          "en": {
-            "title": "Man dies after flat fire in Västerås"
-          }
-        }
-      ]
-    },
-    {
-      "id": "537ad6adc493",
-      "source_count": 2,
-      "sources": [
-        "tv4",
-        "dn"
-      ],
-      "first_published_at": "2026-12-10T06:53:53+01:00",
-      "last_published_at": "2026-12-10T07:07:59+01:00",
-      "lead": {
-        "id": "537ad6adc493",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/3ZUhDcX917Wjaxb5viiewU/rad-and-roen-torkad-mango-lika-sockerrik-som-loesgodis",
-        "guid": "3ZUhDcX917Wjaxb5viiewU",
-        "published_at": "2026-12-10T06:53:53+01:00",
-        "fetched_at": "2026-12-10T07:01:14+01:00",
-        "category": "other",
-        "feed_categories": [
-          "Råd &amp; rön"
-        ],
-        "sv": {
-          "title": "Råd & rön: Torkad mango lika sockerrik som lösgodis",
-          "summary": "Torkad mango har blivit något av en snackis i godishyllan. Men trots att frukten är söt i sig innehåller sju av de tolv testade produkterna tillsatt socker. De flesta sötade sorterna har en sockerhalt på omkring 70 procent – lika mycket som klassiska skumsockerbitar.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Consumer advice: Dried mango as sugary as sweets",
-          "summary": "Dried mango has become something of a talking point in the sweets aisle. But although the fruit is sweet in itself, seven of the twelve products tested contain added sugar. Most of the sweetened varieties have a sugar content of around 70 percent – as much as classic marshmallow sweets."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T07:01:21+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "77d64d711e58",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/rad-ron-testar-torkad-mango-fel-sockerhalt-i-flera-paket",
-          "published_at": "2026-12-10T07:07:59+01:00",
-          "sv": {
-            "title": "Råd & Rön testar torkad mango: Fel sockerhalt i flera paket"
-          },
-          "en": {
-            "title": "Råd & Rön tests dried mango: wrong sugar content in several packs"
-          }
-        },
-        {
-          "id": "537ad6adc493",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/3ZUhDcX917Wjaxb5viiewU/rad-and-roen-torkad-mango-lika-sockerrik-som-loesgodis",
-          "published_at": "2026-12-10T06:53:53+01:00",
-          "sv": {
-            "title": "Råd & rön: Torkad mango lika sockerrik som lösgodis"
-          },
-          "en": {
-            "title": "Consumer advice: Dried mango as sugary as sweets"
           }
         }
       ]
