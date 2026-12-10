@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T03:45:56+01:00",
+  "generated_at": "2026-12-10T05:16:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e028e8f0e339",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=178cce3a-82e0-42c3-8651-1fd08c507a3b",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=178cce3a-82e0-42c3-8651-1fd08c507a3b",
+      "published_at": "2026-12-10T05:03:07+01:00",
+      "fetched_at": "2026-12-10T05:15:51+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Fyra till sjukhus efter olycka",
+        "summary": "Kvinna livshotande skadad i olycka",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Four taken to hospital after accident",
+        "summary": "Woman seriously injured in accident"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T05:15:58+01:00"
+      }
+    },
     {
       "id": "5e37e3a625dd",
       "schema_version": 1,
@@ -5394,29 +5420,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T07:15:57+01:00"
-      }
-    },
-    {
-      "id": "b2dc17514dbe",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80860",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80860&utm_medium=rss",
-      "published_at": "2026-12-05T06:39:24+01:00",
-      "fetched_at": "2026-12-05T06:45:46+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Nytt fall av skabb på Chalmers"
-      },
-      "en": {
-        "title": "New case of scabies at Chalmers"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T06:45:52+01:00"
       }
     }
   ]
