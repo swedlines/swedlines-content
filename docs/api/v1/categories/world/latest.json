@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T12:31:19+01:00",
+  "generated_at": "2026-12-10T13:01:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a16e5ec2244e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/putin-trappar-upp-i-kalingrad--30-mil-fran-svensk-bas",
+      "guid": "https://www.expressen.se/nyheter/varlden/putin-trappar-upp-i-kalingrad--30-mil-fran-svensk-bas/",
+      "published_at": "2026-12-10T12:53:27+01:00",
+      "fetched_at": "2026-12-10T13:01:45+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Putin trappar upp i Kalingrad – 30 mil från svensk bas",
+        "summary": "I dag håller Putin sin årliga frågestund. Där lovar han att rusta upp på Kaliningrad – som ligger 30 mil från närmsta svenska bas. – Vi kommer att placera den sortens vapen där, som gör att ingen ens kommer överväga att attackera, säger han.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Putin escalates in Kaliningrad – 300 km from Swedish base",
+        "summary": "Today Putin holds his annual question-and-answer session. There he promises to upgrade in Kaliningrad – which lies 300 km from the nearest Swedish base. \"We will place that kind of weapon there, so that no one will even consider attacking,\" he says."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T13:01:52+01:00"
+      }
+    },
     {
       "id": "d4e9b0c3b0f8",
       "schema_version": 1,
@@ -5345,33 +5371,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T07:31:15+01:00"
-      }
-    },
-    {
-      "id": "042076d42e0b",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/ezKo4y/nodrop-fran-hormuz-trots-trumps-kontroll",
-      "guid": "https://www.svd.se/a/ezKo4y/nodrop-fran-hormuz-trots-trumps-kontroll?utm_medium=rss",
-      "published_at": "2026-12-08T06:30:13+01:00",
-      "fetched_at": "2026-12-08T06:45:46+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/6791c575-4212-3ce5-bf2b-f5986fa24dc8?format=auto&s=79231dd42908b20b22f403246c2de94c3e9270be&w=1000",
-      "sv": {
-        "title": "Nödrop från Hormuz – trots Trumps ”kontroll”",
-        "summary": "USA:s president Donald Trump hävdar att USA har full kontroll över Hormuzsundet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Distress call from Hormuz – despite Trump's \"control\"",
-        "summary": "US President Donald Trump claims the US has full control over the Strait of Hormuz."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T06:45:51+01:00"
       }
     }
   ]
