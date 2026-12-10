@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:16:01+01:00",
+  "generated_at": "2026-12-10T22:45:54+01:00",
   "count": 30,
   "stories": [
     {
@@ -2132,6 +2132,65 @@
       ]
     },
     {
+      "id": "5165b1036cc5",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-10T22:29:52+01:00",
+      "last_published_at": "2026-12-10T22:42:18+01:00",
+      "lead": {
+        "id": "5165b1036cc5",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81080",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81080&utm_medium=rss",
+        "published_at": "2026-12-10T22:29:52+01:00",
+        "fetched_at": "2026-12-10T22:45:46+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Sångaren Don McLean död"
+        },
+        "en": {
+          "title": "Singer Don McLean dead"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T22:45:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d3dfad0087f9",
+          "source": "expressen",
+          "url": "https://www.expressen.se/noje/don-mclean-ar-dod-lag--bakom-american-pie",
+          "published_at": "2026-12-10T22:42:18+01:00",
+          "sv": {
+            "title": "Don McLean är död – låg bakom ”American Pie”"
+          },
+          "en": {
+            "title": "Don McLean is dead – behind \"American Pie\""
+          }
+        },
+        {
+          "id": "5165b1036cc5",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81080",
+          "published_at": "2026-12-10T22:29:52+01:00",
+          "sv": {
+            "title": "Sångaren Don McLean död"
+          },
+          "en": {
+            "title": "Singer Don McLean dead"
+          }
+        }
+      ]
+    },
+    {
       "id": "27ecd0b49461",
       "source_count": 2,
       "sources": [
@@ -2573,69 +2632,6 @@
           },
           "en": {
             "title": "Cyclone warning for the Maldives"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bdb3608bbc53",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "gp"
-      ],
-      "first_published_at": "2026-12-10T17:29:55+01:00",
-      "last_published_at": "2026-12-10T18:04:17+01:00",
-      "lead": {
-        "id": "bdb3608bbc53",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/BrlL2g/bast-kladda-pa-nobelfesten-2026",
-        "guid": "https://www.aftonbladet.se/nyheter/a/BrlL2g/bast-kladda-pa-nobelfesten-2026?utm_medium=rss",
-        "published_at": "2026-12-10T17:29:55+01:00",
-        "fetched_at": "2026-12-10T17:31:05+01:00",
-        "category": "culture",
-        "image_url": "https://akamai.vgc.no/v2/images/5472443d-60c6-38f2-b02a-1a6a4c299446?format=auto&s=60ffb9ea1fc548f5e432e079a0a4977b0ab66983&w=1000",
-        "sv": {
-          "title": "Bäst och sämst klädda på Nobelfesten 2026",
-          "summary": "JENNY ALEXANDERSSON sätter plus på kvällens kreationer ✓ ”Går all in”",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Best and worst dressed at the 2026 Nobel Banquet",
-          "summary": "JENNY ALEXANDERSSON gives marks to the evening's creations ✓ ”All in”"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T17:31:12+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "15909d6a1bb6",
-          "source": "gp",
-          "url": "https://www.gp.se/kultur/de-var-bast-kladda-pa-nobelfesten.28893060-979a-5ba5-876f-4b445b91324a",
-          "published_at": "2026-12-10T18:04:17+01:00",
-          "sv": {
-            "title": "De är bäst – och sämst klädda på Nobelfesten"
-          },
-          "en": {
-            "title": "They are the best – and worst – dressed at the Nobel Banquet"
-          }
-        },
-        {
-          "id": "bdb3608bbc53",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/BrlL2g/bast-kladda-pa-nobelfesten-2026",
-          "published_at": "2026-12-10T17:29:55+01:00",
-          "sv": {
-            "title": "Bäst och sämst klädda på Nobelfesten 2026"
-          },
-          "en": {
-            "title": "Best and worst dressed at the 2026 Nobel Banquet"
           }
         }
       ]
