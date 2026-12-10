@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:01:47+01:00",
+  "generated_at": "2026-12-10T08:15:58+01:00",
   "count": 30,
   "stories": [
     {
@@ -738,6 +738,181 @@
       ]
     },
     {
+      "id": "691bd27a0078",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "di",
+        "svd"
+      ],
+      "first_published_at": "2026-12-10T01:03:00+01:00",
+      "last_published_at": "2026-12-10T08:13:25+01:00",
+      "lead": {
+        "id": "691bd27a0078",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9359656",
+        "guid": "rss:sr.se/article/9359656",
+        "published_at": "2026-12-10T01:03:00+01:00",
+        "fetched_at": "2026-12-10T01:15:40+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Jensen Huangs nya lön: En dollar",
+          "summary": "I USA har Jensen Huang fått en rejäl lönesänkning efter att han kommit tillbaka som vd för chiptillverkaren Nvidia. Fram till slutet av räkenskapsåret 2028 är Huangs årliga grundlön en dollar, rapporterar Reuters.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Jensen Huang's new salary: One dollar",
+          "summary": "In the US, Jensen Huang has received a drastic salary cut after returning as CEO of chipmaker Nvidia. Until the end of fiscal year 2028, Huang's annual base salary is one dollar, reports Reuters."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T01:15:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7dd5499c4d4c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/GPaW3B/ny-rapport-huangs-lon-sanks-till-1-dollar",
+          "published_at": "2026-12-10T08:13:25+01:00",
+          "sv": {
+            "title": "Ny rapport - Huangs lön sänks till 1 dollar"
+          },
+          "en": {
+            "title": "New report - Huang's salary cut to 1 dollar"
+          }
+        },
+        {
+          "id": "529e491d30db",
+          "source": "di",
+          "url": "https://www.di.se/live/jensen-huangs-nya-arslon-1-dollar",
+          "published_at": "2026-12-10T05:43:36+01:00",
+          "sv": {
+            "title": "Jensen Huangs nya årslön: 1 dollar"
+          },
+          "en": {
+            "title": "Jensen Huang's new annual salary: 1 dollar"
+          }
+        },
+        {
+          "id": "691bd27a0078",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9359656",
+          "published_at": "2026-12-10T01:03:00+01:00",
+          "sv": {
+            "title": "Jensen Huangs nya lön: En dollar"
+          },
+          "en": {
+            "title": "Jensen Huang's new salary: One dollar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5e37e3a625dd",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "expressen",
+        "svd"
+      ],
+      "first_published_at": "2026-12-10T03:28:26+01:00",
+      "last_published_at": "2026-12-10T08:01:39+01:00",
+      "lead": {
+        "id": "5e37e3a625dd",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/aGPRX2/fyra-till-sjukhus-efter-trafikolycka",
+        "guid": "https://www.aftonbladet.se/nyheter/a/aGPRX2/fyra-till-sjukhus-efter-trafikolycka?utm_medium=rss",
+        "published_at": "2026-12-10T03:28:26+01:00",
+        "fetched_at": "2026-12-10T03:45:50+01:00",
+        "category": "sweden",
+        "image_url": "https://akamai.vgc.no/v2/images/1cd4be18-94dc-3e9b-b6eb-1620c1289399?format=auto&s=9fed5e44a87d10354d9845679b07018d2399ac4e&w=1000",
+        "sv": {
+          "title": "Fyra till sjukhus efter trafikolycka",
+          "summary": "En bilolycka inträffade i Jönköpings län under onsdagskvällen. Fyra personer fördes till…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Four taken to hospital after traffic accident",
+          "summary": "A car accident occurred in Jönköping County on Wednesday evening. Four people were taken to…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T03:45:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b99ea978b95c",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0fd5bcc2-fc22-4381-a9cb-0036416612f7",
+          "published_at": "2026-12-10T08:01:39+01:00",
+          "sv": {
+            "title": "Fyra allvarligt skadade efter olycka"
+          },
+          "en": {
+            "title": "Four seriously injured after accident"
+          }
+        },
+        {
+          "id": "c8bf9ae295d6",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81011",
+          "published_at": "2026-12-10T06:05:05+01:00",
+          "sv": {
+            "title": "Allvarlig bilolycka – fyra till sjukhus"
+          },
+          "en": {
+            "title": "Serious car accident – four taken to hospital"
+          }
+        },
+        {
+          "id": "19c95d4bebfd",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/r8gxAl/personbil-voltade-fyra-till-sjukhus",
+          "published_at": "2026-12-10T05:22:13+01:00",
+          "sv": {
+            "title": "Personbil voltade – fyra till sjukhus"
+          },
+          "en": {
+            "title": "Car overturns – four taken to hospital"
+          }
+        },
+        {
+          "id": "e028e8f0e339",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=178cce3a-82e0-42c3-8651-1fd08c507a3b",
+          "published_at": "2026-12-10T05:03:07+01:00",
+          "sv": {
+            "title": "Fyra till sjukhus efter olycka"
+          },
+          "en": {
+            "title": "Four taken to hospital after accident"
+          }
+        },
+        {
+          "id": "5e37e3a625dd",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/aGPRX2/fyra-till-sjukhus-efter-trafikolycka",
+          "published_at": "2026-12-10T03:28:26+01:00",
+          "sv": {
+            "title": "Fyra till sjukhus efter trafikolycka"
+          },
+          "en": {
+            "title": "Four taken to hospital after traffic accident"
+          }
+        }
+      ]
+    },
+    {
       "id": "c816e64c2add",
       "source_count": 3,
       "sources": [
@@ -1041,94 +1216,6 @@
       ]
     },
     {
-      "id": "5e37e3a625dd",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "expressen",
-        "svd"
-      ],
-      "first_published_at": "2026-12-10T03:28:26+01:00",
-      "last_published_at": "2026-12-10T06:05:05+01:00",
-      "lead": {
-        "id": "5e37e3a625dd",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/aGPRX2/fyra-till-sjukhus-efter-trafikolycka",
-        "guid": "https://www.aftonbladet.se/nyheter/a/aGPRX2/fyra-till-sjukhus-efter-trafikolycka?utm_medium=rss",
-        "published_at": "2026-12-10T03:28:26+01:00",
-        "fetched_at": "2026-12-10T03:45:50+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/1cd4be18-94dc-3e9b-b6eb-1620c1289399?format=auto&s=9fed5e44a87d10354d9845679b07018d2399ac4e&w=1000",
-        "sv": {
-          "title": "Fyra till sjukhus efter trafikolycka",
-          "summary": "En bilolycka inträffade i Jönköpings län under onsdagskvällen. Fyra personer fördes till…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Four taken to hospital after traffic accident",
-          "summary": "A car accident occurred in Jönköping County on Wednesday evening. Four people were taken to…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T03:45:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c8bf9ae295d6",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81011",
-          "published_at": "2026-12-10T06:05:05+01:00",
-          "sv": {
-            "title": "Allvarlig bilolycka – fyra till sjukhus"
-          },
-          "en": {
-            "title": "Serious car accident – four taken to hospital"
-          }
-        },
-        {
-          "id": "19c95d4bebfd",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/r8gxAl/personbil-voltade-fyra-till-sjukhus",
-          "published_at": "2026-12-10T05:22:13+01:00",
-          "sv": {
-            "title": "Personbil voltade – fyra till sjukhus"
-          },
-          "en": {
-            "title": "Car overturns – four taken to hospital"
-          }
-        },
-        {
-          "id": "e028e8f0e339",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=178cce3a-82e0-42c3-8651-1fd08c507a3b",
-          "published_at": "2026-12-10T05:03:07+01:00",
-          "sv": {
-            "title": "Fyra till sjukhus efter olycka"
-          },
-          "en": {
-            "title": "Four taken to hospital after accident"
-          }
-        },
-        {
-          "id": "5e37e3a625dd",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/aGPRX2/fyra-till-sjukhus-efter-trafikolycka",
-          "published_at": "2026-12-10T03:28:26+01:00",
-          "sv": {
-            "title": "Fyra till sjukhus efter trafikolycka"
-          },
-          "en": {
-            "title": "Four taken to hospital after traffic accident"
-          }
-        }
-      ]
-    },
-    {
       "id": "4466b51c4b72",
       "source_count": 3,
       "sources": [
@@ -1375,6 +1462,69 @@
           },
           "en": {
             "title": "Diana's dress sold at auction for SEK 60 million"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9846a9d7f015",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-10T07:48:49+01:00",
+      "last_published_at": "2026-12-10T07:58:06+01:00",
+      "lead": {
+        "id": "9846a9d7f015",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/GPaWjQ/overenskommelse-om-digital-euro-klar",
+        "guid": "https://www.aftonbladet.se/nyheter/a/GPaWjQ/overenskommelse-om-digital-euro-klar?utm_medium=rss",
+        "published_at": "2026-12-10T07:48:49+01:00",
+        "fetched_at": "2026-12-10T08:01:28+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/993e9bf2-0ce4-3416-92f2-445ea7fba311?format=auto&s=8395e6f74e08943a6ce4b2607e02954c31f676e5&w=1000",
+        "sv": {
+          "title": "Överenskommelse om digital euro klar",
+          "summary": "En överenskommelse har nåtts i EU om hur den digitala versionen av euron ska regleras.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Agreement on digital euro reached",
+          "summary": "An agreement has been reached in the EU on how the digital version of the euro is to be regulated."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T08:01:43+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e156bee08e24",
+          "source": "di",
+          "url": "https://www.di.se/live/overenskommelse-om-digital-euro-klar",
+          "published_at": "2026-12-10T07:58:06+01:00",
+          "sv": {
+            "title": "Överenskommelse om digital euro klar"
+          },
+          "en": {
+            "title": "Agreement on digital euro reached"
+          }
+        },
+        {
+          "id": "9846a9d7f015",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/GPaWjQ/overenskommelse-om-digital-euro-klar",
+          "published_at": "2026-12-10T07:48:49+01:00",
+          "sv": {
+            "title": "Överenskommelse om digital euro klar"
+          },
+          "en": {
+            "title": "Agreement on digital euro reached"
           }
         }
       ]
@@ -1906,68 +2056,6 @@
       ]
     },
     {
-      "id": "691bd27a0078",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "di"
-      ],
-      "first_published_at": "2026-12-10T01:03:00+01:00",
-      "last_published_at": "2026-12-10T05:43:36+01:00",
-      "lead": {
-        "id": "691bd27a0078",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9359656",
-        "guid": "rss:sr.se/article/9359656",
-        "published_at": "2026-12-10T01:03:00+01:00",
-        "fetched_at": "2026-12-10T01:15:40+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Jensen Huangs nya lön: En dollar",
-          "summary": "I USA har Jensen Huang fått en rejäl lönesänkning efter att han kommit tillbaka som vd för chiptillverkaren Nvidia. Fram till slutet av räkenskapsåret 2028 är Huangs årliga grundlön en dollar, rapporterar Reuters.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Jensen Huang's new salary: One dollar",
-          "summary": "In the US, Jensen Huang has received a drastic salary cut after returning as CEO of chipmaker Nvidia. Until the end of fiscal year 2028, Huang's annual base salary is one dollar, reports Reuters."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T01:15:45+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "529e491d30db",
-          "source": "di",
-          "url": "https://www.di.se/live/jensen-huangs-nya-arslon-1-dollar",
-          "published_at": "2026-12-10T05:43:36+01:00",
-          "sv": {
-            "title": "Jensen Huangs nya årslön: 1 dollar"
-          },
-          "en": {
-            "title": "Jensen Huang's new annual salary: 1 dollar"
-          }
-        },
-        {
-          "id": "691bd27a0078",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9359656",
-          "published_at": "2026-12-10T01:03:00+01:00",
-          "sv": {
-            "title": "Jensen Huangs nya lön: En dollar"
-          },
-          "en": {
-            "title": "Jensen Huang's new salary: One dollar"
-          }
-        }
-      ]
-    },
-    {
       "id": "e6f3c6fd0b2d",
       "source_count": 2,
       "sources": [
@@ -2399,69 +2487,6 @@
           },
           "en": {
             "title": "US harsh words about Zelenskyy"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6011c988cb21",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-09T20:12:03+01:00",
-      "last_published_at": "2026-12-09T22:04:29+01:00",
-      "lead": {
-        "id": "6011c988cb21",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/vkAo8j/representanthuset-rostar-for-att-undvika-nedstangning",
-        "guid": "https://www.aftonbladet.se/nyheter/a/vkAo8j/representanthuset-rostar-for-att-undvika-nedstangning?utm_medium=rss",
-        "published_at": "2026-12-09T20:12:03+01:00",
-        "fetched_at": "2026-12-09T20:15:44+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/b7573c6e-7a65-34c4-8b45-b9d6a2ec263e?format=auto&s=06f0a658378418da5aa8be413ecf8e6be58bfd46&w=1000",
-        "sv": {
-          "title": "Representanthuset röstar för att undvika nedstängning",
-          "summary": "Representanthuset i USA har röstat igenom en tillfällig lag för att undvika en nedstängning av den…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "House of Representatives votes to avert shutdown",
-          "summary": "The US House of Representatives has passed a temporary law to avert a shutdown of the…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-09T20:15:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a742690979f0",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/representanthuset-rostar-for-att-undvika-nedstangning",
-          "published_at": "2026-12-09T22:04:29+01:00",
-          "sv": {
-            "title": "Representanthuset röstar för att undvika nedstängning"
-          },
-          "en": {
-            "title": "House of Representatives votes to avoid shutdown"
-          }
-        },
-        {
-          "id": "6011c988cb21",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/vkAo8j/representanthuset-rostar-for-att-undvika-nedstangning",
-          "published_at": "2026-12-09T20:12:03+01:00",
-          "sv": {
-            "title": "Representanthuset röstar för att undvika nedstängning"
-          },
-          "en": {
-            "title": "House of Representatives votes to avert shutdown"
           }
         }
       ]
