@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T15:45:59+01:00",
+  "generated_at": "2026-12-10T16:01:27+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "44adb1a118cf",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/allt-om-nobelfestligheterna",
+      "guid": "ef5863e7-35d8-47c3-9e3f-8009d35540a6",
+      "published_at": "2026-12-10T16:00:00+01:00",
+      "fetched_at": "2026-12-10T16:01:18+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Allt om Nobelfestligheterna",
+        "summary": "Allt om pristagarna, maten, kläderna och kungligheterna.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Everything about the Nobel festivities",
+        "summary": "Everything about the laureates, the food, the clothes and the royals."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-10T16:01:23+01:00"
+      }
+    },
     {
       "id": "4e1f1dac165f",
       "schema_version": 1,
@@ -5208,33 +5234,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T00:01:43+01:00"
-      }
-    },
-    {
-      "id": "cc1cbca3c63a",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/allt-eller-inget-i-ny-jakt-pa-mh370",
-      "guid": "1f2afec4-4903-49b8-b6ff-feb8c819956d",
-      "published_at": "2026-12-07T23:00:00+01:00",
-      "fetched_at": "2026-12-07T23:01:16+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/77e62da0-3b42-41ff-9a40-acbf9b1b78e8.jpg?width=600",
-      "sv": {
-        "title": "Allt eller inget i ny jakt på MH370",
-        "summary": "Sökandet efter det försvunna planet MH370 har återupptagits, meddelade Malaysias regering på måndagen. Företaget Ocean Infinity får bara betalt om det lyckas med sitt uppdrag.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "All or nothing in new search for MH370",
-        "summary": "The search for the missing MH370 plane has resumed, Malaysia's government announced on Monday. Ocean Infinity only gets paid if it succeeds in its mission."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T23:01:19+01:00"
       }
     }
   ]
