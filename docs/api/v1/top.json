@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:31:11+01:00",
+  "generated_at": "2026-12-11T00:16:02+01:00",
   "count": 30,
   "stories": [
     {
@@ -185,7 +185,7 @@
         "dn"
       ],
       "first_published_at": "2026-12-10T10:46:00+01:00",
-      "last_published_at": "2026-12-10T21:54:01+01:00",
+      "last_published_at": "2026-12-11T00:09:13+01:00",
       "lead": {
         "id": "0ec49ec2df5c",
         "schema_version": 1,
@@ -214,6 +214,18 @@
         }
       },
       "items": [
+        {
+          "id": "94b8d8416770",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/nLAz4a/putin-hotar-med-nya-vapen-i-kaliningrad-nara-sverige",
+          "published_at": "2026-12-11T00:09:13+01:00",
+          "sv": {
+            "title": "Putins mystiska hot – 30 mil från svenska basen"
+          },
+          "en": {
+            "title": "Putin's mysterious threat – 30 mil from the Swedish base"
+          }
+        },
         {
           "id": "d239506078c2",
           "source": "dn",
@@ -1501,90 +1513,76 @@
       ]
     },
     {
-      "id": "f82d8e376a91",
-      "source_count": 4,
+      "id": "bf2776d1617a",
+      "source_count": 3,
       "sources": [
-        "dn",
-        "aftonbladet",
         "expressen",
-        "tv4"
+        "aftonbladet",
+        "svd"
       ],
-      "first_published_at": "2026-12-10T09:11:58+01:00",
-      "last_published_at": "2026-12-10T12:07:19+01:00",
+      "first_published_at": "2026-12-10T22:52:49+01:00",
+      "last_published_at": "2026-12-11T00:14:17+01:00",
       "lead": {
-        "id": "f82d8e376a91",
+        "id": "bf2776d1617a",
         "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sverige/flera-olyckor-pa-grund-av-sno-och-halka",
-        "guid": "https://www.dn.se/sverige/flera-olyckor-pa-grund-av-sno-och-halka/",
-        "published_at": "2026-12-10T09:11:58+01:00",
-        "fetched_at": "2026-12-10T09:15:40+01:00",
-        "category": "sweden",
-        "image_url": "https://static.bonniernews.se/ba/a40cfd15-17c3-43ed-924a-ecc73f0e4334.jpeg?io=1&width=1000",
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/varlden/eisenkot-vald-till-premiarminister-i-israel",
+        "guid": "https://www.expressen.se/nyheter/varlden/eisenkot-vald-till-premiarminister-i-israel/",
+        "published_at": "2026-12-10T22:52:49+01:00",
+        "fetched_at": "2026-12-10T23:01:15+01:00",
+        "category": "world",
         "sv": {
-          "title": "Flera olyckor på grund av snö och halka",
-          "summary": "Trafikolyckor och köbildning – snön och halkan ställer till det på vägar runt om i landet. – Man får hålla koll på väglaget, säger Denny Josefsson vid Trafikverket.",
+          "title": "Eisenkot vald till premiärminister i Israel",
+          "summary": "Knesset har med röstsiffrorna 58–50 röstat ja till en regering ledd av Gadi Eisenkot. Han tar därmed över som Israels premiärminister efter Benjamin Netanyahu.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Several accidents due to snow and icy roads",
-          "summary": "Traffic accidents and queues – snow and ice are causing problems on roads across the country. – You have to keep an eye on road conditions, says Denny Josefsson at the Transport Administration."
+          "title": "Eisenkot elected prime minister of Israel",
+          "summary": "The Knesset has voted 58–50 in favour of a government led by Gadi Eisenkot. He thereby takes over as prime minister of Israel from Benjamin Netanyahu."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T09:15:50+01:00"
+          "translated_at": "2026-12-10T23:01:22+01:00"
         }
       },
       "items": [
         {
-          "id": "4da5c9cc6e2d",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/4GoUvgjMe9CX0DpC1WNoe/meteorologen-har-kommit-olycksnotiser-pa-loepande-band",
-          "published_at": "2026-12-10T12:07:19+01:00",
+          "id": "fd4feb8c6c26",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJlXGz/trump-och-eisenkot-har-talat",
+          "published_at": "2026-12-11T00:14:17+01:00",
           "sv": {
-            "title": "Meteorologen: ”Har kommit olycksnotiser på löpande band”"
+            "title": "Trump och Eisenkot har talat"
           },
           "en": {
-            "title": "Meteorologist: \"Accident reports coming in non-stop\""
+            "title": "Trump and Eisenkot have spoken"
           }
         },
         {
-          "id": "2cf0232dbfc8",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/vader/halt-pa-vagarna-manga-olyckor-runtom-i-landet",
-          "published_at": "2026-12-10T11:46:32+01:00",
-          "sv": {
-            "title": "Halt på vägarna – många olyckor runtom i landet"
-          },
-          "en": {
-            "title": "Roads at a standstill – many accidents across the country"
-          }
-        },
-        {
-          "id": "ab49552ca867",
+          "id": "12b935889f78",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/OyQxdk/stopp-pa-e4-efter-dubbla-olyckor",
-          "published_at": "2026-12-10T09:39:18+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/kMR7KX/trump-och-eisenkot-har-talat",
+          "published_at": "2026-12-11T00:14:16+01:00",
           "sv": {
-            "title": "Snö och halka ställer till det på flera håll"
+            "title": "Trump och Eisenkot har talat"
           },
           "en": {
-            "title": "Snow and slush cause problems in several places"
+            "title": "Trump and Eisenkot have spoken"
           }
         },
         {
-          "id": "f82d8e376a91",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/flera-olyckor-pa-grund-av-sno-och-halka",
-          "published_at": "2026-12-10T09:11:58+01:00",
+          "id": "bf2776d1617a",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/eisenkot-vald-till-premiarminister-i-israel",
+          "published_at": "2026-12-10T22:52:49+01:00",
           "sv": {
-            "title": "Flera olyckor på grund av snö och halka"
+            "title": "Eisenkot vald till premiärminister i Israel"
           },
           "en": {
-            "title": "Several accidents due to snow and icy roads"
+            "title": "Eisenkot elected prime minister of Israel"
           }
         }
       ]
