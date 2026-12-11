@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:01:26+01:00",
+  "generated_at": "2026-12-11T21:15:56+01:00",
   "count": 30,
   "stories": [
     {
@@ -1137,6 +1137,95 @@
       ]
     },
     {
+      "id": "a1ed637f8714",
+      "source_count": 4,
+      "sources": [
+        "sydsvenskan",
+        "aftonbladet",
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-11T18:12:48+01:00",
+      "last_published_at": "2026-12-11T21:01:52+01:00",
+      "lead": {
+        "id": "a1ed637f8714",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/malmo/malmos-kommunalrad-halimo-v-avgar",
+        "guid": "1e8ef69c-d8f2-4e08-a559-b976f227f18b",
+        "published_at": "2026-12-11T18:12:48+01:00",
+        "fetched_at": "2026-12-11T18:16:04+01:00",
+        "category": "politics",
+        "image_url": "https://static.bonniernews.se/ba/a4591a89-91a2-43bd-804f-1948710abf3a.jpeg?width=600",
+        "sv": {
+          "title": "Malmös kommunalråd Halimo Bashir Abdi (V) avgår",
+          "summary": "Halimo Nuur Bashir Abdi avgår som kommunalråd efter hat och hot. – Hon har lämnat in sin avskedsansökan och avsagt sig alla uppdrag, säger Sadiye Altundal, gruppledare Vänsterpartiet Malmö.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Malmö municipal commissioner Halimo Bashir Abdi (V) resigns",
+          "summary": "Halimo Nuur Bashir Abdi is resigning as municipal commissioner after hate and threats. – She has submitted her resignation and relinquished all her posts, says Sadiye Altundal, group leader for the Left Party Malmö."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T18:16:13+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "606baa5218d9",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/halimo-nuur-bashir-abdi-v-avgar-hat-och-hot",
+          "published_at": "2026-12-11T21:01:52+01:00",
+          "sv": {
+            "title": "Halimo Nuur Bashir Abdi (V) avgår: Hat och hot"
+          },
+          "en": {
+            "title": "Halimo Nuur Bashir Abdi (V) resigns: Hatred and threats"
+          }
+        },
+        {
+          "id": "30002f50947d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81118",
+          "published_at": "2026-12-11T18:38:17+01:00",
+          "sv": {
+            "title": "V-politiker avgår efter hot"
+          },
+          "en": {
+            "title": "Left Party politician resigns after threats"
+          }
+        },
+        {
+          "id": "1219d819dc4e",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/4E1yMG/v-politiker-i-malmo-avgar-efter-hat-och-hot",
+          "published_at": "2026-12-11T18:14:59+01:00",
+          "sv": {
+            "title": "V-politiker i Malmö avgår efter \"hat och hot\""
+          },
+          "en": {
+            "title": "Malmö left-party politician resigns after \"hate and threats\""
+          }
+        },
+        {
+          "id": "a1ed637f8714",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/malmo/malmos-kommunalrad-halimo-v-avgar",
+          "published_at": "2026-12-11T18:12:48+01:00",
+          "sv": {
+            "title": "Malmös kommunalråd Halimo Bashir Abdi (V) avgår"
+          },
+          "en": {
+            "title": "Malmö municipal commissioner Halimo Bashir Abdi (V) resigns"
+          }
+        }
+      ]
+    },
+    {
       "id": "3385aa2d4b42",
       "source_count": 4,
       "sources": [
@@ -1731,82 +1820,6 @@
       ]
     },
     {
-      "id": "a1ed637f8714",
-      "source_count": 3,
-      "sources": [
-        "sydsvenskan",
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-11T18:12:48+01:00",
-      "last_published_at": "2026-12-11T18:38:17+01:00",
-      "lead": {
-        "id": "a1ed637f8714",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/malmo/malmos-kommunalrad-halimo-v-avgar",
-        "guid": "1e8ef69c-d8f2-4e08-a559-b976f227f18b",
-        "published_at": "2026-12-11T18:12:48+01:00",
-        "fetched_at": "2026-12-11T18:16:04+01:00",
-        "category": "politics",
-        "image_url": "https://static.bonniernews.se/ba/a4591a89-91a2-43bd-804f-1948710abf3a.jpeg?width=600",
-        "sv": {
-          "title": "Malmös kommunalråd Halimo Bashir Abdi (V) avgår",
-          "summary": "Halimo Nuur Bashir Abdi avgår som kommunalråd efter hat och hot. – Hon har lämnat in sin avskedsansökan och avsagt sig alla uppdrag, säger Sadiye Altundal, gruppledare Vänsterpartiet Malmö.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Malmö municipal commissioner Halimo Bashir Abdi (V) resigns",
-          "summary": "Halimo Nuur Bashir Abdi is resigning as municipal commissioner after hate and threats. – She has submitted her resignation and relinquished all her posts, says Sadiye Altundal, group leader for the Left Party Malmö."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T18:16:13+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "30002f50947d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81118",
-          "published_at": "2026-12-11T18:38:17+01:00",
-          "sv": {
-            "title": "V-politiker avgår efter hot"
-          },
-          "en": {
-            "title": "Left Party politician resigns after threats"
-          }
-        },
-        {
-          "id": "1219d819dc4e",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/4E1yMG/v-politiker-i-malmo-avgar-efter-hat-och-hot",
-          "published_at": "2026-12-11T18:14:59+01:00",
-          "sv": {
-            "title": "V-politiker i Malmö avgår efter \"hat och hot\""
-          },
-          "en": {
-            "title": "Malmö left-party politician resigns after \"hate and threats\""
-          }
-        },
-        {
-          "id": "a1ed637f8714",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/malmo/malmos-kommunalrad-halimo-v-avgar",
-          "published_at": "2026-12-11T18:12:48+01:00",
-          "sv": {
-            "title": "Malmös kommunalråd Halimo Bashir Abdi (V) avgår"
-          },
-          "en": {
-            "title": "Malmö municipal commissioner Halimo Bashir Abdi (V) resigns"
-          }
-        }
-      ]
-    },
-    {
       "id": "4a8c2ff9fa94",
       "source_count": 3,
       "sources": [
@@ -2274,6 +2287,68 @@
       ]
     },
     {
+      "id": "762435fb9c91",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "dn"
+      ],
+      "first_published_at": "2026-12-11T19:53:50+01:00",
+      "last_published_at": "2026-12-11T21:12:36+01:00",
+      "lead": {
+        "id": "762435fb9c91",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/kungligt/kungens-miljonkop-prinsessan-birgittas-smycken",
+        "guid": "https://www.expressen.se/nyheter/kungligt/kungens-miljonkop-prinsessan-birgittas-smycken/",
+        "published_at": "2026-12-11T19:53:50+01:00",
+        "fetched_at": "2026-12-11T20:01:22+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Kungens miljonköp: Prinsessan Birgittas smycken",
+          "summary": "Prinsessan Birgittas privata smycken auktionerades ut. Nu står det klart att kungen har köpt tillbaka Birgittas – och sin mammas – tidigare safirhalsband.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "The King's million-krona purchase: Princess Birgitta's jewellery",
+          "summary": "Princess Birgitta's private jewellery was auctioned off. It is now confirmed that the King has bought back Birgitta's – and his mother's – earlier sapphire necklace."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T20:01:30+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8bc64b314e09",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/kungahuset-kopte-prinsessan-birgittas-safirhalsband",
+          "published_at": "2026-12-11T21:12:36+01:00",
+          "sv": {
+            "title": "Prinsessan Birgittas safirsmycken såldes på auktion – bärs av Victoria"
+          },
+          "en": {
+            "title": "Princess Birgitta's sapphire jewellery sold at auction – worn by Victoria"
+          }
+        },
+        {
+          "id": "762435fb9c91",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/kungligt/kungens-miljonkop-prinsessan-birgittas-smycken",
+          "published_at": "2026-12-11T19:53:50+01:00",
+          "sv": {
+            "title": "Kungens miljonköp: Prinsessan Birgittas smycken"
+          },
+          "en": {
+            "title": "The King's million-krona purchase: Princess Birgitta's jewellery"
+          }
+        }
+      ]
+    },
+    {
       "id": "0ba48d5a0e7e",
       "source_count": 2,
       "sources": [
@@ -2710,69 +2785,6 @@
           },
           "en": {
             "title": "Carl-Oskar Bohlin invites Nooshi Dadgostar"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a51f06f8ab5c",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-11T15:38:22+01:00",
-      "last_published_at": "2026-12-11T15:42:57+01:00",
-      "lead": {
-        "id": "a51f06f8ab5c",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/j3BonA/israel-militanta-bosattare-kan-sattas-i-hakte",
-        "guid": "https://www.aftonbladet.se/nyheter/a/j3BonA/israel-militanta-bosattare-kan-sattas-i-hakte?utm_medium=rss",
-        "published_at": "2026-12-11T15:38:22+01:00",
-        "fetched_at": "2026-12-11T15:45:43+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/655b2ad0-40fe-39a3-abce-f28795d7ce4b?format=auto&s=63274aace17379aa8587b38adae76abea0276cea&w=1000",
-        "sv": {
-          "title": "Israel: Militanta bosättare kan sättas i häkte",
-          "summary": "Israels nya regering under Gadi Eisenkot skärper tonen mot extremistiska bosättare.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Israel: Militant settlers could be remanded in custody",
-          "summary": "Israel's new government under Gadi Eisenkot is toughening its stance against extremist settlers."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T15:45:51+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c67f08f03257",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/israel-militanta-bosattare-kan-sattas-i-hakte",
-          "published_at": "2026-12-11T15:42:57+01:00",
-          "sv": {
-            "title": "Israel: Militanta bosättare kan sättas i häkte"
-          },
-          "en": {
-            "title": "Israel: Militant settlers could be remanded in custody"
-          }
-        },
-        {
-          "id": "a51f06f8ab5c",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/j3BonA/israel-militanta-bosattare-kan-sattas-i-hakte",
-          "published_at": "2026-12-11T15:38:22+01:00",
-          "sv": {
-            "title": "Israel: Militanta bosättare kan sättas i häkte"
-          },
-          "en": {
-            "title": "Israel: Militant settlers could be remanded in custody"
           }
         }
       ]
