@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T02:45:57+01:00",
+  "generated_at": "2026-12-11T04:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "823f3525defe",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9360531",
+      "guid": "rss:sr.se/article/9360531",
+      "published_at": "2026-12-11T03:47:00+01:00",
+      "fetched_at": "2026-12-11T04:01:12+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Vill skicka soldater – efter brutala mordet i New York",
+        "summary": "Ett mord i tunnelbanan i New York får politiska konsekvenser. President Trump uppmanar stadens ledning att ta emot federala säkerhetsresurser som FBI-agenter och soldater från nationalgardet. Utspelet kommer efter att en 42-årig man dödades på en tunnelbanestation i Brooklyn.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Wants to send soldiers – after brutal murder in New York",
+        "summary": "A murder in the New York subway is having political consequences. President Trump urges the city's leadership to accept federal security resources such as FBI agents and National Guard soldiers. The move comes after a 42-year-old man was killed at a subway station in Brooklyn."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T04:01:18+01:00"
+      }
+    },
     {
       "id": "1a5f3de2084e",
       "schema_version": 1,
@@ -5369,35 +5395,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T22:31:13+01:00"
-      }
-    },
-    {
-      "id": "1395c6b28ffd",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/3TPYNd1NkihOQNZgChFlQ3/risk-foer-nedstaengningskaos-i-usa-julen-kan-bli-raeddningen",
-      "guid": "3TPYNd1NkihOQNZgChFlQ3",
-      "published_at": "2026-12-08T22:14:02+01:00",
-      "fetched_at": "2026-12-08T22:15:50+01:00",
-      "category": "world",
-      "feed_categories": [
-        "USA"
-      ],
-      "sv": {
-        "title": "Risk för nedstängningskaos i USA – julen kan bli räddningen",
-        "summary": "Kongressen i USA måste komma överens om statsbudgeten den här veckan för att undvika en nedstängning av statsapparaten, något som brukar skapa kaos i bland annat flygtrafiken.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Risk of shutdown chaos in the US – Christmas could be the rescue",
-        "summary": "Congress in the US must agree on the state budget this week to avoid a shutdown of the government apparatus, something that usually creates chaos in air travel among other things."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T22:15:56+01:00"
       }
     }
   ]
