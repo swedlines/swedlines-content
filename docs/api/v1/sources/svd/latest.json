@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-11T15:45:57+01:00",
+  "generated_at": "2026-12-11T16:01:27+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "789aabac308a",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81112",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81112&utm_medium=rss",
+      "published_at": "2026-12-11T15:47:31+01:00",
+      "fetched_at": "2026-12-11T16:01:18+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Sture Bergwall är död"
+      },
+      "en": {
+        "title": "Sture Bergwall is dead"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T16:01:24+01:00"
+      }
+    },
     {
       "id": "cc458fbe1de9",
       "schema_version": 1,
@@ -5211,33 +5234,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T00:31:14+01:00"
-      }
-    },
-    {
-      "id": "f8ec2f5e984c",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/8P6KVQ/advokaten-sa-gor-ni-for-att-arvet-inte-ska-ta-en-omvag-via-dig",
-      "guid": "https://www.svd.se/a/8P6KVQ/advokaten-sa-gor-ni-for-att-arvet-inte-ska-ta-en-omvag-via-dig?utm_medium=rss",
-      "published_at": "2026-12-09T00:01:00+01:00",
-      "fetched_at": "2026-12-09T00:15:56+01:00",
-      "category": "other",
-      "image_url": "https://akamai.vgc.no/v2/images/b41b6c4e-5fb8-3075-94c4-cc6583549cb8?format=auto&s=d2363fd2629ac37ad0c0f87e64c4e0068602edd3&w=1000",
-      "sv": {
-        "title": "”Hur slussar vi fars arv direkt till mina barn?”",
-        "summary": "Frågeställaren vill avstå arvet från sin far för att ge det direkt till de två barnen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "“How do we pass my father's inheritance directly to my children?”",
-        "summary": "The person asking wants to waive the inheritance from their father to give it directly to the two children."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T00:16:05+01:00"
       }
     }
   ]

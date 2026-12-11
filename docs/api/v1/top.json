@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:45:57+01:00",
+  "generated_at": "2026-12-11T16:01:27+01:00",
   "count": 30,
   "stories": [
     {
@@ -814,6 +814,94 @@
       ]
     },
     {
+      "id": "85de84d51bb5",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "svd",
+        "expressen",
+        "dn"
+      ],
+      "first_published_at": "2026-12-11T15:44:00+01:00",
+      "last_published_at": "2026-12-11T15:56:52+01:00",
+      "lead": {
+        "id": "85de84d51bb5",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9361171",
+        "guid": "rss:sr.se/article/9361171",
+        "published_at": "2026-12-11T15:44:00+01:00",
+        "fetched_at": "2026-12-11T16:01:17+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Sture Bergwall är död",
+          "summary": "Sture Bergwall, som tidigare var känd som Thomas Quick, har avlidit, uppger familjen för TT. Bergwall blev 76 år.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Sture Bergwall is dead",
+          "summary": "Sture Bergwall, who was formerly known as Thomas Quick, has died, his family tells TT. Bergwall became 76 years old."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T16:01:24+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2c23a733c8d5",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/sture-bergwall-ar-dod",
+          "published_at": "2026-12-11T15:56:52+01:00",
+          "sv": {
+            "title": "Sture Bergwall är död"
+          },
+          "en": {
+            "title": "Sture Bergwall is dead"
+          }
+        },
+        {
+          "id": "d55324f7a196",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/sture-bergwall-ar-dod-2qfyn",
+          "published_at": "2026-12-11T15:51:29+01:00",
+          "sv": {
+            "title": "Sture Bergwall är död"
+          },
+          "en": {
+            "title": "Sture Bergwall is dead"
+          }
+        },
+        {
+          "id": "789aabac308a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81112",
+          "published_at": "2026-12-11T15:47:31+01:00",
+          "sv": {
+            "title": "Sture Bergwall är död"
+          },
+          "en": {
+            "title": "Sture Bergwall is dead"
+          }
+        },
+        {
+          "id": "85de84d51bb5",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9361171",
+          "published_at": "2026-12-11T15:44:00+01:00",
+          "sv": {
+            "title": "Sture Bergwall är död"
+          },
+          "en": {
+            "title": "Sture Bergwall is dead"
+          }
+        }
+      ]
+    },
+    {
       "id": "3385aa2d4b42",
       "source_count": 4,
       "sources": [
@@ -1438,7 +1526,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-11T15:44:07+01:00",
-      "last_published_at": "2026-12-11T15:44:11+01:00",
+      "last_published_at": "2026-12-11T15:44:29+01:00",
       "lead": {
         "id": "3281f2721b59",
         "schema_version": 1,
@@ -1466,6 +1554,18 @@
         }
       },
       "items": [
+        {
+          "id": "089d19c0660c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/ARlj95/sture-bergwall-dod",
+          "published_at": "2026-12-11T15:44:29+01:00",
+          "sv": {
+            "title": "Sture Bergwall är död – tidigare Thomas Quick"
+          },
+          "en": {
+            "title": "Sture Bergwall is dead – formerly Thomas Quick"
+          }
+        },
         {
           "id": "835073d3629a",
           "source": "sydsvenskan",
@@ -2618,69 +2718,6 @@
           },
           "en": {
             "title": "Soaring electricity prices behind rising inflation"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ab3a106fe4a5",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-11T12:52:50+01:00",
-      "last_published_at": "2026-12-11T12:52:50+01:00",
-      "lead": {
-        "id": "ab3a106fe4a5",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/0vKPEo/tiger-pa-rymmen-duckar-pilar-och-elefanter",
-        "guid": "https://www.aftonbladet.se/nyheter/a/0vKPEo/tiger-pa-rymmen-duckar-pilar-och-elefanter?utm_medium=rss",
-        "published_at": "2026-12-11T12:52:50+01:00",
-        "fetched_at": "2026-12-11T13:01:13+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/c064a8e1-0090-34b7-a458-a54fd2bc29c2?format=auto&s=5151993aa50332900d8b33da8a8c08d6a91f04e8&w=1000",
-        "sv": {
-          "title": "Tiger på rymmen duckar pilar och elefanter",
-          "summary": "Drönare, bedövningspilar och elefanter. Trots en jätteinsats har en förrymd tiger i södra Indien…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Escaped tiger dodges arrows and elephants",
-          "summary": "Drones, tranquilliser darts and elephants. Despite a massive effort, an escaped tiger in southern India…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T13:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ff0c00522cea",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wdewEn/tiger-pa-rymmen-duckar-pilar-och-elefanter",
-          "published_at": "2026-12-11T12:52:50+01:00",
-          "sv": {
-            "title": "Tiger på rymmen duckar pilar och elefanter"
-          },
-          "en": {
-            "title": "Escaped tiger dodges arrows and elephants"
-          }
-        },
-        {
-          "id": "ab3a106fe4a5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/0vKPEo/tiger-pa-rymmen-duckar-pilar-och-elefanter",
-          "published_at": "2026-12-11T12:52:50+01:00",
-          "sv": {
-            "title": "Tiger på rymmen duckar pilar och elefanter"
-          },
-          "en": {
-            "title": "Escaped tiger dodges arrows and elephants"
           }
         }
       ]
