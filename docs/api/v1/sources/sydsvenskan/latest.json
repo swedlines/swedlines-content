@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T08:01:34+01:00",
+  "generated_at": "2026-12-11T08:31:13+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b93d8e8beaac",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/skelett-hittade-i-kallare-lite-markligt",
+      "guid": "2766f863-d525-4c3b-adf9-edd61fa90741",
+      "published_at": "2026-12-11T08:30:30+01:00",
+      "fetched_at": "2026-12-11T08:31:04+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Skelett hittade i källare: ”Lite märkligt”",
+        "summary": "I ett lägenhetshus i centrala Stockholm har något oväntat dykt upp i källaren: Två skelett.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Skeletons found in basement: “Quite strange”",
+        "summary": "In an apartment building in central Stockholm, something unexpected has turned up in the basement: two skeletons."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T08:31:10+01:00"
+      }
+    },
     {
       "id": "962aeecb9b47",
       "schema_version": 1,
@@ -5195,33 +5221,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T14:31:20+01:00"
-      }
-    },
-    {
-      "id": "7daa4adb0ce1",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/sa-vill-afd-stopa-om-delstaten-och-tyskland-8eV3t",
-      "guid": "ea41e175-6717-440b-8e51-2fc12800458c",
-      "published_at": "2026-12-08T14:15:09+01:00",
-      "fetched_at": "2026-12-08T14:15:49+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/1a3fd72e-614c-47fc-87ec-0f93085e7bb7.jpg?width=600",
-      "sv": {
-        "title": "Så vill AFD stöpa om delstaten – och Tyskland",
-        "summary": "Det tyska ytterhögerpartiet AFD är extremistklassat i delstaten Sachsen-Anhalt. Nu blir partiets toppkandidat Ulrich Siegmund högste politiskt ansvarige i delstaten.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "This is how AfD wants to remake the state – and Germany",
-        "summary": "Germany's far-right party AfD has been classified as extremist in the state of Saxony-Anhalt. Now the party's lead candidate Ulrich Siegmund is set to become the top political official in the state."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T14:15:54+01:00"
       }
     }
   ]
