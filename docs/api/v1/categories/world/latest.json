@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T14:31:19+01:00",
+  "generated_at": "2026-12-11T14:45:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8cca10e1a211",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
+      "published_at": "2026-12-11T14:36:49+01:00",
+      "fetched_at": "2026-12-11T14:45:43+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Misstänkt terrorattack i Kiev",
+        "summary": "Bil exploderade – general en av flera döda",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected terror attack in Kyiv",
+        "summary": "Car explodes – general among several dead"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T14:45:49+01:00"
+      }
+    },
     {
       "id": "ff5dff3a815f",
       "schema_version": 1,
@@ -5380,32 +5406,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T16:31:13+01:00"
-      }
-    },
-    {
-      "id": "0d2e1360127e",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/oMAg0K/uppgifter-tva-doda-i-israeliska-angrepp-mot-gaza",
-      "guid": "https://www.aftonbladet.se/nyheter/a/oMAg0K/uppgifter-tva-doda-i-israeliska-angrepp-mot-gaza?utm_medium=rss",
-      "published_at": "2026-12-09T16:04:15+01:00",
-      "fetched_at": "2026-12-09T16:15:50+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Uppgifter: Två döda i israeliska angrepp mot Gaza",
-        "summary": "Två personer, varav ett barn, har dödats i ett israeliskt drönaranfall mot ett flyktingläger i…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Reports: Two dead in Israeli strikes on Gaza",
-        "summary": "Two people, one of them a child, have been killed in an Israeli drone strike on a refugee camp in…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T16:15:56+01:00"
       }
     }
   ]
