@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:01:41+01:00",
+  "generated_at": "2026-12-11T11:15:56+01:00",
   "count": 30,
   "stories": [
     {
@@ -157,16 +157,17 @@
     },
     {
       "id": "e0e49095d933",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "svd",
         "aftonbladet",
         "di",
         "sydsvenskan",
-        "dn"
+        "dn",
+        "sr"
       ],
       "first_published_at": "2026-12-11T10:11:47+01:00",
-      "last_published_at": "2026-12-11T10:44:54+01:00",
+      "last_published_at": "2026-12-11T11:08:00+01:00",
       "lead": {
         "id": "e0e49095d933",
         "schema_version": 1,
@@ -195,6 +196,18 @@
         }
       },
       "items": [
+        {
+          "id": "fc96fd9f61e1",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9360758",
+          "published_at": "2026-12-11T11:08:00+01:00",
+          "sv": {
+            "title": "Stor passläcka – kronprinsessan Victoria drabbad"
+          },
+          "en": {
+            "title": "Major passport leak – Crown Princess Victoria affected"
+          }
+        },
         {
           "id": "48bde4ae38b4",
           "source": "dn",
@@ -1504,6 +1517,131 @@
       ]
     },
     {
+      "id": "21898458265d",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-11T11:10:20+01:00",
+      "last_published_at": "2026-12-11T11:10:20+01:00",
+      "lead": {
+        "id": "21898458265d",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/vkAajX/utslappsstrid-i-bryssel-in-pa-morgonkvisten",
+        "guid": "https://www.svd.se/a/vkAajX/utslappsstrid-i-bryssel-in-pa-morgonkvisten?utm_medium=rss",
+        "published_at": "2026-12-11T11:10:20+01:00",
+        "fetched_at": "2026-12-11T11:15:43+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/eab5826f-5828-31ed-95ef-9d76ead42f97?format=auto&s=921a0fc7a527729eaa01255c811caaa2a1ac738a&w=1000",
+        "sv": {
+          "title": "Utsläppsstrid i Bryssel – ”in på morgonkvisten”",
+          "summary": "En tuff strid väntar när EU-länderna ska försöka enas om att modernisera utsläppshandeln.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Emissions clash in Brussels – \"in for a rough morning\"",
+          "summary": "A tough battle awaits as EU countries try to agree on modernising the emissions trading system."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T11:15:53+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f87f79ceed28",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/QrmGkq/utslappsstrid-i-bryssel-in-pa-morgonkvisten",
+          "published_at": "2026-12-11T11:10:20+01:00",
+          "sv": {
+            "title": "Utsläppsstrid i Bryssel – ”in på morgonkvisten”"
+          },
+          "en": {
+            "title": "Emissions clash in Brussels – \"in for a rough morning\""
+          }
+        },
+        {
+          "id": "21898458265d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/vkAajX/utslappsstrid-i-bryssel-in-pa-morgonkvisten",
+          "published_at": "2026-12-11T11:10:20+01:00",
+          "sv": {
+            "title": "Utsläppsstrid i Bryssel – ”in på morgonkvisten”"
+          },
+          "en": {
+            "title": "Emissions clash in Brussels – \"in for a rough morning\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "823f3525defe",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "svd"
+      ],
+      "first_published_at": "2026-12-11T03:47:00+01:00",
+      "last_published_at": "2026-12-11T11:08:54+01:00",
+      "lead": {
+        "id": "823f3525defe",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9360531",
+        "guid": "rss:sr.se/article/9360531",
+        "published_at": "2026-12-11T03:47:00+01:00",
+        "fetched_at": "2026-12-11T04:01:12+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Vill skicka soldater – efter brutala mordet i New York",
+          "summary": "Ett mord i tunnelbanan i New York får politiska konsekvenser. President Trump uppmanar stadens ledning att ta emot federala säkerhetsresurser som FBI-agenter och soldater från nationalgardet. Utspelet kommer efter att en 42-årig man dödades på en tunnelbanestation i Brooklyn.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Wants to send soldiers – after brutal murder in New York",
+          "summary": "A murder in the New York subway is having political consequences. President Trump urges the city's leadership to accept federal security resources such as FBI agents and National Guard soldiers. The move comes after a 42-year-old man was killed at a subway station in Brooklyn."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T04:01:18+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "80c4ffec28af",
+          "source": "svd",
+          "url": "https://www.svd.se/a/4E19Mo/trump-vill-se-fler-soldater-i-new-york-efter-mordet-pa-jacky-i-tunnelbanan",
+          "published_at": "2026-12-11T11:08:54+01:00",
+          "sv": {
+            "title": "Efter mordet: Trump vill se ”stort antal” soldater"
+          },
+          "en": {
+            "title": "After the murder: Trump wants to see a \"large number\" of soldiers"
+          }
+        },
+        {
+          "id": "823f3525defe",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9360531",
+          "published_at": "2026-12-11T03:47:00+01:00",
+          "sv": {
+            "title": "Vill skicka soldater – efter brutala mordet i New York"
+          },
+          "en": {
+            "title": "Wants to send soldiers – after brutal murder in New York"
+          }
+        }
+      ]
+    },
+    {
       "id": "cc9ac3576700",
       "source_count": 2,
       "sources": [
@@ -2186,132 +2324,6 @@
           },
           "en": {
             "title": "Wants to protect intelligence after AfD's win"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e3d240a70d0f",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "di"
-      ],
-      "first_published_at": "2026-12-11T05:05:45+01:00",
-      "last_published_at": "2026-12-11T05:37:28+01:00",
-      "lead": {
-        "id": "e3d240a70d0f",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/yzRWne/fallen-fortsatter-efter-ai-oro",
-        "guid": "https://www.svd.se/a/yzRWne/fallen-fortsatter-efter-ai-oro?utm_medium=rss",
-        "published_at": "2026-12-11T05:05:45+01:00",
-        "fetched_at": "2026-12-11T05:15:42+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/0483d969-d2d6-318c-a570-809dd2f54573?format=auto&s=dd496bfd0fef59f4f40fd99828daaf24982eaf87&w=1000",
-        "sv": {
-          "title": "Fallen fortsätter efter AI-oro",
-          "summary": "Asiatiska index följer Wall Street och pekar nedåt i fredagens inledande handel.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Stocks keep falling on AI concerns",
-          "summary": "Asian indices follow Wall Street and point downward in Friday's opening trade."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T05:15:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "157a2c786c20",
-          "source": "di",
-          "url": "https://www.di.se/live/fallen-fortsatter-efter-ai-oro",
-          "published_at": "2026-12-11T05:37:28+01:00",
-          "sv": {
-            "title": "Fallen fortsätter efter AI-oro"
-          },
-          "en": {
-            "title": "Stocks keep falling after AI worries"
-          }
-        },
-        {
-          "id": "e3d240a70d0f",
-          "source": "svd",
-          "url": "https://www.svd.se/a/yzRWne/fallen-fortsatter-efter-ai-oro",
-          "published_at": "2026-12-11T05:05:45+01:00",
-          "sv": {
-            "title": "Fallen fortsätter efter AI-oro"
-          },
-          "en": {
-            "title": "Stocks keep falling on AI concerns"
-          }
-        }
-      ]
-    },
-    {
-      "id": "39ec1aebc2c2",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-11T04:11:11+01:00",
-      "last_published_at": "2026-12-11T04:11:11+01:00",
-      "lead": {
-        "id": "39ec1aebc2c2",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/oMA5mR/kallor-kronprinsen-skippar-g20-efter-attackerna",
-        "guid": "https://www.aftonbladet.se/nyheter/a/oMA5mR/kallor-kronprinsen-skippar-g20-efter-attackerna?utm_medium=rss",
-        "published_at": "2026-12-11T04:11:11+01:00",
-        "fetched_at": "2026-12-11T04:15:54+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/cd93b4de-6176-312a-bb3e-eb4fab9319a2?format=auto&s=a648cf7d0d8d4c1a6b84111053d50afeeab890d8&w=1000",
-        "sv": {
-          "title": "Källor: Kronprinsen skippar G20 efter attackerna",
-          "summary": "Saudiarabiens kronprins Mohammed bin Salman kommer inte att delta i G20-mötet nästa vecka, uppger…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Sources: Crown Prince skips G20 after attacks",
-          "summary": "Saudi Crown Prince Mohammed bin Salman will not attend the G20 meeting next week, according to…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T04:15:59+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cb4fe2c9f10d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/2vdr0G/kallor-kronprinsen-skippar-g20-efter-attackerna",
-          "published_at": "2026-12-11T04:11:11+01:00",
-          "sv": {
-            "title": "Källor: Kronprinsen skippar G20 efter attackerna"
-          },
-          "en": {
-            "title": "Sources: Crown Prince skips G20 after attacks"
-          }
-        },
-        {
-          "id": "39ec1aebc2c2",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/oMA5mR/kallor-kronprinsen-skippar-g20-efter-attackerna",
-          "published_at": "2026-12-11T04:11:11+01:00",
-          "sv": {
-            "title": "Källor: Kronprinsen skippar G20 efter attackerna"
-          },
-          "en": {
-            "title": "Sources: Crown Prince skips G20 after attacks"
           }
         }
       ]
