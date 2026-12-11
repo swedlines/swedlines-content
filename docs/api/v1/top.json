@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:46:01+01:00",
+  "generated_at": "2026-12-11T19:01:49+01:00",
   "count": 30,
   "stories": [
     {
@@ -1607,6 +1607,82 @@
       ]
     },
     {
+      "id": "8a1ba0397cab",
+      "source_count": 3,
+      "sources": [
+        "sydsvenskan",
+        "svd",
+        "dn"
+      ],
+      "first_published_at": "2026-12-11T18:42:25+01:00",
+      "last_published_at": "2026-12-11T18:51:13+01:00",
+      "lead": {
+        "id": "8a1ba0397cab",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sport/sverige-stalls-mot-usa-i-fotbolls-vm",
+        "guid": "cabfecf9-b3bc-457f-983e-8f507a2962c1",
+        "published_at": "2026-12-11T18:42:25+01:00",
+        "fetched_at": "2026-12-11T18:45:52+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/fb2011bc-370c-400a-8e01-e1a7f97cf3e8.jpg?width=600",
+        "sv": {
+          "title": "Sverige ställs mot USA i fotbolls-VM",
+          "summary": "Det svenska damlandslaget lottades i samma grupp som USA, Irland och Filippinerna i fotbolls-VM i Brasilien.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Sweden drawn against USA at the football World Cup",
+          "summary": "The Swedish women's national team was drawn in the same group as USA, Ireland and the Philippines at the football World Cup in Brazil."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T18:45:56+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ad88503124cc",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/sverige-stalls-mot-usa-i-fotbolls-vm",
+          "published_at": "2026-12-11T18:51:13+01:00",
+          "sv": {
+            "title": "Sverige ställs mot USA i fotbolls-VM"
+          },
+          "en": {
+            "title": "Sweden to face USA at football World Cup"
+          }
+        },
+        {
+          "id": "a22bc7410a89",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81119",
+          "published_at": "2026-12-11T18:44:44+01:00",
+          "sv": {
+            "title": "Klart: Länderna som möter Sverige i fotbolls-VM"
+          },
+          "en": {
+            "title": "Confirmed: the countries Sweden will face at the football World Cup"
+          }
+        },
+        {
+          "id": "8a1ba0397cab",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/sverige-stalls-mot-usa-i-fotbolls-vm",
+          "published_at": "2026-12-11T18:42:25+01:00",
+          "sv": {
+            "title": "Sverige ställs mot USA i fotbolls-VM"
+          },
+          "en": {
+            "title": "Sweden drawn against USA at the football World Cup"
+          }
+        }
+      ]
+    },
+    {
       "id": "a1ed637f8714",
       "source_count": 3,
       "sources": [
@@ -2564,142 +2640,127 @@
       ]
     },
     {
-      "id": "299e36e4784e",
-      "source_count": 3,
+      "id": "27d50f81f9b7",
+      "source_count": 2,
       "sources": [
-        "tv4",
-        "aftonbladet",
-        "sydsvenskan"
+        "dn",
+        "svd"
       ],
-      "first_published_at": "2026-12-10T19:54:48+01:00",
-      "last_published_at": "2026-12-11T06:57:41+01:00",
+      "first_published_at": "2026-12-11T14:51:42+01:00",
+      "last_published_at": "2026-12-11T18:54:12+01:00",
       "lead": {
-        "id": "299e36e4784e",
+        "id": "27d50f81f9b7",
         "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/5IypADgm1Y7va8sV3eXmNV/laekare-doems-haengde-ut-tre-kollegor-som-prostituerade",
-        "guid": "5IypADgm1Y7va8sV3eXmNV",
-        "published_at": "2026-12-10T19:54:48+01:00",
-        "fetched_at": "2026-12-10T20:01:22+01:00",
-        "category": "crime",
-        "feed_categories": [
-          "Läkare"
-        ],
+        "source": "dn",
+        "url": "https://www.dn.se/varlden/ukrainsk-general-dodad-av-bilbomb-i-centrala-kiev",
+        "guid": "https://www.dn.se/varlden/ukrainsk-general-dodad-av-bilbomb-i-centrala-kiev/",
+        "published_at": "2026-12-11T14:51:42+01:00",
+        "fetched_at": "2026-12-11T15:01:12+01:00",
+        "category": "world",
+        "image_url": "https://static.bonniernews.se/cfcdn-screen9/img/F/B/FB006H8B7pcIjr1BTJGMJg_image/image.jpg?io=1&width=1000",
         "sv": {
-          "title": "Läkare döms – hängde ut tre kollegor som prostituerade",
-          "summary": "En läkare döms nu efter att ha skapat Facebook- och Instagramkonton i tre kvinnliga kollegors namn och under flera månader publicerat inlägg som fick det att se ut som att de sålde sex. Bland annat laddade han upp bilder på lättklädda kvinnor och redigerade in sina ex-kollegors ansikten.",
-          "summary_origin": "truncated"
+          "title": "Ukrainsk general dödad av bilbomb i centrala Kiev",
+          "summary": "Fyra personer – varav tre officerare – har dödats av en bilbomb i centrala Kiev. Brigadgeneral Serhij Sir­tjenko är ett av offren. Han ingick i Ukrainas militära ledning.",
+          "summary_origin": "feed"
         },
         "en": {
-          "title": "Doctor sentenced – outed three colleagues as prostitutes",
-          "summary": "A doctor has been sentenced after creating Facebook and Instagram accounts in the names of three female colleagues and, over several months, posting content making it appear they were selling sex. Among other things, he uploaded images of scantily clad women and edited in his former colleagues' faces."
+          "title": "Ukrainian general killed by car bomb in central Kyiv",
+          "summary": "Four people – three of them officers – have been killed by a car bomb in central Kyiv. Brigadier General Serhij Sirtjenko is one of the victims. He was part of Ukraine's military leadership."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T20:01:30+01:00"
+          "translated_at": "2026-12-11T15:01:21+01:00"
         }
       },
       "items": [
         {
-          "id": "0fea4962b703",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/lakare-doms-hangde-ut-kollegor-i-sexannonser",
-          "published_at": "2026-12-11T06:57:41+01:00",
+          "id": "7e20f950ec4a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Brlod0/general-dodad-i-kiev-extremt-ovanligt",
+          "published_at": "2026-12-11T18:54:12+01:00",
           "sv": {
-            "title": "Läkare döms – hängde ut kollegor i sexannonser"
+            "title": "General dödad i Kiev: ”Extremt ovanligt”"
           },
           "en": {
-            "title": "Doctor convicted – exposed colleagues in sex ads"
+            "title": "General killed in Kyiv: “Extremely unusual”"
           }
         },
         {
-          "id": "d8c249d0826b",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/7PKeL9/lakare-doms-hangde-ut-kollegor-i-sexannonser",
-          "published_at": "2026-12-11T02:45:50+01:00",
+          "id": "27d50f81f9b7",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/ukrainsk-general-dodad-av-bilbomb-i-centrala-kiev",
+          "published_at": "2026-12-11T14:51:42+01:00",
           "sv": {
-            "title": "Läkare döms – hängde ut kollegor i sexannonser"
+            "title": "Ukrainsk general dödad av bilbomb i centrala Kiev"
           },
           "en": {
-            "title": "Doctor convicted – exposed colleagues in sex ads"
-          }
-        },
-        {
-          "id": "299e36e4784e",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/5IypADgm1Y7va8sV3eXmNV/laekare-doems-haengde-ut-tre-kollegor-som-prostituerade",
-          "published_at": "2026-12-10T19:54:48+01:00",
-          "sv": {
-            "title": "Läkare döms – hängde ut tre kollegor som prostituerade"
-          },
-          "en": {
-            "title": "Doctor sentenced – outed three colleagues as prostitutes"
+            "title": "Ukrainian general killed by car bomb in central Kyiv"
           }
         }
       ]
     },
     {
-      "id": "8a1ba0397cab",
+      "id": "2a27d5e2243f",
       "source_count": 2,
       "sources": [
-        "sydsvenskan",
+        "aftonbladet",
         "svd"
       ],
-      "first_published_at": "2026-12-11T18:42:25+01:00",
-      "last_published_at": "2026-12-11T18:44:44+01:00",
+      "first_published_at": "2026-12-11T18:49:33+01:00",
+      "last_published_at": "2026-12-11T18:49:33+01:00",
       "lead": {
-        "id": "8a1ba0397cab",
+        "id": "2a27d5e2243f",
         "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sport/sverige-stalls-mot-usa-i-fotbolls-vm",
-        "guid": "cabfecf9-b3bc-457f-983e-8f507a2962c1",
-        "published_at": "2026-12-11T18:42:25+01:00",
-        "fetched_at": "2026-12-11T18:45:52+01:00",
-        "category": "sports",
-        "image_url": "https://static.bonniernews.se/ba/fb2011bc-370c-400a-8e01-e1a7f97cf3e8.jpg?width=600",
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/qOAGzz/over-3400-fangar-ska-utvaxlas-i-ukrainakriget",
+        "guid": "https://www.aftonbladet.se/nyheter/a/qOAGzz/over-3400-fangar-ska-utvaxlas-i-ukrainakriget?utm_medium=rss",
+        "published_at": "2026-12-11T18:49:33+01:00",
+        "fetched_at": "2026-12-11T19:01:29+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/ac6ca708-2334-3e1f-88bb-19d9882e0b45?format=auto&s=1c56d56958a79f5f8af4b73c3c8cc9e6dfe64f4c&w=1000",
         "sv": {
-          "title": "Sverige ställs mot USA i fotbolls-VM",
-          "summary": "Det svenska damlandslaget lottades i samma grupp som USA, Irland och Filippinerna i fotbolls-VM i Brasilien.",
+          "title": "Över 3 400 fångar ska utväxlas i Ukrainakriget",
+          "summary": "USA:s president Donald Trump uppger att Ryssland och Ukraina ska genomföra en fångutväxling.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Sweden drawn against USA at the football World Cup",
-          "summary": "The Swedish women's national team was drawn in the same group as USA, Ireland and the Philippines at the football World Cup in Brazil."
+          "title": "Over 3,400 prisoners to be exchanged in the Ukraine war",
+          "summary": "US President Donald Trump says Russia and Ukraine will carry out a prisoner exchange."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T18:45:56+01:00"
+          "translated_at": "2026-12-11T19:01:42+01:00"
         }
       },
       "items": [
         {
-          "id": "a22bc7410a89",
+          "id": "d793896107ae",
           "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81119",
-          "published_at": "2026-12-11T18:44:44+01:00",
+          "url": "https://www.svd.se/a/5369Am/over-3400-fangar-ska-utvaxlas-i-ukrainakriget",
+          "published_at": "2026-12-11T18:49:33+01:00",
           "sv": {
-            "title": "Klart: Länderna som möter Sverige i fotbolls-VM"
+            "title": "Över 3 400 fångar ska utväxlas i Ukrainakriget"
           },
           "en": {
-            "title": "Confirmed: the countries Sweden will face at the football World Cup"
+            "title": "Over 3,400 prisoners to be exchanged in the Ukraine war"
           }
         },
         {
-          "id": "8a1ba0397cab",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/sverige-stalls-mot-usa-i-fotbolls-vm",
-          "published_at": "2026-12-11T18:42:25+01:00",
+          "id": "2a27d5e2243f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/qOAGzz/over-3400-fangar-ska-utvaxlas-i-ukrainakriget",
+          "published_at": "2026-12-11T18:49:33+01:00",
           "sv": {
-            "title": "Sverige ställs mot USA i fotbolls-VM"
+            "title": "Över 3 400 fångar ska utväxlas i Ukrainakriget"
           },
           "en": {
-            "title": "Sweden drawn against USA at the football World Cup"
+            "title": "Over 3,400 prisoners to be exchanged in the Ukraine war"
           }
         }
       ]
@@ -2763,69 +2824,6 @@
           },
           "en": {
             "title": "Håkan Samuelsson sounds alarm: Situation is critical"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3fe6cf3cf5a7",
-      "source_count": 2,
-      "sources": [
-        "dn",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-11T17:05:27+01:00",
-      "last_published_at": "2026-12-11T17:22:36+01:00",
-      "lead": {
-        "id": "3fe6cf3cf5a7",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sport/sverige-tog-tredje-raka-segern-i-handbolls-em",
-        "guid": "https://www.dn.se/sport/sverige-tog-tredje-raka-segern-i-handbolls-em/",
-        "published_at": "2026-12-11T17:05:27+01:00",
-        "fetched_at": "2026-12-11T17:15:46+01:00",
-        "category": "sports",
-        "image_url": "https://static.bonniernews.se/ba/3948bb79-4537-4175-86d8-09cac290301f.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Sverige tog tredje raka segern i handbolls-EM",
-          "summary": "Insatsen höll inte toppklass, men det var inte hela världen. Sverige inledde mellanrundan i handbolls-EM med seger, 24–18 (11–9) mot Kroatien.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Sweden wins third straight victory at the handball European Championship",
-          "summary": "The performance did not reach top class, but it was not the end of the world. Sweden opened the intermediate round of the handball European Championship with a win, 24–18 (11–9) against Croatia."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T17:15:53+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2d1e971415a8",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/sverige-tog-tredje-raka-segern-i-handbolls-em",
-          "published_at": "2026-12-11T17:22:36+01:00",
-          "sv": {
-            "title": "Sverige tog tredje raka segern i handbolls-EM"
-          },
-          "en": {
-            "title": "Sweden takes third straight win at Handball EM"
-          }
-        },
-        {
-          "id": "3fe6cf3cf5a7",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/sverige-tog-tredje-raka-segern-i-handbolls-em",
-          "published_at": "2026-12-11T17:05:27+01:00",
-          "sv": {
-            "title": "Sverige tog tredje raka segern i handbolls-EM"
-          },
-          "en": {
-            "title": "Sweden wins third straight victory at the handball European Championship"
           }
         }
       ]
