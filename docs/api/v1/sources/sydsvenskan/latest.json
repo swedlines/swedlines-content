@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T21:15:56+01:00",
+  "generated_at": "2026-12-11T22:01:29+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "457efe4d7886",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/varlden/polisingripande-vid-skjutning-i-milwaukee",
+      "guid": "f5169dfd-b450-4de2-83dd-95e8ae10d131",
+      "published_at": "2026-12-11T21:58:24+01:00",
+      "fetched_at": "2026-12-11T22:01:21+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Polisingripande vid skjutning i Milwaukee",
+        "summary": "Polis är på plats vid ett muslimskt center i den amerikanska staden Milwaukee sedan rapporter kommit om en skjutning.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police respond to shooting in Milwaukee",
+        "summary": "Police are on site at a Muslim centre in the American city of Milwaukee after reports of a shooting came in."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T22:01:26+01:00"
+      }
+    },
     {
       "id": "cc9c1512d48d",
       "schema_version": 1,
@@ -5217,33 +5243,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T08:46:01+01:00"
-      }
-    },
-    {
-      "id": "f4ae27e3e15a",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/dodliga-valdet-i-sverige-minskar",
-      "guid": "c6955375-c47e-4d1c-a2cc-1fb11598a95b",
-      "published_at": "2026-12-09T08:29:40+01:00",
-      "fetched_at": "2026-12-09T08:31:07+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/0d555a60-affe-4493-b4c2-d832e9177c3c.jpg?width=600",
-      "sv": {
-        "title": "Dödliga våldet i Sverige minskar",
-        "summary": "Det dödliga våldet i Sverige minskade med nästan en tredjedel mellan 2022 och 2025, enligt en ny rapport från Brå.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Deadly violence in Sweden falls",
-        "summary": "Deadly violence in Sweden fell by almost a third between 2022 and 2025, according to a new report from Brå."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T08:31:21+01:00"
       }
     }
   ]
