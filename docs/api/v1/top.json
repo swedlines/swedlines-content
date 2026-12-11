@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:45:53+01:00",
+  "generated_at": "2026-12-12T00:01:25+01:00",
   "count": 30,
   "stories": [
     {
@@ -1052,8 +1052,8 @@
       "source_count": 4,
       "sources": [
         "expressen",
-        "sr",
         "aftonbladet",
+        "sr",
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-11T21:54:53+01:00",
@@ -1119,6 +1119,18 @@
           },
           "en": {
             "title": "World's oldest person dies at 117"
+          }
+        },
+        {
+          "id": "811f38d28b43",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1512508",
+          "published_at": "2026-12-11T22:35:33+01:00",
+          "sv": {
+            "title": "Var världens äldsta människa – dog"
+          },
+          "en": {
+            "title": "Was the world's oldest person – died"
           }
         },
         {
@@ -2208,6 +2220,69 @@
       ]
     },
     {
+      "id": "dea257a58980",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "dn"
+      ],
+      "first_published_at": "2026-12-11T21:34:22+01:00",
+      "last_published_at": "2026-12-11T23:54:48+01:00",
+      "lead": {
+        "id": "dea257a58980",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/kMRAvX/skjutning-vid-muslimsk-center-i-usa",
+        "guid": "https://www.aftonbladet.se/nyheter/a/kMRAvX/skjutning-vid-muslimsk-center-i-usa?utm_medium=rss",
+        "published_at": "2026-12-11T21:34:22+01:00",
+        "fetched_at": "2026-12-11T22:45:42+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/bc845aaa-4852-3010-9b2e-56575a8e8a91?format=auto&s=6aebc174057706f8eb774d68162ee16793c8aea8&w=1000",
+        "sv": {
+          "title": "Två döda i skjutning vid muslimskt center i USA",
+          "summary": "Attack vid muslimskt center",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Two dead in shooting at Muslim centre in USA",
+          "summary": "Attack at Muslim centre"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T22:45:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "26e0be09f63d",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/polisen-riktad-attack-mot-muslimer-skytten-bar-vast-med-svastika",
+          "published_at": "2026-12-11T23:54:48+01:00",
+          "sv": {
+            "title": "Polisen: Riktad attack mot muslimer – skytten bar väst med svastika"
+          },
+          "en": {
+            "title": "Police: Targeted attack on Muslims – shooter wore vest with swastika"
+          }
+        },
+        {
+          "id": "dea257a58980",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kMRAvX/skjutning-vid-muslimsk-center-i-usa",
+          "published_at": "2026-12-11T21:34:22+01:00",
+          "sv": {
+            "title": "Två döda i skjutning vid muslimskt center i USA"
+          },
+          "en": {
+            "title": "Two dead in shooting at Muslim centre in USA"
+          }
+        }
+      ]
+    },
+    {
       "id": "fb834908b442",
       "source_count": 2,
       "sources": [
@@ -2706,68 +2781,6 @@
           },
           "en": {
             "title": "Olof Mellberg takes over the U21 national team"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bc1f695c6bfa",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-11T12:21:46+01:00",
-      "last_published_at": "2026-12-11T16:50:58+01:00",
-      "lead": {
-        "id": "bc1f695c6bfa",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=fb09f2ec-26fd-4a3f-a7dc-44a878a8c372",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=fb09f2ec-26fd-4a3f-a7dc-44a878a8c372",
-        "published_at": "2026-12-11T12:21:46+01:00",
-        "fetched_at": "2026-12-11T12:31:07+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Carl-Oskar Bohlin bjuder in Nooshi Dadgostar",
-          "summary": "Bohlin skickar brev till V-ledaren",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Carl-Oskar Bohlin invites Nooshi Dadgostar",
-          "summary": "Bohlin sends letter to the Left Party leader"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T12:31:13+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5c4e55ec9105",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/4v1w6CE1Q4krODYM5CT56g/bohlin-bjuder-in-dadgostar-till-elpriskris-moete-tackat-ja",
-          "published_at": "2026-12-11T16:50:58+01:00",
-          "sv": {
-            "title": "Bohlin bjuder in Dadgostar till elpriskris-möte: ”Tackat ja”"
-          },
-          "en": {
-            "title": "Bohlin invites Dadgostar to electricity price crisis meeting: \"Accepted\""
-          }
-        },
-        {
-          "id": "bc1f695c6bfa",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=fb09f2ec-26fd-4a3f-a7dc-44a878a8c372",
-          "published_at": "2026-12-11T12:21:46+01:00",
-          "sv": {
-            "title": "Carl-Oskar Bohlin bjuder in Nooshi Dadgostar"
-          },
-          "en": {
-            "title": "Carl-Oskar Bohlin invites Nooshi Dadgostar"
           }
         }
       ]
