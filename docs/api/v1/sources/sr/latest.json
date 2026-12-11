@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T17:46:08+01:00",
+  "generated_at": "2026-12-11T18:16:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "86d043b0667a",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9361343",
+      "guid": "rss:sr.se/article/9361343",
+      "published_at": "2026-12-11T18:13:00+01:00",
+      "fetched_at": "2026-12-11T18:15:58+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trump hävdar att Putin gått med på vapenvila över nyår",
+        "summary": "Trump hävdar att Putin har gått med på vapenvila i Ukraina över nyår, rapporterar Reuters.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump claims Putin has agreed to New Year ceasefire",
+        "summary": "Trump claims Putin has agreed to a ceasefire in Ukraine over New Year, reports Reuters."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T18:16:13+01:00"
+      }
+    },
     {
       "id": "93d99fdea99a",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T06:16:01+01:00"
-      }
-    },
-    {
-      "id": "d16ffc49c950",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9356730",
-      "guid": "rss:sr.se/article/9356730",
-      "published_at": "2026-12-05T05:08:00+01:00",
-      "fetched_at": "2026-12-05T05:15:42+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Uppgifter: Kraschat USA-flyg kan ha blivit nedskjutet",
-        "summary": "Ett amerikanskt stridsflygplan har kraschat vid Hormuzsundet i Persiska viken. Enligt uppgifter till CNN och CBS News kan F16-planet ha skjutits ned, men det har inte bekräftats. Piloten kunde räddas av den amerikanska militären.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Reports: Crashed US aircraft may have been shot down",
-        "summary": "A American fighter jet has crashed near the Strait of Hormuz in the Persian Gulf. According to reports to CNN and CBS News, the F16 may have been shot down, but this has not been confirmed. The pilot was rescued by the US military."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T05:15:51+01:00"
       }
     }
   ]
