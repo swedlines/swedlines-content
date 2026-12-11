@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-11T09:16:02+01:00",
+  "generated_at": "2026-12-11T09:45:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b091aa15e247",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/vkAMnV/kriget-har-gjort-mig-till-en-dalig-far",
+      "guid": "https://www.svd.se/a/vkAMnV/kriget-har-gjort-mig-till-en-dalig-far?utm_medium=rss",
+      "published_at": "2026-12-11T09:31:05+01:00",
+      "fetched_at": "2026-12-11T09:45:46+01:00",
+      "category": "world",
+      "image_url": "https://akamai.vgc.no/v2/images/c310fe45-7c19-371b-8dd9-c3fe32eb5e45?format=auto&s=82f21e16f83bc6634c15fbc11399269d8d4f49df&w=1000",
+      "sv": {
+        "title": "”Kriget har gjort mig till en dålig far”",
+        "summary": "Mitt bland ryska robotattacker och jetdrivna drönare konstaterar Ukrainas president Volodymyr…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "“The war has made me a bad father”",
+        "summary": "Amid Russian missile attacks and jet-powered drones, Ukraine's president Volodymyr…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T09:45:52+01:00"
+      }
+    },
     {
       "id": "4175d52d97ed",
       "schema_version": 1,
@@ -5385,35 +5412,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T07:46:01+01:00"
-      }
-    },
-    {
-      "id": "658e7e5cc822",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/GxPpZITltFDOD4RW4bTqC/skyskrapa-i-riyad-attackerad",
-      "guid": "GxPpZITltFDOD4RW4bTqC",
-      "published_at": "2026-12-09T06:50:17+01:00",
-      "fetched_at": "2026-12-09T07:01:20+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Saudiarabien"
-      ],
-      "sv": {
-        "title": "Skyskrapa i Riyad attackerad",
-        "summary": "Sent på tisdagen svensk tid kom uppgifter om att Kingdom Centre – ett av huvudstaden Riyads mest kända landmärken – träffats i en luftattack. Huruvida det rör sig om en robot eller drönare är ännu oklart, men projektilen uppges ha träffat skyskrapans nedre del vilket lett till rökutveckling,…",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Skyscraper in Riyadh Attacked",
-        "summary": "Late on Tuesday Swedish time, reports emerged that the Kingdom Centre – one of the capital Riyadh's most famous landmarks – was hit in an air attack. It remains unclear whether it was a missile or a drone, but the projectile reportedly struck the lower part of the skyscraper, causing smoke,…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T07:01:25+01:00"
       }
     }
   ]
