@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:16:02+01:00",
+  "generated_at": "2026-12-11T09:31:11+01:00",
   "count": 30,
   "stories": [
     {
@@ -578,6 +578,91 @@
       ]
     },
     {
+      "id": "32c12c00b1ec",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "expressen",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-11T09:02:07+01:00",
+      "last_published_at": "2026-12-11T09:23:17+01:00",
+      "lead": {
+        "id": "32c12c00b1ec",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81098",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81098&utm_medium=rss",
+        "published_at": "2026-12-11T09:02:07+01:00",
+        "fetched_at": "2026-12-11T09:15:47+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Internationellt efterlyst svensk gripen i Thailand"
+        },
+        "en": {
+          "title": "Internationally wanted Swede arrested in Thailand"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T09:15:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "03091e6d5821",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/svensk-gripen-i-thailand-misstankt-manniskohandel",
+          "published_at": "2026-12-11T09:23:17+01:00",
+          "sv": {
+            "title": "Svensk gripen i Thailand – misstänkt människohandel"
+          },
+          "en": {
+            "title": "Swede arrested in Thailand – suspected of human trafficking"
+          }
+        },
+        {
+          "id": "c1c829bc6ecf",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/nLApyd/svensk-gripen-i-thailand-misstankt-manniskohandel",
+          "published_at": "2026-12-11T09:12:30+01:00",
+          "sv": {
+            "title": "Svensk gripen i Thailand – misstänkt människohandel"
+          },
+          "en": {
+            "title": "Swede arrested in Thailand – suspected of human trafficking"
+          }
+        },
+        {
+          "id": "3cf961f53fdc",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=203856a5-4c44-4af5-b03c-c7ede8e4d4a9",
+          "published_at": "2026-12-11T09:02:33+01:00",
+          "sv": {
+            "title": "Svensk gripen i Thailand – misstänks ha tvingat kvinnor att göra sexfilmer"
+          },
+          "en": {
+            "title": "Swede arrested in Thailand – suspected of forcing women to make sex films"
+          }
+        },
+        {
+          "id": "32c12c00b1ec",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81098",
+          "published_at": "2026-12-11T09:02:07+01:00",
+          "sv": {
+            "title": "Internationellt efterlyst svensk gripen i Thailand"
+          },
+          "en": {
+            "title": "Internationally wanted Swede arrested in Thailand"
+          }
+        }
+      ]
+    },
+    {
       "id": "db864e64dd5d",
       "source_count": 4,
       "sources": [
@@ -1021,78 +1106,6 @@
           },
           "en": {
             "title": "Here the guests arrive at the Nobel banquet"
-          }
-        }
-      ]
-    },
-    {
-      "id": "32c12c00b1ec",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-11T09:02:07+01:00",
-      "last_published_at": "2026-12-11T09:12:30+01:00",
-      "lead": {
-        "id": "32c12c00b1ec",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81098",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81098&utm_medium=rss",
-        "published_at": "2026-12-11T09:02:07+01:00",
-        "fetched_at": "2026-12-11T09:15:47+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Internationellt efterlyst svensk gripen i Thailand"
-        },
-        "en": {
-          "title": "Internationally wanted Swede arrested in Thailand"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T09:15:55+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c1c829bc6ecf",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLApyd/svensk-gripen-i-thailand-misstankt-manniskohandel",
-          "published_at": "2026-12-11T09:12:30+01:00",
-          "sv": {
-            "title": "Svensk gripen i Thailand – misstänkt människohandel"
-          },
-          "en": {
-            "title": "Swede arrested in Thailand – suspected of human trafficking"
-          }
-        },
-        {
-          "id": "3cf961f53fdc",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=203856a5-4c44-4af5-b03c-c7ede8e4d4a9",
-          "published_at": "2026-12-11T09:02:33+01:00",
-          "sv": {
-            "title": "Svensk gripen i Thailand – misstänks ha tvingat kvinnor att göra sexfilmer"
-          },
-          "en": {
-            "title": "Swede arrested in Thailand – suspected of forcing women to make sex films"
-          }
-        },
-        {
-          "id": "32c12c00b1ec",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81098",
-          "published_at": "2026-12-11T09:02:07+01:00",
-          "sv": {
-            "title": "Internationellt efterlyst svensk gripen i Thailand"
-          },
-          "en": {
-            "title": "Internationally wanted Swede arrested in Thailand"
           }
         }
       ]
@@ -1969,77 +1982,64 @@
       ]
     },
     {
-      "id": "4d4844ecc766",
-      "source_count": 3,
+      "id": "49f7090b3e25",
+      "source_count": 2,
       "sources": [
-        "aftonbladet",
-        "expressen",
-        "dn"
+        "sydsvenskan",
+        "expressen"
       ],
-      "first_published_at": "2026-12-10T21:16:13+01:00",
-      "last_published_at": "2026-12-10T21:21:53+01:00",
+      "first_published_at": "2026-12-11T09:24:59+01:00",
+      "last_published_at": "2026-12-11T09:26:21+01:00",
       "lead": {
-        "id": "4d4844ecc766",
+        "id": "49f7090b3e25",
         "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/oMA5R7/eisenkot-ny-premiarminister",
-        "guid": "https://www.aftonbladet.se/nyheter/a/oMA5R7/eisenkot-ny-premiarminister?utm_medium=rss",
-        "published_at": "2026-12-10T21:16:13+01:00",
-        "fetched_at": "2026-12-10T21:31:08+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/21d8cbe0-afc2-3b7f-b9d4-554db7509197?format=auto&s=d1d512eac32cf2250972ab68ecc8a09f51d8c767&w=1000",
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/ekonomi/dags-att-posta-julkorten",
+        "guid": "98b66e2b-bcd2-4e0a-b389-67d5b7b498b6",
+        "published_at": "2026-12-11T09:24:59+01:00",
+        "fetched_at": "2026-12-11T09:31:03+01:00",
+        "category": "other",
+        "image_url": "https://static.bonniernews.se/ba/d8b00798-6bdc-43cc-813e-382855f2771c.jpg?width=600",
         "sv": {
-          "title": "Netanyahu förlorar makten",
-          "summary": "Förlorar makten i Israel",
+          "title": "Dags att posta julkorten",
+          "summary": "På tisdag är sista dagen att posta julkort med julfrimärke om de ska hinna fram till mottagaren före julafton, enligt Postnord.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Netanyahu loses power",
-          "summary": "Loses power in Israel"
+          "title": "Time to post Christmas cards",
+          "summary": "Tuesday is the last day to post Christmas cards with a Christmas stamp if they are to reach the recipient before Christmas Eve, according to Postnord."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T21:31:15+01:00"
+          "translated_at": "2026-12-11T09:31:08+01:00"
         }
       },
       "items": [
         {
-          "id": "14b541c6e403",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/emma-bouvin-netanyahu-har-mist-makten-men-blir-nagot-annorlunda",
-          "published_at": "2026-12-10T21:21:53+01:00",
-          "sv": {
-            "title": "Emma Bouvin: Netanyahu har mist makten – men blir något annorlunda?"
-          },
-          "en": {
-            "title": "Emma Bouvin: Netanyahu has lost power – but will something be different?"
-          }
-        },
-        {
-          "id": "b0d72ea6fd50",
+          "id": "5616b8de59b2",
           "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c817a926-9e4b-42dd-b839-d614c7eddbb6",
-          "published_at": "2026-12-10T21:21:38+01:00",
+          "url": "https://www.expressen.se/nyheter/sverige/dags-att-posta-julkorten",
+          "published_at": "2026-12-11T09:26:21+01:00",
           "sv": {
-            "title": "Klart: Netanyahu förlorar makten"
+            "title": "Dags att posta julkorten"
           },
           "en": {
-            "title": "Confirmed: Netanyahu loses power"
+            "title": "Time to post Christmas cards"
           }
         },
         {
-          "id": "4d4844ecc766",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/oMA5R7/eisenkot-ny-premiarminister",
-          "published_at": "2026-12-10T21:16:13+01:00",
+          "id": "49f7090b3e25",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/dags-att-posta-julkorten",
+          "published_at": "2026-12-11T09:24:59+01:00",
           "sv": {
-            "title": "Netanyahu förlorar makten"
+            "title": "Dags att posta julkorten"
           },
           "en": {
-            "title": "Netanyahu loses power"
+            "title": "Time to post Christmas cards"
           }
         }
       ]
