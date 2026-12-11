@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:01:18+01:00",
+  "generated_at": "2026-12-11T05:15:51+01:00",
   "count": 27,
   "stories": [
     {
@@ -1298,6 +1298,69 @@
       ]
     },
     {
+      "id": "74160560fd8d",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "svd"
+      ],
+      "first_published_at": "2026-12-10T22:23:00+01:00",
+      "last_published_at": "2026-12-11T05:01:59+01:00",
+      "lead": {
+        "id": "74160560fd8d",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/varlden/jattebrand-i-tidigare-em-arena-i-trondheim",
+        "guid": "3ee16e9f-8c13-454e-85aa-6f3fa806ed39",
+        "published_at": "2026-12-10T22:23:00+01:00",
+        "fetched_at": "2026-12-10T22:31:13+01:00",
+        "category": "world",
+        "image_url": "https://static.bonniernews.se/ba/171ad8b4-faec-4e99-93ef-32a1f9bb7d8b.jpg?width=600",
+        "sv": {
+          "title": "Jättebrand i tidigare EM-arena i Trondheim",
+          "summary": "En kraftig brand rasar i en stor multiarena i Trondheim. Delar av byggnaden har kollapsat.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Huge fire at former European Championship arena in Trondheim",
+          "summary": "A powerful fire is raging in a large multi-purpose arena in Trondheim. Parts of the building have collapsed."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T22:31:17+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "18517813985c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/1vBE3l/jattebranden-annu-inte-under-kontroll",
+          "published_at": "2026-12-11T05:01:59+01:00",
+          "sv": {
+            "title": "Jättebranden ännu inte under kontroll"
+          },
+          "en": {
+            "title": "Huge fire still not under control"
+          }
+        },
+        {
+          "id": "74160560fd8d",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/jattebrand-i-tidigare-em-arena-i-trondheim",
+          "published_at": "2026-12-10T22:23:00+01:00",
+          "sv": {
+            "title": "Jättebrand i tidigare EM-arena i Trondheim"
+          },
+          "en": {
+            "title": "Huge fire at former European Championship arena in Trondheim"
+          }
+        }
+      ]
+    },
+    {
       "id": "27ecd0b49461",
       "source_count": 2,
       "sources": [
@@ -2141,69 +2204,6 @@
           },
           "en": {
             "title": "Stock market declines deepen in Stockholm and New York"
-          }
-        }
-      ]
-    },
-    {
-      "id": "86a9527fbd78",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-10T17:07:58+01:00",
-      "last_published_at": "2026-12-10T17:14:56+01:00",
-      "lead": {
-        "id": "86a9527fbd78",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/7PK2Qo/ukraina-godkanner-krigsbudget-for-2027",
-        "guid": "https://www.aftonbladet.se/nyheter/a/7PK2Qo/ukraina-godkanner-krigsbudget-for-2027?utm_medium=rss",
-        "published_at": "2026-12-10T17:07:58+01:00",
-        "fetched_at": "2026-12-10T17:15:43+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/2eed494f-65b8-3509-8b2e-c28371b09468?format=auto&s=050a2ff5be90b35e799f9d49555bd8a55c2bd311&w=1000",
-        "sv": {
-          "title": "Ukraina godkänner krigsbudget för 2027",
-          "summary": "Ukrainas parlament har godkänt en omfattande budget för nästa år, där omkring två tredjedelar är…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ukraine approves war budget for 2027",
-          "summary": "Ukraine's parliament has approved a comprehensive budget for next year, of which roughly two thirds are…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T17:15:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "83539da7b081",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/ukraina-godkanner-krigsbudget-for-2027",
-          "published_at": "2026-12-10T17:14:56+01:00",
-          "sv": {
-            "title": "Ukraina godkänner krigsbudget för 2027"
-          },
-          "en": {
-            "title": "Ukraine approves war budget for 2027"
-          }
-        },
-        {
-          "id": "86a9527fbd78",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/7PK2Qo/ukraina-godkanner-krigsbudget-for-2027",
-          "published_at": "2026-12-10T17:07:58+01:00",
-          "sv": {
-            "title": "Ukraina godkänner krigsbudget för 2027"
-          },
-          "en": {
-            "title": "Ukraine approves war budget for 2027"
           }
         }
       ]
