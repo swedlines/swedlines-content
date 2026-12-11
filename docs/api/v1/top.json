@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:01:34+01:00",
+  "generated_at": "2026-12-11T08:16:01+01:00",
   "count": 30,
   "stories": [
     {
@@ -565,6 +565,94 @@
       ]
     },
     {
+      "id": "bf2776d1617a",
+      "source_count": 4,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-10T22:52:49+01:00",
+      "last_published_at": "2026-12-11T07:59:59+01:00",
+      "lead": {
+        "id": "bf2776d1617a",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/varlden/eisenkot-vald-till-premiarminister-i-israel",
+        "guid": "https://www.expressen.se/nyheter/varlden/eisenkot-vald-till-premiarminister-i-israel/",
+        "published_at": "2026-12-10T22:52:49+01:00",
+        "fetched_at": "2026-12-10T23:01:15+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Eisenkot vald till premiärminister i Israel",
+          "summary": "Knesset har med röstsiffrorna 58–50 röstat ja till en regering ledd av Gadi Eisenkot. Han tar därmed över som Israels premiärminister efter Benjamin Netanyahu.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Eisenkot elected prime minister of Israel",
+          "summary": "The Knesset has voted 58–50 in favour of a government led by Gadi Eisenkot. He thereby takes over as prime minister of Israel from Benjamin Netanyahu."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T23:01:22+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3e7909ceb8da",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/trump-och-eisenkot-har-pratat-trevlig-kille",
+          "published_at": "2026-12-11T07:59:59+01:00",
+          "sv": {
+            "title": "Trump och Eisenkot har pratat: ”Trevlig kille”"
+          },
+          "en": {
+            "title": "Trump and Eisenkot have spoken: ”Nice guy”"
+          }
+        },
+        {
+          "id": "fd4feb8c6c26",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJlXGz/trump-och-eisenkot-har-talat",
+          "published_at": "2026-12-11T00:14:17+01:00",
+          "sv": {
+            "title": "Trump och Eisenkot har talat"
+          },
+          "en": {
+            "title": "Trump and Eisenkot have spoken"
+          }
+        },
+        {
+          "id": "12b935889f78",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kMR7KX/trump-och-eisenkot-har-talat",
+          "published_at": "2026-12-11T00:14:16+01:00",
+          "sv": {
+            "title": "Trump och Eisenkot har talat"
+          },
+          "en": {
+            "title": "Trump and Eisenkot have spoken"
+          }
+        },
+        {
+          "id": "bf2776d1617a",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/eisenkot-vald-till-premiarminister-i-israel",
+          "published_at": "2026-12-10T22:52:49+01:00",
+          "sv": {
+            "title": "Eisenkot vald till premiärminister i Israel"
+          },
+          "en": {
+            "title": "Eisenkot elected prime minister of Israel"
+          }
+        }
+      ]
+    },
+    {
       "id": "5165b1036cc5",
       "source_count": 4,
       "sources": [
@@ -831,6 +919,81 @@
           },
           "en": {
             "title": "Here the guests arrive at the Nobel banquet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "551ee3f0237f",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "di",
+        "svd"
+      ],
+      "first_published_at": "2026-12-11T08:00:46+01:00",
+      "last_published_at": "2026-12-11T08:14:13+01:00",
+      "lead": {
+        "id": "551ee3f0237f",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/ekonomi/scb-lamnar-besked-om-inflationen-b629k",
+        "guid": "https://www.expressen.se/ekonomi/scb-lamnar-besked-om-inflationen-b629k/",
+        "published_at": "2026-12-11T08:00:46+01:00",
+        "fetched_at": "2026-12-11T08:01:25+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Inflationen stiger enligt SCB",
+          "summary": "Inflationen stiger, enligt SCB.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Inflation rises according to SCB",
+          "summary": "Inflation rises, according to SCB."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T08:01:31+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "26e1ca414dd1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81097",
+          "published_at": "2026-12-11T08:14:13+01:00",
+          "sv": {
+            "title": "Inflationen stiger efter högre elpriser"
+          },
+          "en": {
+            "title": "Inflation rises after higher electricity prices"
+          }
+        },
+        {
+          "id": "23dcae38c092",
+          "source": "di",
+          "url": "https://www.di.se/live/skenande-elpriser-lyfte-svensk-inflation",
+          "published_at": "2026-12-11T08:10:38+01:00",
+          "sv": {
+            "title": "Skenande elpriser lyfte svensk inflation"
+          },
+          "en": {
+            "title": "Runaway electricity prices lifted Swedish inflation"
+          }
+        },
+        {
+          "id": "551ee3f0237f",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/scb-lamnar-besked-om-inflationen-b629k",
+          "published_at": "2026-12-11T08:00:46+01:00",
+          "sv": {
+            "title": "Inflationen stiger enligt SCB"
+          },
+          "en": {
+            "title": "Inflation rises according to SCB"
           }
         }
       ]
@@ -1224,81 +1387,6 @@
           },
           "en": {
             "title": "Major police operation in Uddevalla"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bf2776d1617a",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-10T22:52:49+01:00",
-      "last_published_at": "2026-12-11T00:14:17+01:00",
-      "lead": {
-        "id": "bf2776d1617a",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/varlden/eisenkot-vald-till-premiarminister-i-israel",
-        "guid": "https://www.expressen.se/nyheter/varlden/eisenkot-vald-till-premiarminister-i-israel/",
-        "published_at": "2026-12-10T22:52:49+01:00",
-        "fetched_at": "2026-12-10T23:01:15+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Eisenkot vald till premiärminister i Israel",
-          "summary": "Knesset har med röstsiffrorna 58–50 röstat ja till en regering ledd av Gadi Eisenkot. Han tar därmed över som Israels premiärminister efter Benjamin Netanyahu.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Eisenkot elected prime minister of Israel",
-          "summary": "The Knesset has voted 58–50 in favour of a government led by Gadi Eisenkot. He thereby takes over as prime minister of Israel from Benjamin Netanyahu."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T23:01:22+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "fd4feb8c6c26",
-          "source": "svd",
-          "url": "https://www.svd.se/a/dJlXGz/trump-och-eisenkot-har-talat",
-          "published_at": "2026-12-11T00:14:17+01:00",
-          "sv": {
-            "title": "Trump och Eisenkot har talat"
-          },
-          "en": {
-            "title": "Trump and Eisenkot have spoken"
-          }
-        },
-        {
-          "id": "12b935889f78",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/kMR7KX/trump-och-eisenkot-har-talat",
-          "published_at": "2026-12-11T00:14:16+01:00",
-          "sv": {
-            "title": "Trump och Eisenkot har talat"
-          },
-          "en": {
-            "title": "Trump and Eisenkot have spoken"
-          }
-        },
-        {
-          "id": "bf2776d1617a",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/eisenkot-vald-till-premiarminister-i-israel",
-          "published_at": "2026-12-10T22:52:49+01:00",
-          "sv": {
-            "title": "Eisenkot vald till premiärminister i Israel"
-          },
-          "en": {
-            "title": "Eisenkot elected prime minister of Israel"
           }
         }
       ]
@@ -2339,68 +2427,6 @@
           },
           "en": {
             "title": "Climate activist from Lund sentenced to prison – again"
-          }
-        }
-      ]
-    },
-    {
-      "id": "20f6d84acf98",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-10T19:55:43+01:00",
-      "last_published_at": "2026-12-10T20:28:27+01:00",
-      "lead": {
-        "id": "20f6d84acf98",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/kMRknX/huang-medger-daligt-omdome-gallande-sakerhet",
-        "guid": "https://www.svd.se/a/kMRknX/huang-medger-daligt-omdome-gallande-sakerhet?utm_medium=rss",
-        "published_at": "2026-12-10T19:55:43+01:00",
-        "fetched_at": "2026-12-10T20:01:21+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Huang medger ”dåligt omdöme gällande säkerhet”",
-          "summary": "Nvidias vd Jensen Huang medger att hans relation med en misstänkt kinesisk spion var ”ett allvarligt…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Huang admits \"poor judgement regarding security\"",
-          "summary": "Nvidia CEO Jensen Huang admits that his relationship with a suspected Chinese spy was \"a serious…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T20:01:30+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "dffbb059d39b",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/huang-medger-daligt-omdome-gallande-sakerhet",
-          "published_at": "2026-12-10T20:28:27+01:00",
-          "sv": {
-            "title": "Huang medger ”dåligt omdöme gällande säkerhet”"
-          },
-          "en": {
-            "title": "Huang admits to \"poor judgement regarding security\""
-          }
-        },
-        {
-          "id": "20f6d84acf98",
-          "source": "svd",
-          "url": "https://www.svd.se/a/kMRknX/huang-medger-daligt-omdome-gallande-sakerhet",
-          "published_at": "2026-12-10T19:55:43+01:00",
-          "sv": {
-            "title": "Huang medger ”dåligt omdöme gällande säkerhet”"
-          },
-          "en": {
-            "title": "Huang admits \"poor judgement regarding security\""
           }
         }
       ]
