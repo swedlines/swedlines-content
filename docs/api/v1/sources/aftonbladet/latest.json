@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T09:01:27+01:00",
+  "generated_at": "2026-12-11T09:16:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c1c829bc6ecf",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/nLApyd/svensk-gripen-i-thailand-misstankt-manniskohandel",
+      "guid": "https://www.aftonbladet.se/nyheter/a/nLApyd/svensk-gripen-i-thailand-misstankt-manniskohandel?utm_medium=rss",
+      "published_at": "2026-12-11T09:12:30+01:00",
+      "fetched_at": "2026-12-11T09:15:47+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Svensk gripen i Thailand – misstänkt människohandel",
+        "summary": "En 21-årig svensk har gripits i Thailand misstänkt för bland annat människohandel, skriver polisen…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Swede arrested in Thailand – suspected of human trafficking",
+        "summary": "A 21-year-old Swede has been arrested in Thailand on suspicion of, among other things, human trafficking, the police write…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T09:15:55+01:00"
+      }
+    },
     {
       "id": "e99bc26284f8",
       "schema_version": 1,
@@ -5350,33 +5376,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T17:01:32+01:00"
-      }
-    },
-    {
-      "id": "364c27581fcd",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/OyQ97q/usa-sanktionerar-ryss-ska-ha-hjalpt-iran",
-      "guid": "https://www.aftonbladet.se/nyheter/a/OyQ97q/usa-sanktionerar-ryss-ska-ha-hjalpt-iran?utm_medium=rss",
-      "published_at": "2026-12-08T16:44:21+01:00",
-      "fetched_at": "2026-12-08T16:45:47+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/66a16cf4-7b8f-365c-a7ec-9aa3a4f72f28?format=auto&s=a20d52b3e86ed0218c3c26c1ebd3918eabaaee3d&w=1000",
-      "sv": {
-        "title": "USA sanktionerar ryss – ska ha hjälpt Iran",
-        "summary": "En rysk man är spindeln i nätet för ett nätverk som kringgår amerikanska sanktioner och fraktar…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "US sanctions Russian man – allegedly helped Iran",
-        "summary": "A Russian man is the mastermind behind a network that circumvents American sanctions and smuggles…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T16:46:02+01:00"
       }
     }
   ]
