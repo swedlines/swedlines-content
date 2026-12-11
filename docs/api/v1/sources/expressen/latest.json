@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T10:16:15+01:00",
+  "generated_at": "2026-12-11T10:31:14+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7eeaac204c92",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d3c84a3e-4c9c-42cc-afbb-f73c0f958a50",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d3c84a3e-4c9c-42cc-afbb-f73c0f958a50",
+      "published_at": "2026-12-11T10:25:06+01:00",
+      "fetched_at": "2026-12-11T10:31:02+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Varnar för snö",
+        "summary": "Gul varning från SMHI",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Warns of snow",
+        "summary": "Yellow warning from SMHI"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T10:31:10+01:00"
+      }
+    },
     {
       "id": "a29ad4de00ca",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T07:45:50+01:00"
-      }
-    },
-    {
-      "id": "c1d37f5578de",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/c-backar-efter-splittringen-strax-over-sparren",
-      "guid": "https://www.expressen.se/nyheter/politik/c-backar-efter-splittringen-strax-over-sparren/",
-      "published_at": "2026-12-08T07:14:31+01:00",
-      "fetched_at": "2026-12-08T07:31:08+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "C backar efter splittringen – strax över spärren",
-        "summary": "Det senaste vägvalet har splittrat C – och fått partiets väljarstöd att rasa. Nu ligger partiet knappt över riksdagsspärren, enligt en ny mätning från TV4/Novus. – Det är ju en radikal nedgång, säger Novus vd Torbjörn Sjöström till kanalen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "C falls after the split – just above the threshold",
-        "summary": "The latest choice of route has split C – and caused the party's voter support to plummet. The party now sits just above the Riksdag threshold, according to a new TV4/Novus poll. – That is a radical decline, Novus CEO Torbjörn Sjöström tells the broadcaster."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T07:31:15+01:00"
       }
     }
   ]
