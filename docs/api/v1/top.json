@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T10:01:47+01:00",
-  "count": 29,
+  "generated_at": "2026-12-11T10:16:15+01:00",
+  "count": 30,
   "stories": [
     {
       "id": "0ec49ec2df5c",
@@ -669,6 +669,81 @@
           },
           "en": {
             "title": "Singer Don McLean dead"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ba1870bb38d4",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "svt"
+      ],
+      "first_published_at": "2026-12-11T09:51:11+01:00",
+      "last_published_at": "2026-12-11T10:04:35+01:00",
+      "lead": {
+        "id": "ba1870bb38d4",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2fd53178-02fd-48a2-823f-3f454738c0ae",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2fd53178-02fd-48a2-823f-3f454738c0ae",
+        "published_at": "2026-12-11T09:51:11+01:00",
+        "fetched_at": "2026-12-11T10:01:33+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Tredje misstänkt efter skjutning i Jordbro",
+          "summary": "Pojke skjuten till döds söder om Stockholm",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Third suspect after shooting in Jordbro",
+          "summary": "Boy shot to death south of Stockholm"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T10:01:41+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "aca955caf395",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/stockholm/tredje-person-misstankt-efter-dodskjutningen-i-jordbro",
+          "published_at": "2026-12-11T10:04:35+01:00",
+          "sv": {
+            "title": "Tredje person misstänkt efter dödsskjutningen i Jordbro"
+          },
+          "en": {
+            "title": "Third person suspected after fatal shooting in Jordbro"
+          }
+        },
+        {
+          "id": "20d52e1e35ce",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Vxq056/en-tredje-misstankt-efter-skjutning-i-jordbro",
+          "published_at": "2026-12-11T09:59:30+01:00",
+          "sv": {
+            "title": "En tredje misstänkt efter skjutning i Jordbro"
+          },
+          "en": {
+            "title": "A third suspect after shooting in Jordbro"
+          }
+        },
+        {
+          "id": "ba1870bb38d4",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2fd53178-02fd-48a2-823f-3f454738c0ae",
+          "published_at": "2026-12-11T09:51:11+01:00",
+          "sv": {
+            "title": "Tredje misstänkt efter skjutning i Jordbro"
+          },
+          "en": {
+            "title": "Third suspect after shooting in Jordbro"
           }
         }
       ]
@@ -1469,63 +1544,126 @@
       ]
     },
     {
-      "id": "ba1870bb38d4",
+      "id": "e0e49095d933",
       "source_count": 2,
       "sources": [
-        "expressen",
+        "svd",
         "aftonbladet"
       ],
-      "first_published_at": "2026-12-11T09:51:11+01:00",
-      "last_published_at": "2026-12-11T09:59:30+01:00",
+      "first_published_at": "2026-12-11T10:11:47+01:00",
+      "last_published_at": "2026-12-11T10:11:47+01:00",
       "lead": {
-        "id": "ba1870bb38d4",
+        "id": "e0e49095d933",
         "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2fd53178-02fd-48a2-823f-3f454738c0ae",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2fd53178-02fd-48a2-823f-3f454738c0ae",
-        "published_at": "2026-12-11T09:51:11+01:00",
-        "fetched_at": "2026-12-11T10:01:33+01:00",
-        "category": "crime",
+        "source": "svd",
+        "url": "https://www.svd.se/a/Lon2m4/stor-passlacka-kronprinsessan-uppges-drabbad",
+        "guid": "https://www.svd.se/a/Lon2m4/stor-passlacka-kronprinsessan-uppges-drabbad?utm_medium=rss",
+        "published_at": "2026-12-11T10:11:47+01:00",
+        "fetched_at": "2026-12-11T10:15:55+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/22c5b6f1-c022-3d54-846a-69e6a8f796a9?format=auto&s=8d916c2f99fd89624683ce460d367591d928716f&w=1000",
         "sv": {
-          "title": "Tredje misstänkt efter skjutning i Jordbro",
-          "summary": "Pojke skjuten till döds söder om Stockholm",
+          "title": "Stor passläcka – kronprinsessan uppges drabbad",
+          "summary": "Migrationssystem i sex länder har haft kritiska svagheter. Pass tillhörande…",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Third suspect after shooting in Jordbro",
-          "summary": "Boy shot to death south of Stockholm"
+          "title": "Major passport leak – crown princess reportedly affected",
+          "summary": "Migration systems in six countries have had critical weaknesses. Passports belonging to…"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T10:01:41+01:00"
+          "translated_at": "2026-12-11T10:16:10+01:00"
         }
       },
       "items": [
         {
-          "id": "20d52e1e35ce",
+          "id": "f77a729912c3",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Vxq056/en-tredje-misstankt-efter-skjutning-i-jordbro",
-          "published_at": "2026-12-11T09:59:30+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/1vBKyM/stor-passlacka-kronprinsessan-uppges-drabbad",
+          "published_at": "2026-12-11T10:11:47+01:00",
           "sv": {
-            "title": "En tredje misstänkt efter skjutning i Jordbro"
+            "title": "Stor passläcka – kronprinsessan uppges drabbad"
           },
           "en": {
-            "title": "A third suspect after shooting in Jordbro"
+            "title": "Major passport leak – crown princess reportedly affected"
           }
         },
         {
-          "id": "ba1870bb38d4",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2fd53178-02fd-48a2-823f-3f454738c0ae",
-          "published_at": "2026-12-11T09:51:11+01:00",
+          "id": "e0e49095d933",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Lon2m4/stor-passlacka-kronprinsessan-uppges-drabbad",
+          "published_at": "2026-12-11T10:11:47+01:00",
           "sv": {
-            "title": "Tredje misstänkt efter skjutning i Jordbro"
+            "title": "Stor passläcka – kronprinsessan uppges drabbad"
           },
           "en": {
-            "title": "Third suspect after shooting in Jordbro"
+            "title": "Major passport leak – crown princess reportedly affected"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f306fe3681ea",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "di"
+      ],
+      "first_published_at": "2026-12-11T08:13:00+01:00",
+      "last_published_at": "2026-12-11T09:58:55+01:00",
+      "lead": {
+        "id": "f306fe3681ea",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9360586",
+        "guid": "rss:sr.se/article/9360586",
+        "published_at": "2026-12-11T08:13:00+01:00",
+        "fetched_at": "2026-12-11T08:31:01+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Inflationen stiger till 1,9 procent",
+          "summary": "Inflationstakten enligt KPI var 1,9 procent i november 2026. Det är en uppgång från 0,9 procent i oktober. Sifforna beror på stigande elpriser, enligt SCB, Statistiska centralbyrån.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Inflation rises to 1.9 percent",
+          "summary": "The inflation rate according to CPI was 1.9 percent in November 2026. This is an increase from 0.9 percent in October. The figures are due to rising electricity prices, according to Statistics Sweden (SCB)."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T08:31:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2f402e46c31d",
+          "source": "di",
+          "url": "https://www.di.se/analys/lag-inflation-men-hogt-kostnadstryck",
+          "published_at": "2026-12-11T09:58:55+01:00",
+          "sv": {
+            "title": "Låg inflation – men högt kostnadstryck"
+          },
+          "en": {
+            "title": "Low inflation – but high cost pressure"
+          }
+        },
+        {
+          "id": "f306fe3681ea",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9360586",
+          "published_at": "2026-12-11T08:13:00+01:00",
+          "sv": {
+            "title": "Inflationen stiger till 1,9 procent"
+          },
+          "en": {
+            "title": "Inflation rises to 1.9 percent"
           }
         }
       ]
@@ -2215,68 +2353,6 @@
           },
           "en": {
             "title": "Sources: Crown Prince skips G20 after attacks"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3f592de264d4",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "sr"
-      ],
-      "first_published_at": "2026-12-10T17:28:34+01:00",
-      "last_published_at": "2026-12-10T23:14:00+01:00",
-      "lead": {
-        "id": "3f592de264d4",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/norrbotten/bergsingenjor-i-lulea-tog-egna-prover-polisanmaler-ssab",
-        "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/bergsingenjor-i-lulea-tog-egna-prover-polisanmaler-ssab",
-        "published_at": "2026-12-10T17:28:34+01:00",
-        "fetched_at": "2026-12-10T17:31:03+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Bergsingenjör i Luleå tog egna prover – polisanmäler SSAB",
-          "summary": "Bergsingenjören Hans Isaksson såg dammoln från SSAB i Luleå driva till skogen som angränsar till omkringliggande bostadsområden. Då beslutade han sig för att ta egna prover – och nu polisanmäler han stålbolaget för misstänkt miljöbrott.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Mining engineer in Luleå took his own samples – reports SSAB to police",
-          "summary": "Mining engineer Hans Isaksson saw dust clouds from SSAB in Luleå drift towards the forest bordering nearby residential areas. He then decided to take his own samples – and now he is reporting the steel company to police for suspected environmental crime."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T17:31:12+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "957149a40f71",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9360324",
-          "published_at": "2026-12-10T23:14:00+01:00",
-          "sv": {
-            "title": "Analytikern: Stoppet i Luleå kan kosta SSAB miljarder"
-          },
-          "en": {
-            "title": "Analyst: Halt in Luleå could cost SSAB billions"
-          }
-        },
-        {
-          "id": "3f592de264d4",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/norrbotten/bergsingenjor-i-lulea-tog-egna-prover-polisanmaler-ssab",
-          "published_at": "2026-12-10T17:28:34+01:00",
-          "sv": {
-            "title": "Bergsingenjör i Luleå tog egna prover – polisanmäler SSAB"
-          },
-          "en": {
-            "title": "Mining engineer in Luleå took his own samples – reports SSAB to police"
           }
         }
       ]

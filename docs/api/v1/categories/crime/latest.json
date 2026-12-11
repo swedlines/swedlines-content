@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T10:01:47+01:00",
+  "generated_at": "2026-12-11T10:16:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "aca955caf395",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/stockholm/tredje-person-misstankt-efter-dodskjutningen-i-jordbro",
+      "guid": "https://www.svt.se/nyheter/lokalt/stockholm/tredje-person-misstankt-efter-dodskjutningen-i-jordbro",
+      "published_at": "2026-12-11T10:04:35+01:00",
+      "fetched_at": "2026-12-11T10:15:52+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Tredje person misstänkt efter dödsskjutningen i Jordbro",
+        "summary": "En ytterligare person är misstänkt för skjutningen i Jordbro. Sedan tidigare är två tonårspojkar häktade för inblandning i mordet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Third person suspected after fatal shooting in Jordbro",
+        "summary": "One more person is suspected of the shooting in Jordbro. Two teenage boys are already remanded in custody for involvement in the murder."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T10:16:10+01:00"
+      }
+    },
     {
       "id": "20d52e1e35ce",
       "schema_version": 1,
@@ -5372,33 +5398,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-07T21:01:15+01:00"
-      }
-    },
-    {
-      "id": "0c1a2bb01827",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/oMAQxj/brattasfallet-45-aringen-slapps-fri-nytt-dna-spar-hittat",
-      "guid": "https://www.svd.se/a/oMAQxj/brattasfallet-45-aringen-slapps-fri-nytt-dna-spar-hittat?utm_medium=rss",
-      "published_at": "2026-12-07T20:19:24+01:00",
-      "fetched_at": "2026-12-07T20:34:03+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/eb2abf0a-8a9b-3121-9106-e01eb1a12548?format=auto&s=66c74baf5db89245484c4cefa11184e5e9ba8be9&w=1000",
-      "sv": {
-        "title": "Brattåsdömd släpps: ”Tyder på frikännande”",
-        "summary": "Den dömde 45-åringen i Brattåsfallet släpps ur häktet i väntan på hovrättsdomen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Brattå convict released: \"Suggests acquittal\"",
-        "summary": "The 45-year-old convicted in the Brattå case is released from remand pending the court of appeal's ruling."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T20:34:23+01:00"
       }
     }
   ]
