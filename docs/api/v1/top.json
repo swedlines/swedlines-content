@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:31:13+01:00",
+  "generated_at": "2026-12-11T16:45:58+01:00",
   "count": 30,
   "stories": [
     {
@@ -1543,6 +1543,82 @@
       ]
     },
     {
+      "id": "8cac5028a1c9",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "expressen",
+        "svt"
+      ],
+      "first_published_at": "2026-12-11T06:29:24+01:00",
+      "last_published_at": "2026-12-11T16:34:26+01:00",
+      "lead": {
+        "id": "8cac5028a1c9",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/Ebp7rP/viktiga-ord-forsvinner-ur-patientjournaler",
+        "guid": "https://www.aftonbladet.se/nyheter/a/Ebp7rP/viktiga-ord-forsvinner-ur-patientjournaler?utm_medium=rss",
+        "published_at": "2026-12-11T06:29:24+01:00",
+        "fetched_at": "2026-12-11T06:31:02+01:00",
+        "category": "sweden",
+        "image_url": "https://akamai.vgc.no/v2/images/4bf33560-e6f1-3d58-a67d-589073e33529?format=auto&s=5201f7d8bf9ee0f146fba95bc61d6351fb0d7c02&w=1000",
+        "sv": {
+          "title": "Viktiga ord försvinner ur patientjournaler",
+          "summary": "Ord som ”inte” och ”inga” kan falla bort ur patientjournaler i journalsystemet Cosmic.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Important words disappear from patient records",
+          "summary": "Words such as \"inte\" (not) and \"inga\" (no) can drop out of patient records in the Cosmic journal system."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T06:31:09+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8eea805d9ce4",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/sormland/lakaren-allvarliga-fel-med-anteckningar-i-cosmic-sormland-drabbat",
+          "published_at": "2026-12-11T16:34:26+01:00",
+          "sv": {
+            "title": "Läkaren: Allvarliga fel med anteckningar i Cosmic – Sörmland drabbat"
+          },
+          "en": {
+            "title": "Doctor: Serious errors in notes in Cosmic – Sörmland affected"
+          }
+        },
+        {
+          "id": "4c03f70f1ba9",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b5898bbf-d78c-4004-8b1d-19aee8480952",
+          "published_at": "2026-12-11T07:46:48+01:00",
+          "sv": {
+            "title": "Viktiga ord försvinner ur Cosmics patientjournaler"
+          },
+          "en": {
+            "title": "Important words disappear from Cosmic patient records"
+          }
+        },
+        {
+          "id": "8cac5028a1c9",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Ebp7rP/viktiga-ord-forsvinner-ur-patientjournaler",
+          "published_at": "2026-12-11T06:29:24+01:00",
+          "sv": {
+            "title": "Viktiga ord försvinner ur patientjournaler"
+          },
+          "en": {
+            "title": "Important words disappear from patient records"
+          }
+        }
+      ]
+    },
+    {
       "id": "3281f2721b59",
       "source_count": 3,
       "sources": [
@@ -2680,69 +2756,6 @@
           },
           "en": {
             "title": "Record number of TBE cases in Sweden – highest in over 20 years"
-          }
-        }
-      ]
-    },
-    {
-      "id": "08eb673d160f",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svt"
-      ],
-      "first_published_at": "2026-12-11T08:01:13+01:00",
-      "last_published_at": "2026-12-11T13:59:06+01:00",
-      "lead": {
-        "id": "08eb673d160f",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/qOA0GL/inflationen-stiger",
-        "guid": "https://www.aftonbladet.se/nyheter/a/qOA0GL/inflationen-stiger?utm_medium=rss",
-        "published_at": "2026-12-11T08:01:13+01:00",
-        "fetched_at": "2026-12-11T09:31:01+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/c2828d56-3959-31fe-b57d-b9c269729e01?format=auto&s=3c55e9e07827b13c061d9adaef1a23eeb617e491&w=1000",
-        "sv": {
-          "title": "Skenande elpriser bakom stigande inflation",
-          "summary": "Skenande elpriser ✓ Dyrare drivmedel",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Soaring electricity prices behind rising inflation",
-          "summary": "Soaring electricity prices ✓ More expensive fuel"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T09:31:08+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "948941f57ffb",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/sa-paverkas-sverige-av-de-hoga-elpriserna",
-          "published_at": "2026-12-11T13:59:06+01:00",
-          "sv": {
-            "title": "Så påverkas Sverige av de höga elpriserna"
-          },
-          "en": {
-            "title": "How Sweden is affected by high electricity prices"
-          }
-        },
-        {
-          "id": "08eb673d160f",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/qOA0GL/inflationen-stiger",
-          "published_at": "2026-12-11T08:01:13+01:00",
-          "sv": {
-            "title": "Skenande elpriser bakom stigande inflation"
-          },
-          "en": {
-            "title": "Soaring electricity prices behind rising inflation"
           }
         }
       ]
