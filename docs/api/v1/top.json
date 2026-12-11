@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:31:11+01:00",
+  "generated_at": "2026-12-11T03:01:35+01:00",
   "count": 30,
   "stories": [
     {
@@ -1696,6 +1696,71 @@
       ]
     },
     {
+      "id": "299e36e4784e",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-10T19:54:48+01:00",
+      "last_published_at": "2026-12-11T02:45:50+01:00",
+      "lead": {
+        "id": "299e36e4784e",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/5IypADgm1Y7va8sV3eXmNV/laekare-doems-haengde-ut-tre-kollegor-som-prostituerade",
+        "guid": "5IypADgm1Y7va8sV3eXmNV",
+        "published_at": "2026-12-10T19:54:48+01:00",
+        "fetched_at": "2026-12-10T20:01:22+01:00",
+        "category": "crime",
+        "feed_categories": [
+          "Läkare"
+        ],
+        "sv": {
+          "title": "Läkare döms – hängde ut tre kollegor som prostituerade",
+          "summary": "En läkare döms nu efter att ha skapat Facebook- och Instagramkonton i tre kvinnliga kollegors namn och under flera månader publicerat inlägg som fick det att se ut som att de sålde sex. Bland annat laddade han upp bilder på lättklädda kvinnor och redigerade in sina ex-kollegors ansikten.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Doctor sentenced – outed three colleagues as prostitutes",
+          "summary": "A doctor has been sentenced after creating Facebook and Instagram accounts in the names of three female colleagues and, over several months, posting content making it appear they were selling sex. Among other things, he uploaded images of scantily clad women and edited in his former colleagues' faces."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-10T20:01:30+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d8c249d0826b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/7PKeL9/lakare-doms-hangde-ut-kollegor-i-sexannonser",
+          "published_at": "2026-12-11T02:45:50+01:00",
+          "sv": {
+            "title": "Läkare döms – hängde ut kollegor i sexannonser"
+          },
+          "en": {
+            "title": "Doctor convicted – exposed colleagues in sex ads"
+          }
+        },
+        {
+          "id": "299e36e4784e",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/5IypADgm1Y7va8sV3eXmNV/laekare-doems-haengde-ut-tre-kollegor-som-prostituerade",
+          "published_at": "2026-12-10T19:54:48+01:00",
+          "sv": {
+            "title": "Läkare döms – hängde ut tre kollegor som prostituerade"
+          },
+          "en": {
+            "title": "Doctor sentenced – outed three colleagues as prostitutes"
+          }
+        }
+      ]
+    },
+    {
       "id": "7862fa72dde1",
       "source_count": 2,
       "sources": [
@@ -2462,69 +2527,6 @@
           },
           "en": {
             "title": "Ukraine approves war budget for 2027"
-          }
-        }
-      ]
-    },
-    {
-      "id": "41e06ef5a189",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-10T16:43:55+01:00",
-      "last_published_at": "2026-12-10T16:54:51+01:00",
-      "lead": {
-        "id": "41e06ef5a189",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/3B92xL/ny-jo-kritik-mot-migrationsverkets-handlaggning",
-        "guid": "https://www.aftonbladet.se/nyheter/a/3B92xL/ny-jo-kritik-mot-migrationsverkets-handlaggning?utm_medium=rss",
-        "published_at": "2026-12-10T16:43:55+01:00",
-        "fetched_at": "2026-12-10T16:46:00+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/b468c7b9-865a-35bc-b89a-95bffe63a2d3?format=auto&s=3e1bc05a943a647aab7862af755e7bf64105cfd9&w=1000",
-        "sv": {
-          "title": "Ny JO-kritik mot Migrationsverkets handläggning",
-          "summary": "Justitieombudsmannen (JO) riktar ny kritik mot Migrationsverkets handläggningstider.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New Parliamentary Ombudsman criticism of Migration Agency case handling",
-          "summary": "The Parliamentary Ombudsman (JO) issues new criticism of the Migration Agency's processing times."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T16:46:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "324a73b9c4cd",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/ny-jo-kritik-mot-migrationsverkets-handlaggning",
-          "published_at": "2026-12-10T16:54:51+01:00",
-          "sv": {
-            "title": "Ny JO-kritik mot Migrationsverkets handläggning"
-          },
-          "en": {
-            "title": "New criticism from the Parliamentary Ombudsman of the Migration Agency's case handling"
-          }
-        },
-        {
-          "id": "41e06ef5a189",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/3B92xL/ny-jo-kritik-mot-migrationsverkets-handlaggning",
-          "published_at": "2026-12-10T16:43:55+01:00",
-          "sv": {
-            "title": "Ny JO-kritik mot Migrationsverkets handläggning"
-          },
-          "en": {
-            "title": "New Parliamentary Ombudsman criticism of Migration Agency case handling"
           }
         }
       ]
