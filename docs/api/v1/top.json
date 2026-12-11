@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:45:59+01:00",
+  "generated_at": "2026-12-11T13:01:25+01:00",
   "count": 30,
   "stories": [
     {
@@ -1897,6 +1897,69 @@
       ]
     },
     {
+      "id": "ab3a106fe4a5",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-11T12:52:50+01:00",
+      "last_published_at": "2026-12-11T12:52:50+01:00",
+      "lead": {
+        "id": "ab3a106fe4a5",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/0vKPEo/tiger-pa-rymmen-duckar-pilar-och-elefanter",
+        "guid": "https://www.aftonbladet.se/nyheter/a/0vKPEo/tiger-pa-rymmen-duckar-pilar-och-elefanter?utm_medium=rss",
+        "published_at": "2026-12-11T12:52:50+01:00",
+        "fetched_at": "2026-12-11T13:01:13+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/c064a8e1-0090-34b7-a458-a54fd2bc29c2?format=auto&s=5151993aa50332900d8b33da8a8c08d6a91f04e8&w=1000",
+        "sv": {
+          "title": "Tiger på rymmen duckar pilar och elefanter",
+          "summary": "Drönare, bedövningspilar och elefanter. Trots en jätteinsats har en förrymd tiger i södra Indien…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Escaped tiger dodges arrows and elephants",
+          "summary": "Drones, tranquilliser darts and elephants. Despite a massive effort, an escaped tiger in southern India…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T13:01:23+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ff0c00522cea",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wdewEn/tiger-pa-rymmen-duckar-pilar-och-elefanter",
+          "published_at": "2026-12-11T12:52:50+01:00",
+          "sv": {
+            "title": "Tiger på rymmen duckar pilar och elefanter"
+          },
+          "en": {
+            "title": "Escaped tiger dodges arrows and elephants"
+          }
+        },
+        {
+          "id": "ab3a106fe4a5",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/0vKPEo/tiger-pa-rymmen-duckar-pilar-och-elefanter",
+          "published_at": "2026-12-11T12:52:50+01:00",
+          "sv": {
+            "title": "Tiger på rymmen duckar pilar och elefanter"
+          },
+          "en": {
+            "title": "Escaped tiger dodges arrows and elephants"
+          }
+        }
+      ]
+    },
+    {
       "id": "3385aa2d4b42",
       "source_count": 2,
       "sources": [
@@ -2453,69 +2516,6 @@
           },
           "en": {
             "title": "Reports: Netanyahu and Eisenkot meet today"
-          }
-        }
-      ]
-    },
-    {
-      "id": "49f7090b3e25",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-11T09:24:59+01:00",
-      "last_published_at": "2026-12-11T09:26:21+01:00",
-      "lead": {
-        "id": "49f7090b3e25",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/ekonomi/dags-att-posta-julkorten",
-        "guid": "98b66e2b-bcd2-4e0a-b389-67d5b7b498b6",
-        "published_at": "2026-12-11T09:24:59+01:00",
-        "fetched_at": "2026-12-11T09:31:03+01:00",
-        "category": "other",
-        "image_url": "https://static.bonniernews.se/ba/d8b00798-6bdc-43cc-813e-382855f2771c.jpg?width=600",
-        "sv": {
-          "title": "Dags att posta julkorten",
-          "summary": "På tisdag är sista dagen att posta julkort med julfrimärke om de ska hinna fram till mottagaren före julafton, enligt Postnord.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Time to post Christmas cards",
-          "summary": "Tuesday is the last day to post Christmas cards with a Christmas stamp if they are to reach the recipient before Christmas Eve, according to Postnord."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T09:31:08+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5616b8de59b2",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/dags-att-posta-julkorten",
-          "published_at": "2026-12-11T09:26:21+01:00",
-          "sv": {
-            "title": "Dags att posta julkorten"
-          },
-          "en": {
-            "title": "Time to post Christmas cards"
-          }
-        },
-        {
-          "id": "49f7090b3e25",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/dags-att-posta-julkorten",
-          "published_at": "2026-12-11T09:24:59+01:00",
-          "sv": {
-            "title": "Dags att posta julkorten"
-          },
-          "en": {
-            "title": "Time to post Christmas cards"
           }
         }
       ]
