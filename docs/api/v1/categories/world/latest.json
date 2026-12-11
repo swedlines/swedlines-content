@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T10:46:05+01:00",
+  "generated_at": "2026-12-11T11:01:41+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f0f01e1cefaa",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/Xo8K2E/explosion-i-kiev-flera-doda",
+      "guid": "https://www.aftonbladet.se/nyheter/a/Xo8K2E/explosion-i-kiev-flera-doda?utm_medium=rss",
+      "published_at": "2026-12-11T10:51:16+01:00",
+      "fetched_at": "2026-12-11T11:01:17+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Explosion i Kiev – flera döda",
+        "summary": "En personbil har exploderat i de centrala delarna av Ukrainas huvudstad Kiev.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Explosion in Kyiv – several dead",
+        "summary": "A car has exploded in the central parts of Ukraine's capital Kyiv."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T11:01:38+01:00"
+      }
+    },
     {
       "id": "48bde4ae38b4",
       "schema_version": 1,
@@ -5388,33 +5414,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T09:15:53+01:00"
-      }
-    },
-    {
-      "id": "93834042edfa",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/israels-nya-regering-svars-in-i-morgon",
-      "guid": "0f946843-f055-48de-b0d8-56a6a29e7e3d",
-      "published_at": "2026-12-09T08:39:43+01:00",
-      "fetched_at": "2026-12-09T08:45:57+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/ac535583-a20c-4692-8dcd-a2b50cd760a2.jpg?width=600",
-      "sv": {
-        "title": "Israels nya regering svärs in i morgon",
-        "summary": "Israels parlament röstar om landets nya regering på torsdag, meddelar talmannen Matan Kahana.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Israel's new government is sworn in tomorrow",
-        "summary": "Israel's parliament votes on the country's new government on Thursday, speaker Matan Kahana announces."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T08:46:01+01:00"
       }
     }
   ]
