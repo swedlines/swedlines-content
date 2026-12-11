@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-11T18:16:16+01:00",
+  "generated_at": "2026-12-11T18:31:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2ab1323e25fb",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/trump-vapenvila-i-ukraina-under-nyar",
+      "guid": "04287bb9-d051-4141-a689-cf0c36a34e20",
+      "published_at": "2026-12-11T18:20:01+01:00",
+      "fetched_at": "2026-12-11T18:31:08+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/bcbbac04-8c30-4531-861b-c381e070d54c.jpeg?width=600",
+      "sv": {
+        "title": "Trump: Vapenvila i Ukraina under nyår",
+        "summary": "USA:s president Donald Trump uppger att han kommit överens med Rysslands president Vladimir Putin om en vapenvila i krigsföringen mot Ukraina under nyår och trettonhelgen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump: Ceasefire in Ukraine over New Year",
+        "summary": "US President Donald Trump states that he has agreed with Russian President Vladimir Putin on a ceasefire in the war against Ukraine over New Year and Epiphany."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T18:31:12+01:00"
+      }
+    },
     {
       "id": "f952fcdf4c52",
       "schema_version": 1,
@@ -5286,32 +5313,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T17:45:58+01:00"
-      }
-    },
-    {
-      "id": "3f592de264d4",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/bergsingenjor-i-lulea-tog-egna-prover-polisanmaler-ssab",
-      "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/bergsingenjor-i-lulea-tog-egna-prover-polisanmaler-ssab",
-      "published_at": "2026-12-10T17:28:34+01:00",
-      "fetched_at": "2026-12-10T17:31:03+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Bergsingenjör i Luleå tog egna prover – polisanmäler SSAB",
-        "summary": "Bergsingenjören Hans Isaksson såg dammoln från SSAB i Luleå driva till skogen som angränsar till omkringliggande bostadsområden. Då beslutade han sig för att ta egna prover – och nu polisanmäler han stålbolaget för misstänkt miljöbrott.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Mining engineer in Luleå took his own samples – reports SSAB to police",
-        "summary": "Mining engineer Hans Isaksson saw dust clouds from SSAB in Luleå drift towards the forest bordering nearby residential areas. He then decided to take his own samples – and now he is reporting the steel company to police for suspected environmental crime."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T17:31:12+01:00"
       }
     }
   ]

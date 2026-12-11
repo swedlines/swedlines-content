@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T18:16:16+01:00",
+  "generated_at": "2026-12-11T18:31:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "adb67cc1b25a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/ukrainsk-stridspilot-skjuter-ner-rysk-attackdronare",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/ukrainsk-stridspilot-skjuter-ner-rysk-attackdronare",
+      "published_at": "2026-12-11T18:21:24+01:00",
+      "fetched_at": "2026-12-11T18:31:07+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Fullträffen mot Putin",
+        "summary": "Skjuter ner attackdrönaren • Unika bilderna inifrån planet",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Direct hit on Putin",
+        "summary": "Shoots down the attack drone • Unique images from inside the plane"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T18:31:12+01:00"
+      }
+    },
     {
       "id": "86d043b0667a",
       "schema_version": 1,
@@ -52,6 +78,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-11T18:16:13+01:00"
+      }
+    },
+    {
+      "id": "ea319d3be3cd",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/yzRQWe/trump-putin-gar-med-pa-vapenvila-over-nyar",
+      "guid": "https://www.aftonbladet.se/nyheter/a/yzRQWe/trump-putin-gar-med-pa-vapenvila-over-nyar?utm_medium=rss",
+      "published_at": "2026-12-11T18:09:32+01:00",
+      "fetched_at": "2026-12-11T18:31:07+01:00",
+      "category": "world",
+      "image_url": "https://akamai.vgc.no/v2/images/4815d21d-c7b9-3b54-b13f-b26f318a42b7?format=auto&s=d0ea48ca2398c6559fabb3ebe29206bed819ba6f&w=1000",
+      "sv": {
+        "title": "Trump: Putin har gått med på vapenvila över nyår: ”FRED”",
+        "summary": "Trumps besked om Putin",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump: Putin has agreed to New Year ceasefire: \"PEACE\"",
+        "summary": "Trump's announcement about Putin"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T18:31:12+01:00"
       }
     },
     {
@@ -5339,61 +5392,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T21:45:53+01:00"
-      }
-    },
-    {
-      "id": "d518c7570905",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/4ItGYO9bTd6QD1kmYdlDDk/oenighet-om-ukrainsk-attack-litar-inte-pa-ryssland",
-      "guid": "4ItGYO9bTd6QD1kmYdlDDk",
-      "published_at": "2026-12-09T21:06:07+01:00",
-      "fetched_at": "2026-12-09T21:15:53+01:00",
-      "category": "world",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Oenighet om ukrainsk attack – ”litar inte på Ryssland”",
-        "summary": "Historierna går isär om vad som skett vid ett ukrainskt luftangrepp mot staden Taganrog i Ryssland. Ukrainska medier uppger att landets försvarsmakt slagit till mot drönartillverkaren Atlant-Aeros anläggning i staden.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Disagreement over Ukrainian attack – \"does not trust Russia\"",
-        "summary": "Accounts diverge on what happened during a Ukrainian air strike on the city of Taganrog in Russia. Ukrainian media report that the country's armed forces hit the facility of drone manufacturer Atlant-Aero in the city."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T21:16:00+01:00"
-      }
-    },
-    {
-      "id": "33cc7fbd33b1",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9359589",
-      "guid": "rss:sr.se/article/9359589",
-      "published_at": "2026-12-09T20:59:00+01:00",
-      "fetched_at": "2026-12-09T21:15:49+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Förrymd tiger jagas med specialtränade elefanter",
-        "summary": "Runt 300 personer, drönare, spårhundar och två elefanter har satts in i sökandet efter en 12-årig tigerhanne, skriver Times of India. Den vilda tigern fångades in efter att ha dödat två arbetare på ett kaffeplantage.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Escaped tiger hunted with specially trained elephants",
-        "summary": "Around 300 people, drones, tracker dogs and two elephants have been deployed in the search for a 12-year-old female tiger, writes Times of India. The wild tiger was captured after killing two workers on a coffee plantation."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T21:16:00+01:00"
       }
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:16:16+01:00",
+  "generated_at": "2026-12-11T18:31:16+01:00",
   "count": 30,
   "stories": [
     {
@@ -1594,6 +1594,81 @@
       ]
     },
     {
+      "id": "4a8c2ff9fa94",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "sr",
+        "di"
+      ],
+      "first_published_at": "2026-12-11T18:12:19+01:00",
+      "last_published_at": "2026-12-11T18:20:01+01:00",
+      "lead": {
+        "id": "4a8c2ff9fa94",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6751b087-2e13-4939-b3cd-e2485dfe445f",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6751b087-2e13-4939-b3cd-e2485dfe445f",
+        "published_at": "2026-12-11T18:12:19+01:00",
+        "fetched_at": "2026-12-11T18:16:01+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Trump: Putin med på vapenvila vid nyår",
+          "summary": "Trump skriver själv • Vapenvila över nyår",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trump: Putin on board with New Year ceasefire",
+          "summary": "Trump writes himself • New Year ceasefire"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T18:16:13+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2ab1323e25fb",
+          "source": "di",
+          "url": "https://www.di.se/live/trump-vapenvila-i-ukraina-under-nyar",
+          "published_at": "2026-12-11T18:20:01+01:00",
+          "sv": {
+            "title": "Trump: Vapenvila i Ukraina under nyår"
+          },
+          "en": {
+            "title": "Trump: Ceasefire in Ukraine over New Year"
+          }
+        },
+        {
+          "id": "86d043b0667a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9361343",
+          "published_at": "2026-12-11T18:13:00+01:00",
+          "sv": {
+            "title": "Trump hävdar att Putin gått med på vapenvila över nyår"
+          },
+          "en": {
+            "title": "Trump claims Putin has agreed to New Year ceasefire"
+          }
+        },
+        {
+          "id": "4a8c2ff9fa94",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6751b087-2e13-4939-b3cd-e2485dfe445f",
+          "published_at": "2026-12-11T18:12:19+01:00",
+          "sv": {
+            "title": "Trump: Putin med på vapenvila vid nyår"
+          },
+          "en": {
+            "title": "Trump: Putin on board with New Year ceasefire"
+          }
+        }
+      ]
+    },
+    {
       "id": "80de05e2f132",
       "source_count": 3,
       "sources": [
@@ -2478,82 +2553,6 @@
       ]
     },
     {
-      "id": "810862f464dc",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "dn",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-10T21:51:16+01:00",
-      "last_published_at": "2026-12-11T06:16:40+01:00",
-      "lead": {
-        "id": "810862f464dc",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/KLywQe/anne-carsons-nobelstass-cowboyboots-och-frack",
-        "guid": "https://www.aftonbladet.se/nyheter/a/KLywQe/anne-carsons-nobelstass-cowboyboots-och-frack?utm_medium=rss",
-        "published_at": "2026-12-10T21:51:16+01:00",
-        "fetched_at": "2026-12-10T22:01:14+01:00",
-        "category": "culture",
-        "image_url": "https://akamai.vgc.no/v2/images/56802924-2ec6-37c3-bb48-963abcf0e90e?format=auto&s=9becb1867f5deac2e353a8bcd64a7759fe1ad219&w=1000",
-        "sv": {
-          "title": "Carsons cowboyboots och frack väcker känslor",
-          "summary": "Litteraturpristagaren väcker känslor",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Carson's cowboy boots and tailcoat stir emotions",
-          "summary": "The Literature laureate stirs emotions"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T22:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "324eb9ce7c06",
-          "source": "expressen",
-          "url": "https://www.expressen.se/kronikorer/edward-blom-det-ar-roligare-att-festa-i-frack",
-          "published_at": "2026-12-11T06:16:40+01:00",
-          "sv": {
-            "title": "Edward Blom: Det är roligare att festa i frack"
-          },
-          "en": {
-            "title": "Edward Blom: It is more fun to party in tails"
-          }
-        },
-        {
-          "id": "9e9f12e00f09",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/maria-gunther-kanslan-var-att-nu-kan-vad-som-helst-handa",
-          "published_at": "2026-12-11T06:07:54+01:00",
-          "sv": {
-            "title": "Maria Gunther: Känslan var att nu kan vad som helst hända"
-          },
-          "en": {
-            "title": "Maria Gunther: The feeling was that anything could happen now"
-          }
-        },
-        {
-          "id": "810862f464dc",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/KLywQe/anne-carsons-nobelstass-cowboyboots-och-frack",
-          "published_at": "2026-12-10T21:51:16+01:00",
-          "sv": {
-            "title": "Carsons cowboyboots och frack väcker känslor"
-          },
-          "en": {
-            "title": "Carson's cowboy boots and tailcoat stir emotions"
-          }
-        }
-      ]
-    },
-    {
       "id": "a1ed637f8714",
       "source_count": 2,
       "sources": [
@@ -2612,68 +2611,6 @@
           },
           "en": {
             "title": "Malmö municipal commissioner Halimo Bashir Abdi (V) resigns"
-          }
-        }
-      ]
-    },
-    {
-      "id": "4a8c2ff9fa94",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "sr"
-      ],
-      "first_published_at": "2026-12-11T18:12:19+01:00",
-      "last_published_at": "2026-12-11T18:13:00+01:00",
-      "lead": {
-        "id": "4a8c2ff9fa94",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6751b087-2e13-4939-b3cd-e2485dfe445f",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6751b087-2e13-4939-b3cd-e2485dfe445f",
-        "published_at": "2026-12-11T18:12:19+01:00",
-        "fetched_at": "2026-12-11T18:16:01+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Trump: Putin med på vapenvila vid nyår",
-          "summary": "Trump skriver själv • Vapenvila över nyår",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Trump: Putin on board with New Year ceasefire",
-          "summary": "Trump writes himself • New Year ceasefire"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T18:16:13+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "86d043b0667a",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9361343",
-          "published_at": "2026-12-11T18:13:00+01:00",
-          "sv": {
-            "title": "Trump hävdar att Putin gått med på vapenvila över nyår"
-          },
-          "en": {
-            "title": "Trump claims Putin has agreed to New Year ceasefire"
-          }
-        },
-        {
-          "id": "4a8c2ff9fa94",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6751b087-2e13-4939-b3cd-e2485dfe445f",
-          "published_at": "2026-12-11T18:12:19+01:00",
-          "sv": {
-            "title": "Trump: Putin med på vapenvila vid nyår"
-          },
-          "en": {
-            "title": "Trump: Putin on board with New Year ceasefire"
           }
         }
       ]
@@ -2800,6 +2737,68 @@
           },
           "en": {
             "title": "Sweden wins third straight victory at the handball European Championship"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8fd917c67c84",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-11T16:30:24+01:00",
+      "last_published_at": "2026-12-11T16:55:19+01:00",
+      "lead": {
+        "id": "8fd917c67c84",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/sport/fotboll/olof-mellberg-tar-over-u21-landslaget",
+        "guid": "https://www.svt.se/sport/fotboll/olof-mellberg-tar-over-u21-landslaget",
+        "published_at": "2026-12-11T16:30:24+01:00",
+        "fetched_at": "2026-12-11T16:45:44+01:00",
+        "category": "sports",
+        "sv": {
+          "title": "Olof Mellberg tar över U21-landslaget",
+          "summary": "Olof Mellberg tar över det svenska U21-landslaget. – Det känns väldigt inspirerande och roligt och jag ser fram emot att dra i gång planeringen inför första samlingen i mars, säger han.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Olof Mellberg takes over the U21 national team",
+          "summary": "Olof Mellberg is taking over the Swedish U21 national team. – It feels very inspiring and fun, and I look forward to starting the planning for the first training camp in March, he says."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T16:45:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "510c06e1215b",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/olof-mellberg-tar-over-u21-landslaget",
+          "published_at": "2026-12-11T16:55:19+01:00",
+          "sv": {
+            "title": "Olof Mellberg tar över U21-landslaget: ”Höga krav”"
+          },
+          "en": {
+            "title": "Olof Mellberg takes over the U21 national team: \"High demands\""
+          }
+        },
+        {
+          "id": "8fd917c67c84",
+          "source": "svt",
+          "url": "https://www.svt.se/sport/fotboll/olof-mellberg-tar-over-u21-landslaget",
+          "published_at": "2026-12-11T16:30:24+01:00",
+          "sv": {
+            "title": "Olof Mellberg tar över U21-landslaget"
+          },
+          "en": {
+            "title": "Olof Mellberg takes over the U21 national team"
           }
         }
       ]
