@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T05:31:20+01:00",
+  "generated_at": "2026-12-11T05:46:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a5a33648d67a",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/ost/de-mordade-i-oslo-och-norrkoping-gick-till-skolan-som-vanligt",
+      "guid": "https://www.svt.se/nyheter/lokalt/ost/de-mordade-i-oslo-och-norrkoping-gick-till-skolan-som-vanligt",
+      "published_at": "2026-12-11T05:30:02+01:00",
+      "fetched_at": "2026-12-11T05:45:44+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "De mördade i Oslo och Norrköping – gick till skolan som vanligt",
+        "summary": "Två tonårspojkar, två mord i två helt olika städer – på fem dagar. Under fredagen faller domen efter mordet i Oslo och mordet på valborgsmässoafton i Norrköping. – Det är viktigt att de som begår så här grova brott hittas och lagförs, säger Jan Staaf, utredare vid polisen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The murdered in Oslo and Norrköping – went to school as usual",
+        "summary": "Two teenage boys, two murders in two very different cities – within five days. On Friday the verdict falls in the Oslo murder and the Walpurgis Eve murder in Norrköping. \"It is important that those who commit such serious crimes are found and brought to justice,\" says Jan Staaf, police investigator."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T05:45:57+01:00"
+      }
+    },
     {
       "id": "c64e70ec8008",
       "schema_version": 1,
@@ -5392,32 +5418,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-07T17:01:24+01:00"
-      }
-    },
-    {
-      "id": "4e130e51ca4e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/johan-jacobsson-slapps-pa-fri-fot",
-      "guid": "https://www.expressen.se/nyheter/sverige/johan-jacobsson-slapps-pa-fri-fot/",
-      "published_at": "2026-12-07T16:42:38+01:00",
-      "fetched_at": "2026-12-07T16:45:49+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Johan Jacobsson släpps på fri fot",
-        "summary": "Johan Jacobsson, 45, dömdes i tingsrätten för medhjälp till dubbelmordet i Brattås 2005. Nu har hovrätten beslutat att släppa honom på fri fot i väntan på ny dom.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Johan Jacobsson released from custody",
-        "summary": "Johan Jacobsson, 45, was convicted in the district court of aiding the double murder in Brattås in 2005. The court of appeal has now decided to release him pending a new verdict."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T16:45:57+01:00"
       }
     }
   ]
