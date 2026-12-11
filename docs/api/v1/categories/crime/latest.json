@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-11T17:01:24+01:00",
+  "generated_at": "2026-12-11T17:31:22+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e2f003794b2c",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4S1n6ldZOF8sBfRiu2bkGo/sture-bergwall-aer-doed",
+      "guid": "4S1n6ldZOF8sBfRiu2bkGo",
+      "published_at": "2026-12-11T17:21:08+01:00",
+      "fetched_at": "2026-12-11T17:31:11+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Sture Bergwall är död",
+        "summary": "Sture Bergwall, tidigare känd som Thomas Quick, har avlidit, uppger familjen för TT. Bergwall föddes 1950 och dömdes till rättspsykiatrisk vård för bland annat grovt rån. I samband med terapin på sjukhuset erkände han ett 30-tal mord.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Sture Bergwall is dead",
+        "summary": "Sture Bergwall, formerly known as Thomas Quick, has died, the family tells TT. Bergwall was born in 1950 and was committed to forensic psychiatric care for, among other things, aggravated robbery. In connection with therapy at the hospital, he confessed to some 30 murders."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T17:31:19+01:00"
+      }
+    },
     {
       "id": "9fbb98fcd200",
       "schema_version": 1,
@@ -5373,29 +5402,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T11:01:26+01:00"
-      }
-    },
-    {
-      "id": "13b0049ef926",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80943",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80943&utm_medium=rss",
-      "published_at": "2026-12-08T10:30:50+01:00",
-      "fetched_at": "2026-12-08T10:45:38+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Ytterligare en misstänkt efter Jordbro-skjutning"
-      },
-      "en": {
-        "title": "One more suspect after Jordbro shooting"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T10:45:44+01:00"
       }
     }
   ]
