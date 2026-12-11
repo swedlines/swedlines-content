@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T00:01:25+01:00",
+  "generated_at": "2026-12-12T00:31:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "09296348ca59",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8cd3d4b7-4aca-4c62-86ee-2d714f3785fa",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=8cd3d4b7-4aca-4c62-86ee-2d714f3785fa",
+      "published_at": "2026-12-12T00:29:19+01:00",
+      "fetched_at": "2026-12-12T00:31:08+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Netonnet varnar kunder",
+        "summary": "Har blivit hackad • Kunduppgifter har läckt",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Netonnet warns customers",
+        "summary": "Has been hacked • Customer data has leaked"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T00:31:14+01:00"
+      }
+    },
     {
       "id": "fc264a2cb9f7",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T21:16:02+01:00"
-      }
-    },
-    {
-      "id": "31adf5ed9547",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=08cbcb82-5c35-465b-98b1-bab30820242b",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=08cbcb82-5c35-465b-98b1-bab30820242b",
-      "published_at": "2026-12-08T20:48:43+01:00",
-      "fetched_at": "2026-12-08T21:01:13+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Körde med isiga rutor – misstänks för brott",
-        "summary": "Bilist stoppad av polis – misstanken",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Drove on icy windows – suspected of crime",
-        "summary": "Driver stopped by police – the suspicion"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T21:01:17+01:00"
       }
     }
   ]
