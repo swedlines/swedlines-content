@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T11:01:41+01:00",
+  "generated_at": "2026-12-11T11:31:18+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "fa366d201190",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/krim/drogforsaljaren-doms-efter-14-ariga-mollys-dod",
+      "guid": "https://www.expressen.se/nyheter/krim/drogforsaljaren-doms-efter-14-ariga-mollys-dod/",
+      "published_at": "2026-12-11T11:18:09+01:00",
+      "fetched_at": "2026-12-11T11:31:09+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Drogförsäljaren döms efter 14-åriga Mollys död",
+        "summary": "14-åriga Molly dog i en överdos. Nu slår hovrätten fast att mannen som sålde droger till henne vållat hennes död.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Drug dealer convicted over death of 14-year-old Molly",
+        "summary": "14-year-old Molly died of an overdose. The court of appeal now finds that the man who sold her drugs caused her death."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T11:31:16+01:00"
+      }
+    },
     {
       "id": "5b5d1219c696",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T09:15:55+01:00"
-      }
-    },
-    {
-      "id": "344ff0c97cb9",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/ekonomi/forsaljningslyft-for-rusta",
-      "guid": "https://www.expressen.se/ekonomi/forsaljningslyft-for-rusta/",
-      "published_at": "2026-12-08T08:09:45+01:00",
-      "fetched_at": "2026-12-08T08:15:45+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Försäljningslyft för Rusta",
-        "summary": "Varuhuskedjan Rustas försäljning ökade med 15 procent under perioden augusti–oktober.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Sales boost for Rusta",
-        "summary": "Retail chain Rusta's sales rose 15 percent during the August–October period."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T08:15:50+01:00"
       }
     }
   ]

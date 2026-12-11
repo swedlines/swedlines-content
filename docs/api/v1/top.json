@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:15:56+01:00",
+  "generated_at": "2026-12-11T11:31:18+01:00",
   "count": 30,
   "stories": [
     {
@@ -1517,6 +1517,68 @@
       ]
     },
     {
+      "id": "616a4e220341",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-11T11:06:03+01:00",
+      "last_published_at": "2026-12-11T11:18:09+01:00",
+      "lead": {
+        "id": "616a4e220341",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/dalarna/drogforsaljaren-ansvarig-for-14-ariga-mollys-dod-doms-i-hovratten",
+        "guid": "https://www.svt.se/nyheter/lokalt/dalarna/drogforsaljaren-ansvarig-for-14-ariga-mollys-dod-doms-i-hovratten",
+        "published_at": "2026-12-11T11:06:03+01:00",
+        "fetched_at": "2026-12-11T11:15:41+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Drogförsäljaren ansvarig för 14-åriga Mollys död – döms i hovrätten",
+          "summary": "Den man som sålde droger till 14-åriga Molly i Falun 2023 är skyldig till att ha vållat hennes hennes död. Det slår Svea hovrätt nu fast.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Drug dealer responsible for 14-year-old Molly's death – convicted on appeal",
+          "summary": "The man who sold drugs to 14-year-old Molly in Falun in 2023 is guilty of having caused her death. Svea Court of Appeal has now ruled."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T11:15:53+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "fa366d201190",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/krim/drogforsaljaren-doms-efter-14-ariga-mollys-dod",
+          "published_at": "2026-12-11T11:18:09+01:00",
+          "sv": {
+            "title": "Drogförsäljaren döms efter 14-åriga Mollys död"
+          },
+          "en": {
+            "title": "Drug dealer convicted over death of 14-year-old Molly"
+          }
+        },
+        {
+          "id": "616a4e220341",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/dalarna/drogforsaljaren-ansvarig-for-14-ariga-mollys-dod-doms-i-hovratten",
+          "published_at": "2026-12-11T11:06:03+01:00",
+          "sv": {
+            "title": "Drogförsäljaren ansvarig för 14-åriga Mollys död – döms i hovrätten"
+          },
+          "en": {
+            "title": "Drug dealer responsible for 14-year-old Molly's death – convicted on appeal"
+          }
+        }
+      ]
+    },
+    {
       "id": "21898458265d",
       "source_count": 2,
       "sources": [
@@ -2261,69 +2323,6 @@
           },
           "en": {
             "title": "Wants to shield intelligence after AfD's win"
-          }
-        }
-      ]
-    },
-    {
-      "id": "436aa4ccf7d5",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-11T06:00:12+01:00",
-      "last_published_at": "2026-12-11T06:00:13+01:00",
-      "lead": {
-        "id": "436aa4ccf7d5",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/GPakLQ/vill-skydda-underrattelser-efter-afd-s-seger",
-        "guid": "https://www.aftonbladet.se/nyheter/a/GPakLQ/vill-skydda-underrattelser-efter-afd-s-seger?utm_medium=rss",
-        "published_at": "2026-12-11T06:00:12+01:00",
-        "fetched_at": "2026-12-11T06:15:57+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/715e2797-4e84-3eb0-b796-c7f47d59ece5?format=auto&s=39524ce588b10973ad4a1fbea36f61c92a03d17f&w=1000",
-        "sv": {
-          "title": "Vill skydda underrättelser efter AFD:s seger",
-          "summary": "AFD:s seger i Sachsen-Anhalt bryter mot ett av de största tabuna i tysk politik.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Wants to protect intelligence after AfD's win",
-          "summary": "AfD's victory in Saxony-Anhalt breaks one of the biggest taboos in German politics."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T06:16:14+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f5d6e65aa89f",
-          "source": "svd",
-          "url": "https://www.svd.se/a/kMR7r6/vill-skydda-underrattelser-efter-afd-s-seger",
-          "published_at": "2026-12-11T06:00:13+01:00",
-          "sv": {
-            "title": "Vill skydda underrättelser efter AFD:s seger"
-          },
-          "en": {
-            "title": "Wants to protect intelligence after AfD's win"
-          }
-        },
-        {
-          "id": "436aa4ccf7d5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPakLQ/vill-skydda-underrattelser-efter-afd-s-seger",
-          "published_at": "2026-12-11T06:00:12+01:00",
-          "sv": {
-            "title": "Vill skydda underrättelser efter AFD:s seger"
-          },
-          "en": {
-            "title": "Wants to protect intelligence after AfD's win"
           }
         }
       ]
