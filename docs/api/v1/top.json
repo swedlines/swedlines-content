@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:45:53+01:00",
+  "generated_at": "2026-12-11T01:01:22+01:00",
   "count": 30,
   "stories": [
     {
@@ -1413,6 +1413,81 @@
       ]
     },
     {
+      "id": "b99311e644e8",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "gp"
+      ],
+      "first_published_at": "2026-12-10T23:50:33+01:00",
+      "last_published_at": "2026-12-11T00:41:41+01:00",
+      "lead": {
+        "id": "b99311e644e8",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=44dc46b1-310e-46e5-8689-a5abb737c50e",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=44dc46b1-310e-46e5-8689-a5abb737c50e",
+        "published_at": "2026-12-10T23:50:33+01:00",
+        "fetched_at": "2026-12-11T00:01:16+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Stor polisinsats i Uddevalla",
+          "summary": "Avspärrningar i bostadsområde i Uddevalla",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Major police operation in Uddevalla",
+          "summary": "Cordons in residential area in Uddevalla"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T00:01:21+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7d43aa38dc1f",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/vastsverige/massiv-polisinsats-i-uddevalla-misstankt-grovt-brott.3a0b215d-b151-5cb5-bc8d-ecd28b4ece0b",
+          "published_at": "2026-12-11T00:41:41+01:00",
+          "sv": {
+            "title": "Massiv polisinsats i Uddevalla"
+          },
+          "en": {
+            "title": "Massive police operation in Uddevalla"
+          }
+        },
+        {
+          "id": "bfbf7989f6eb",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Qrm1aA/stor-insats-i-uddevalla-en-allvarligt-skadad",
+          "published_at": "2026-12-11T00:39:44+01:00",
+          "sv": {
+            "title": "Stor insats i Uddevalla – en allvarligt skadad"
+          },
+          "en": {
+            "title": "Major operation in Uddevalla – one person seriously injured"
+          }
+        },
+        {
+          "id": "b99311e644e8",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=44dc46b1-310e-46e5-8689-a5abb737c50e",
+          "published_at": "2026-12-10T23:50:33+01:00",
+          "sv": {
+            "title": "Stor polisinsats i Uddevalla"
+          },
+          "en": {
+            "title": "Major police operation in Uddevalla"
+          }
+        }
+      ]
+    },
+    {
       "id": "bf2776d1617a",
       "source_count": 3,
       "sources": [
@@ -1888,139 +1963,64 @@
       ]
     },
     {
-      "id": "109d2caee6ea",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-10T12:52:35+01:00",
-      "last_published_at": "2026-12-10T12:58:50+01:00",
-      "lead": {
-        "id": "109d2caee6ea",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/9BO9eE/milstolpe-nadd-ett-steg-narmare-merkurius-gator",
-        "guid": "https://www.svd.se/a/9BO9eE/milstolpe-nadd-ett-steg-narmare-merkurius-gator?utm_medium=rss",
-        "published_at": "2026-12-10T12:52:35+01:00",
-        "fetched_at": "2026-12-10T13:01:45+01:00",
-        "category": "science_tech",
-        "image_url": "https://akamai.vgc.no/v2/images/8c283244-125e-382d-b5a2-ff5ae5b3384e?format=auto&s=5ded3e1d467954317f1e8b64746202cba1d60f9e&w=1000",
-        "sv": {
-          "title": "Milstolpe nådd – ett steg närmare Merkurius gåtor",
-          "summary": "Jubel och en och annan suck av lättnad kunde höras i europeiska rymdorganet ESA:s kontrollrum.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Milestone reached – one step closer to Mercury's mysteries",
-          "summary": "Cheers and the occasional sigh of relief could be heard in the control room of the European space agency ESA."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T13:01:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "05f4483da7dc",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/milstolpe-nadd-ett-steg-narmare-merkurius-gator",
-          "published_at": "2026-12-10T12:58:50+01:00",
-          "sv": {
-            "title": "Milstolpe nådd – ett steg närmare Merkurius gåtor"
-          },
-          "en": {
-            "title": "Milestone reached – one step closer to Mercury's mysteries"
-          }
-        },
-        {
-          "id": "196453977786",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/yzRqJR/milstolpe-nadd-ett-steg-narmare-merkurius-gator",
-          "published_at": "2026-12-10T12:52:35+01:00",
-          "sv": {
-            "title": "Milstolpe nådd – ett steg närmare Merkurius gåtor"
-          },
-          "en": {
-            "title": "Milestone reached – one step closer to Mercury's mysteries"
-          }
-        },
-        {
-          "id": "109d2caee6ea",
-          "source": "svd",
-          "url": "https://www.svd.se/a/9BO9eE/milstolpe-nadd-ett-steg-narmare-merkurius-gator",
-          "published_at": "2026-12-10T12:52:35+01:00",
-          "sv": {
-            "title": "Milstolpe nådd – ett steg närmare Merkurius gåtor"
-          },
-          "en": {
-            "title": "Milestone reached – one step closer to Mercury's mysteries"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b99311e644e8",
+      "id": "7862fa72dde1",
       "source_count": 2,
       "sources": [
-        "expressen",
-        "aftonbladet"
+        "aftonbladet",
+        "svd"
       ],
-      "first_published_at": "2026-12-10T23:50:33+01:00",
-      "last_published_at": "2026-12-11T00:39:44+01:00",
+      "first_published_at": "2026-12-11T00:48:36+01:00",
+      "last_published_at": "2026-12-11T00:48:37+01:00",
       "lead": {
-        "id": "b99311e644e8",
+        "id": "7862fa72dde1",
         "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=44dc46b1-310e-46e5-8689-a5abb737c50e",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=44dc46b1-310e-46e5-8689-a5abb737c50e",
-        "published_at": "2026-12-10T23:50:33+01:00",
-        "fetched_at": "2026-12-11T00:01:16+01:00",
-        "category": "crime",
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/6Pzbyz/eisenkot-israel-i-svart-lage",
+        "guid": "https://www.aftonbladet.se/nyheter/a/6Pzbyz/eisenkot-israel-i-svart-lage?utm_medium=rss",
+        "published_at": "2026-12-11T00:48:36+01:00",
+        "fetched_at": "2026-12-11T01:01:13+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/6cc448a9-c60c-3ef2-8e6f-3851ce90cc8f?format=auto&s=867c465fe5cf0e6ff4a3a9b18ec3e5fa707124b8&w=1000",
         "sv": {
-          "title": "Stor polisinsats i Uddevalla",
-          "summary": "Avspärrningar i bostadsområde i Uddevalla",
+          "title": "Eisenkot: Israel i ”svårt läge”",
+          "summary": "Gadi Eisenkot har som nyvald premiärminister i Israel hållit ett första möte med sitt…",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Major police operation in Uddevalla",
-          "summary": "Cordons in residential area in Uddevalla"
+          "title": "Eisenkot: Israel in “difficult situation”",
+          "summary": "Gadi Eisenkot, newly elected prime minister of Israel, has held a first meeting with his…"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T00:01:21+01:00"
+          "translated_at": "2026-12-11T01:01:18+01:00"
         }
       },
       "items": [
         {
-          "id": "bfbf7989f6eb",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Qrm1aA/stor-insats-i-uddevalla-en-allvarligt-skadad",
-          "published_at": "2026-12-11T00:39:44+01:00",
+          "id": "3c620c6369a1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/ARloX3/eisenkot-israel-i-svart-lage",
+          "published_at": "2026-12-11T00:48:37+01:00",
           "sv": {
-            "title": "Stor insats i Uddevalla – en allvarligt skadad"
+            "title": "Eisenkot: Israel i ”svårt läge”"
           },
           "en": {
-            "title": "Major operation in Uddevalla – one person seriously injured"
+            "title": "Eisenkot: Israel in “difficult situation”"
           }
         },
         {
-          "id": "b99311e644e8",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=44dc46b1-310e-46e5-8689-a5abb737c50e",
-          "published_at": "2026-12-10T23:50:33+01:00",
+          "id": "7862fa72dde1",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/6Pzbyz/eisenkot-israel-i-svart-lage",
+          "published_at": "2026-12-11T00:48:36+01:00",
           "sv": {
-            "title": "Stor polisinsats i Uddevalla"
+            "title": "Eisenkot: Israel i ”svårt läge”"
           },
           "en": {
-            "title": "Major police operation in Uddevalla"
+            "title": "Eisenkot: Israel in “difficult situation”"
           }
         }
       ]
