@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-11T22:15:59+01:00",
+  "generated_at": "2026-12-11T22:31:17+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "47247396db47",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e7cd87c7-29b3-4712-967c-5930c29e8503",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e7cd87c7-29b3-4712-967c-5930c29e8503",
+      "published_at": "2026-12-11T22:28:44+01:00",
+      "fetched_at": "2026-12-11T22:31:09+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Gripen för mordbrand",
+        "summary": "”Stort antal utredningsåtgärder”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man arrested for arson",
+        "summary": "\"Large number of investigative measures\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T22:31:14+01:00"
+      }
+    },
     {
       "id": "e3b5a7fbfbeb",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T20:01:27+01:00"
-      }
-    },
-    {
-      "id": "d41257414092",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/varlden/trumps-ord-om-mordet-i-tunnelbanan-ungen-ar-ett-djur",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/trumps-ord-om-mordet-i-tunnelbanan-ungen-ar-ett-djur",
-      "published_at": "2026-12-08T19:28:02+01:00",
-      "fetched_at": "2026-12-08T19:45:51+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Rasar efter mordet: ”Ungen är ett djur”",
-        "summary": "Trump om dådet som skakar New York",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Outrage after murder: \"The kid is an animal\"",
-        "summary": "Trump on the act that shakes New York"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T19:45:57+01:00"
       }
     }
   ]
