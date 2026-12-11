@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:45:51+01:00",
+  "generated_at": "2026-12-11T15:15:56+01:00",
   "count": 30,
   "stories": [
     {
@@ -2227,6 +2227,68 @@
       ]
     },
     {
+      "id": "8cca10e1a211",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-11T14:36:49+01:00",
+      "last_published_at": "2026-12-11T15:02:50+01:00",
+      "lead": {
+        "id": "8cca10e1a211",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
+        "published_at": "2026-12-11T14:36:49+01:00",
+        "fetched_at": "2026-12-11T14:45:43+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Misstänkt terrorattack i Kiev",
+          "summary": "Bil exploderade – general en av flera döda",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Suspected terror attack in Kyiv",
+          "summary": "Car explodes – general among several dead"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T14:45:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "1263e93fa300",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/9BO58q/bilbomb-i-kiev-hyllad-brigadgeneral-bland-de-doda",
+          "published_at": "2026-12-11T15:02:50+01:00",
+          "sv": {
+            "title": "Militärer dödade i misstänkt terrorattack i Kiev"
+          },
+          "en": {
+            "title": "Military personnel killed in suspected terrorist attack in Kyiv"
+          }
+        },
+        {
+          "id": "8cca10e1a211",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
+          "published_at": "2026-12-11T14:36:49+01:00",
+          "sv": {
+            "title": "Misstänkt terrorattack i Kiev"
+          },
+          "en": {
+            "title": "Suspected terror attack in Kyiv"
+          }
+        }
+      ]
+    },
+    {
       "id": "16828868d04e",
       "source_count": 2,
       "sources": [
@@ -2604,69 +2666,6 @@
           },
           "en": {
             "title": "Norway's security service sets up unit against sabotage"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f48ccdc76d81",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-11T11:05:25+01:00",
-      "last_published_at": "2026-12-11T11:36:16+01:00",
-      "lead": {
-        "id": "f48ccdc76d81",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/2vdQea/man-frikanns-for-mord-i-orebro",
-        "guid": "https://www.aftonbladet.se/nyheter/a/2vdQea/man-frikanns-for-mord-i-orebro?utm_medium=rss",
-        "published_at": "2026-12-11T11:05:25+01:00",
-        "fetched_at": "2026-12-11T11:15:43+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/89af73a3-6496-3c53-ab4c-16659ed68f99?format=auto&s=036a6ca59b68428083f2d52e7fb847973bb07385&w=1000",
-        "sv": {
-          "title": "Man frikänns för mord i Örebro",
-          "summary": "En man i 20-årsåldern frias för ett mord utanför Örebro för två år sedan.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Man acquitted of murder in Örebro",
-          "summary": "A man in his 20s is acquitted of a murder outside Örebro two years ago."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T11:15:53+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "78ccf51c5e4a",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81105",
-          "published_at": "2026-12-11T11:36:16+01:00",
-          "sv": {
-            "title": "Man frias efter dödsskjutning i Örebro"
-          },
-          "en": {
-            "title": "Man acquitted after fatal shooting in Örebro"
-          }
-        },
-        {
-          "id": "f48ccdc76d81",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/2vdQea/man-frikanns-for-mord-i-orebro",
-          "published_at": "2026-12-11T11:05:25+01:00",
-          "sv": {
-            "title": "Man frikänns för mord i Örebro"
-          },
-          "en": {
-            "title": "Man acquitted of murder in Örebro"
           }
         }
       ]
