@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T08:45:53+01:00",
-  "count": 29,
+  "generated_at": "2026-12-11T09:01:27+01:00",
+  "count": 30,
   "stories": [
     {
       "id": "0ec49ec2df5c",
-      "source_count": 7,
+      "source_count": 8,
       "sources": [
         "aftonbladet",
         "svd",
@@ -12,6 +12,7 @@
         "di",
         "expressen",
         "dn",
+        "tv4",
         "sr"
       ],
       "first_published_at": "2026-12-10T10:46:00+01:00",
@@ -66,6 +67,18 @@
           },
           "en": {
             "title": "Putin's mysterious threat – 30 mil from the Swedish base"
+          }
+        },
+        {
+          "id": "1cf31e81e2db",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/21yPopItbCQLgDAnZzSKAp/putin-oekar-naervaron-i-kaliningrad-30-mil-fran-sverige",
+          "published_at": "2026-12-10T22:11:00+01:00",
+          "sv": {
+            "title": "Putin ökar närvaron i Kaliningrad – 30 mil från Sverige"
+          },
+          "en": {
+            "title": "Putin boosts presence in Kaliningrad – 30 mil from Sweden"
           }
         },
         {
@@ -565,6 +578,95 @@
       ]
     },
     {
+      "id": "db864e64dd5d",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-11T08:41:44+01:00",
+      "last_published_at": "2026-12-11T08:56:48+01:00",
+      "lead": {
+        "id": "db864e64dd5d",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/GPapl9/lurar-aldre-kvinnor-pa-telefon-30-gripna",
+        "guid": "https://www.aftonbladet.se/nyheter/a/GPapl9/lurar-aldre-kvinnor-pa-telefon-30-gripna?utm_medium=rss",
+        "published_at": "2026-12-11T08:41:44+01:00",
+        "fetched_at": "2026-12-11T08:45:44+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/e4ff7775-ec24-3645-8d23-663e9a265621?format=auto&s=168220fc6a85b872aa5fb35871806ed224e88b3d&w=1000",
+        "sv": {
+          "title": "Lurar äldre kvinnor på telefon – 30 gripna",
+          "summary": "Fler än 30 personer har gripits och över 2 000 telefonnummer blockerats i en nationell insats mot…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Scammers Targeting Elderly Women by Phone – 30 Arrested",
+          "summary": "More than 30 people have been arrested and over 2,000 phone numbers blocked in a national operation against…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T08:45:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0c6a7a626da3",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/krim/30-gripna-i-polisrad-mot-telefonbedragerier",
+          "published_at": "2026-12-11T08:56:48+01:00",
+          "sv": {
+            "title": "30 gripna i polisräd mot telefonbedrägerier"
+          },
+          "en": {
+            "title": "30 arrested in police raid against phone fraud"
+          }
+        },
+        {
+          "id": "3ebd9b01d511",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/lurar-aldre-kvinnor-pa-telefon-30-gripna",
+          "published_at": "2026-12-11T08:45:13+01:00",
+          "sv": {
+            "title": "Lurar äldre kvinnor på telefon – 30 gripna"
+          },
+          "en": {
+            "title": "Scammers Targeting Elderly Women by Phone – 30 Arrested"
+          }
+        },
+        {
+          "id": "c29c53e81b0b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/kMRlW9/lurar-aldre-kvinnor-pa-telefon-30-gripna",
+          "published_at": "2026-12-11T08:41:45+01:00",
+          "sv": {
+            "title": "Lurar äldre kvinnor på telefon – 30 gripna"
+          },
+          "en": {
+            "title": "Scammers Targeting Elderly Women by Phone – 30 Arrested"
+          }
+        },
+        {
+          "id": "db864e64dd5d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/GPapl9/lurar-aldre-kvinnor-pa-telefon-30-gripna",
+          "published_at": "2026-12-11T08:41:44+01:00",
+          "sv": {
+            "title": "Lurar äldre kvinnor på telefon – 30 gripna"
+          },
+          "en": {
+            "title": "Scammers Targeting Elderly Women by Phone – 30 Arrested"
+          }
+        }
+      ]
+    },
+    {
       "id": "bf2776d1617a",
       "source_count": 4,
       "sources": [
@@ -919,82 +1021,6 @@
           },
           "en": {
             "title": "Here the guests arrive at the Nobel banquet"
-          }
-        }
-      ]
-    },
-    {
-      "id": "db864e64dd5d",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-11T08:41:44+01:00",
-      "last_published_at": "2026-12-11T08:45:13+01:00",
-      "lead": {
-        "id": "db864e64dd5d",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/GPapl9/lurar-aldre-kvinnor-pa-telefon-30-gripna",
-        "guid": "https://www.aftonbladet.se/nyheter/a/GPapl9/lurar-aldre-kvinnor-pa-telefon-30-gripna?utm_medium=rss",
-        "published_at": "2026-12-11T08:41:44+01:00",
-        "fetched_at": "2026-12-11T08:45:44+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/e4ff7775-ec24-3645-8d23-663e9a265621?format=auto&s=168220fc6a85b872aa5fb35871806ed224e88b3d&w=1000",
-        "sv": {
-          "title": "Lurar äldre kvinnor på telefon – 30 gripna",
-          "summary": "Fler än 30 personer har gripits och över 2 000 telefonnummer blockerats i en nationell insats mot…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Scammers Targeting Elderly Women by Phone – 30 Arrested",
-          "summary": "More than 30 people have been arrested and over 2,000 phone numbers blocked in a national operation against…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T08:45:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3ebd9b01d511",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/lurar-aldre-kvinnor-pa-telefon-30-gripna",
-          "published_at": "2026-12-11T08:45:13+01:00",
-          "sv": {
-            "title": "Lurar äldre kvinnor på telefon – 30 gripna"
-          },
-          "en": {
-            "title": "Scammers Targeting Elderly Women by Phone – 30 Arrested"
-          }
-        },
-        {
-          "id": "c29c53e81b0b",
-          "source": "svd",
-          "url": "https://www.svd.se/a/kMRlW9/lurar-aldre-kvinnor-pa-telefon-30-gripna",
-          "published_at": "2026-12-11T08:41:45+01:00",
-          "sv": {
-            "title": "Lurar äldre kvinnor på telefon – 30 gripna"
-          },
-          "en": {
-            "title": "Scammers Targeting Elderly Women by Phone – 30 Arrested"
-          }
-        },
-        {
-          "id": "db864e64dd5d",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPapl9/lurar-aldre-kvinnor-pa-telefon-30-gripna",
-          "published_at": "2026-12-11T08:41:44+01:00",
-          "sv": {
-            "title": "Lurar äldre kvinnor på telefon – 30 gripna"
-          },
-          "en": {
-            "title": "Scammers Targeting Elderly Women by Phone – 30 Arrested"
           }
         }
       ]
@@ -1871,6 +1897,132 @@
       ]
     },
     {
+      "id": "657b092dfe9b",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-11T06:00:00+01:00",
+      "last_published_at": "2026-12-11T09:00:00+01:00",
+      "lead": {
+        "id": "657b092dfe9b",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/kultur/vindens-sang-splittrad-film-om-kurder-i-helsingfors",
+        "guid": "4be4e750-8ae6-4758-9043-5c831d0464c4",
+        "published_at": "2026-12-11T06:00:00+01:00",
+        "fetched_at": "2026-12-11T06:01:12+01:00",
+        "category": "culture",
+        "image_url": "https://static.bonniernews.se/ba/bef42da3-4fb0-438c-8b7a-65c5974e1273.jpeg?width=600",
+        "sv": {
+          "title": "”Vindens sång”: Splittrad film om kurder i Helsingfors",
+          "summary": "Regissören Erol Mintas vill mycket, alldeles för mycket då han skildrar familjeproblem och hemligheter i den kurdiska diasporan.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "\"Vindens sång\": Fragmented film about Kurds in Helsinki",
+          "summary": "Director Erol Minta wants a lot, far too much, as he depicts family problems and secrets in the Kurdish diaspora."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T06:01:17+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "674425d6ba81",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/minnen-av-valdet-spranger-familjen-i-vindens-sang",
+          "published_at": "2026-12-11T09:00:00+01:00",
+          "sv": {
+            "title": "Minnen av våldet spränger familjen i ”Vindens sång”"
+          },
+          "en": {
+            "title": "Memories of violence tear the family apart in ”Vindens sång”"
+          }
+        },
+        {
+          "id": "657b092dfe9b",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/kultur/vindens-sang-splittrad-film-om-kurder-i-helsingfors",
+          "published_at": "2026-12-11T06:00:00+01:00",
+          "sv": {
+            "title": "”Vindens sång”: Splittrad film om kurder i Helsingfors"
+          },
+          "en": {
+            "title": "\"Vindens sång\": Fragmented film about Kurds in Helsinki"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ae5ba53e1487",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-11T08:39:38+01:00",
+      "last_published_at": "2026-12-11T08:59:41+01:00",
+      "lead": {
+        "id": "ae5ba53e1487",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/ekonomi/scb-billigare-julmat-i-ar",
+        "guid": "356807e4-6ab5-42b3-9c27-81fb48d7906d",
+        "published_at": "2026-12-11T08:39:38+01:00",
+        "fetched_at": "2026-12-11T08:45:46+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/e37466db-d6d9-434b-99c9-b379310ec183.jpg?width=600",
+        "sv": {
+          "title": "SCB: Billigare julmat i år",
+          "summary": "Julens traditionella mat och godis är billigare i år än i fjol, enligt Statistiska centralbyrån (SCB) som har jämfört årets novemberpriser med fjolårets.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "SCB: Christmas Food Cheaper This Year",
+          "summary": "Traditional Christmas food and sweets are cheaper this year than last, according to Statistics Sweden (SCB), which compared this year's November prices with last year's."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T08:45:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "be2231913723",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/5i0qQmcgCNh2rL46OWFIxk/laegre-julmatspriser-se-hela-listan",
+          "published_at": "2026-12-11T08:59:41+01:00",
+          "sv": {
+            "title": "Julmaten som blivit billigare – se listan"
+          },
+          "en": {
+            "title": "Christmas food has become cheaper – see the list"
+          }
+        },
+        {
+          "id": "ae5ba53e1487",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/scb-billigare-julmat-i-ar",
+          "published_at": "2026-12-11T08:39:38+01:00",
+          "sv": {
+            "title": "SCB: Billigare julmat i år"
+          },
+          "en": {
+            "title": "SCB: Christmas Food Cheaper This Year"
+          }
+        }
+      ]
+    },
+    {
       "id": "8cac5028a1c9",
       "source_count": 2,
       "sources": [
@@ -2365,81 +2517,6 @@
           },
           "en": {
             "title": "Mining engineer in Luleå took his own samples – reports SSAB to police"
-          }
-        }
-      ]
-    },
-    {
-      "id": "5c6725bb83d5",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-10T16:14:12+01:00",
-      "last_published_at": "2026-12-10T21:35:27+01:00",
-      "lead": {
-        "id": "5c6725bb83d5",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/stockholm-skarper-kraven-nya-bilar-ska-ga-pa-el",
-        "guid": "5331ffa4-cb00-4aec-a0d9-139604b2af0d",
-        "published_at": "2026-12-10T16:14:12+01:00",
-        "fetched_at": "2026-12-10T16:31:09+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/202cccc7-4f53-48df-a25a-1d3c1749ab4f.jpeg?width=600",
-        "sv": {
-          "title": "Stockholm skärper kraven – nya bilar ska gå på el",
-          "summary": "Stockholms stad inför en ny fordonspolicy där emissionsfria fordon blir norm vid alla nyinköp. Fokus läggs även på att köpa begagnat och att fordonen ska kunna fungera som mobila batterilager vid kris.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Stockholm tightens requirements – new cars must run on electricity",
-          "summary": "The City of Stockholm is introducing a new vehicle policy under which zero-emission vehicles become the norm for all new purchases. Focus is also placed on buying used vehicles and on vehicles being able to function as mobile battery storage in a crisis."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-10T16:31:14+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "8f871289f4a3",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/klimat/a/KLy0yE/stockholm-stads-krav-nya-bilar-ska-ga-pa-el",
-          "published_at": "2026-12-10T21:35:27+01:00",
-          "sv": {
-            "title": "Stockholm stads krav: Nya bilar ska gå på el"
-          },
-          "en": {
-            "title": "Stockholm City's Demand: New Cars Must Run on Electricity"
-          }
-        },
-        {
-          "id": "2906eeed9543",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/KLy0yE/stockholm-stads-krav-nya-bilar-ska-ga-pa-el",
-          "published_at": "2026-12-10T21:35:27+01:00",
-          "sv": {
-            "title": "Stockholm stads krav: Nya bilar ska gå på el"
-          },
-          "en": {
-            "title": "Stockholm city's demand: New cars must run on electricity"
-          }
-        },
-        {
-          "id": "5c6725bb83d5",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/stockholm-skarper-kraven-nya-bilar-ska-ga-pa-el",
-          "published_at": "2026-12-10T16:14:12+01:00",
-          "sv": {
-            "title": "Stockholm skärper kraven – nya bilar ska gå på el"
-          },
-          "en": {
-            "title": "Stockholm tightens requirements – new cars must run on electricity"
           }
         }
       ]
