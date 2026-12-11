@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-11T13:31:20+01:00",
+  "generated_at": "2026-12-11T13:46:17+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "573310c6d1fe",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81111",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81111&utm_medium=rss",
+      "published_at": "2026-12-11T13:43:53+01:00",
+      "fetched_at": "2026-12-11T13:46:03+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Första julprognosen: ”Snö precis i grevens tid”"
+      },
+      "en": {
+        "title": "First Christmas forecast: “Snow just in time for the holidays”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-11T13:46:13+01:00"
+      }
+    },
     {
       "id": "618046e1a92d",
       "schema_version": 1,
@@ -5208,33 +5231,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T22:01:20+01:00"
-      }
-    },
-    {
-      "id": "96bdecf5b749",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/xJ32MQ/extremhogern-vid-makten-har-ar-ulrich-siegmund",
-      "guid": "https://www.svd.se/a/xJ32MQ/extremhogern-vid-makten-har-ar-ulrich-siegmund?utm_medium=rss",
-      "published_at": "2026-12-08T21:11:13+01:00",
-      "fetched_at": "2026-12-08T21:15:52+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/f21267c0-0816-374b-944b-76b80902ce78?format=auto&s=9faf12cfd1e99eb42feb18fdec41dab2d0cab246&w=1000",
-      "sv": {
-        "title": "Extremhögern vid makten – här är Ulrich Siegmund",
-        "summary": "Han är doftförsäljaren som gjort kometkarriär i tysk politik. Nu är AFD:s Ulrich Siegmund insvuren…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Far-right in power – this is Ulrich Siegmund",
-        "summary": "He is the fragrance salesman who has had a meteoric rise in German politics. Now the AfD's Ulrich Siegmund has been sworn in…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T21:16:02+01:00"
       }
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:16:07+01:00",
+  "generated_at": "2026-12-11T13:46:17+01:00",
   "count": 30,
   "stories": [
     {
@@ -1303,6 +1303,84 @@
       ]
     },
     {
+      "id": "c7733b16392f",
+      "source_count": 3,
+      "sources": [
+        "tv4",
+        "expressen",
+        "svd"
+      ],
+      "first_published_at": "2026-12-11T13:03:59+01:00",
+      "last_published_at": "2026-12-11T13:43:53+01:00",
+      "lead": {
+        "id": "c7733b16392f",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/47jmtHreo9RnexWAAEP1NT/foersta-julprognosen-vitt-i-hela-landet",
+        "guid": "47jmtHreo9RnexWAAEP1NT",
+        "published_at": "2026-12-11T13:03:59+01:00",
+        "fetched_at": "2026-12-11T13:31:07+01:00",
+        "category": "weather",
+        "feed_categories": [
+          "Vädret"
+        ],
+        "sv": {
+          "title": "Första julprognosen: Vitt i hela landet – precis i ”grevens tid”",
+          "summary": "Veckan har bjudit på snö och blåst på flera håll i landet, ett väder som fortsätter in mot helgen. SMHI utfärdade under förmiddagen en gul varning för snöfall i nordligaste Uppland och östra Gästrikland.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "First Christmas forecast: White across the whole country – just in time for “the Count's time”",
+          "summary": "The week has brought snow and wind in several areas of the country, weather that continues towards the weekend. SMHI issued a yellow warning for snowfall in the northernmost part of Uppland and eastern Gästrikland in the morning."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T13:31:14+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "573310c6d1fe",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81111",
+          "published_at": "2026-12-11T13:43:53+01:00",
+          "sv": {
+            "title": "Första julprognosen: ”Snö precis i grevens tid”"
+          },
+          "en": {
+            "title": "First Christmas forecast: “Snow just in time for the holidays”"
+          }
+        },
+        {
+          "id": "724245ea68c9",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/vader/julprognosen-kan-bli-sno-i-hela-landet",
+          "published_at": "2026-12-11T13:43:15+01:00",
+          "sv": {
+            "title": "Julprognosen: Kan bli snö i hela landet"
+          },
+          "en": {
+            "title": "Christmas forecast: Snow possible across the whole country"
+          }
+        },
+        {
+          "id": "c7733b16392f",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/47jmtHreo9RnexWAAEP1NT/foersta-julprognosen-vitt-i-hela-landet",
+          "published_at": "2026-12-11T13:03:59+01:00",
+          "sv": {
+            "title": "Första julprognosen: Vitt i hela landet – precis i ”grevens tid”"
+          },
+          "en": {
+            "title": "First Christmas forecast: White across the whole country – just in time for “the Count's time”"
+          }
+        }
+      ]
+    },
+    {
       "id": "279edede9e0e",
       "source_count": 3,
       "sources": [
@@ -2022,6 +2100,69 @@
       ]
     },
     {
+      "id": "618046e1a92d",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-11T13:28:35+01:00",
+      "last_published_at": "2026-12-11T13:44:55+01:00",
+      "lead": {
+        "id": "618046e1a92d",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/Xo8PjE/uppgifter-volvo-cars-kallar-till-krismote",
+        "guid": "https://www.svd.se/a/Xo8PjE/uppgifter-volvo-cars-kallar-till-krismote?utm_medium=rss",
+        "published_at": "2026-12-11T13:28:35+01:00",
+        "fetched_at": "2026-12-11T13:31:06+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/120f9832-96ef-3411-b9e0-eb01fc3f2bc3?format=auto&s=653c2c29257aa7c8c12826976e08bf932b1445f1&w=1000",
+        "sv": {
+          "title": "Uppgifter: Volvo Cars kallar till krismöte",
+          "summary": "Biltillverkaren Volvo Cars har kallat de anställda till krismöte på måndag, rapporterar…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Reports: Volvo Cars calls crisis meeting",
+          "summary": "Carmaker Volvo Cars has called employees to a crisis meeting on Monday, reports…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T13:31:14+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "71c1cb168885",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/uppgifter-volvo-cars-kallar-till-krismote",
+          "published_at": "2026-12-11T13:44:55+01:00",
+          "sv": {
+            "title": "Uppgifter: Volvo Cars kallar till krismöte"
+          },
+          "en": {
+            "title": "Reports: Volvo Cars calls crisis meeting"
+          }
+        },
+        {
+          "id": "618046e1a92d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Xo8PjE/uppgifter-volvo-cars-kallar-till-krismote",
+          "published_at": "2026-12-11T13:28:35+01:00",
+          "sv": {
+            "title": "Uppgifter: Volvo Cars kallar till krismöte"
+          },
+          "en": {
+            "title": "Reports: Volvo Cars calls crisis meeting"
+          }
+        }
+      ]
+    },
+    {
       "id": "ab3a106fe4a5",
       "source_count": 2,
       "sources": [
@@ -2454,131 +2595,6 @@
           },
           "en": {
             "title": "Wants to send soldiers – after brutal murder in New York"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f306fe3681ea",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "di"
-      ],
-      "first_published_at": "2026-12-11T08:13:00+01:00",
-      "last_published_at": "2026-12-11T09:58:55+01:00",
-      "lead": {
-        "id": "f306fe3681ea",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9360586",
-        "guid": "rss:sr.se/article/9360586",
-        "published_at": "2026-12-11T08:13:00+01:00",
-        "fetched_at": "2026-12-11T08:31:01+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Inflationen stiger till 1,9 procent",
-          "summary": "Inflationstakten enligt KPI var 1,9 procent i november 2026. Det är en uppgång från 0,9 procent i oktober. Sifforna beror på stigande elpriser, enligt SCB, Statistiska centralbyrån.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Inflation rises to 1.9 percent",
-          "summary": "The inflation rate according to CPI was 1.9 percent in November 2026. This is an increase from 0.9 percent in October. The figures are due to rising electricity prices, according to Statistics Sweden (SCB)."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T08:31:10+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2f402e46c31d",
-          "source": "di",
-          "url": "https://www.di.se/analys/lag-inflation-men-hogt-kostnadstryck",
-          "published_at": "2026-12-11T09:58:55+01:00",
-          "sv": {
-            "title": "Låg inflation – men högt kostnadstryck"
-          },
-          "en": {
-            "title": "Low inflation – but high cost pressure"
-          }
-        },
-        {
-          "id": "f306fe3681ea",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9360586",
-          "published_at": "2026-12-11T08:13:00+01:00",
-          "sv": {
-            "title": "Inflationen stiger till 1,9 procent"
-          },
-          "en": {
-            "title": "Inflation rises to 1.9 percent"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2d66c8fd7f21",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-11T09:49:23+01:00",
-      "last_published_at": "2026-12-11T09:52:45+01:00",
-      "lead": {
-        "id": "2d66c8fd7f21",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/wdeaK5/uppgifter-netanyahu-och-eisenkot-mots-i-dag",
-        "guid": "https://www.aftonbladet.se/nyheter/a/wdeaK5/uppgifter-netanyahu-och-eisenkot-mots-i-dag?utm_medium=rss",
-        "published_at": "2026-12-11T09:49:23+01:00",
-        "fetched_at": "2026-12-11T10:01:33+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/004c8d48-0e4a-37ff-82d5-0da4002e74d9?format=auto&s=0978960b4990e420a310cbe3bf42293ca5c27c36&w=1000",
-        "sv": {
-          "title": "Uppgifter: Netanyahu och Eisenkot möts i dag",
-          "summary": "Israels nyvalde premiärminister Gadi Eisenkot väntas träffa sin företrädare Benjamin Netanyahu…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Reports: Netanyahu and Eisenkot meet today",
-          "summary": "Israel's newly elected prime minister Gadi Eisenkot is expected to meet his predecessor Benjamin Netanyahu…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T10:01:41+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f77eeab179f2",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/uppgifter-netanyahu-och-eisenkot-mots-i-dag",
-          "published_at": "2026-12-11T09:52:45+01:00",
-          "sv": {
-            "title": "Uppgifter: Netanyahu och Eisenkot möts i dag"
-          },
-          "en": {
-            "title": "Reports: Netanyahu and Eisenkot meet today"
-          }
-        },
-        {
-          "id": "2d66c8fd7f21",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/wdeaK5/uppgifter-netanyahu-och-eisenkot-mots-i-dag",
-          "published_at": "2026-12-11T09:49:23+01:00",
-          "sv": {
-            "title": "Uppgifter: Netanyahu och Eisenkot möts i dag"
-          },
-          "en": {
-            "title": "Reports: Netanyahu and Eisenkot meet today"
           }
         }
       ]
