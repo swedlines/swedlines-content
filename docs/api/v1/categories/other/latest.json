@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-12T09:31:10+01:00",
+  "generated_at": "2026-12-12T13:15:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c5a02b9a2416",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/412377",
+      "guid": "https://tv.aftonbladet.se/video/412377?utm_medium=rss",
+      "published_at": "2026-12-12T13:02:16+01:00",
+      "fetched_at": "2026-12-12T13:15:52+01:00",
+      "category": "other",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/4b83a2b3bdb1f7bb2ae2c88d0c7971fc.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Svenske Johans larm – inifrån anstalten i Estland",
+        "summary": "Ringer plötsligt ✓ Orden inifrån",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Swedish Johan's Alarm – From Inside the Prison in Estonia",
+        "summary": "Calls suddenly ✓ The words from inside"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T13:15:56+01:00"
+      }
+    },
     {
       "id": "5353ae130305",
       "schema_version": 1,
@@ -5437,33 +5464,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T14:45:56+01:00"
-      }
-    },
-    {
-      "id": "36fcd355f347",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/varnar-for-falska-julmejl-pa-jobbet",
-      "guid": "6cd30735-d664-4c04-a8d7-9a895a7441fa",
-      "published_at": "2026-12-03T13:14:07+01:00",
-      "fetched_at": "2026-12-03T13:15:49+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/3dda2dc8-8259-4fdc-81a8-08b001377c7d.jpg?width=600",
-      "sv": {
-        "title": "Varnar för falska julmejl på jobbet",
-        "summary": "Julen är högtid även för bedragarna, varnar cybersäkerhetsföretaget Nimblr. Bland annat riskerar falska medarbetarenkäter och julmejl från HR att lura svenska anställda.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Warns of fake Christmas emails at work",
-        "summary": "Christmas is a holiday for fraudsters too, warns cybersecurity company Nimblr. Among other things, fake employee surveys and Christmas emails from HR risk fooling Swedish employees."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T13:15:53+01:00"
       }
     }
   ]
