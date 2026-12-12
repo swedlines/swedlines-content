@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T03:01:18+01:00",
+  "generated_at": "2026-12-12T04:15:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c303a0f9fc77",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9361443",
+      "guid": "rss:sr.se/article/9361443",
+      "published_at": "2026-12-12T03:59:00+01:00",
+      "fetched_at": "2026-12-12T04:15:47+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Omröstning i senaten klar – USA undviker nedstängning",
+        "summary": "I USA blir det ingen nedstängning av stadsapparaten. För nu har kongressen röstat för ett lagförslag om att förlänga nuvarande finansieringen av federala myndigheter fram till i vår.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Senate vote done – US avoids shutdown",
+        "summary": "There will be no shutdown of the federal government in the US. For now, Congress has voted for a bill to extend current funding for federal agencies until spring."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T04:15:54+01:00"
+      }
+    },
     {
       "id": "d8f4831e10c6",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T17:01:22+01:00"
-      }
-    },
-    {
-      "id": "a0c027863b4b",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9356870",
-      "guid": "rss:sr.se/article/9356870",
-      "published_at": "2026-12-05T16:12:00+01:00",
-      "fetched_at": "2026-12-05T16:15:42+01:00",
-      "category": "world",
-      "sv": {
-        "title": "MI6: 600 000 ryska soldater döda i Ukraina",
-        "summary": "Omkring 600 000 ryska soldater har stupat i Ukraina sedan den fullskaliga invasionen, enligt den brittiska underrättelsetjänsten MI6. Den nya uppskattningen om antalet stupade är omkring 100 000 högre än den bedömning som brittiska försvarsstaben gjorde i september.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "MI6: 600,000 Russian soldiers dead in Ukraine",
-        "summary": "Around 600,000 Russian soldiers have been killed in Ukraine since the full-scale invasion, according to British intelligence service MI6. The new estimate of the number of dead is around 100,000 higher than the assessment made by the British Defence Staff in September."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T16:15:49+01:00"
       }
     }
   ]

@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T04:01:23+01:00",
+  "generated_at": "2026-12-12T04:15:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c303a0f9fc77",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9361443",
+      "guid": "rss:sr.se/article/9361443",
+      "published_at": "2026-12-12T03:59:00+01:00",
+      "fetched_at": "2026-12-12T04:15:47+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Omröstning i senaten klar – USA undviker nedstängning",
+        "summary": "I USA blir det ingen nedstängning av stadsapparaten. För nu har kongressen röstat för ett lagförslag om att förlänga nuvarande finansieringen av federala myndigheter fram till i vår.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Senate vote done – US avoids shutdown",
+        "summary": "There will be no shutdown of the federal government in the US. For now, Congress has voted for a bill to extend current funding for federal agencies until spring."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T04:15:54+01:00"
+      }
+    },
     {
       "id": "12256718ffc4",
       "schema_version": 1,
@@ -5371,33 +5397,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-11T16:15:49+01:00"
-      }
-    },
-    {
-      "id": "2c23a733c8d5",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/sture-bergwall-ar-dod",
-      "guid": "https://www.dn.se/sverige/sture-bergwall-ar-dod/",
-      "published_at": "2026-12-11T15:56:52+01:00",
-      "fetched_at": "2026-12-11T16:01:18+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/2d405867-f9ae-4ac7-b8cb-a58bf75994c2.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Sture Bergwall är död",
-        "summary": "Sture Bergwall, tidigare känd som Thomas Quick, har avlidit, uppger hans familj för TT.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Sture Bergwall is dead",
-        "summary": "Sture Bergwall, formerly known as Thomas Quick, has died, his family tells TT."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-11T16:01:24+01:00"
       }
     }
   ]
