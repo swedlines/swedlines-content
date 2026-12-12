@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:45:52+01:00",
+  "generated_at": "2026-12-12T02:15:49+01:00",
   "count": 30,
   "stories": [
     {
@@ -1726,6 +1726,71 @@
       ]
     },
     {
+      "id": "ff058d4a34e6",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-11T16:03:38+01:00",
+      "last_published_at": "2026-12-12T02:14:05+01:00",
+      "lead": {
+        "id": "ff058d4a34e6",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/3kz5BuLCxjElqPFIzv7mbp/fyra-doeda-av-rysk-bilbomb-hoegt-uppsatt-officer-bland-offer",
+        "guid": "3kz5BuLCxjElqPFIzv7mbp",
+        "published_at": "2026-12-11T16:03:38+01:00",
+        "fetched_at": "2026-12-11T16:15:44+01:00",
+        "category": "world",
+        "feed_categories": [
+          "/"
+        ],
+        "sv": {
+          "title": "Fyra döda av rysk bilbomb – högt uppsatt officer bland offer",
+          "summary": "Högt uppsatt officer • Svensk major: ”Ett misslyckande”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Four dead in Russian car bombing – senior officer among the victims",
+          "summary": "Senior officer • Swedish major: \"A failure\""
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T16:15:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "16fbfd43a7e8",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/pMAob1/zelenskyj-hotar-att-svara-pa-bilbomb",
+          "published_at": "2026-12-12T02:14:05+01:00",
+          "sv": {
+            "title": "Zelenskyj hotar att svara på bilbomb"
+          },
+          "en": {
+            "title": "Zelenskyy threatens to respond to car bombing"
+          }
+        },
+        {
+          "id": "ff058d4a34e6",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/3kz5BuLCxjElqPFIzv7mbp/fyra-doeda-av-rysk-bilbomb-hoegt-uppsatt-officer-bland-offer",
+          "published_at": "2026-12-11T16:03:38+01:00",
+          "sv": {
+            "title": "Fyra döda av rysk bilbomb – högt uppsatt officer bland offer"
+          },
+          "en": {
+            "title": "Four dead in Russian car bombing – senior officer among the victims"
+          }
+        }
+      ]
+    },
+    {
       "id": "bcdb3b2800b1",
       "source_count": 2,
       "sources": [
@@ -2537,68 +2602,6 @@
           },
           "en": {
             "title": "Samuelsson's triumph – Swedes take two medals"
-          }
-        }
-      ]
-    },
-    {
-      "id": "8cca10e1a211",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-11T14:36:49+01:00",
-      "last_published_at": "2026-12-11T15:02:50+01:00",
-      "lead": {
-        "id": "8cca10e1a211",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
-        "published_at": "2026-12-11T14:36:49+01:00",
-        "fetched_at": "2026-12-11T14:45:43+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Misstänkt terrorattack i Kiev",
-          "summary": "Bil exploderade – general en av flera döda",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Suspected terror attack in Kyiv",
-          "summary": "Car explodes – general among several dead"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T14:45:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "1263e93fa300",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/9BO58q/bilbomb-i-kiev-hyllad-brigadgeneral-bland-de-doda",
-          "published_at": "2026-12-11T15:02:50+01:00",
-          "sv": {
-            "title": "Militärer dödade i misstänkt terrorattack i Kiev"
-          },
-          "en": {
-            "title": "Military personnel killed in suspected terrorist attack in Kyiv"
-          }
-        },
-        {
-          "id": "8cca10e1a211",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
-          "published_at": "2026-12-11T14:36:49+01:00",
-          "sv": {
-            "title": "Misstänkt terrorattack i Kiev"
-          },
-          "en": {
-            "title": "Suspected terror attack in Kyiv"
           }
         }
       ]
