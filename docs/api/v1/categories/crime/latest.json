@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T00:31:16+01:00",
+  "generated_at": "2026-12-12T05:01:18+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "19c873f221f6",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/orden-om-dottern-hor-privata-meddelandena",
+      "guid": "https://www.expressen.se/nyheter/sverige/orden-om-dottern-hor-privata-meddelandena/",
+      "published_at": "2026-12-12T05:00:00+01:00",
+      "fetched_at": "2026-12-12T05:01:10+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Orden om dottern: Hör privata meddelandena",
+        "summary": "Göteborgsmammans ljudinspelningar avslöjar hur hon systematiskt låste in sin dotter och lämnade henne när hon sov över hos olika män. Hon gör det ett 40-tal gånger – den sista gången dog den femåriga flickan i en brand efter att hon lämnats ensam i bostaden som liknade ett fängelse.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Audio on the daughter: Listen to the private messages",
+        "summary": "Audio recordings from a Göteborg mother reveal how she systematically locked her daughter in and left her when she stayed overnight with various men. She does this some 40 times – the last time, the five-year-old girl died in a fire after being left alone in the home, which resembled a prison."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T05:01:15+01:00"
+      }
+    },
     {
       "id": "a3bdd891573e",
       "schema_version": 1,
@@ -5371,35 +5397,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T14:01:27+01:00"
-      }
-    },
-    {
-      "id": "8f26f4bbe0db",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/uXVlMTNagA92m3kEktN83/haer-grips-vilma-andersson-se-filmen",
-      "guid": "uXVlMTNagA92m3kEktN83",
-      "published_at": "2026-12-08T13:35:55+01:00",
-      "fetched_at": "2026-12-08T13:45:47+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Inrikes"
-      ],
-      "sv": {
-        "title": "Här grips Vilma Andersson i skogen",
-        "summary": "Se polisens film • Togs på bar gärning – skulle gräva ner offret",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Vilma Andersson arrested in the forest",
-        "summary": "Watch the police video • Caught in the act – was about to bury the victim"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T13:45:53+01:00"
       }
     }
   ]

@@ -1,7 +1,38 @@
 {
-  "generated_at": "2026-12-12T04:01:23+01:00",
+  "generated_at": "2026-12-12T05:01:18+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "211e2fbae590",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/vastsverige/kraftig-villabrand-i-mark-en-person-saknas.5537ee58-8842-5434-9565-7e0971511fe5",
+      "guid": "5537ee58-8842-5434-9565-7e0971511fe5",
+      "published_at": "2026-12-12T04:33:09+01:00",
+      "fetched_at": "2026-12-12T05:01:11+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Västsverige",
+        "Tagg: breaking-GP"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/39aaada6-e8a3-316d-9df8-39ccdc78f988",
+      "sv": {
+        "title": "Person saknas efter kraftig villabrand",
+        "summary": "Stort räddningspådrag i Marks kommun.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Person missing after major villa fire",
+        "summary": "Large-scale rescue operation in Marks municipality."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T05:01:15+01:00"
+      }
+    },
     {
       "id": "12256718ffc4",
       "schema_version": 1,
@@ -5369,32 +5400,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-07T15:45:52+01:00"
-      }
-    },
-    {
-      "id": "59b6cd81738c",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=01f69e95-d7f8-4c46-87a2-e705437fde14",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=01f69e95-d7f8-4c46-87a2-e705437fde14",
-      "published_at": "2026-12-07T15:24:32+01:00",
-      "fetched_at": "2026-12-07T15:31:00+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "E6 avstängd i båda riktningar",
-        "summary": "Olycka utanför Strömstad",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "E6 closed in both directions",
-        "summary": "Accident outside Strömstad"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T15:31:06+01:00"
       }
     }
   ]
