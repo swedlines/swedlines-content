@@ -1,7 +1,85 @@
 {
-  "generated_at": "2026-12-12T12:31:10+01:00",
-  "count": 187,
+  "generated_at": "2026-12-12T12:45:59+01:00",
+  "count": 191,
   "items": [
+    {
+      "id": "4f7bf4f7fdf7",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9360997",
+      "guid": "rss:sr.se/article/9360997",
+      "published_at": "2026-12-12T12:39:00+01:00",
+      "fetched_at": "2026-12-12T12:45:48+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Människorättsförsvarare: Fångar i Belarus syr uniformer till den ryska armén",
+        "summary": "Allt fler belarusier skriver kontrakt med den ryska armén, trots att landets ledare Aleksandr Lukasjenko försäkrat att belarusiska soldater inte deltar i kriget i Ukraina.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Human rights defenders: Prisoners in Belarus sew uniforms for the Russian army",
+        "summary": "More and more Belarusians are signing contracts with the Russian army, despite leader Aleksandr Lukashenko assuring that Belarusian soldiers are not taking part in the war in Ukraine."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T12:45:56+01:00"
+      }
+    },
+    {
+      "id": "42a76e116101",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/narboende-oroliga-efter-nya-sjukdomsfall-pa-ssab-obehagligt",
+      "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/narboende-oroliga-efter-nya-sjukdomsfall-pa-ssab-obehagligt",
+      "published_at": "2026-12-12T12:30:01+01:00",
+      "fetched_at": "2026-12-12T12:45:48+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Närboende oroliga efter nya sjukdomsfall på SSAB: ”Obehagligt”",
+        "summary": "Antalet mystiska sjukdomsfall ökar vid SSAB i Luleå. Ett 5+-tal personer har drabbats och polisen utreder misstänkt miljöbrott samt vållande till sjukdom. Byggarbetet vid det nya stålverket har pausats men för de som bor i närheten ökar oron för hälsan.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Residents worried after new illness cases at SSAB: \"Unpleasant\"",
+        "summary": "The number of mysterious illness cases is rising at SSAB in Luleå. Five or more people have been affected, and police are investigating suspected environmental crime and causing illness. Construction work on the new steelworks has been paused, but for those living nearby, concern for their health is growing."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T12:45:56+01:00"
+      }
+    },
+    {
+      "id": "9196540d2c09",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e46d4626-e570-42cb-8e79-76e05c4f9353",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e46d4626-e570-42cb-8e79-76e05c4f9353",
+      "published_at": "2026-12-12T12:28:06+01:00",
+      "fetched_at": "2026-12-12T12:45:51+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Person har gått genom isen på Vänern",
+        "summary": "Insats vid Vänern",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Person has fallen through the ice on Vänern",
+        "summary": "Rescue operation at Vänern"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T12:45:56+01:00"
+      }
+    },
     {
       "id": "89734fe31a2f",
       "schema_version": 1,
@@ -29,6 +107,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T12:31:08+01:00"
+      }
+    },
+    {
+      "id": "e6989365a34f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/kungligt/darfor-dok-inte-anne-carson-upp-pa-middagen",
+      "guid": "https://www.expressen.se/nyheter/kungligt/darfor-dok-inte-anne-carson-upp-pa-middagen/",
+      "published_at": "2026-12-12T12:25:59+01:00",
+      "fetched_at": "2026-12-12T12:45:51+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Därför dök inte Anne Carson upp på middagen",
+        "summary": "Hon lyste upp prisceremonin och banketten med sina röda cowboyboots. Men till kungens middag dök Nobelprisvinnaren Anne Carson inte upp. Författaren missade en meny på både hummer, slätvar och rådjur. På plats var däremot prinsessan Madeleine – i en oväntad frisyr.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "This is why Anne Carson did not show up at the dinner",
+        "summary": "She lit up the prize ceremony and banquet in her red cowboy boots. But Nobel Prize winner Anne Carson did not turn up at the king's dinner. The author missed a menu of lobster, slätvar and roe deer. Present, however, was Princess Madeleine, with an unexpected hairstyle."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T12:45:56+01:00"
       }
     },
     {

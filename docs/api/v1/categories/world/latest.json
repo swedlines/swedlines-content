@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T12:31:10+01:00",
+  "generated_at": "2026-12-12T12:45:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4f7bf4f7fdf7",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9360997",
+      "guid": "rss:sr.se/article/9360997",
+      "published_at": "2026-12-12T12:39:00+01:00",
+      "fetched_at": "2026-12-12T12:45:48+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Människorättsförsvarare: Fångar i Belarus syr uniformer till den ryska armén",
+        "summary": "Allt fler belarusier skriver kontrakt med den ryska armén, trots att landets ledare Aleksandr Lukasjenko försäkrat att belarusiska soldater inte deltar i kriget i Ukraina.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Human rights defenders: Prisoners in Belarus sew uniforms for the Russian army",
+        "summary": "More and more Belarusians are signing contracts with the Russian army, despite leader Aleksandr Lukashenko assuring that Belarusian soldiers are not taking part in the war in Ukraine."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T12:45:56+01:00"
+      }
+    },
     {
       "id": "711637fd7a14",
       "schema_version": 1,
@@ -5354,33 +5380,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T18:15:55+01:00"
-      }
-    },
-    {
-      "id": "c6d8f7c1043c",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/hogerpartiet-afd-vill-avveckla-public-service-bolag",
-      "guid": "5b7ab4c6-a857-40fc-8be5-5c9f6e79640d",
-      "published_at": "2026-12-10T17:54:53+01:00",
-      "fetched_at": "2026-12-10T18:01:26+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/0bc3c680-ef88-46f8-aa49-07b07053c433.jpg?width=600",
-      "sv": {
-        "title": "Högerpartiet AFD vill avveckla public service-bolag",
-        "summary": "Det tyska ytterhögerpartiet Alternativ för Tyskland (AFD) har inlett en avveckling av det regionala public service-bolaget i förbundslandet Sachsen-Anhalt.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Far-right AfD wants to dismantle public service company",
-        "summary": "Germany's far-right party Alternative for Germany (AfD) has begun dismantling the regional public service broadcaster in the state of Saxony-Anhalt."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T18:01:32+01:00"
       }
     }
   ]
