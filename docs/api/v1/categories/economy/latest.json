@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T05:31:12+01:00",
+  "generated_at": "2026-12-12T05:46:05+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c0f44b1b8cd0",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/svenskarna-spenderar-mindre-pa-julklappar-kanns-i-planboken",
+      "guid": "https://www.svt.se/nyheter/lokalt/vasterbotten/svenskarna-spenderar-mindre-pa-julklappar-kanns-i-planboken",
+      "published_at": "2026-12-12T05:30:06+01:00",
+      "fetched_at": "2026-12-12T05:45:53+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Årets trend: Svenskar spenderar mindre på julklappar",
+        "summary": "I år uppger svenskarna att man lägger mindre pengar på julklappar, jämfört med förra året. – Jag försöker hålla tillbaka, men det är kul att ge, säger Simon Fahlgren i Skellefteå.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trend this year: Swedes spend less on Christmas presents",
+        "summary": "This year Swedes say they are spending less money on Christmas presents compared with last year. – I try to hold back, but it's fun to give, says Simon Fahlgren in Skellefteå."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T05:46:03+01:00"
+      }
+    },
     {
       "id": "427844ca6eef",
       "schema_version": 1,
@@ -5311,35 +5337,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T19:45:58+01:00"
-      }
-    },
-    {
-      "id": "17cd1e8038c6",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/6UOG3nHfF96rkpbBBWCbDN/ica-plockar-ner-kritiserad-julreklam-vi-tar-det-pa-allvar",
-      "guid": "6UOG3nHfF96rkpbBBWCbDN",
-      "published_at": "2026-12-10T19:23:10+01:00",
-      "fetched_at": "2026-12-10T19:31:06+01:00",
-      "category": "economy",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Ica plockar ner kritiserad julreklam: ”Vi tar det på allvar”",
-        "summary": "Förra veckan släppte Ica reklamfilmen ”Ett julspel”. I den sätter karaktären Ulf upp en dockteater om Jesu födelse. Men inlindad i den traditionsenliga julkrubban låg inte en Jesus-docka, utan en muskulös man.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Ica takes down criticised Christmas advert: \"We take it seriously\"",
-        "summary": "Last week Ica released the advert \"Ett julspel\". In it, the character Ulf stages a puppet theatre about the birth of Jesus. But wrapped in the traditional Christmas crib lay not a Jesus doll, but a muscular man."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T19:31:12+01:00"
       }
     }
   ]
