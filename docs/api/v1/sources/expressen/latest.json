@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T08:01:29+01:00",
+  "generated_at": "2026-12-12T08:15:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c4bd0c088a81",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c0f72ea6-7dd4-4fe2-b77f-995873c26146",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=c0f72ea6-7dd4-4fe2-b77f-995873c26146",
+      "published_at": "2026-12-12T08:02:32+01:00",
+      "fetched_at": "2026-12-12T08:15:47+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Polisjakt på E6",
+        "summary": "Voltade på E6, enligt TV4",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police chase on E6",
+        "summary": "Voltade on E6, according to TV4"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T08:15:54+01:00"
+      }
+    },
     {
       "id": "ff178bb041f5",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T06:15:54+01:00"
-      }
-    },
-    {
-      "id": "82a4d4d1a942",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/flera-chefer-pekas-ut-i-nvidia-skandalen",
-      "guid": "https://www.expressen.se/nyheter/varlden/flera-chefer-pekas-ut-i-nvidia-skandalen/",
-      "published_at": "2026-12-09T04:02:59+01:00",
-      "fetched_at": "2026-12-09T04:15:44+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Flera chefer pekas ut i Nvidia-skandalen",
-        "summary": "Nvidia-skandalen sväller. Flera chefer på Megaspeed misstänks ha haft täta band till den kinesiska underrättelsetjänsten. Samtidigt åtalas en man för att ha hjälpt till att smuggla AI-chip till Kina.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Several executives named in Nvidia scandal",
-        "summary": "The Nvidia scandal is growing. Several executives at Megaspeed are suspected of having had close ties to Chinese intelligence. Meanwhile, a man has been charged with helping smuggle AI chips to China."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T04:15:50+01:00"
       }
     }
   ]
