@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T14:45:59+01:00",
-  "count": 27,
+  "generated_at": "2026-12-12T15:01:25+01:00",
+  "count": 28,
   "stories": [
     {
       "id": "269c823663ef",
@@ -1174,6 +1174,93 @@
       ]
     },
     {
+      "id": "03e93b51c3e2",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "expressen",
+        "svd"
+      ],
+      "first_published_at": "2026-12-12T05:52:00+01:00",
+      "last_published_at": "2026-12-12T14:53:57+01:00",
+      "lead": {
+        "id": "03e93b51c3e2",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9361047",
+        "guid": "rss:sr.se/article/9361047",
+        "published_at": "2026-12-12T05:52:00+01:00",
+        "fetched_at": "2026-12-12T06:01:18+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Svenskt Näringsliv om elpriserna: ”Ohållbar situation”",
+          "summary": "Svenskt Näringslivs vd, Jan-Olof Jacke, har kallat de höga elpriserna för tillväxthämmande och vill använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag. Men att återföra flaskhalsintäkter till elkunderna i form av stöd tillåts inte av EU idag.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "The Confederation of Swedish Enterprise on electricity prices: \"Unsustainable situation\"",
+          "summary": "The Confederation of Swedish Enterprise's CEO, Jan-Olof Jacke, has called the high electricity prices growth-inhibiting and wants to use so-called congestion income as electricity support for affected companies. But returning congestion income to electricity customers in the form of support is not permitted by the EU today."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T06:01:32+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "86d6e19cb9b8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/z0gdqq/svenskt-naringslivs-chef-jan-olof-jacke-om-de-hoga-elpriserna-arbetskraftsinvandring-och-ai",
+          "published_at": "2026-12-12T14:53:57+01:00",
+          "sv": {
+            "title": "”Ohållbar situation – titta på varje möjlighet”"
+          },
+          "en": {
+            "title": "\"Unsustainable situation – look at every option\""
+          }
+        },
+        {
+          "id": "ea6f808d16fd",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/svenskt-naringsliv-ryter-ifran-ohallbar-situation",
+          "published_at": "2026-12-12T07:06:57+01:00",
+          "sv": {
+            "title": "Svenskt Näringsliv ryter ifrån: ”Ohållbar situation”"
+          },
+          "en": {
+            "title": "The Confederation of Swedish Enterprise hits back: \"Unsustainable situation\""
+          }
+        },
+        {
+          "id": "09816790994c",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/svenskt-naringsliv-ryter-ifran-ohallbar-situation",
+          "published_at": "2026-12-12T07:06:57+01:00",
+          "sv": {
+            "title": "Svenskt Näringsliv ryter ifrån: ”Ohållbar situation”"
+          },
+          "en": {
+            "title": "Confederation of Swedish Enterprise lashes out: \"Unsustainable situation\""
+          }
+        },
+        {
+          "id": "03e93b51c3e2",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9361047",
+          "published_at": "2026-12-12T05:52:00+01:00",
+          "sv": {
+            "title": "Svenskt Näringsliv om elpriserna: ”Ohållbar situation”"
+          },
+          "en": {
+            "title": "The Confederation of Swedish Enterprise on electricity prices: \"Unsustainable situation\""
+          }
+        }
+      ]
+    },
+    {
       "id": "66576237548c",
       "source_count": 3,
       "sources": [
@@ -1551,6 +1638,69 @@
           },
           "en": {
             "title": "So little has Russia advanced in Ukraine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e4b042b31bbe",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-12T14:40:27+01:00",
+      "last_published_at": "2026-12-12T14:55:41+01:00",
+      "lead": {
+        "id": "e4b042b31bbe",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/1-600-skadade-i-serbisk-explosion-minst-elva-doda",
+        "guid": "eb2cf080-18cc-48f6-b13d-c05240bbf747",
+        "published_at": "2026-12-12T14:40:27+01:00",
+        "fetched_at": "2026-12-12T15:01:17+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/d71a9a40-1e17-4cb8-a707-117ce84066e7.jpg?width=600",
+        "sv": {
+          "title": "1 600 skadade i serbisk explosion – minst elva döda",
+          "summary": "Över 1 600 personer har skadats efter att en kedjereaktion av explosioner inträffat vid en fabrik som tillverkar sprängämnen utanför Serbiens huvudstad Belgrad. Minst elva personer har bekräftats döda, uppger serbiska myndigheter för medier i landet.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "1,600 injured in Serbian explosion – at least eleven dead",
+          "summary": "Over 1,600 people have been injured after a chain reaction of explosions occurred at a factory producing explosives outside Serbia's capital Belgrade. At least eleven people have been confirmed dead, Serbian authorities tell domestic media."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T15:01:23+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d568dcb6b44b",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/experten-om-explosionen-pa-sprangamnesfabrik-i-serbien",
+          "published_at": "2026-12-12T14:55:41+01:00",
+          "sv": {
+            "title": "Experten om explosionen på sprängämnesfabrik i Serbien"
+          },
+          "en": {
+            "title": "Expert on the explosion at explosives factory in Serbia"
+          }
+        },
+        {
+          "id": "e4b042b31bbe",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/1-600-skadade-i-serbisk-explosion-minst-elva-doda",
+          "published_at": "2026-12-12T14:40:27+01:00",
+          "sv": {
+            "title": "1 600 skadade i serbisk explosion – minst elva döda"
+          },
+          "en": {
+            "title": "1,600 injured in Serbian explosion – at least eleven dead"
           }
         }
       ]
@@ -2196,80 +2346,6 @@
           },
           "en": {
             "title": "Canada builds its own spies"
-          }
-        }
-      ]
-    },
-    {
-      "id": "03e93b51c3e2",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-12T05:52:00+01:00",
-      "last_published_at": "2026-12-12T07:06:57+01:00",
-      "lead": {
-        "id": "03e93b51c3e2",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9361047",
-        "guid": "rss:sr.se/article/9361047",
-        "published_at": "2026-12-12T05:52:00+01:00",
-        "fetched_at": "2026-12-12T06:01:18+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Svenskt Näringsliv om elpriserna: ”Ohållbar situation”",
-          "summary": "Svenskt Näringslivs vd, Jan-Olof Jacke, har kallat de höga elpriserna för tillväxthämmande och vill använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag. Men att återföra flaskhalsintäkter till elkunderna i form av stöd tillåts inte av EU idag.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "The Confederation of Swedish Enterprise on electricity prices: \"Unsustainable situation\"",
-          "summary": "The Confederation of Swedish Enterprise's CEO, Jan-Olof Jacke, has called the high electricity prices growth-inhibiting and wants to use so-called congestion income as electricity support for affected companies. But returning congestion income to electricity customers in the form of support is not permitted by the EU today."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T06:01:32+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ea6f808d16fd",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/svenskt-naringsliv-ryter-ifran-ohallbar-situation",
-          "published_at": "2026-12-12T07:06:57+01:00",
-          "sv": {
-            "title": "Svenskt Näringsliv ryter ifrån: ”Ohållbar situation”"
-          },
-          "en": {
-            "title": "The Confederation of Swedish Enterprise hits back: \"Unsustainable situation\""
-          }
-        },
-        {
-          "id": "09816790994c",
-          "source": "expressen",
-          "url": "https://www.expressen.se/ekonomi/svenskt-naringsliv-ryter-ifran-ohallbar-situation",
-          "published_at": "2026-12-12T07:06:57+01:00",
-          "sv": {
-            "title": "Svenskt Näringsliv ryter ifrån: ”Ohållbar situation”"
-          },
-          "en": {
-            "title": "Confederation of Swedish Enterprise lashes out: \"Unsustainable situation\""
-          }
-        },
-        {
-          "id": "03e93b51c3e2",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9361047",
-          "published_at": "2026-12-12T05:52:00+01:00",
-          "sv": {
-            "title": "Svenskt Näringsliv om elpriserna: ”Ohållbar situation”"
-          },
-          "en": {
-            "title": "The Confederation of Swedish Enterprise on electricity prices: \"Unsustainable situation\""
           }
         }
       ]
