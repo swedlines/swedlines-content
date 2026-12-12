@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T09:01:24+01:00",
+  "generated_at": "2026-12-12T09:31:10+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bfe215cbc59f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/jimmie-akessons-katt-vinner-pris",
+      "guid": "https://www.expressen.se/nyheter/sverige/jimmie-akessons-katt-vinner-pris/",
+      "published_at": "2026-12-12T09:16:41+01:00",
+      "fetched_at": "2026-12-12T09:31:02+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Jimmie Åkessons katt vinner pris",
+        "summary": "Det blev en ordentlig seger för Jimmie Åkesson i år. Hans fyraåriga katt Takis har röstats fram till Årets lussekatt av Sydöstrans läsare.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Jimmie Åkesson's cat wins award",
+        "summary": "It was a big win for Jimmie Åkesson this year. His four-year-old cat Takis has been voted Årets lussekatt by readers of Sydöstran."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T09:31:07+01:00"
+      }
+    },
     {
       "id": "60b92e3a70c8",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T07:01:25+01:00"
-      }
-    },
-    {
-      "id": "9a63b69b19bb",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/ekonomi/privatekonomi/rantesmall-i-usa-kan-gora-svenska-bolan-dyrare",
-      "guid": "https://www.expressen.se/ekonomi/privatekonomi/rantesmall-i-usa-kan-gora-svenska-bolan-dyrare/",
-      "published_at": "2026-12-09T06:33:35+01:00",
-      "fetched_at": "2026-12-09T06:45:42+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Räntesmäll i USA – kan göra svenska bolån dyrare",
-        "summary": "Inflation och tillväxt har överraskat på uppsidan i USA. Och centralbanken Federal Reserve (Fed) har signalerat att det behövs åtstramning med flera räntehöjningar. Riksbanken kommer troligen att hänga på, vilket kan göra bolån tusentals kronor dyrare nästa år.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Rate shock in the US – could make Swedish mortgages more expensive",
-        "summary": "Inflation and growth have surprised on the upside in the US. And the central bank Federal Reserve (Fed) has signalled that tightening is needed, with several rate hikes. The Riksbank will probably follow suit, which could make mortgages thousands of kronor more expensive next year."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T06:45:46+01:00"
       }
     }
   ]
