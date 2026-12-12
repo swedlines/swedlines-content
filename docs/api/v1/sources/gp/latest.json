@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-12T18:31:20+01:00",
+  "generated_at": "2026-12-12T19:01:24+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "88d3764f7529",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/varlden/mamman-dodades-i-gaza-pojken-forlostes-och-overlevde.3d361396-b8aa-5d27-9152-93637cba986c",
+      "guid": "3d361396-b8aa-5d27-9152-93637cba986c",
+      "published_at": "2026-12-12T18:47:29+01:00",
+      "fetched_at": "2026-12-12T19:01:18+01:00",
+      "category": "world",
+      "feed_categories": [
+        "Världen",
+        "Tagg: fb_x_exkludera",
+        "Tagg: Gaza",
+        "Tagg: Hamas",
+        "Tagg: Israel",
+        "Tagg: breaking-GP"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/62b4f1ef-bc77-3ffc-a5e4-4f72d46ebcd5",
+      "sv": {
+        "title": "Mamman dödades – pojken förlöstes levande",
+        "summary": "Läkarna fick ut pojken levande efter flygattacken som dödade båda hans föräldrar. Nu vårdas han i respirator.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Mother killed – boy delivered alive",
+        "summary": "Doctors delivered the boy alive after the air strike that killed both of his parents. He is now being cared for on a ventilator."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T19:01:22+01:00"
+      }
+    },
     {
       "id": "c68623804cd4",
       "schema_version": 1,
@@ -6879,41 +6914,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-07T10:01:22+01:00"
-      }
-    },
-    {
-      "id": "fda307dada4e",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/sverige/tonarspojke-ihjalskjuten-soder-om-stockholm.b96d74c9-e0f4-5a42-9ae1-5b0c72312ea4",
-      "guid": "b96d74c9-e0f4-5a42-9ae1-5b0c72312ea4",
-      "published_at": "2026-12-07T08:31:42+01:00",
-      "fetched_at": "2026-12-07T09:01:25+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Sverige",
-        "Tagg: breaking-GP",
-        "Tagg: Larm",
-        "Tagg: Skottlossning",
-        "Tagg: Jordbro",
-        "Tagg: Skjutning"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/40978759-d84a-3c12-8490-29ad7da0e472",
-      "sv": {
-        "title": "Tonårspojke död i skjutning i Jordbro",
-        "summary": "Ytterligare en pojke ska ha fått skott riktade mot sig.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Teenage boy dead in shooting in Jordbro",
-        "summary": "Another boy is reportedly also shot at."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-07T09:01:37+01:00"
       }
     }
   ]
