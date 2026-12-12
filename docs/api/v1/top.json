@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T14:15:57+01:00",
-  "count": 25,
+  "generated_at": "2026-12-12T14:31:13+01:00",
+  "count": 26,
   "stories": [
     {
       "id": "269c823663ef",
@@ -17,7 +17,7 @@
         "di"
       ],
       "first_published_at": "2026-12-12T06:22:04+01:00",
-      "last_published_at": "2026-12-12T13:59:33+01:00",
+      "last_published_at": "2026-12-12T14:23:23+01:00",
       "lead": {
         "id": "269c823663ef",
         "schema_version": 1,
@@ -45,6 +45,30 @@
         }
       },
       "items": [
+        {
+          "id": "96c17987ecd0",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/experten-om-sprangamnena-efterfragan-ar-just-nu-jattelik",
+          "published_at": "2026-12-12T14:23:23+01:00",
+          "sv": {
+            "title": "Experten om sprängämnena: ”Efterfrågan är just nu jättelik”"
+          },
+          "en": {
+            "title": "Expert on the explosives: \"Demand right now is huge\""
+          }
+        },
+        {
+          "id": "b2c867b991aa",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/1-300-skadade-i-serbisk-explosion-minst-elva-doda",
+          "published_at": "2026-12-12T14:18:06+01:00",
+          "sv": {
+            "title": "1 300 skadade i serbisk explosion – minst elva döda"
+          },
+          "en": {
+            "title": "1,300 injured in Serbian explosion – at least eleven dead"
+          }
+        },
         {
           "id": "4d6fad13e0f9",
           "source": "di",
@@ -1020,6 +1044,81 @@
           },
           "en": {
             "title": "US Senate expected to resolve Christmas knot over shutdown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cd33c9554a86",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "svt",
+        "svd"
+      ],
+      "first_published_at": "2026-12-12T14:25:06+01:00",
+      "last_published_at": "2026-12-12T14:28:17+01:00",
+      "lead": {
+        "id": "cd33c9554a86",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=a769866a-1f0d-4c77-a4ab-d55ee9417885",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=a769866a-1f0d-4c77-a4ab-d55ee9417885",
+        "published_at": "2026-12-12T14:25:06+01:00",
+        "fetched_at": "2026-12-12T14:31:01+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Kvinna död – påkörd av skåpbil i Svedala",
+          "summary": "Påkörd av skåpbil",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Woman dead – hit by van in Svedala",
+          "summary": "Hit by van"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T14:31:08+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8e23ec54797b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81133",
+          "published_at": "2026-12-12T14:28:17+01:00",
+          "sv": {
+            "title": "Äldre kvinna död – påkörd av skåpbil"
+          },
+          "en": {
+            "title": "Elderly woman dead – hit by van"
+          }
+        },
+        {
+          "id": "1e30a25d57b7",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/skane/kvinna-dod-efter-smitningsolycka-i-svedala",
+          "published_at": "2026-12-12T14:27:31+01:00",
+          "sv": {
+            "title": "Kvinna död efter smitningsolycka i Svedala"
+          },
+          "en": {
+            "title": "Woman dead after hit-and-run in Svedala"
+          }
+        },
+        {
+          "id": "cd33c9554a86",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=a769866a-1f0d-4c77-a4ab-d55ee9417885",
+          "published_at": "2026-12-12T14:25:06+01:00",
+          "sv": {
+            "title": "Kvinna död – påkörd av skåpbil i Svedala"
+          },
+          "en": {
+            "title": "Woman dead – hit by van in Svedala"
           }
         }
       ]
