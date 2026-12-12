@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:15:59+01:00",
+  "generated_at": "2026-12-12T19:31:08+01:00",
   "count": 30,
   "stories": [
     {
@@ -1210,6 +1210,81 @@
       ]
     },
     {
+      "id": "a7e493a67616",
+      "source_count": 3,
+      "sources": [
+        "svt",
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-12T08:12:59+01:00",
+      "last_published_at": "2026-12-12T19:14:25+01:00",
+      "lead": {
+        "id": "a7e493a67616",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/inrikes/svenskt-naringslivs-vd-vill-ha-elstod-for-foretag",
+        "guid": "https://www.svt.se/nyheter/inrikes/svenskt-naringslivs-vd-vill-ha-elstod-for-foretag",
+        "published_at": "2026-12-12T08:12:59+01:00",
+        "fetched_at": "2026-12-12T08:15:44+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Svenskt Näringslivs vd vill ha elstöd för företag",
+          "summary": "Jan-Olof Jacke, vd på Svenskt Näringsliv, beskriver de höga elpriserna som tillväxthämmande. Nu vill han använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Svenskt Näringsliv's CEO wants electricity support for businesses",
+          "summary": "Jan-Olof Jacke, CEO of the Confederation of Swedish Enterprise, describes high electricity prices as holding back growth. He now wants to use so-called congestion income as electricity support for affected businesses."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T08:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7a82c1d16321",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/svenskt-naringslivs-vd-vill-se-elstod-till-foretag",
+          "published_at": "2026-12-12T19:14:25+01:00",
+          "sv": {
+            "title": "Svenskt Näringslivs vd vill se elstöd till företag"
+          },
+          "en": {
+            "title": "Confederation of Swedish Enterprise chief wants electricity support for companies"
+          }
+        },
+        {
+          "id": "12f73703d10e",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/svenskt-naringsliv-kraver-elstod-och-sankt-elskatt",
+          "published_at": "2026-12-12T10:00:19+01:00",
+          "sv": {
+            "title": "Svenskt Näringsliv kräver elstöd och sänkt elskatt"
+          },
+          "en": {
+            "title": "Confederation of Swedish Enterprise calls for electricity subsidies and lower electricity tax"
+          }
+        },
+        {
+          "id": "a7e493a67616",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/svenskt-naringslivs-vd-vill-ha-elstod-for-foretag",
+          "published_at": "2026-12-12T08:12:59+01:00",
+          "sv": {
+            "title": "Svenskt Näringslivs vd vill ha elstöd för företag"
+          },
+          "en": {
+            "title": "Svenskt Näringsliv's CEO wants electricity support for businesses"
+          }
+        }
+      ]
+    },
+    {
       "id": "f8e7de392b12",
       "source_count": 3,
       "sources": [
@@ -2385,68 +2460,6 @@
           },
           "en": {
             "title": "Japanese mourn celebrity monkey Punch"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a7e493a67616",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "di"
-      ],
-      "first_published_at": "2026-12-12T08:12:59+01:00",
-      "last_published_at": "2026-12-12T10:00:19+01:00",
-      "lead": {
-        "id": "a7e493a67616",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/inrikes/svenskt-naringslivs-vd-vill-ha-elstod-for-foretag",
-        "guid": "https://www.svt.se/nyheter/inrikes/svenskt-naringslivs-vd-vill-ha-elstod-for-foretag",
-        "published_at": "2026-12-12T08:12:59+01:00",
-        "fetched_at": "2026-12-12T08:15:44+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Svenskt Näringslivs vd vill ha elstöd för företag",
-          "summary": "Jan-Olof Jacke, vd på Svenskt Näringsliv, beskriver de höga elpriserna som tillväxthämmande. Nu vill han använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Svenskt Näringsliv's CEO wants electricity support for businesses",
-          "summary": "Jan-Olof Jacke, CEO of the Confederation of Swedish Enterprise, describes high electricity prices as holding back growth. He now wants to use so-called congestion income as electricity support for affected businesses."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T08:15:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "12f73703d10e",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/svenskt-naringsliv-kraver-elstod-och-sankt-elskatt",
-          "published_at": "2026-12-12T10:00:19+01:00",
-          "sv": {
-            "title": "Svenskt Näringsliv kräver elstöd och sänkt elskatt"
-          },
-          "en": {
-            "title": "Confederation of Swedish Enterprise calls for electricity subsidies and lower electricity tax"
-          }
-        },
-        {
-          "id": "a7e493a67616",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/svenskt-naringslivs-vd-vill-ha-elstod-for-foretag",
-          "published_at": "2026-12-12T08:12:59+01:00",
-          "sv": {
-            "title": "Svenskt Näringslivs vd vill ha elstöd för företag"
-          },
-          "en": {
-            "title": "Svenskt Näringsliv's CEO wants electricity support for businesses"
           }
         }
       ]
