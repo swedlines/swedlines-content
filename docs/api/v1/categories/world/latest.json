@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-12T17:01:26+01:00",
+  "generated_at": "2026-12-12T17:16:05+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "08ecd02484ab",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/2H0gtdHXi3YysfuxBqg2Vf/putins-spel-bakom-kulisserna-vill-klaemma-ut-det-sista",
+      "guid": "2H0gtdHXi3YysfuxBqg2Vf",
+      "published_at": "2026-12-12T17:01:41+01:00",
+      "fetched_at": "2026-12-12T17:15:58+01:00",
+      "category": "world",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Putins spel bakom kulisserna: ”Vill klämma ut det sista”",
+        "summary": "Dixelius: Därför tvekar Ryssland om datum kring vapenvilan",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Putin's behind-the-scenes game: \"Wants to squeeze out the last",
+        "summary": "Dixelius: Why Russia is hesitating over dates for the ceasefire"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T17:16:03+01:00"
+      }
+    },
     {
       "id": "af83a6c6b0b0",
       "schema_version": 1,
@@ -5323,32 +5352,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-11T00:15:56+01:00"
-      }
-    },
-    {
-      "id": "c2a91ce0e222",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/varlden/dronarattack-mot-ryska-staden",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/dronarattack-mot-ryska-staden",
-      "published_at": "2026-12-10T23:59:13+01:00",
-      "fetched_at": "2026-12-11T00:01:16+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Drönarattack mot ryska staden",
-        "summary": "Film visar när hus träffas",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Drone attack on Russian city",
-        "summary": "Video shows the moment houses are hit"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-11T00:01:21+01:00"
       }
     }
   ]
