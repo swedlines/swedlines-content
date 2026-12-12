@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-12T18:15:51+01:00",
+  "generated_at": "2026-12-12T20:01:24+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "553604aaf012",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81141",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81141&utm_medium=rss",
+      "published_at": "2026-12-12T19:48:07+01:00",
+      "fetched_at": "2026-12-12T20:01:13+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "En skadad i skottlossning – misstänkt mordförsök"
+      },
+      "en": {
+        "title": "One injured in shooting – suspected attempted murder"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T20:01:20+01:00"
+      }
+    },
     {
       "id": "fdaefe0e99aa",
       "schema_version": 1,
@@ -5229,33 +5252,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T17:31:32+01:00"
-      }
-    },
-    {
-      "id": "8efe819cf396",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/nLA6dJ/jarvaveckan-stalls-in-2027-pa-grund-av-svarare-ekonomiska-forutsattningar",
-      "guid": "https://www.svd.se/a/nLA6dJ/jarvaveckan-stalls-in-2027-pa-grund-av-svarare-ekonomiska-forutsattningar?utm_medium=rss",
-      "published_at": "2026-12-09T17:11:49+01:00",
-      "fetched_at": "2026-12-09T17:15:48+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/06de738f-f956-318f-ba93-218887aa7dea?format=auto&s=aecd30e7249dc0cceb1494033b7289232a003dfd&w=1000",
-      "sv": {
-        "title": "”Möten som sällan sker – de går inte att ersätta”",
-        "summary": "Politikevenemanget Järvaveckan ställs in nästa år. ”Det är klart att det inte går att ersätta och vi…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "”Meetings that rarely happen – they cannot be replaced”",
-        "summary": "The Järvaveckan political event is cancelled next year. ”It's clear that it cannot be replaced and we…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T17:16:03+01:00"
       }
     }
   ]

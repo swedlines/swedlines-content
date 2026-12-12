@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T19:45:58+01:00",
+  "generated_at": "2026-12-12T20:01:24+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "af73c6d2a27d",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e9b74b5b-d0b3-41db-878f-106080d6a479",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e9b74b5b-d0b3-41db-878f-106080d6a479",
+      "published_at": "2026-12-12T19:47:38+01:00",
+      "fetched_at": "2026-12-12T20:01:14+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Skottlossning i Gävle",
+        "summary": "Insats i Gävle",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Shooting in Gävle",
+        "summary": "Emergency response in Gävle"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T20:01:20+01:00"
+      }
+    },
     {
       "id": "5191418745a0",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T14:01:34+01:00"
-      }
-    },
-    {
-      "id": "e8b33d181dbb",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/kungligt/sverige-far-nya-riddare",
-      "guid": "https://www.expressen.se/nyheter/kungligt/sverige-far-nya-riddare/",
-      "published_at": "2026-12-09T13:20:36+01:00",
-      "fetched_at": "2026-12-09T13:31:00+01:00",
-      "category": "culture",
-      "sv": {
-        "title": "Sverige får nya riddare",
-        "summary": "Sverige får i dag ett 20-tal nya riddare. För första gången tilldelas bland annat Serafimerorden ut till en svensk som inte är en del av kungahuset.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Sweden gets new knights",
-        "summary": "Sweden today gets around 20 new knights. For the first time, the Order of the Seraphim is among those awarded to a Swede who is not part of the royal family."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T13:31:08+01:00"
       }
     }
   ]
