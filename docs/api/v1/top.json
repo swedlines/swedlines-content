@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:31:18+01:00",
+  "generated_at": "2026-12-12T01:45:52+01:00",
   "count": 30,
   "stories": [
     {
@@ -1726,84 +1726,6 @@
       ]
     },
     {
-      "id": "c7733b16392f",
-      "source_count": 3,
-      "sources": [
-        "tv4",
-        "expressen",
-        "svd"
-      ],
-      "first_published_at": "2026-12-11T13:03:59+01:00",
-      "last_published_at": "2026-12-11T13:43:53+01:00",
-      "lead": {
-        "id": "c7733b16392f",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/47jmtHreo9RnexWAAEP1NT/foersta-julprognosen-vitt-i-hela-landet",
-        "guid": "47jmtHreo9RnexWAAEP1NT",
-        "published_at": "2026-12-11T13:03:59+01:00",
-        "fetched_at": "2026-12-11T13:31:07+01:00",
-        "category": "weather",
-        "feed_categories": [
-          "Vädret"
-        ],
-        "sv": {
-          "title": "Första julprognosen: Vitt i hela landet – precis i ”grevens tid”",
-          "summary": "Veckan har bjudit på snö och blåst på flera håll i landet, ett väder som fortsätter in mot helgen. SMHI utfärdade under förmiddagen en gul varning för snöfall i nordligaste Uppland och östra Gästrikland.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "First Christmas forecast: White across the whole country – just in time for “the Count's time”",
-          "summary": "The week has brought snow and wind in several areas of the country, weather that continues towards the weekend. SMHI issued a yellow warning for snowfall in the northernmost part of Uppland and eastern Gästrikland in the morning."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T13:31:14+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "573310c6d1fe",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81111",
-          "published_at": "2026-12-11T13:43:53+01:00",
-          "sv": {
-            "title": "Första julprognosen: ”Snö precis i grevens tid”"
-          },
-          "en": {
-            "title": "First Christmas forecast: “Snow just in time for the holidays”"
-          }
-        },
-        {
-          "id": "724245ea68c9",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/vader/julprognosen-kan-bli-sno-i-hela-landet",
-          "published_at": "2026-12-11T13:43:15+01:00",
-          "sv": {
-            "title": "Julprognosen: Kan bli snö i hela landet"
-          },
-          "en": {
-            "title": "Christmas forecast: Snow possible across the whole country"
-          }
-        },
-        {
-          "id": "c7733b16392f",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/47jmtHreo9RnexWAAEP1NT/foersta-julprognosen-vitt-i-hela-landet",
-          "published_at": "2026-12-11T13:03:59+01:00",
-          "sv": {
-            "title": "Första julprognosen: Vitt i hela landet – precis i ”grevens tid”"
-          },
-          "en": {
-            "title": "First Christmas forecast: White across the whole country – just in time for “the Count's time”"
-          }
-        }
-      ]
-    },
-    {
       "id": "bcdb3b2800b1",
       "source_count": 2,
       "sources": [
@@ -2615,6 +2537,68 @@
           },
           "en": {
             "title": "Samuelsson's triumph – Swedes take two medals"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8cca10e1a211",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-11T14:36:49+01:00",
+      "last_published_at": "2026-12-11T15:02:50+01:00",
+      "lead": {
+        "id": "8cca10e1a211",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
+        "published_at": "2026-12-11T14:36:49+01:00",
+        "fetched_at": "2026-12-11T14:45:43+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Misstänkt terrorattack i Kiev",
+          "summary": "Bil exploderade – general en av flera döda",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Suspected terror attack in Kyiv",
+          "summary": "Car explodes – general among several dead"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T14:45:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "1263e93fa300",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/9BO58q/bilbomb-i-kiev-hyllad-brigadgeneral-bland-de-doda",
+          "published_at": "2026-12-11T15:02:50+01:00",
+          "sv": {
+            "title": "Militärer dödade i misstänkt terrorattack i Kiev"
+          },
+          "en": {
+            "title": "Military personnel killed in suspected terrorist attack in Kyiv"
+          }
+        },
+        {
+          "id": "8cca10e1a211",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
+          "published_at": "2026-12-11T14:36:49+01:00",
+          "sv": {
+            "title": "Misstänkt terrorattack i Kiev"
+          },
+          "en": {
+            "title": "Suspected terror attack in Kyiv"
           }
         }
       ]
