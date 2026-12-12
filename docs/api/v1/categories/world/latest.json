@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T16:45:54+01:00",
+  "generated_at": "2026-12-12T17:01:26+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "af83a6c6b0b0",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/zelenskyj-rasar-mot-eu",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/zelenskyj-rasar-mot-eu",
+      "published_at": "2026-12-12T16:44:12+01:00",
+      "fetched_at": "2026-12-12T17:01:14+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Zelenskyj rasar mot EU",
+        "summary": "Ilskan efter att ha nobbats av flera länder: ”Hittar på”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Zelensky lashes out at EU",
+        "summary": "Anger after being snubbed by several countries: \"Making things up\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T17:01:22+01:00"
+      }
+    },
     {
       "id": "52538a1eaffd",
       "schema_version": 1,
@@ -5323,32 +5349,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-11T00:01:21+01:00"
-      }
-    },
-    {
-      "id": "f33b14fc79b9",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/kronikorer/arne-lapidus/eisenkot-ingen-fredsduva-hopp-om-normalisering",
-      "guid": "https://www.expressen.se/kronikorer/arne-lapidus/eisenkot-ingen-fredsduva-hopp-om-normalisering/",
-      "published_at": "2026-12-10T22:54:37+01:00",
-      "fetched_at": "2026-12-10T23:01:15+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Eisenkot ingen fredsduva: Hopp om normalisering",
-        "summary": "Miljoner israeler drar en lättnadens suck när Gadi Eisenkot blir premiärminister – medan Israels fiender gnisslar tänder. Han är ingen fredsduva, men många hoppas att han ska leda Israel mot normalisering, både på hemmaplan och internationellt.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Eisenkot no peacenik: Hope for normalisation",
-        "summary": "Millions of Israelis breathe a sigh of relief as Gadi Eisenkot becomes prime minister, while Israel's enemies gnash their teeth. He is no peacenik, but many hope he will lead Israel toward normalisation, both at home and internationally."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T23:01:22+01:00"
       }
     }
   ]
