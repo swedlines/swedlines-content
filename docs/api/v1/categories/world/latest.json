@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-12T06:31:16+01:00",
+  "generated_at": "2026-12-12T07:01:31+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "15b5ec38eb85",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/varlden/omrostning-i-senaten-klar-undviker-nedstangning",
+      "guid": "1fffb18f-5206-421c-9127-2f00fc597576",
+      "published_at": "2026-12-12T06:51:27+01:00",
+      "fetched_at": "2026-12-12T07:01:15+01:00",
+      "category": "world",
+      "image_url": "https://static.bonniernews.se/ba/f74b010d-45d1-43a9-81a7-8538d19d52e5.jpg?width=600",
+      "sv": {
+        "title": "Omröstning i senaten klar – USA undviker nedstängning",
+        "summary": "Senaten i USA:s kongress har godkänt en budgetfinansiering vilket innebär att det inte blir någon omedelbar nedstängning av den amerikanska statsapparaten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Senate vote complete – USA avoids shutdown",
+        "summary": "The Senate in the US Congress has approved budget funding, meaning there will be no immediate shutdown of the American government apparatus."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T07:01:27+01:00"
+      }
+    },
     {
       "id": "e6881ae98838",
       "schema_version": 1,
@@ -687,6 +714,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-11T23:01:22+01:00"
+      }
+    },
+    {
+      "id": "d83063987c06",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/8P6rEA/varldens-aldsta-person-dod-blev-117-ar",
+      "guid": "https://www.svd.se/a/8P6rEA/varldens-aldsta-person-dod-blev-117-ar?utm_medium=rss",
+      "published_at": "2026-12-11T22:45:53+01:00",
+      "fetched_at": "2026-12-12T07:01:13+01:00",
+      "category": "world",
+      "image_url": "https://akamai.vgc.no/v2/images/50251360-b8a1-3052-b7ae-e6c742a662e5?format=auto&s=b2e31538a74954c65c3dd92af1404af4dd90ea12&w=1000",
+      "sv": {
+        "title": "Världens äldsta person död – blev 117 år",
+        "summary": "Hon var världens äldsta levande person. I torsdags gick Ethel Caterham bort, 117 år och 111 dagar…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "World's oldest person dies – aged 117",
+        "summary": "She was the world's oldest living person. On Thursday, Ethel Caterham passed away, aged 117 years and 111 days…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T07:01:27+01:00"
       }
     },
     {
@@ -5314,60 +5368,6 @@
       "en": {
         "title": "Putin: Will increase military presence in Kaliningrad",
         "summary": "Russian President Vladimir Putin says the country will increase its military presence in Kaliningrad. – We will deploy resources there, Putin says at his annual press conference in Moscow."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T11:01:36+01:00"
-      }
-    },
-    {
-      "id": "0407190bd124",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/aGPzrL/putin-kommer-oka-militar-narvaro-i-kaliningrad",
-      "guid": "https://www.svd.se/a/aGPzrL/putin-kommer-oka-militar-narvaro-i-kaliningrad?utm_medium=rss",
-      "published_at": "2026-12-10T10:46:01+01:00",
-      "fetched_at": "2026-12-10T11:01:28+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/d18a9aa8-f911-3be5-be43-86f55c615809?format=auto&s=53ba8ed644301945ba6ca6aa0984faa0269b298d&w=1000",
-      "sv": {
-        "title": "Putin: Kommer öka militär närvaro i Kaliningrad",
-        "summary": "Rysslands president Vladimir Putin säger att landet kommer att öka sin militära närvaro i…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Putin: Will increase military presence in Kaliningrad",
-        "summary": "Russian President Vladimir Putin says the country will increase its military presence in…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T11:01:36+01:00"
-      }
-    },
-    {
-      "id": "0ec49ec2df5c",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/VxqAOp/putin-kommer-oka-militar-narvaro-i-kaliningrad",
-      "guid": "https://www.aftonbladet.se/nyheter/a/VxqAOp/putin-kommer-oka-militar-narvaro-i-kaliningrad?utm_medium=rss",
-      "published_at": "2026-12-10T10:46:00+01:00",
-      "fetched_at": "2026-12-10T11:01:28+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/d18a9aa8-f911-3be5-be43-86f55c615809?format=auto&s=53ba8ed644301945ba6ca6aa0984faa0269b298d&w=1000",
-      "sv": {
-        "title": "Putin: Kommer öka militär närvaro i Kaliningrad",
-        "summary": "Rysslands president Vladimir Putin säger att landet kommer att öka sin militära närvaro i…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Putin: Will increase military presence in Kaliningrad",
-        "summary": "Russian President Vladimir Putin says the country will increase its military presence in…"
       },
       "translation": {
         "status": "done",
