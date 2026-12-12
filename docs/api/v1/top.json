@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:15:49+01:00",
+  "generated_at": "2026-12-12T03:01:18+01:00",
   "count": 30,
   "stories": [
     {
@@ -1726,6 +1726,69 @@
       ]
     },
     {
+      "id": "9ef57459b2d6",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "sr"
+      ],
+      "first_published_at": "2026-12-12T01:55:24+01:00",
+      "last_published_at": "2026-12-12T02:48:00+01:00",
+      "lead": {
+        "id": "9ef57459b2d6",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/kMRAyL/nytt-lagprisbolag-hackat",
+        "guid": "https://www.svd.se/a/kMRAyL/nytt-lagprisbolag-hackat?utm_medium=rss",
+        "published_at": "2026-12-12T01:55:24+01:00",
+        "fetched_at": "2026-12-12T02:01:13+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/54ac1f45-efcc-3066-b262-3115dfe2d4c8?format=auto&s=b72469ddf94f470c3864415c17addcb3cc9bdb69&w=1000",
+        "sv": {
+          "title": "Nytt lågprisbolag hackat",
+          "summary": "Lågprisflygbolaget Wizz Air uppger i ett pressmeddelande att man i torsdags utsattes för ett…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New low-cost airline hacked",
+          "summary": "Low-cost airline Wizz Air states in a press release that it was subjected to an attack on Thursday…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T02:01:17+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d8f4831e10c6",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9361442",
+          "published_at": "2026-12-12T02:48:00+01:00",
+          "sv": {
+            "title": "Wizz Air hackat – kunders mejladresser läckta"
+          },
+          "en": {
+            "title": "Wizz Air hacked – customers' email addresses leaked"
+          }
+        },
+        {
+          "id": "9ef57459b2d6",
+          "source": "svd",
+          "url": "https://www.svd.se/a/kMRAyL/nytt-lagprisbolag-hackat",
+          "published_at": "2026-12-12T01:55:24+01:00",
+          "sv": {
+            "title": "Nytt lågprisbolag hackat"
+          },
+          "en": {
+            "title": "New low-cost airline hacked"
+          }
+        }
+      ]
+    },
+    {
       "id": "ff058d4a34e6",
       "source_count": 2,
       "sources": [
@@ -2539,69 +2602,6 @@
           },
           "en": {
             "title": "Israel: Militant settlers could be remanded in custody"
-          }
-        }
-      ]
-    },
-    {
-      "id": "89618c9cee0a",
-      "source_count": 2,
-      "sources": [
-        "dn",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-11T15:41:10+01:00",
-      "last_published_at": "2026-12-11T15:41:46+01:00",
-      "lead": {
-        "id": "89618c9cee0a",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sport/samuelssons-succe-dubbelt-svenskt-pa-pallen",
-        "guid": "https://www.dn.se/sport/samuelssons-succe-dubbelt-svenskt-pa-pallen/",
-        "published_at": "2026-12-11T15:41:10+01:00",
-        "fetched_at": "2026-12-11T15:45:42+01:00",
-        "category": "sports",
-        "image_url": "https://static.bonniernews.se/ba/b34a35a8-138b-49a1-80f0-6bd68a4ae71c.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Samuelssons succé – dubbelt svenskt på pallen",
-          "summary": "Sebastian Samuelsson tog karriärens nionde världscupseger. 29-åringen vann skidskyttesprinten i franska Le Grand-Bornand efter felfritt skytte. – Jag är glad och stolt, säger Samuelsson i SVT. Även Martin Ponsiluoma sköt fullt och slutade trea.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Samuelsson's triumph – Swedes take two medals",
-          "summary": "Sebastian Samuelsson claimed his career's ninth World Cup win. The 29-year-old won the biathlon sprint in Le Grand-Bornand, France, after a clean shooting performance. – I am happy and proud, Samuelsson tells SVT. Martin Ponsiluoma also shot clean and finished third."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T15:45:51+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c8edca3ca515",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/samuelssons-succe-dubbelt-svenskt-pa-pallen",
-          "published_at": "2026-12-11T15:41:46+01:00",
-          "sv": {
-            "title": "Samuelssons succé – dubbelt svenskt på pallen"
-          },
-          "en": {
-            "title": "Samuelsson's triumph – Swedes take two medals"
-          }
-        },
-        {
-          "id": "89618c9cee0a",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/samuelssons-succe-dubbelt-svenskt-pa-pallen",
-          "published_at": "2026-12-11T15:41:10+01:00",
-          "sv": {
-            "title": "Samuelssons succé – dubbelt svenskt på pallen"
-          },
-          "en": {
-            "title": "Samuelsson's triumph – Swedes take two medals"
           }
         }
       ]
