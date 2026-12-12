@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-12T23:45:50+01:00",
+  "generated_at": "2026-12-13T00:01:31+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "312e25681d22",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/kultur/namn-och-nytt-slussen-och-kalle-anka",
+      "guid": "https://www.dn.se/kultur/namn-och-nytt-slussen-och-kalle-anka/",
+      "published_at": "2026-12-13T00:00:00+01:00",
+      "fetched_at": "2026-12-13T00:01:23+01:00",
+      "category": "other",
+      "image_url": "https://static.bonniernews.se/ba/5bb606d9-94fb-46ed-88f3-bf80ed525650.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Namn och Nytt: Slussen och Kalle Anka",
+        "summary": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Namn och Nytt: Slussen and Kalle Anka",
+        "summary": "Here is today's Namn och Nytt. A classic DN section – every day since 1909. Nowadays with columns, comics and readers' contributions."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T00:01:29+01:00"
+      }
+    },
     {
       "id": "fda66ce95bb0",
       "schema_version": 1,
@@ -5438,32 +5465,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T13:01:25+01:00"
-      }
-    },
-    {
-      "id": "4f7bf4f7fdf7",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9360997",
-      "guid": "rss:sr.se/article/9360997",
-      "published_at": "2026-12-12T12:39:00+01:00",
-      "fetched_at": "2026-12-12T12:45:48+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Människorättsförsvarare: Fångar i Belarus syr uniformer till den ryska armén",
-        "summary": "Allt fler belarusier skriver kontrakt med den ryska armén, trots att landets ledare Aleksandr Lukasjenko försäkrat att belarusiska soldater inte deltar i kriget i Ukraina.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Human rights defenders: Prisoners in Belarus sew uniforms for the Russian army",
-        "summary": "More and more Belarusians are signing contracts with the Russian army, despite leader Aleksandr Lukashenko assuring that Belarusian soldiers are not taking part in the war in Ukraine."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T12:45:56+01:00"
       }
     }
   ]
