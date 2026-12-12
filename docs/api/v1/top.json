@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:01:24+01:00",
+  "generated_at": "2026-12-12T20:15:54+01:00",
   "count": 30,
   "stories": [
     {
@@ -1222,6 +1222,93 @@
       ]
     },
     {
+      "id": "af73c6d2a27d",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-12T19:47:38+01:00",
+      "last_published_at": "2026-12-12T20:04:33+01:00",
+      "lead": {
+        "id": "af73c6d2a27d",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e9b74b5b-d0b3-41db-878f-106080d6a479",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e9b74b5b-d0b3-41db-878f-106080d6a479",
+        "published_at": "2026-12-12T19:47:38+01:00",
+        "fetched_at": "2026-12-12T20:01:14+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Skottlossning i Gävle",
+          "summary": "Insats i Gävle",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Shooting in Gävle",
+          "summary": "Emergency response in Gävle"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T20:01:20+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2c6a9882ff5e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/person-skjuten-i-gavle",
+          "published_at": "2026-12-12T20:04:33+01:00",
+          "sv": {
+            "title": "Person skjuten i Gävle"
+          },
+          "en": {
+            "title": "Person shot in Gävle"
+          }
+        },
+        {
+          "id": "ee3e343beda8",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/pMAJmo/misstankt-skottlossning-i-gavle-en-skadad",
+          "published_at": "2026-12-12T19:49:46+01:00",
+          "sv": {
+            "title": "Misstänkt skottlossning i Gävle – en skadad"
+          },
+          "en": {
+            "title": "Suspected shooting in Gävle – one injured"
+          }
+        },
+        {
+          "id": "553604aaf012",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81141",
+          "published_at": "2026-12-12T19:48:07+01:00",
+          "sv": {
+            "title": "En skadad i skottlossning – misstänkt mordförsök"
+          },
+          "en": {
+            "title": "One injured in shooting – suspected attempted murder"
+          }
+        },
+        {
+          "id": "af73c6d2a27d",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e9b74b5b-d0b3-41db-878f-106080d6a479",
+          "published_at": "2026-12-12T19:47:38+01:00",
+          "sv": {
+            "title": "Skottlossning i Gävle"
+          },
+          "en": {
+            "title": "Shooting in Gävle"
+          }
+        }
+      ]
+    },
+    {
       "id": "28e386d5b1a6",
       "source_count": 3,
       "sources": [
@@ -1292,81 +1379,6 @@
           },
           "en": {
             "title": "Does not rule out sabotage: \"Very suspicious\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "af73c6d2a27d",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-12T19:47:38+01:00",
-      "last_published_at": "2026-12-12T19:49:46+01:00",
-      "lead": {
-        "id": "af73c6d2a27d",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e9b74b5b-d0b3-41db-878f-106080d6a479",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e9b74b5b-d0b3-41db-878f-106080d6a479",
-        "published_at": "2026-12-12T19:47:38+01:00",
-        "fetched_at": "2026-12-12T20:01:14+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Skottlossning i Gävle",
-          "summary": "Insats i Gävle",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Shooting in Gävle",
-          "summary": "Emergency response in Gävle"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T20:01:20+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ee3e343beda8",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/pMAJmo/misstankt-skottlossning-i-gavle-en-skadad",
-          "published_at": "2026-12-12T19:49:46+01:00",
-          "sv": {
-            "title": "Misstänkt skottlossning i Gävle – en skadad"
-          },
-          "en": {
-            "title": "Suspected shooting in Gävle – one injured"
-          }
-        },
-        {
-          "id": "553604aaf012",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81141",
-          "published_at": "2026-12-12T19:48:07+01:00",
-          "sv": {
-            "title": "En skadad i skottlossning – misstänkt mordförsök"
-          },
-          "en": {
-            "title": "One injured in shooting – suspected attempted murder"
-          }
-        },
-        {
-          "id": "af73c6d2a27d",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e9b74b5b-d0b3-41db-878f-106080d6a479",
-          "published_at": "2026-12-12T19:47:38+01:00",
-          "sv": {
-            "title": "Skottlossning i Gävle"
-          },
-          "en": {
-            "title": "Shooting in Gävle"
           }
         }
       ]
