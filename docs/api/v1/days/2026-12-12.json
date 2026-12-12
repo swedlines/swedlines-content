@@ -1,7 +1,89 @@
 {
-  "generated_at": "2026-12-12T21:15:52+01:00",
-  "count": 360,
+  "generated_at": "2026-12-12T21:31:06+01:00",
+  "count": 365,
   "items": [
+    {
+      "id": "a53ca2533094",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sport/city-och-chelsea-delade-poang-i-svangig-match",
+      "guid": "2d338d8a-2585-4bd4-8def-ab9c0824ef17",
+      "published_at": "2026-12-12T21:23:48+01:00",
+      "fetched_at": "2026-12-12T21:31:00+01:00",
+      "category": "sports",
+      "image_url": "https://static.bonniernews.se/ba/dada272f-1c4d-4a71-8fc0-65760c67c09c.jpg?width=600",
+      "sv": {
+        "title": "City och Chelsea delade poäng i svängig match",
+        "summary": "Manchester City spelade oavgjort mot Chelsea, 3–3, i en svängig match. Londonlaget tog ledningen två gånger men City kom tillbaka.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "City and Chelsea share points in thrilling match",
+        "summary": "Manchester City drew 3–3 with Chelsea in a thrilling match. The London side took the lead twice, but City came back."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T21:31:03+01:00"
+      }
+    },
+    {
+      "id": "47b35c9fbf7e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8e823a27-4486-4654-873e-a21e09624f9a",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=8e823a27-4486-4654-873e-a21e09624f9a",
+      "published_at": "2026-12-12T21:17:30+01:00",
+      "fetched_at": "2026-12-12T21:30:58+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Kastade pil mot personal",
+        "summary": "Stökigt på krog – attack med dartpil",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Threw dart at staff",
+        "summary": "Chaos at pub – attack with a dart"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T21:31:03+01:00"
+      }
+    },
+    {
+      "id": "3240181366d9",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/5dO41Qgf2cvVvNmsDdjRUL/hela-serbien-vaentar-pa-besked-om-omfattningen",
+      "guid": "5dO41Qgf2cvVvNmsDdjRUL",
+      "published_at": "2026-12-12T21:14:55+01:00",
+      "fetched_at": "2026-12-12T21:30:58+01:00",
+      "category": "world",
+      "feed_categories": [
+        "Utrikesnyheter"
+      ],
+      "sv": {
+        "title": "Många frågetecken återstår: ”Hela Serbien väntar på besked”",
+        "summary": "Utesluter inte sabotage: ”Kommer att grundligt utreda” • TV4 på plats i Belgrad",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Many questions remain: “The whole of Serbia is waiting for an answer”",
+        "summary": "Does not rule out sabotage: “Will investigate thoroughly” • TV4 on the scene in Belgrade"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T21:31:03+01:00"
+      }
+    },
     {
       "id": "bf57acc146ae",
       "schema_version": 1,
@@ -53,6 +135,40 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T21:15:50+01:00"
+      }
+    },
+    {
+      "id": "a2c755b5f071",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/krim/valdtog-barn-pa-hotell-vid-avenyn-25-aring-domd.0b82bb3e-e105-55c4-92eb-775eafa479ca",
+      "guid": "0b82bb3e-e105-55c4-92eb-775eafa479ca",
+      "published_at": "2026-12-12T21:02:22+01:00",
+      "fetched_at": "2026-12-12T21:30:59+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Krim",
+        "Tagg: Brott och straff",
+        "Tagg: Polisen",
+        "Tagg: Våldtäkt mot barn",
+        "Tagg: Göteborg"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/85c57f48-c34d-3220-a618-1bb99923ae97",
+      "sv": {
+        "title": "25-åring våldtog barn på hotell vid Avenyn",
+        "summary": "Flickans sms: ”Snälla rädda mig” • Hovrätten mer än dubblerar straffet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "25-year-old raped child at hotel by Avenyn",
+        "summary": "The girl's text message: “Please save me” • Court of appeal more than doubles the sentence."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T21:31:03+01:00"
       }
     },
     {
@@ -363,6 +479,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T20:31:06+01:00"
+      }
+    },
+    {
+      "id": "cf08147ba344",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/Brl54l/landsomfattande-protester-mot-afd-i-tyskland",
+      "guid": "https://www.svd.se/a/Brl54l/landsomfattande-protester-mot-afd-i-tyskland?utm_medium=rss",
+      "published_at": "2026-12-12T20:23:38+01:00",
+      "fetched_at": "2026-12-12T21:30:58+01:00",
+      "category": "world",
+      "image_url": "https://akamai.vgc.no/v2/images/ca7bf1bb-e6af-3693-837d-27f9cfbfc054?format=auto&s=1e4254e7435a4b32c30481d778b5526e95a00751&w=1000",
+      "sv": {
+        "title": "Stora protester mot tyska AFD",
+        "summary": "Tiotusentals runtom i Tyskland har samlats för att demonstrera mot högernationalistiska Alternativ…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Large protests against Germany's AfD",
+        "summary": "Tens of thousands across Germany have gathered to demonstrate against the far-right nationalist Alternative…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T21:31:03+01:00"
       }
     },
     {

@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-12T21:01:20+01:00",
+  "generated_at": "2026-12-12T21:31:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "47b35c9fbf7e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8e823a27-4486-4654-873e-a21e09624f9a",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=8e823a27-4486-4654-873e-a21e09624f9a",
+      "published_at": "2026-12-12T21:17:30+01:00",
+      "fetched_at": "2026-12-12T21:30:58+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Kastade pil mot personal",
+        "summary": "Stökigt på krog – attack med dartpil",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Threw dart at staff",
+        "summary": "Chaos at pub – attack with a dart"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T21:31:03+01:00"
+      }
+    },
+    {
+      "id": "a2c755b5f071",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/krim/valdtog-barn-pa-hotell-vid-avenyn-25-aring-domd.0b82bb3e-e105-55c4-92eb-775eafa479ca",
+      "guid": "0b82bb3e-e105-55c4-92eb-775eafa479ca",
+      "published_at": "2026-12-12T21:02:22+01:00",
+      "fetched_at": "2026-12-12T21:30:59+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Krim",
+        "Tagg: Brott och straff",
+        "Tagg: Polisen",
+        "Tagg: Våldtäkt mot barn",
+        "Tagg: Göteborg"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/85c57f48-c34d-3220-a618-1bb99923ae97",
+      "sv": {
+        "title": "25-åring våldtog barn på hotell vid Avenyn",
+        "summary": "Flickans sms: ”Snälla rädda mig” • Hovrätten mer än dubblerar straffet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "25-year-old raped child at hotel by Avenyn",
+        "summary": "The girl's text message: “Please save me” • Court of appeal more than doubles the sentence."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T21:31:03+01:00"
+      }
+    },
     {
       "id": "7655273def2d",
       "schema_version": 1,
@@ -5328,58 +5388,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T06:15:54+01:00"
-      }
-    },
-    {
-      "id": "22726995ac98",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9358722",
-      "guid": "rss:sr.se/article/9358722",
-      "published_at": "2026-12-09T05:21:00+01:00",
-      "fetched_at": "2026-12-09T05:30:59+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Miljoners personuppgifter läckta efter hackerattack",
-        "summary": "I Australien håller regeringen krismöte efter en hackerattack mot livsmedelsjätten Woolworths. Attacken inträffade förra veckan men nu har det visat sig att personuppgifter från omkring fem miljoner kunder i medlemsprogrammet och tusentals anställda har läckt.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Millions of personal data leaked after hacker attack",
-        "summary": "In Australia, the government is holding a crisis meeting after a hacker attack on the food giant Woolworths. The attack took place last week, but it has now emerged that personal data from around five million customers in the membership programme and thousands of employees has leaked."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T05:31:09+01:00"
-      }
-    },
-    {
-      "id": "91c2b71051d5",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9358719",
-      "guid": "rss:sr.se/article/9358719",
-      "published_at": "2026-12-09T04:10:00+01:00",
-      "fetched_at": "2026-12-09T04:15:41+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Man döms för skogsbrand i Kalifornien",
-        "summary": "I Kalifornien i USA har en 44-årig man dömts till mellan 34 års fängelse och livstid för att ha orsakat den massiva skogsbranden i norra Kalifornien 2024, rapporterar AP.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Man convicted over California wildfire",
-        "summary": "In California, USA, a 44-year-old man has been convicted and faces between 34 years in prison and life imprisonment for causing the massive wildfire in northern California in 2024, reports AP."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T04:15:50+01:00"
       }
     }
   ]

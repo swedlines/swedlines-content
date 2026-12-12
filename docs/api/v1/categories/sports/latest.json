@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-12T21:15:52+01:00",
+  "generated_at": "2026-12-12T21:31:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a53ca2533094",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sport/city-och-chelsea-delade-poang-i-svangig-match",
+      "guid": "2d338d8a-2585-4bd4-8def-ab9c0824ef17",
+      "published_at": "2026-12-12T21:23:48+01:00",
+      "fetched_at": "2026-12-12T21:31:00+01:00",
+      "category": "sports",
+      "image_url": "https://static.bonniernews.se/ba/dada272f-1c4d-4a71-8fc0-65760c67c09c.jpg?width=600",
+      "sv": {
+        "title": "City och Chelsea delade poäng i svängig match",
+        "summary": "Manchester City spelade oavgjort mot Chelsea, 3–3, i en svängig match. Londonlaget tog ledningen två gånger men City kom tillbaka.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "City and Chelsea share points in thrilling match",
+        "summary": "Manchester City drew 3–3 with Chelsea in a thrilling match. The London side took the lead twice, but City came back."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T21:31:03+01:00"
+      }
+    },
     {
       "id": "21117034430d",
       "schema_version": 1,
@@ -5524,37 +5551,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T18:01:30+01:00"
-      }
-    },
-    {
-      "id": "54153531a581",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/sport/fotboll/sverige-klart-for-vm-efter-stor-dramatik-mot-skottland.8597f686-01e2-545e-8f8d-781d568b6e64",
-      "guid": "8597f686-01e2-545e-8f8d-781d568b6e64",
-      "published_at": "2026-12-05T17:49:36+01:00",
-      "fetched_at": "2026-12-05T18:15:56+01:00",
-      "category": "sports",
-      "feed_categories": [
-        "Fotboll",
-        "Tagg: Fotbolls-VM"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/da829333-a5ec-37ed-862c-d36536b54c41",
-      "sv": {
-        "title": "Efter jättedramat – Sverige klart för fotbolls-VM",
-        "summary": "Pressades hårt av Skottland – Falk hjälte.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "After drama thriller – Sweden set for football World Cup",
-        "summary": "Pressed hard by Scotland – Falk hero."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T18:16:01+01:00"
       }
     }
   ]
