@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T09:15:53+01:00",
-  "count": 22,
+  "generated_at": "2026-12-12T10:01:18+01:00",
+  "count": 20,
   "stories": [
     {
       "id": "cc9ac3576700",
@@ -747,6 +747,95 @@
       ]
     },
     {
+      "id": "9ef57459b2d6",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "sr",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-12T01:55:24+01:00",
+      "last_published_at": "2026-12-12T09:49:30+01:00",
+      "lead": {
+        "id": "9ef57459b2d6",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/kMRAyL/nytt-lagprisbolag-hackat",
+        "guid": "https://www.svd.se/a/kMRAyL/nytt-lagprisbolag-hackat?utm_medium=rss",
+        "published_at": "2026-12-12T01:55:24+01:00",
+        "fetched_at": "2026-12-12T02:01:13+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/54ac1f45-efcc-3066-b262-3115dfe2d4c8?format=auto&s=b72469ddf94f470c3864415c17addcb3cc9bdb69&w=1000",
+        "sv": {
+          "title": "Nytt lågprisbolag hackat",
+          "summary": "Lågprisflygbolaget Wizz Air uppger i ett pressmeddelande att man i torsdags utsattes för ett…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New low-cost airline hacked",
+          "summary": "Low-cost airline Wizz Air states in a press release that it was subjected to an attack on Thursday…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T02:01:17+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4a09d3c02188",
+          "source": "dn",
+          "url": "https://www.dn.se/ekonomi/flera-lagprisflygbolag-hackade-se-upp-for-bedragerier",
+          "published_at": "2026-12-12T09:49:30+01:00",
+          "sv": {
+            "title": "Flera lågprisflygbolag hackade – se upp för bedrägerier"
+          },
+          "en": {
+            "title": "Several low-cost airlines hacked – beware of fraud"
+          }
+        },
+        {
+          "id": "eeb3a3e4be8b",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/nytt-lagprisbolag-hackat",
+          "published_at": "2026-12-12T06:50:24+01:00",
+          "sv": {
+            "title": "Nytt lågprisbolag hackat"
+          },
+          "en": {
+            "title": "New low-price airline hacked"
+          }
+        },
+        {
+          "id": "d8f4831e10c6",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9361442",
+          "published_at": "2026-12-12T02:48:00+01:00",
+          "sv": {
+            "title": "Wizz Air hackat – kunders mejladresser läckta"
+          },
+          "en": {
+            "title": "Wizz Air hacked – customers' email addresses leaked"
+          }
+        },
+        {
+          "id": "9ef57459b2d6",
+          "source": "svd",
+          "url": "https://www.svd.se/a/kMRAyL/nytt-lagprisbolag-hackat",
+          "published_at": "2026-12-12T01:55:24+01:00",
+          "sv": {
+            "title": "Nytt lågprisbolag hackat"
+          },
+          "en": {
+            "title": "New low-cost airline hacked"
+          }
+        }
+      ]
+    },
+    {
       "id": "dea257a58980",
       "source_count": 4,
       "sources": [
@@ -1123,82 +1212,6 @@
           },
           "en": {
             "title": "Four dead in Russian car bombing – senior officer among the victims"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9ef57459b2d6",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "sr",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-12T01:55:24+01:00",
-      "last_published_at": "2026-12-12T06:50:24+01:00",
-      "lead": {
-        "id": "9ef57459b2d6",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/kMRAyL/nytt-lagprisbolag-hackat",
-        "guid": "https://www.svd.se/a/kMRAyL/nytt-lagprisbolag-hackat?utm_medium=rss",
-        "published_at": "2026-12-12T01:55:24+01:00",
-        "fetched_at": "2026-12-12T02:01:13+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/54ac1f45-efcc-3066-b262-3115dfe2d4c8?format=auto&s=b72469ddf94f470c3864415c17addcb3cc9bdb69&w=1000",
-        "sv": {
-          "title": "Nytt lågprisbolag hackat",
-          "summary": "Lågprisflygbolaget Wizz Air uppger i ett pressmeddelande att man i torsdags utsattes för ett…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New low-cost airline hacked",
-          "summary": "Low-cost airline Wizz Air states in a press release that it was subjected to an attack on Thursday…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T02:01:17+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "eeb3a3e4be8b",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/nytt-lagprisbolag-hackat",
-          "published_at": "2026-12-12T06:50:24+01:00",
-          "sv": {
-            "title": "Nytt lågprisbolag hackat"
-          },
-          "en": {
-            "title": "New low-price airline hacked"
-          }
-        },
-        {
-          "id": "d8f4831e10c6",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9361442",
-          "published_at": "2026-12-12T02:48:00+01:00",
-          "sv": {
-            "title": "Wizz Air hackat – kunders mejladresser läckta"
-          },
-          "en": {
-            "title": "Wizz Air hacked – customers' email addresses leaked"
-          }
-        },
-        {
-          "id": "9ef57459b2d6",
-          "source": "svd",
-          "url": "https://www.svd.se/a/kMRAyL/nytt-lagprisbolag-hackat",
-          "published_at": "2026-12-12T01:55:24+01:00",
-          "sv": {
-            "title": "Nytt lågprisbolag hackat"
-          },
-          "en": {
-            "title": "New low-cost airline hacked"
           }
         }
       ]
@@ -1878,130 +1891,6 @@
           },
           "en": {
             "title": "Saudi Arabia: Attacks repelled"
-          }
-        }
-      ]
-    },
-    {
-      "id": "fb834908b442",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-11T21:27:12+01:00",
-      "last_published_at": "2026-12-11T21:58:24+01:00",
-      "lead": {
-        "id": "fb834908b442",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/BrlAx7/polisingripande-vid-skjutning-i-milwaukee",
-        "guid": "https://www.aftonbladet.se/nyheter/a/BrlAx7/polisingripande-vid-skjutning-i-milwaukee?utm_medium=rss",
-        "published_at": "2026-12-11T21:27:12+01:00",
-        "fetched_at": "2026-12-11T21:31:08+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Polisingripande vid skjutning i Milwaukee",
-          "summary": "Polis är på plats vid ett muslimskt center i den amerikanska staden Milwaukee sedan rapporter kommit…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Police respond to shooting in Milwaukee",
-          "summary": "Police are on the scene at a Muslim centre in the American city of Milwaukee after reports came in…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T21:31:14+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "457efe4d7886",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/polisingripande-vid-skjutning-i-milwaukee",
-          "published_at": "2026-12-11T21:58:24+01:00",
-          "sv": {
-            "title": "Polisingripande vid skjutning i Milwaukee"
-          },
-          "en": {
-            "title": "Police respond to shooting in Milwaukee"
-          }
-        },
-        {
-          "id": "fb834908b442",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/BrlAx7/polisingripande-vid-skjutning-i-milwaukee",
-          "published_at": "2026-12-11T21:27:12+01:00",
-          "sv": {
-            "title": "Polisingripande vid skjutning i Milwaukee"
-          },
-          "en": {
-            "title": "Police respond to shooting in Milwaukee"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a89d2b3ace69",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-11T16:06:50+01:00",
-      "last_published_at": "2026-12-11T21:52:30+01:00",
-      "lead": {
-        "id": "a89d2b3ace69",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/smaland/elrakningen-blev-en-mardrom-for-tvabarnsmamman-sofia",
-        "guid": "https://www.svt.se/nyheter/lokalt/smaland/elrakningen-blev-en-mardrom-for-tvabarnsmamman-sofia",
-        "published_at": "2026-12-11T16:06:50+01:00",
-        "fetched_at": "2026-12-11T16:15:41+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Elräkningen blev en mardröm för tvåbarnsmamman Sofia",
-          "summary": "Elräkningen i november landade på över 4 000 kronor. Trots att Sofia Niemi Regnander redan vänt på varje krona räcker pengarna inte till. För att hålla nere kostnaderna äter familjen sällan varm mat och sover i samma säng för att hålla värmen.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "The electricity bill became a nightmare for two-child mother Sofia",
-          "summary": "The November electricity bill came to over SEK 4,000. Even though Sofia Niemi Regnander has already watched every krona, the money isn't enough. To keep costs down, the family rarely eats hot food and sleeps in the same bed to keep warm."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T16:15:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "422dba3e3084",
-          "source": "expressen",
-          "url": "https://www.expressen.se/ekonomi/tvabarnsmamman-sofia-39-kampar-for-att-att-rad-med-elen-maktloshet",
-          "published_at": "2026-12-11T21:52:30+01:00",
-          "sv": {
-            "title": "Tvåbarnsmamman Sofia, 39, kämpar för att att råd med elen: ”Maktlöshet”"
-          },
-          "en": {
-            "title": "Two-child mother Sofia, 39, struggles to afford electricity: \"Powerlessness\""
-          }
-        },
-        {
-          "id": "a89d2b3ace69",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/smaland/elrakningen-blev-en-mardrom-for-tvabarnsmamman-sofia",
-          "published_at": "2026-12-11T16:06:50+01:00",
-          "sv": {
-            "title": "Elräkningen blev en mardröm för tvåbarnsmamman Sofia"
-          },
-          "en": {
-            "title": "The electricity bill became a nightmare for two-child mother Sofia"
           }
         }
       ]
