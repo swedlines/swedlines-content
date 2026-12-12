@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T07:01:31+01:00",
-  "count": 19,
+  "generated_at": "2026-12-12T07:15:54+01:00",
+  "count": 21,
   "stories": [
     {
       "id": "cc9ac3576700",
@@ -767,7 +767,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-11T19:53:15+01:00",
-      "last_published_at": "2026-12-12T06:51:27+01:00",
+      "last_published_at": "2026-12-12T07:02:43+01:00",
       "lead": {
         "id": "0ba48d5a0e7e",
         "schema_version": 1,
@@ -796,6 +796,18 @@
         }
       },
       "items": [
+        {
+          "id": "5055dac1966f",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/omrostning-klar-usa-undviker-nedstangning",
+          "published_at": "2026-12-12T07:02:43+01:00",
+          "sv": {
+            "title": "Omröstning klar – USA undviker nedstängning"
+          },
+          "en": {
+            "title": "Vote done – USA avoids shutdown"
+          }
+        },
         {
           "id": "15b5ec38eb85",
           "source": "sydsvenskan",
@@ -1334,6 +1346,131 @@
           },
           "en": {
             "title": "Over 3,400 prisoners to be exchanged in the Ukraine war"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dcf523339bc7",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-12T07:01:12+01:00",
+      "last_published_at": "2026-12-12T07:14:28+01:00",
+      "lead": {
+        "id": "dcf523339bc7",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/kMRAOj/joshua-vann-superfajten-uppges-fa-miljardsumma",
+        "guid": "https://www.svd.se/a/kMRAOj/joshua-vann-superfajten-uppges-fa-miljardsumma?utm_medium=rss",
+        "published_at": "2026-12-12T07:01:12+01:00",
+        "fetched_at": "2026-12-12T07:15:41+01:00",
+        "category": "sports",
+        "image_url": "https://akamai.vgc.no/v2/images/bda21a5c-11d5-30dd-8dbd-cc8889320462?format=auto&s=a1e409d33e4db0f3ec1cd71e601282aa2fba7cc2&w=1000",
+        "sv": {
+          "title": "Joshua vann superfajten – enorma prissumman",
+          "summary": "Den brittiske boxaren Anthony Joshua vann den upphaussade supertungviktsmatchen mot landsmannen…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Joshua won the super-fight – huge prize sum",
+          "summary": "British boxer Anthony Joshua won the hyped super heavyweight bout against compatriot…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T07:15:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d8ddd0707f30",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/joshua-vann-superfajten-uppges-fa-miljardsumma",
+          "published_at": "2026-12-12T07:14:28+01:00",
+          "sv": {
+            "title": "Joshua vann superfajten mot Fury – uppges få miljardsumma"
+          },
+          "en": {
+            "title": "Joshua beats Fury in super-fight – reportedly to receive billions"
+          }
+        },
+        {
+          "id": "dcf523339bc7",
+          "source": "svd",
+          "url": "https://www.svd.se/a/kMRAOj/joshua-vann-superfajten-uppges-fa-miljardsumma",
+          "published_at": "2026-12-12T07:01:12+01:00",
+          "sv": {
+            "title": "Joshua vann superfajten – enorma prissumman"
+          },
+          "en": {
+            "title": "Joshua won the super-fight – huge prize sum"
+          }
+        }
+      ]
+    },
+    {
+      "id": "03e93b51c3e2",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-12T05:52:00+01:00",
+      "last_published_at": "2026-12-12T07:06:57+01:00",
+      "lead": {
+        "id": "03e93b51c3e2",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9361047",
+        "guid": "rss:sr.se/article/9361047",
+        "published_at": "2026-12-12T05:52:00+01:00",
+        "fetched_at": "2026-12-12T06:01:18+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Svenskt Näringsliv om elpriserna: ”Ohållbar situation”",
+          "summary": "Svenskt Näringslivs vd, Jan-Olof Jacke, har kallat de höga elpriserna för tillväxthämmande och vill använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag. Men att återföra flaskhalsintäkter till elkunderna i form av stöd tillåts inte av EU idag.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "The Confederation of Swedish Enterprise on electricity prices: \"Unsustainable situation\"",
+          "summary": "The Confederation of Swedish Enterprise's CEO, Jan-Olof Jacke, has called the high electricity prices growth-inhibiting and wants to use so-called congestion income as electricity support for affected companies. But returning congestion income to electricity customers in the form of support is not permitted by the EU today."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T06:01:32+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ea6f808d16fd",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/svenskt-naringsliv-ryter-ifran-ohallbar-situation",
+          "published_at": "2026-12-12T07:06:57+01:00",
+          "sv": {
+            "title": "Svenskt Näringsliv ryter ifrån: ”Ohållbar situation”"
+          },
+          "en": {
+            "title": "The Confederation of Swedish Enterprise hits back: \"Unsustainable situation\""
+          }
+        },
+        {
+          "id": "03e93b51c3e2",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9361047",
+          "published_at": "2026-12-12T05:52:00+01:00",
+          "sv": {
+            "title": "Svenskt Näringsliv om elpriserna: ”Ohållbar situation”"
+          },
+          "en": {
+            "title": "The Confederation of Swedish Enterprise on electricity prices: \"Unsustainable situation\""
           }
         }
       ]
