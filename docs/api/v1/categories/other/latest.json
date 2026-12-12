@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T16:01:23+01:00",
+  "generated_at": "2026-12-12T16:15:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "efc8c28179be",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/hon-ar-varldens-aldsta-levande-person",
+      "guid": "https://www.expressen.se/nyheter/varlden/hon-ar-varldens-aldsta-levande-person/",
+      "published_at": "2026-12-12T16:07:31+01:00",
+      "fetched_at": "2026-12-12T16:15:46+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Hon är världens äldsta levande person",
+        "summary": "Hon var ett år gammal när Titanic sjönk och har överlevt två världskrig och två pandemier. Nu är amerikanska Naomi Whitehead, 116, världens äldsta levande person.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "She is the world's oldest living person",
+        "summary": "She was one year old when the Titanic sank and has survived two world wars and two pandemics. Now American Naomi Whitehead, 116, is the world's oldest living person."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T16:15:52+01:00"
+      }
+    },
     {
       "id": "b30c8e0047b0",
       "schema_version": 1,
@@ -5441,35 +5467,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T21:15:52+01:00"
-      }
-    },
-    {
-      "id": "68af30cdc349",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/4ApNwuU6zPBg9t7aC8iPOz/sa-far-du-granen-att-oeverleva-hela-julen",
-      "guid": "4ApNwuU6zPBg9t7aC8iPOz",
-      "published_at": "2026-12-03T19:06:03+01:00",
-      "fetched_at": "2026-12-03T20:01:17+01:00",
-      "category": "other",
-      "feed_categories": [
-        "Efter fem"
-      ],
-      "sv": {
-        "title": "Så får du julgranen att överleva hela julen",
-        "summary": "En vanlig rödgran kostar i år 400-600 kronor, medan en kungsgran ligger på 700-1 000 kronor, enligt julgransodlaren Gunnar Göthner i Degeberga. Bakgrunden till det ökade priset är brist på kungsgran i hela Europa.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "How to make your Christmas tree last the whole Christmas",
-        "summary": "A common red spruce costs 400-600 kronor this year, while a noble fir is priced at 700-1,000 kronor, according to Christmas tree grower Gunnar Göthner in Degeberga. The reason for the increased price is a shortage of noble fir across Europe."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T20:01:23+01:00"
       }
     }
   ]

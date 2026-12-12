@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:01:23+01:00",
+  "generated_at": "2026-12-12T16:15:55+01:00",
   "count": 30,
   "stories": [
     {
@@ -1804,6 +1804,68 @@
       ]
     },
     {
+      "id": "0de8c7a596da",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svt"
+      ],
+      "first_published_at": "2026-12-12T11:40:24+01:00",
+      "last_published_at": "2026-12-12T16:07:57+01:00",
+      "lead": {
+        "id": "0de8c7a596da",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/6Pzmx0/over-50-uppges-doda-i-attack-mot-jemen",
+        "guid": "https://www.aftonbladet.se/nyheter/a/6Pzmx0/over-50-uppges-doda-i-attack-mot-jemen?utm_medium=rss",
+        "published_at": "2026-12-12T11:40:24+01:00",
+        "fetched_at": "2026-12-12T11:45:49+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Över 50 uppges döda i attack mot Jemen",
+          "summary": "Över 50 personer har dödats i ett flyganfall mot ett fängelse i Jemens huvudstad Sanaa, uppger den…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Over 50 reported dead in attack on Yemen",
+          "summary": "Over 50 people have been killed in an airstrike on a prison in Yemen's capital Sanaa, according to the…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T11:45:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "216959facff6",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/over-50-uppges-doda-i-attack-i-jemen",
+          "published_at": "2026-12-12T16:07:57+01:00",
+          "sv": {
+            "title": "Över 50 uppges döda i attack i Jemen"
+          },
+          "en": {
+            "title": "Over 50 reportedly killed in attack in Yemen"
+          }
+        },
+        {
+          "id": "0de8c7a596da",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/6Pzmx0/over-50-uppges-doda-i-attack-mot-jemen",
+          "published_at": "2026-12-12T11:40:24+01:00",
+          "sv": {
+            "title": "Över 50 uppges döda i attack mot Jemen"
+          },
+          "en": {
+            "title": "Over 50 reported dead in attack on Yemen"
+          }
+        }
+      ]
+    },
+    {
       "id": "ad1400cf0cbd",
       "source_count": 2,
       "sources": [
@@ -2570,69 +2632,6 @@
           },
           "en": {
             "title": "Canada builds its own spies"
-          }
-        }
-      ]
-    },
-    {
-      "id": "48b2fef1cfdd",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-11T19:00:00+01:00",
-      "last_published_at": "2026-12-12T06:22:45+01:00",
-      "lead": {
-        "id": "48b2fef1cfdd",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/kultur/kungens-kebabhyllning-pa-nobelbanketten-ar-det-mest-pinsamma-just-nu",
-        "guid": "4264e004-1820-46b4-bae5-1b31c9b8b281",
-        "published_at": "2026-12-11T19:00:00+01:00",
-        "fetched_at": "2026-12-11T19:01:31+01:00",
-        "category": "culture",
-        "image_url": "https://static.bonniernews.se/ba/224a9075-e898-45d5-8ca1-80ca85a5e3e7.jpeg?width=600",
-        "sv": {
-          "title": "Kungens hyllning av turkisk kebab på Nobelfesten är det mest pinsamma just nu",
-          "summary": "Jesus tvivelaktiga sällskap väcker religiös kritik. Vi är mer rädda för raw food. Och nåde den barnflicka som vill äta hummersallad på chefens bekostnad.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "The King's praise of Turkish kebab at the Nobel banquet is the most embarrassing thing right now",
-          "summary": "Jesus' dubious company sparks religious criticism. We are more afraid of raw food. And woe betide the nanny who wants to eat lobster salad at the boss's expense."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T19:01:42+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "14759a8a5023",
-          "source": "dn",
-          "url": "https://www.dn.se/ledare/lisa-magnusson-det-ar-bara-den-angsliga-medelklassen-som-upprors-over-nobelskandalen",
-          "published_at": "2026-12-12T06:22:45+01:00",
-          "sv": {
-            "title": "Lisa Magnusson: Det är bara den ängsliga medelklassen som upprörs över ”Nobelskandalen”"
-          },
-          "en": {
-            "title": "Lisa Magnusson: Only the anxious middle class is upset over the \"Nobel scandal\""
-          }
-        },
-        {
-          "id": "48b2fef1cfdd",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/kultur/kungens-kebabhyllning-pa-nobelbanketten-ar-det-mest-pinsamma-just-nu",
-          "published_at": "2026-12-11T19:00:00+01:00",
-          "sv": {
-            "title": "Kungens hyllning av turkisk kebab på Nobelfesten är det mest pinsamma just nu"
-          },
-          "en": {
-            "title": "The King's praise of Turkish kebab at the Nobel banquet is the most embarrassing thing right now"
           }
         }
       ]
