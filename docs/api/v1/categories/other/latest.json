@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T14:01:22+01:00",
+  "generated_at": "2026-12-12T14:15:57+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "42c8f5e3fc8f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e50d1583-2ee5-48e6-8bb8-a07b8624f8a6",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e50d1583-2ee5-48e6-8bb8-a07b8624f8a6",
+      "published_at": "2026-12-12T14:13:05+01:00",
+      "fetched_at": "2026-12-12T14:15:49+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Stal julgran från krog i Norrköping",
+        "summary": "Upptäcktes när han sprang runt",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Stolen Christmas tree from a pub in Norrköping",
+        "summary": "Discovered when he was running around"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T14:15:54+01:00"
+      }
+    },
     {
       "id": "e4442bb4a059",
       "schema_version": 1,
@@ -5435,32 +5461,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-03T16:45:55+01:00"
-      }
-    },
-    {
-      "id": "517d5fdcc6fa",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d0dfcf46-3a2c-4cb8-a220-e1fe5b6f499c",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d0dfcf46-3a2c-4cb8-a220-e1fe5b6f499c",
-      "published_at": "2026-12-03T15:44:05+01:00",
-      "fetched_at": "2026-12-03T16:01:24+01:00",
-      "category": "other",
-      "sv": {
-        "title": "Polisens skrikvarning",
-        "summary": "Snorhalt: ”SE UPP”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Police warning shout",
-        "summary": "Snorhalt: \"WATCH OUT\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-03T16:01:31+01:00"
       }
     }
   ]

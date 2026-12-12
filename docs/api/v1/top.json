@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:01:22+01:00",
+  "generated_at": "2026-12-12T14:15:57+01:00",
   "count": 25,
   "stories": [
     {
@@ -17,7 +17,7 @@
         "di"
       ],
       "first_published_at": "2026-12-12T06:22:04+01:00",
-      "last_published_at": "2026-12-12T13:58:16+01:00",
+      "last_published_at": "2026-12-12T13:59:33+01:00",
       "lead": {
         "id": "269c823663ef",
         "schema_version": 1,
@@ -45,6 +45,18 @@
         }
       },
       "items": [
+        {
+          "id": "4d6fad13e0f9",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/1-000-skadade-i-serbisk-explosion-minst-sju-doda",
+          "published_at": "2026-12-12T13:59:33+01:00",
+          "sv": {
+            "title": "1 000 skadade i serbisk explosion – minst sju döda"
+          },
+          "en": {
+            "title": "1,000 injured in Serbian explosion – at least seven dead"
+          }
+        },
         {
           "id": "676c199e93f0",
           "source": "sydsvenskan",
@@ -1013,6 +1025,82 @@
       ]
     },
     {
+      "id": "66576237548c",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-12T08:54:31+01:00",
+      "last_published_at": "2026-12-12T14:05:10+01:00",
+      "lead": {
+        "id": "66576237548c",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wde7zn/stigande-momsintakter-mangfalt-hogre-an-elstodet",
+        "guid": "https://www.svd.se/a/wde7zn/stigande-momsintakter-mangfalt-hogre-an-elstodet?utm_medium=rss",
+        "published_at": "2026-12-12T08:54:31+01:00",
+        "fetched_at": "2026-12-12T09:01:12+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/1c5f04c4-54c8-3526-960c-ab391d1995ae?format=auto&s=2d01d5d082b3f917a9a8f2b04b3563c923413f54&w=1000",
+        "sv": {
+          "title": "Stigande momsintäkter mångfalt högre än elstödet",
+          "summary": "Staten ger elstöd med ena handen men tar mångfalt mer tillbaka i form av ökade momsintäkter när…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Rising VAT revenue many times higher than the electricity subsidy",
+          "summary": "The state gives electricity subsidies with one hand but takes many times more back in the form of increased VAT revenue when…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T09:01:20+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3a0ed8b97e02",
+          "source": "dn",
+          "url": "https://www.dn.se/ekonomi/stigande-momsintakter-mangfalt-hogre-an-elstodet",
+          "published_at": "2026-12-12T14:05:10+01:00",
+          "sv": {
+            "title": "Stigande momsintäkter mångfalt högre än elstödet"
+          },
+          "en": {
+            "title": "Rising VAT revenue far higher than the electricity subsidy"
+          }
+        },
+        {
+          "id": "3d1d6fdf49e8",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/stigande-momsintakter-mangfalt-hogre-an-elstodet",
+          "published_at": "2026-12-12T09:00:25+01:00",
+          "sv": {
+            "title": "Stigande momsintäkter mångfalt högre än elstödet"
+          },
+          "en": {
+            "title": "Rising VAT revenue many times higher than the electricity subsidy"
+          }
+        },
+        {
+          "id": "66576237548c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wde7zn/stigande-momsintakter-mangfalt-hogre-an-elstodet",
+          "published_at": "2026-12-12T08:54:31+01:00",
+          "sv": {
+            "title": "Stigande momsintäkter mångfalt högre än elstödet"
+          },
+          "en": {
+            "title": "Rising VAT revenue many times higher than the electricity subsidy"
+          }
+        }
+      ]
+    },
+    {
       "id": "c090c0af388a",
       "source_count": 3,
       "sources": [
@@ -1705,69 +1793,6 @@
           },
           "en": {
             "title": "The Västlänken opens in Göteborg: \"People have stopped caring\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "66576237548c",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-12T08:54:31+01:00",
-      "last_published_at": "2026-12-12T09:00:25+01:00",
-      "lead": {
-        "id": "66576237548c",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wde7zn/stigande-momsintakter-mangfalt-hogre-an-elstodet",
-        "guid": "https://www.svd.se/a/wde7zn/stigande-momsintakter-mangfalt-hogre-an-elstodet?utm_medium=rss",
-        "published_at": "2026-12-12T08:54:31+01:00",
-        "fetched_at": "2026-12-12T09:01:12+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/1c5f04c4-54c8-3526-960c-ab391d1995ae?format=auto&s=2d01d5d082b3f917a9a8f2b04b3563c923413f54&w=1000",
-        "sv": {
-          "title": "Stigande momsintäkter mångfalt högre än elstödet",
-          "summary": "Staten ger elstöd med ena handen men tar mångfalt mer tillbaka i form av ökade momsintäkter när…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Rising VAT revenue many times higher than the electricity subsidy",
-          "summary": "The state gives electricity subsidies with one hand but takes many times more back in the form of increased VAT revenue when…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T09:01:20+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3d1d6fdf49e8",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/stigande-momsintakter-mangfalt-hogre-an-elstodet",
-          "published_at": "2026-12-12T09:00:25+01:00",
-          "sv": {
-            "title": "Stigande momsintäkter mångfalt högre än elstödet"
-          },
-          "en": {
-            "title": "Rising VAT revenue many times higher than the electricity subsidy"
-          }
-        },
-        {
-          "id": "66576237548c",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wde7zn/stigande-momsintakter-mangfalt-hogre-an-elstodet",
-          "published_at": "2026-12-12T08:54:31+01:00",
-          "sv": {
-            "title": "Stigande momsintäkter mångfalt högre än elstödet"
-          },
-          "en": {
-            "title": "Rising VAT revenue many times higher than the electricity subsidy"
           }
         }
       ]

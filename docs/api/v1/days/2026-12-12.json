@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-12-12T14:01:22+01:00",
-  "count": 218,
+  "generated_at": "2026-12-12T14:15:57+01:00",
+  "count": 222,
   "items": [
+    {
+      "id": "42c8f5e3fc8f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e50d1583-2ee5-48e6-8bb8-a07b8624f8a6",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e50d1583-2ee5-48e6-8bb8-a07b8624f8a6",
+      "published_at": "2026-12-12T14:13:05+01:00",
+      "fetched_at": "2026-12-12T14:15:49+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Stal julgran från krog i Norrköping",
+        "summary": "Upptäcktes när han sprang runt",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Stolen Christmas tree from a pub in Norrköping",
+        "summary": "Discovered when he was running around"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T14:15:54+01:00"
+      }
+    },
+    {
+      "id": "3a0ed8b97e02",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/ekonomi/stigande-momsintakter-mangfalt-hogre-an-elstodet",
+      "guid": "https://www.dn.se/ekonomi/stigande-momsintakter-mangfalt-hogre-an-elstodet/",
+      "published_at": "2026-12-12T14:05:10+01:00",
+      "fetched_at": "2026-12-12T14:15:47+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/ad8eabe0-2fad-4896-a5bb-72ae38a24b8b.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Stigande momsintäkter mångfalt högre än elstödet",
+        "summary": "Staten ger elstöd med ena handen men tar mångfalt mer tillbaka i form av ökade momsintäkter när elpriset skenar. För en villaägare i Skåne kan vintern kosta 3 000 kronor mer i enbart högre moms på elen jämfört med förra vintern.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Rising VAT revenue far higher than the electricity subsidy",
+        "summary": "The state gives electricity subsidies with one hand but takes back many times more in the form of increased VAT revenue when the electricity price soars. For a homeowner in Skåne, this winter could cost SEK 3,000 more in VAT on electricity alone compared with last winter."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T14:15:54+01:00"
+      }
+    },
+    {
+      "id": "c17d20677e8c",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/412335",
+      "guid": "https://tv.aftonbladet.se/video/412335?utm_medium=rss",
+      "published_at": "2026-12-12T14:03:15+01:00",
+      "fetched_at": "2026-12-12T14:15:48+01:00",
+      "category": "sweden",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/a20ffdc04886e713c70a6900b3a46e27.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Här räddas katten Rocky från brunnen",
+        "summary": "Katten borta i 11 dygn",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Here the cat Rocky is rescued from the well",
+        "summary": "Cat missing for 11 days"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T14:15:54+01:00"
+      }
+    },
     {
       "id": "16294dadbd3d",
       "schema_version": 1,
@@ -54,6 +134,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T14:01:17+01:00"
+      }
+    },
+    {
+      "id": "4d6fad13e0f9",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/1-000-skadade-i-serbisk-explosion-minst-sju-doda",
+      "guid": "eb2cf080-18cc-48f6-b13d-c05240bbf747",
+      "published_at": "2026-12-12T13:59:33+01:00",
+      "fetched_at": "2026-12-12T14:15:49+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/d71a9a40-1e17-4cb8-a707-117ce84066e7.jpg?width=600",
+      "sv": {
+        "title": "1 000 skadade i serbisk explosion – minst sju döda",
+        "summary": "Över 1 000 personer har skadats efter att en kedjereaktion av explosioner inträffat vid en fabrik som tillverkar sprängämnen utanför Serbiens huvudstad Belgrad, uppger landets hälsodepartement, rapporterar public service-kanalen RTS. Minst sju personer har bekräftats döda, uppger serbisk polis.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "1,000 injured in Serbian explosion – at least seven dead",
+        "summary": "Over 1,000 people have been injured after a chain reaction of explosions occurred at a factory producing explosives outside Serbia's capital Belgrade, according to the country's health ministry, reports public service channel RTS. At least seven people have been confirmed dead, according to Serbian police."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T14:15:54+01:00"
       }
     },
     {
