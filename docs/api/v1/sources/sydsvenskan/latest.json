@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-12T14:01:22+01:00",
+  "generated_at": "2026-12-12T14:45:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "abc82082709c",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/svedala/dodsolycka-i-svedala-kvinna-pakord-av-smitare",
+      "guid": "de927e17-46ad-4bff-a586-a2c810a377c1",
+      "published_at": "2026-12-12T14:40:15+01:00",
+      "fetched_at": "2026-12-12T14:45:50+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/86de2e0a-6f7a-407e-a026-94de5d6a833d.jpeg?width=600",
+      "sv": {
+        "title": "Dödsolycka i Svedala: Kvinna påkörd av smitare",
+        "summary": "En kvinna dödades när hon blev påkörd i centrala Svedala på lördagseftermiddagen. Nu jagar polisen efter skåpbilen som körde på henne och smet från olyckan.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fatal accident in Svedala: Woman hit by hit-and-run driver",
+        "summary": "A woman was killed when she was struck in central Svedala on Saturday afternoon. Police are now searching for the van that hit her and fled the scene."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T14:45:54+01:00"
+      }
+    },
     {
       "id": "16294dadbd3d",
       "schema_version": 1,
@@ -5230,33 +5257,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T17:31:32+01:00"
-      }
-    },
-    {
-      "id": "d1c992535cff",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/magdalena-andersson-avfardar-avgangskrav",
-      "guid": "81f42225-34e5-4ec9-8086-de4f7e1cbdfb",
-      "published_at": "2026-12-09T17:08:13+01:00",
-      "fetched_at": "2026-12-09T17:15:51+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/98e36ea0-0095-429b-bef5-3337279fa801.jpg?width=600",
-      "sv": {
-        "title": "Magdalena Andersson avfärdar avgångskrav",
-        "summary": "S-ledaren Magdalena Andersson är fokuserad på att bilda en ”stark opposition” mot regeringen. Hon tänker inte avgå. – Nu kommer jag att sitta kvar, säger Andersson.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Magdalena Andersson rejects calls to resign",
-        "summary": "S leader Magdalena Andersson is focused on forming a ”strong opposition” against the government. She does not intend to resign. – Now I'm staying on, Andersson says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T17:16:03+01:00"
       }
     }
   ]
