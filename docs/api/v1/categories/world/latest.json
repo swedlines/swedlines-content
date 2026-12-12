@@ -1,7 +1,60 @@
 {
-  "generated_at": "2026-12-12T15:45:53+01:00",
+  "generated_at": "2026-12-12T16:01:23+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9567f540e595",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9361563",
+      "guid": "rss:sr.se/article/9361563",
+      "published_at": "2026-12-12T15:57:00+01:00",
+      "fetched_at": "2026-12-12T16:01:12+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Vittnet i Baric: Människor sprang ut på gatorna i panik",
+        "summary": "Minst 11 människor har dött och 1 600 personer skadats i en serie explosioner vid en sprängämnesfabrik utanför Serbiens huvudstad Belgrad. Hela samhället Baric där fabriken ligger har evakuerats.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Witness in Baric: People ran into the streets in panic",
+        "summary": "At least 11 people have died and 1,600 have been injured in a series of explosions at an explosives factory outside Serbia's capital Belgrade. The entire town of Baric, where the factory is located, has been evacuated."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T16:01:21+01:00"
+      }
+    },
+    {
+      "id": "4bd9bb08dba2",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/R19vLr/david-21-dodades-i-moskeattacken",
+      "guid": "https://www.aftonbladet.se/nyheter/a/R19vLr/david-21-dodades-i-moskeattacken?utm_medium=rss",
+      "published_at": "2026-12-12T15:55:53+01:00",
+      "fetched_at": "2026-12-12T16:01:14+01:00",
+      "category": "world",
+      "image_url": "https://akamai.vgc.no/v2/images/96a72c0b-2142-3998-88c1-0eede226811b?format=auto&s=7939fc88eaca4fd5d1518932850a60aad007b6bc&w=980",
+      "sv": {
+        "title": "David, 21, dödades i moskéattacken",
+        "summary": "19-årig skytt gick till attack ✓ Bar hakkors",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "David, 21, was killed in the mosque attack",
+        "summary": "19-year-old gunman attacked ✓ Wore swastika"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-12T16:01:21+01:00"
+      }
+    },
     {
       "id": "e3e635292463",
       "schema_version": 1,
@@ -5298,70 +5351,6 @@
       },
       "en": {
         "title": "Eisenkot's Challenge Will Be to Stay On"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T22:15:54+01:00"
-      }
-    },
-    {
-      "id": "7117ccf3ada1",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/2gsWf7DVyFQrZEXKmvxSSS/eisenkot-vald-till-premiaerminister-i-israel",
-      "guid": "2gsWf7DVyFQrZEXKmvxSSS",
-      "published_at": "2026-12-10T21:55:34+01:00",
-      "fetched_at": "2026-12-10T22:01:15+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Inrikes"
-      ],
-      "sv": {
-        "title": "Eisenkot vald till premiärminister i Israel",
-        "summary": "Gadi Eisenkot sade i sitt tal inför omröstningen att han vill läka såren i Israel och föra in landet på en ny och säkrare väg. Den 66-årige tidigare militärchefen sade också att han kommer att tillsätta en utredning kring vad som hände den 7 oktober 2023, då Hamas attackerade Israel.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Eisenkot elected prime minister of Israel",
-        "summary": "Ahead of the vote, Gadi Eisenkot said in his speech that he wants to heal the wounds in Israel and steer the country onto a new and safer path. The 66-year-old former military chief also said he will appoint an inquiry into what happened on 7 October 2023, when Hamas attacked Israel."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T22:01:23+01:00"
-      }
-    },
-    {
-      "id": "167d96e2f83d",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/nyhetsanalys/analys-eisenkot-kan-komma-att-fora-israel-mot-en-normalisering.9c03e9be-12ef-58ba-bc07-515a0a1701c1",
-      "guid": "9c03e9be-12ef-58ba-bc07-515a0a1701c1",
-      "published_at": "2026-12-10T21:54:40+01:00",
-      "fetched_at": "2026-12-10T22:15:49+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Nyhetsanalys",
-        "Tagg: breaking-GP",
-        "Tagg: Gadi Eisenkot",
-        "Tagg: Benjamin Netanyahu",
-        "Tagg: Israel",
-        "Tagg: Gaza"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/e800dc61-7a2b-3523-ae97-7e4c60efa2fc",
-      "sv": {
-        "title": "Analys: Eisenkot är Netanyahus motsats – men ingen fredsduva",
-        "summary": "En gammal general som saknar utstrålning är vad israelerna efterfrågat efter flera turbulenta år.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Analysis: Eisenkot Is Netanyahu's Opposite – But No Peace Dove",
-        "summary": "An old general who lacks charisma is what Israelis have asked for after several turbulent years."
       },
       "translation": {
         "status": "done",
