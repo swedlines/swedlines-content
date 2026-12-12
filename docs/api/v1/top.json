@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T08:45:54+01:00",
-  "count": 22,
+  "generated_at": "2026-12-12T09:01:24+01:00",
+  "count": 23,
   "stories": [
     {
       "id": "cc9ac3576700",
@@ -205,7 +205,7 @@
     },
     {
       "id": "269c823663ef",
-      "source_count": 7,
+      "source_count": 8,
       "sources": [
         "aftonbladet",
         "svd",
@@ -213,10 +213,11 @@
         "sydsvenskan",
         "dn",
         "tv4",
-        "expressen"
+        "expressen",
+        "gp"
       ],
       "first_published_at": "2026-12-12T06:22:04+01:00",
-      "last_published_at": "2026-12-12T08:32:02+01:00",
+      "last_published_at": "2026-12-12T08:48:30+01:00",
       "lead": {
         "id": "269c823663ef",
         "schema_version": 1,
@@ -244,6 +245,30 @@
         }
       },
       "items": [
+        {
+          "id": "60b92e3a70c8",
+          "source": "expressen",
+          "url": "https://www.expressen.se/tv/nyheter/kraftig-explosion-i-serbien-hundratals-skadade",
+          "published_at": "2026-12-12T08:48:30+01:00",
+          "sv": {
+            "title": "JUST NU: Gigantisk krigsfabrik sprängs"
+          },
+          "en": {
+            "title": "BREAKING: Giant war factory blown up"
+          }
+        },
+        {
+          "id": "9c5206c26364",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/hundratals-uppges-skadade-i-explosioner-i-serbien.4d21da53-1927-5cca-b703-c944369198a0",
+          "published_at": "2026-12-12T08:39:26+01:00",
+          "sv": {
+            "title": "Hundratals skadade i explosioner i Serbien"
+          },
+          "en": {
+            "title": "Hundreds injured in explosions in Serbia"
+          }
+        },
         {
           "id": "3746e3eefeb0",
           "source": "expressen",
@@ -338,6 +363,121 @@
           },
           "en": {
             "title": "Loud blasts at Serbian explosives facility"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0d81011e69b2",
+      "source_count": 6,
+      "sources": [
+        "dn",
+        "expressen",
+        "aftonbladet",
+        "svd",
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-12T06:05:24+01:00",
+      "last_published_at": "2026-12-12T08:52:55+01:00",
+      "lead": {
+        "id": "0d81011e69b2",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sverige/martin-adahl-c-jag-tanker-inte-lamna-partiet-frivilligt",
+        "guid": "https://www.dn.se/sverige/martin-adahl-c-jag-tanker-inte-lamna-partiet-frivilligt/",
+        "published_at": "2026-12-12T06:05:24+01:00",
+        "fetched_at": "2026-12-12T06:15:47+01:00",
+        "category": "politics",
+        "image_url": "https://static.bonniernews.se/ba/a7c5b972-53f4-4851-9570-55e00af2d53f.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Martin Ådahl (C): Jag tänker inte lämna partiet frivilligt",
+          "summary": "Han är en osannolik rebell – uppväxt på Östermalm och ekonomiskt höger. Men nu anför Martin Ådahl motståndet mot SD-samarbete i Centerpartiet och uppmanar medlemmar till kollektiv kamp.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Martin Ådahl (C): I don't intend to leave the party voluntarily",
+          "summary": "He is an unlikely rebel – raised in Östermalm and economically right-wing. But now Martin Ådahl is leading the opposition to cooperation with the Sweden Democrats in the Centre Party and is calling on members to collective action."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T06:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "925ef1f1e534",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/adahl-tanker-inte-lamna-frivilligt",
+          "published_at": "2026-12-12T08:52:55+01:00",
+          "sv": {
+            "title": "Ådahl: Tänker inte lämna frivilligt"
+          },
+          "en": {
+            "title": "Ådahl: Not planning to leave voluntarily"
+          }
+        },
+        {
+          "id": "c817d6e3c182",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/adahl-c-tanker-inte-lamna-partiet-frivilligt",
+          "published_at": "2026-12-12T08:48:54+01:00",
+          "sv": {
+            "title": "Ådahl (C): Tänker inte lämna partiet frivilligt"
+          },
+          "en": {
+            "title": "Ådahl (C): Not planning to leave the party voluntarily"
+          }
+        },
+        {
+          "id": "5ca282b3d0a4",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJlxeo/adahl-tanker-inte-lamna-partiet-frivilligt",
+          "published_at": "2026-12-12T08:46:45+01:00",
+          "sv": {
+            "title": "Ådahl: Tänker inte lämna partiet frivilligt"
+          },
+          "en": {
+            "title": "Ådahl: Not planning to leave the party voluntarily"
+          }
+        },
+        {
+          "id": "947580cde424",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kMRAVA/adahl-tanker-inte-lamna-partiet-frivilligt",
+          "published_at": "2026-12-12T08:46:44+01:00",
+          "sv": {
+            "title": "Ådahl: Tänker inte lämna partiet frivilligt"
+          },
+          "en": {
+            "title": "Ådahl: Not planning to leave the party voluntarily"
+          }
+        },
+        {
+          "id": "7ceb449d12be",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/martin-adahl-om-framtiden-i-c-forbereder-mitt-livs-kamp",
+          "published_at": "2026-12-12T08:20:25+01:00",
+          "sv": {
+            "title": "Martin Ådahl om framtiden i C: Förbereder mitt livs kamp"
+          },
+          "en": {
+            "title": "Martin Ådahl on the future of C: Preparing for the fight of his life"
+          }
+        },
+        {
+          "id": "0d81011e69b2",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/martin-adahl-c-jag-tanker-inte-lamna-partiet-frivilligt",
+          "published_at": "2026-12-12T06:05:24+01:00",
+          "sv": {
+            "title": "Martin Ådahl (C): Jag tänker inte lämna partiet frivilligt"
+          },
+          "en": {
+            "title": "Martin Ådahl (C): I don't intend to leave the party voluntarily"
           }
         }
       ]
@@ -602,6 +742,107 @@
           },
           "en": {
             "title": "World's oldest person Ethel Caterham has died"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dea257a58980",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "dn",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-11T21:34:22+01:00",
+      "last_published_at": "2026-12-12T08:47:45+01:00",
+      "lead": {
+        "id": "dea257a58980",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/kMRAvX/skjutning-vid-muslimsk-center-i-usa",
+        "guid": "https://www.aftonbladet.se/nyheter/a/kMRAvX/skjutning-vid-muslimsk-center-i-usa?utm_medium=rss",
+        "published_at": "2026-12-11T21:34:22+01:00",
+        "fetched_at": "2026-12-11T22:45:42+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/bc845aaa-4852-3010-9b2e-56575a8e8a91?format=auto&s=6aebc174057706f8eb774d68162ee16793c8aea8&w=1000",
+        "sv": {
+          "title": "Två döda i skjutning vid muslimskt center i USA",
+          "summary": "Attack vid muslimskt center",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Two dead in shooting at Muslim centre in USA",
+          "summary": "Attack at Muslim centre"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-11T22:45:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3f157b6948db",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/polisen-i-milwaukee-riktad-attack-mot-muslimer",
+          "published_at": "2026-12-12T08:47:45+01:00",
+          "sv": {
+            "title": "Polisen i Milwaukee: “Riktad attack” mot muslimer"
+          },
+          "en": {
+            "title": "Milwaukee police: “Targeted attack” against Muslims"
+          }
+        },
+        {
+          "id": "37050cbe33cb",
+          "source": "svd",
+          "url": "https://www.svd.se/a/BrlAeg/polisen-i-milwaukee-riktad-attack-mot-muslimer",
+          "published_at": "2026-12-12T04:42:39+01:00",
+          "sv": {
+            "title": "Polischefen: “Riktad attack” mot muslimer"
+          },
+          "en": {
+            "title": "Police chief: \"Targeted attack\" against Muslims"
+          }
+        },
+        {
+          "id": "f8bc11fcbf2d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/2vdLgr/polisen-i-milwaukee-riktad-attack-mot-muslimer",
+          "published_at": "2026-12-12T04:42:38+01:00",
+          "sv": {
+            "title": "Polisen i Milwaukee: “Riktad attack” mot muslimer"
+          },
+          "en": {
+            "title": "Milwaukee police: “Targeted attack” against Muslims"
+          }
+        },
+        {
+          "id": "26e0be09f63d",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/polisen-riktad-attack-mot-muslimer-skytten-bar-vast-med-svastika",
+          "published_at": "2026-12-11T23:54:48+01:00",
+          "sv": {
+            "title": "Polisen: Riktad attack mot muslimer – skytten bar väst med svastika"
+          },
+          "en": {
+            "title": "Police: Targeted attack on Muslims – shooter wore vest with swastika"
+          }
+        },
+        {
+          "id": "dea257a58980",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kMRAvX/skjutning-vid-muslimsk-center-i-usa",
+          "published_at": "2026-12-11T21:34:22+01:00",
+          "sv": {
+            "title": "Två döda i skjutning vid muslimskt center i USA"
+          },
+          "en": {
+            "title": "Two dead in shooting at Muslim centre in USA"
           }
         }
       ]
@@ -1128,94 +1369,6 @@
       ]
     },
     {
-      "id": "dea257a58980",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "dn",
-        "svd"
-      ],
-      "first_published_at": "2026-12-11T21:34:22+01:00",
-      "last_published_at": "2026-12-12T04:42:39+01:00",
-      "lead": {
-        "id": "dea257a58980",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/kMRAvX/skjutning-vid-muslimsk-center-i-usa",
-        "guid": "https://www.aftonbladet.se/nyheter/a/kMRAvX/skjutning-vid-muslimsk-center-i-usa?utm_medium=rss",
-        "published_at": "2026-12-11T21:34:22+01:00",
-        "fetched_at": "2026-12-11T22:45:42+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/bc845aaa-4852-3010-9b2e-56575a8e8a91?format=auto&s=6aebc174057706f8eb774d68162ee16793c8aea8&w=1000",
-        "sv": {
-          "title": "Två döda i skjutning vid muslimskt center i USA",
-          "summary": "Attack vid muslimskt center",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Two dead in shooting at Muslim centre in USA",
-          "summary": "Attack at Muslim centre"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T22:45:47+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "37050cbe33cb",
-          "source": "svd",
-          "url": "https://www.svd.se/a/BrlAeg/polisen-i-milwaukee-riktad-attack-mot-muslimer",
-          "published_at": "2026-12-12T04:42:39+01:00",
-          "sv": {
-            "title": "Polischefen: “Riktad attack” mot muslimer"
-          },
-          "en": {
-            "title": "Police chief: \"Targeted attack\" against Muslims"
-          }
-        },
-        {
-          "id": "f8bc11fcbf2d",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/2vdLgr/polisen-i-milwaukee-riktad-attack-mot-muslimer",
-          "published_at": "2026-12-12T04:42:38+01:00",
-          "sv": {
-            "title": "Polisen i Milwaukee: “Riktad attack” mot muslimer"
-          },
-          "en": {
-            "title": "Milwaukee police: “Targeted attack” against Muslims"
-          }
-        },
-        {
-          "id": "26e0be09f63d",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/polisen-riktad-attack-mot-muslimer-skytten-bar-vast-med-svastika",
-          "published_at": "2026-12-11T23:54:48+01:00",
-          "sv": {
-            "title": "Polisen: Riktad attack mot muslimer – skytten bar väst med svastika"
-          },
-          "en": {
-            "title": "Police: Targeted attack on Muslims – shooter wore vest with swastika"
-          }
-        },
-        {
-          "id": "dea257a58980",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/kMRAvX/skjutning-vid-muslimsk-center-i-usa",
-          "published_at": "2026-12-11T21:34:22+01:00",
-          "sv": {
-            "title": "Två döda i skjutning vid muslimskt center i USA"
-          },
-          "en": {
-            "title": "Two dead in shooting at Muslim centre in USA"
-          }
-        }
-      ]
-    },
-    {
       "id": "762435fb9c91",
       "source_count": 3,
       "sources": [
@@ -1291,64 +1444,64 @@
       ]
     },
     {
-      "id": "0d81011e69b2",
+      "id": "66576237548c",
       "source_count": 2,
       "sources": [
-        "dn",
-        "expressen"
+        "svd",
+        "sydsvenskan"
       ],
-      "first_published_at": "2026-12-12T06:05:24+01:00",
-      "last_published_at": "2026-12-12T08:20:25+01:00",
+      "first_published_at": "2026-12-12T08:54:31+01:00",
+      "last_published_at": "2026-12-12T09:00:25+01:00",
       "lead": {
-        "id": "0d81011e69b2",
+        "id": "66576237548c",
         "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sverige/martin-adahl-c-jag-tanker-inte-lamna-partiet-frivilligt",
-        "guid": "https://www.dn.se/sverige/martin-adahl-c-jag-tanker-inte-lamna-partiet-frivilligt/",
-        "published_at": "2026-12-12T06:05:24+01:00",
-        "fetched_at": "2026-12-12T06:15:47+01:00",
-        "category": "politics",
-        "image_url": "https://static.bonniernews.se/ba/a7c5b972-53f4-4851-9570-55e00af2d53f.jpeg?io=1&width=1000",
+        "source": "svd",
+        "url": "https://www.svd.se/a/wde7zn/stigande-momsintakter-mangfalt-hogre-an-elstodet",
+        "guid": "https://www.svd.se/a/wde7zn/stigande-momsintakter-mangfalt-hogre-an-elstodet?utm_medium=rss",
+        "published_at": "2026-12-12T08:54:31+01:00",
+        "fetched_at": "2026-12-12T09:01:12+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/1c5f04c4-54c8-3526-960c-ab391d1995ae?format=auto&s=2d01d5d082b3f917a9a8f2b04b3563c923413f54&w=1000",
         "sv": {
-          "title": "Martin Ådahl (C): Jag tänker inte lämna partiet frivilligt",
-          "summary": "Han är en osannolik rebell – uppväxt på Östermalm och ekonomiskt höger. Men nu anför Martin Ådahl motståndet mot SD-samarbete i Centerpartiet och uppmanar medlemmar till kollektiv kamp.",
-          "summary_origin": "truncated"
+          "title": "Stigande momsintäkter mångfalt högre än elstödet",
+          "summary": "Staten ger elstöd med ena handen men tar mångfalt mer tillbaka i form av ökade momsintäkter när…",
+          "summary_origin": "feed"
         },
         "en": {
-          "title": "Martin Ådahl (C): I don't intend to leave the party voluntarily",
-          "summary": "He is an unlikely rebel – raised in Östermalm and economically right-wing. But now Martin Ådahl is leading the opposition to cooperation with the Sweden Democrats in the Centre Party and is calling on members to collective action."
+          "title": "Rising VAT revenue many times higher than the electricity subsidy",
+          "summary": "The state gives electricity subsidies with one hand but takes many times more back in the form of increased VAT revenue when…"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T06:15:54+01:00"
+          "translated_at": "2026-12-12T09:01:20+01:00"
         }
       },
       "items": [
         {
-          "id": "7ceb449d12be",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/martin-adahl-om-framtiden-i-c-forbereder-mitt-livs-kamp",
-          "published_at": "2026-12-12T08:20:25+01:00",
+          "id": "3d1d6fdf49e8",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/stigande-momsintakter-mangfalt-hogre-an-elstodet",
+          "published_at": "2026-12-12T09:00:25+01:00",
           "sv": {
-            "title": "Martin Ådahl om framtiden i C: Förbereder mitt livs kamp"
+            "title": "Stigande momsintäkter mångfalt högre än elstödet"
           },
           "en": {
-            "title": "Martin Ådahl on the future of C: Preparing for the fight of his life"
+            "title": "Rising VAT revenue many times higher than the electricity subsidy"
           }
         },
         {
-          "id": "0d81011e69b2",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/martin-adahl-c-jag-tanker-inte-lamna-partiet-frivilligt",
-          "published_at": "2026-12-12T06:05:24+01:00",
+          "id": "66576237548c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wde7zn/stigande-momsintakter-mangfalt-hogre-an-elstodet",
+          "published_at": "2026-12-12T08:54:31+01:00",
           "sv": {
-            "title": "Martin Ådahl (C): Jag tänker inte lämna partiet frivilligt"
+            "title": "Stigande momsintäkter mångfalt högre än elstödet"
           },
           "en": {
-            "title": "Martin Ådahl (C): I don't intend to leave the party voluntarily"
+            "title": "Rising VAT revenue many times higher than the electricity subsidy"
           }
         }
       ]
