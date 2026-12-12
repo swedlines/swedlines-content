@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-12T23:31:13+01:00",
+  "generated_at": "2026-12-13T00:31:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b00ba5532e7a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=68e13cd4-1d83-41a0-a736-54a5e06a1e67",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=68e13cd4-1d83-41a0-a736-54a5e06a1e67",
+      "published_at": "2026-12-13T00:24:46+01:00",
+      "fetched_at": "2026-12-13T00:30:56+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Explosion vid flerfamiljshus i Malmö",
+        "summary": "Brand vid flerfamiljshus",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Explosion at apartment building in Malmö",
+        "summary": "Fire at apartment building"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T00:31:00+01:00"
+      }
+    },
     {
       "id": "829eb940096c",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T19:45:52+01:00"
-      }
-    },
-    {
-      "id": "e1c2d80c2000",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/konditoriets-elchock-dubbelt-sa-hog-faktura",
-      "guid": "https://www.expressen.se/nyheter/sverige/konditoriets-elchock-dubbelt-sa-hog-faktura/",
-      "published_at": "2026-12-09T19:01:27+01:00",
-      "fetched_at": "2026-12-09T19:15:51+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Konditoriets elchock: Dubbelt så hög faktura",
-        "summary": "Förra året betalade Stålboms konditori 44 700 kronor för elen i november. I år: 92 500 kronor. – 2022 lärde vi oss tänka nytt, men nu finns det ingenting vi kan göra. Man blir förlamad, säger ägaren Heléne Stålbom. Nu oroar hon sig för småföretagen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Confectionery's electricity shock: Double the bill",
-        "summary": "Last year Stålboms konditori paid SEK 44,700 for electricity in November. This year: SEK 92,500. \"In 2022 we learned to think differently, but now there is nothing we can do. You become paralysed\", says owner Heléne Stålbom. Now she is worried about small businesses."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T19:15:57+01:00"
       }
     }
   ]
