@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:15:54+01:00",
+  "generated_at": "2026-12-12T01:31:18+01:00",
   "count": 30,
   "stories": [
     {
@@ -1804,6 +1804,68 @@
       ]
     },
     {
+      "id": "bcdb3b2800b1",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-12T01:29:20+01:00",
+      "last_published_at": "2026-12-12T01:29:21+01:00",
+      "lead": {
+        "id": "bcdb3b2800b1",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/M534m0/saudiarabien-avvarjt-attacker",
+        "guid": "https://www.aftonbladet.se/nyheter/a/M534m0/saudiarabien-avvarjt-attacker?utm_medium=rss",
+        "published_at": "2026-12-12T01:29:20+01:00",
+        "fetched_at": "2026-12-12T01:31:10+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Saudiarabien: Avvärjt attacker",
+          "summary": "Saudiarabien uppger natten mot lördag att man skjutit ned två ballistiska robotar från den…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Saudi Arabia: Attacks repelled",
+          "summary": "Saudi Arabia says that overnight into Saturday it shot down two ballistic missiles from the…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-12T01:31:16+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "af483b2bf168",
+          "source": "svd",
+          "url": "https://www.svd.se/a/1vB1yl/saudiarabien-avvarjt-attacker",
+          "published_at": "2026-12-12T01:29:21+01:00",
+          "sv": {
+            "title": "Saudiarabien: Avvärjt attacker"
+          },
+          "en": {
+            "title": "Saudi Arabia: Attacks repelled"
+          }
+        },
+        {
+          "id": "bcdb3b2800b1",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/M534m0/saudiarabien-avvarjt-attacker",
+          "published_at": "2026-12-12T01:29:20+01:00",
+          "sv": {
+            "title": "Saudiarabien: Avvärjt attacker"
+          },
+          "en": {
+            "title": "Saudi Arabia: Attacks repelled"
+          }
+        }
+      ]
+    },
+    {
       "id": "dea257a58980",
       "source_count": 2,
       "sources": [
@@ -2553,68 +2615,6 @@
           },
           "en": {
             "title": "Samuelsson's triumph – Swedes take two medals"
-          }
-        }
-      ]
-    },
-    {
-      "id": "8cca10e1a211",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-11T14:36:49+01:00",
-      "last_published_at": "2026-12-11T15:02:50+01:00",
-      "lead": {
-        "id": "8cca10e1a211",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
-        "published_at": "2026-12-11T14:36:49+01:00",
-        "fetched_at": "2026-12-11T14:45:43+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Misstänkt terrorattack i Kiev",
-          "summary": "Bil exploderade – general en av flera döda",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Suspected terror attack in Kyiv",
-          "summary": "Car explodes – general among several dead"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-11T14:45:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "1263e93fa300",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/9BO58q/bilbomb-i-kiev-hyllad-brigadgeneral-bland-de-doda",
-          "published_at": "2026-12-11T15:02:50+01:00",
-          "sv": {
-            "title": "Militärer dödade i misstänkt terrorattack i Kiev"
-          },
-          "en": {
-            "title": "Military personnel killed in suspected terrorist attack in Kyiv"
-          }
-        },
-        {
-          "id": "8cca10e1a211",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
-          "published_at": "2026-12-11T14:36:49+01:00",
-          "sv": {
-            "title": "Misstänkt terrorattack i Kiev"
-          },
-          "en": {
-            "title": "Suspected terror attack in Kyiv"
           }
         }
       ]
