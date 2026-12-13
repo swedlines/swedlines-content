@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-13T20:16:04+01:00",
+  "generated_at": "2026-12-13T20:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d094cb71bfa8",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/yz711r/explosion-i-kolgruva-i-indien-flera-instangda",
+      "guid": "https://www.aftonbladet.se/nyheter/a/yz711r/explosion-i-kolgruva-i-indien-flera-instangda?utm_medium=rss",
+      "published_at": "2026-12-13T20:41:21+01:00",
+      "fetched_at": "2026-12-13T20:45:46+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Explosion i kolgruva i Indien – flera instängda",
+        "summary": "Omkring 40 gruvarbetare befaras vara instängda i en kolgruva i östra delarna av Indien sedan en…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Coal mine explosion in India – several trapped",
+        "summary": "Around 40 mine workers are feared trapped in a coal mine in eastern India after an…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T20:45:52+01:00"
+      }
+    },
     {
       "id": "651d9d5fc59d",
       "schema_version": 1,
@@ -5348,32 +5374,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T17:01:29+01:00"
-      }
-    },
-    {
-      "id": "58772eeef36b",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/EbpGmA/kraftig-okning-av-covid-19",
-      "guid": "https://www.aftonbladet.se/nyheter/a/EbpGmA/kraftig-okning-av-covid-19?utm_medium=rss",
-      "published_at": "2026-12-10T16:53:40+01:00",
-      "fetched_at": "2026-12-10T17:31:05+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Kraftig ökning av covid-19",
-        "summary": "”Tilltagande smittspridning”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Sharp rise in covid-19",
-        "summary": "”Increasing spread of infection”"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T17:31:12+01:00"
       }
     }
   ]
