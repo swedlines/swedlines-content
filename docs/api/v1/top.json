@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T08:01:27+01:00",
-  "count": 13,
+  "generated_at": "2026-12-13T08:31:10+01:00",
+  "count": 16,
   "stories": [
     {
       "id": "e4b042b31bbe",
@@ -229,15 +229,17 @@
     },
     {
       "id": "4be96ede2407",
-      "source_count": 4,
+      "source_count": 6,
       "sources": [
         "aftonbladet",
         "svd",
         "sr",
-        "tv4"
+        "tv4",
+        "sydsvenskan",
+        "di"
       ],
       "first_published_at": "2026-12-13T03:10:07+01:00",
-      "last_published_at": "2026-12-13T07:47:12+01:00",
+      "last_published_at": "2026-12-13T08:19:16+01:00",
       "lead": {
         "id": "4be96ede2407",
         "schema_version": 1,
@@ -266,6 +268,30 @@
         }
       },
       "items": [
+        {
+          "id": "61543c092468",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/trump-putin-deltar-pa-g20-digitalt",
+          "published_at": "2026-12-13T08:19:16+01:00",
+          "sv": {
+            "title": "Trump: Putin deltar på G20 digitalt"
+          },
+          "en": {
+            "title": "Trump: Putin to take part in G20 digitally"
+          }
+        },
+        {
+          "id": "9da85acab8a1",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/trump-putin-deltar-pa-g20-digitalt",
+          "published_at": "2026-12-13T08:17:03+01:00",
+          "sv": {
+            "title": "Trump: Putin deltar på G20 digitalt"
+          },
+          "en": {
+            "title": "Trump: Putin to take part in G20 digitally"
+          }
+        },
         {
           "id": "f01db5623af6",
           "source": "tv4",
@@ -506,6 +532,81 @@
       ]
     },
     {
+      "id": "b1b5013908b8",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-13T08:20:04+01:00",
+      "last_published_at": "2026-12-13T08:26:55+01:00",
+      "lead": {
+        "id": "b1b5013908b8",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2668b6d6-d1cf-48e1-8c8e-fc06400a6204",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2668b6d6-d1cf-48e1-8c8e-fc06400a6204",
+        "published_at": "2026-12-13T08:20:04+01:00",
+        "fetched_at": "2026-12-13T08:30:58+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Pojke död efter svåra olyckan i Motala",
+          "summary": "Skadades svårt i olycka i Motala",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Boy dies after serious accident in Motala",
+          "summary": "Seriously injured in an accident in Motala"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T08:31:05+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b80960babbb7",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81147",
+          "published_at": "2026-12-13T08:26:55+01:00",
+          "sv": {
+            "title": "Pojke död efter trafikolycka"
+          },
+          "en": {
+            "title": "Boy dies after traffic accident"
+          }
+        },
+        {
+          "id": "33ba5a757178",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/VxqORV/pojke-dod-efter-olycka-i-motala",
+          "published_at": "2026-12-13T08:24:44+01:00",
+          "sv": {
+            "title": "Pojke död efter olycka i Motala"
+          },
+          "en": {
+            "title": "Boy dies after accident in Motala"
+          }
+        },
+        {
+          "id": "b1b5013908b8",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2668b6d6-d1cf-48e1-8c8e-fc06400a6204",
+          "published_at": "2026-12-13T08:20:04+01:00",
+          "sv": {
+            "title": "Pojke död efter svåra olyckan i Motala"
+          },
+          "en": {
+            "title": "Boy dies after serious accident in Motala"
+          }
+        }
+      ]
+    },
+    {
       "id": "2ff3d96b0cd1",
       "source_count": 3,
       "sources": [
@@ -665,6 +766,132 @@
           },
           "en": {
             "title": "Reports: Heated conversation between Trump and Zelenskyy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "71c67969dc76",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-13T05:28:02+01:00",
+      "last_published_at": "2026-12-13T08:24:11+01:00",
+      "lead": {
+        "id": "71c67969dc76",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/z0gWa4/mellanarsvalet-till-representanthuset-klart",
+        "guid": "https://www.aftonbladet.se/nyheter/a/z0gWa4/mellanarsvalet-till-representanthuset-klart?utm_medium=rss",
+        "published_at": "2026-12-13T05:28:02+01:00",
+        "fetched_at": "2026-12-13T05:31:06+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/7dfc8fea-1343-3182-b103-bd74bc7209a6?format=auto&s=e51966ce5507202a176adf5dfd9eaf69fc725b03&w=1000",
+        "sv": {
+          "title": "Mellanårsvalet till representanthuset klart",
+          "summary": "Republikanerna tar hem de sista två platserna i det amerikanska mellanårsvalet till…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Midterm elections to the House of Representatives decided",
+          "summary": "The Republicans take the last two seats in the American midterm elections to…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T05:31:12+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a1cb24a40552",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/mellanarsvalet-till-representanthuset-klart",
+          "published_at": "2026-12-13T08:24:11+01:00",
+          "sv": {
+            "title": "Mellanårsvalet till representanthuset klart"
+          },
+          "en": {
+            "title": "Midterm elections for the House of Representatives decided"
+          }
+        },
+        {
+          "id": "71c67969dc76",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0gWa4/mellanarsvalet-till-representanthuset-klart",
+          "published_at": "2026-12-13T05:28:02+01:00",
+          "sv": {
+            "title": "Mellanårsvalet till representanthuset klart"
+          },
+          "en": {
+            "title": "Midterm elections to the House of Representatives decided"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f16d92e62329",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-13T02:30:50+01:00",
+      "last_published_at": "2026-12-13T08:21:53+01:00",
+      "lead": {
+        "id": "f16d92e62329",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/OyQLxV/kanada-och-indien-i-handelsavtal",
+        "guid": "https://www.svd.se/a/OyQLxV/kanada-och-indien-i-handelsavtal?utm_medium=rss",
+        "published_at": "2026-12-13T02:30:50+01:00",
+        "fetched_at": "2026-12-13T02:45:38+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/7550dec7-616a-3b7e-8431-3097db3b954e?format=auto&s=13f0e7cd6d36bcd0bc2efa82c7f3c84ac88629ac&w=1000",
+        "sv": {
+          "title": "Kanada och Indien i handelsavtal",
+          "summary": "Kanada och Indien har kommit överens om ett frihandelsavtal, uppgav ländernas premiärministrar…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Canada and India agree trade deal",
+          "summary": "Canada and India have agreed on a free trade agreement, the countries' prime ministers said…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T02:45:43+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cd443ce6e6fa",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/kanada-och-indien-overens-tullarna-kapas",
+          "published_at": "2026-12-13T08:21:53+01:00",
+          "sv": {
+            "title": "Kanada och Indien överens – tullarna kapas"
+          },
+          "en": {
+            "title": "Canada and India agree – tariffs cut"
+          }
+        },
+        {
+          "id": "f16d92e62329",
+          "source": "svd",
+          "url": "https://www.svd.se/a/OyQLxV/kanada-och-indien-i-handelsavtal",
+          "published_at": "2026-12-13T02:30:50+01:00",
+          "sv": {
+            "title": "Kanada och Indien i handelsavtal"
+          },
+          "en": {
+            "title": "Canada and India agree trade deal"
           }
         }
       ]

@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-13T08:01:27+01:00",
+  "generated_at": "2026-12-13T08:31:10+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b1b5013908b8",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2668b6d6-d1cf-48e1-8c8e-fc06400a6204",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2668b6d6-d1cf-48e1-8c8e-fc06400a6204",
+      "published_at": "2026-12-13T08:20:04+01:00",
+      "fetched_at": "2026-12-13T08:30:58+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Pojke död efter svåra olyckan i Motala",
+        "summary": "Skadades svårt i olycka i Motala",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Boy dies after serious accident in Motala",
+        "summary": "Seriously injured in an accident in Motala"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T08:31:05+01:00"
+      }
+    },
     {
       "id": "6d06c2f992f3",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T06:16:13+01:00"
-      }
-    },
-    {
-      "id": "dcd1e0b1612b",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6d57efcb-3279-4aed-aa8c-accd7acb4694",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6d57efcb-3279-4aed-aa8c-accd7acb4694",
-      "published_at": "2026-12-10T05:42:18+01:00",
-      "fetched_at": "2026-12-10T05:45:44+01:00",
-      "category": "culture",
-      "sv": {
-        "title": "Galna lönesänkningen",
-        "summary": "Huangs nya livet efter otrohetsskandalen",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The crazy pay cut",
-        "summary": "Huang's new life after the infidelity scandal"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T05:45:58+01:00"
       }
     }
   ]
