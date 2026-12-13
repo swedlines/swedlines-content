@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T15:01:23+01:00",
-  "count": 22,
+  "generated_at": "2026-12-13T15:31:07+01:00",
+  "count": 23,
   "stories": [
     {
       "id": "e4b042b31bbe",
@@ -1381,6 +1381,69 @@
           },
           "en": {
             "title": "Reports: Heated conversation between Trump and Zelenskyy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6ed8ef5dd0ea",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-13T15:10:07+01:00",
+      "last_published_at": "2026-12-13T15:27:05+01:00",
+      "lead": {
+        "id": "6ed8ef5dd0ea",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sport/tyskans-show-knacker-linn-svahn",
+        "guid": "f5d3ebc4-609a-44ce-98a4-4b017219c2d4",
+        "published_at": "2026-12-13T15:10:07+01:00",
+        "fetched_at": "2026-12-13T15:15:48+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/13d0a3e5-65ec-48ee-93ee-3044fbf7361e.jpg?width=600",
+        "sv": {
+          "title": "Tyskans show – knäcker Linn Svahn",
+          "summary": "Tyskan Victoria Carl knäckte Linn Svahn och vann heatmasstarten i Davos.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "German's show – Linn Svahn knocked out",
+          "summary": "German Victoria Carl knocked out Linn Svahn and won the heat in Davos."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T15:15:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "da48922fc597",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/svensk-kritik-efter-tyskans-seger-svart-unna-henne-segern",
+          "published_at": "2026-12-13T15:27:05+01:00",
+          "sv": {
+            "title": "Svensk kritik efter tyskans seger: ”Svårt unna henne segern”"
+          },
+          "en": {
+            "title": "Swedish criticism after German's win: \"Hard to begrudge her the victory\""
+          }
+        },
+        {
+          "id": "6ed8ef5dd0ea",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/tyskans-show-knacker-linn-svahn",
+          "published_at": "2026-12-13T15:10:07+01:00",
+          "sv": {
+            "title": "Tyskans show – knäcker Linn Svahn"
+          },
+          "en": {
+            "title": "German's show – Linn Svahn knocked out"
           }
         }
       ]
