@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-13T02:15:55+01:00",
+  "generated_at": "2026-12-13T04:01:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b5f6c1a93c09",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/trelleborg/man-gripen-efter-stok-pa-nattklubb-i-trelleborg",
+      "guid": "e081c3b5-6758-40bb-8a04-29ca33ecc850",
+      "published_at": "2026-12-13T03:47:52+01:00",
+      "fetched_at": "2026-12-13T04:01:13+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man gripen efter stök på nattklubb i Trelleborg",
+        "summary": "En man i 35-årsåldern greps vid 01-tiden efter ett stökigt ingripande på en nattklubb i Trelleborg. Han misstänks nu för flera brott.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man arrested after disturbance at nightclub in Trelleborg",
+        "summary": "A man in his 35s was arrested around 01:00 after a rowdy intervention at a nightclub in Trelleborg. He is now suspected of several offences."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T04:01:15+01:00"
+      }
+    },
     {
       "id": "4297207b149a",
       "schema_version": 1,
@@ -5362,32 +5388,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T10:31:12+01:00"
-      }
-    },
-    {
-      "id": "bd7e003d642f",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/inrikes/bra-dodliga-valdet-minskar",
-      "guid": "https://www.svt.se/nyheter/inrikes/bra-dodliga-valdet-minskar",
-      "published_at": "2026-12-09T09:28:04+01:00",
-      "fetched_at": "2026-12-09T09:45:41+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Brå: Dödliga våldet minskar",
-        "summary": "Det dödliga våldet i Sverige minskade med nästan en tredjedel mellan åren 2022 till 2025. Det visar en ny rapport från Brottsförebyggande rådet, Brå.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Brå: Lethal violence decreases",
-        "summary": "Lethal violence in Sweden fell by almost a third between 2022 and 2025. This is shown by a new report from the Swedish National Council for Crime Prevention, Brå."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T09:45:58+01:00"
       }
     }
   ]
