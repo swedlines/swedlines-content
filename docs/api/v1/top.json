@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T01:01:34+01:00",
-  "count": 26,
+  "generated_at": "2026-12-13T01:16:03+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "269c823663ef",
@@ -1652,6 +1652,68 @@
           },
           "en": {
             "title": "Catalan separatist leader back in Barcelona"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b00ba5532e7a",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-13T00:24:46+01:00",
+      "last_published_at": "2026-12-13T01:05:23+01:00",
+      "lead": {
+        "id": "b00ba5532e7a",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=68e13cd4-1d83-41a0-a736-54a5e06a1e67",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=68e13cd4-1d83-41a0-a736-54a5e06a1e67",
+        "published_at": "2026-12-13T00:24:46+01:00",
+        "fetched_at": "2026-12-13T00:30:56+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Explosion vid flerfamiljshus i Malmö",
+          "summary": "Brand vid flerfamiljshus",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Explosion at apartment building in Malmö",
+          "summary": "Fire at apartment building"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T00:31:00+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "df5f5b7798b7",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/malmo/explosion-vid-flerfamiljshus-pa-soderkulla",
+          "published_at": "2026-12-13T01:05:23+01:00",
+          "sv": {
+            "title": "Explosion vid flerfamiljshus på Söderkulla"
+          },
+          "en": {
+            "title": "Explosion at Apartment Block in Söderkulla"
+          }
+        },
+        {
+          "id": "b00ba5532e7a",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=68e13cd4-1d83-41a0-a736-54a5e06a1e67",
+          "published_at": "2026-12-13T00:24:46+01:00",
+          "sv": {
+            "title": "Explosion vid flerfamiljshus i Malmö"
+          },
+          "en": {
+            "title": "Explosion at apartment building in Malmö"
           }
         }
       ]
