@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T23:46:03+01:00",
-  "count": 25,
+  "generated_at": "2026-12-14T00:01:20+01:00",
+  "count": 24,
   "stories": [
     {
       "id": "e4b042b31bbe",
@@ -491,16 +491,17 @@
     },
     {
       "id": "7fddabc45ecc",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "expressen",
         "di",
         "svd",
         "sydsvenskan",
-        "sr"
+        "sr",
+        "aftonbladet"
       ],
       "first_published_at": "2026-12-13T21:24:40+01:00",
-      "last_published_at": "2026-12-13T22:16:00+01:00",
+      "last_published_at": "2026-12-13T23:49:06+01:00",
       "lead": {
         "id": "7fddabc45ecc",
         "schema_version": 1,
@@ -528,6 +529,18 @@
         }
       },
       "items": [
+        {
+          "id": "a4aa41a666ac",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJm54O/raseri-efter-beskedet-om-slopad-indexering",
+          "published_at": "2026-12-13T23:49:06+01:00",
+          "sv": {
+            "title": "Raseri efter beskedet om slopad indexering"
+          },
+          "en": {
+            "title": "Fury after the decision to scrap indexation"
+          }
+        },
         {
           "id": "ccfc1205d3a3",
           "source": "sr",
@@ -1355,95 +1368,6 @@
           },
           "en": {
             "title": "At least one dead in bus crash in Germany"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ea0527b2e2ae",
-      "source_count": 4,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "di",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-13T11:55:25+01:00",
-      "last_published_at": "2026-12-13T11:58:34+01:00",
-      "lead": {
-        "id": "ea0527b2e2ae",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/j3BVOq/expert-om-serieexplosionen-bor-inte-kunna-ske",
-        "guid": "https://www.aftonbladet.se/nyheter/a/j3BVOq/expert-om-serieexplosionen-bor-inte-kunna-ske?utm_medium=rss",
-        "published_at": "2026-12-13T11:55:25+01:00",
-        "fetched_at": "2026-12-13T12:01:20+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/a8943000-71f3-3fa1-9b29-e104752f382b?format=auto&s=ef8d8b2d04178d644a267891fc12cfd693daa95c&w=1000",
-        "sv": {
-          "title": "Expert om serieexplosionen: Bör inte kunna ske",
-          "summary": "Kedjereaktionen av explosioner i fabriken utanför Belgrad kan tyda på att något inte lagrats eller…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Expert on the chain explosions: Should not be able to happen",
-          "summary": "The chain of explosions at the factory outside Belgrade may indicate that something was not stored or handled correctly…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-13T12:01:28+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "8a402c48aa20",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/expert-om-serieexplosionen-bor-inte-kunna-ske",
-          "published_at": "2026-12-13T11:58:34+01:00",
-          "sv": {
-            "title": "Expert om serieexplosionen: Bör inte kunna ske"
-          },
-          "en": {
-            "title": "Expert on the chain explosions: Should not be able to happen"
-          }
-        },
-        {
-          "id": "93ae84f5fef3",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/expert-om-serieexplosionen-bor-inte-kunna-ske",
-          "published_at": "2026-12-13T11:58:30+01:00",
-          "sv": {
-            "title": "Expert om serieexplosionen: Bör inte kunna ske"
-          },
-          "en": {
-            "title": "Expert on the chain explosions: Should not be able to happen"
-          }
-        },
-        {
-          "id": "5e9a63dc30f7",
-          "source": "svd",
-          "url": "https://www.svd.se/a/oMAJk0/expert-om-serieexplosionen-bor-inte-kunna-ske",
-          "published_at": "2026-12-13T11:55:26+01:00",
-          "sv": {
-            "title": "Expert om serieexplosionen: Bör inte kunna ske"
-          },
-          "en": {
-            "title": "Expert on the chain explosions: Should not be able to happen"
-          }
-        },
-        {
-          "id": "ea0527b2e2ae",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/j3BVOq/expert-om-serieexplosionen-bor-inte-kunna-ske",
-          "published_at": "2026-12-13T11:55:25+01:00",
-          "sv": {
-            "title": "Expert om serieexplosionen: Bör inte kunna ske"
-          },
-          "en": {
-            "title": "Expert on the chain explosions: Should not be able to happen"
           }
         }
       ]
