@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T06:15:56+01:00",
-  "count": 17,
+  "generated_at": "2026-12-13T06:31:04+01:00",
+  "count": 15,
   "stories": [
     {
       "id": "e4b042b31bbe",
@@ -366,86 +366,89 @@
       ]
     },
     {
-      "id": "32614e673247",
-      "source_count": 4,
+      "id": "ccb02803141a",
+      "source_count": 3,
       "sources": [
-        "svd",
-        "sr",
-        "di",
-        "dn"
+        "dn",
+        "expressen",
+        "aftonbladet"
       ],
-      "first_published_at": "2026-12-12T15:06:54+01:00",
-      "last_published_at": "2026-12-12T18:26:14+01:00",
+      "first_published_at": "2026-12-12T19:21:00+01:00",
+      "last_published_at": "2026-12-13T06:27:24+01:00",
       "lead": {
-        "id": "32614e673247",
+        "id": "ccb02803141a",
         "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81134",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81134&utm_medium=rss",
-        "published_at": "2026-12-12T15:06:54+01:00",
-        "fetched_at": "2026-12-12T15:15:46+01:00",
+        "source": "dn",
+        "url": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj",
+        "guid": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj/",
+        "published_at": "2026-12-12T19:21:00+01:00",
+        "fetched_at": "2026-12-12T19:30:58+01:00",
         "category": "world",
+        "image_url": "https://static.bonniernews.se/ba/1e717134-ff62-4692-ad51-00e27b6f59c8.jpeg?io=1&width=1000",
         "sv": {
-          "title": "Belgiens regering faller"
+          "title": "Uppgifter: Hetsigt samtal mellan Trump och Zelenskyj",
+          "summary": "Stämningen var stundtals hetsig när Trump och Zelenskyj talades vid i fredags, enligt uppgifter till Financial Times. Trump ska ha pressat Ukrainas president att resa till Moskva för samtal med Putin – samtidigt som USA fortfarande inte har godkänt de luftvärn som borde ha skickats för flera…",
+          "summary_origin": "truncated"
         },
         "en": {
-          "title": "Belgium's government collapses"
+          "title": "Reports: Heated conversation between Trump and Zelenskyy",
+          "summary": "The mood was at times heated when Trump and Zelenskyy spoke on Friday, according to reports to the Financial Times. Trump is said to have pressed Ukraine's president to travel to Moscow for talks with Putin, while the US still has not approved the air defence systems that should have been sent for several…"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T15:15:53+01:00"
+          "translated_at": "2026-12-12T19:31:05+01:00"
         }
       },
       "items": [
         {
-          "id": "5ab8502a5712",
+          "id": "a1996bb27a34",
+          "source": "expressen",
+          "url": "https://www.expressen.se/tv/nyheter/varlden/trump-pressar-zelenskyj-han-maste",
+          "published_at": "2026-12-13T06:27:24+01:00",
+          "sv": {
+            "title": "Storlekshånar Zelenskyj"
+          },
+          "en": {
+            "title": "Trump mocks Zelenskyy's size"
+          }
+        },
+        {
+          "id": "f773c5596d53",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/nLA57Q/telefonbrak-mellan-trump-och-zelenskyj-ak-till-moskva",
+          "published_at": "2026-12-12T22:52:40+01:00",
+          "sv": {
+            "title": "Telefonbråk mellan Trump och Zelenskyj: ”Åk till Moskva”"
+          },
+          "en": {
+            "title": "Phone row between Trump and Zelenskyy: \"Go to Moscow\""
+          }
+        },
+        {
+          "id": "c4e0338444a1",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/trump-skallde-ut-zelenskyj-igen",
+          "published_at": "2026-12-12T21:47:38+01:00",
+          "sv": {
+            "title": "Trump skällde ut Zelenskyj – igen"
+          },
+          "en": {
+            "title": "Trump shouted down Zelenskyy – again"
+          }
+        },
+        {
+          "id": "ccb02803141a",
           "source": "dn",
-          "url": "https://www.dn.se/varlden/sigrid-melchior-belgiens-regering-har-fallit-men-rakna-inte-ut-underbarnet-de-wever",
-          "published_at": "2026-12-12T18:26:14+01:00",
+          "url": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj",
+          "published_at": "2026-12-12T19:21:00+01:00",
           "sv": {
-            "title": "Sigrid Melchior: Belgiens regering har fallit – men räkna inte ut underbarnet De Wever"
+            "title": "Uppgifter: Hetsigt samtal mellan Trump och Zelenskyj"
           },
           "en": {
-            "title": "Sigrid Melchior: Belgium's government has fallen – but don't write off wunderkind De Wever"
-          }
-        },
-        {
-          "id": "f04c4e6f3734",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/belgiens-premiarminister-avgar-BT7_P",
-          "published_at": "2026-12-12T15:28:13+01:00",
-          "sv": {
-            "title": "Belgiens premiärminister avgår"
-          },
-          "en": {
-            "title": "Belgium's prime minister resigns"
-          }
-        },
-        {
-          "id": "bcc19beb0752",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9361551",
-          "published_at": "2026-12-12T15:11:00+01:00",
-          "sv": {
-            "title": "Belgiens premiärminister avgår efter regeringskris"
-          },
-          "en": {
-            "title": "Belgium's prime minister resigns after government crisis"
-          }
-        },
-        {
-          "id": "32614e673247",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81134",
-          "published_at": "2026-12-12T15:06:54+01:00",
-          "sv": {
-            "title": "Belgiens regering faller"
-          },
-          "en": {
-            "title": "Belgium's government collapses"
+            "title": "Reports: Heated conversation between Trump and Zelenskyy"
           }
         }
       ]
@@ -522,82 +525,6 @@
           },
           "en": {
             "title": "Trump: Putin to take part in G20 digitally"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ccb02803141a",
-      "source_count": 3,
-      "sources": [
-        "dn",
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-12T19:21:00+01:00",
-      "last_published_at": "2026-12-12T22:52:40+01:00",
-      "lead": {
-        "id": "ccb02803141a",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj",
-        "guid": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj/",
-        "published_at": "2026-12-12T19:21:00+01:00",
-        "fetched_at": "2026-12-12T19:30:58+01:00",
-        "category": "world",
-        "image_url": "https://static.bonniernews.se/ba/1e717134-ff62-4692-ad51-00e27b6f59c8.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Uppgifter: Hetsigt samtal mellan Trump och Zelenskyj",
-          "summary": "Stämningen var stundtals hetsig när Trump och Zelenskyj talades vid i fredags, enligt uppgifter till Financial Times. Trump ska ha pressat Ukrainas president att resa till Moskva för samtal med Putin – samtidigt som USA fortfarande inte har godkänt de luftvärn som borde ha skickats för flera…",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Reports: Heated conversation between Trump and Zelenskyy",
-          "summary": "The mood was at times heated when Trump and Zelenskyy spoke on Friday, according to reports to the Financial Times. Trump is said to have pressed Ukraine's president to travel to Moscow for talks with Putin, while the US still has not approved the air defence systems that should have been sent for several…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T19:31:05+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f773c5596d53",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLA57Q/telefonbrak-mellan-trump-och-zelenskyj-ak-till-moskva",
-          "published_at": "2026-12-12T22:52:40+01:00",
-          "sv": {
-            "title": "Telefonbråk mellan Trump och Zelenskyj: ”Åk till Moskva”"
-          },
-          "en": {
-            "title": "Phone row between Trump and Zelenskyy: \"Go to Moscow\""
-          }
-        },
-        {
-          "id": "c4e0338444a1",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/trump-skallde-ut-zelenskyj-igen",
-          "published_at": "2026-12-12T21:47:38+01:00",
-          "sv": {
-            "title": "Trump skällde ut Zelenskyj – igen"
-          },
-          "en": {
-            "title": "Trump shouted down Zelenskyy – again"
-          }
-        },
-        {
-          "id": "ccb02803141a",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj",
-          "published_at": "2026-12-12T19:21:00+01:00",
-          "sv": {
-            "title": "Uppgifter: Hetsigt samtal mellan Trump och Zelenskyj"
-          },
-          "en": {
-            "title": "Reports: Heated conversation between Trump and Zelenskyy"
           }
         }
       ]
@@ -1294,69 +1221,6 @@
           },
           "en": {
             "title": "Linn Svahn makes history – passes Stina Nilsson"
-          }
-        }
-      ]
-    },
-    {
-      "id": "82e968a2d913",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svt"
-      ],
-      "first_published_at": "2026-12-12T07:29:56+01:00",
-      "last_published_at": "2026-12-12T18:29:14+01:00",
-      "lead": {
-        "id": "82e968a2d913",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/536Pqe/kraftig-explosion-i-industrianlaggning",
-        "guid": "https://www.aftonbladet.se/nyheter/a/536Pqe/kraftig-explosion-i-industrianlaggning?utm_medium=rss",
-        "published_at": "2026-12-12T07:29:56+01:00",
-        "fetched_at": "2026-12-12T09:01:13+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/1847054f-53af-3fe1-8587-6e78822c1aab?format=auto&s=8088b12fe43b04228ae9d1f7fefe1f56ca99dfff&w=1000",
-        "sv": {
-          "title": "Kraftig explosion i industrianläggning",
-          "summary": "Över 700 skadade",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Powerful explosion at industrial plant",
-          "summary": "Over 700 injured"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T09:01:20+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f24933cec1ea",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/experten-om-explosionen-borde-aldrig-ha-hant",
-          "published_at": "2026-12-12T18:29:14+01:00",
-          "sv": {
-            "title": "Experten om explosionen: ”Borde aldrig ha hänt”"
-          },
-          "en": {
-            "title": "Expert on the explosion: ”Should never have happened”"
-          }
-        },
-        {
-          "id": "82e968a2d913",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/536Pqe/kraftig-explosion-i-industrianlaggning",
-          "published_at": "2026-12-12T07:29:56+01:00",
-          "sv": {
-            "title": "Kraftig explosion i industrianläggning"
-          },
-          "en": {
-            "title": "Powerful explosion at industrial plant"
           }
         }
       ]
