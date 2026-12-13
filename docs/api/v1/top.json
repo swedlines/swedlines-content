@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T11:45:50+01:00",
-  "count": 20,
+  "generated_at": "2026-12-13T12:01:35+01:00",
+  "count": 21,
   "stories": [
     {
       "id": "e4b042b31bbe",
@@ -16,7 +16,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-12T14:40:27+01:00",
-      "last_published_at": "2026-12-13T10:35:09+01:00",
+      "last_published_at": "2026-12-13T11:55:51+01:00",
       "lead": {
         "id": "e4b042b31bbe",
         "schema_version": 1,
@@ -45,6 +45,18 @@
         }
       },
       "items": [
+        {
+          "id": "36a4da3b51f6",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/baric-tomt-efter-katastrofen-jag-har-ingenting-kvar",
+          "published_at": "2026-12-13T11:55:51+01:00",
+          "sv": {
+            "title": "Barič tömt efter katastrofen: ”Jag har ingenting kvar”"
+          },
+          "en": {
+            "title": "Barič emptied after the disaster: \"I have nothing left\""
+          }
+        },
         {
           "id": "1176fd3a9100",
           "source": "expressen",
@@ -410,6 +422,95 @@
           },
           "en": {
             "title": "Trump: Putin to take part in G20 digitally"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ea0527b2e2ae",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "di",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-13T11:55:25+01:00",
+      "last_published_at": "2026-12-13T11:58:34+01:00",
+      "lead": {
+        "id": "ea0527b2e2ae",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/j3BVOq/expert-om-serieexplosionen-bor-inte-kunna-ske",
+        "guid": "https://www.aftonbladet.se/nyheter/a/j3BVOq/expert-om-serieexplosionen-bor-inte-kunna-ske?utm_medium=rss",
+        "published_at": "2026-12-13T11:55:25+01:00",
+        "fetched_at": "2026-12-13T12:01:20+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/a8943000-71f3-3fa1-9b29-e104752f382b?format=auto&s=ef8d8b2d04178d644a267891fc12cfd693daa95c&w=1000",
+        "sv": {
+          "title": "Expert om serieexplosionen: Bör inte kunna ske",
+          "summary": "Kedjereaktionen av explosioner i fabriken utanför Belgrad kan tyda på att något inte lagrats eller…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Expert on the chain explosions: Should not be able to happen",
+          "summary": "The chain of explosions at the factory outside Belgrade may indicate that something was not stored or handled correctly…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T12:01:28+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8a402c48aa20",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/expert-om-serieexplosionen-bor-inte-kunna-ske",
+          "published_at": "2026-12-13T11:58:34+01:00",
+          "sv": {
+            "title": "Expert om serieexplosionen: Bör inte kunna ske"
+          },
+          "en": {
+            "title": "Expert on the chain explosions: Should not be able to happen"
+          }
+        },
+        {
+          "id": "93ae84f5fef3",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/expert-om-serieexplosionen-bor-inte-kunna-ske",
+          "published_at": "2026-12-13T11:58:30+01:00",
+          "sv": {
+            "title": "Expert om serieexplosionen: Bör inte kunna ske"
+          },
+          "en": {
+            "title": "Expert on the chain explosions: Should not be able to happen"
+          }
+        },
+        {
+          "id": "5e9a63dc30f7",
+          "source": "svd",
+          "url": "https://www.svd.se/a/oMAJk0/expert-om-serieexplosionen-bor-inte-kunna-ske",
+          "published_at": "2026-12-13T11:55:26+01:00",
+          "sv": {
+            "title": "Expert om serieexplosionen: Bör inte kunna ske"
+          },
+          "en": {
+            "title": "Expert on the chain explosions: Should not be able to happen"
+          }
+        },
+        {
+          "id": "ea0527b2e2ae",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/j3BVOq/expert-om-serieexplosionen-bor-inte-kunna-ske",
+          "published_at": "2026-12-13T11:55:25+01:00",
+          "sv": {
+            "title": "Expert om serieexplosionen: Bör inte kunna ske"
+          },
+          "en": {
+            "title": "Expert on the chain explosions: Should not be able to happen"
           }
         }
       ]
