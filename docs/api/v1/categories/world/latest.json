@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-13T11:01:30+01:00",
+  "generated_at": "2026-12-13T11:15:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "aace70dd570e",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9361667",
+      "guid": "rss:sr.se/article/9361667",
+      "published_at": "2026-12-13T11:01:00+01:00",
+      "fetched_at": "2026-12-13T11:15:44+01:00",
+      "category": "world",
+      "sv": {
+        "title": "På plats i Serbien efter explosionerna: ”Ett land i chock”",
+        "summary": "Minst 13 personer omkom och nära 1 800 skadades när en rad explosioner inträffade på en sprängmedelsfabrik strax utanför Serbiens huvudstad Belgrad igår.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "On the ground in Serbia after the explosions: \"A country in shock\"",
+        "summary": "At least 13 people died and nearly 1,800 were injured when a series of explosions hit an explosives factory just outside Serbia's capital Belgrade yesterday."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T11:15:52+01:00"
+      }
+    },
     {
       "id": "5d32a67ca3b2",
       "schema_version": 1,
@@ -5339,32 +5365,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-11T15:01:21+01:00"
-      }
-    },
-    {
-      "id": "8cca10e1a211",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5439d30d-fa68-40dc-bac7-2f2a25223484",
-      "published_at": "2026-12-11T14:36:49+01:00",
-      "fetched_at": "2026-12-11T14:45:43+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Misstänkt terrorattack i Kiev",
-        "summary": "Bil exploderade – general en av flera döda",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Suspected terror attack in Kyiv",
-        "summary": "Car explodes – general among several dead"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-11T14:45:49+01:00"
       }
     }
   ]
