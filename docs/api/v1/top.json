@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:15:54+01:00",
+  "generated_at": "2026-12-13T10:31:09+01:00",
   "count": 16,
   "stories": [
     {
@@ -503,6 +503,82 @@
       ]
     },
     {
+      "id": "1ef99f86adb8",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-13T10:10:17+01:00",
+      "last_published_at": "2026-12-13T10:27:30+01:00",
+      "lead": {
+        "id": "1ef99f86adb8",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/dJlgwB/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar",
+        "guid": "https://www.svd.se/a/dJlgwB/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar?utm_medium=rss",
+        "published_at": "2026-12-13T10:10:17+01:00",
+        "fetched_at": "2026-12-13T10:15:42+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/2d93418b-a920-33ca-8e80-d9712ad57999?format=auto&s=5c533abad7203079b3409c10174a551efaec6367&w=1000",
+        "sv": {
+          "title": "Inför räntebeskedet: Räkna med dyrare lån nästa år",
+          "summary": "Det blir dyrare att låna nästa år, om man för tro proffsen. Riksbanken – som gjorde sin första…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ahead of the rate decision: Expect more expensive loans next year",
+          "summary": "Borrowing is set to become more expensive next year, if experts are to be believed. The Riksbank – which made its first…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T10:15:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3e258c33da44",
+          "source": "dn",
+          "url": "https://www.dn.se/ekonomi/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar",
+          "published_at": "2026-12-13T10:27:30+01:00",
+          "sv": {
+            "title": "Inför räntebeskedet: Räkna med dyrare lån nästa år"
+          },
+          "en": {
+            "title": "Ahead of the rate decision: Expect more expensive loans next year"
+          }
+        },
+        {
+          "id": "d4fc874eed35",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar",
+          "published_at": "2026-12-13T10:13:05+01:00",
+          "sv": {
+            "title": "Inför räntebeskedet: Räkna med dyrare lån nästa år"
+          },
+          "en": {
+            "title": "Ahead of the rate decision: Expect more expensive loans next year"
+          }
+        },
+        {
+          "id": "1ef99f86adb8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJlgwB/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar",
+          "published_at": "2026-12-13T10:10:17+01:00",
+          "sv": {
+            "title": "Inför räntebeskedet: Räkna med dyrare lån nästa år"
+          },
+          "en": {
+            "title": "Ahead of the rate decision: Expect more expensive loans next year"
+          }
+        }
+      ]
+    },
+    {
       "id": "e3be607312e5",
       "source_count": 3,
       "sources": [
@@ -738,69 +814,6 @@
           },
           "en": {
             "title": "Reports: Heated conversation between Trump and Zelenskyy"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1ef99f86adb8",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-13T10:10:17+01:00",
-      "last_published_at": "2026-12-13T10:13:05+01:00",
-      "lead": {
-        "id": "1ef99f86adb8",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/dJlgwB/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar",
-        "guid": "https://www.svd.se/a/dJlgwB/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar?utm_medium=rss",
-        "published_at": "2026-12-13T10:10:17+01:00",
-        "fetched_at": "2026-12-13T10:15:42+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/2d93418b-a920-33ca-8e80-d9712ad57999?format=auto&s=5c533abad7203079b3409c10174a551efaec6367&w=1000",
-        "sv": {
-          "title": "Inför räntebeskedet: Räkna med dyrare lån nästa år",
-          "summary": "Det blir dyrare att låna nästa år, om man för tro proffsen. Riksbanken – som gjorde sin första…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ahead of the rate decision: Expect more expensive loans next year",
-          "summary": "Borrowing is set to become more expensive next year, if experts are to be believed. The Riksbank – which made its first…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-13T10:15:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d4fc874eed35",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar",
-          "published_at": "2026-12-13T10:13:05+01:00",
-          "sv": {
-            "title": "Inför räntebeskedet: Räkna med dyrare lån nästa år"
-          },
-          "en": {
-            "title": "Ahead of the rate decision: Expect more expensive loans next year"
-          }
-        },
-        {
-          "id": "1ef99f86adb8",
-          "source": "svd",
-          "url": "https://www.svd.se/a/dJlgwB/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar",
-          "published_at": "2026-12-13T10:10:17+01:00",
-          "sv": {
-            "title": "Inför räntebeskedet: Räkna med dyrare lån nästa år"
-          },
-          "en": {
-            "title": "Ahead of the rate decision: Expect more expensive loans next year"
           }
         }
       ]
