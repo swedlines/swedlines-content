@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-13T22:31:09+01:00",
+  "generated_at": "2026-12-13T22:45:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "30bcf09432aa",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/nakna-kvinnans-panikslagna-ord",
+      "guid": "https://www.expressen.se/nyheter/varlden/nakna-kvinnans-panikslagna-ord/",
+      "published_at": "2026-12-13T22:39:59+01:00",
+      "fetched_at": "2026-12-13T22:45:43+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Nakna kvinnans panikslagna ord",
+        "summary": "Den unga kvinnan ”var helt naken” när hon rusade in i Lonell Williams hus. Kvinnans panikslagna ord blev början på att nysta upp en omfattande mordgåta: – Jag tror att han jagar mig.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The naked woman's panicked words",
+        "summary": "The young woman \"was completely naked\" when she rushed into Lonell Williams' house. The woman's panicked words became the start of unravelling a far-reaching murder mystery: – I think he is hunting me."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T22:45:49+01:00"
+      }
+    },
     {
       "id": "b1c4432fad67",
       "schema_version": 1,
@@ -5391,33 +5417,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T16:01:33+01:00"
-      }
-    },
-    {
-      "id": "6071777f4d36",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/uppgifter-pastar-att-han-ville-bjuda-ebba-busch-pa-bakverk",
-      "guid": "https://www.dn.se/sverige/uppgifter-pastar-att-han-ville-bjuda-ebba-busch-pa-bakverk/",
-      "published_at": "2026-12-09T15:38:49+01:00",
-      "fetched_at": "2026-12-09T15:45:49+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/ea165011-07b9-4adf-a257-33e388f5e709.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Uppgifter: Påstår att han ville bjuda Ebba Busch på bakverk",
-        "summary": "Mannen som misstänks ha tagit sig in hos utrikesminister Ebba Busch (KD) har en historik av psykisk ohälsa och påstod att han ville bjuda på bakverk, enligt uppgifter till DN.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Reports: Claims he wanted to offer Ebba Busch pastries",
-        "summary": "The man suspected of having gained access to Foreign Minister Ebba Busch (KD) has a history of mental health problems and claimed he wanted to offer pastries, according to information given to DN."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T15:45:56+01:00"
       }
     }
   ]

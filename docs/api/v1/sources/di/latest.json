@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-13T22:31:09+01:00",
+  "generated_at": "2026-12-13T22:45:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5eff00f5478b",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/kallor-eisenkot-till-trump-i-florida",
+      "guid": "014f3d82-e131-4028-bc18-017c73a2f24e",
+      "published_at": "2026-12-13T22:34:14+01:00",
+      "fetched_at": "2026-12-13T22:45:44+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/eb0feb8e-0598-4d7b-915e-515d4c47f369.jpeg?width=600",
+      "sv": {
+        "title": "Källor: Eisenkot till Trump i Florida",
+        "summary": "USA:s president Donald Trump har bjudit in Israels nya premiärminister Gadi Eisenkot till presidentens boende i Mar-a-Lago i Florida, uppger två källor med insyn.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Sources: Eisenkot to Trump in Florida",
+        "summary": "US President Donald Trump has invited Israel's new prime minister Gadi Eisenkot to the president's residence at Mar-a-Lago in Florida, according to two sources with insight into the matter."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T22:45:49+01:00"
+      }
+    },
     {
       "id": "67748e7f8da1",
       "schema_version": 1,
@@ -5325,33 +5352,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T21:31:15+01:00"
-      }
-    },
-    {
-      "id": "3d17e92af299",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/trump-skyller-borsfallet-pa-galna-fed",
-      "guid": "e2dc8075-f60f-4e13-b501-73336e2b18c4",
-      "published_at": "2026-12-10T20:41:01+01:00",
-      "fetched_at": "2026-12-10T20:45:50+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/058f9ce8-7d85-4840-b9a1-9b2066189b51.jpeg?width=600",
-      "sv": {
-        "title": "Trump skyller börsfallet på ”galna” Fed",
-        "summary": "USA:s president Donald Trump skyller torsdagens breda börsnedgångar på den amerikanska centralbanken Federals Reserves räntehöjning.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trump blames stock market slump on \"crazy\" Fed",
-        "summary": "US President Donald Trump blames Thursday's broad stock market declines on the US central bank, the Federal Reserve's, interest rate hike."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T20:45:54+01:00"
       }
     }
   ]

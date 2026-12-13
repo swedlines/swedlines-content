@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:31:09+01:00",
+  "generated_at": "2026-12-13T22:45:52+01:00",
   "count": 26,
   "stories": [
     {
@@ -1561,6 +1561,78 @@
       ]
     },
     {
+      "id": "68348f0cdec9",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-13T18:48:02+01:00",
+      "last_published_at": "2026-12-13T22:34:14+01:00",
+      "lead": {
+        "id": "68348f0cdec9",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81156",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81156&utm_medium=rss",
+        "published_at": "2026-12-13T18:48:02+01:00",
+        "fetched_at": "2026-12-13T19:01:21+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Israels nya premiärminister planerar Trump-besök"
+        },
+        "en": {
+          "title": "Israel's new prime minister plans Trump visit"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T19:01:29+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "5eff00f5478b",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/kallor-eisenkot-till-trump-i-florida",
+          "published_at": "2026-12-13T22:34:14+01:00",
+          "sv": {
+            "title": "Källor: Eisenkot till Trump i Florida"
+          },
+          "en": {
+            "title": "Sources: Eisenkot to Trump in Florida"
+          }
+        },
+        {
+          "id": "bc1c18d7b884",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Lo1p5p/kallor-eisenkot-till-trump-i-florida",
+          "published_at": "2026-12-13T21:55:33+01:00",
+          "sv": {
+            "title": "Källor: Eisenkot till Trump i Florida"
+          },
+          "en": {
+            "title": "Sources: Eisenkot to Trump in Florida"
+          }
+        },
+        {
+          "id": "68348f0cdec9",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81156",
+          "published_at": "2026-12-13T18:48:02+01:00",
+          "sv": {
+            "title": "Israels nya premiärminister planerar Trump-besök"
+          },
+          "en": {
+            "title": "Israel's new prime minister plans Trump visit"
+          }
+        }
+      ]
+    },
+    {
       "id": "cc2da99de65c",
       "source_count": 3,
       "sources": [
@@ -1769,65 +1841,6 @@
           },
           "en": {
             "title": "NYT: Serbian military equipment has been resold to Ukraine"
-          }
-        }
-      ]
-    },
-    {
-      "id": "68348f0cdec9",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-13T18:48:02+01:00",
-      "last_published_at": "2026-12-13T21:55:33+01:00",
-      "lead": {
-        "id": "68348f0cdec9",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81156",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81156&utm_medium=rss",
-        "published_at": "2026-12-13T18:48:02+01:00",
-        "fetched_at": "2026-12-13T19:01:21+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Israels nya premiärminister planerar Trump-besök"
-        },
-        "en": {
-          "title": "Israel's new prime minister plans Trump visit"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-13T19:01:29+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "bc1c18d7b884",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Lo1p5p/kallor-eisenkot-till-trump-i-florida",
-          "published_at": "2026-12-13T21:55:33+01:00",
-          "sv": {
-            "title": "Källor: Eisenkot till Trump i Florida"
-          },
-          "en": {
-            "title": "Sources: Eisenkot to Trump in Florida"
-          }
-        },
-        {
-          "id": "68348f0cdec9",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81156",
-          "published_at": "2026-12-13T18:48:02+01:00",
-          "sv": {
-            "title": "Israels nya premiärminister planerar Trump-besök"
-          },
-          "en": {
-            "title": "Israel's new prime minister plans Trump visit"
           }
         }
       ]
