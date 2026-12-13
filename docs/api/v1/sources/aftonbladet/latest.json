@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-13T14:15:53+01:00",
+  "generated_at": "2026-12-13T14:45:57+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3b4f0709e775",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/412341",
+      "guid": "https://tv.aftonbladet.se/video/412341?utm_medium=rss",
+      "published_at": "2026-12-13T14:38:36+01:00",
+      "fetched_at": "2026-12-13T14:45:51+01:00",
+      "category": "sweden",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/1d2dee6bdf3a7659938ddf7472e01eac.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Då ska du skippa julfirandet",
+        "summary": "Smittspridningen ökar: “Full fart”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Then you should skip the Christmas celebrations",
+        "summary": "Infection spread is increasing: “Full speed”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T14:45:56+01:00"
+      }
+    },
     {
       "id": "42389277a549",
       "schema_version": 1,
@@ -5347,33 +5374,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T15:01:34+01:00"
-      }
-    },
-    {
-      "id": "98c8ced55105",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/GPaVOJ/centerpartiet-rostade-nej-till-egna-bistandskravet-till-unrwa",
-      "guid": "https://www.aftonbladet.se/nyheter/a/GPaVOJ/centerpartiet-rostade-nej-till-egna-bistandskravet-till-unrwa?utm_medium=rss",
-      "published_at": "2026-12-10T14:42:53+01:00",
-      "fetched_at": "2026-12-10T14:45:47+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/d7becefc-d106-3934-8a41-0a4878384595?format=auto&s=6faa8d92fae5f61b2b10f6fade0d10f2d9b0044f&w=1000",
-      "sv": {
-        "title": "Centerpartiet röstade nej till egna biståndskravet: ”Sorgligt”",
-        "summary": "Svängde om bistånd ✓ ”Faller isär”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Centre Party voted against its own aid requirement: \"Sad\"",
-        "summary": "Changed its mind on aid ✓ \"Falling apart\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T14:45:55+01:00"
       }
     }
   ]

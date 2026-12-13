@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-13T14:31:08+01:00",
+  "generated_at": "2026-12-13T14:45:57+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3b4f0709e775",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/412341",
+      "guid": "https://tv.aftonbladet.se/video/412341?utm_medium=rss",
+      "published_at": "2026-12-13T14:38:36+01:00",
+      "fetched_at": "2026-12-13T14:45:51+01:00",
+      "category": "sweden",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/1d2dee6bdf3a7659938ddf7472e01eac.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Då ska du skippa julfirandet",
+        "summary": "Smittspridningen ökar: “Full fart”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Then you should skip the Christmas celebrations",
+        "summary": "Infection spread is increasing: “Full speed”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T14:45:56+01:00"
+      }
+    },
     {
       "id": "d116e7126127",
       "schema_version": 1,
@@ -5424,33 +5451,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-13T03:31:06+01:00"
-      }
-    },
-    {
-      "id": "4be96ede2407",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/pMAJqE/trump-putin-deltar-pa-g20-digitalt",
-      "guid": "https://www.aftonbladet.se/nyheter/a/pMAJqE/trump-putin-deltar-pa-g20-digitalt?utm_medium=rss",
-      "published_at": "2026-12-13T03:10:07+01:00",
-      "fetched_at": "2026-12-13T03:15:44+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/5e881361-3e0e-3679-9e1d-9186f38dba70?format=auto&s=4b2f9d2a8e463c76bc41a89110a641a3e9915018&w=1000",
-      "sv": {
-        "title": "Trump: Putin deltar på G20 digitalt",
-        "summary": "Rysslands president Vladimir Putin kommer att delta på G20-toppmötet trots allt – men…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trump: Putin to take part in G20 digitally",
-        "summary": "Russian President Vladimir Putin will take part in the G20 summit after all – but…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T03:15:49+01:00"
       }
     }
   ]
