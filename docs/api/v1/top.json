@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:01:32+01:00",
-  "count": 26,
+  "generated_at": "2026-12-13T19:15:56+01:00",
+  "count": 25,
   "stories": [
     {
       "id": "e4b042b31bbe",
@@ -463,7 +463,7 @@
         "aftonbladet"
       ],
       "first_published_at": "2026-12-13T10:57:02+01:00",
-      "last_published_at": "2026-12-13T18:49:05+01:00",
+      "last_published_at": "2026-12-13T19:13:13+01:00",
       "lead": {
         "id": "5d32a67ca3b2",
         "schema_version": 1,
@@ -492,6 +492,18 @@
         }
       },
       "items": [
+        {
+          "id": "3ed608ab52fb",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81157",
+          "published_at": "2026-12-13T19:13:13+01:00",
+          "sv": {
+            "title": "Ytterligare en död efter explosioner i Serbien"
+          },
+          "en": {
+            "title": "Another dead after explosions in Serbia"
+          }
+        },
         {
           "id": "0cc4bc1dd4b0",
           "source": "aftonbladet",
@@ -2298,69 +2310,6 @@
           },
           "en": {
             "title": "Suspected attempted murder in Malmö"
-          }
-        }
-      ]
-    },
-    {
-      "id": "98e287111958",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-13T07:11:46+01:00",
-      "last_published_at": "2026-12-13T07:11:47+01:00",
-      "lead": {
-        "id": "98e287111958",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/ezK2la/sa-gor-frivilliga-skraprum-till-skyddsrum",
-        "guid": "https://www.aftonbladet.se/nyheter/a/ezK2la/sa-gor-frivilliga-skraprum-till-skyddsrum?utm_medium=rss",
-        "published_at": "2026-12-13T07:11:46+01:00",
-        "fetched_at": "2026-12-13T07:15:40+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/abfa0542-dfe1-3d5a-a44e-b2d63cc4da9c?format=auto&s=443622eb7525e5f3b9ab0ccfffb3c0aea9ef17c4&w=1000",
-        "sv": {
-          "title": "Så gör frivilliga skräprum till skyddsrum",
-          "summary": "Cyklar, barnvagnar och bråte – det är mycket som ska ut ur ett skyddsrum innan det kan användas.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "How volunteers turn junk rooms into bomb shelters",
-          "summary": "Bicycles, prams and clutter – a lot has to be removed from a bomb shelter before it can be used."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-13T07:15:46+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2c5e65f0bc68",
-          "source": "svd",
-          "url": "https://www.svd.se/a/g3WVXL/sa-gor-frivilliga-skraprum-till-skyddsrum",
-          "published_at": "2026-12-13T07:11:47+01:00",
-          "sv": {
-            "title": "Så gör frivilliga skräprum till skyddsrum"
-          },
-          "en": {
-            "title": "How volunteers turn junk rooms into bomb shelters"
-          }
-        },
-        {
-          "id": "98e287111958",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/ezK2la/sa-gor-frivilliga-skraprum-till-skyddsrum",
-          "published_at": "2026-12-13T07:11:46+01:00",
-          "sv": {
-            "title": "Så gör frivilliga skräprum till skyddsrum"
-          },
-          "en": {
-            "title": "How volunteers turn junk rooms into bomb shelters"
           }
         }
       ]
