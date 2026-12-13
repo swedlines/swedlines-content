@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:45:48+01:00",
+  "generated_at": "2026-12-13T10:15:54+01:00",
   "count": 16,
   "stories": [
     {
@@ -743,6 +743,69 @@
       ]
     },
     {
+      "id": "1ef99f86adb8",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-13T10:10:17+01:00",
+      "last_published_at": "2026-12-13T10:13:05+01:00",
+      "lead": {
+        "id": "1ef99f86adb8",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/dJlgwB/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar",
+        "guid": "https://www.svd.se/a/dJlgwB/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar?utm_medium=rss",
+        "published_at": "2026-12-13T10:10:17+01:00",
+        "fetched_at": "2026-12-13T10:15:42+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/2d93418b-a920-33ca-8e80-d9712ad57999?format=auto&s=5c533abad7203079b3409c10174a551efaec6367&w=1000",
+        "sv": {
+          "title": "Inför räntebeskedet: Räkna med dyrare lån nästa år",
+          "summary": "Det blir dyrare att låna nästa år, om man för tro proffsen. Riksbanken – som gjorde sin första…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ahead of the rate decision: Expect more expensive loans next year",
+          "summary": "Borrowing is set to become more expensive next year, if experts are to be believed. The Riksbank – which made its first…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T10:15:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d4fc874eed35",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar",
+          "published_at": "2026-12-13T10:13:05+01:00",
+          "sv": {
+            "title": "Inför räntebeskedet: Räkna med dyrare lån nästa år"
+          },
+          "en": {
+            "title": "Ahead of the rate decision: Expect more expensive loans next year"
+          }
+        },
+        {
+          "id": "1ef99f86adb8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJlgwB/infor-rantebeskedet-rakna-med-dyrare-lan-nasta-ar",
+          "published_at": "2026-12-13T10:10:17+01:00",
+          "sv": {
+            "title": "Inför räntebeskedet: Räkna med dyrare lån nästa år"
+          },
+          "en": {
+            "title": "Ahead of the rate decision: Expect more expensive loans next year"
+          }
+        }
+      ]
+    },
+    {
       "id": "950b31e65eb2",
       "source_count": 2,
       "sources": [
@@ -1314,80 +1377,6 @@
           },
           "en": {
             "title": "Explosion at apartment building in Malmö"
-          }
-        }
-      ]
-    },
-    {
-      "id": "06de8589a62c",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-12T20:53:01+01:00",
-      "last_published_at": "2026-12-12T22:09:04+01:00",
-      "lead": {
-        "id": "06de8589a62c",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/akademibokhandeln-och-bokus-utsatta-for-dataintrang",
-        "guid": "9a730c90-3494-4cb4-847c-2e1de1de8745",
-        "published_at": "2026-12-12T20:53:01+01:00",
-        "fetched_at": "2026-12-12T21:01:12+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Akademibokhandeln och Bokus utsatta för dataintrång",
-          "summary": "Bokusgruppens dotterbolag, Akademibokhandeln och Bokus, har utsatts för ett dataintrång där en obehörig aktör kommit åt personuppgifter om kunder, medarbetare och leverantörer. Det skriver bokhandelsbolaget i ett pressmeddelande.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Akademibokhandeln and Bokus hit by data breach",
-          "summary": "Bokus Group's subsidiaries, Akademibokhandeln and Bokus, have been hit by a data breach in which an unauthorised party gained access to personal data about customers, employees and suppliers. The bookseller writes in a press release."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T21:01:18+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "864e0bf09cb3",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/dataintrang-mot-akademibokhandeln-och-bokus",
-          "published_at": "2026-12-12T22:09:04+01:00",
-          "sv": {
-            "title": "Dataintrång mot Akademibokhandeln och Bokus"
-          },
-          "en": {
-            "title": "Data breach at Akademibokhandeln and Bokus"
-          }
-        },
-        {
-          "id": "0d1277f2fef1",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/dataintrang-mot-akademibokhandeln-och-bokus",
-          "published_at": "2026-12-12T22:06:30+01:00",
-          "sv": {
-            "title": "Dataintrång mot Akademibokhandeln och Bokus"
-          },
-          "en": {
-            "title": "Data breach at Akademibokhandeln and Bokus"
-          }
-        },
-        {
-          "id": "06de8589a62c",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/akademibokhandeln-och-bokus-utsatta-for-dataintrang",
-          "published_at": "2026-12-12T20:53:01+01:00",
-          "sv": {
-            "title": "Akademibokhandeln och Bokus utsatta för dataintrång"
-          },
-          "en": {
-            "title": "Akademibokhandeln and Bokus hit by data breach"
           }
         }
       ]
