@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:15:53+01:00",
+  "generated_at": "2026-12-13T18:31:17+01:00",
   "count": 25,
   "stories": [
     {
@@ -1285,6 +1285,82 @@
       ]
     },
     {
+      "id": "b4a1be02112d",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-13T18:06:27+01:00",
+      "last_published_at": "2026-12-13T18:21:30+01:00",
+      "lead": {
+        "id": "b4a1be02112d",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/QrmpeP/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
+        "guid": "https://www.aftonbladet.se/nyheter/a/QrmpeP/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste?utm_medium=rss",
+        "published_at": "2026-12-13T18:06:27+01:00",
+        "fetched_at": "2026-12-13T18:15:44+01:00",
+        "category": "science_tech",
+        "image_url": "https://akamai.vgc.no/v2/images/a2e6414d-5655-3706-b79f-fca9923c7871?format=auto&s=01921cd2fc737a034dc52c213c640f8f9b0039df&w=1000",
+        "sv": {
+          "title": "Nya fynd på havsbotten där Vasaskeppet förliste",
+          "summary": "Med avancerad teknik har nya upptäckter gjorts på platsen där Vasaskeppet förliste för snart 400 år…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New finds on the seabed where the Vasa sank",
+          "summary": "Using advanced technology, new discoveries have been made at the site where the Vasa sank almost 400 years ago…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T18:15:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3b1edf959ba2",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
+          "published_at": "2026-12-13T18:21:30+01:00",
+          "sv": {
+            "title": "Nya fynd på havsbotten där Vasaskeppet förliste"
+          },
+          "en": {
+            "title": "New finds on the seabed where the Vasa sank"
+          }
+        },
+        {
+          "id": "087002a9b1fa",
+          "source": "svd",
+          "url": "https://www.svd.se/a/vkAERw/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
+          "published_at": "2026-12-13T18:06:28+01:00",
+          "sv": {
+            "title": "Nya fynd på havsbotten där Vasaskeppet förliste"
+          },
+          "en": {
+            "title": "New finds on the seabed where the Vasa sank"
+          }
+        },
+        {
+          "id": "b4a1be02112d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/QrmpeP/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
+          "published_at": "2026-12-13T18:06:27+01:00",
+          "sv": {
+            "title": "Nya fynd på havsbotten där Vasaskeppet förliste"
+          },
+          "en": {
+            "title": "New finds on the seabed where the Vasa sank"
+          }
+        }
+      ]
+    },
+    {
       "id": "861fb29881eb",
       "source_count": 3,
       "sources": [
@@ -1361,120 +1437,31 @@
       ]
     },
     {
-      "id": "ccb02803141a",
-      "source_count": 3,
-      "sources": [
-        "dn",
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-12T19:21:00+01:00",
-      "last_published_at": "2026-12-13T06:27:24+01:00",
-      "lead": {
-        "id": "ccb02803141a",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj",
-        "guid": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj/",
-        "published_at": "2026-12-12T19:21:00+01:00",
-        "fetched_at": "2026-12-12T19:30:58+01:00",
-        "category": "world",
-        "image_url": "https://static.bonniernews.se/ba/1e717134-ff62-4692-ad51-00e27b6f59c8.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Uppgifter: Hetsigt samtal mellan Trump och Zelenskyj",
-          "summary": "Stämningen var stundtals hetsig när Trump och Zelenskyj talades vid i fredags, enligt uppgifter till Financial Times. Trump ska ha pressat Ukrainas president att resa till Moskva för samtal med Putin – samtidigt som USA fortfarande inte har godkänt de luftvärn som borde ha skickats för flera…",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Reports: Heated conversation between Trump and Zelenskyy",
-          "summary": "The mood was at times heated when Trump and Zelenskyy spoke on Friday, according to reports to the Financial Times. Trump is said to have pressed Ukraine's president to travel to Moscow for talks with Putin, while the US still has not approved the air defence systems that should have been sent for several…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-12T19:31:05+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a1996bb27a34",
-          "source": "expressen",
-          "url": "https://www.expressen.se/tv/nyheter/varlden/trump-pressar-zelenskyj-han-maste",
-          "published_at": "2026-12-13T06:27:24+01:00",
-          "sv": {
-            "title": "Storlekshånar Zelenskyj"
-          },
-          "en": {
-            "title": "Trump mocks Zelenskyy's size"
-          }
-        },
-        {
-          "id": "f773c5596d53",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLA57Q/telefonbrak-mellan-trump-och-zelenskyj-ak-till-moskva",
-          "published_at": "2026-12-12T22:52:40+01:00",
-          "sv": {
-            "title": "Telefonbråk mellan Trump och Zelenskyj: ”Åk till Moskva”"
-          },
-          "en": {
-            "title": "Phone row between Trump and Zelenskyy: \"Go to Moscow\""
-          }
-        },
-        {
-          "id": "c4e0338444a1",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/trump-skallde-ut-zelenskyj-igen",
-          "published_at": "2026-12-12T21:47:38+01:00",
-          "sv": {
-            "title": "Trump skällde ut Zelenskyj – igen"
-          },
-          "en": {
-            "title": "Trump shouted down Zelenskyy – again"
-          }
-        },
-        {
-          "id": "ccb02803141a",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/uppgifter-hetsigt-samtal-mellan-trump-och-zelenskyj",
-          "published_at": "2026-12-12T19:21:00+01:00",
-          "sv": {
-            "title": "Uppgifter: Hetsigt samtal mellan Trump och Zelenskyj"
-          },
-          "en": {
-            "title": "Reports: Heated conversation between Trump and Zelenskyy"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b4a1be02112d",
+      "id": "cc2da99de65c",
       "source_count": 2,
       "sources": [
-        "aftonbladet",
+        "sydsvenskan",
         "svd"
       ],
-      "first_published_at": "2026-12-13T18:06:27+01:00",
-      "last_published_at": "2026-12-13T18:06:28+01:00",
+      "first_published_at": "2026-12-13T18:06:22+01:00",
+      "last_published_at": "2026-12-13T18:24:55+01:00",
       "lead": {
-        "id": "b4a1be02112d",
+        "id": "cc2da99de65c",
         "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/QrmpeP/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
-        "guid": "https://www.aftonbladet.se/nyheter/a/QrmpeP/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste?utm_medium=rss",
-        "published_at": "2026-12-13T18:06:27+01:00",
-        "fetched_at": "2026-12-13T18:15:44+01:00",
-        "category": "science_tech",
-        "image_url": "https://akamai.vgc.no/v2/images/a2e6414d-5655-3706-b79f-fca9923c7871?format=auto&s=01921cd2fc737a034dc52c213c640f8f9b0039df&w=1000",
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sport/svensk-forlust-i-vm-finalen-GfYpI",
+        "guid": "92d4a608-8067-4779-befc-d82e143a0967",
+        "published_at": "2026-12-13T18:06:22+01:00",
+        "fetched_at": "2026-12-13T18:15:46+01:00",
+        "category": "sports",
         "sv": {
-          "title": "Nya fynd på havsbotten där Vasaskeppet förliste",
-          "summary": "Med avancerad teknik har nya upptäckter gjorts på platsen där Vasaskeppet förliste för snart 400 år…",
+          "title": "Svensk förlust i VM-finalen",
+          "summary": "De svenska innebandyherrarna förlorade VM-finalen mot Tjeckien med 1–2.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "New finds on the seabed where the Vasa sank",
-          "summary": "Using advanced technology, new discoveries have been made at the site where the Vasa sank almost 400 years ago…"
+          "title": "Swedish loss in the world championship final",
+          "summary": "The Swedish men's floorball team lost the world championship final to the Czech Republic 1–2."
         },
         "translation": {
           "status": "done",
@@ -1486,27 +1473,27 @@
       },
       "items": [
         {
-          "id": "087002a9b1fa",
+          "id": "6f7343617791",
           "source": "svd",
-          "url": "https://www.svd.se/a/vkAERw/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
-          "published_at": "2026-12-13T18:06:28+01:00",
+          "url": "https://www.svd.se/a/qOAK9z/svensk-forlust-i-vm-innebandyfinalen",
+          "published_at": "2026-12-13T18:24:55+01:00",
           "sv": {
-            "title": "Nya fynd på havsbotten där Vasaskeppet förliste"
+            "title": "Svensk förlust i VM-innebandyfinalen"
           },
           "en": {
-            "title": "New finds on the seabed where the Vasa sank"
+            "title": "Sweden loses in the floorball World Championship final"
           }
         },
         {
-          "id": "b4a1be02112d",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/QrmpeP/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
-          "published_at": "2026-12-13T18:06:27+01:00",
+          "id": "cc2da99de65c",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/svensk-forlust-i-vm-finalen-GfYpI",
+          "published_at": "2026-12-13T18:06:22+01:00",
           "sv": {
-            "title": "Nya fynd på havsbotten där Vasaskeppet förliste"
+            "title": "Svensk förlust i VM-finalen"
           },
           "en": {
-            "title": "New finds on the seabed where the Vasa sank"
+            "title": "Swedish loss in the world championship final"
           }
         }
       ]
