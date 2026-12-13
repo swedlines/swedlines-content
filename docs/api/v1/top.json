@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T15:31:07+01:00",
-  "count": 23,
+  "generated_at": "2026-12-13T16:31:15+01:00",
+  "count": 24,
   "stories": [
     {
       "id": "e4b042b31bbe",
@@ -1381,6 +1381,69 @@
           },
           "en": {
             "title": "Reports: Heated conversation between Trump and Zelenskyy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d0fe88ccca60",
+      "source_count": 2,
+      "sources": [
+        "dn",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-13T15:58:44+01:00",
+      "last_published_at": "2026-12-13T16:24:31+01:00",
+      "lead": {
+        "id": "d0fe88ccca60",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sport/svensk-bomfest-i-arets-sista-skidskyttetavling-synd",
+        "guid": "https://www.dn.se/sport/svensk-bomfest-i-arets-sista-skidskyttetavling-synd/",
+        "published_at": "2026-12-13T15:58:44+01:00",
+        "fetched_at": "2026-12-13T16:01:10+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/d06ccf24-6711-47e2-a88b-5aa1a9e67c37.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Svensk bomfest i årets sista skidskyttetävling: ”Synd”",
+          "summary": "Både Sebastian Samuelsson och Martin Ponsiluoma sköt bort sig i herrarnas masstart i franska Le Grand-Bornand. – Jag blev lite passiv och försiktig. Tyvärr, det var synd, säger Samuelsson till SVT.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Swedes bomb out in season's last biathlon race: \"Shame\"",
+          "summary": "Both Sebastian Samuelsson and Martin Ponsiluoma missed too many shots in the men's mass start in Le Grand-Bornand, France. – I became a bit passive and cautious. Unfortunately, it was a shame, Samuelsson tells SVT."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T16:01:18+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "99f3b29ea0a7",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/bomfest-i-arets-sista-tavling-synd",
+          "published_at": "2026-12-13T16:24:31+01:00",
+          "sv": {
+            "title": "Bomfest i årets sista tävling: ”Synd”"
+          },
+          "en": {
+            "title": "Biathlon in the year's last competition: \"Shame\""
+          }
+        },
+        {
+          "id": "d0fe88ccca60",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/svensk-bomfest-i-arets-sista-skidskyttetavling-synd",
+          "published_at": "2026-12-13T15:58:44+01:00",
+          "sv": {
+            "title": "Svensk bomfest i årets sista skidskyttetävling: ”Synd”"
+          },
+          "en": {
+            "title": "Swedes bomb out in season's last biathlon race: \"Shame\""
           }
         }
       ]
