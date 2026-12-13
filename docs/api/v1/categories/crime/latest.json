@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-13T19:31:23+01:00",
+  "generated_at": "2026-12-13T20:01:22+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6d0bf16dbdeb",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6679bc32-b9ec-41fd-b184-d69ba78256fd",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6679bc32-b9ec-41fd-b184-d69ba78256fd",
+      "published_at": "2026-12-13T19:54:28+01:00",
+      "fetched_at": "2026-12-13T20:01:12+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Svensk död i Thailand",
+        "summary": "Polisen utreder",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Swede Dead in Thailand",
+        "summary": "Police are investigating"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-13T20:01:20+01:00"
+      }
+    },
     {
       "id": "62968701a374",
       "schema_version": 1,
@@ -5383,29 +5409,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T14:31:29+01:00"
-      }
-    },
-    {
-      "id": "f3853298c275",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80988",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80988&utm_medium=rss",
-      "published_at": "2026-12-09T13:36:28+01:00",
-      "fetched_at": "2026-12-09T13:45:43+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Pojke häktas misstänkt för mordet i Jordbro"
-      },
-      "en": {
-        "title": "Boy remanded in custody on suspicion of murder in Jordbro"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T13:45:49+01:00"
       }
     }
   ]
