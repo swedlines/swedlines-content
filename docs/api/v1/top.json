@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T09:01:18+01:00",
-  "count": 14,
+  "generated_at": "2026-12-13T09:15:54+01:00",
+  "count": 15,
   "stories": [
     {
       "id": "e4b042b31bbe",
@@ -726,6 +726,68 @@
           },
           "en": {
             "title": "Reports: Heated conversation between Trump and Zelenskyy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5ff88efca488",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-13T08:17:21+01:00",
+      "last_published_at": "2026-12-13T09:03:39+01:00",
+      "lead": {
+        "id": "5ff88efca488",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/sport/bordtennis/truls-moregardh-forlorade-semifinalen-av-wtt-slutspelet",
+        "guid": "https://www.svt.se/sport/bordtennis/truls-moregardh-forlorade-semifinalen-av-wtt-slutspelet",
+        "published_at": "2026-12-13T08:17:21+01:00",
+        "fetched_at": "2026-12-13T08:30:56+01:00",
+        "category": "sports",
+        "sv": {
+          "title": "Truls Möregårdh förlorade semifinalen av WTT-slutspelet",
+          "summary": "WTT-slutspelet har gått som på räls för svensken. Men i semifinalen mot japanen Shunsuke Togami tog det tvärstopp för Truls Möregårdh som inte fick någonting att stämma. – Vad är det som händer?, utbrast SVT:s expert J–O Waldner under matchen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Truls Möregårdh loses WTT Finals semi-final",
+          "summary": "The WTT Finals had gone smoothly for the Swede. But in the semi-final against Japan's Shunsuke Togami, Truls Möregårdh hit a sudden wall and nothing went right. \"What is happening?\" exclaimed SVT expert J-O Waldner during the match."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-13T08:31:05+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "56dd89122ebc",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/moregardh-foll-i-semifinalen-av-wtt-slutspelet",
+          "published_at": "2026-12-13T09:03:39+01:00",
+          "sv": {
+            "title": "Möregårdh föll i semifinalen av WTT-slutspelet"
+          },
+          "en": {
+            "title": "Möregårdh falls in WTT Finals semi-final"
+          }
+        },
+        {
+          "id": "5ff88efca488",
+          "source": "svt",
+          "url": "https://www.svt.se/sport/bordtennis/truls-moregardh-forlorade-semifinalen-av-wtt-slutspelet",
+          "published_at": "2026-12-13T08:17:21+01:00",
+          "sv": {
+            "title": "Truls Möregårdh förlorade semifinalen av WTT-slutspelet"
+          },
+          "en": {
+            "title": "Truls Möregårdh loses WTT Finals semi-final"
           }
         }
       ]
