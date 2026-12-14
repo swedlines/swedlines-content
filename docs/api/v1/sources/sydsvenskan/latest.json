@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-13T23:46:03+01:00",
+  "generated_at": "2026-12-14T05:31:07+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e667ab210bf8",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/staffanstorp/trafikolycka-i-staffanstorp-omEuO",
+      "guid": "8ae73f2d-09ee-41fe-9938-efa0f022edff",
+      "published_at": "2026-12-14T05:26:46+01:00",
+      "fetched_at": "2026-12-14T05:30:59+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Trafikolycka i Staffanstorp",
+        "summary": "Tidig måndagsmorgon larmades SOS Alarm om en singelolycka i Staffanstorp. Framme på plats blev det klart att händelsen hade stor trafikpåverkan.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Traffic Accident in Staffanstorp",
+        "summary": "Early Monday morning, SOS Alarm was alerted to a single-vehicle accident in Staffanstorp. On arrival, it became clear the incident had a major impact on traffic."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-14T05:31:04+01:00"
+      }
+    },
     {
       "id": "92a0b0b9e092",
       "schema_version": 1,
@@ -5274,30 +5300,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T17:01:29+01:00"
-      }
-    },
-    {
-      "id": "4260c39f3dbc",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/opinion/halva-priset-saljer-vem-ar-forvanad",
-      "guid": "dbf51143-9bcb-4c59-92f8-9bb2e187bd0d",
-      "published_at": "2026-12-10T16:21:36+01:00",
-      "fetched_at": "2026-12-10T16:31:10+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/71870070-f82f-45fb-a82f-249365e9afec.jpeg?width=600",
-      "sv": {
-        "title": "Halva priset säljer, vem är förvånad?"
-      },
-      "en": {
-        "title": "Half-price sale, who is surprised?"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T16:31:14+01:00"
       }
     }
   ]
