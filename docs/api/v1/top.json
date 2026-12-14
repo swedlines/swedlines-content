@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:16:08+01:00",
+  "generated_at": "2026-12-14T13:31:29+01:00",
   "count": 30,
   "stories": [
     {
@@ -17,7 +17,7 @@
         "dn"
       ],
       "first_published_at": "2026-12-14T12:51:36+01:00",
-      "last_published_at": "2026-12-14T13:12:07+01:00",
+      "last_published_at": "2026-12-14T13:25:56+01:00",
       "lead": {
         "id": "fe5d6f806ba2",
         "schema_version": 1,
@@ -46,6 +46,18 @@
         }
       },
       "items": [
+        {
+          "id": "ae76b9dfc1c3",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/talmannens-fru-ar-dod-stor-sorg",
+          "published_at": "2026-12-14T13:25:56+01:00",
+          "sv": {
+            "title": "Talmannens fru är död: ”Stor sorg”"
+          },
+          "en": {
+            "title": "Speaker's wife has died: \"Great sorrow\""
+          }
+        },
         {
           "id": "30de30dcde8b",
           "source": "dn",
@@ -713,6 +725,81 @@
           },
           "en": {
             "title": "Weaker-than-expected flu vaccine worries the Public Health Agency"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f8e5cb8923ff",
+      "source_count": 3,
+      "sources": [
+        "svt",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-14T13:12:23+01:00",
+      "last_published_at": "2026-12-14T13:17:46+01:00",
+      "lead": {
+        "id": "f8e5cb8923ff",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/halland/ringhals-reaktor-4-startas-pa-halv-effekt",
+        "guid": "https://www.svt.se/nyheter/lokalt/halland/ringhals-reaktor-4-startas-pa-halv-effekt",
+        "published_at": "2026-12-14T13:12:23+01:00",
+        "fetched_at": "2026-12-14T13:15:50+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Ringhals reaktor 4 startas – på halv effekt",
+          "summary": "Under måndagen återstartas reaktor 4 på Ringhals kärnkraftverk utanför Varberg. Men reaktorn kommer inledningsvis bara att producera med halv effekt. Orsaken är ett ångläckage.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ringhals reactor 4 restarted – at half capacity",
+          "summary": "On Monday, reactor 4 at the Ringhals nuclear power plant outside Varberg is restarted. However, the reactor will initially produce at only half capacity. The cause is a steam leak."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-14T13:16:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3be4ecc46025",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/fel-vid-aterstarten-av-ringhals-4",
+          "published_at": "2026-12-14T13:17:46+01:00",
+          "sv": {
+            "title": "Fel vid återstarten av Ringhals 4"
+          },
+          "en": {
+            "title": "Fault during restart of Ringhals 4"
+          }
+        },
+        {
+          "id": "8982a8ce2685",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81191",
+          "published_at": "2026-12-14T13:14:04+01:00",
+          "sv": {
+            "title": "Fel vid återstart av Ringhals 4"
+          },
+          "en": {
+            "title": "Fault during restart of Ringhals 4"
+          }
+        },
+        {
+          "id": "f8e5cb8923ff",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/halland/ringhals-reaktor-4-startas-pa-halv-effekt",
+          "published_at": "2026-12-14T13:12:23+01:00",
+          "sv": {
+            "title": "Ringhals reaktor 4 startas – på halv effekt"
+          },
+          "en": {
+            "title": "Ringhals reactor 4 restarted – at half capacity"
           }
         }
       ]
@@ -2355,69 +2442,6 @@
           },
           "en": {
             "title": "Professor: We are much more on camera than we think"
-          }
-        }
-      ]
-    },
-    {
-      "id": "119d9c31138b",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-14T07:58:57+01:00",
-      "last_published_at": "2026-12-14T08:02:27+01:00",
-      "lead": {
-        "id": "119d9c31138b",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/yz71qe/ssu-sagar-egna-partiet-radsla-for-konflikt",
-        "guid": "https://www.aftonbladet.se/nyheter/a/yz71qe/ssu-sagar-egna-partiet-radsla-for-konflikt?utm_medium=rss",
-        "published_at": "2026-12-14T07:58:57+01:00",
-        "fetched_at": "2026-12-14T08:01:16+01:00",
-        "category": "politics",
-        "image_url": "https://akamai.vgc.no/v2/images/7a49cabd-d6ab-3286-959b-bdc02fcacba6?format=auto&s=776d634be8fdf34e579047336533b74048135a61&w=1000",
-        "sv": {
-          "title": "SSU sågar egna partiet: \"Rädsla för konflikt\"",
-          "summary": "Socialdemokraterna vågade inte stå upp för sin egen politik och straffades hårt av väljarna.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "SSU slams its own party: \"Fear of conflict\"",
-          "summary": "The Social Democrats did not dare to stand up for their own policies and were punished hard by voters."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-14T08:01:23+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "8ba10bcc5b54",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/ssu-sagar-egna-partiet-radsla-for-konflikt",
-          "published_at": "2026-12-14T08:02:27+01:00",
-          "sv": {
-            "title": "SSU sågar egna partiet: ”Rädsla för konflikt”"
-          },
-          "en": {
-            "title": "SSU slams its own party: “Fear of conflict”"
-          }
-        },
-        {
-          "id": "119d9c31138b",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/yz71qe/ssu-sagar-egna-partiet-radsla-for-konflikt",
-          "published_at": "2026-12-14T07:58:57+01:00",
-          "sv": {
-            "title": "SSU sågar egna partiet: \"Rädsla för konflikt\""
-          },
-          "en": {
-            "title": "SSU slams its own party: \"Fear of conflict\""
           }
         }
       ]
