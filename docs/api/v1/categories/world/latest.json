@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-14T15:01:41+01:00",
+  "generated_at": "2026-12-14T15:16:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8267a664cf6b",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9363365",
+      "guid": "rss:sr.se/article/9363365",
+      "published_at": "2026-12-14T15:04:00+01:00",
+      "fetched_at": "2026-12-14T15:15:48+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Ryssland utlyser vapenvila över jul",
+        "summary": "Ryssland meddelar att de utlyser vapenvila i kriget mot Ukraina över jul- och nyårshelgen. Sedan tidigare hade den politiska ledningen i Moskva sagt ja till vapenvila över nyår och den ortodoxa julen i januari.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Russia announces Christmas ceasefire",
+        "summary": "Russia announces that it is declaring a ceasefire in its war against Ukraine over the Christmas and New Year holiday. Earlier, the political leadership in Moscow had agreed to a ceasefire over New Year and the Orthodox Christmas in January."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-14T15:16:01+01:00"
+      }
+    },
     {
       "id": "f01417c5b5a2",
       "schema_version": 1,
@@ -5322,32 +5348,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T16:31:07+01:00"
-      }
-    },
-    {
-      "id": "216959facff6",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/utrikes/over-50-uppges-doda-i-attack-i-jemen",
-      "guid": "https://www.svt.se/nyheter/utrikes/over-50-uppges-doda-i-attack-i-jemen",
-      "published_at": "2026-12-12T16:07:57+01:00",
-      "fetched_at": "2026-12-12T16:15:42+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Över 50 uppges döda i attack i Jemen",
-        "summary": "Över 50 personer har dödats i ett flyganfall mot ett fängelse i Jemens huvudstad Sanaa, uppger den Iranstödda huthirörelsen i landet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Over 50 reportedly killed in attack in Yemen",
-        "summary": "Over 50 people have been killed in an airstrike on a prison in Yemen's capital Sanaa, according to the Iran-backed Houthi movement in the country."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T16:15:52+01:00"
       }
     }
   ]
