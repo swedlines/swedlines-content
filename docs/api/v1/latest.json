@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-14T04:15:51+01:00",
+  "generated_at": "2026-12-14T04:46:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bf2af50d5b22",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9360569",
+      "guid": "rss:sr.se/article/9360569",
+      "published_at": "2026-12-14T04:36:00+01:00",
+      "fetched_at": "2026-12-14T04:45:50+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Ett år sedan terrordådet på Bondi beach: ”Känner mig inte säkrare”",
+        "summary": "Den 14 december har det gått ett år sedan terrorattacken mot ett judiskt firande på Bondi beach i Sydney då 15 människor dödades och ett fyrtiotal skadades. Gärningsmännen, far och son, ska enligt myndigheterna varit inspirerade av Islamiska staten.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "One year since the Bondi Beach terror attack: \"I don't feel safer\"",
+        "summary": "On 14 December it will have been one year since the terror attack on a Jewish celebration at Bondi Beach in Sydney, in which 15 people were killed and around forty injured. The perpetrators, a father and son, were according to the authorities inspired by the Islamic State."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-14T04:45:57+01:00"
+      }
+    },
     {
       "id": "45c2d08def07",
       "schema_version": 1,
@@ -5419,33 +5445,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-13T15:01:20+01:00"
-      }
-    },
-    {
-      "id": "0a6aea7d16de",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/kMRqKA/tex-pa-e4",
-      "guid": "https://www.aftonbladet.se/nyheter/a/kMRqKA/tex-pa-e4?utm_medium=rss",
-      "published_at": "2026-12-13T13:21:04+01:00",
-      "fetched_at": "2026-12-13T16:31:04+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/4335e7d3-ff72-32e4-a2c6-45fc72c9c6dd?format=auto&s=01b7d66c634e344b611078b60cac7f882102804a&w=981",
-      "sv": {
-        "title": "Arnes familj vädjar efter taxlarmet: ”Skulle vara ovärderligt”",
-        "summary": "Arne borta i fem veckor – hund siktad på E4",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Arne's family appeals after taxi alarm: \"Would be invaluable\"",
-        "summary": "Arne missing for five weeks – dog spotted on the E4"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T16:31:11+01:00"
       }
     }
   ]
