@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-14T08:45:50+01:00",
+  "generated_at": "2026-12-14T09:01:33+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6163351f3fd2",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/7936RteRnoVoRlGxcvEF0x/catarinas-ljumma-vintersallad-med-getost-och-fikon",
+      "guid": "7936RteRnoVoRlGxcvEF0x",
+      "published_at": "2026-12-14T08:46:08+01:00",
+      "fetched_at": "2026-12-14T09:01:21+01:00",
+      "category": "culture",
+      "feed_categories": [
+        "Mat"
+      ],
+      "sv": {
+        "title": "Catarinas ljumma vintersallad med getost och fikon",
+        "summary": "I dagens middagstips bjuder Catarina König på en matig och färgstark vintersallad där grönkål och matvete får sällskap av söta fikon, krämig getost och knapriga valnötter. Lika god till middag som på julbordet. Se Catarina Königs recept",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Catarina's lukewarm winter salad with goat cheese and figs",
+        "summary": "In today's dinner tip, Catarina König serves a hearty and colourful winter salad where kale and spelt are joined by sweet figs, creamy goat cheese and crunchy walnuts. Equally good for dinner as on the Christmas buffet. See Catarina König's recipe"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-14T09:01:28+01:00"
+      }
+    },
     {
       "id": "fe558398ef37",
       "schema_version": 1,
@@ -5744,35 +5773,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T21:01:11+01:00"
-      }
-    },
-    {
-      "id": "84a8a5021ade",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1QieFHxF18X9e5DDaV205V/massmoerdaren-nidal-hasan-avraettad",
-      "guid": "1QieFHxF18X9e5DDaV205V",
-      "published_at": "2026-12-05T20:25:40+01:00",
-      "fetched_at": "2026-12-05T20:31:01+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Utrikesnyheter"
-      ],
-      "sv": {
-        "title": "Massmördaren Nidal Hasan avrättad",
-        "summary": "Den dömde mördaren Nidal Hasan har avrättats genom arkebusering på militäranläggningen Fort Hood i Texas, rapporterar Fox News, som tilläts se avrättningen tillsammans med anhöriga och överlevare.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Mass murderer Nidal Hasan executed",
-        "summary": "Convicted murderer Nidal Hasan has been executed by firing squad at the Fort Hood military facility in Texas, reports Fox News, which was allowed to watch the execution together with relatives and survivors."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T20:31:10+01:00"
       }
     }
   ]
