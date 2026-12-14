@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T06:45:53+01:00",
-  "count": 23,
+  "generated_at": "2026-12-14T07:01:21+01:00",
+  "count": 22,
   "stories": [
     {
       "id": "e4b042b31bbe",
@@ -628,6 +628,107 @@
       ]
     },
     {
+      "id": "aa5bb883d9ad",
+      "source_count": 5,
+      "sources": [
+        "aftonbladet",
+        "sr",
+        "svd",
+        "expressen",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-14T02:05:11+01:00",
+      "last_published_at": "2026-12-14T06:59:04+01:00",
+      "lead": {
+        "id": "aa5bb883d9ad",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/dJm5qX/kina-tiotal-doda-i-jordbavning",
+        "guid": "https://www.aftonbladet.se/nyheter/a/dJm5qX/kina-tiotal-doda-i-jordbavning?utm_medium=rss",
+        "published_at": "2026-12-14T02:05:11+01:00",
+        "fetched_at": "2026-12-14T02:15:42+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Kina: Tiotal döda i jordbävning",
+          "summary": "14 personer har omkommit i en jordbävning i nordvästra Kina, rapporterar statliga medier natten mot…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "China: Dozens dead in earthquake",
+          "summary": "14 people have died in an earthquake in northwestern China, state media report during the night toward…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-14T02:15:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cc9f8fdb974f",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/2u1XUUpoCxl46D7CBS4BRk/oever-60-doeda-i-jordbaevning-maenniskor-fast-i-rasmassorna",
+          "published_at": "2026-12-14T06:59:04+01:00",
+          "sv": {
+            "title": "Över 60 döda i jordbävning – människor fast i rasmassorna"
+          },
+          "en": {
+            "title": "Over 60 dead in earthquake – people trapped in the rubble"
+          }
+        },
+        {
+          "id": "0d6040d68e06",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/over-60-doda-i-jordbavning-i-kina",
+          "published_at": "2026-12-14T06:16:02+01:00",
+          "sv": {
+            "title": "Över 60 döda i jordbävning i Kina"
+          },
+          "en": {
+            "title": "Over 60 dead in earthquake in China"
+          }
+        },
+        {
+          "id": "d62149d1625f",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81165",
+          "published_at": "2026-12-14T05:17:00+01:00",
+          "sv": {
+            "title": "Många döda i jordbävning i Kina"
+          },
+          "en": {
+            "title": "Many Dead in Earthquake in China"
+          }
+        },
+        {
+          "id": "aae5f37fd5f4",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9361899",
+          "published_at": "2026-12-14T03:39:00+01:00",
+          "sv": {
+            "title": "Minst 37 döda i jordbävning i nordvästra Kina"
+          },
+          "en": {
+            "title": "At least 37 dead in earthquake in northwestern China"
+          }
+        },
+        {
+          "id": "aa5bb883d9ad",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJm5qX/kina-tiotal-doda-i-jordbavning",
+          "published_at": "2026-12-14T02:05:11+01:00",
+          "sv": {
+            "title": "Kina: Tiotal döda i jordbävning"
+          },
+          "en": {
+            "title": "China: Dozens dead in earthquake"
+          }
+        }
+      ]
+    },
+    {
       "id": "5d32a67ca3b2",
       "source_count": 5,
       "sources": [
@@ -754,94 +855,6 @@
       ]
     },
     {
-      "id": "aa5bb883d9ad",
-      "source_count": 4,
-      "sources": [
-        "aftonbladet",
-        "sr",
-        "svd",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-14T02:05:11+01:00",
-      "last_published_at": "2026-12-14T06:16:02+01:00",
-      "lead": {
-        "id": "aa5bb883d9ad",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/dJm5qX/kina-tiotal-doda-i-jordbavning",
-        "guid": "https://www.aftonbladet.se/nyheter/a/dJm5qX/kina-tiotal-doda-i-jordbavning?utm_medium=rss",
-        "published_at": "2026-12-14T02:05:11+01:00",
-        "fetched_at": "2026-12-14T02:15:42+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Kina: Tiotal döda i jordbävning",
-          "summary": "14 personer har omkommit i en jordbävning i nordvästra Kina, rapporterar statliga medier natten mot…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "China: Dozens dead in earthquake",
-          "summary": "14 people have died in an earthquake in northwestern China, state media report during the night toward…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-14T02:15:46+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0d6040d68e06",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/over-60-doda-i-jordbavning-i-kina",
-          "published_at": "2026-12-14T06:16:02+01:00",
-          "sv": {
-            "title": "Över 60 döda i jordbävning i Kina"
-          },
-          "en": {
-            "title": "Over 60 dead in earthquake in China"
-          }
-        },
-        {
-          "id": "d62149d1625f",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81165",
-          "published_at": "2026-12-14T05:17:00+01:00",
-          "sv": {
-            "title": "Många döda i jordbävning i Kina"
-          },
-          "en": {
-            "title": "Many Dead in Earthquake in China"
-          }
-        },
-        {
-          "id": "aae5f37fd5f4",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9361899",
-          "published_at": "2026-12-14T03:39:00+01:00",
-          "sv": {
-            "title": "Minst 37 döda i jordbävning i nordvästra Kina"
-          },
-          "en": {
-            "title": "At least 37 dead in earthquake in northwestern China"
-          }
-        },
-        {
-          "id": "aa5bb883d9ad",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/dJm5qX/kina-tiotal-doda-i-jordbavning",
-          "published_at": "2026-12-14T02:05:11+01:00",
-          "sv": {
-            "title": "Kina: Tiotal döda i jordbävning"
-          },
-          "en": {
-            "title": "China: Dozens dead in earthquake"
-          }
-        }
-      ]
-    },
-    {
       "id": "68348f0cdec9",
       "source_count": 4,
       "sources": [
@@ -946,95 +959,6 @@
           },
           "en": {
             "title": "Israel's new prime minister plans Trump visit"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b4a1be02112d",
-      "source_count": 4,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-13T18:06:27+01:00",
-      "last_published_at": "2026-12-13T18:54:21+01:00",
-      "lead": {
-        "id": "b4a1be02112d",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/QrmpeP/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
-        "guid": "https://www.aftonbladet.se/nyheter/a/QrmpeP/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste?utm_medium=rss",
-        "published_at": "2026-12-13T18:06:27+01:00",
-        "fetched_at": "2026-12-13T18:15:44+01:00",
-        "category": "science_tech",
-        "image_url": "https://akamai.vgc.no/v2/images/a2e6414d-5655-3706-b79f-fca9923c7871?format=auto&s=01921cd2fc737a034dc52c213c640f8f9b0039df&w=1000",
-        "sv": {
-          "title": "Nya fynd på havsbotten där Vasaskeppet förliste",
-          "summary": "Med avancerad teknik har nya upptäckter gjorts på platsen där Vasaskeppet förliste för snart 400 år…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New finds on the seabed where the Vasa sank",
-          "summary": "Using advanced technology, new discoveries have been made at the site where the Vasa sank almost 400 years ago…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-13T18:15:51+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e1b778535cce",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
-          "published_at": "2026-12-13T18:54:21+01:00",
-          "sv": {
-            "title": "Nya fynd på havsbotten där Vasaskeppet förliste"
-          },
-          "en": {
-            "title": "New finds on the seabed where the Vasa sank"
-          }
-        },
-        {
-          "id": "3b1edf959ba2",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
-          "published_at": "2026-12-13T18:21:30+01:00",
-          "sv": {
-            "title": "Nya fynd på havsbotten där Vasaskeppet förliste"
-          },
-          "en": {
-            "title": "New finds on the seabed where the Vasa sank"
-          }
-        },
-        {
-          "id": "087002a9b1fa",
-          "source": "svd",
-          "url": "https://www.svd.se/a/vkAERw/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
-          "published_at": "2026-12-13T18:06:28+01:00",
-          "sv": {
-            "title": "Nya fynd på havsbotten där Vasaskeppet förliste"
-          },
-          "en": {
-            "title": "New finds on the seabed where the Vasa sank"
-          }
-        },
-        {
-          "id": "b4a1be02112d",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/QrmpeP/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste",
-          "published_at": "2026-12-13T18:06:27+01:00",
-          "sv": {
-            "title": "Nya fynd på havsbotten där Vasaskeppet förliste"
-          },
-          "en": {
-            "title": "New finds on the seabed where the Vasa sank"
           }
         }
       ]
@@ -1192,76 +1116,63 @@
       ]
     },
     {
-      "id": "cc2da99de65c",
-      "source_count": 3,
+      "id": "2662df53896d",
+      "source_count": 2,
       "sources": [
-        "sydsvenskan",
-        "svd",
+        "svt",
         "dn"
       ],
-      "first_published_at": "2026-12-13T18:06:22+01:00",
-      "last_published_at": "2026-12-13T18:48:34+01:00",
+      "first_published_at": "2026-12-14T02:35:45+01:00",
+      "last_published_at": "2026-12-14T06:52:28+01:00",
       "lead": {
-        "id": "cc2da99de65c",
+        "id": "2662df53896d",
         "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sport/svensk-forlust-i-vm-finalen-GfYpI",
-        "guid": "92d4a608-8067-4779-befc-d82e143a0967",
-        "published_at": "2026-12-13T18:06:22+01:00",
-        "fetched_at": "2026-12-13T18:15:46+01:00",
-        "category": "sports",
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/utrikes/minst-14-doda-i-jordbavning-i-kina",
+        "guid": "https://www.svt.se/nyheter/utrikes/minst-14-doda-i-jordbavning-i-kina",
+        "published_at": "2026-12-14T02:35:45+01:00",
+        "fetched_at": "2026-12-14T05:30:55+01:00",
+        "category": "world",
         "sv": {
-          "title": "Svensk förlust i VM-finalen",
-          "summary": "De svenska innebandyherrarna förlorade VM-finalen mot Tjeckien med 1–2.",
+          "title": "Minst 39 döda efter jordskalv i Kina",
+          "summary": "Minst 39 personer har omkommit och 88 har skadats i en jordbävning med magnituden 5,8 i provinsen Gansu, nordvästra Kina, rapporterar statliga medier.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Swedish loss in the world championship final",
-          "summary": "The Swedish men's floorball team lost the world championship final to the Czech Republic 1–2."
+          "title": "At Least 39 Dead After Earthquake in China",
+          "summary": "At least 39 people have died and 88 have been injured in an earthquake of magnitude 5.8 in Gansu province, north-western China, state media report."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-13T18:15:51+01:00"
+          "translated_at": "2026-12-14T05:31:04+01:00"
         }
       },
       "items": [
         {
-          "id": "15764abcca7e",
+          "id": "ee24faed76b9",
           "source": "dn",
-          "url": "https://www.dn.se/sport/svensk-forlust-i-vm-finalen-tungt",
-          "published_at": "2026-12-13T18:48:34+01:00",
+          "url": "https://www.dn.se/varlden/over-60-doda-i-kinesiskt-jordskalv",
+          "published_at": "2026-12-14T06:52:28+01:00",
           "sv": {
-            "title": "Svensk förlust i VM-finalen: ”Tungt”"
+            "title": "Över 60 döda i kinesiskt jordskalv"
           },
           "en": {
-            "title": "Swedish defeat in World Championship final: \"Heavy\""
+            "title": "Over 60 dead in Chinese earthquake"
           }
         },
         {
-          "id": "6f7343617791",
-          "source": "svd",
-          "url": "https://www.svd.se/a/qOAK9z/svensk-forlust-i-vm-innebandyfinalen",
-          "published_at": "2026-12-13T18:24:55+01:00",
+          "id": "2662df53896d",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/minst-14-doda-i-jordbavning-i-kina",
+          "published_at": "2026-12-14T02:35:45+01:00",
           "sv": {
-            "title": "Svensk förlust i VM-innebandyfinalen"
+            "title": "Minst 39 döda efter jordskalv i Kina"
           },
           "en": {
-            "title": "Sweden loses in the floorball World Championship final"
-          }
-        },
-        {
-          "id": "cc2da99de65c",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/svensk-forlust-i-vm-finalen-GfYpI",
-          "published_at": "2026-12-13T18:06:22+01:00",
-          "sv": {
-            "title": "Svensk förlust i VM-finalen"
-          },
-          "en": {
-            "title": "Swedish loss in the world championship final"
+            "title": "At Least 39 Dead After Earthquake in China"
           }
         }
       ]

@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-14T06:16:00+01:00",
+  "generated_at": "2026-12-14T07:01:21+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "16ca598c7d65",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/kultur/ni-ar-helt-fran-vettet-om-ni-anvander-muse",
+      "guid": "ec56a4d1-a273-40cc-9553-e2dfe6e91fd5",
+      "published_at": "2026-12-14T06:51:13+01:00",
+      "fetched_at": "2026-12-14T07:01:14+01:00",
+      "category": "other",
+      "image_url": "https://static.bonniernews.se/ba/468317bb-b9e4-4745-b7bc-82835335636d.png?width=600",
+      "sv": {
+        "title": "Ni är helt från vettet om ni använder Muse",
+        "summary": "Vi måste lämna ifrån oss mer privatliv än någonsin tidigare, skriver Andreas Ekström.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "You are completely out of your mind if you use Muse",
+        "summary": "We have to give up more privacy than ever before, writes Andreas Ekström."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-14T07:01:18+01:00"
+      }
+    },
     {
       "id": "0d79bfa481d0",
       "schema_version": 1,
@@ -5456,33 +5483,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T20:01:19+01:00"
-      }
-    },
-    {
-      "id": "4cc595cc7fc1",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://tv.aftonbladet.se/video/411946",
-      "guid": "https://tv.aftonbladet.se/video/411946?utm_medium=rss",
-      "published_at": "2026-12-05T17:10:29+01:00",
-      "fetched_at": "2026-12-06T07:15:40+01:00",
-      "category": "other",
-      "image_url": "https://images.stream.schibsted.media/users/ab_/images/7745402dadd50eeb0d28b8114425bc7c.jpg?t%5B%5D=1000x563q80",
-      "sv": {
-        "title": "Räddas – sekunder från döden",
-        "summary": "Hjälten – ett ögonblick från döden",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Rescued – seconds from death",
-        "summary": "The hero – a moment from death"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-06T07:15:45+01:00"
       }
     }
   ]
