@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T13:31:29+01:00",
+  "generated_at": "2026-12-14T13:46:02+01:00",
   "count": 30,
   "stories": [
     {
       "id": "fe5d6f806ba2",
-      "source_count": 9,
+      "source_count": 10,
       "sources": [
         "aftonbladet",
         "expressen",
@@ -14,6 +14,7 @@
         "sydsvenskan",
         "di",
         "tv4",
+        "gp",
         "dn"
       ],
       "first_published_at": "2026-12-14T12:51:36+01:00",
@@ -68,6 +69,18 @@
           },
           "en": {
             "title": "Speaker's wife dies"
+          }
+        },
+        {
+          "id": "367310879068",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/sverige/talmannens-fru-helena-norlen-ar-dod.ecb214e1-fb65-52db-bb45-8e458be7c7a1",
+          "published_at": "2026-12-14T13:10:50+01:00",
+          "sv": {
+            "title": "Talmannens fru Helena Norlén är död"
+          },
+          "en": {
+            "title": "Speaker's wife Helena Norlén has died"
           }
         },
         {
@@ -230,16 +243,17 @@
     },
     {
       "id": "68348f0cdec9",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "svd",
         "aftonbladet",
         "di",
         "sydsvenskan",
-        "dn"
+        "dn",
+        "sr"
       ],
       "first_published_at": "2026-12-13T18:48:02+01:00",
-      "last_published_at": "2026-12-14T11:53:17+01:00",
+      "last_published_at": "2026-12-14T13:41:00+01:00",
       "lead": {
         "id": "68348f0cdec9",
         "schema_version": 1,
@@ -264,6 +278,18 @@
         }
       },
       "items": [
+        {
+          "id": "432a127565ae",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9362048",
+          "published_at": "2026-12-14T13:41:00+01:00",
+          "sv": {
+            "title": "Donald Trump portar Sydafrika från G20-toppmötet"
+          },
+          "en": {
+            "title": "Donald Trump excludes South Africa from G20 summit"
+          }
+        },
         {
           "id": "2e16f175a8c0",
           "source": "dn",
@@ -553,6 +579,183 @@
       ]
     },
     {
+      "id": "f8e5cb8923ff",
+      "source_count": 4,
+      "sources": [
+        "svt",
+        "svd",
+        "di",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-14T13:12:23+01:00",
+      "last_published_at": "2026-12-14T13:44:10+01:00",
+      "lead": {
+        "id": "f8e5cb8923ff",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/halland/ringhals-reaktor-4-startas-pa-halv-effekt",
+        "guid": "https://www.svt.se/nyheter/lokalt/halland/ringhals-reaktor-4-startas-pa-halv-effekt",
+        "published_at": "2026-12-14T13:12:23+01:00",
+        "fetched_at": "2026-12-14T13:15:50+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Ringhals reaktor 4 startas – på halv effekt",
+          "summary": "Under måndagen återstartas reaktor 4 på Ringhals kärnkraftverk utanför Varberg. Men reaktorn kommer inledningsvis bara att producera med halv effekt. Orsaken är ett ångläckage.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ringhals reactor 4 restarted – at half capacity",
+          "summary": "On Monday, reactor 4 at the Ringhals nuclear power plant outside Varberg is restarted. However, the reactor will initially produce at only half capacity. The cause is a steam leak."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-14T13:16:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9cfd8bde38df",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/fel-vid-aterstart-av-ringhals-4",
+          "published_at": "2026-12-14T13:44:10+01:00",
+          "sv": {
+            "title": "Fel vid återstart av Ringhals 4"
+          },
+          "en": {
+            "title": "Fault during restart of Ringhals 4"
+          }
+        },
+        {
+          "id": "3be4ecc46025",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/fel-vid-aterstarten-av-ringhals-4",
+          "published_at": "2026-12-14T13:17:46+01:00",
+          "sv": {
+            "title": "Fel vid återstarten av Ringhals 4"
+          },
+          "en": {
+            "title": "Fault during restart of Ringhals 4"
+          }
+        },
+        {
+          "id": "8982a8ce2685",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81191",
+          "published_at": "2026-12-14T13:14:04+01:00",
+          "sv": {
+            "title": "Fel vid återstart av Ringhals 4"
+          },
+          "en": {
+            "title": "Fault during restart of Ringhals 4"
+          }
+        },
+        {
+          "id": "f8e5cb8923ff",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/halland/ringhals-reaktor-4-startas-pa-halv-effekt",
+          "published_at": "2026-12-14T13:12:23+01:00",
+          "sv": {
+            "title": "Ringhals reaktor 4 startas – på halv effekt"
+          },
+          "en": {
+            "title": "Ringhals reactor 4 restarted – at half capacity"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b34a0ec73aee",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "expressen",
+        "svt",
+        "dn"
+      ],
+      "first_published_at": "2026-12-14T11:19:33+01:00",
+      "last_published_at": "2026-12-14T13:33:19+01:00",
+      "lead": {
+        "id": "b34a0ec73aee",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/aGW2xL/carl-johan-de-geer-far-kopa-skanda-flaggan",
+        "guid": "https://www.svd.se/a/aGW2xL/carl-johan-de-geer-far-kopa-skanda-flaggan?utm_medium=rss",
+        "published_at": "2026-12-14T11:19:33+01:00",
+        "fetched_at": "2026-12-14T11:31:11+01:00",
+        "category": "culture",
+        "image_url": "https://akamai.vgc.no/v2/images/31baa1ba-65af-3567-ad4d-2a503bddf85b?format=auto&s=dc5dbea683456db82f3f8a5b40978a9f46a1df58&w=1000",
+        "sv": {
+          "title": "Carl-Johan de Geer får köpa ”Skända flaggan”",
+          "summary": "Polismyndigheten erbjuder nu konstnären Carl-Johan de Geer att köpa elva av sina beslagtagna…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Carl-Johan de Geer may buy “Skända flaggan”",
+          "summary": "The Police Authority now offers artist Carl-Johan de Geer to buy eleven of his seized…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-14T11:31:22+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "90b82487fe0d",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/carl-johan-de-geer-far-kopa-tillbaka-beslagtagna-skanda-flaggan-fran-polisen",
+          "published_at": "2026-12-14T13:33:19+01:00",
+          "sv": {
+            "title": "Carl Johan De Geer får köpa tillbaka beslagtagna ”Skända flaggan” från polisen"
+          },
+          "en": {
+            "title": "Carl Johan De Geer to buy back seized \"Skända flaggan\" from police"
+          }
+        },
+        {
+          "id": "9933d6a0737d",
+          "source": "svt",
+          "url": "https://www.svt.se/kultur/vandningen-polisen-erbjuder-carl-johan-de-geer-kopa-tillbaka-sina-verk",
+          "published_at": "2026-12-14T11:29:55+01:00",
+          "sv": {
+            "title": "Vändningen: Carl-Johan de Geer får köpa tillbaka ”Skända flaggan”"
+          },
+          "en": {
+            "title": "Turnaround: Carl-Johan de Geer allowed to buy back \"Desecrating the Flag\""
+          }
+        },
+        {
+          "id": "fdde85435872",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/carl-johan-de-geer-far-kopa-skanda-flaggan",
+          "published_at": "2026-12-14T11:27:43+01:00",
+          "sv": {
+            "title": "Carl-Johan de Geer får köpa ”Skända flaggan”"
+          },
+          "en": {
+            "title": "Carl-Johan de Geer allowed to buy \"Desecrating the Flag\""
+          }
+        },
+        {
+          "id": "b34a0ec73aee",
+          "source": "svd",
+          "url": "https://www.svd.se/a/aGW2xL/carl-johan-de-geer-far-kopa-skanda-flaggan",
+          "published_at": "2026-12-14T11:19:33+01:00",
+          "sv": {
+            "title": "Carl-Johan de Geer får köpa ”Skända flaggan”"
+          },
+          "en": {
+            "title": "Carl-Johan de Geer may buy “Skända flaggan”"
+          }
+        }
+      ]
+    },
+    {
       "id": "5b83fddf0c59",
       "source_count": 4,
       "sources": [
@@ -725,81 +928,6 @@
           },
           "en": {
             "title": "Weaker-than-expected flu vaccine worries the Public Health Agency"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f8e5cb8923ff",
-      "source_count": 3,
-      "sources": [
-        "svt",
-        "svd",
-        "di"
-      ],
-      "first_published_at": "2026-12-14T13:12:23+01:00",
-      "last_published_at": "2026-12-14T13:17:46+01:00",
-      "lead": {
-        "id": "f8e5cb8923ff",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/halland/ringhals-reaktor-4-startas-pa-halv-effekt",
-        "guid": "https://www.svt.se/nyheter/lokalt/halland/ringhals-reaktor-4-startas-pa-halv-effekt",
-        "published_at": "2026-12-14T13:12:23+01:00",
-        "fetched_at": "2026-12-14T13:15:50+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Ringhals reaktor 4 startas – på halv effekt",
-          "summary": "Under måndagen återstartas reaktor 4 på Ringhals kärnkraftverk utanför Varberg. Men reaktorn kommer inledningsvis bara att producera med halv effekt. Orsaken är ett ångläckage.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ringhals reactor 4 restarted – at half capacity",
-          "summary": "On Monday, reactor 4 at the Ringhals nuclear power plant outside Varberg is restarted. However, the reactor will initially produce at only half capacity. The cause is a steam leak."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-14T13:16:03+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3be4ecc46025",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/fel-vid-aterstarten-av-ringhals-4",
-          "published_at": "2026-12-14T13:17:46+01:00",
-          "sv": {
-            "title": "Fel vid återstarten av Ringhals 4"
-          },
-          "en": {
-            "title": "Fault during restart of Ringhals 4"
-          }
-        },
-        {
-          "id": "8982a8ce2685",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81191",
-          "published_at": "2026-12-14T13:14:04+01:00",
-          "sv": {
-            "title": "Fel vid återstart av Ringhals 4"
-          },
-          "en": {
-            "title": "Fault during restart of Ringhals 4"
-          }
-        },
-        {
-          "id": "f8e5cb8923ff",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/halland/ringhals-reaktor-4-startas-pa-halv-effekt",
-          "published_at": "2026-12-14T13:12:23+01:00",
-          "sv": {
-            "title": "Ringhals reaktor 4 startas – på halv effekt"
-          },
-          "en": {
-            "title": "Ringhals reactor 4 restarted – at half capacity"
           }
         }
       ]
@@ -1112,82 +1240,6 @@
           },
           "en": {
             "title": "Sara Hector injured – season in jeopardy"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b34a0ec73aee",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "expressen",
-        "svt"
-      ],
-      "first_published_at": "2026-12-14T11:19:33+01:00",
-      "last_published_at": "2026-12-14T11:29:55+01:00",
-      "lead": {
-        "id": "b34a0ec73aee",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/aGW2xL/carl-johan-de-geer-far-kopa-skanda-flaggan",
-        "guid": "https://www.svd.se/a/aGW2xL/carl-johan-de-geer-far-kopa-skanda-flaggan?utm_medium=rss",
-        "published_at": "2026-12-14T11:19:33+01:00",
-        "fetched_at": "2026-12-14T11:31:11+01:00",
-        "category": "culture",
-        "image_url": "https://akamai.vgc.no/v2/images/31baa1ba-65af-3567-ad4d-2a503bddf85b?format=auto&s=dc5dbea683456db82f3f8a5b40978a9f46a1df58&w=1000",
-        "sv": {
-          "title": "Carl-Johan de Geer får köpa ”Skända flaggan”",
-          "summary": "Polismyndigheten erbjuder nu konstnären Carl-Johan de Geer att köpa elva av sina beslagtagna…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Carl-Johan de Geer may buy “Skända flaggan”",
-          "summary": "The Police Authority now offers artist Carl-Johan de Geer to buy eleven of his seized…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-14T11:31:22+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9933d6a0737d",
-          "source": "svt",
-          "url": "https://www.svt.se/kultur/vandningen-polisen-erbjuder-carl-johan-de-geer-kopa-tillbaka-sina-verk",
-          "published_at": "2026-12-14T11:29:55+01:00",
-          "sv": {
-            "title": "Vändningen: Carl-Johan de Geer får köpa tillbaka ”Skända flaggan”"
-          },
-          "en": {
-            "title": "Turnaround: Carl-Johan de Geer allowed to buy back \"Desecrating the Flag\""
-          }
-        },
-        {
-          "id": "fdde85435872",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/carl-johan-de-geer-far-kopa-skanda-flaggan",
-          "published_at": "2026-12-14T11:27:43+01:00",
-          "sv": {
-            "title": "Carl-Johan de Geer får köpa ”Skända flaggan”"
-          },
-          "en": {
-            "title": "Carl-Johan de Geer allowed to buy \"Desecrating the Flag\""
-          }
-        },
-        {
-          "id": "b34a0ec73aee",
-          "source": "svd",
-          "url": "https://www.svd.se/a/aGW2xL/carl-johan-de-geer-far-kopa-skanda-flaggan",
-          "published_at": "2026-12-14T11:19:33+01:00",
-          "sv": {
-            "title": "Carl-Johan de Geer får köpa ”Skända flaggan”"
-          },
-          "en": {
-            "title": "Carl-Johan de Geer may buy “Skända flaggan”"
           }
         }
       ]
@@ -1715,6 +1767,69 @@
           },
           "en": {
             "title": "Trump: Hopes Putin is shown respect"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1888e5d33d14",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-14T13:35:56+01:00",
+      "last_published_at": "2026-12-14T13:37:44+01:00",
+      "lead": {
+        "id": "1888e5d33d14",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/dJmOlw/sanktioner-mot-iran-for-attack-mot-frysar-i-eu",
+        "guid": "https://www.aftonbladet.se/nyheter/a/dJmOlw/sanktioner-mot-iran-for-attack-mot-frysar-i-eu?utm_medium=rss",
+        "published_at": "2026-12-14T13:35:56+01:00",
+        "fetched_at": "2026-12-14T13:45:52+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/518fd13d-4bce-355f-8a87-89af4a5b4ec0?format=auto&s=91ae868ef8994064294d7e839569dc82e64847c9&w=1000",
+        "sv": {
+          "title": "Sanktioner mot Iran för attack mot frysar i EU",
+          "summary": "EU-sanktioner införs mot tre iranier och en del av Irans revolutionära garde efter cyberattacker mot…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Sanctions against Iran over attack on freezers in EU",
+          "summary": "EU sanctions are imposed on three Iranians and a part of Iran's Revolutionary Guard following cyberattacks against French freezer display cabinets…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-14T13:45:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e9e5e4886921",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/sanktioner-mot-iran-for-attack-mot-frysar-i-eu",
+          "published_at": "2026-12-14T13:37:44+01:00",
+          "sv": {
+            "title": "Sanktioner mot Iran för attack mot frysar i EU"
+          },
+          "en": {
+            "title": "Sanctions against Iran over attack on freezers in EU"
+          }
+        },
+        {
+          "id": "1888e5d33d14",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJmOlw/sanktioner-mot-iran-for-attack-mot-frysar-i-eu",
+          "published_at": "2026-12-14T13:35:56+01:00",
+          "sv": {
+            "title": "Sanktioner mot Iran för attack mot frysar i EU"
+          },
+          "en": {
+            "title": "Sanctions against Iran over attack on freezers in EU"
           }
         }
       ]
@@ -2379,69 +2494,6 @@
           },
           "en": {
             "title": "Influenza vaccine protection worse than expected"
-          }
-        }
-      ]
-    },
-    {
-      "id": "77cd0f51b8fa",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-14T08:12:04+01:00",
-      "last_published_at": "2026-12-14T08:12:05+01:00",
-      "lead": {
-        "id": "77cd0f51b8fa",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/nLwRpQ/professor-vi-ar-mycket-mer-pa-kamera-an-vi-tror",
-        "guid": "https://www.aftonbladet.se/nyheter/a/nLwRpQ/professor-vi-ar-mycket-mer-pa-kamera-an-vi-tror?utm_medium=rss",
-        "published_at": "2026-12-14T08:12:04+01:00",
-        "fetched_at": "2026-12-14T08:15:44+01:00",
-        "category": "science_tech",
-        "image_url": "https://akamai.vgc.no/v2/images/5f36f442-0552-3e3f-9b11-e1d0d70d3be3?format=auto&s=e23d8131c52b65fbd69bdb6c9ce2a65d2589b4ad&w=1000",
-        "sv": {
-          "title": "Professor: Vi är mycket mer på kamera än vi tror",
-          "summary": "Vakande digitala ögon håller alltmer koll på oss och videomaterial och bilder blir allt viktigare…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Professor: We are much more on camera than we think",
-          "summary": "Watchful digital eyes keep an ever closer watch on us, and video material and images are becoming increasingly important…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-14T08:15:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3fa8d75dfca5",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Pvyr7p/professor-vi-ar-mycket-mer-pa-kamera-an-vi-tror",
-          "published_at": "2026-12-14T08:12:05+01:00",
-          "sv": {
-            "title": "Professor: Vi är mycket mer på kamera än vi tror"
-          },
-          "en": {
-            "title": "Professor: We are much more on camera than we think"
-          }
-        },
-        {
-          "id": "77cd0f51b8fa",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLwRpQ/professor-vi-ar-mycket-mer-pa-kamera-an-vi-tror",
-          "published_at": "2026-12-14T08:12:04+01:00",
-          "sv": {
-            "title": "Professor: Vi är mycket mer på kamera än vi tror"
-          },
-          "en": {
-            "title": "Professor: We are much more on camera than we think"
           }
         }
       ]
