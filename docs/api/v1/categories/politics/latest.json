@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-14T10:46:06+01:00",
+  "generated_at": "2026-12-14T11:31:28+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e9396566f1b4",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/politik/politikerna-later-ai-skriva-sina-forslag",
+      "guid": "https://www.expressen.se/nyheter/politik/politikerna-later-ai-skriva-sina-forslag/",
+      "published_at": "2026-12-14T11:23:58+01:00",
+      "fetched_at": "2026-12-14T11:31:13+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Politikerna låter AI skriva sina förslag",
+        "summary": "Riksdagsledamöter kan varje år lämna in egna motioner till riksdagen – i år var det över 2 500 förslag. Nästan en tredjedel bedöms vara i princip helt skrivna av AI, visar Expressens granskning. – Den är tvättad med AI, säger Martin Melin (L) om sin motion.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Politicians let AI write their proposals",
+        "summary": "Members of the Riksdag may each year submit their own motions to the Riksdag – this year there were over 2,500 proposals. Almost a third are judged to be essentially entirely written by AI, Expressen's investigation shows. – It is laundered with AI, says Martin Melin (L) about his motion."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-14T11:31:22+01:00"
+      }
+    },
     {
       "id": "bde0a58cdc58",
       "schema_version": 1,
@@ -133,6 +159,35 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T08:45:48+01:00"
+      }
+    },
+    {
+      "id": "cd6dbfd82e53",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4jaUqwmUbDmQaFaIZm5myx/sverige-har-fastnat-i-jaemstaelldhetsarbetet-tvaerstopp",
+      "guid": "4jaUqwmUbDmQaFaIZm5myx",
+      "published_at": "2026-12-14T08:36:59+01:00",
+      "fetched_at": "2026-12-14T11:31:13+01:00",
+      "category": "politics",
+      "feed_categories": [
+        "Nyhetsmorgon"
+      ],
+      "sv": {
+        "title": "Sverige har fastnat i jämställdhetsarbetet: ”Tvärstopp”",
+        "summary": "Rapporten från Allbright visar att endast 31 procent av ledamöterna i ledningsgrupperna och 36 procent i styrelserna är kvinnor. Siffrorna är samma som förra året vilket innebär att Sverige inte klarar EU-direktivet om minst 40 procent kvinnor i styrelser.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Sweden stuck in gender equality work: “Complete standstill”",
+        "summary": "The Allbright report shows that only 31 percent of members of executive management groups and 36 percent of board members are women. The figures are the same as last year, meaning Sweden does not meet the EU directive of at least 40 percent women on boards."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-14T11:31:22+01:00"
       }
     },
     {
@@ -5411,60 +5466,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T00:31:14+01:00"
-      }
-    },
-    {
-      "id": "efa1f0cdd23b",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/mMB2gq/sachsen-anhalt-ulrich-siegmund-afd-har-svurits-in",
-      "guid": "https://www.aftonbladet.se/nyheter/a/mMB2gq/sachsen-anhalt-ulrich-siegmund-afd-har-svurits-in?utm_medium=rss",
-      "published_at": "2026-12-08T22:30:30+01:00",
-      "fetched_at": "2026-12-08T22:31:04+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/9fb064c1-ad3e-34cd-987b-e1b5e315d18a?format=auto&s=bdb7f8a4b85c07f6822f58b4bd3741288ad11948&w=1000",
-      "sv": {
-        "title": "Skulle sväras in – då gick larmet",
-        "summary": "Första sen Nazitysklands fall ✓ Vallöftena",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Was to be sworn in – then the alarm went off",
-        "summary": "First since the fall of Nazi Germany ✓ Election promises"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T22:31:13+01:00"
-      }
-    },
-    {
-      "id": "f8b6e6df654f",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/PvRJrb/maria-leissner-utesluts-fran-liberalerna-man-vill-skramma-folk",
-      "guid": "https://www.svd.se/a/PvRJrb/maria-leissner-utesluts-fran-liberalerna-man-vill-skramma-folk?utm_medium=rss",
-      "published_at": "2026-12-08T22:26:00+01:00",
-      "fetched_at": "2026-12-08T22:31:04+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/c8878d97-d67a-36c9-bf86-6058e5fb9d1b?format=auto&s=4eeff8e74632b1d27d69e19aa5624995de7c1e55&w=1000",
-      "sv": {
-        "title": "Leissner utesluts ur L: ”Man vill skrämma folk”",
-        "summary": "Maria Leissner utesluts ur Liberalerna. ”Ett uttryckt för att man vill statuera ett exempel”, säger…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Leissner expelled from the Liberals: ”They want to scare people”",
-        "summary": "Maria Leissner is expelled from the Liberals. ”An expression of wanting to make an example of someone,” says…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T22:31:13+01:00"
       }
     }
   ]
