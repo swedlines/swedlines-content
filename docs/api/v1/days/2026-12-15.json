@@ -1,7 +1,86 @@
 {
-  "generated_at": "2026-12-15T14:01:10+01:00",
-  "count": 380,
+  "generated_at": "2026-12-15T14:15:50+01:00",
+  "count": 386,
   "items": [
+    {
+      "id": "7b1bd6b25ae3",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/varlden/karl-dalen-tank-vad-det-ar-latt-att-vanja-sig",
+      "guid": "https://www.dn.se/varlden/karl-dalen-tank-vad-det-ar-latt-att-vanja-sig/",
+      "published_at": "2026-12-15T14:09:47+01:00",
+      "fetched_at": "2026-12-15T14:15:38+01:00",
+      "category": "world",
+      "image_url": "https://static.bonniernews.se/ba/bfd949f8-b143-40b0-b226-95884cb7f3c5.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Karl Dalén: Tänk vad det är lätt att vänja sig",
+        "summary": "MIAMI. I den klibbiga Floridavärmen lär världens mäktigaste man gnugga händerna. Hans golfresort får en sällan skådad marknadsföring och utländska statschefer på besök betraktar presidentens gyllene staty. För sju år sedan hade det inte varit möjligt.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Karl Dalén: Think how easy it is to get used to",
+        "summary": "MIAMI. In the sticky Florida heat, the world's most powerful man is said to be rubbing his hands. His golf resort is getting unprecedented marketing, and foreign heads of state visiting are looking at the president's golden statue. Seven years ago, this would not have been possible."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T14:15:48+01:00"
+      }
+    },
+    {
+      "id": "d68c89beb978",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=64208eea-0bd2-455d-8db8-c64bf3ab55e0",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=64208eea-0bd2-455d-8db8-c64bf3ab55e0",
+      "published_at": "2026-12-15T14:09:12+01:00",
+      "fetched_at": "2026-12-15T14:15:41+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Deporterades från Thailand",
+        "summary": "Svensk greps på Arlanda",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Deported from Thailand",
+        "summary": "Swede arrested at Arlanda"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T14:15:48+01:00"
+      }
+    },
+    {
+      "id": "3543b47c26e9",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9365087",
+      "guid": "rss:sr.se/article/9365087",
+      "published_at": "2026-12-15T14:01:00+01:00",
+      "fetched_at": "2026-12-15T14:15:37+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Chefsekonomen lyssnar efter framtidssignaler i Riksbankens besked",
+        "summary": "Riksbanken väntas lämna styrräntan oförändrad på 2 procent vid onsdagens räntebesked. En av orsakerna är att den svenska inflationen är låg, enligt Jens Magnusson, chefsekonom på banken SEB.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Chief economist looks for future signals in the Riksbank's decision",
+        "summary": "The Riksbank is expected to leave the policy rate unchanged at 2 percent at Wednesday's rate decision. One of the reasons is that Swedish inflation is low, according to Jens Magnusson, chief economist at the bank SEB."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T14:15:48+01:00"
+      }
+    },
     {
       "id": "22f8a8ec8270",
       "schema_version": 1,
@@ -27,6 +106,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T14:01:04+01:00"
+      }
+    },
+    {
+      "id": "aae072b7d233",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/stockholmsborsen-surnar-dagens-vinnare-och-forlorare",
+      "guid": "0c47bd78-7612-44f8-8d81-2271eed48d31",
+      "published_at": "2026-12-15T13:56:09+01:00",
+      "fetched_at": "2026-12-15T14:15:42+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/a64cf454-5d19-484a-8e78-82dafbce05c6.jpeg?width=600",
+      "sv": {
+        "title": "Stockholmsbörsen surnar – dagens vinnare och förlorare",
+        "summary": "Musten har gått ur Stockholmsbörsen efter förra veckans idoga uppgångar. Verkstadssektorn agerar sänke, delvis på grund av en analys från den brittiska storbanken Barclays.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Stockholm stock exchange loses steam – today's winners and losers",
+        "summary": "The momentum has gone out of the Stockholm stock exchange after last week's vigorous gains. The engineering sector is acting weak, partly due to an analysis from the British major bank Barclays."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T14:15:48+01:00"
       }
     },
     {
@@ -131,6 +237,35 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T14:01:04+01:00"
+      }
+    },
+    {
+      "id": "09753890e05b",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/2aTQm92wQBygm7BHWSWMRx/smilla-sundell-tog-thaiboxningsvaerlden-med-storm-nu-vaentar-ufc",
+      "guid": "2aTQm92wQBygm7BHWSWMRx",
+      "published_at": "2026-12-15T13:46:50+01:00",
+      "fetched_at": "2026-12-15T14:15:42+01:00",
+      "category": "sports",
+      "feed_categories": [
+        "Sport"
+      ],
+      "sv": {
+        "title": "Smilla Sundell tog thaiboxningsvärlden med storm – nu väntar UFC",
+        "summary": "Hon flyttade till Thailand som ung, hittade thaiboxningen och tog sporten med storm. Som 17-åring blev Sundell den yngsta världsmästaren någonsin. Nu väntar nästa stora utmaning i karriären –MMA. Dessutom har hon skrivit kontrakt med UFC – världens största MMA-organisation.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Smilla Sundell took the Thai boxing world by storm – now UFC awaits",
+        "summary": "She moved to Thailand as a young person, found Thai boxing and took the sport by storm. At 17, Sundell became the youngest world champion ever. Now the next big challenge in her career awaits – MMA. In addition, she has signed a contract with UFC – the world's largest MMA organisation."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T14:15:48+01:00"
       }
     },
     {
@@ -340,6 +475,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T13:45:46+01:00"
+      }
+    },
+    {
+      "id": "bd772b47820c",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/noje/vill-du-fa-besok-av-expressens-tomte",
+      "guid": "https://www.expressen.se/noje/vill-du-fa-besok-av-expressens-tomte/",
+      "published_at": "2026-12-15T13:37:40+01:00",
+      "fetched_at": "2026-12-15T14:15:41+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Vill du få besök av Expressens tomte?",
+        "summary": "Hoho! Nedräkningen är i gång och nu är det inte många dagar kvar till julafton. Expressens tomtehjälpreda Penny Parnevik kommer sprida julstämning och dela ut julklappar – kanske är det du som får ett besök?",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Would you like a visit from Expressen's Santa?",
+        "summary": "Hoho! The countdown is on and there are not many days left until Christmas Eve. Expressen's Santa helper Penny Parnevik will spread Christmas cheer and hand out presents – could it be you who gets a visit?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T14:15:48+01:00"
       }
     },
     {
