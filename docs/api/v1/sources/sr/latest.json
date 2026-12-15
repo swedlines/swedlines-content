@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-15T18:30:59+01:00",
+  "generated_at": "2026-12-15T19:01:17+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9c94b87246f3",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9365556",
+      "guid": "rss:sr.se/article/9365556",
+      "published_at": "2026-12-15T18:47:00+01:00",
+      "fetched_at": "2026-12-15T19:01:00+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Ny gul varning för plötslig ishalka",
+        "summary": "SMHI varnar på nytt för plötslig ishalka i mellersta Sverige och delar av Norrland imorgon, onsdag. Gula varningar gäller bland annat i Jämtland, Västernorrland, Västerbotten, Gävleborg, Dalarna och Värmland.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "New yellow warning for sudden black ice",
+        "summary": "SMHI again warns of sudden black ice in central Sweden and parts of Norrland tomorrow, Wednesday. Yellow warnings apply in Jämtland, Västernorrland, Västerbotten, Gävleborg, Dalarna and Värmland, among others."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T19:01:11+01:00"
+      }
+    },
     {
       "id": "3e083f69a8a8",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T16:01:33+01:00"
-      }
-    },
-    {
-      "id": "42e4e6cc6b1a",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9359191",
-      "guid": "rss:sr.se/article/9359191",
-      "published_at": "2026-12-09T15:07:00+01:00",
-      "fetched_at": "2026-12-09T15:15:42+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Hizbollah-anhängare i protester på Libanons gator",
-        "summary": "Konflikten om Hizbollahs vapen har flyttat ut på Libanons gator. Hizbollah-anhängare blockerar vägar och drabbar samman med landets säkerhetsstyrkor. Stora delar av landets politiska ledning vill begränsa Hizbollahs militära makt, men gruppen visar inga tecken på att backa.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Hizbollah supporters in protests on Lebanon's streets",
-        "summary": "The dispute over Hizbollah's weapons has moved onto Lebanon's streets. Hizbollah supporters are blocking roads and clashing with the country's security forces. Large parts of the country's political leadership want to curb Hizbollah's military power, but the group shows no signs of backing down."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-09T15:15:48+01:00"
       }
     }
   ]
