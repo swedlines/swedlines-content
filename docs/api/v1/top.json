@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:01:11+01:00",
+  "generated_at": "2026-12-15T23:15:39+01:00",
   "count": 30,
   "stories": [
     {
@@ -2472,6 +2472,69 @@
       ]
     },
     {
+      "id": "48d4db574b70",
+      "source_count": 2,
+      "sources": [
+        "dn",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-15T20:17:54+01:00",
+      "last_published_at": "2026-12-15T23:08:38+01:00",
+      "lead": {
+        "id": "48d4db574b70",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/varlden/trumps-gavor-till-varldstopparna-golfklubbor-och-kepsar",
+        "guid": "https://www.dn.se/varlden/trumps-gavor-till-varldstopparna-golfklubbor-och-kepsar/",
+        "published_at": "2026-12-15T20:17:54+01:00",
+        "fetched_at": "2026-12-15T20:30:59+01:00",
+        "category": "world",
+        "image_url": "https://static.bonniernews.se/ba/41dc60f2-b23f-4700-94df-f5f9d7ace937.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Trumps gåvor till världsledarna: Golfklubbor och kepsar",
+          "summary": "På G20-möten brukar världsledarna få presenter som representerar värdlandets kultur och historia. I år präglas gåvorna tydligt av president Trumps stora intresse.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trump's gifts to world leaders: golf clubs and caps",
+          "summary": "At G20 meetings, world leaders usually receive presents representing the host country's culture and history. This year the gifts clearly reflect President Trump's strong interest."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-15T20:31:06+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "49ba92a12cee",
+          "source": "expressen",
+          "url": "https://www.expressen.se/tv/nyheter/varlden/trumps-gava-till-varldsledarna-valdigt-dyr",
+          "published_at": "2026-12-15T23:08:38+01:00",
+          "sv": {
+            "title": "Trumps gåva till världsledarna: ”Väldigt dyr”"
+          },
+          "en": {
+            "title": "Trump's gift to world leaders: \"Very expensive\""
+          }
+        },
+        {
+          "id": "48d4db574b70",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/trumps-gavor-till-varldstopparna-golfklubbor-och-kepsar",
+          "published_at": "2026-12-15T20:17:54+01:00",
+          "sv": {
+            "title": "Trumps gåvor till världsledarna: Golfklubbor och kepsar"
+          },
+          "en": {
+            "title": "Trump's gifts to world leaders: golf clubs and caps"
+          }
+        }
+      ]
+    },
+    {
       "id": "c101fce4d498",
       "source_count": 2,
       "sources": [
@@ -2839,65 +2902,6 @@
           },
           "en": {
             "title": "Centre Party drops towards the threshold in new poll"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e468fbf46a89",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-15T18:33:25+01:00",
-      "last_published_at": "2026-12-15T20:23:43+01:00",
-      "lead": {
-        "id": "e468fbf46a89",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81225",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81225&utm_medium=rss",
-        "published_at": "2026-12-15T18:33:25+01:00",
-        "fetched_at": "2026-12-15T18:45:38+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Trump ska vittna under ed mot BBC"
-        },
-        "en": {
-          "title": "Trump to testify under oath against BBC"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-15T18:45:45+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "892143087806",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/qOR1e0/da-lamnar-trump-sitt-vittnesmal-mot-bbc",
-          "published_at": "2026-12-15T20:23:43+01:00",
-          "sv": {
-            "title": "Då lämnar Trump sitt vittnesmål mot BBC"
-          },
-          "en": {
-            "title": "Then Trump gives his testimony against the BBC"
-          }
-        },
-        {
-          "id": "e468fbf46a89",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81225",
-          "published_at": "2026-12-15T18:33:25+01:00",
-          "sv": {
-            "title": "Trump ska vittna under ed mot BBC"
-          },
-          "en": {
-            "title": "Trump to testify under oath against BBC"
           }
         }
       ]

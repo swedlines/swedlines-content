@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-15T23:01:11+01:00",
+  "generated_at": "2026-12-15T23:15:39+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "49ba92a12cee",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/trumps-gava-till-varldsledarna-valdigt-dyr",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/trumps-gava-till-varldsledarna-valdigt-dyr",
+      "published_at": "2026-12-15T23:08:38+01:00",
+      "fetched_at": "2026-12-15T23:15:32+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trumps gåva till världsledarna: ”Väldigt dyr”",
+        "summary": "Efter G20-mötet: ”Väldigt dyr”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump's gift to world leaders: \"Very expensive\"",
+        "summary": "After the G20 meeting: \"Very expensive\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T23:15:36+01:00"
+      }
+    },
+    {
+      "id": "ae4a3188169d",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/ebba-buschs-kritik-mot-trump-djupt-oroande",
+      "guid": "https://www.expressen.se/nyheter/sverige/ebba-buschs-kritik-mot-trump-djupt-oroande/",
+      "published_at": "2026-12-15T23:00:23+01:00",
+      "fetched_at": "2026-12-15T23:15:32+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Ebba Buschs kritik mot Trump: ”Djupt oroande”",
+        "summary": "Trumptoppar i mingel med Putins utrikesminister. Ebba Busch är inte imponerad. – Djupt oroande, säger hon om den amerikanske presidentens sätt att hantera relationen till Ryssland.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Ebba Busch criticises Trump: \"Deeply worrying\"",
+        "summary": "Trump top officials mingle with Putin's foreign minister. Ebba Busch is not impressed. – Deeply worrying, she says of the American president's way of handling the relationship with Russia."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T23:15:36+01:00"
+      }
+    },
     {
       "id": "c4bb5d49ca37",
       "schema_version": 1,
@@ -5358,60 +5410,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T15:45:43+01:00"
-      }
-    },
-    {
-      "id": "afd3db642ca8",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/uppat-pa-wall-street-oracle-lyfter-pa-rapport",
-      "guid": "0ecb869d-5f3a-466b-9a00-a2265c69ef76",
-      "published_at": "2026-12-15T15:33:44+01:00",
-      "fetched_at": "2026-12-15T15:45:38+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/af44d231-c833-44f5-aa9d-9872ec001ecd.jpeg?width=600",
-      "sv": {
-        "title": "Uppåt på Wall Street – Oracle lyfter på rapport",
-        "summary": "USA-börserna inleder tisdagen med stigande index. På bolagsnivå lyfter mjukvarujätten Oracle efter att ha levererat en bättre rapport än väntat.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Up on Wall Street – Oracle lifts on report",
-        "summary": "US stock exchanges open Tuesday with rising indices. At company level, software giant Oracle is rising after delivering a better-than-expected report."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T15:45:43+01:00"
-      }
-    },
-    {
-      "id": "b4b83cfa98ba",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/ekonomi/regeringen-oppnar-for-elstod-till-foretag",
-      "guid": "6e5a4147-e847-41d9-bb16-aff9fa236716",
-      "published_at": "2026-12-15T15:29:07+01:00",
-      "fetched_at": "2026-12-15T15:30:59+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/9aaf0bbf-51f7-4b03-867f-2f57ded1351d.jpg?width=600",
-      "sv": {
-        "title": "Regeringen öppnar för elstöd till företag",
-        "summary": "Energiminister Carl-Oskar Bohlin (M) öppnar för att bredda elstödet till att även inkludera företag, rapporterar Dagens industri.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Government opens up to electricity subsidies for businesses",
-        "summary": "Energy Minister Carl-Oskar Bohlin (M) is open to extending the electricity subsidy to include businesses as well, reports Dagens industri."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T15:31:03+01:00"
       }
     }
   ]
