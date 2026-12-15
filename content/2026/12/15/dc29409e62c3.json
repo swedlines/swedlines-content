@@ -6,13 +6,21 @@
   "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3f39be7b-7ab3-4de7-83e6-38f037ea2494",
   "published_at": "2026-12-15T06:25:46+01:00",
   "fetched_at": "2026-12-15T06:45:45+01:00",
-  "category": "general",
+  "category": "weather",
   "sv": {
     "title": "Varnar för plötslig ishalka",
     "summary": "Risk för minusregn",
     "summary_origin": "feed"
   },
+  "en": {
+    "title": "Warning of sudden black ice",
+    "summary": "Risk of freezing rain"
+  },
   "translation": {
-    "status": "pending"
+    "status": "done",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-11-14b",
+    "translated_at": "2026-12-15T12:46:57+01:00"
   }
 }

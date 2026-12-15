@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-15T12:30:50+01:00",
+  "generated_at": "2026-12-15T12:52:18+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b7097048fe58",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/fastighetsaffarer/84-aring-ny-agare-till-villa",
+      "guid": "8b6c0474-8ae1-4a4f-98dd-60ad369484fc",
+      "published_at": "2026-12-15T12:31:55+01:00",
+      "fetched_at": "2026-12-15T12:44:32+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "84-åring ny ägare till villa"
+      },
+      "en": {
+        "title": "84-year-old new owner of villa"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:44:51+01:00"
+      }
+    },
     {
       "id": "9f7477e70fe2",
       "schema_version": 1,
@@ -10,15 +33,23 @@
       "guid": "cea20fc5-619d-457f-94cd-d846d2da214c",
       "published_at": "2026-12-15T12:26:53+01:00",
       "fetched_at": "2026-12-15T12:30:48+01:00",
-      "category": "general",
+      "category": "politics",
       "image_url": "https://static.bonniernews.se/ba/c9b701f5-e5f7-428f-9c04-adbc587f21b4.jpg?width=600",
       "sv": {
         "title": "Bohlin efter elmötet med V: Värt köra i botten",
         "summary": "Energiminister Carl-Oskar Bohlin (M) beskriver elmötet med V-ledaren Nooshi Dadgostar som ”konstruktivt”.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Bohlin after electricity meeting with V: Worth running it into the ground",
+        "summary": "Energy minister Carl-Oskar Bohlin (M) describes the electricity meeting with V leader Nooshi Dadgostar as “constructive”."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:44:51+01:00"
       }
     },
     {
@@ -29,15 +60,23 @@
       "guid": "428ba9d9-b4f1-44fd-8f03-e5adb9d4035a",
       "published_at": "2026-12-15T12:13:41+01:00",
       "fetched_at": "2026-12-15T12:15:47+01:00",
-      "category": "general",
+      "category": "sports",
       "image_url": "https://static.bonniernews.se/ba/7940c3a6-5000-4a34-b390-1c5ec1b0ba2b.jpg?width=600",
       "sv": {
         "title": "La Liga-målvakt utsatt för rån – bands fast",
         "summary": "Celta Vigos målvakt Ionut Radu, som också vaktar Rumäniens landslagsmål, blev överfallen och rånad i sitt hem i helgen.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "La Liga goalkeeper robbed – suspects nabbed",
+        "summary": "Celta Vigo goalkeeper Ionut Radu, who also guards Romania's national team goal, was assaulted and robbed in his home over the weekend."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:44:51+01:00"
       }
     },
     {
@@ -48,15 +87,23 @@
       "guid": "639ae921-6315-47e2-8f2c-7ea8b9c7d4cf",
       "published_at": "2026-12-15T12:06:02+01:00",
       "fetched_at": "2026-12-15T12:09:07+01:00",
-      "category": "general",
+      "category": "science_tech",
       "image_url": "https://static.bonniernews.se/ba/fd59517f-5672-4fa4-a742-187746bb56f2.jpg?width=600",
       "sv": {
         "title": "EU ger grönt ljus till Teslas självkörning",
         "summary": "Teslas så kallade självkörningssystem har fått grönt ljus inom EU, meddelar biltillverkaren.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "EU gives green light to Tesla's self-driving",
+        "summary": "Tesla's so-called self-driving system has received the green light within the EU, the carmaker announces."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:44:51+01:00"
       }
     },
     {
@@ -67,15 +114,23 @@
       "guid": "c3f6f1c5-71ea-42cb-bc7f-0f5122616c3d",
       "published_at": "2026-12-15T12:04:49+01:00",
       "fetched_at": "2026-12-15T12:09:07+01:00",
-      "category": "general",
+      "category": "world",
       "image_url": "https://static.bonniernews.se/ba/6d297095-9670-41b7-a881-1829381c62ef.jpg?width=600",
       "sv": {
         "title": "Spansk snabbtågslinje öppnas igen efter dödskrasch",
         "summary": "På torsdag öppnas järnvägssträckan mellan Madrid och Sevilla igen efter kollisionen mellan två höghastighetståg i oktober där 69 människor miste livet.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Spanish high-speed rail line reopens after fatal crash",
+        "summary": "On Thursday the railway section between Madrid and Seville reopens after the collision between two high-speed trains in October in which 69 people lost their lives."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:44:51+01:00"
       }
     },
     {
@@ -86,15 +141,23 @@
       "guid": "631d4032-121a-405b-a09c-8ae18d5718ed",
       "published_at": "2026-12-15T12:02:00+01:00",
       "fetched_at": "2026-12-15T12:09:07+01:00",
-      "category": "general",
+      "category": "sweden",
       "image_url": "https://static.bonniernews.se/ba/157ea544-3705-4385-8246-34c7ae9e095a.jpeg?width=600",
       "sv": {
         "title": "Nej till gratisbad för unga i Lund",
         "summary": "Kultur- och fritidsnämnden i Lund säger nej till ett medborgarförslag om gratis inträde för barn och unga på friluftsbaden.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "No to free baths for young people in Lund",
+        "summary": "Lund's culture and leisure committee says no to a citizens' proposal for free admission for children and young people at the outdoor baths."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:44:51+01:00"
       }
     },
     {
@@ -105,15 +168,23 @@
       "guid": "f9bbab1e-7fc2-4b31-812f-07814262cff0",
       "published_at": "2026-12-15T12:00:00+01:00",
       "fetched_at": "2026-12-15T12:01:03+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/1ed2fb80-502b-485f-917e-4fec86a92bdd.jpeg?width=600",
       "sv": {
         "title": "Bostadsrätternas avgifter har stigit med nästan en fjärdedel",
         "summary": "Räntechocken de senaste fyra åren har drivit upp bostadsrätternas avgifter både nationellt och i Stormalmö med över 20 procent. – Avgifterna har höjts väldigt mycket under denna period, säger Linda Hasselvik, privat- och boendeekonom på SBAB.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Housing association fees have risen by almost a quarter",
+        "summary": "The interest rate shock over the past four years has pushed up housing association fees both nationally and in Stormalmö by over 20 percent. – The fees have risen very sharply during this period, says Linda Hasselvik, private and housing economist at SBAB."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:16+01:00"
       }
     },
     {
@@ -124,15 +195,23 @@
       "guid": "065e53cc-2a79-40ec-8767-4cde51b847ea",
       "published_at": "2026-12-15T11:43:52+01:00",
       "fetched_at": "2026-12-15T11:45:44+01:00",
-      "category": "general",
+      "category": "culture",
       "image_url": "https://static.bonniernews.se/ba/6bc5e734-ed27-47ad-b95e-6984a196f67d.jpeg?width=600",
       "sv": {
         "title": "Guldbaggesuccé för ”Arkipelag” och ”Jävla karlar” – men skånska ”Värn” borde fått mer kärlek",
         "summary": "Skåningen John Skoogs film har en högre konstnärlig svansföring än någon av de andra tävlande filmerna.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Guldbagge success for “Arkipelag” and “Jävla karlar”, but Skåne's “Värn” deserved more love",
+        "summary": "John Skoog's film from Skåne has more artistic momentum than any of the other competing films."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:16+01:00"
       }
     },
     {
@@ -143,15 +222,23 @@
       "guid": "aeabfa68-e26d-43ec-84c3-4a0c4eb3352c",
       "published_at": "2026-12-15T11:30:00+01:00",
       "fetched_at": "2026-12-15T11:30:52+01:00",
-      "category": "general",
+      "category": "other",
       "image_url": "https://static.bonniernews.se/ba/b02de4a4-1abe-4072-97ea-0c8165c5f700.jpeg?width=600",
       "sv": {
         "title": "Jag är rädd för att göra fel i mitt jobb – vad kan jag göra åt min ångest?",
         "summary": "Rädsla för att begå misstag på arbetet kan skapa ångest. Psykologen tipsar om hur man kan hantera känslan av osäkerhet.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "I'm afraid of making mistakes at my job – what can I do about my anxiety?",
+        "summary": "Fear of making mistakes at work can create anxiety. The psychologist offers tips on how to handle the feeling of uncertainty."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:16+01:00"
       }
     },
     {
@@ -162,15 +249,23 @@
       "guid": "9096aa53-7856-46c9-a775-d65fc7e7530b",
       "published_at": "2026-12-15T11:27:55+01:00",
       "fetched_at": "2026-12-15T11:30:52+01:00",
-      "category": "general",
+      "category": "crime",
       "image_url": "https://static.bonniernews.se/ba/6e6273c9-11d3-4a6c-b417-e1aff3e86534.jpg?width=600",
       "sv": {
         "title": "Man döms för dödsolycka på Östermalm",
         "summary": "En man i 20-årsåldern döms till rättspsykiatrisk vård för en dödsolycka på Östermalm i Stockholm i september.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Man convicted of fatal accident in Östermalm",
+        "summary": "A man in his twenties is sentenced to forensic psychiatric care for a fatal accident in Östermalm, Stockholm, in September."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:16+01:00"
       }
     },
     {
@@ -181,15 +276,23 @@
       "guid": "ca78cd3c-eb59-44af-8f40-95017bfa78fe",
       "published_at": "2026-12-15T11:24:23+01:00",
       "fetched_at": "2026-12-15T11:30:52+01:00",
-      "category": "general",
+      "category": "sports",
       "image_url": "https://static.bonniernews.se/ba/43a5e1d0-0136-4c35-b0dd-56d4abcdde36.jpg?width=600",
       "sv": {
         "title": "Får inte spela framåt – nobbar VM",
         "summary": "Landslagsveteranerna Jim Gottfridsson och Jonathan Carlsbogård saknas båda i Sveriges trupp till handbolls-VM i Tyskland.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Not selected as forwards – passes on the World Championship",
+        "summary": "National team veterans Jim Gottfridsson and Jonathan Carlsbogård are both missing from Sweden's squad for the handball World Championship in Germany."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:16+01:00"
       }
     },
     {
@@ -200,15 +303,23 @@
       "guid": "71ee9566-f6f6-4961-82cf-613eacc6aae5",
       "published_at": "2026-12-15T11:11:15+01:00",
       "fetched_at": "2026-12-15T11:15:40+01:00",
-      "category": "general",
+      "category": "world",
       "image_url": "https://static.bonniernews.se/ba/637cbf5c-b207-45c6-a9c6-94ff31583274.jpg?width=600",
       "sv": {
         "title": "EU-ledare till Serbien efter fabriksexplosion",
         "summary": "EU-kommissionens ordförande Ursula von der Leyen reser till Serbien på torsdag med anledning av de omfattande explosionerna i en sprängmedelsfabrik.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "EU leader to Serbia after factory explosion",
+        "summary": "European Commission President Ursula von der Leyen travels to Serbia on Thursday in connection with the extensive explosions at an explosives factory."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:36+01:00"
       }
     },
     {
@@ -219,12 +330,19 @@
       "guid": "113e5560-c6ab-4362-b201-015c1399742d",
       "published_at": "2026-12-15T11:08:47+01:00",
       "fetched_at": "2026-12-15T11:15:40+01:00",
-      "category": "general",
+      "category": "economy",
       "sv": {
         "title": "Nya ägarna ärver huset på Castnersgatan 3"
       },
+      "en": {
+        "title": "New owners inherit the house on Castnersgatan 3"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:36+01:00"
       }
     },
     {
@@ -235,15 +353,23 @@
       "guid": "b16ef9ff-7947-4bbc-ba31-13c3b9dbd0ba",
       "published_at": "2026-12-15T10:52:23+01:00",
       "fetched_at": "2026-12-15T11:00:54+01:00",
-      "category": "general",
+      "category": "culture",
       "image_url": "https://static.bonniernews.se/ba/f03850cc-515c-4c08-8e30-0ad21693c84f.jpg?width=600",
       "sv": {
         "title": "Kikki Danielsson ska opereras – avstår pressträff",
         "summary": "Kikki Danielsson ställer in sin medverkan på pressträffen inför ”Stjärnorna på slottet”, skriver Aftonbladet. Anledningen är att hon ska genomgå en operation.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Kikki Danielsson to undergo surgery – withdraws from press conference",
+        "summary": "Kikki Danielsson is cancelling her participation in the press conference ahead of “Stjärnorna på slottet”, Aftonbladet writes. The reason is that she is to undergo an operation."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:36+01:00"
       }
     },
     {
@@ -254,15 +380,23 @@
       "guid": "83e6e6b7-b971-4832-978e-b641dbb9e08b",
       "published_at": "2026-12-15T10:39:53+01:00",
       "fetched_at": "2026-12-15T10:45:41+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/d9dd02b1-015f-47f0-8b12-c2bfd9c76aa2.jpg?width=600",
       "sv": {
         "title": "Ville jobba på distans – fick sparken",
         "summary": "En it-konsult, som arbetat på distans i flera år, blev ombedd att börja jobba på kontoret. Mannen vägrade – och fick till slut sparken.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Wanted to work remotely – got fired",
+        "summary": "An IT consultant who had worked remotely for several years was asked to start working from the office. The man refused – and was eventually fired."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:45+01:00"
       }
     },
     {
@@ -273,15 +407,23 @@
       "guid": "3d1e36ac-7f0f-476a-839e-a66dbd5c95ae",
       "published_at": "2026-12-15T10:31:53+01:00",
       "fetched_at": "2026-12-15T10:45:41+01:00",
-      "category": "general",
+      "category": "world",
       "image_url": "https://static.bonniernews.se/ba/aab49dbc-53c8-4b00-8b57-7bd791c0c4ec.jpg?width=600",
       "sv": {
         "title": "Största fångutväxlingen hittills ska börja i dag",
         "summary": "Ryssland och Ukraina ska genomföra en omfattande utväxling av krigsfångar under tisdagen och onsdagen, enligt den statliga belarusiska nyhetsbyrån Belta.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Largest prisoner exchange so far to begin today",
+        "summary": "Russia and Ukraine are to carry out a large-scale exchange of prisoners of war on Tuesday and Wednesday, according to the Belarusian state news agency Belta."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:45+01:00"
       }
     },
     {
@@ -292,15 +434,23 @@
       "guid": "4aaafb50-5faf-4f8f-80a0-e1459549299d",
       "published_at": "2026-12-15T10:28:30+01:00",
       "fetched_at": "2026-12-15T10:30:57+01:00",
-      "category": "general",
+      "category": "sweden",
       "image_url": "https://static.bonniernews.se/ba/c7a911d2-9d75-4158-ba41-010d00e7e955.jpg?width=600",
       "sv": {
         "title": "Fyra av tio i utsatta områden osäkra på simning",
         "summary": "Födelseland och bostadsort har stor betydelse för vem som är simkunnig i Sverige, enligt en undersökning. – Det handlar främst om rädsla för vatten, säger Mikael Olausson vid Svenska Livräddningssällskapet.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Four in ten in vulnerable areas unsure about swimming",
+        "summary": "Country of birth and place of residence have a major impact on who can swim in Sweden, according to a survey. – It is mainly about fear of water, says Mikael Olausson of the Swedish Life Saving Society."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:45+01:00"
       }
     },
     {
@@ -311,15 +461,23 @@
       "guid": "6be09a32-5423-429e-9a4d-f9fe00d7172b",
       "published_at": "2026-12-15T10:23:47+01:00",
       "fetched_at": "2026-12-15T10:30:57+01:00",
-      "category": "general",
+      "category": "culture",
       "image_url": "https://static.bonniernews.se/ba/a96147d6-fbba-491b-b70b-95f56658deca.jpg?width=600",
       "sv": {
         "title": "Här är Guldbaggenomineringarna",
         "summary": "”Jävla karlar” får flest nomineringar till Guldbaggen – nio stycken. ”Arkipelag” har åtta vinstchanser – men Alex Schulman nobbas av juryn i regiklassen. Och Jonas Karlsson tangerar rekordet.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Here are the Guldbagge nominations",
+        "summary": "“Jävla karlar” receives the most Guldbagge nominations – nine. “Arkipelag” has eight chances of winning – but Alex Schulman is snubbed by the jury in the directing category. And Jonas Karlsson equals the record."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:45+01:00"
       }
     },
     {
@@ -330,15 +488,23 @@
       "guid": "5a27689f-1f13-4f87-b3f8-b6e7094f1cc2",
       "published_at": "2026-12-15T10:23:02+01:00",
       "fetched_at": "2026-12-15T10:30:57+01:00",
-      "category": "general",
+      "category": "culture",
       "image_url": "https://static.bonniernews.se/ba/e7444178-3c5f-443f-8fc2-88f71e0a9af5.jpg?width=600",
       "sv": {
         "title": "Lindberg lämnar chefspost på Aftonbladet",
         "summary": "Aftonbladets politiske chefredaktör Anders Lindberg lämnar sitt uppdrag, skriver tidningen.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Lindberg leaves post at Aftonbladet",
+        "summary": "Aftonbladet's political editor-in-chief Anders Lindberg is leaving his assignment, the newspaper writes."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:45+01:00"
       }
     },
     {
@@ -349,15 +515,23 @@
       "guid": "7528abda-8639-44f1-b9cc-b9cdce8225ec",
       "published_at": "2026-12-15T10:15:03+01:00",
       "fetched_at": "2026-12-15T10:15:46+01:00",
-      "category": "general",
+      "category": "world",
       "image_url": "https://static.bonniernews.se/ba/1c163cf1-5011-431b-8c42-9285b2c0198c.jpeg?width=600",
       "sv": {
         "title": "Dansk media: Bombattrapper slank igenom säkerhetskontroller på Kastrup",
         "summary": "Nu kommer förklaringen till de långa köerna på Kastrup. Bombattrapper klarade sig igenom säkerhetskontrollen, rapporterar Danmarks Radio. Myndigheterna har tvingat flygplatsen till höjd säkerhet efter incidenterna.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Danish media: Bomb dummies slipped through security checks at Kastrup",
+        "summary": "Now comes the explanation for the long queues at Kastrup. Bomb dummies got through the security check, Danmarks Radio reports. Authorities have forced the airport to high security following the incidents."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:45+01:00"
       }
     },
     {
@@ -368,15 +542,23 @@
       "guid": "477049de-74fa-4b57-9585-6c0b2d92bc5f",
       "published_at": "2026-12-15T10:05:34+01:00",
       "fetched_at": "2026-12-15T10:15:46+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/b75650c8-1cf2-4803-8750-a1c2bba5861c.jpeg?width=600",
       "sv": {
         "title": "Nöjeskvarteret Malmborgens krogar försatta i konkurs",
         "summary": "Nöjeshuset Malmborgen i centrala Malmö har redan meddelat att de planerar att stänga sina restauranger efter årsskiftet. Nu kommer beskedet att de även försätter hela sitt nöjesbolag i konkurs. Hur det påverkar verksamheten de kommande veckorna framgår inte.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Malmborgen entertainment venue's restaurants declared bankrupt",
+        "summary": "The Malmborgen entertainment house in central Malmö has already announced plans to close its restaurants after the turn of the year. Now comes the news that it is also putting its entire entertainment company into bankruptcy. How this will affect operations in the coming weeks is not stated."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:45:45+01:00"
       }
     },
     {
@@ -387,15 +569,23 @@
       "guid": "070551e0-d677-49d1-bd4e-02a3f5d2fe10",
       "published_at": "2026-12-15T09:56:59+01:00",
       "fetched_at": "2026-12-15T10:00:58+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/7fee6e06-e073-4e72-852d-d5eedd390c1e.jpg?width=600",
       "sv": {
         "title": "Astra Zeneca bekräftar miljardköp",
         "summary": "Läkemedelskoncernen Astra Zeneca köper bioteknikbolaget Rhythm Pharmaceuticals för 10,1 miljarder dollar (motsvarande 106 miljarder kronor).",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Astra Zeneca confirms billion acquisition",
+        "summary": "Pharmaceutical group Astra Zeneca is buying biotech company Rhythm Pharmaceuticals for USD 10.1 billion (equivalent to SEK 106 billion)."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:09+01:00"
       }
     },
     {
@@ -406,12 +596,19 @@
       "guid": "45d33554-bc7f-4c64-9348-9de2c0ffa768",
       "published_at": "2026-12-15T09:46:47+01:00",
       "fetched_at": "2026-12-15T10:00:58+01:00",
-      "category": "general",
+      "category": "economy",
       "sv": {
         "title": "Nya ägare tar över villa"
       },
+      "en": {
+        "title": "New owners take over villa"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:09+01:00"
       }
     },
     {
@@ -422,13 +619,20 @@
       "guid": "4fe145d6-6b37-41ca-9703-3fbf1a0b9be8",
       "published_at": "2026-12-15T09:30:00+01:00",
       "fetched_at": "2026-12-15T09:31:08+01:00",
-      "category": "general",
+      "category": "other",
       "image_url": "https://static.bonniernews.se/ba/01360051-12da-4d98-8231-421f3b429a06.jpeg?width=600",
       "sv": {
         "title": "Julen – en påminnelse om interreligiös harmoni"
       },
+      "en": {
+        "title": "Christmas – a reminder of interreligious harmony"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:19+01:00"
       }
     },
     {
@@ -439,14 +643,22 @@
       "guid": "3c158600-c410-478e-b274-dd44cb65f589",
       "published_at": "2026-12-15T08:51:17+01:00",
       "fetched_at": "2026-12-15T09:01:20+01:00",
-      "category": "general",
+      "category": "sports",
       "sv": {
         "title": "Aasmund Bjørkan: Så blir Malmö dominant i Skandinavien",
         "summary": "MFF:s assisterande tränare Aasmund Bjørkan var med och byggde det norska fotbollsmiraklet Bodø/Glimt. Nu gästar han MFF-podden för att berätta om vad Malmö FF kan ta efter. Vad har imponerat på honom, och vad måste bli bättre? Och kan det bli guld redan nästa år?",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Aasmund Bjørkan: This is how Malmö will dominate Scandinavia",
+        "summary": "MFF assistant coach Aasmund Bjørkan helped build the Norwegian football miracle Bodø/Glimt. Now he visits the MFF podcast to talk about what Malmö FF can learn. What has impressed him, and what must improve? And could it be gold as early as next year?"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:19+01:00"
       }
     },
     {
@@ -457,12 +669,19 @@
       "guid": "b7d3ac9a-78a3-4b23-83cb-f68a50634052",
       "published_at": "2026-12-15T08:23:43+01:00",
       "fetched_at": "2026-12-15T08:31:02+01:00",
-      "category": "general",
+      "category": "economy",
       "sv": {
         "title": "127 kvadratmeter stort hus gick för 3,6 miljoner"
       },
+      "en": {
+        "title": "127 square metre house sold for 3.6 million"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:29+01:00"
       }
     },
     {
@@ -473,15 +692,23 @@
       "guid": "5bbb8156-3fba-4a4d-9f60-baf9e5ce31ca",
       "published_at": "2026-12-15T08:10:51+01:00",
       "fetched_at": "2026-12-15T08:15:56+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/b81f1579-a65c-4469-b7b8-cd8dd6d8b125.jpg?width=600",
       "sv": {
         "title": "Priset på julbord – lägsta sedan 2023",
         "summary": "Sänkt matmoms och lägre råvarupriser gör att priset på klassiska julbordsvaror nu är det lägsta sedan 2023.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Price of Christmas buffet – lowest since 2023",
+        "summary": "Reduced food VAT and lower raw material prices mean the price of classic Christmas buffet items is now the lowest since 2023."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:29+01:00"
       }
     },
     {
@@ -492,15 +719,23 @@
       "guid": "837c4706-611b-424d-936f-941c456c019c",
       "published_at": "2026-12-15T07:07:01+01:00",
       "fetched_at": "2026-12-15T07:15:50+01:00",
-      "category": "general",
+      "category": "culture",
       "image_url": "https://static.bonniernews.se/ba/16ec9167-28c6-4dc4-8ed4-9a624d1b26b6.jpg?width=600",
       "sv": {
         "title": "Tina Nordströms ursäkt till svenska folket i radio",
         "summary": "Tina Nordström ber om ursäkt för mattrender hon varit med och skapat och Özz Nûjen berättar om sin största sorg. Här är årets vintervärdar i Sveriges Radio.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Tina Nordström apologises to the Swedish public on the radio",
+        "summary": "Tina Nordström apologises for food trends she helped create, and Özz Nûjen talks about his greatest sorrow. Here are this year's winter hosts on Sveriges Radio."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -511,12 +746,19 @@
       "guid": "eeee80e7-ca15-4369-997d-66eeba14579d",
       "published_at": "2026-12-15T07:02:18+01:00",
       "fetched_at": "2026-12-15T07:15:50+01:00",
-      "category": "general",
+      "category": "economy",
       "sv": {
         "title": "Bjärred: kedjehus har fått ny ägare"
       },
+      "en": {
+        "title": "Bjärred: terraced house has a new owner"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -527,12 +769,19 @@
       "guid": "a839442e-6db4-4583-b16d-0da3b47e393a",
       "published_at": "2026-12-15T07:02:17+01:00",
       "fetched_at": "2026-12-15T07:15:50+01:00",
-      "category": "general",
+      "category": "economy",
       "sv": {
         "title": "Hus på 166 kvm såldes för 11,6 miljoner"
       },
+      "en": {
+        "title": "166 sq m house sold for SEK 11.6 million"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -543,12 +792,19 @@
       "guid": "71f014f3-a00f-4eee-bff5-25bf3e5616ab",
       "published_at": "2026-12-15T07:02:05+01:00",
       "fetched_at": "2026-12-15T07:15:50+01:00",
-      "category": "general",
+      "category": "economy",
       "sv": {
         "title": "Nya ägare till villa"
       },
+      "en": {
+        "title": "New owners for villa"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -559,12 +815,19 @@
       "guid": "62ec5e25-9d99-4667-bb7a-9c1701adea99",
       "published_at": "2026-12-15T07:02:03+01:00",
       "fetched_at": "2026-12-15T07:15:50+01:00",
-      "category": "general",
+      "category": "economy",
       "sv": {
         "title": "Fastigheten på Tvärvägen 4 i Åkarp får ny ägare"
       },
+      "en": {
+        "title": "Property at Tvärvägen 4 in Åkarp gets a new owner"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -575,12 +838,19 @@
       "guid": "bc2e6c6a-ae68-4aee-b3ac-172b2f8992ff",
       "published_at": "2026-12-15T07:01:58+01:00",
       "fetched_at": "2026-12-15T07:15:50+01:00",
-      "category": "general",
+      "category": "economy",
       "sv": {
         "title": "Villa i Östra Grevie, Vellinge såld – för 3,2 miljoner"
       },
+      "en": {
+        "title": "Villa in Östra Grevie, Vellinge sold for SEK 3.2 million"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -591,12 +861,19 @@
       "guid": "42e744b0-edd8-41d2-96c1-e13bb62fbd85",
       "published_at": "2026-12-15T07:01:58+01:00",
       "fetched_at": "2026-12-15T07:15:50+01:00",
-      "category": "general",
+      "category": "economy",
       "sv": {
         "title": "47-åring ny ägare till fastigheten på Börringevägen 32"
       },
+      "en": {
+        "title": "47-year-old is new owner of property at Börringevägen 32"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -607,12 +884,19 @@
       "guid": "672a5181-49f9-4550-885a-6faed150eeea",
       "published_at": "2026-12-15T07:01:55+01:00",
       "fetched_at": "2026-12-15T07:15:50+01:00",
-      "category": "general",
+      "category": "economy",
       "sv": {
         "title": "163 kvadratmeter stort hus i Kävlinge sålt"
       },
+      "en": {
+        "title": "163 sq m house in Kävlinge sold"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -623,15 +907,23 @@
       "guid": "fde4186f-c905-4ca5-ac73-362f151d00d8",
       "published_at": "2026-12-15T07:00:00+01:00",
       "fetched_at": "2026-12-15T07:01:23+01:00",
-      "category": "general",
+      "category": "culture",
       "image_url": "https://static.bonniernews.se/ba/771fa270-5745-428e-8839-34ae8c3009e7.jpeg?width=600",
       "sv": {
         "title": "Claire Keegan skriver om en hustru på otrohetsresa – men något annat i boken berör mig mer",
         "summary": "Vardagens små handlingar och detaljer har livsavgörande betydelse redan i succéförfattarens allra första bok, skriver Julia Svensson.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Claire Keegan writes about a wife on an affair trip – but something else in the book affects me more",
+        "summary": "Everyday small actions and details are of life-defining importance already in the bestselling author's very first book, writes Julia Svensson."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -642,15 +934,23 @@
       "guid": "51fdb40c-d2a3-4f9f-a5d6-cccfccd48e12",
       "published_at": "2026-12-15T06:55:49+01:00",
       "fetched_at": "2026-12-15T07:01:23+01:00",
-      "category": "general",
+      "category": "politics",
       "image_url": "https://static.bonniernews.se/ba/d3a63b7d-b1bc-4322-97d6-3c54a0b274bd.jpg?width=600",
       "sv": {
         "title": "Centern störtdyker i ny mätning – sämsta stödet sedan 60-talet",
         "summary": "Centern hamnar under riksdagsspärren i en ny opinionsundersökning från SVT/Verian. Sedan valet har partiet tappat varannan väljare, enligt mätningen.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Centre Party plunges in new poll – worst support since the 1960s",
+        "summary": "The Centre Party falls below the Riksdag threshold in a new opinion poll from SVT/Verian. Since the election, the party has lost every other voter, according to the poll."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -661,15 +961,23 @@
       "guid": "968a7d18-a2cd-4454-8f2a-37599d7de221",
       "published_at": "2026-12-15T06:45:00+01:00",
       "fetched_at": "2026-12-15T06:45:46+01:00",
-      "category": "general",
+      "category": "politics",
       "image_url": "https://static.bonniernews.se/ba/fc3f3547-ceca-424b-b41b-d1f93b3e41b8.jpeg?width=600",
       "sv": {
         "title": "Stopp: Lund tänker inte hjälpa datacenter",
         "summary": "Lunds kommun tänkte slå fast att kommunen aktivt ska underlätta för företag som vill bygga serverhallar och batterifabriker. Men nu stryker politikerna formuleringen.",
         "summary_origin": "truncated"
       },
+      "en": {
+        "title": "Stop: Lund does not intend to help data centres",
+        "summary": "Lund municipality intended to state that the municipality should actively facilitate companies wanting to build server halls and battery factories. But now the politicians are deleting the wording."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -680,15 +988,23 @@
       "guid": "5f4a119d-4278-46d6-a00c-cc45d5e9feb6",
       "published_at": "2026-12-15T06:32:13+01:00",
       "fetched_at": "2026-12-15T06:45:46+01:00",
-      "category": "general",
+      "category": "culture",
       "image_url": "https://static.bonniernews.se/ba/cdf63c84-8926-4063-96cd-acb0c4cf3a6e.jpg?width=600",
       "sv": {
         "title": "Hon skrev den mest lyssnade boken på Storytel",
         "summary": "Denise Rudbergs ”En sjunde brigad” är den bok som har lyssnats på mest under 2026 på Storytel.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "She wrote the most listened-to book on Storytel",
+        "summary": "Denise Rudberg's \"En sjunde brigad\" is the book that has been listened to most on Storytel during 2026."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:47+01:00"
       }
     },
     {
@@ -699,15 +1015,23 @@
       "guid": "d320f73e-d6ab-4c00-87f0-858ccf36f302",
       "published_at": "2026-12-15T06:15:00+01:00",
       "fetched_at": "2026-12-15T06:15:48+01:00",
-      "category": "general",
+      "category": "sports",
       "image_url": "https://static.bonniernews.se/ba/c77b715d-884f-470e-b969-91374d233982.jpeg?width=600",
       "sv": {
         "title": "Dartspelaren kan kolla på hus till familjen – tack vare VM-platsen",
         "summary": "Svenske Anton Östlund har under hösten tagit sig till två av dartvärldens största turneringar. Prispengarna tar honom närmare att kunna köpa ett eget hus. – Det skulle jag verkligen vilja göra för min familjs skull och speciellt för min son, säger han.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Darts player can look at houses for family – thanks to World Championship spot",
+        "summary": "Swede Anton Östlund has this autumn reached two of darts' biggest tournaments. The prize money brings him closer to being able to buy his own house. – I would really like to do that for my family's sake and especially for my son, he says."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:57+01:00"
       }
     },
     {
@@ -718,15 +1042,23 @@
       "guid": "47347882-0663-43ac-b0e5-02f505bc5c54",
       "published_at": "2026-12-15T06:13:31+01:00",
       "fetched_at": "2026-12-15T06:15:48+01:00",
-      "category": "general",
+      "category": "world",
       "image_url": "https://static.bonniernews.se/ba/fbef0de9-e8e7-4d93-acdb-a8b7db584b62.jpg?width=600",
       "sv": {
         "title": "Ökade larm om ryska hot: ”Fungerar just nu”",
         "summary": "Ryska sabotage mot energianläggningar, ryska hot mot skolor, ryska drönarattacker mot flygplatser. Har landet ökat sina hybridattacker mot Europa? – Inte konkret senaste tiden, man kan säga att de har gjort det under det här året, säger hybridhotsexperten och Rysslandskännaren Hanna Smith.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Rising alarm over Russian threats: \"Working right now\"",
+        "summary": "Russian sabotage of energy facilities, Russian threats against schools, Russian drone attacks on airports. Has the country increased its hybrid attacks on Europe? – Not concretely recently, one can say they have done so during this year, says hybrid threat expert and Russia specialist Hanna Smith."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:57+01:00"
       }
     },
     {
@@ -737,15 +1069,23 @@
       "guid": "7872ac1f-669e-4809-bbd4-3cdb932328bf",
       "published_at": "2026-12-15T06:04:09+01:00",
       "fetched_at": "2026-12-15T06:15:48+01:00",
-      "category": "general",
+      "category": "crime",
       "image_url": "https://static.bonniernews.se/ba/6292d4d2-1410-4ba5-b2dc-8511ae1676a1.jpg?width=600",
       "sv": {
         "title": "Expert: Terrorplan i Malmö del av Irans krigföring",
         "summary": "På tisdagen inleds rättegången mot den 36-årige man som misstänks ha planerat en terrorattack mot synagogan i Malmö. Mannen tros ha agerat på uppdrag av en terrorgrupp kopplad till det iranska revolutionsgardet.",
         "summary_origin": "truncated"
       },
+      "en": {
+        "title": "Expert: Terror plot in Malmö part of Iran's warfare",
+        "summary": "On Tuesday the trial opens against the 36-year-old man suspected of planning a terror attack on the synagogue in Malmö. The man is believed to have acted on behalf of a terror group linked to the Iranian Revolutionary Guard."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:57+01:00"
       }
     },
     {
@@ -756,15 +1096,23 @@
       "guid": "b9585a18-95c2-4535-bcd6-ac2a41368ef9",
       "published_at": "2026-12-15T06:00:16+01:00",
       "fetched_at": "2026-12-15T06:01:18+01:00",
-      "category": "general",
+      "category": "world",
       "image_url": "https://static.bonniernews.se/ba/7ca8f2b5-4056-4e90-b79a-3a4d79152afc.jpg?width=600",
       "sv": {
         "title": "Xi: Kina och EU vid ”avgörande vägskäl”",
         "summary": "Kinas president Xi Jinping betonade vikten av goda relationer mellan Kina och EU under sitt möte med Frankrikes president Emmanuel Macron, under G20-toppmötet i USA.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Xi: China and EU at \"decisive crossroads\"",
+        "summary": "Chinese President Xi Jinping stressed the importance of good relations between China and the EU during his meeting with French President Emmanuel Macron, at the G20 summit in the USA."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:57+01:00"
       }
     },
     {
@@ -775,15 +1123,23 @@
       "guid": "3c691085-96b9-4e09-a6d5-2251ba61e385",
       "published_at": "2026-12-15T06:00:00+01:00",
       "fetched_at": "2026-12-15T06:01:18+01:00",
-      "category": "general",
+      "category": "crime",
       "image_url": "https://static.bonniernews.se/ba/da163238-efb0-4156-bc76-cd6ae8a32a52.jpeg?width=600",
       "sv": {
         "title": "Babels ägare lämnar artister utan gage och har miljoner i skulder",
         "summary": "Artisterna som har spelat på Babel har inte fått sina pengar. Nu kan Sydsvenskan avslöja hur krögaren Stefan Möller, tidigare toppmoderat i Staffanstorp, är efterlyst av myndigheter samtidigt som skulderna hopar sig. Han har inte ens betalat för partykyrkan. – Han vill göra rätt för sig.",
         "summary_origin": "truncated"
       },
+      "en": {
+        "title": "Babel's owner leaves artists without fees and with millions in debt",
+        "summary": "The artists who have played at Babel have not received their money. Now Sydsvenskan can reveal how restaurateur Stefan Möller, formerly a top Moderate in Staffanstorp, is wanted by authorities as debts pile up. He has not even paid for the party church. – He wants to make things right."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:46:57+01:00"
       }
     },
     {
@@ -794,15 +1150,23 @@
       "guid": "d753469a-6b84-4005-afa1-0b814d049154",
       "published_at": "2026-12-15T05:51:13+01:00",
       "fetched_at": "2026-12-15T06:01:18+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/2c487c15-b17b-4d07-be87-734823010cfe.jpg?width=600",
       "sv": {
         "title": "Så mycket får Warren Buffetts närstående",
         "summary": "När arvet efter den bortgångne mångmiljardären Warren Buffett ska fördelas går det mesta till välgörenhet. Men även familjemedlemmar, tidigare kollegor och en bridgepartner finns i testamentet.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "This is how much Warren Buffett's relatives get",
+        "summary": "When the estate of the late billionaire Warren Buffett is distributed, most of it goes to charity. But family members, former colleagues and a bridge partner are also named in the will."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:47:15+01:00"
       }
     },
     {
@@ -813,15 +1177,23 @@
       "guid": "06529831-df6b-4645-929a-ea54cd4c8b84",
       "published_at": "2026-12-15T05:50:35+01:00",
       "fetched_at": "2026-12-15T06:01:18+01:00",
-      "category": "general",
+      "category": "sweden",
       "image_url": "https://static.bonniernews.se/ba/6ed4db1c-471b-444e-a5b5-6d0ea29c94b8.jpg?width=600",
       "sv": {
         "title": "Två nya vägmärken på ingång",
         "summary": "Den 5 januari kommer två nya medlemmar i vägmärkesfamiljen. Båda handlar om järnvägskorsningar.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Two new road signs on the way",
+        "summary": "On 5 January two new members join the road sign family. Both concern railway crossings."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:47:15+01:00"
       }
     },
     {
@@ -832,13 +1204,20 @@
       "guid": "95afdead-7e20-43df-af72-4d104fbd9982",
       "published_at": "2026-12-15T05:50:00+01:00",
       "fetched_at": "2026-12-15T06:01:18+01:00",
-      "category": "general",
+      "category": "crime",
       "image_url": "https://static.bonniernews.se/ba/e281ec4a-abff-42c4-bfc0-7fcad894cccb.jpeg?width=600",
       "sv": {
         "title": "Det är ett trendbrott – det smäller mer och närmare nu"
       },
+      "en": {
+        "title": "It's a trend break – it bangs more and closer now"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:47:15+01:00"
       }
     },
     {
@@ -849,15 +1228,23 @@
       "guid": "9b8fde9d-1fd2-40ad-bcca-b7e142832fce",
       "published_at": "2026-12-15T05:45:17+01:00",
       "fetched_at": "2026-12-15T05:45:53+01:00",
-      "category": "general",
+      "category": "crime",
       "image_url": "https://static.bonniernews.se/ba/a1dc00ba-4a4c-4bba-8a67-fdee89bf03d7.jpg?width=600",
       "sv": {
         "title": "Förlöste barn trots förbud – nu kommer domen",
         "summary": "Agneta Bergenheim fortsatte att jobba som hembarnmorska, trots förbud från Inspektionen för vård och omsorg (Ivo). Nu kommer domen i fallet som väckt ny debatt om hemförlossningar. – Man ser inte helheten, säger hon.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Delivered baby despite ban – now the verdict comes",
+        "summary": "Agneta Bergenheim continued to work as a home midwife despite a ban from the Health and Social Care Inspectorate (IVO). Now the verdict comes in the case that sparked new debate about home births. – You don't see the whole picture, she says."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:47:15+01:00"
       }
     },
     {
@@ -868,15 +1255,23 @@
       "guid": "f9eee565-8f31-4907-a83e-233dc3a807a6",
       "published_at": "2026-12-15T05:30:22+01:00",
       "fetched_at": "2026-12-15T05:31:07+01:00",
-      "category": "general",
+      "category": "sports",
       "image_url": "https://static.bonniernews.se/ba/5bbf0f1d-df4a-4ec1-a197-573e80559dad.jpg?width=600",
       "sv": {
         "title": "Sjöströms känslosamma samtal: ”Det var 50–50”",
         "summary": "En efter en lägger hennes kompisar i simlandslaget av. Senast i raden, Sophie Hansson. – Det är så klart att man saknar dem, säger Sarah Sjöström.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Sjöström's emotional talk: “It was 50–50”",
+        "summary": "One by one her teammates on the swimming national team are leaving. Latest in line, Sophie Hansson. – It's obviously natural to miss them, says Sarah Sjöström."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:47:37+01:00"
       }
     },
     {
@@ -887,15 +1282,23 @@
       "guid": "13345dcf-3a71-4868-b284-91f76f7be3ae",
       "published_at": "2026-12-15T05:30:00+01:00",
       "fetched_at": "2026-12-15T05:31:07+01:00",
-      "category": "general",
+      "category": "politics",
       "image_url": "https://static.bonniernews.se/ba/769bd8bb-0ec0-4a83-a900-ff4d77ca52b1.jpeg?width=600",
       "sv": {
         "title": "”Den nya läroplanen ser ut att missa vår tids viktigaste uppdrag.”",
         "summary": "I förslaget till ny läroplan får elevinflytande, analys och förståelse av samband mindre utrymme, medan faktakunskaper och detaljerad styrning av vad och hur eleverna ska lära sig får större plats, skriver företrädare för sex ideella organisationer.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "“The new curriculum seems to miss our era's most important mission”",
+        "summary": "In the proposal for the new curriculum, pupil influence, analysis and understanding of connections get less room, while factual knowledge and detailed steering of what and how pupils should learn get more space, writes representatives of six non-profit organisations."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:47:37+01:00"
       }
     },
     {
@@ -906,14 +1309,22 @@
       "guid": "44c2d2a2-c176-414d-a224-d0f1f4ab5381",
       "published_at": "2026-12-15T05:28:15+01:00",
       "fetched_at": "2026-12-15T05:31:07+01:00",
-      "category": "general",
+      "category": "crime",
       "sv": {
         "title": "Man i Lund misstänkt för dopningsbrott",
         "summary": "Under natten till tisdag påträffades en påverkad bilist i Lund. I samband med det hittade man även dopningsmedel i bilen.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Man in Lund suspected of doping offence",
+        "summary": "During the night to Tuesday, an impaired driver was found in Lund. In connection with this, doping agents were also found in the car."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:47:37+01:00"
       }
     },
     {
@@ -924,14 +1335,22 @@
       "guid": "3c47a3cc-7738-4c08-88f4-648bf3c87001",
       "published_at": "2026-12-15T01:45:11+01:00",
       "fetched_at": "2026-12-15T01:45:53+01:00",
-      "category": "general",
+      "category": "sweden",
       "sv": {
         "title": "Trafikolycka i Malmö – tre till sjukhus",
         "summary": "Natten till tisdagen larmades SOS Alarm om en singelolycka i sydöstra Malmö. Därefter fördes tre personer till sjukhus.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Traffic accident in Malmö – three taken to hospital",
+        "summary": "Overnight into Tuesday, SOS Alarm was alerted to a single-vehicle accident in southeast Malmö. Three people were then taken to hospital."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:47:47+01:00"
       }
     },
     {
@@ -942,15 +1361,23 @@
       "guid": "5f62fe95-087d-4140-a8ac-735b78a01196",
       "published_at": "2026-12-14T23:19:33+01:00",
       "fetched_at": "2026-12-14T23:31:10+01:00",
-      "category": "general",
+      "category": "world",
       "image_url": "https://static.bonniernews.se/ba/09c92d34-b664-418f-9d8e-4e4d99e4fc0f.jpg?width=600",
       "sv": {
         "title": "Landssorg i Brasilien efter Raonis död",
         "summary": "Den brasilianske urfolksledaren och miljöaktivisten Raoni Metuktire är död. Brasiliens president Lula da Silva har utlyst tre dagars landssorg.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "National mourning in Brazil after Raoni's death",
+        "summary": "Brazilian indigenous leader and environmental activist Raoni Metuktire has died. Brazilian President Lula da Silva has declared three days of national mourning."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:47:57+01:00"
       }
     },
     {
@@ -961,15 +1388,23 @@
       "guid": "44afebe9-7e99-444a-8088-3bcfb9eb584d",
       "published_at": "2026-12-14T23:00:44+01:00",
       "fetched_at": "2026-12-14T23:01:22+01:00",
-      "category": "general",
+      "category": "sports",
       "image_url": "https://static.bonniernews.se/ba/1473c4d1-3b86-4327-bf64-1338e8cc3628.jpg?width=600",
       "sv": {
         "title": "Två hjärnsläpp – Tottenham föll tungt",
         "summary": "Det blev ingen rolig afton för Tottenham borta mot Hull i Premier League. Londonlaget föll med 0–2 efter två stora misstag i den första halvleken.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Two brain fades – Tottenham fell heavily",
+        "summary": "It was not a fun evening for Tottenham away to Hull in the Premier League. The London club lost 0–2 after two major mistakes in the first half."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:47:57+01:00"
       }
     },
     {
@@ -980,15 +1415,23 @@
       "guid": "ec120a49-aaa4-47e7-aedb-22ebd38017f8",
       "published_at": "2026-12-14T21:30:21+01:00",
       "fetched_at": "2026-12-14T21:31:22+01:00",
-      "category": "general",
+      "category": "politics",
       "image_url": "https://static.bonniernews.se/ba/ad775555-6119-4bc7-9f30-6550b42ed5a0.jpg?width=600",
       "sv": {
         "title": "Pourmokhtari svänger – vill förbjuda slöja i skolan",
         "summary": "Integrations- och jämställdhetsminister Romina Pourmokhtari (L) vill förbjuda slöja för flickor under 14 år i skolan och på förskolan.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Pourmokhtari changes course – wants to ban headscarves in school",
+        "summary": "Integration and gender equality minister Romina Pourmokhtari (L) wants to ban headscarves for girls under 14 in school and preschool."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:48:18+01:00"
       }
     },
     {
@@ -999,14 +1442,22 @@
       "guid": "33bb10c1-1752-4dca-bad4-7d4bc08ca741",
       "published_at": "2026-12-14T21:07:55+01:00",
       "fetched_at": "2026-12-14T21:15:49+01:00",
-      "category": "general",
+      "category": "weather",
       "sv": {
         "title": "SMHI: Kör försiktigt i morgon bitti – risk för blixthalka",
         "summary": "En hal natt väntas på de skånska vägarna. Ett snöfall håller på att dra in från Danmark, och när snön övergår i regn under natten och morgonen kan halkan snabbt bli livsfarlig.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "SMHI: Drive carefully tomorrow morning – risk of black ice",
+        "summary": "A slippery night is expected on the roads in Skåne. Snowfall is moving in from Denmark, and when the snow turns to rain during the night and morning, the slipperiness can quickly become life-threatening."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:48:18+01:00"
       }
     },
     {
@@ -1017,15 +1468,23 @@
       "guid": "89055240-a227-4f8d-b909-39ce0b325aca",
       "published_at": "2026-12-14T20:00:00+01:00",
       "fetched_at": "2026-12-14T20:01:18+01:00",
-      "category": "general",
+      "category": "culture",
       "image_url": "https://static.bonniernews.se/ba/81bf5dd6-727e-49c4-adf8-95653993d4af.jpeg?width=600",
       "sv": {
         "title": "Hann inte få Nobelpriset men är fenomenalt rolig att läsa – nu kommer Dag Solstads allra sista bok",
         "summary": "Dag Solstad beskrevs av många som Norges största författare. I ”Äntligen! Lyckan” skildrar han uppväxten och hur han som elvaåring blev kommunist i smyg. Det är en fängslande bok som gör även läsaren lycklig, skriver Ann Lingebrandt.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Never got the Nobel Prize but is phenomenally fun to read – now Dag Solstad's very last book arrives",
+        "summary": "Many described Dag Solstad as Norway's greatest writer. In \"Äntligen! Lyckan\" he depicts his upbringing and how at eleven he secretly became a communist. It is a captivating book that makes even the reader happy, writes Ann Lingebrandt."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:48:28+01:00"
       }
     },
     {
@@ -1036,15 +1495,23 @@
       "guid": "83276a5f-7804-4877-90e8-19e745b15a59",
       "published_at": "2026-12-14T19:36:05+01:00",
       "fetched_at": "2026-12-14T19:45:50+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/5ac03206-6d27-4b96-ac59-58ffc7714975.jpg?width=600",
       "sv": {
         "title": "Så ska nya eurosedlarna se ut",
         "summary": "Eurosedlarna kommer att prydas av fåglar och natursköna vattendrag, meddelar Europeiska centralbanken (ECB).",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "This is what the new euro banknotes will look like",
+        "summary": "The euro banknotes will feature birds and scenic waterways, the European Central Bank (ECB) announces."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:48:51+01:00"
       }
     },
     {
@@ -1055,15 +1522,23 @@
       "guid": "12b17306-def3-4e2c-b1cd-174c43c56296",
       "published_at": "2026-12-14T19:18:23+01:00",
       "fetched_at": "2026-12-14T19:31:11+01:00",
-      "category": "general",
+      "category": "culture",
       "image_url": "https://static.bonniernews.se/ba/e4203ab6-addb-4a48-8fe7-28e71bdbbc99.jpg?width=600",
       "sv": {
         "title": "Abba-Benny drar kungen inför HD – bråk om hyran",
         "summary": "Kungliga Djurgårdens Förvaltning har höjt Abba-Bennys hyra med flera hundra procent. Nu drar han tillsammans med flera andra boende på Djurgården kungen inför Högsta Domstolen.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Abba-Benny takes the king to the Supreme Court – dispute over rent",
+        "summary": "Royal Djurgården Administration has raised Abba-Benny's rent by several hundred percent. Now he, together with several other residents of Djurgården, is taking the king to the Supreme Court."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:48:51+01:00"
       }
     },
     {
@@ -1074,15 +1549,23 @@
       "guid": "07a6f7b9-6d7d-4c49-8da5-40ee2205f505",
       "published_at": "2026-12-14T18:40:26+01:00",
       "fetched_at": "2026-12-14T18:45:48+01:00",
-      "category": "general",
+      "category": "world",
       "image_url": "https://static.bonniernews.se/ba/7b48b4ee-949c-46ec-a89f-5525134778bf.jpg?width=600",
       "sv": {
         "title": "Toppmötet i gång – Xi med känga till Trump",
         "summary": "Världsledarna är på plats och G20-mötet på Donald Trumps golfklubb utanför Miami har börjat. Hittills är tonen hövlig men från Kina kom en känga mot Trumps handelstullar. – Fri handel är avgörande för den globala ekonomins hälsa, säger president Xi Jinping enligt nyhetsbyrån AFP.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Summit under way – Xi jabs Trump",
+        "summary": "World leaders are in place and the G20 meeting at Donald Trump's golf club outside Miami has begun. So far the tone is courteous, but China has jabbed at Trump's trade tariffs. – Free trade is crucial for the health of the global economy, says President Xi Jinping according to news agency AFP."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:48:51+01:00"
       }
     },
     {
@@ -1093,15 +1576,23 @@
       "guid": "fadd957c-fe21-4ca5-8bf6-470e54ec257b",
       "published_at": "2026-12-14T18:24:40+01:00",
       "fetched_at": "2026-12-14T18:31:07+01:00",
-      "category": "general",
+      "category": "world",
       "image_url": "https://static.bonniernews.se/ba/21bc1623-b0dd-4d6e-b134-515aa873b40f.jpg?width=600",
       "sv": {
         "title": "Putin förnekar ”invasion” av Ukraina",
         "summary": "Ryssland har inte ”invaderat” Ukraina. Det felaktiga påståendet fällde den ryske presidenten Valdimir Putin i sitt tal vid G20-mötet i USA.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Putin denies \"invasion\" of Ukraine",
+        "summary": "Russia has not \"invaded\" Ukraine. The false claim was made by Russian President Valdimir Putin in his speech at the G20 meeting in the USA."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:00+01:00"
       }
     },
     {
@@ -1112,12 +1603,19 @@
       "guid": "31bab7c8-d9dc-4a7d-af57-28383a1e8941",
       "published_at": "2026-12-14T18:02:08+01:00",
       "fetched_at": "2026-12-14T18:15:48+01:00",
-      "category": "general",
+      "category": "sweden",
       "sv": {
         "title": "Nya ägare till villa"
       },
+      "en": {
+        "title": "New owners of villa"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:00+01:00"
       }
     },
     {
@@ -1128,12 +1626,19 @@
       "guid": "4081e6cc-7d11-430e-9230-9c1294f2fca5",
       "published_at": "2026-12-14T18:02:02+01:00",
       "fetched_at": "2026-12-14T18:15:48+01:00",
-      "category": "general",
+      "category": "sweden",
       "sv": {
         "title": "Ny ägare tar över villa"
       },
+      "en": {
+        "title": "New owner takes over villa"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:00+01:00"
       }
     },
     {
@@ -1144,12 +1649,19 @@
       "guid": "d4eb7a55-20b3-4612-b8a7-5ac53919b4eb",
       "published_at": "2026-12-14T18:01:51+01:00",
       "fetched_at": "2026-12-14T18:15:48+01:00",
-      "category": "general",
+      "category": "sweden",
       "sv": {
         "title": "52-åring ny ägare till villa"
       },
+      "en": {
+        "title": "52-year-old new owner of villa"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:00+01:00"
       }
     },
     {
@@ -1160,12 +1672,19 @@
       "guid": "084f0318-ac37-43cc-8a2f-8c445c9bc55a",
       "published_at": "2026-12-14T18:01:45+01:00",
       "fetched_at": "2026-12-14T18:15:48+01:00",
-      "category": "general",
+      "category": "sweden",
       "sv": {
         "title": "Huset i Lund sålt igen efter kort tid"
       },
+      "en": {
+        "title": "House in Lund sold again after short time"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:00+01:00"
       }
     },
     {
@@ -1176,15 +1695,23 @@
       "guid": "eb68fbaf-6e8a-44a3-9fdc-27f9f647c0f0",
       "published_at": "2026-12-14T18:01:01+01:00",
       "fetched_at": "2026-12-14T18:01:21+01:00",
-      "category": "general",
+      "category": "politics",
       "image_url": "https://static.bonniernews.se/ba/b4476a64-b584-4ba9-9495-d1fff730144d.jpg?width=600",
       "sv": {
         "title": "Missnöje med mediestöd - krymper för vissa tidningar",
         "summary": "Mediestödsnämnden har aviserat hur 2027 år mediestöd fördelas. 167 medier får dela på 998 miljoner kronor.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Discontent over media support - shrinking for some newspapers",
+        "summary": "The Media Support Board has announced how media support for 2027 will be distributed. 167 media outlets will share SEK 998 million."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:00+01:00"
       }
     },
     {
@@ -1195,15 +1722,23 @@
       "guid": "52bb7078-ddc5-4818-8b4b-c729f7abf323",
       "published_at": "2026-12-14T18:00:00+01:00",
       "fetched_at": "2026-12-14T18:01:21+01:00",
-      "category": "general",
+      "category": "crime",
       "image_url": "https://static.bonniernews.se/ba/55fd1ada-882f-4c15-92f9-1f0bf38318c4.png?width=600",
       "sv": {
         "title": "Papegojan ”dog” hos veterinären som inte fanns",
         "summary": "Den blågula papegojan skulle bara bo på prov hos en familj i Malmö. Tre månader senare kom beskedet att den dött hos veterinären. Men djursjukhuset hade aldrig sett fågeln, veterinären var påhittad och intyget hade en 16-årig pojke själv skrivit på datorn.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Parrot \"died\" at a veterinarian who did not exist",
+        "summary": "The blue-and-yellow parrot was only supposed to stay on trial with a family in Malmö. Three months later came word that it had died at the veterinarian. But the animal hospital had never seen the bird, the veterinarian was made up, and a 16-year-old boy had typed the certificate himself on a computer."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:11+01:00"
       }
     },
     {
@@ -1214,15 +1749,23 @@
       "guid": "8466315c-dd4f-4b6a-b08a-81ce07c73aac",
       "published_at": "2026-12-14T18:00:00+01:00",
       "fetched_at": "2026-12-14T18:01:21+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/9f214031-e5d2-4fe2-ac75-c3567739dd32.jpeg?width=600",
       "sv": {
         "title": "Därför bildar adeln aktiebolag för sina slott och gods",
         "summary": "Två slott, 5 400 hektar mark, flera gobelänger och 39 tavlor med porträtt. När familjen Gyllenkroks gamla fideikommiss inte får leva vidare väljer familjen att lägga hela egendomen i ett särskilt bolag. Det finns fler adliga familjer i Skåne som gjort på samma sätt. Så här fungerar ägarmodellen.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Why the nobility is forming limited companies for their castles and estates",
+        "summary": "Two castles, 5,400 hectares of land, several tapestries and 39 portraits. When the Gyllenkrok family's old fideicommissum is no longer allowed to continue, the family chooses to place the entire estate in a special company. There are more noble families in Skåne that have done the same. Here is how the ownership model works."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:11+01:00"
       }
     },
     {
@@ -1233,15 +1776,23 @@
       "guid": "0f6c8757-1d26-4289-97b9-e953fa32f980",
       "published_at": "2026-12-14T17:30:00+01:00",
       "fetched_at": "2026-12-14T17:31:16+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/e8145e6e-193c-423f-9f60-1285b9e7b577.jpeg?width=600",
       "sv": {
         "title": "Skenande elpriser tvingar industribolaget till nödstopp: ”Totalt haveri”",
         "summary": "Med ett rusande elpris tvingas nu det anrika industribolaget Hörby bruk att dra i nödbromsen och pausa delar av sin svenska tillverkning av skottkärror. Samtidigt dömer företaget ut årtionden av svensk energipolitik som ett ”totalt haveri”.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Soaring electricity prices force industrial company into emergency stop: \"Total wreck\"",
+        "summary": "With electricity prices soaring, the long-established industrial company Hörby bruk is now forced to pull the emergency brake and pause parts of its Swedish wheelbarrow production. At the same time, the company condemns decades of Swedish energy policy as a \"total wreck.\""
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:11+01:00"
       }
     },
     {
@@ -1252,15 +1803,23 @@
       "guid": "66f14259-b011-4bba-bf12-06b4c18d3b6e",
       "published_at": "2026-12-14T17:24:52+01:00",
       "fetched_at": "2026-12-14T17:31:16+01:00",
-      "category": "general",
+      "category": "sports",
       "image_url": "https://static.bonniernews.se/ba/87021385-7c77-454e-9624-ce5bc7a839e1.jpg?width=600",
       "sv": {
         "title": "Rysk hockey-ilska: ”Skam och skandal – de är rädda”",
         "summary": "Nya EU-sanktioner sätter stopp för idrottare och lag att tävla under rysk flagg i EU – i tre år framåt. Ryssland stängs därmed ute från ishockey-VM. – De är rädda för vårt landslag, säger tidigare NHL-stjärnan Andrej Nazarov till ryska sajten sports.ru.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Russian hockey outrage: \"Shame and scandal – they are scared\"",
+        "summary": "New EU sanctions bar athletes and teams from competing under the Russian flag in the EU for three years ahead. Russia is thereby shut out of the ice hockey World Championship. \"They are scared of our national team,\" says former NHL star Andrei Nazarov to the Russian site sports.ru."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:11+01:00"
       }
     },
     {
@@ -1271,15 +1830,23 @@
       "guid": "1c02eb4a-921b-4620-9b72-fef399346227",
       "published_at": "2026-12-14T17:00:00+01:00",
       "fetched_at": "2026-12-14T17:01:25+01:00",
-      "category": "general",
+      "category": "sweden",
       "image_url": "https://static.bonniernews.se/ba/887701bc-3ea1-474d-823c-114a67e9703e.jpeg?width=600",
       "sv": {
         "title": "Boxning ska hjälpa unga in på arbetsmarknaden",
         "summary": "På Follow the Redline tränar unga arbetslösa boxning och MMA samtidigt som de pratar om allt – även sina personliga problem. – Det är ett väldigt bra koncept. Man känner att man mår bättre av det. Jag tycker att fler ska testa det, för man blir gladare och mer positiv, säger Michelle Hardman, 26.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Boxing to help young people into the labour market",
+        "summary": "At Follow the Redline, young unemployed people train boxing and MMA while talking about everything – including their personal problems. – It's a very good concept. You feel better for it. I think more should try it, because you become happier and more positive, says Michelle Hardman, 26."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:21+01:00"
       }
     },
     {
@@ -1290,15 +1857,23 @@
       "guid": "c118fa72-e392-4335-a213-2431bc8e4262",
       "published_at": "2026-12-14T16:49:10+01:00",
       "fetched_at": "2026-12-14T17:01:25+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/905fc20f-4368-42c0-9db0-1b090176f131.jpg?width=600",
       "sv": {
         "title": "Volvo Cars ska ringa till kunder med bensinbil",
         "summary": "Volvo Cars ska ringa upp kunder som kör på bensin eller diesel och uppmana dem att komma in och provköra en elbil, rapporterar P4 Göteborg.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Volvo Cars to call customers with petrol cars",
+        "summary": "Volvo Cars will call customers who drive on petrol or diesel and urge them to come in and test-drive an electric car, reports P4 Göteborg."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:21+01:00"
       }
     },
     {
@@ -1309,14 +1884,22 @@
       "guid": "e22f6815-3b3f-4e71-8cb8-751a286c7441",
       "published_at": "2026-12-14T16:37:04+01:00",
       "fetched_at": "2026-12-14T16:45:53+01:00",
-      "category": "general",
+      "category": "culture",
       "sv": {
         "title": "Medina-stjärnan drabbad av hjärnblödning",
         "summary": "Ali Jammali från duon Medina har fått en allvarlig hjärnblödning, rapporterar Aftonbladet.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Medina star hit by brain haemorrhage",
+        "summary": "Ali Jammali from the duo Medina has suffered a serious brain haemorrhage, reports Aftonbladet."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:43+01:00"
       }
     },
     {
@@ -1327,15 +1910,23 @@
       "guid": "23961869-b497-4a8c-a471-d4f435ca8182",
       "published_at": "2026-12-14T15:49:06+01:00",
       "fetched_at": "2026-12-14T16:01:25+01:00",
-      "category": "general",
+      "category": "sweden",
       "image_url": "https://static.bonniernews.se/ba/da556444-6417-4418-9b3b-b283f09f2974.jpg?width=600",
       "sv": {
         "title": "Vinterkräksjukan är här",
         "summary": "Säsongen för vinterkräksjuka har startat, enligt Folkhälsomyndigheten.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Winter vomiting bug is here",
+        "summary": "The winter vomiting bug season has started, according to the Public Health Agency."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:49:43+01:00"
       }
     },
     {
@@ -1346,15 +1937,23 @@
       "guid": "6f4fb9ad-4be8-42cd-84ce-f4f209f32b20",
       "published_at": "2026-12-14T15:25:15+01:00",
       "fetched_at": "2026-12-14T15:31:10+01:00",
-      "category": "general",
+      "category": "politics",
       "image_url": "https://static.bonniernews.se/ba/85aefa46-950f-479d-ac22-0295bdb04c57.jpg?width=600",
       "sv": {
         "title": "Hultqvist (S) lämnar sitt uppdrag",
         "summary": "Peter Hultqvist lämnar sitt uppdrag som försvarspolitisk talesperson för Socialdemokraterna, säger han till DN.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Hultqvist (S) leaves his assignment",
+        "summary": "Peter Hultqvist is leaving his post as the Social Democrats' defence policy spokesperson, he tells DN."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:50:03+01:00"
       }
     },
     {
@@ -1365,13 +1964,20 @@
       "guid": "eaf4f07f-6224-4c2f-87ac-ac810a5eeb2b",
       "published_at": "2026-12-14T15:23:10+01:00",
       "fetched_at": "2026-12-14T15:31:10+01:00",
-      "category": "general",
+      "category": "politics",
       "image_url": "https://static.bonniernews.se/ba/6d8b8620-6f1c-4624-a4df-52a069b1d6b8.jpeg?width=600",
       "sv": {
         "title": "Både S och SD är rädda för att invandrare ska ta jobben"
       },
+      "en": {
+        "title": "Both the Social Democrats and the Sweden Democrats fear immigrants will take jobs"
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:50:03+01:00"
       }
     },
     {
@@ -1382,15 +1988,23 @@
       "guid": "aa2acfb5-7e82-41c7-be96-cee785c6e627",
       "published_at": "2026-12-14T15:21:50+01:00",
       "fetched_at": "2026-12-14T15:31:10+01:00",
-      "category": "general",
+      "category": "economy",
       "image_url": "https://static.bonniernews.se/ba/2011d0fb-f620-46dc-81bd-be89ef553683.jpg?width=600",
       "sv": {
         "title": "Sju sägs upp från UR",
         "summary": "Sju personer får lämna Utbildningsradion. Det står klart efter att förhandlingarna kring UR:s sparpaket är färdiga.",
         "summary_origin": "feed"
       },
+      "en": {
+        "title": "Seven to be laid off from Utbildningsradion",
+        "summary": "Seven people must leave Utbildningsradion (UR). This is confirmed after negotiations over UR's savings package concluded."
+      },
       "translation": {
-        "status": "pending"
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T12:50:03+01:00"
       }
     },
     {
@@ -4644,33 +5258,6 @@
       "en": {
         "title": "After the corruption scandal – the managers at LKP are reported to police",
         "summary": "Bribery, embezzlement and breach of trust against the principal. These are some of the crimes that the managers of Lund's municipal parking company may have committed. Now LKP's acting CEO has reported the corruption at LKP to the police. – We are available to the police, he says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T12:01:23+01:00"
-      }
-    },
-    {
-      "id": "e6952983521c",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/lund/gront-ljus-for-30-000-nya-bostader-i-lund",
-      "guid": "c26dfd3f-da7e-4e3e-b397-52df1354da31",
-      "published_at": "2026-12-12T12:00:00+01:00",
-      "fetched_at": "2026-12-12T12:01:20+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/937877ca-d182-477c-a459-f8b3adf70eb5.jpeg?width=600",
-      "sv": {
-        "title": "Grönt ljus för 30 000 nya bostäder i Lund",
-        "summary": "Lund ska fortsätta att växa. 30 000 nya bostäder ska byggas under de kommande 25 åren. Så ser huvuddragen ut i Lunds kommuns nya översiktsplan. Flera personer ville stoppa den – men nu vinner kommunen i domstol.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Green light for 30,000 new homes in Lund",
-        "summary": "Lund is set to keep growing. 30,000 new homes are to be built over the next 25 years. That is the main outline of Lund municipality's new comprehensive plan. Several people wanted to stop it – but now the municipality wins in court."
       },
       "translation": {
         "status": "done",

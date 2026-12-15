@@ -6,7 +6,7 @@
   "guid": "43fd9793-5bdb-57d5-9849-868c70f8ac11",
   "published_at": "2026-12-14T17:55:54+01:00",
   "fetched_at": "2026-12-14T18:15:47+01:00",
-  "category": "general",
+  "category": "weather",
   "feed_categories": [
     "Göteborg",
     "Tagg: breaking-GP",
@@ -20,7 +20,15 @@
     "summary": "SMHI uppmanar dem som kan att överväga att jobba hemifrån eller vänta med att ge sig ut.",
     "summary_origin": "feed"
   },
+  "en": {
+    "title": "Yellow warning for black ice on Tuesday",
+    "summary": "SMHI urges those who can to consider working from home or to wait before going out."
+  },
   "translation": {
-    "status": "pending"
+    "status": "done",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-11-14b",
+    "translated_at": "2026-12-15T12:49:11+01:00"
   }
 }
