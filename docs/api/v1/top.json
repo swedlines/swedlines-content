@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:15:55+01:00",
+  "generated_at": "2026-12-15T13:45:53+01:00",
   "count": 30,
   "stories": [
     {
@@ -17,7 +17,7 @@
         "gp"
       ],
       "first_published_at": "2026-12-15T12:43:04+01:00",
-      "last_published_at": "2026-12-15T12:58:56+01:00",
+      "last_published_at": "2026-12-15T13:39:55+01:00",
       "lead": {
         "id": "93b7522eb19f",
         "schema_version": 1,
@@ -45,6 +45,18 @@
         }
       },
       "items": [
+        {
+          "id": "524b25a12eca",
+          "source": "svd",
+          "url": "https://www.svd.se/a/aGW7O4/skolattacken-i-fagersta-nu-utreds-som-terroristbrott",
+          "published_at": "2026-12-15T13:39:55+01:00",
+          "sv": {
+            "title": "Skoldådet i Fagersta utreds som terrorbrott"
+          },
+          "en": {
+            "title": "Fagersta school attack investigated as terrorist offence"
+          }
+        },
         {
           "id": "04ba677c20e5",
           "source": "gp",
@@ -199,6 +211,132 @@
           },
           "en": {
             "title": "Fagersta attack investigated as terrorist offence"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7a514c9ebb3c",
+      "source_count": 6,
+      "sources": [
+        "svt",
+        "svd",
+        "sydsvenskan",
+        "expressen",
+        "tv4",
+        "dn"
+      ],
+      "first_published_at": "2026-12-15T11:34:22+01:00",
+      "last_published_at": "2026-12-15T13:42:41+01:00",
+      "lead": {
+        "id": "7a514c9ebb3c",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
+        "guid": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
+        "published_at": "2026-12-15T11:34:22+01:00",
+        "fetched_at": "2026-12-15T11:45:39+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Efter elprismötet mellan Dadgostar (V) och Bohlin (M): ”Konstruktiva förslag”",
+          "summary": "Energiminister Carl-Oskar Bohlin (M) och Vänsterpartiets partiledare Nooshi Dadgostar möttes under tisdagen för att diskutera de höga elpriserna. – Jag tycker att det är värt att köra alla konstruktiva idéer i botten, säger Carl-Oskar Bohlin efter mötet.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "After the electricity price meeting between Dadgostar (V) and Bohlin (M): “Constructive proposals”",
+          "summary": "Energy minister Carl-Oskar Bohlin (M) and Left Party leader Nooshi Dadgostar met on Tuesday to discuss the high electricity prices. – I think it is worth examining all constructive ideas thoroughly, says Carl-Oskar Bohlin after the meeting."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-15T12:45:16+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "275e14f431e9",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/dadgostar-och-bohlin-bra-och-konstruktivt-mote",
+          "published_at": "2026-12-15T13:42:41+01:00",
+          "sv": {
+            "title": "Dadgostar och Bohlin: ”Bra och konstruktivt möte”"
+          },
+          "en": {
+            "title": "Dadgostar and Bohlin: \"Good and constructive meeting\""
+          }
+        },
+        {
+          "id": "750348831624",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/40phTDvVWYvzpbLi94enrj/dadgostar-och-bohlin-i-moete-om-elkrisen-vansinniga-elpriser",
+          "published_at": "2026-12-15T12:39:48+01:00",
+          "sv": {
+            "title": "Dadgostar och Bohlin i möte om elkrisen: ”Vansinniga elpriser”"
+          },
+          "en": {
+            "title": "Dadgostar and Bohlin meet over electricity crisis: “Insane electricity prices”"
+          }
+        },
+        {
+          "id": "c81edf891e82",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/bohlin-efter-elmotet-med-v-vart-kora-i-botten",
+          "published_at": "2026-12-15T12:39:32+01:00",
+          "sv": {
+            "title": "Bohlin efter elmötet med V: Värt köra i botten"
+          },
+          "en": {
+            "title": "Bohlin after electricity meeting with V: Worth running it into the ground"
+          }
+        },
+        {
+          "id": "9f7477e70fe2",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/bohlin-efter-elmotet-med-v-vart-kora-i-botten",
+          "published_at": "2026-12-15T12:26:53+01:00",
+          "sv": {
+            "title": "Bohlin efter elmötet med V: Värt köra i botten"
+          },
+          "en": {
+            "title": "Bohlin after electricity meeting with V: Worth running it into the ground"
+          }
+        },
+        {
+          "id": "0d2ff540904f",
+          "source": "svd",
+          "url": "https://www.svd.se/a/oM6WWj/bohlin-efter-elmotet-med-v-vart-kora-i-botten",
+          "published_at": "2026-12-15T12:23:07+01:00",
+          "sv": {
+            "title": "Bohlin efter elmötet med V: Värt köra i botten"
+          },
+          "en": {
+            "title": "Bohlin after electricity meeting with V: Worth running it into the ground"
+          }
+        },
+        {
+          "id": "663c183ff5e5",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81214",
+          "published_at": "2026-12-15T11:48:01+01:00",
+          "sv": {
+            "title": "Bohlin efter möte med V: ”Konstruktive idéer”"
+          },
+          "en": {
+            "title": "Bohlin after meeting with V: “Constructive ideas”"
+          }
+        },
+        {
+          "id": "7a514c9ebb3c",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
+          "published_at": "2026-12-15T11:34:22+01:00",
+          "sv": {
+            "title": "Efter elprismötet mellan Dadgostar (V) och Bohlin (M): ”Konstruktiva förslag”"
+          },
+          "en": {
+            "title": "After the electricity price meeting between Dadgostar (V) and Bohlin (M): “Constructive proposals”"
           }
         }
       ]
@@ -453,119 +591,6 @@
           },
           "en": {
             "title": "Poll: Every other C voter has left"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7a514c9ebb3c",
-      "source_count": 5,
-      "sources": [
-        "svt",
-        "svd",
-        "sydsvenskan",
-        "expressen",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-15T11:34:22+01:00",
-      "last_published_at": "2026-12-15T12:39:48+01:00",
-      "lead": {
-        "id": "7a514c9ebb3c",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
-        "guid": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
-        "published_at": "2026-12-15T11:34:22+01:00",
-        "fetched_at": "2026-12-15T11:45:39+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Efter elprismötet mellan Dadgostar (V) och Bohlin (M): ”Konstruktiva förslag”",
-          "summary": "Energiminister Carl-Oskar Bohlin (M) och Vänsterpartiets partiledare Nooshi Dadgostar möttes under tisdagen för att diskutera de höga elpriserna. – Jag tycker att det är värt att köra alla konstruktiva idéer i botten, säger Carl-Oskar Bohlin efter mötet.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "After the electricity price meeting between Dadgostar (V) and Bohlin (M): “Constructive proposals”",
-          "summary": "Energy minister Carl-Oskar Bohlin (M) and Left Party leader Nooshi Dadgostar met on Tuesday to discuss the high electricity prices. – I think it is worth examining all constructive ideas thoroughly, says Carl-Oskar Bohlin after the meeting."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-15T12:45:16+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "750348831624",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/40phTDvVWYvzpbLi94enrj/dadgostar-och-bohlin-i-moete-om-elkrisen-vansinniga-elpriser",
-          "published_at": "2026-12-15T12:39:48+01:00",
-          "sv": {
-            "title": "Dadgostar och Bohlin i möte om elkrisen: ”Vansinniga elpriser”"
-          },
-          "en": {
-            "title": "Dadgostar and Bohlin meet over electricity crisis: “Insane electricity prices”"
-          }
-        },
-        {
-          "id": "c81edf891e82",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/bohlin-efter-elmotet-med-v-vart-kora-i-botten",
-          "published_at": "2026-12-15T12:39:32+01:00",
-          "sv": {
-            "title": "Bohlin efter elmötet med V: Värt köra i botten"
-          },
-          "en": {
-            "title": "Bohlin after electricity meeting with V: Worth running it into the ground"
-          }
-        },
-        {
-          "id": "9f7477e70fe2",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/bohlin-efter-elmotet-med-v-vart-kora-i-botten",
-          "published_at": "2026-12-15T12:26:53+01:00",
-          "sv": {
-            "title": "Bohlin efter elmötet med V: Värt köra i botten"
-          },
-          "en": {
-            "title": "Bohlin after electricity meeting with V: Worth running it into the ground"
-          }
-        },
-        {
-          "id": "0d2ff540904f",
-          "source": "svd",
-          "url": "https://www.svd.se/a/oM6WWj/bohlin-efter-elmotet-med-v-vart-kora-i-botten",
-          "published_at": "2026-12-15T12:23:07+01:00",
-          "sv": {
-            "title": "Bohlin efter elmötet med V: Värt köra i botten"
-          },
-          "en": {
-            "title": "Bohlin after electricity meeting with V: Worth running it into the ground"
-          }
-        },
-        {
-          "id": "663c183ff5e5",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81214",
-          "published_at": "2026-12-15T11:48:01+01:00",
-          "sv": {
-            "title": "Bohlin efter möte med V: ”Konstruktive idéer”"
-          },
-          "en": {
-            "title": "Bohlin after meeting with V: “Constructive ideas”"
-          }
-        },
-        {
-          "id": "7a514c9ebb3c",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
-          "published_at": "2026-12-15T11:34:22+01:00",
-          "sv": {
-            "title": "Efter elprismötet mellan Dadgostar (V) och Bohlin (M): ”Konstruktiva förslag”"
-          },
-          "en": {
-            "title": "After the electricity price meeting between Dadgostar (V) and Bohlin (M): “Constructive proposals”"
           }
         }
       ]
@@ -1882,6 +1907,141 @@
       ]
     },
     {
+      "id": "92ba0a24bba9",
+      "source_count": 2,
+      "sources": [
+        "gp",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-15T12:55:55+01:00",
+      "last_published_at": "2026-12-15T13:36:00+01:00",
+      "lead": {
+        "id": "92ba0a24bba9",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/politik/bohlin-m-utesluter-inte-v-forslag-om-sverigepriser.984abef4-f517-591c-838c-01574bd79658",
+        "guid": "984abef4-f517-591c-838c-01574bd79658",
+        "published_at": "2026-12-15T12:55:55+01:00",
+        "fetched_at": "2026-12-15T13:15:44+01:00",
+        "category": "politics",
+        "feed_categories": [
+          "Politik",
+          "Tagg: Carl-Oskar Bohlin",
+          "Tagg: Nooshi Dadgostar",
+          "Tagg: Vänsterpartiet",
+          "Tagg: Elproduktion",
+          "Tagg: Elpriser",
+          "Tagg: El",
+          "Tagg: Näringsdepartementet"
+        ],
+        "image_url": "https://vcdn.polarismedia.no/0f856b69-700f-3f5c-8992-c108760ca361",
+        "sv": {
+          "title": "Bohlin (M) utesluter inte V-förslag om Sverigepriser",
+          "summary": "Energiministern: Bra att Vänsterpartiet ställer ut förslag på bordet som inte fullt ut har genomlysts tidigare”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Bohlin (M) does not rule out Left Party proposal on Swedish prices",
+          "summary": "Energy minister: Good that the Left Party is putting forward a proposal on the table that has not been fully scrutinised previously\""
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-15T13:15:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f216a516ceb6",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R1yr5x/carl-oscar-bohlin-oppnar-for-v-s-elforslag-inte-marknadsfundamentalist",
+          "published_at": "2026-12-15T13:36:00+01:00",
+          "sv": {
+            "title": "Bohlin öppnar för V:s elförslag: ”Inte marknadsfundamentalist”"
+          },
+          "en": {
+            "title": "Bohlin opens to V's electricity proposal: \"Not a market fundamentalist\""
+          }
+        },
+        {
+          "id": "92ba0a24bba9",
+          "source": "gp",
+          "url": "https://www.gp.se/politik/bohlin-m-utesluter-inte-v-forslag-om-sverigepriser.984abef4-f517-591c-838c-01574bd79658",
+          "published_at": "2026-12-15T12:55:55+01:00",
+          "sv": {
+            "title": "Bohlin (M) utesluter inte V-förslag om Sverigepriser"
+          },
+          "en": {
+            "title": "Bohlin (M) does not rule out Left Party proposal on Swedish prices"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b59e1b8d21be",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "gp"
+      ],
+      "first_published_at": "2026-12-15T13:24:20+01:00",
+      "last_published_at": "2026-12-15T13:26:00+01:00",
+      "lead": {
+        "id": "b59e1b8d21be",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/vast/bil-och-buss-i-frontalkrock-en-skadad-fast-i-bilen",
+        "guid": "https://www.svt.se/nyheter/lokalt/vast/bil-och-buss-i-frontalkrock-en-skadad-fast-i-bilen",
+        "published_at": "2026-12-15T13:24:20+01:00",
+        "fetched_at": "2026-12-15T13:30:48+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Bil och buss i frontalkrock – en skadad fast i bilen",
+          "summary": "En personbil och en buss har frontalkrockat på E45 ovanför Vänersborg. En skadad person sitter fast i personbilen och räddningstjänsten är på plats för att få ut denne.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Car and bus in head-on collision – one injured trapped in car",
+          "summary": "A passenger car and a bus have collided head-on on the E45 above Vänersborg. One injured person is trapped in the passenger car, and the rescue service is on site to free them."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-15T13:31:00+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "959355a6639e",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/vastsverige/frontalkrock-mellan-buss-och-personbil.735684d7-41f6-59be-ae1c-f78412137aeb",
+          "published_at": "2026-12-15T13:26:00+01:00",
+          "sv": {
+            "title": "Frontalkrock mellan buss och personbil"
+          },
+          "en": {
+            "title": "Head-on collision between bus and car"
+          }
+        },
+        {
+          "id": "b59e1b8d21be",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vast/bil-och-buss-i-frontalkrock-en-skadad-fast-i-bilen",
+          "published_at": "2026-12-15T13:24:20+01:00",
+          "sv": {
+            "title": "Bil och buss i frontalkrock – en skadad fast i bilen"
+          },
+          "en": {
+            "title": "Car and bus in head-on collision – one injured trapped in car"
+          }
+        }
+      ]
+    },
+    {
       "id": "14183c5c9564",
       "source_count": 2,
       "sources": [
@@ -2576,132 +2736,6 @@
           },
           "en": {
             "title": "Israel: Hezbollah target attacked"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3923063607b0",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "di"
-      ],
-      "first_published_at": "2026-12-15T05:12:43+01:00",
-      "last_published_at": "2026-12-15T05:19:57+01:00",
-      "lead": {
-        "id": "3923063607b0",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/aGWPR5/dalande-borser-i-asien",
-        "guid": "https://www.svd.se/a/aGWPR5/dalande-borser-i-asien?utm_medium=rss",
-        "published_at": "2026-12-15T05:12:43+01:00",
-        "fetched_at": "2026-12-15T05:15:53+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/cfb6ebf3-5255-3d7f-a2f4-b4a330c0a22e?format=auto&s=cb3e72bdc196435d3805b47d8efcd672fee6ff4c&w=1000",
-        "sv": {
-          "title": "Dalande börser i Asien",
-          "summary": "Börserna i Asien backar i den inledande tisdagshandeln. Exempelvis dyker sydkoreanska Kospi med mer…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Falling Asian stock markets",
-          "summary": "Asian stock markets retreat in early trading on Tuesday. For example, South Korea's Kospi plunges more…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-15T12:47:37+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6a6cc39780b1",
-          "source": "di",
-          "url": "https://www.di.se/live/dalande-borser-i-asien-5Dbyu",
-          "published_at": "2026-12-15T05:19:57+01:00",
-          "sv": {
-            "title": "Dalande börser i Asien"
-          },
-          "en": {
-            "title": "Falling Asian stock markets"
-          }
-        },
-        {
-          "id": "3923063607b0",
-          "source": "svd",
-          "url": "https://www.svd.se/a/aGWPR5/dalande-borser-i-asien",
-          "published_at": "2026-12-15T05:12:43+01:00",
-          "sv": {
-            "title": "Dalande börser i Asien"
-          },
-          "en": {
-            "title": "Falling Asian stock markets"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f244c3466fa1",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sr"
-      ],
-      "first_published_at": "2026-12-15T03:11:15+01:00",
-      "last_published_at": "2026-12-15T04:39:00+01:00",
-      "lead": {
-        "id": "f244c3466fa1",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/7P5KAo/italiensk-domare-skrev-domar-med-hjalp-av-chat-gpt",
-        "guid": "https://www.aftonbladet.se/nyheter/a/7P5KAo/italiensk-domare-skrev-domar-med-hjalp-av-chat-gpt?utm_medium=rss",
-        "published_at": "2026-12-15T03:11:15+01:00",
-        "fetched_at": "2026-12-15T03:15:50+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/35a3dddd-3700-3ab2-b557-c853dd7a6426?format=auto&s=0d6da9596ff96c54f8539acfaec273355020e9fa&w=1000",
-        "sv": {
-          "title": "Italiensk domare skrev domar med hjälp av Chat GPT",
-          "summary": "Ett unikt rättsfall pågår i Italien: En domare anklagas för att ha använt AI för att skriva…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Italian judge wrote rulings with the help of ChatGPT",
-          "summary": "A unique legal case is under way in Italy: A judge is accused of having used AI to write…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-15T12:47:47+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "11d48b22b807",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9364679",
-          "published_at": "2026-12-15T04:39:00+01:00",
-          "sv": {
-            "title": "Anklagelsen: Domaren lät AI skriva domarna"
-          },
-          "en": {
-            "title": "The accusation: Judge let AI write the rulings"
-          }
-        },
-        {
-          "id": "f244c3466fa1",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/7P5KAo/italiensk-domare-skrev-domar-med-hjalp-av-chat-gpt",
-          "published_at": "2026-12-15T03:11:15+01:00",
-          "sv": {
-            "title": "Italiensk domare skrev domar med hjälp av Chat GPT"
-          },
-          "en": {
-            "title": "Italian judge wrote rulings with the help of ChatGPT"
           }
         }
       ]
