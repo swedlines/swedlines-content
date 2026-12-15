@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-15T18:30:59+01:00",
+  "generated_at": "2026-12-15T18:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e468fbf46a89",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81225",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81225&utm_medium=rss",
+      "published_at": "2026-12-15T18:33:25+01:00",
+      "fetched_at": "2026-12-15T18:45:38+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trump ska vittna under ed mot BBC"
+      },
+      "en": {
+        "title": "Trump to testify under oath against BBC"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T18:45:45+01:00"
+      }
+    },
     {
       "id": "3e083f69a8a8",
       "schema_version": 1,
@@ -5288,32 +5311,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-13T20:31:04+01:00"
-      }
-    },
-    {
-      "id": "785bca87dbb0",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9361852",
-      "guid": "rss:sr.se/article/9361852",
-      "published_at": "2026-12-13T20:12:00+01:00",
-      "fetched_at": "2026-12-13T20:15:49+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Hundar herrelösa efter explosionerna i Baric: ”Uppskrämda”",
-        "summary": "I Serbien är viljan stor att hjälpa de som drabbades av explosionen på en sprängämnesfabrik i Baric på lördagen, då tusentals personer såg sina hem bli helt förstörda.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Dogs left homeless after explosions in Baric: \"Terrified\"",
-        "summary": "In Serbia there is strong willingness to help those affected by the explosion at an explosives factory in Baric on Saturday, when thousands of people saw their homes completely destroyed."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T20:15:58+01:00"
       }
     }
   ]
