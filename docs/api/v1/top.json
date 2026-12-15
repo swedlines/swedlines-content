@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:46:02+01:00",
+  "generated_at": "2026-12-15T15:01:14+01:00",
   "count": 30,
   "stories": [
     {
@@ -1286,7 +1286,7 @@
         "expressen"
       ],
       "first_published_at": "2026-12-15T14:38:26+01:00",
-      "last_published_at": "2026-12-15T14:43:08+01:00",
+      "last_published_at": "2026-12-15T14:59:17+01:00",
       "lead": {
         "id": "d394eee4617f",
         "schema_version": 1,
@@ -1314,6 +1314,18 @@
         }
       },
       "items": [
+        {
+          "id": "f051b75533ae",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/aGW792/sjukhus-i-stabslage-efter-stor-okning-av-covid",
+          "published_at": "2026-12-15T14:59:17+01:00",
+          "sv": {
+            "title": "Sjukhus i stabsläge efter stor ökning av covid"
+          },
+          "en": {
+            "title": "Hospital on crisis footing after sharp rise in Covid"
+          }
+        },
         {
           "id": "d04d7ee770b4",
           "source": "expressen",
@@ -1348,6 +1360,81 @@
           },
           "en": {
             "title": "Hospital on alert – sharp rise in covid cases"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9beb8888ad30",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-15T08:41:00+01:00",
+      "last_published_at": "2026-12-15T14:47:56+01:00",
+      "lead": {
+        "id": "9beb8888ad30",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9364759",
+        "guid": "rss:sr.se/article/9364759",
+        "published_at": "2026-12-15T08:41:00+01:00",
+        "fetched_at": "2026-12-15T08:45:43+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Sverige köper Patriot-robotar med tre Natoländer",
+          "summary": "Sverige köper Patriot-robotar tillsammans med Tyskland, Nederländerna och Spanien, uppger Nato för nyhetsbyrån Reuters. Affären ska ske inom ramen för ett samarbete mellan amerikanska och europeiska vapenutvecklare och är värd 2,4 miljarder euro, motsvarande 26 miljarder kronor.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Sweden buys Patriot missiles with three NATO countries",
+          "summary": "Sweden is buying Patriot missiles together with Germany, the Netherlands and Spain, NATO tells the news agency Reuters. The deal is to take place within a collaboration between American and European weapons developers and is worth EUR 2.4 billion, corresponding to SEK 26 billion."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-15T12:46:19+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9090ae021bf6",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/sverige-koper-patriot-byggda-i-bayern",
+          "published_at": "2026-12-15T14:47:56+01:00",
+          "sv": {
+            "title": "Sverige köper Patriot byggda i Bayern"
+          },
+          "en": {
+            "title": "Sweden buys Patriots built in Bavaria"
+          }
+        },
+        {
+          "id": "8915a22c2693",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Vx193J/sverige-koper-patriot-byggda-i-bayern",
+          "published_at": "2026-12-15T14:44:53+01:00",
+          "sv": {
+            "title": "Sverige köper Patriot byggda i Bayern"
+          },
+          "en": {
+            "title": "Sweden buys Patriots built in Bavaria"
+          }
+        },
+        {
+          "id": "9beb8888ad30",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9364759",
+          "published_at": "2026-12-15T08:41:00+01:00",
+          "sv": {
+            "title": "Sverige köper Patriot-robotar med tre Natoländer"
+          },
+          "en": {
+            "title": "Sweden buys Patriot missiles with three NATO countries"
           }
         }
       ]
@@ -2159,63 +2246,126 @@
       ]
     },
     {
-      "id": "9beb8888ad30",
+      "id": "7a91665f9299",
       "source_count": 2,
       "sources": [
-        "sr",
+        "sydsvenskan",
         "aftonbladet"
       ],
-      "first_published_at": "2026-12-15T08:41:00+01:00",
-      "last_published_at": "2026-12-15T14:44:53+01:00",
+      "first_published_at": "2026-12-15T10:05:34+01:00",
+      "last_published_at": "2026-12-15T14:47:14+01:00",
       "lead": {
-        "id": "9beb8888ad30",
+        "id": "7a91665f9299",
         "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9364759",
-        "guid": "rss:sr.se/article/9364759",
-        "published_at": "2026-12-15T08:41:00+01:00",
-        "fetched_at": "2026-12-15T08:45:43+01:00",
-        "category": "world",
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/dygnet-runt/nojeskvarteret-malmborgens-krogar-forsatta-i-konkurs",
+        "guid": "477049de-74fa-4b57-9585-6c0b2d92bc5f",
+        "published_at": "2026-12-15T10:05:34+01:00",
+        "fetched_at": "2026-12-15T10:15:46+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/b75650c8-1cf2-4803-8750-a1c2bba5861c.jpeg?width=600",
         "sv": {
-          "title": "Sverige köper Patriot-robotar med tre Natoländer",
-          "summary": "Sverige köper Patriot-robotar tillsammans med Tyskland, Nederländerna och Spanien, uppger Nato för nyhetsbyrån Reuters. Affären ska ske inom ramen för ett samarbete mellan amerikanska och europeiska vapenutvecklare och är värd 2,4 miljarder euro, motsvarande 26 miljarder kronor.",
+          "title": "Nöjeskvarteret Malmborgens krogar försatta i konkurs",
+          "summary": "Nöjeshuset Malmborgen i centrala Malmö har redan meddelat att de planerar att stänga sina restauranger efter årsskiftet. Nu kommer beskedet att de även försätter hela sitt nöjesbolag i konkurs. Hur det påverkar verksamheten de kommande veckorna framgår inte.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Sweden buys Patriot missiles with three NATO countries",
-          "summary": "Sweden is buying Patriot missiles together with Germany, the Netherlands and Spain, NATO tells the news agency Reuters. The deal is to take place within a collaboration between American and European weapons developers and is worth EUR 2.4 billion, corresponding to SEK 26 billion."
+          "title": "Malmborgen entertainment venue's restaurants declared bankrupt",
+          "summary": "The Malmborgen entertainment house in central Malmö has already announced plans to close its restaurants after the turn of the year. Now comes the news that it is also putting its entire entertainment company into bankruptcy. How this will affect operations in the coming weeks is not stated."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-15T12:46:19+01:00"
+          "translated_at": "2026-12-15T12:45:45+01:00"
         }
       },
       "items": [
         {
-          "id": "8915a22c2693",
+          "id": "9a16f392a22e",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Vx193J/sverige-koper-patriot-byggda-i-bayern",
-          "published_at": "2026-12-15T14:44:53+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/aGW7k5/malmo-malmborgen-i-konkurs-efter-magsjukeskandal",
+          "published_at": "2026-12-15T14:47:14+01:00",
           "sv": {
-            "title": "Sverige köper Patriot byggda i Bayern"
+            "title": "Anrika Malmökrogar stänger – nöjeskvarteret i konkurs"
           },
           "en": {
-            "title": "Sweden buys Patriots built in Bavaria"
+            "title": "Historic Malmö bars close – entertainment district bankrupt"
           }
         },
         {
-          "id": "9beb8888ad30",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9364759",
-          "published_at": "2026-12-15T08:41:00+01:00",
+          "id": "7a91665f9299",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/dygnet-runt/nojeskvarteret-malmborgens-krogar-forsatta-i-konkurs",
+          "published_at": "2026-12-15T10:05:34+01:00",
           "sv": {
-            "title": "Sverige köper Patriot-robotar med tre Natoländer"
+            "title": "Nöjeskvarteret Malmborgens krogar försatta i konkurs"
           },
           "en": {
-            "title": "Sweden buys Patriot missiles with three NATO countries"
+            "title": "Malmborgen entertainment venue's restaurants declared bankrupt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f19d99568b72",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "dn"
+      ],
+      "first_published_at": "2026-12-15T12:27:00+01:00",
+      "last_published_at": "2026-12-15T14:47:14+01:00",
+      "lead": {
+        "id": "f19d99568b72",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9364926",
+        "guid": "rss:sr.se/article/9364926",
+        "published_at": "2026-12-15T12:27:00+01:00",
+        "fetched_at": "2026-12-15T12:30:44+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Merz till hårt angrepp mot Ryssland",
+          "summary": "Den tyska förbundskanslern Friedrich Merz angrep skarpt den ryska utrikesministern Sergej Lavrov som personligen deltog på G20-mötet i Miami igår. Hur många ryska soldater vill ni offra för detta krig - detta meningslösa krig? frågade Merz.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Merz launches harsh attack on Russia",
+          "summary": "German Chancellor Friedrich Merz sharply attacked Russian Foreign Minister Sergei Lavrov, who personally attended the G20 meeting in Miami yesterday. “How many Russian soldiers do you want to sacrifice for this war – this meaningless war?” Merz asked."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-15T12:44:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "80e5142438b2",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/anna-lena-lauren-snudd-pa-historisk-upplaxning-av-rysslands-utrikesminister",
+          "published_at": "2026-12-15T14:47:14+01:00",
+          "sv": {
+            "title": "Anna-Lena Laurén: Snudd på historisk uppläxning av Rysslands utrikesminister"
+          },
+          "en": {
+            "title": "Anna-Lena Laurén: Near-historic dressing-down of Russia's foreign minister"
+          }
+        },
+        {
+          "id": "f19d99568b72",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9364926",
+          "published_at": "2026-12-15T12:27:00+01:00",
+          "sv": {
+            "title": "Merz till hårt angrepp mot Ryssland"
+          },
+          "en": {
+            "title": "Merz launches harsh attack on Russia"
           }
         }
       ]
@@ -2603,180 +2753,6 @@
           },
           "en": {
             "title": "Wanted to work remotely – got fired"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0c5b3414ec5e",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-15T08:12:46+01:00",
-      "last_published_at": "2026-12-15T09:56:59+01:00",
-      "lead": {
-        "id": "0c5b3414ec5e",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/astra-zeneca-genomfor-forvarv-for-over-100-miljarder-kronor",
-        "guid": "ae13c00d-98ca-4297-8035-75e084f2dd82",
-        "published_at": "2026-12-15T08:12:46+01:00",
-        "fetched_at": "2026-12-15T08:15:54+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/0cf90352-99f4-45c4-90ef-783431dcae62.jpeg?width=600",
-        "sv": {
-          "title": "Astra Zeneca genomför förvärv för över 100 miljarder kronor",
-          "summary": "Läkemedelsjätten Astra Zeneca genomför det sedan tidigare avslöjade köpet av bioteknikbolaget Rhythm Pharmaceuticals, som är specialiserat på behandling av fetma, för ett värde av 10,1 miljarder dollar, motsvarande 106 miljarder kronor, kontant.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Astra Zeneca completes acquisition worth over SEK 100 billion",
-          "summary": "Pharmaceutical giant Astra Zeneca is completing the previously disclosed acquisition of biotech company Rhythm Pharmaceuticals, which specialises in treating obesity, for a value of USD 10.1 billion, equivalent to SEK 106 billion, in cash."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-15T12:46:29+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "b9919755c7cf",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/astra-zeneca-bekraftar-miljardkop",
-          "published_at": "2026-12-15T09:56:59+01:00",
-          "sv": {
-            "title": "Astra Zeneca bekräftar miljardköp"
-          },
-          "en": {
-            "title": "Astra Zeneca confirms billion acquisition"
-          }
-        },
-        {
-          "id": "c9878ecbd32f",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/analytikern-om-astras-storaffar-strategiskt-forvarv",
-          "published_at": "2026-12-15T09:49:18+01:00",
-          "sv": {
-            "title": "Analytikern om Astras storaffär: ”Strategiskt förvärv”"
-          },
-          "en": {
-            "title": "Analyst on Astra's big deal: “Strategic acquisition”"
-          }
-        },
-        {
-          "id": "35f9cc1a1756",
-          "source": "di",
-          "url": "https://www.di.se/live/borsen-tappar-astra-zeneca-i-sidled-efter-megaforvarv",
-          "published_at": "2026-12-15T09:12:11+01:00",
-          "sv": {
-            "title": "Börsen tappar – Astra Zeneca i sidled efter megaförvärv"
-          },
-          "en": {
-            "title": "Stock market falls – AstraZeneca flat after mega acquisition"
-          }
-        },
-        {
-          "id": "271db165135d",
-          "source": "di",
-          "url": "https://www.di.se/ditv/borsmorgon/morgonsammanfattning-astras-jattekop-och-senaste-fran-g20-motet",
-          "published_at": "2026-12-15T08:50:24+01:00",
-          "sv": {
-            "title": "Morgonsammanfattning: Astras jätteköp och senaste från G20-mötet"
-          },
-          "en": {
-            "title": "Morning summary: Astra's giant purchase and latest from the G20 meeting"
-          }
-        },
-        {
-          "id": "d384087f2b4e",
-          "source": "di",
-          "url": "https://www.di.se/live/astra-zeneca-bekraftar-megaaffar-pa-100-miljarder-kronor",
-          "published_at": "2026-12-15T08:22:38+01:00",
-          "sv": {
-            "title": "Astra Zeneca bekräftar megaaffär på 100 miljarder kronor"
-          },
-          "en": {
-            "title": "Astra Zeneca confirms mega deal worth SEK 100 billion"
-          }
-        },
-        {
-          "id": "0c5b3414ec5e",
-          "source": "di",
-          "url": "https://www.di.se/live/astra-zeneca-genomfor-forvarv-for-over-100-miljarder-kronor",
-          "published_at": "2026-12-15T08:12:46+01:00",
-          "sv": {
-            "title": "Astra Zeneca genomför förvärv för över 100 miljarder kronor"
-          },
-          "en": {
-            "title": "Astra Zeneca completes acquisition worth over SEK 100 billion"
-          }
-        }
-      ]
-    },
-    {
-      "id": "d9a20c395357",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-15T09:45:51+01:00",
-      "last_published_at": "2026-12-15T09:45:52+01:00",
-      "lead": {
-        "id": "d9a20c395357",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/Xo663B/litet-hopp-om-vit-jul-i-sodra-sverige",
-        "guid": "https://www.aftonbladet.se/nyheter/a/Xo663B/litet-hopp-om-vit-jul-i-sodra-sverige?utm_medium=rss",
-        "published_at": "2026-12-15T09:45:51+01:00",
-        "fetched_at": "2026-12-15T10:00:56+01:00",
-        "category": "weather",
-        "image_url": "https://akamai.vgc.no/v2/images/09d72d55-0ad9-34a7-8474-cca178946bd1?format=auto&s=cf8d52882000646a74ec8ea737897b8b67b07645&w=1000",
-        "sv": {
-          "title": "Litet hopp om vit jul i södra Sverige",
-          "summary": "Efter en vintrig luciahelg går södra Sverige mot en mildare period. Där är en vit jul troligen inte…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Slight hope for white Christmas in southern Sweden",
-          "summary": "After a wintry Lucia weekend, southern Sweden is heading for a milder period. There, a white Christmas is probably not…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-15T12:46:09+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0f1a546f687e",
-          "source": "svd",
-          "url": "https://www.svd.se/a/3B66ed/litet-hopp-om-vit-jul-i-sodra-sverige",
-          "published_at": "2026-12-15T09:45:52+01:00",
-          "sv": {
-            "title": "Litet hopp om vit jul i södra Sverige"
-          },
-          "en": {
-            "title": "Slight hope for white Christmas in southern Sweden"
-          }
-        },
-        {
-          "id": "d9a20c395357",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Xo663B/litet-hopp-om-vit-jul-i-sodra-sverige",
-          "published_at": "2026-12-15T09:45:51+01:00",
-          "sv": {
-            "title": "Litet hopp om vit jul i södra Sverige"
-          },
-          "en": {
-            "title": "Slight hope for white Christmas in southern Sweden"
           }
         }
       ]
