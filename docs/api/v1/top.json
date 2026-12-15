@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:15:52+01:00",
+  "generated_at": "2026-12-15T20:31:09+01:00",
   "count": 30,
   "stories": [
     {
@@ -2396,6 +2396,65 @@
       ]
     },
     {
+      "id": "e468fbf46a89",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-15T18:33:25+01:00",
+      "last_published_at": "2026-12-15T20:23:43+01:00",
+      "lead": {
+        "id": "e468fbf46a89",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81225",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81225&utm_medium=rss",
+        "published_at": "2026-12-15T18:33:25+01:00",
+        "fetched_at": "2026-12-15T18:45:38+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Trump ska vittna under ed mot BBC"
+        },
+        "en": {
+          "title": "Trump to testify under oath against BBC"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-15T18:45:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "892143087806",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/qOR1e0/da-lamnar-trump-sitt-vittnesmal-mot-bbc",
+          "published_at": "2026-12-15T20:23:43+01:00",
+          "sv": {
+            "title": "Då lämnar Trump sitt vittnesmål mot BBC"
+          },
+          "en": {
+            "title": "Then Trump gives his testimony against the BBC"
+          }
+        },
+        {
+          "id": "e468fbf46a89",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81225",
+          "published_at": "2026-12-15T18:33:25+01:00",
+          "sv": {
+            "title": "Trump ska vittna under ed mot BBC"
+          },
+          "en": {
+            "title": "Trump to testify under oath against BBC"
+          }
+        }
+      ]
+    },
+    {
       "id": "c18217ead7b9",
       "source_count": 2,
       "sources": [
@@ -2886,68 +2945,6 @@
           },
           "en": {
             "title": "Malmborgen entertainment venue's restaurants declared bankrupt"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f19d99568b72",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "dn"
-      ],
-      "first_published_at": "2026-12-15T12:27:00+01:00",
-      "last_published_at": "2026-12-15T14:47:14+01:00",
-      "lead": {
-        "id": "f19d99568b72",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9364926",
-        "guid": "rss:sr.se/article/9364926",
-        "published_at": "2026-12-15T12:27:00+01:00",
-        "fetched_at": "2026-12-15T12:30:44+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Merz till hårt angrepp mot Ryssland",
-          "summary": "Den tyska förbundskanslern Friedrich Merz angrep skarpt den ryska utrikesministern Sergej Lavrov som personligen deltog på G20-mötet i Miami igår. Hur många ryska soldater vill ni offra för detta krig - detta meningslösa krig? frågade Merz.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Merz launches harsh attack on Russia",
-          "summary": "German Chancellor Friedrich Merz sharply attacked Russian Foreign Minister Sergei Lavrov, who personally attended the G20 meeting in Miami yesterday. “How many Russian soldiers do you want to sacrifice for this war – this meaningless war?” Merz asked."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-15T12:44:51+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "80e5142438b2",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/anna-lena-lauren-snudd-pa-historisk-upplaxning-av-rysslands-utrikesminister",
-          "published_at": "2026-12-15T14:47:14+01:00",
-          "sv": {
-            "title": "Anna-Lena Laurén: Snudd på historisk uppläxning av Rysslands utrikesminister"
-          },
-          "en": {
-            "title": "Anna-Lena Laurén: Near-historic dressing-down of Russia's foreign minister"
-          }
-        },
-        {
-          "id": "f19d99568b72",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9364926",
-          "published_at": "2026-12-15T12:27:00+01:00",
-          "sv": {
-            "title": "Merz till hårt angrepp mot Ryssland"
-          },
-          "en": {
-            "title": "Merz launches harsh attack on Russia"
           }
         }
       ]
