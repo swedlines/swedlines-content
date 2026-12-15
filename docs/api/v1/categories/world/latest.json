@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-15T20:31:09+01:00",
+  "generated_at": "2026-12-15T20:45:41+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b302bd5428d4",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4TdmUMxptm2kGSRvGobZE0/fredspristagaren-sverige-maste-ta-ledarroll",
+      "guid": "4TdmUMxptm2kGSRvGobZE0",
+      "published_at": "2026-12-15T20:37:37+01:00",
+      "fetched_at": "2026-12-15T20:45:34+01:00",
+      "category": "world",
+      "feed_categories": [
+        "Utrikesnyheter"
+      ],
+      "sv": {
+        "title": "Fredspristagaren: ”Sverige måste ta ledarroll”",
+        "summary": "Oleksandra Matvijtjuk: ”Vladimir Putin inte kommer att nöja sig med bara Ukraina”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Peace prize laureate: \"Sweden must take a leading role\"",
+        "summary": "Oleksandra Matviyichuk: \"Vladimir Putin will not be satisfied with just Ukraine\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T20:45:39+01:00"
+      }
+    },
     {
       "id": "892143087806",
       "schema_version": 1,
@@ -5292,32 +5321,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T00:15:50+01:00"
-      }
-    },
-    {
-      "id": "beaafab0fdd8",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/varlden/mordartigern-infangad-efter-stor-sokinsats",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/mordartigern-infangad-efter-stor-sokinsats",
-      "published_at": "2026-12-13T23:41:07+01:00",
-      "fetched_at": "2026-12-13T23:45:54+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Mördardjuret fångat – efter nio dagar",
-        "summary": "Stor sökinsats med elitstyrka och elefanter • Här fångas djuret",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Killer Animal Captured – After Nine Days",
-        "summary": "Major search operation with elite force and elephants • Here the animal is captured"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T23:46:01+01:00"
       }
     }
   ]
