@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-15T14:31:03+01:00",
+  "generated_at": "2026-12-15T14:46:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d04d7ee770b4",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c174be49-c9a8-438c-8047-65627fd0a73d",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=c174be49-c9a8-438c-8047-65627fd0a73d",
+      "published_at": "2026-12-15T14:43:08+01:00",
+      "fetched_at": "2026-12-15T14:45:39+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Norrtälje sjukhus i stabsläge – stor ökning av covid",
+        "summary": "Stor ökning av covid och influensa",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Norrtälje hospital on alert – sharp rise in covid",
+        "summary": "Sharp rise in covid and influenza"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-15T14:45:53+01:00"
+      }
+    },
     {
       "id": "7591e4d2d471",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T09:31:07+01:00"
-      }
-    },
-    {
-      "id": "60b92e3a70c8",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/kraftig-explosion-i-serbien-hundratals-skadade",
-      "guid": "https://www.expressen.se/tv/nyheter/kraftig-explosion-i-serbien-hundratals-skadade",
-      "published_at": "2026-12-12T08:48:30+01:00",
-      "fetched_at": "2026-12-12T09:01:13+01:00",
-      "category": "world",
-      "sv": {
-        "title": "JUST NU: Gigantisk krigsfabrik sprängs",
-        "summary": "Larmet i Serbien: Evakuera nu • Hundratals skadade",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "BREAKING: Giant war factory blown up",
-        "summary": "Alarm in Serbia: Evacuate now • Hundreds injured"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T09:01:20+01:00"
       }
     }
   ]
