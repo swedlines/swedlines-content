@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-16T10:15:52+01:00",
+  "generated_at": "2026-12-16T11:01:17+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5756691033cc",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6b6f7b13-edc3-45e8-971c-b81a822795dc",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6b6f7b13-edc3-45e8-971c-b81a822795dc",
+      "published_at": "2026-12-16T10:49:47+01:00",
+      "fetched_at": "2026-12-16T11:01:09+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Ny SMHI-varning",
+        "summary": "Halkan fortsätter",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New SMHI warning",
+        "summary": "The slipperiness continues"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T11:01:14+01:00"
+      }
+    },
     {
       "id": "1c89562f2ebe",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-13T06:31:02+01:00"
-      }
-    },
-    {
-      "id": "20251d5b13ae",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/varlden/bjornen-missar-kvinnan-kommer-tillbaka",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/bjornen-missar-kvinnan-kommer-tillbaka",
-      "published_at": "2026-12-13T06:11:58+01:00",
-      "fetched_at": "2026-12-13T06:15:48+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Tror att hon är säker – tror väldigt fel ...",
-        "summary": "Flyr björnen mitt i indiska staden – då börjar skräcken",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Think she's safe – thinks very wrong ...",
-        "summary": "Fleeing the bear in the middle of the Indian city – then the fear begins"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T06:15:54+01:00"
       }
     }
   ]
