@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:45:49+01:00",
+  "generated_at": "2026-12-16T22:16:00+01:00",
   "count": 30,
   "stories": [
     {
@@ -2794,6 +2794,69 @@
       ]
     },
     {
+      "id": "d440cb71154d",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-16T22:08:30+01:00",
+      "last_published_at": "2026-12-16T22:08:35+01:00",
+      "lead": {
+        "id": "d440cb71154d",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sport/sverige-avslutade-med-seger-blir-sjua-i-em",
+        "guid": "e467753b-2530-411f-a1bb-75692122783d",
+        "published_at": "2026-12-16T22:08:30+01:00",
+        "fetched_at": "2026-12-16T22:15:49+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/1738d37a-2b2b-460d-aa3f-402feb32230c.jpg?width=600",
+        "sv": {
+          "title": "Sverige avslutade med seger – blir sjua i EM",
+          "summary": "Sverige fick avsluta EM med en seger. Efter 30–20 (16–13) mot värdnationen Polen i Katowice slutar handbollsdamerna sjua i turneringen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Sweden ends with a win – finish seventh at the EHF Euro",
+          "summary": "Sweden ended the European Championship with a win. After 30–20 (16–13) against host nation Poland in Katowice, the women's handball team finish seventh in the tournament."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-16T22:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d9e60179d961",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/sverige-avslutade-med-seger-blir-sjua-i-em",
+          "published_at": "2026-12-16T22:08:35+01:00",
+          "sv": {
+            "title": "Sverige avslutade med seger – blir sjua i EM"
+          },
+          "en": {
+            "title": "Sweden ends with a win – finish seventh at the EHF Euro"
+          }
+        },
+        {
+          "id": "d440cb71154d",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/sverige-avslutade-med-seger-blir-sjua-i-em",
+          "published_at": "2026-12-16T22:08:30+01:00",
+          "sv": {
+            "title": "Sverige avslutade med seger – blir sjua i EM"
+          },
+          "en": {
+            "title": "Sweden ends with a win – finish seventh at the EHF Euro"
+          }
+        }
+      ]
+    },
+    {
       "id": "cd03f5edbdc7",
       "source_count": 2,
       "sources": [
@@ -2851,68 +2914,6 @@
           },
           "en": {
             "title": "Cheese recalled over salmonella risk"
-          }
-        }
-      ]
-    },
-    {
-      "id": "91ac7f938544",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "dn"
-      ],
-      "first_published_at": "2026-12-16T21:09:09+01:00",
-      "last_published_at": "2026-12-16T21:09:23+01:00",
-      "lead": {
-        "id": "91ac7f938544",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/sverige/kristersson-de-kidnappar-ukraina",
-        "guid": "https://www.expressen.se/nyheter/sverige/kristersson-de-kidnappar-ukraina/",
-        "published_at": "2026-12-16T21:09:09+01:00",
-        "fetched_at": "2026-12-16T21:15:47+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Kristersson: De kidnappar Ukraina",
-          "summary": "Den svenska irritationen är stor över de EU-länder – främst Ungern – som inte vill vara med och stötta ett nytt lån till Ukraina. – De kidnappar oss och de kidnappar Ukraina, säger statsminister Ulf Kristersson (M).",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Kristersson: They are kidnapping Ukraine",
-          "summary": "Swedish irritation is great over the EU countries – primarily Hungary – that do not want to join in supporting a new loan to Ukraine. \"They are kidnapping us and they are kidnapping Ukraine,\" says Prime Minister Ulf Kristersson (M)."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T21:15:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e8433500c705",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/kristersson-de-kidnappar-ukraina",
-          "published_at": "2026-12-16T21:09:23+01:00",
-          "sv": {
-            "title": "Kristersson: De kidnappar Ukraina"
-          },
-          "en": {
-            "title": "Kristersson: They are kidnapping Ukraine"
-          }
-        },
-        {
-          "id": "91ac7f938544",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/kristersson-de-kidnappar-ukraina",
-          "published_at": "2026-12-16T21:09:09+01:00",
-          "sv": {
-            "title": "Kristersson: De kidnappar Ukraina"
-          },
-          "en": {
-            "title": "Kristersson: They are kidnapping Ukraine"
           }
         }
       ]
