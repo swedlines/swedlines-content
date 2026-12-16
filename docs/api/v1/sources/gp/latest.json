@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-16T16:46:10+01:00",
+  "generated_at": "2026-12-16T17:15:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "181f1eaf9e4a",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/asikt-och-debatt/fria-ord/finns-goda-skal-till-att-bara-en-foralder-kan-ga-med-in-pa-barnakuten.e83459cd-b25f-593a-ba59-96fc68240b8d",
+      "guid": "e83459cd-b25f-593a-ba59-96fc68240b8d",
+      "published_at": "2026-12-16T16:44:23+01:00",
+      "fetched_at": "2026-12-16T17:15:39+01:00",
+      "category": "other",
+      "feed_categories": [
+        "Fria ord",
+        "Tagg: Barn",
+        "Tagg: Vård"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/092fab63-952b-33bd-90d4-ef9b8af63e08",
+      "sv": {
+        "title": "Finns goda skäl till att bara en förälder kan gå med in på barnakuten",
+        "summary": "Vi förstår också att föräldrar kan behöva stöd av varandra för att känna sig trygga, skriver insändarskribenten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "There are good reasons why only one parent can accompany a child into the children's emergency ward",
+        "summary": "We also understand that parents may need support from each other to feel safe, writes the letter writer."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T17:15:47+01:00"
+      }
+    },
     {
       "id": "e0a184d0ed71",
       "schema_version": 1,
@@ -6850,39 +6882,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-11T01:01:18+01:00"
-      }
-    },
-    {
-      "id": "1f166d11d8e2",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/goteborg/fullt-utvecklad-lagenhetsbrand-i-tuve.9d7f3aa4-4dc3-5e8a-a85b-4ccb62b38885",
-      "guid": "9d7f3aa4-4dc3-5e8a-a85b-4ccb62b38885",
-      "published_at": "2026-12-10T23:45:08+01:00",
-      "fetched_at": "2026-12-10T23:46:02+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Göteborg",
-        "Tagg: breaking-GP",
-        "Tagg: Brand",
-        "Tagg: Larm"
-      ],
-      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
-      "sv": {
-        "title": "Fullt utvecklad lägenhetsbrand i Tuve",
-        "summary": "Räddningstjänsten: ”Försöker få kontroll på branden”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Fully developed flat fire in Tuve",
-        "summary": "The rescue service: “Trying to get the fire under control”"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T23:46:05+01:00"
       }
     }
   ]
