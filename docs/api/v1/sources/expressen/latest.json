@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-16T12:01:07+01:00",
+  "generated_at": "2026-12-16T12:45:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "079d2efaa0b0",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3ac23a11-36e7-4099-9f7d-c42fc466cac2",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3ac23a11-36e7-4099-9f7d-c42fc466cac2",
+      "published_at": "2026-12-16T12:35:03+01:00",
+      "fetched_at": "2026-12-16T12:45:41+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "TV4 fälls för bild på Mette-Marit",
+        "summary": "MO: Troligen tagen i smyg",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "TV4 convicted over image of Mette-Marit",
+        "summary": "MO: Probably taken secretly"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T12:45:47+01:00"
+      }
+    },
     {
       "id": "7bba49246c98",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-13T08:01:24+01:00"
-      }
-    },
-    {
-      "id": "daafb778f074",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=05b644fb-5248-440e-a232-e87730cb78ce",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=05b644fb-5248-440e-a232-e87730cb78ce",
-      "published_at": "2026-12-13T07:41:52+01:00",
-      "fetched_at": "2026-12-13T07:45:53+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Grov misshandel – slog flaska i huvudet",
-        "summary": "Man misstänkt efter slagsmål på restaurang",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Aggravated assault – struck head with bottle",
-        "summary": "Man suspected after brawl at restaurant"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T07:45:58+01:00"
       }
     }
   ]
