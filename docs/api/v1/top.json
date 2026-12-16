@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:15:54+01:00",
+  "generated_at": "2026-12-16T16:31:11+01:00",
   "count": 30,
   "stories": [
     {
@@ -1404,6 +1404,81 @@
       ]
     },
     {
+      "id": "b259bd3141d7",
+      "source_count": 3,
+      "sources": [
+        "svt",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-16T16:17:31+01:00",
+      "last_published_at": "2026-12-16T16:23:26+01:00",
+      "lead": {
+        "id": "b259bd3141d7",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/utrikes/eu-och-indien-har-skrivit-pa-frihandelsavtal",
+        "guid": "https://www.svt.se/nyheter/utrikes/eu-och-indien-har-skrivit-pa-frihandelsavtal",
+        "published_at": "2026-12-16T16:17:31+01:00",
+        "fetched_at": "2026-12-16T16:30:58+01:00",
+        "category": "world",
+        "sv": {
+          "title": "EU och Indien har skrivit på frihandelsavtal",
+          "summary": "Europeiska unionen och Indien undertecknade under onsdagen ett frihandelsavtal för att liberalisera marknaden för nästan två miljarder människor.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "EU and India have signed free trade agreement",
+          "summary": "The European Union and India signed a free trade agreement on Wednesday to liberalise the market for nearly two billion people."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-16T16:31:08+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6c20250f5d59",
+          "source": "di",
+          "url": "https://www.di.se/live/handelsavtal-klart-mellan-eu-och-indien",
+          "published_at": "2026-12-16T16:23:26+01:00",
+          "sv": {
+            "title": "Handelsavtal klart mellan EU och Indien"
+          },
+          "en": {
+            "title": "Trade agreement finalised between EU and India"
+          }
+        },
+        {
+          "id": "ae2880f00dfb",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81248",
+          "published_at": "2026-12-16T16:23:17+01:00",
+          "sv": {
+            "title": "EU och Indien har tecknat frihandelsavtal"
+          },
+          "en": {
+            "title": "EU and India have signed free trade agreement"
+          }
+        },
+        {
+          "id": "b259bd3141d7",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/eu-och-indien-har-skrivit-pa-frihandelsavtal",
+          "published_at": "2026-12-16T16:17:31+01:00",
+          "sv": {
+            "title": "EU och Indien har skrivit på frihandelsavtal"
+          },
+          "en": {
+            "title": "EU and India have signed free trade agreement"
+          }
+        }
+      ]
+    },
+    {
       "id": "8f24ee849af4",
       "source_count": 3,
       "sources": [
@@ -2662,68 +2737,6 @@
           },
           "en": {
             "title": "Bohlin (M) holds press conference on electricity prices"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f194156c68fc",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "dn"
-      ],
-      "first_published_at": "2026-12-16T07:00:04+01:00",
-      "last_published_at": "2026-12-16T13:34:09+01:00",
-      "lead": {
-        "id": "f194156c68fc",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/sverige/trippelsmocka-kan-na-sin-topp-vid-jul-och-nyar",
-        "guid": "https://www.expressen.se/nyheter/sverige/trippelsmocka-kan-na-sin-topp-vid-jul-och-nyar/",
-        "published_at": "2026-12-16T07:00:04+01:00",
-        "fetched_at": "2026-12-16T07:15:39+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Trippelsmocka kan nå sin topp vid jul och nyår",
-          "summary": "Just nu ökar smittspridningen av influensa, covid-19 och vinterkräksjuka kraftigt i Sverige. Toppen kan infalla under jul och nyår – när många planerar att träffas. – Det är så klart väldigt olyckligt, säger Erik Sturegård, biträdande statsepidemiolog.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Triple epidemic could peak at Christmas and New Year",
-          "summary": "Right now, the spread of influenza, covid-19 and winter vomiting disease is increasing sharply in Sweden. The peak may occur over Christmas and New Year – when many plan to get together. – It is of course very unfortunate, says Erik Sturegård, deputy state epidemiologist."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T07:15:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d05990877b09",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/trippelsmockan-slar-till-i-jul-och-nyar",
-          "published_at": "2026-12-16T13:34:09+01:00",
-          "sv": {
-            "title": "”Trippelsmockan” slår till i jul och nyår"
-          },
-          "en": {
-            "title": "\"Triple wave\" hits in December and New Year"
-          }
-        },
-        {
-          "id": "f194156c68fc",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/trippelsmocka-kan-na-sin-topp-vid-jul-och-nyar",
-          "published_at": "2026-12-16T07:00:04+01:00",
-          "sv": {
-            "title": "Trippelsmocka kan nå sin topp vid jul och nyår"
-          },
-          "en": {
-            "title": "Triple epidemic could peak at Christmas and New Year"
           }
         }
       ]
