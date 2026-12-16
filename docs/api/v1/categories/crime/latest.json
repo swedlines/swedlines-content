@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-16T21:01:08+01:00",
+  "generated_at": "2026-12-16T21:45:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4fb6d7782e8a",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/misstankt-anlagd-brand-i-oxie-stor-polisinsats",
+      "guid": "c61a28ae-9a8e-4dfb-bb33-fe85ee13b25b",
+      "published_at": "2026-12-16T21:44:46+01:00",
+      "fetched_at": "2026-12-16T21:45:41+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/c27db37f-f84b-46e9-8324-0f5a7e049985.jpeg?width=600",
+      "sv": {
+        "title": "Misstänkt anlagd brand i Oxie – stor polisinsats",
+        "summary": "Polisen har spärrat av ett område i Oxie, efter att en dörr börjat brinna vid en bostad. Polisen misstänker att branden är anlagd, och har kontrollerat flera personer samt stoppat bussar.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected arson in Oxie – large police operation",
+        "summary": "Police have cordoned off an area in Oxie after a door began burning at a residence. Police suspect the fire was started deliberately and have checked several people and stopped buses."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T21:45:46+01:00"
+      }
+    },
     {
       "id": "abc3edd5f02c",
       "schema_version": 1,
@@ -5393,33 +5420,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T22:45:53+01:00"
-      }
-    },
-    {
-      "id": "3869da205643",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/dJlo1w/man-gripen-for-attack-i-tunnelbanan",
-      "guid": "https://www.aftonbladet.se/nyheter/a/dJlo1w/man-gripen-for-attack-i-tunnelbanan?utm_medium=rss",
-      "published_at": "2026-12-12T22:26:42+01:00",
-      "fetched_at": "2026-12-12T22:31:02+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/57d19e32-378e-30de-9d7e-27d63f76dd6f?format=auto&s=b6d45e9b6d0a53bb21fe609aedcef60c7ef5ad2e&w=1000",
-      "sv": {
-        "title": "Man gripen för attack i tunnelbanan",
-        "summary": "Polisen har gripit en man som i onsdags misstänks ha knuffat ner en annan man på tågspåret…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Man arrested for attack on subway platform",
-        "summary": "Police have arrested a man suspected of pushing another man onto the tracks on Wednesday…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T22:31:08+01:00"
       }
     }
   ]
