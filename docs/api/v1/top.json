@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T09:45:59+01:00",
-  "count": 30,
+  "generated_at": "2026-12-16T10:01:09+01:00",
+  "count": 29,
   "stories": [
     {
       "id": "e65339132a54",
@@ -938,6 +938,93 @@
       ]
     },
     {
+      "id": "d0e5f265c2b4",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "svt",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-16T07:36:29+01:00",
+      "last_published_at": "2026-12-16T09:45:09+01:00",
+      "lead": {
+        "id": "d0e5f265c2b4",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5fde37f5-9243-4f80-9bcb-bd1489d47359",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5fde37f5-9243-4f80-9bcb-bd1489d47359",
+        "published_at": "2026-12-16T07:36:29+01:00",
+        "fetched_at": "2026-12-16T07:45:39+01:00",
+        "category": "weather",
+        "sv": {
+          "title": "Varnar för halka – bussar ställs in",
+          "summary": "Halka på flera håll • Bussar ställs in",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Warns of slippery roads – buses cancelled",
+          "summary": "Slippery roads in several places • Buses cancelled"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-16T07:45:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ba8f365405a2",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/mM1POL/halt-pa-vagarna-busstrafik-stalls-in",
+          "published_at": "2026-12-16T09:45:09+01:00",
+          "sv": {
+            "title": "Halt på vägarna – busstrafik ställs in"
+          },
+          "en": {
+            "title": "Roads slippery – bus services cancelled"
+          }
+        },
+        {
+          "id": "e68d529ba517",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/vader/varning-for-halka--busstrafik-stalls-in",
+          "published_at": "2026-12-16T09:19:41+01:00",
+          "sv": {
+            "title": "Varning för halka – busstrafik ställs in"
+          },
+          "en": {
+            "title": "Warning of slippery roads – bus services cancelled"
+          }
+        },
+        {
+          "id": "4b8f2d0f4a60",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/bussar-stalls-in-i-vastmanland-pa-grund-av-halka",
+          "published_at": "2026-12-16T08:29:15+01:00",
+          "sv": {
+            "title": "Bussar ställs in i Västmanland – på grund av halka"
+          },
+          "en": {
+            "title": "Buses cancelled in Västmanland – due to slippery roads"
+          }
+        },
+        {
+          "id": "d0e5f265c2b4",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5fde37f5-9243-4f80-9bcb-bd1489d47359",
+          "published_at": "2026-12-16T07:36:29+01:00",
+          "sv": {
+            "title": "Varnar för halka – bussar ställs in"
+          },
+          "en": {
+            "title": "Warns of slippery roads – buses cancelled"
+          }
+        }
+      ]
+    },
+    {
       "id": "f3d559ec1d4e",
       "source_count": 3,
       "sources": [
@@ -1464,80 +1551,6 @@
           },
           "en": {
             "title": "Price of shrimp sandwiches soars – \"not reasonable\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "d0e5f265c2b4",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "svt"
-      ],
-      "first_published_at": "2026-12-16T07:36:29+01:00",
-      "last_published_at": "2026-12-16T09:19:41+01:00",
-      "lead": {
-        "id": "d0e5f265c2b4",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5fde37f5-9243-4f80-9bcb-bd1489d47359",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5fde37f5-9243-4f80-9bcb-bd1489d47359",
-        "published_at": "2026-12-16T07:36:29+01:00",
-        "fetched_at": "2026-12-16T07:45:39+01:00",
-        "category": "weather",
-        "sv": {
-          "title": "Varnar för halka – bussar ställs in",
-          "summary": "Halka på flera håll • Bussar ställs in",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Warns of slippery roads – buses cancelled",
-          "summary": "Slippery roads in several places • Buses cancelled"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T07:45:46+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e68d529ba517",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/vader/varning-for-halka--busstrafik-stalls-in",
-          "published_at": "2026-12-16T09:19:41+01:00",
-          "sv": {
-            "title": "Varning för halka – busstrafik ställs in"
-          },
-          "en": {
-            "title": "Warning of slippery roads – bus services cancelled"
-          }
-        },
-        {
-          "id": "4b8f2d0f4a60",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/bussar-stalls-in-i-vastmanland-pa-grund-av-halka",
-          "published_at": "2026-12-16T08:29:15+01:00",
-          "sv": {
-            "title": "Bussar ställs in i Västmanland – på grund av halka"
-          },
-          "en": {
-            "title": "Buses cancelled in Västmanland – due to slippery roads"
-          }
-        },
-        {
-          "id": "d0e5f265c2b4",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5fde37f5-9243-4f80-9bcb-bd1489d47359",
-          "published_at": "2026-12-16T07:36:29+01:00",
-          "sv": {
-            "title": "Varnar för halka – bussar ställs in"
-          },
-          "en": {
-            "title": "Warns of slippery roads – buses cancelled"
           }
         }
       ]
@@ -2301,65 +2314,6 @@
           },
           "en": {
             "title": "Ukraine not mentioned in G20 countries' statement"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a4e770a19cb5",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-15T20:44:15+01:00",
-      "last_published_at": "2026-12-15T22:00:00+01:00",
-      "lead": {
-        "id": "a4e770a19cb5",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81227",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81227&utm_medium=rss",
-        "published_at": "2026-12-15T20:44:15+01:00",
-        "fetched_at": "2026-12-15T20:45:34+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "”Arkipelag” ett steg närmare Oscarsnominering"
-        },
-        "en": {
-          "title": "\"Arkipelag\" one step closer to an Oscar nomination"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-15T20:45:39+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "31937e9d3f88",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/noje/oscarsdrommen-lever-vidare-for-alex-schulman",
-          "published_at": "2026-12-15T22:00:00+01:00",
-          "sv": {
-            "title": "Oscarsdrömmen lever vidare för Alex Schulman"
-          },
-          "en": {
-            "title": "Alex Schulman's Oscar dream lives on"
-          }
-        },
-        {
-          "id": "a4e770a19cb5",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81227",
-          "published_at": "2026-12-15T20:44:15+01:00",
-          "sv": {
-            "title": "”Arkipelag” ett steg närmare Oscarsnominering"
-          },
-          "en": {
-            "title": "\"Arkipelag\" one step closer to an Oscar nomination"
           }
         }
       ]
