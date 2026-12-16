@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:31:02+01:00",
+  "generated_at": "2026-12-16T15:45:42+01:00",
   "count": 30,
   "stories": [
     {
@@ -2347,6 +2347,69 @@
       ]
     },
     {
+      "id": "8f24ee849af4",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-16T15:27:17+01:00",
+      "last_published_at": "2026-12-16T15:30:43+01:00",
+      "lead": {
+        "id": "8f24ee849af4",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/ekonomi/fyndet-efter-biljakt-nvidiachip-varda-miljarder",
+        "guid": "80a050b6-8a4a-4456-beb6-fe4d6868df8e",
+        "published_at": "2026-12-16T15:27:17+01:00",
+        "fetched_at": "2026-12-16T15:30:55+01:00",
+        "category": "crime",
+        "image_url": "https://static.bonniernews.se/ba/75c91d4e-2720-4df8-ac53-0047a71baea2.jpg?width=600",
+        "sv": {
+          "title": "Fyndet efter biljakt: Nvidiachip värda miljarder",
+          "summary": "En polisjakt i Kalifornien slutade med att en lastbil kunde stoppas. Inuti fanns stöldgods i form av chip från Nvidia till ett angett värde på hela 2,1 miljarder kronor.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Nvidia Chips Worth Billions Found After Car Chase",
+          "summary": "A police chase in California ended with a truck being stopped. Inside were stolen goods in the form of Nvidia chips with a stated value of as much as SEK 2.1 billion."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-16T15:31:00+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6130d542ae92",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=89b9b935-1179-4562-a548-e03ddf968a2b",
+          "published_at": "2026-12-16T15:30:43+01:00",
+          "sv": {
+            "title": "Fyndet: Nvidiachip för miljarder"
+          },
+          "en": {
+            "title": "The find: Nvidia chips worth billions"
+          }
+        },
+        {
+          "id": "8f24ee849af4",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/fyndet-efter-biljakt-nvidiachip-varda-miljarder",
+          "published_at": "2026-12-16T15:27:17+01:00",
+          "sv": {
+            "title": "Fyndet efter biljakt: Nvidiachip värda miljarder"
+          },
+          "en": {
+            "title": "Nvidia Chips Worth Billions Found After Car Chase"
+          }
+        }
+      ]
+    },
+    {
       "id": "f1a983992339",
       "source_count": 2,
       "sources": [
@@ -2667,68 +2730,6 @@
           },
           "en": {
             "title": "Expert on wave of data breaches: How you can protect yourself"
-          }
-        }
-      ]
-    },
-    {
-      "id": "90c14f887031",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "svt"
-      ],
-      "first_published_at": "2026-12-16T06:17:00+01:00",
-      "last_published_at": "2026-12-16T10:42:15+01:00",
-      "lead": {
-        "id": "90c14f887031",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9365575",
-        "guid": "rss:sr.se/article/9365575",
-        "published_at": "2026-12-16T06:17:00+01:00",
-        "fetched_at": "2026-12-16T06:30:41+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Tysk delstat väntas bryta med public service",
-          "summary": "På onsdagen kommer ytterhögerpartiet Afd i den tyska delstaten Sachsen-Anhalt att lägga fram sitt förslag om att avsluta alla avtal med public servicebolagen för teve och radio i delstaten. Det sker alltså redan den andra dagen med delstatens nya styre på plats.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "German state expected to break with public service",
-          "summary": "On Wednesday, the far-right party AfD in the German state of Saxony-Anhalt will present its proposal to terminate all agreements with the state's public service broadcasters for TV and radio. This comes just the second day after the state's new government took office."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T06:30:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9c3fdd5fbbdb",
-          "source": "svt",
-          "url": "https://www.svt.se/kultur/tysk-delstat-vill-bryta-med-public-service-bolag",
-          "published_at": "2026-12-16T10:42:15+01:00",
-          "sv": {
-            "title": "Tysk delstat vill bryta med public service-bolag"
-          },
-          "en": {
-            "title": "German state wants to break with public broadcaster"
-          }
-        },
-        {
-          "id": "90c14f887031",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9365575",
-          "published_at": "2026-12-16T06:17:00+01:00",
-          "sv": {
-            "title": "Tysk delstat väntas bryta med public service"
-          },
-          "en": {
-            "title": "German state expected to break with public service"
           }
         }
       ]
