@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-16T05:00:58+01:00",
+  "generated_at": "2026-12-16T06:01:07+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "59bb3af68f47",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=015ccefd-e786-450b-bd17-43c8a3edc27e",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=015ccefd-e786-450b-bd17-43c8a3edc27e",
+      "published_at": "2026-12-16T05:53:52+01:00",
+      "fetched_at": "2026-12-16T06:00:55+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Kvinna död efter lägenhetsbrand",
+        "summary": "Lägenhetshus utrymdes i natt, enligt P4",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Woman dead after flat fire",
+        "summary": "Apartment building evacuated overnight, according to P4"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T06:01:04+01:00"
+      }
+    },
     {
       "id": "27fdecefc384",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T22:15:52+01:00"
-      }
-    },
-    {
-      "id": "793740fef11a",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/vader/da-forsvinner-snon-tovader-drar-in",
-      "guid": "https://www.expressen.se/nyheter/vader/da-forsvinner-snon-tovader-drar-in/",
-      "published_at": "2026-12-12T21:54:36+01:00",
-      "fetched_at": "2026-12-12T22:01:14+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Då försvinner snön – töväder drar in",
-        "summary": "Är det snö hos dig? Kanske inte länge till. SMHI:s prognos pekar mot töväder – redan efter helgen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Then the snow disappears – thaw moves in",
-        "summary": "Is there snow where you are? Perhaps not for much longer. SMHI's forecast points to a thaw – as early as after the weekend."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T22:01:21+01:00"
       }
     }
   ]
