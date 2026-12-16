@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:15:49+01:00",
+  "generated_at": "2026-12-16T13:30:52+01:00",
   "count": 30,
   "stories": [
     {
@@ -257,6 +257,123 @@
       ]
     },
     {
+      "id": "7ee1e8674203",
+      "source_count": 6,
+      "sources": [
+        "tv4",
+        "expressen",
+        "svd",
+        "svt",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-16T11:49:38+01:00",
+      "last_published_at": "2026-12-16T13:27:11+01:00",
+      "lead": {
+        "id": "7ee1e8674203",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/3konGy5y14ANSOY7NlQyKL/tv4-klandras-efter-smygtagen-bild-pa-mette-marit",
+        "guid": "3konGy5y14ANSOY7NlQyKL",
+        "published_at": "2026-12-16T11:49:38+01:00",
+        "fetched_at": "2026-12-16T12:00:57+01:00",
+        "category": "culture",
+        "feed_categories": [
+          "/"
+        ],
+        "sv": {
+          "title": "TV4 klandras efter smygtagen bild på Mette-Marit",
+          "summary": "Mediernas Etiknämnd klandrar TV4 för att ha brutit mot god publicistisk sed genom att den 18 juni publicera en smygtagen bild på dåvarande kronprinsessan Mette-Marit samt hennes make, dåvarande kronprins Haakon på sjukhuset, kort efter hennes lungtransplantation.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "TV4 criticised over covert photo of Mette-Marit",
+          "summary": "The Swedish Press Council's Ethics Committee criticises TV4 for having breached good press practice by publishing, on 18 June, a covertly taken photo of then crown princess Mette-Marit and her husband, then crown prince Haakon, at the hospital shortly after her lung transplant."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-16T12:01:05+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d30a21115e95",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/tv4-falls-for-bild-pa-drottning-mette-marit",
+          "published_at": "2026-12-16T13:27:11+01:00",
+          "sv": {
+            "title": "TV4 fälls för bild på drottning Mette-Marit"
+          },
+          "en": {
+            "title": "TV4 convicted over image of Queen Mette-Marit"
+          }
+        },
+        {
+          "id": "9cebaad6718c",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/tv4-klandras-for-bild-pa-drottning-mette-marit",
+          "published_at": "2026-12-16T13:12:21+01:00",
+          "sv": {
+            "title": "TV4 klandras för bild på drottning Mette-Marit"
+          },
+          "en": {
+            "title": "TV4 criticised for picture of Queen Mette-Marit"
+          }
+        },
+        {
+          "id": "2d8f5958ad41",
+          "source": "svt",
+          "url": "https://www.svt.se/kultur/tv4-nyheterna-klandras-for-bild-pa-norska-kungaparet",
+          "published_at": "2026-12-16T13:03:25+01:00",
+          "sv": {
+            "title": "TV4 Nyheterna klandras för bild på norska kungaparet"
+          },
+          "en": {
+            "title": "TV4 Nyheterna criticised for picture of Norwegian royal couple"
+          }
+        },
+        {
+          "id": "bc1b0f18c391",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81245",
+          "published_at": "2026-12-16T12:41:27+01:00",
+          "sv": {
+            "title": "TV4 fälls för bild på Mette-Marit"
+          },
+          "en": {
+            "title": "TV4 convicted over image of Mette-Marit"
+          }
+        },
+        {
+          "id": "079d2efaa0b0",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3ac23a11-36e7-4099-9f7d-c42fc466cac2",
+          "published_at": "2026-12-16T12:35:03+01:00",
+          "sv": {
+            "title": "TV4 fälls för bild på Mette-Marit"
+          },
+          "en": {
+            "title": "TV4 convicted over image of Mette-Marit"
+          }
+        },
+        {
+          "id": "7ee1e8674203",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/3konGy5y14ANSOY7NlQyKL/tv4-klandras-efter-smygtagen-bild-pa-mette-marit",
+          "published_at": "2026-12-16T11:49:38+01:00",
+          "sv": {
+            "title": "TV4 klandras efter smygtagen bild på Mette-Marit"
+          },
+          "en": {
+            "title": "TV4 criticised over covert photo of Mette-Marit"
+          }
+        }
+      ]
+    },
+    {
       "id": "b18b73ff6782",
       "source_count": 6,
       "sources": [
@@ -390,110 +507,6 @@
           },
           "en": {
             "title": "Sources: Nvidia CEO admits to more extramarital affairs"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7ee1e8674203",
-      "source_count": 5,
-      "sources": [
-        "tv4",
-        "expressen",
-        "svd",
-        "svt",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-16T11:49:38+01:00",
-      "last_published_at": "2026-12-16T13:12:21+01:00",
-      "lead": {
-        "id": "7ee1e8674203",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/3konGy5y14ANSOY7NlQyKL/tv4-klandras-efter-smygtagen-bild-pa-mette-marit",
-        "guid": "3konGy5y14ANSOY7NlQyKL",
-        "published_at": "2026-12-16T11:49:38+01:00",
-        "fetched_at": "2026-12-16T12:00:57+01:00",
-        "category": "culture",
-        "feed_categories": [
-          "/"
-        ],
-        "sv": {
-          "title": "TV4 klandras efter smygtagen bild på Mette-Marit",
-          "summary": "Mediernas Etiknämnd klandrar TV4 för att ha brutit mot god publicistisk sed genom att den 18 juni publicera en smygtagen bild på dåvarande kronprinsessan Mette-Marit samt hennes make, dåvarande kronprins Haakon på sjukhuset, kort efter hennes lungtransplantation.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "TV4 criticised over covert photo of Mette-Marit",
-          "summary": "The Swedish Press Council's Ethics Committee criticises TV4 for having breached good press practice by publishing, on 18 June, a covertly taken photo of then crown princess Mette-Marit and her husband, then crown prince Haakon, at the hospital shortly after her lung transplant."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T12:01:05+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9cebaad6718c",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/noje/tv4-klandras-for-bild-pa-drottning-mette-marit",
-          "published_at": "2026-12-16T13:12:21+01:00",
-          "sv": {
-            "title": "TV4 klandras för bild på drottning Mette-Marit"
-          },
-          "en": {
-            "title": "TV4 criticised for picture of Queen Mette-Marit"
-          }
-        },
-        {
-          "id": "2d8f5958ad41",
-          "source": "svt",
-          "url": "https://www.svt.se/kultur/tv4-nyheterna-klandras-for-bild-pa-norska-kungaparet",
-          "published_at": "2026-12-16T13:03:25+01:00",
-          "sv": {
-            "title": "TV4 Nyheterna klandras för bild på norska kungaparet"
-          },
-          "en": {
-            "title": "TV4 Nyheterna criticised for picture of Norwegian royal couple"
-          }
-        },
-        {
-          "id": "bc1b0f18c391",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81245",
-          "published_at": "2026-12-16T12:41:27+01:00",
-          "sv": {
-            "title": "TV4 fälls för bild på Mette-Marit"
-          },
-          "en": {
-            "title": "TV4 convicted over image of Mette-Marit"
-          }
-        },
-        {
-          "id": "079d2efaa0b0",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3ac23a11-36e7-4099-9f7d-c42fc466cac2",
-          "published_at": "2026-12-16T12:35:03+01:00",
-          "sv": {
-            "title": "TV4 fälls för bild på Mette-Marit"
-          },
-          "en": {
-            "title": "TV4 convicted over image of Mette-Marit"
-          }
-        },
-        {
-          "id": "7ee1e8674203",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/3konGy5y14ANSOY7NlQyKL/tv4-klandras-efter-smygtagen-bild-pa-mette-marit",
-          "published_at": "2026-12-16T11:49:38+01:00",
-          "sv": {
-            "title": "TV4 klandras efter smygtagen bild på Mette-Marit"
-          },
-          "en": {
-            "title": "TV4 criticised over covert photo of Mette-Marit"
           }
         }
       ]
@@ -1918,6 +1931,132 @@
       ]
     },
     {
+      "id": "a45bc2dc638a",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-16T13:22:33+01:00",
+      "last_published_at": "2026-12-16T13:22:33+01:00",
+      "lead": {
+        "id": "a45bc2dc638a",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/Oy3k9w/sd-kraver-mote-med-s-for-att-kora-over-regeringen",
+        "guid": "https://www.svd.se/a/Oy3k9w/sd-kraver-mote-med-s-for-att-kora-over-regeringen?utm_medium=rss",
+        "published_at": "2026-12-16T13:22:33+01:00",
+        "fetched_at": "2026-12-16T13:30:44+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/64dfd63c-f619-342e-9e98-179cf80cd17b?format=auto&s=e628430ca4408c81298de9d396d42d2d96a30103&w=1000",
+        "sv": {
+          "title": "SD kräver möte med S för att köra över regeringen",
+          "summary": "SD och S vill båda pressa regeringen att införa områdesarrest för män med kontaktförbud.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "SD demands meeting with S to override the government",
+          "summary": "The Sweden Democrats and the Social Democrats both want to pressure the government into introducing area arrest for men with restraining orders."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-16T13:30:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c149ba1c63f6",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/53npg1/sd-kraver-mote-med-s-for-att-kora-over-regeringen",
+          "published_at": "2026-12-16T13:22:33+01:00",
+          "sv": {
+            "title": "SD kräver möte med S för att köra över regeringen"
+          },
+          "en": {
+            "title": "SD demands meeting with S to override the government"
+          }
+        },
+        {
+          "id": "a45bc2dc638a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Oy3k9w/sd-kraver-mote-med-s-for-att-kora-over-regeringen",
+          "published_at": "2026-12-16T13:22:33+01:00",
+          "sv": {
+            "title": "SD kräver möte med S för att köra över regeringen"
+          },
+          "en": {
+            "title": "SD demands meeting with S to override the government"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7898ed61ab24",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-16T12:26:50+01:00",
+      "last_published_at": "2026-12-16T13:17:45+01:00",
+      "lead": {
+        "id": "7898ed61ab24",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/7P5pLW/toppmote-om-europas-svar-pa-usa-s-patriot",
+        "guid": "https://www.aftonbladet.se/nyheter/a/7P5pLW/toppmote-om-europas-svar-pa-usa-s-patriot?utm_medium=rss",
+        "published_at": "2026-12-16T12:26:50+01:00",
+        "fetched_at": "2026-12-16T12:30:49+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/e92e3ab6-759e-380e-996b-59b3c6b0cf49?format=auto&s=221de31ededccc44d25fc0b50fceabbd07ced5db&w=1000",
+        "sv": {
+          "title": "Toppmöte om Europas svar på USA:s Patriot",
+          "summary": "Ukrainas president är i Paris för att försöka få fart på ett nytt robotförsvar för Europa.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Summit on Europe's answer to US Patriot",
+          "summary": "Ukraine's president is in Paris to try to speed up a new missile defence system for Europe."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-16T12:30:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ed0a7b887536",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/toppmote-om-europas-svar-pa-usa-s-patriot",
+          "published_at": "2026-12-16T13:17:45+01:00",
+          "sv": {
+            "title": "Toppmöte om Europas svar på USA:s Patriot"
+          },
+          "en": {
+            "title": "Summit on Europe's answer to US Patriot"
+          }
+        },
+        {
+          "id": "7898ed61ab24",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/7P5pLW/toppmote-om-europas-svar-pa-usa-s-patriot",
+          "published_at": "2026-12-16T12:26:50+01:00",
+          "sv": {
+            "title": "Toppmöte om Europas svar på USA:s Patriot"
+          },
+          "en": {
+            "title": "Summit on Europe's answer to US Patriot"
+          }
+        }
+      ]
+    },
+    {
       "id": "45da0dd755e5",
       "source_count": 2,
       "sources": [
@@ -2426,132 +2565,6 @@
           },
           "en": {
             "title": "Two fired after fatal airport accident"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6e250b798d60",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-16T02:08:00+01:00",
-      "last_published_at": "2026-12-16T06:13:35+01:00",
-      "lead": {
-        "id": "6e250b798d60",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/QrxMRJ/kuba-benadar-over-700-fangar",
-        "guid": "https://www.aftonbladet.se/nyheter/a/QrxMRJ/kuba-benadar-over-700-fangar?utm_medium=rss",
-        "published_at": "2026-12-16T02:08:00+01:00",
-        "fetched_at": "2026-12-16T02:15:41+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/f362fc1d-3aa1-3cac-b03c-8cc56e7b9283?format=auto&s=84460752fb34e6cc10917b4727e6c127c045eef4&w=1000",
-        "sv": {
-          "title": "Kuba benådar över 700 fångar",
-          "summary": "Den kubanska regeringen har beslutat om att benåda 709 fångar som en del av landets julfirande.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Cuba pardons over 700 prisoners",
-          "summary": "The Cuban government has decided to pardon 709 prisoners as part of the country's Christmas celebrations."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T02:15:46+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "bd3d79d94862",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/kuba-benadar-over-700-fangar",
-          "published_at": "2026-12-16T06:13:35+01:00",
-          "sv": {
-            "title": "Kuba benådar över 700 fångar"
-          },
-          "en": {
-            "title": "Cuba pardons over 700 prisoners"
-          }
-        },
-        {
-          "id": "6e250b798d60",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/QrxMRJ/kuba-benadar-over-700-fangar",
-          "published_at": "2026-12-16T02:08:00+01:00",
-          "sv": {
-            "title": "Kuba benådar över 700 fångar"
-          },
-          "en": {
-            "title": "Cuba pardons over 700 prisoners"
-          }
-        }
-      ]
-    },
-    {
-      "id": "cb274c81acdf",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-16T05:45:14+01:00",
-      "last_published_at": "2026-12-16T05:45:26+01:00",
-      "lead": {
-        "id": "cb274c81acdf",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/xJ4mlp/aklagaren-om-ssab-mycket-komplicerat",
-        "guid": "https://www.svd.se/a/xJ4mlp/aklagaren-om-ssab-mycket-komplicerat?utm_medium=rss",
-        "published_at": "2026-12-16T05:45:14+01:00",
-        "fetched_at": "2026-12-16T05:45:37+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/50004027-6c20-3d4f-9345-0a87a5d0f024?format=auto&s=110abe436624509a823b32654f3193dcb0a7c41c&w=1000",
-        "sv": {
-          "title": "Åklagaren om SSAB: \"Mycket komplicerat\"",
-          "summary": "Näsblod, trötthet och illamående. Arbetare och boende vid SSAB:s stålverksbygge i Luleå fortsätter…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Prosecutor on SSAB: \"Very complicated\"",
-          "summary": "Nosebleeds, fatigue and nausea. Workers and residents at SSAB's steel mill construction site in Luleå continue to fall ill…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T05:45:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cbf7a1573160",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/aklagaren-om-ssab-mycket-komplicerat",
-          "published_at": "2026-12-16T05:45:26+01:00",
-          "sv": {
-            "title": "Åklagaren om SSAB: ”Mycket komplicerat”"
-          },
-          "en": {
-            "title": "Prosecutor on SSAB: \"Very complicated\""
-          }
-        },
-        {
-          "id": "cb274c81acdf",
-          "source": "svd",
-          "url": "https://www.svd.se/a/xJ4mlp/aklagaren-om-ssab-mycket-komplicerat",
-          "published_at": "2026-12-16T05:45:14+01:00",
-          "sv": {
-            "title": "Åklagaren om SSAB: \"Mycket komplicerat\""
-          },
-          "en": {
-            "title": "Prosecutor on SSAB: \"Very complicated\""
           }
         }
       ]
