@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-16T06:16:13+01:00",
+  "generated_at": "2026-12-16T06:45:46+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cecefcd8e27b",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1cbbe825-d16a-42b1-8e87-38d7294b5fb8",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1cbbe825-d16a-42b1-8e87-38d7294b5fb8",
+      "published_at": "2026-12-16T06:33:24+01:00",
+      "fetched_at": "2026-12-16T06:45:35+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Tvättbjörn dödade bebis i Florida",
+        "summary": "Par gripna i Florida",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Raccoon killed baby in Florida",
+        "summary": "Couple arrested in Florida"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T06:45:43+01:00"
+      }
+    },
     {
       "id": "93ce759ab553",
       "schema_version": 1,
@@ -5386,35 +5412,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-11T22:31:14+01:00"
-      }
-    },
-    {
-      "id": "60345934d91c",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1t7QphD2UDMoZ1DtvCXjVu/uberfoerare-onanerade-under-resan-fick-utloesning-pa-kvinna",
-      "guid": "1t7QphD2UDMoZ1DtvCXjVu",
-      "published_at": "2026-12-11T21:46:43+01:00",
-      "fetched_at": "2026-12-11T22:01:19+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Uberförare onanerade under resan – fick utlösning på kvinna",
-        "summary": "I november 2024 åtalades en Uberförare för sexuellt ofredande av en kvinna efter att ha onanerat under en taxiresa i Stockholm. Mannen ska sedan ha fått utlösning på kvinnans kläder.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Uber driver masturbated during ride – ejaculated on woman",
-        "summary": "In November 2024, an Uber driver was charged with sexual harassment of a woman after masturbating during a taxi ride in Stockholm. The man is then alleged to have ejaculated on the woman's clothes."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-11T22:01:26+01:00"
       }
     }
   ]
