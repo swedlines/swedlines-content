@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:01:16+01:00",
+  "generated_at": "2026-12-16T20:16:02+01:00",
   "count": 30,
   "stories": [
     {
@@ -1006,6 +1006,94 @@
       ]
     },
     {
+      "id": "7ab96fe8e7f4",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "svd",
+        "tv4",
+        "svt"
+      ],
+      "first_published_at": "2026-12-16T16:25:00+01:00",
+      "last_published_at": "2026-12-16T20:04:43+01:00",
+      "lead": {
+        "id": "7ab96fe8e7f4",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9366319",
+        "guid": "rss:sr.se/article/9366319",
+        "published_at": "2026-12-16T16:25:00+01:00",
+        "fetched_at": "2026-12-16T16:30:59+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Influensa och covid: Flera sjukhus i stabsläge",
+          "summary": "Akademiska sjukhuset i Uppsala har gått upp i epidemiläge efter en kraftig ökning av patienter med influensa och covid. Omkring 50 patienter vårdas, varav två på intensivvården, men enligt verksamhetschefen Fredrik Sund är epidemiläget normalt för årstiden.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Influenza and covid: Several hospitals on staff alert",
+          "summary": "Akademiska sjukhuset in Uppsala has moved to epidemic mode after a sharp rise in patients with influenza and covid. Around 50 patients are being cared for, two of them in intensive care, but according to operations manager Fredrik Sund the epidemic situation is normal for the season."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-16T16:31:08+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "190feb7b1356",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/influensa-och-covid-okar-tva-sjukhus-i-stabslage",
+          "published_at": "2026-12-16T20:04:43+01:00",
+          "sv": {
+            "title": "Influensa och covid ökar – två sjukhus i stabsläge"
+          },
+          "en": {
+            "title": "Influenza and covid rising – two hospitals on emergency footing"
+          }
+        },
+        {
+          "id": "5a743c27b39f",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/4EBsLsSQdsyySyYtv2R3ri/fhm-s-besked-covid-och-influensa-kan-peaka-i-jul-och-nyar",
+          "published_at": "2026-12-16T19:11:07+01:00",
+          "sv": {
+            "title": "FHM:s besked: Covid och influensa kan peaka – i jul och nyår"
+          },
+          "en": {
+            "title": "FHM's verdict: Covid and influenza may peak – at Christmas and New Year"
+          }
+        },
+        {
+          "id": "0ca77a5666f1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81251",
+          "published_at": "2026-12-16T18:57:32+01:00",
+          "sv": {
+            "title": "Ytterligare sjukhus går upp i stabsläge"
+          },
+          "en": {
+            "title": "More hospitals go into crisis mode"
+          }
+        },
+        {
+          "id": "7ab96fe8e7f4",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9366319",
+          "published_at": "2026-12-16T16:25:00+01:00",
+          "sv": {
+            "title": "Influensa och covid: Flera sjukhus i stabsläge"
+          },
+          "en": {
+            "title": "Influenza and covid: Several hospitals on staff alert"
+          }
+        }
+      ]
+    },
+    {
       "id": "15e70cedcea5",
       "source_count": 4,
       "sources": [
@@ -1891,81 +1979,6 @@
           },
           "en": {
             "title": "Warns of slippery roads – buses cancelled"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7ab96fe8e7f4",
-      "source_count": 3,
-      "sources": [
-        "sr",
-        "svd",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-16T16:25:00+01:00",
-      "last_published_at": "2026-12-16T19:11:07+01:00",
-      "lead": {
-        "id": "7ab96fe8e7f4",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9366319",
-        "guid": "rss:sr.se/article/9366319",
-        "published_at": "2026-12-16T16:25:00+01:00",
-        "fetched_at": "2026-12-16T16:30:59+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Influensa och covid: Flera sjukhus i stabsläge",
-          "summary": "Akademiska sjukhuset i Uppsala har gått upp i epidemiläge efter en kraftig ökning av patienter med influensa och covid. Omkring 50 patienter vårdas, varav två på intensivvården, men enligt verksamhetschefen Fredrik Sund är epidemiläget normalt för årstiden.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Influenza and covid: Several hospitals on staff alert",
-          "summary": "Akademiska sjukhuset in Uppsala has moved to epidemic mode after a sharp rise in patients with influenza and covid. Around 50 patients are being cared for, two of them in intensive care, but according to operations manager Fredrik Sund the epidemic situation is normal for the season."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T16:31:08+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5a743c27b39f",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/4EBsLsSQdsyySyYtv2R3ri/fhm-s-besked-covid-och-influensa-kan-peaka-i-jul-och-nyar",
-          "published_at": "2026-12-16T19:11:07+01:00",
-          "sv": {
-            "title": "FHM:s besked: Covid och influensa kan peaka – i jul och nyår"
-          },
-          "en": {
-            "title": "FHM's verdict: Covid and influenza may peak – at Christmas and New Year"
-          }
-        },
-        {
-          "id": "0ca77a5666f1",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81251",
-          "published_at": "2026-12-16T18:57:32+01:00",
-          "sv": {
-            "title": "Ytterligare sjukhus går upp i stabsläge"
-          },
-          "en": {
-            "title": "More hospitals go into crisis mode"
-          }
-        },
-        {
-          "id": "7ab96fe8e7f4",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9366319",
-          "published_at": "2026-12-16T16:25:00+01:00",
-          "sv": {
-            "title": "Influensa och covid: Flera sjukhus i stabsläge"
-          },
-          "en": {
-            "title": "Influenza and covid: Several hospitals on staff alert"
           }
         }
       ]
