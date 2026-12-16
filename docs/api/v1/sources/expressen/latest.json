@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-16T02:45:41+01:00",
+  "generated_at": "2026-12-16T03:31:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a02435600241",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/omfattande-vattenlacka-i-vastra-stockholm",
+      "guid": "https://www.expressen.se/nyheter/sverige/omfattande-vattenlacka-i-vastra-stockholm/",
+      "published_at": "2026-12-16T03:17:48+01:00",
+      "fetched_at": "2026-12-16T03:30:56+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Omfattande vattenläcka i västra Stockholm",
+        "summary": "En omfattande vattenläcka har inträffat natten mot måndag vid Brommaplan i västra Stockholm. – Vägen var helt översvämmad. Stockholm Vatten har stängt av vattnet där för att försöka förhindra mer läcka, säger ledningsoperatören vid räddningstjänsten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Extensive water leak in western Stockholm",
+        "summary": "An extensive water leak occurred overnight into Monday at Brommaplan in western Stockholm. \"The road was completely flooded. Stockholm Vatten has shut off the water there to try to prevent further leakage,\" says the operations manager at the rescue service."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T03:31:01+01:00"
+      }
+    },
     {
       "id": "9cce45df5607",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T22:01:21+01:00"
-      }
-    },
-    {
-      "id": "47b35c9fbf7e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8e823a27-4486-4654-873e-a21e09624f9a",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=8e823a27-4486-4654-873e-a21e09624f9a",
-      "published_at": "2026-12-12T21:17:30+01:00",
-      "fetched_at": "2026-12-12T21:30:58+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Kastade pil mot personal",
-        "summary": "Stökigt på krog – attack med dartpil",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Threw dart at staff",
-        "summary": "Chaos at pub – attack with a dart"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T21:31:03+01:00"
       }
     }
   ]
