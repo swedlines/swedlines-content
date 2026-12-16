@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-16T06:16:13+01:00",
+  "generated_at": "2026-12-16T06:30:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "317290115702",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/ekonomi/tech/vag-av-datalackor-under-slutet-av-aret",
+      "guid": "https://www.expressen.se/ekonomi/tech/vag-av-datalackor-under-slutet-av-aret/",
+      "published_at": "2026-12-16T06:21:30+01:00",
+      "fetched_at": "2026-12-16T06:30:43+01:00",
+      "category": "science_tech",
+      "sv": {
+        "title": "Våg av dataläckor under slutet av året",
+        "summary": "Antalet anmälningar till Integritetsskyddsmyndigheten (IMY) om läckta personuppgifter i samband med exempelvis cyberattacker har ökat kraftigt under hösten, rapporterar Sveriges Radio Ekot.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Wave of data leaks at the end of the year",
+        "summary": "The number of reports to the Swedish Authority for Privacy Protection (IMY) about leaked personal data, in connection with cyberattacks for example, has risen sharply during the autumn, Sveriges Radio Ekot reports."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T06:30:50+01:00"
+      }
+    },
     {
       "id": "88419fc65dda",
       "schema_version": 1,
@@ -5397,32 +5423,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-02T22:17:34+01:00"
-      }
-    },
-    {
-      "id": "8e7f9d5909e3",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9354754",
-      "guid": "rss:sr.se/article/9354754",
-      "published_at": "2026-12-02T15:46:00+01:00",
-      "fetched_at": "2026-12-02T16:01:15+01:00",
-      "category": "science_tech",
-      "sv": {
-        "title": "Ny karta över Vintergatan – 2,8 miljarder stjärnor observerade",
-        "summary": "Rymdorganisationen ESA presenterar en ny kartläggning med data om 2,8 miljarder stjärnor från rymdteleskopet Gaia. Det motsvarar ungefär 1 procent av Vintergatans stjärnor, enligt Andreas Korn, lektor i astronomi och rymdfysik på Uppsala universitet.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "New map of the Milky Way – 2.8 billion stars observed",
-        "summary": "The space agency ESA presents a new survey with data on 2.8 billion stars from the Gaia space telescope. This corresponds to roughly 1 percent of the Milky Way's stars, according to Andreas Korn, senior lecturer in astronomy and space physics at Uppsala University."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-02T22:17:45+01:00"
       }
     }
   ]
