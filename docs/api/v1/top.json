@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:45:41+01:00",
+  "generated_at": "2026-12-16T03:01:02+01:00",
   "count": 30,
   "stories": [
     {
@@ -1752,81 +1752,6 @@
       ]
     },
     {
-      "id": "9beb8888ad30",
-      "source_count": 3,
-      "sources": [
-        "sr",
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-15T08:41:00+01:00",
-      "last_published_at": "2026-12-15T14:47:56+01:00",
-      "lead": {
-        "id": "9beb8888ad30",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9364759",
-        "guid": "rss:sr.se/article/9364759",
-        "published_at": "2026-12-15T08:41:00+01:00",
-        "fetched_at": "2026-12-15T08:45:43+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Sverige köper Patriot-robotar med tre Natoländer",
-          "summary": "Sverige köper Patriot-robotar tillsammans med Tyskland, Nederländerna och Spanien, uppger Nato för nyhetsbyrån Reuters. Affären ska ske inom ramen för ett samarbete mellan amerikanska och europeiska vapenutvecklare och är värd 2,4 miljarder euro, motsvarande 26 miljarder kronor.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Sweden buys Patriot missiles with three NATO countries",
-          "summary": "Sweden is buying Patriot missiles together with Germany, the Netherlands and Spain, NATO tells the news agency Reuters. The deal is to take place within a collaboration between American and European weapons developers and is worth EUR 2.4 billion, corresponding to SEK 26 billion."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-15T12:46:19+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9090ae021bf6",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/sverige-koper-patriot-byggda-i-bayern",
-          "published_at": "2026-12-15T14:47:56+01:00",
-          "sv": {
-            "title": "Sverige köper Patriot byggda i Bayern"
-          },
-          "en": {
-            "title": "Sweden buys Patriots built in Bavaria"
-          }
-        },
-        {
-          "id": "8915a22c2693",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Vx193J/sverige-koper-patriot-byggda-i-bayern",
-          "published_at": "2026-12-15T14:44:53+01:00",
-          "sv": {
-            "title": "Sverige köper Patriot byggda i Bayern"
-          },
-          "en": {
-            "title": "Sweden buys Patriots built in Bavaria"
-          }
-        },
-        {
-          "id": "9beb8888ad30",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9364759",
-          "published_at": "2026-12-15T08:41:00+01:00",
-          "sv": {
-            "title": "Sverige köper Patriot-robotar med tre Natoländer"
-          },
-          "en": {
-            "title": "Sweden buys Patriot missiles with three NATO countries"
-          }
-        }
-      ]
-    },
-    {
       "id": "7e6f2d60eb4d",
       "source_count": 2,
       "sources": [
@@ -2564,6 +2489,68 @@
           },
           "en": {
             "title": "Andersson reshuffles: \"Proud law leader\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "da59df059639",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-15T08:31:03+01:00",
+      "last_published_at": "2026-12-15T16:11:51+01:00",
+      "lead": {
+        "id": "da59df059639",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/viaplay-slapper-dokumentar-om-ronningemordet",
+        "guid": "https://www.expressen.se/nyheter/sverige/viaplay-slapper-dokumentar-om-ronningemordet/",
+        "published_at": "2026-12-15T08:31:03+01:00",
+        "fetched_at": "2026-12-15T08:45:45+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Viaplay släpper dokumentär om Rönningemordet",
+          "summary": "”Spotlight” är namnet på Viaplays nya dokumentärsatsning med fokus på aktuella kriminalfall. Först ut är mordet på en 25-årig kvinna i Rönninge under julhelgen 2025.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Viaplay releases documentary about the Rönninge murder",
+          "summary": "“Spotlight” is the name of Viaplay's new documentary series focusing on current criminal cases. First up is the murder of a 25-year-old woman in Rönninge over the Christmas holiday 2025."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-15T12:46:19+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "599c0824f595",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/viaplay-slapper-dokumentar-om-ronningemordet",
+          "published_at": "2026-12-15T16:11:51+01:00",
+          "sv": {
+            "title": "Viaplay släpper dokumentär om Rönningemordet"
+          },
+          "en": {
+            "title": "Viaplay releases documentary on Rönninge murder"
+          }
+        },
+        {
+          "id": "da59df059639",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/viaplay-slapper-dokumentar-om-ronningemordet",
+          "published_at": "2026-12-15T08:31:03+01:00",
+          "sv": {
+            "title": "Viaplay släpper dokumentär om Rönningemordet"
+          },
+          "en": {
+            "title": "Viaplay releases documentary about the Rönninge murder"
           }
         }
       ]
