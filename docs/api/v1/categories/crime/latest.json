@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-16T11:30:57+01:00",
+  "generated_at": "2026-12-16T11:45:43+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8fee057d71bd",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=bd8a1697-5a41-4d45-b9e3-920f689ec062",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=bd8a1697-5a41-4d45-b9e3-920f689ec062",
+      "published_at": "2026-12-16T11:39:47+01:00",
+      "fetched_at": "2026-12-16T11:45:32+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Stort bråk på arbetsplats",
+        "summary": "Polisen: Sju personer inblandade",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Big brawl at workplace",
+        "summary": "Police: Seven people involved"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T11:45:40+01:00"
+      }
+    },
+    {
+      "id": "fabe5515892b",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/halland/hyresvard-i-halmstad-atalas-for-att-ha-stulit-el-fran-sin-hyresgast",
+      "guid": "https://www.svt.se/nyheter/lokalt/halland/hyresvard-i-halmstad-atalas-for-att-ha-stulit-el-fran-sin-hyresgast",
+      "published_at": "2026-12-16T11:27:40+01:00",
+      "fetched_at": "2026-12-16T11:45:30+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Hyresvärd i Halmstad åtalas för att ha stulit el från sin hyresgäst",
+        "summary": "Plötsligt sköt elförbrukningen i höjden för en kvinna som hyrde lägenhet av en privat hyresvärd i centrala Halmstad. Nu åtalas hyresvärden för att ha stulit elen. I klippet får du höra hur det hela misstänks ha gått till.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Landlord in Halmstad charged with stealing electricity from his tenant",
+        "summary": "Suddenly electricity consumption shot up for a woman renting a flat from a private landlord in central Halmstad. Now the landlord is charged with stealing the electricity. In the clip you can hear how it is suspected to have happened."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T11:45:40+01:00"
+      }
+    },
     {
       "id": "c93b6bd78beb",
       "schema_version": 1,
@@ -5367,59 +5419,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T07:01:27+01:00"
-      }
-    },
-    {
-      "id": "4e9f8b2ec5c4",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://tv.aftonbladet.se/video/412096/gisslandrama-pablo-escobar-skulle-fritas",
-      "guid": "https://tv.aftonbladet.se/video/412096/gisslandrama-pablo-escobar-skulle-fritas?utm_medium=rss",
-      "published_at": "2026-12-12T05:32:56+01:00",
-      "fetched_at": "2026-12-12T05:45:56+01:00",
-      "category": "crime",
-      "image_url": "https://images.stream.schibsted.media/users/ab_/images/b5057eccdb20acc3566ac220539cb658.jpg?t%5B%5D=1000x563q80",
-      "sv": {
-        "title": "Gisslandrama — ”Pablo Escobar” skulle fritas",
-        "summary": "Gisslandrama på kliniken",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Hostage drama — \"Pablo Escobar\" was to be fried",
-        "summary": "Hostage drama at the clinic"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T05:46:03+01:00"
-      }
-    },
-    {
-      "id": "d2a59fd2b88b",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/brattasaklagaren-kan-inte-se-att-hd-tar-upp-malet-for-provning",
-      "guid": "https://www.svt.se/nyheter/lokalt/vasternorrland/brattasaklagaren-kan-inte-se-att-hd-tar-upp-malet-for-provning",
-      "published_at": "2026-12-12T05:30:06+01:00",
-      "fetched_at": "2026-12-12T05:45:53+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Brattåsåklagaren: ”Kan inte se att HD tar upp målet för prövning”",
-        "summary": "Det finns få – om ens några – möjligheter att målet om dubbelmordet i Brattås 2005 kommer att prövas i Högsta Domstolen. Det säger senior åklagare Hanna Flordal till SVT, dagarna efter att den mordåtalade släppts fri av hovrätten.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Brattås prosecutor: \"Cannot see that the Supreme Court takes up the case for review\"",
-        "summary": "There are few – if any – chances that the case over the 2005 double murder in Brattås will be reviewed by the Supreme Court. That is what senior prosecutor Hanna Flordal tells SVT, days after the murder defendant was released by the court of appeal."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T05:46:03+01:00"
       }
     }
   ]
