@@ -1,7 +1,60 @@
 {
-  "generated_at": "2026-12-16T17:31:06+01:00",
+  "generated_at": "2026-12-16T18:31:14+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6a7e0cf8da09",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/kultur/jenny-lindh-har-ar-de-basta-ljudbockerna-till-jul",
+      "guid": "https://www.dn.se/kultur/jenny-lindh-har-ar-de-basta-ljudbockerna-till-jul/",
+      "published_at": "2026-12-16T18:29:40+01:00",
+      "fetched_at": "2026-12-16T18:30:56+01:00",
+      "category": "culture",
+      "image_url": "https://static.bonniernews.se/ba/b24398c2-2445-4d67-b652-37a3dee666c3.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Jenny Lindh: Här är de bästa ljudböckerna till jul",
+        "summary": "DN:s bibliotekarie tipsar om ljudböcker – den här veckan handlar det specifikt om julböcker: socialrealistisk julgransförsäljning, Nobeltippad äventyrssatir och en klassiker inläst av Arne Weise.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Jenny Lindh: Here are the best audiobooks for Christmas",
+        "summary": "DN's librarian recommends audiobooks. This week the focus is Christmas books: socially realistic Christmas tree sales, Nobel-tipped adventure satire and a classic read by Arne Weise."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T18:31:11+01:00"
+      }
+    },
+    {
+      "id": "36fb94283930",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/sodertalje/svt-tomten-tog-julklappstempen-i-sodertalje-vill-ha-allt-allt",
+      "guid": "https://www.svt.se/nyheter/lokalt/sodertalje/svt-tomten-tog-julklappstempen-i-sodertalje-vill-ha-allt-allt",
+      "published_at": "2026-12-16T17:58:02+01:00",
+      "fetched_at": "2026-12-16T18:30:54+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "SVT-tomten tog julklappstempen i Södertälje: ”Vill ha allt, allt!”",
+        "summary": "Med en vecka kvar tills den riktiga tomten kommer har SVT:s piratkopia jagat centrumbesökare i julhandeln för att få reda på vad Södertäljeborna önskar sig.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SVT's Santa catches the Christmas gift spirit in Södertälje: \"Want everything, everything!\"",
+        "summary": "With one week to go until the real Santa arrives, SVT's imitation Santa has chased shoppers in the city centre to find out what the people of Södertälje wish for."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T18:31:11+01:00"
+      }
+    },
     {
       "id": "49f91b380190",
       "schema_version": 1,
@@ -5485,62 +5538,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-13T18:31:14+01:00"
-      }
-    },
-    {
-      "id": "0838bc67188e",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/sport/ishockey/tape-to-tape-ar-en-fralsning-jag-fylls-med-kanslor-jag-inte-kant-pa-27-ar.07e86878-fb40-5bb1-9da9-468fd7687b86",
-      "guid": "07e86878-fb40-5bb1-9da9-468fd7687b86",
-      "published_at": "2026-12-13T17:35:50+01:00",
-      "fetched_at": "2026-12-13T18:01:17+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Ishockey"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/1b2f8edf-dbaf-3520-9988-ff68ae77414a",
-      "sv": {
-        "title": "”Tape to Tape fyller mig av känslor jag inte känt på 27 år”",
-        "summary": "GP:s Andreas Johnsson har börjat spela det tramsiga indiehockeyspelet Tape to Tape och känner sig frälst.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "\"Tape to Tape fills me with emotions I haven't felt in 27 years\"",
-        "summary": "GP's Andreas Johnsson has started playing the silly indie hockey game Tape to Tape and feels saved."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T18:01:21+01:00"
-      }
-    },
-    {
-      "id": "fdae01b83514",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9361817",
-      "guid": "rss:sr.se/article/9361817",
-      "published_at": "2026-12-13T17:22:00+01:00",
-      "fetched_at": "2026-12-13T17:31:00+01:00",
-      "category": "culture",
-      "sv": {
-        "title": "Luciatåg på Skansen: ”Betyder så mycket”",
-        "summary": "I ett snötäckt men lite gråmulet Skansen i Stockholm lyste Stockholms musikgymnasiums vackra luciatåg upp fint under eftermiddagen. Det var packat med folk och en fin stämning när luciatåget sjungandes skred fram mot Sollidenscenen.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Lucia procession at Skansen: \"Means so much\"",
-        "summary": "In a snow-covered but somewhat overcast Skansen in Stockholm, the beautiful Lucia procession from Stockholm's music upper secondary school lit up nicely during the afternoon. It was packed with people and a lovely atmosphere as the singing procession moved towards the Sollidenscenen."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T17:31:10+01:00"
       }
     }
   ]
