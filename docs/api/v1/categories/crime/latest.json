@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-16T08:15:51+01:00",
+  "generated_at": "2026-12-16T10:15:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "61bd8a858033",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81242",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81242&utm_medium=rss",
+      "published_at": "2026-12-16T10:13:43+01:00",
+      "fetched_at": "2026-12-16T10:15:37+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Ung kvinna anhållen efter mordet i Jordbro"
+      },
+      "en": {
+        "title": "Young woman detained after the murder in Jordbro"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T10:15:48+01:00"
+      }
+    },
+    {
+      "id": "c62386952460",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/yz75va/ung-kvinna-anhallen-efter-mordet-i-jordbro",
+      "guid": "https://www.aftonbladet.se/nyheter/a/yz75va/ung-kvinna-anhallen-efter-mordet-i-jordbro?utm_medium=rss",
+      "published_at": "2026-12-16T10:10:11+01:00",
+      "fetched_at": "2026-12-16T10:15:37+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/3d9055b8-d52e-33f9-9b32-9d83ef949a02?format=auto&s=8b9fee0037d57a68bcbd6d5cbe1dc069ce43f2d2&w=1000",
+      "sv": {
+        "title": "Ung kvinna anhållen efter mordet i Jordbro",
+        "summary": "En kvinna i 20-årsåldern har anhållits misstänkt för medhjälp till mordet på en tonårspojke i…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Young woman detained after the murder in Jordbro",
+        "summary": "A woman in her 20s has been detained on suspicion of complicity in the murder of a teenage boy in…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T10:15:48+01:00"
+      }
+    },
     {
       "id": "3074e4f8777d",
       "schema_version": 1,
@@ -5362,58 +5412,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-11T22:45:47+01:00"
-      }
-    },
-    {
-      "id": "47247396db47",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e7cd87c7-29b3-4712-967c-5930c29e8503",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e7cd87c7-29b3-4712-967c-5930c29e8503",
-      "published_at": "2026-12-11T22:28:44+01:00",
-      "fetched_at": "2026-12-11T22:31:09+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Gripen för mordbrand",
-        "summary": "”Stort antal utredningsåtgärder”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Man arrested for arson",
-        "summary": "\"Large number of investigative measures\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-11T22:31:14+01:00"
-      }
-    },
-    {
-      "id": "125f928cebf3",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/stockholm/misstankt-mordbrand-i-kungsangen-en-gripen",
-      "guid": "https://www.svt.se/nyheter/lokalt/stockholm/misstankt-mordbrand-i-kungsangen-en-gripen",
-      "published_at": "2026-12-11T22:23:46+01:00",
-      "fetched_at": "2026-12-12T06:15:46+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Man hittad död efter brand i Kungsängen – en gripen",
-        "summary": "En man har hittats död i Kungsängen i samband med en brand. Polisen har gripit en person misstänkt för mord.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Man found dead after fire in Kungsängen – one arrested",
-        "summary": "A man has been found dead in Kungsängen in connection with a fire. Police have arrested a person suspected of murder."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T06:15:54+01:00"
       }
     }
   ]
