@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-16T17:15:54+01:00",
+  "generated_at": "2026-12-16T17:31:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "49f8b1c01c44",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/5w0GOszmsFynPHPeUeWmMx/sagar-regeringen-trots-loefte-om-ersaettning-kan-inte-vaenta",
+      "guid": "5w0GOszmsFynPHPeUeWmMx",
+      "published_at": "2026-12-16T17:15:11+01:00",
+      "fetched_at": "2026-12-16T17:30:50+01:00",
+      "category": "politics",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Sågar regeringen – trots löfte om ersättning: ”Kan inte vänta”",
+        "summary": "Teknikföretagens kritik • Statsministern: Stora återbetalningar – men kan dröja",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Attacks the government – despite promise of compensation: \"Cannot wait\"",
+        "summary": "Criticism from the Confederation of Swedish Enterprise • Prime minister: Large repayments – but may take time"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T17:30:59+01:00"
+      }
+    },
+    {
+      "id": "26c86f8f955c",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9366414",
+      "guid": "rss:sr.se/article/9366414",
+      "published_at": "2026-12-16T17:15:00+01:00",
+      "fetched_at": "2026-12-16T17:30:46+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Kristersson: Kan bli nytt elstöd i januari",
+        "summary": "Statsminister Ulf Kristersson säger nu att det är klarlagt att flaskhalspengarna får användas till elstöd. Enligt statsministern ska både hushåll och företag få pengar tillbaka, och redan i mitten av januari väntar han besked från Svenska kraftnät om hur det ska gå till i praktiken.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Kristersson: New electricity support possible in January",
+        "summary": "Prime minister Ulf Kristersson now says it is established that the bottleneck money may be used for electricity support. According to the prime minister, both households and companies are to receive money back, and he expects a decision from Svenska kraftnät in mid-January on how this will work in practice."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T17:30:59+01:00"
+      }
+    },
     {
       "id": "160222f9a5b1",
       "schema_version": 1,
@@ -5339,59 +5394,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T18:15:48+01:00"
-      }
-    },
-    {
-      "id": "4b6e6b2ec647",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/lofven-de-gav-s-fingret",
-      "guid": "https://www.expressen.se/nyheter/politik/lofven-de-gav-s-fingret/",
-      "published_at": "2026-12-12T11:23:07+01:00",
-      "fetched_at": "2026-12-12T11:31:01+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Löfven: De gav S fingret",
-        "summary": "Stefan Löfven (S) går till hårt angrepp mot Vänsterpartiet och Centerpartiet efter regeringskrisen. Han kallar C:s omsvängning ett ”historiskt svek” – och misstänker att näringslivet försökte påverka C:s beslut, i en intervju med Dagens industri.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Löfven: They gave S the finger",
-        "summary": "Stefan Löfven (S) launches a fierce attack on the Left Party and the Centre Party after the government crisis. He calls C's U-turn a \"historic betrayal\" – and suspects business tried to influence C's decision, in an interview with Dagens industri."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T11:31:08+01:00"
-      }
-    },
-    {
-      "id": "c817d6e3c182",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/adahl-c-tanker-inte-lamna-partiet-frivilligt",
-      "guid": "315cc0ab-a5e7-4a0a-b7ac-81f14912f077",
-      "published_at": "2026-12-12T08:48:54+01:00",
-      "fetched_at": "2026-12-12T09:01:15+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/f0f92861-a6af-4cf1-bee9-ef698e57f185.jpg?width=600",
-      "sv": {
-        "title": "Ådahl (C): Tänker inte lämna partiet frivilligt",
-        "summary": "Centerpartiets tidigare ekonomisk-politiska talesperson Martin Ådahl gick emot partilinjen, men har inga planer på att lämna partiet. Det säger han i en intervju med Dagens Nyheter.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Ådahl (C): Not planning to leave the party voluntarily",
-        "summary": "Martin Ådahl, the Centre Party's former economic policy spokesperson, went against the party line but has no plans to leave the party. He says so in an interview with Dagens Nyheter."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T09:01:20+01:00"
       }
     }
   ]
