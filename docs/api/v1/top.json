@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:45:41+01:00",
+  "generated_at": "2026-12-16T05:00:58+01:00",
   "count": 25,
   "stories": [
     {
@@ -941,6 +941,81 @@
       ]
     },
     {
+      "id": "b18b73ff6782",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-16T03:25:00+01:00",
+      "last_published_at": "2026-12-16T04:55:13+01:00",
+      "lead": {
+        "id": "b18b73ff6782",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9365660",
+        "guid": "rss:sr.se/article/9365660",
+        "published_at": "2026-12-16T03:25:00+01:00",
+        "fetched_at": "2026-12-16T03:30:54+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Källor: Nvidias vd erkänner fler otrohetsaffärer",
+          "summary": "Enligt källor till New York Times har chipjätten Nvidias vd Jensen Huang erkänt att han haft sex med fler utländska kvinnor än vad som tidigare varit känt. Erkännandet ska ha gjorts under en sluten utfrågning i den amerikanska kongressen förra veckan.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Sources: Nvidia CEO admits to more extramarital affairs",
+          "summary": "According to sources speaking to the New York Times, chipmaker Nvidia CEO Jensen Huang has admitted to having had sex with more foreign women than previously known. The admission is said to have been made during a closed-door hearing in the US Congress last week."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-16T03:31:01+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "27fdecefc384",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/nya-otrohetsavslojandet-om-jensen-huang",
+          "published_at": "2026-12-16T04:55:13+01:00",
+          "sv": {
+            "title": "Nya otrohetsavslöjandet om Jensen Huang"
+          },
+          "en": {
+            "title": "New infidelity revelations about Jensen Huang"
+          }
+        },
+        {
+          "id": "18164a233f38",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Oy3o3q/kallor-huang-har-erkant-fler-affarer-granskas",
+          "published_at": "2026-12-16T04:10:38+01:00",
+          "sv": {
+            "title": "Källor: Huang har erkänt fler affärer – granskas"
+          },
+          "en": {
+            "title": "Sources: Huang has admitted to more affairs – under scrutiny"
+          }
+        },
+        {
+          "id": "b18b73ff6782",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9365660",
+          "published_at": "2026-12-16T03:25:00+01:00",
+          "sv": {
+            "title": "Källor: Nvidias vd erkänner fler otrohetsaffärer"
+          },
+          "en": {
+            "title": "Sources: Nvidia CEO admits to more extramarital affairs"
+          }
+        }
+      ]
+    },
+    {
       "id": "0588714ea83d",
       "source_count": 3,
       "sources": [
@@ -1162,68 +1237,6 @@
           },
           "en": {
             "title": "New prisoner exchange between Russia and Ukraine in the works"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b18b73ff6782",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "svd"
-      ],
-      "first_published_at": "2026-12-16T03:25:00+01:00",
-      "last_published_at": "2026-12-16T04:10:38+01:00",
-      "lead": {
-        "id": "b18b73ff6782",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9365660",
-        "guid": "rss:sr.se/article/9365660",
-        "published_at": "2026-12-16T03:25:00+01:00",
-        "fetched_at": "2026-12-16T03:30:54+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Källor: Nvidias vd erkänner fler otrohetsaffärer",
-          "summary": "Enligt källor till New York Times har chipjätten Nvidias vd Jensen Huang erkänt att han haft sex med fler utländska kvinnor än vad som tidigare varit känt. Erkännandet ska ha gjorts under en sluten utfrågning i den amerikanska kongressen förra veckan.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Sources: Nvidia CEO admits to more extramarital affairs",
-          "summary": "According to sources speaking to the New York Times, chipmaker Nvidia CEO Jensen Huang has admitted to having had sex with more foreign women than previously known. The admission is said to have been made during a closed-door hearing in the US Congress last week."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T03:31:01+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "18164a233f38",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Oy3o3q/kallor-huang-har-erkant-fler-affarer-granskas",
-          "published_at": "2026-12-16T04:10:38+01:00",
-          "sv": {
-            "title": "Källor: Huang har erkänt fler affärer – granskas"
-          },
-          "en": {
-            "title": "Sources: Huang has admitted to more affairs – under scrutiny"
-          }
-        },
-        {
-          "id": "b18b73ff6782",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9365660",
-          "published_at": "2026-12-16T03:25:00+01:00",
-          "sv": {
-            "title": "Källor: Nvidias vd erkänner fler otrohetsaffärer"
-          },
-          "en": {
-            "title": "Sources: Nvidia CEO admits to more extramarital affairs"
           }
         }
       ]
