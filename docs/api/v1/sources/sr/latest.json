@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-16T16:31:11+01:00",
+  "generated_at": "2026-12-16T16:46:10+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "df23ca12327d",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9366365",
+      "guid": "rss:sr.se/article/9366365",
+      "published_at": "2026-12-16T16:38:00+01:00",
+      "fetched_at": "2026-12-16T16:45:53+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Två FN-soldater dödade i israeliskt angrepp",
+        "summary": "Två FN-soldater har dödats och flera har skadats efter att Israels militär skjutit mot en FN-anläggning i Syrien, rapporterar israeliska medier. Enligt den israeliska militären skedde artilleri-angreppet av misstag, skriver Ynetnews.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Two UN soldiers killed in Israeli attack",
+        "summary": "Two UN soldiers have been killed and several injured after the Israeli military fired at a UN facility in Syria, according to Israeli media. According to the Israeli military, the artillery attack was a mistake, writes Ynetnews."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T16:46:03+01:00"
+      }
+    },
     {
       "id": "7ab96fe8e7f4",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T05:01:23+01:00"
-      }
-    },
-    {
-      "id": "f4ce662f485e",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9344147",
-      "guid": "rss:sr.se/article/9344147",
-      "published_at": "2026-12-10T03:21:00+01:00",
-      "fetched_at": "2026-12-10T03:45:49+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Efter prissänkningen – färre åker fast för fuskåkning",
-        "summary": "I nästan hälften av Sveriges regioner åker färre passagerare fast i biljettkontroller efter det sänkta biljettpriset, jämfört med samma period under de två senaste åren. Det visar statistik som Ekot har tagit del av. I Stockholm har fuskåkandet nästan halverats jämfört med åren innan.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "After the fare cut – fewer people caught for fare evasion",
-        "summary": "In almost half of Sweden's regions, fewer passengers are being caught in ticket inspections following the reduced ticket price, compared with the same period in the past two years. This is shown by statistics that Ekot has obtained. In Stockholm, fare evasion has nearly halved compared with the years before."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T03:45:54+01:00"
       }
     }
   ]

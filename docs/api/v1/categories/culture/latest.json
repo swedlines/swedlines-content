@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-16T16:15:54+01:00",
+  "generated_at": "2026-12-16T16:46:10+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1b54d0418b53",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/hugos-skrackfynd-i-max-hamburgaren",
+      "guid": "https://www.expressen.se/nyheter/sverige/hugos-skrackfynd-i-max-hamburgaren/",
+      "published_at": "2026-12-16T16:33:04+01:00",
+      "fetched_at": "2026-12-16T16:45:55+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Hugos skräckfynd i Max-hamburgaren",
+        "summary": "Hugo hade nästan ätit upp sin hamburgare från Max när det plötsligt knastrade till i munnen. – Det hade kunnat gå riktigt illa om jag svalt den, säger han om fyndet i Friscoburgaren.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Hugo's gruesome find in Max hamburger",
+        "summary": "Hugo had almost eaten his hamburger from Max when something suddenly crunched in his mouth. – It could have gone really badly if I had swallowed it, he says about the find in the Frisco burger."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T16:46:03+01:00"
+      }
+    },
     {
       "id": "0f7cb6afb7b8",
       "schema_version": 1,
@@ -5519,33 +5545,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-13T17:15:55+01:00"
-      }
-    },
-    {
-      "id": "90af24e4d40c",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/dygnet-runt/rattegangar-flyttar-in-pa-teatern-i-malmo-far-publiken-vara-jury",
-      "guid": "d54e5759-60fa-48f3-8fa3-63aa6c4253f4",
-      "published_at": "2026-12-13T17:00:00+01:00",
-      "fetched_at": "2026-12-13T17:01:17+01:00",
-      "category": "culture",
-      "image_url": "https://static.bonniernews.se/ba/72fd60ca-cb3e-4b19-aef2-9e2dd38e8d71.jpeg?width=600",
-      "sv": {
-        "title": "Rättegångar flyttar in på teatern – i Malmö får publiken vara jury",
-        "summary": "Rättegångsdraman har blivit populära på teaterscenen. Nästa år ska Breivik-rättegången bli teater i Malmö, men det blir också interaktiv teater där publiken ska få vara jury och bedöma vem som är skyldig.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Court trials move into the theatre – in Malmö the audience gets to be the jury",
-        "summary": "Courtroom dramas have become popular on the stage. Next year the Breivik trial will become theatre in Malmö, but it will also be interactive theatre where the audience gets to act as jury and judge who is guilty."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T17:01:22+01:00"
       }
     }
   ]
