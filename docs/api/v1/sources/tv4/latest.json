@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-16T19:31:11+01:00",
+  "generated_at": "2026-12-16T20:01:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cf273c7f9030",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/72EWhWn0vyp7jApRCEdXLs/kristersson-tonar-ner-ai-risken-efter-finska-varningen",
+      "guid": "72EWhWn0vyp7jApRCEdXLs",
+      "published_at": "2026-12-16T19:54:22+01:00",
+      "fetched_at": "2026-12-16T20:01:06+01:00",
+      "category": "politics",
+      "feed_categories": [
+        "AI"
+      ],
+      "sv": {
+        "title": "Kristersson tonar ner AI-risken efter finska varningen",
+        "summary": "På måndagen varnade Finlands president Alexander Stubb om farorna med AI under G20-mötet. – Jag förutspår att vi inom sex månader kommer att få en AI-katastrof i någon form, sade Stubb enligt Politico. – Vi vet bara inte hur den kommer att se ut.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Kristersson downplays AI risk after Finnish warning",
+        "summary": "On Monday, Finnish President Alexander Stubb warned of the dangers of AI at the G20 meeting. \"I predict that within six months we will get an AI catastrophe of some kind,\" Stubb said according to Politico. \"We just don't know what it will look like.\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-16T20:01:13+01:00"
+      }
+    },
     {
       "id": "5a743c27b39f",
       "schema_version": 1,
@@ -5750,35 +5779,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-09T16:15:56+01:00"
-      }
-    },
-    {
-      "id": "1395c6b28ffd",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/3TPYNd1NkihOQNZgChFlQ3/risk-foer-nedstaengningskaos-i-usa-julen-kan-bli-raeddningen",
-      "guid": "3TPYNd1NkihOQNZgChFlQ3",
-      "published_at": "2026-12-08T22:14:02+01:00",
-      "fetched_at": "2026-12-08T22:15:50+01:00",
-      "category": "world",
-      "feed_categories": [
-        "USA"
-      ],
-      "sv": {
-        "title": "Risk för nedstängningskaos i USA – julen kan bli räddningen",
-        "summary": "Kongressen i USA måste komma överens om statsbudgeten den här veckan för att undvika en nedstängning av statsapparaten, något som brukar skapa kaos i bland annat flygtrafiken.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Risk of shutdown chaos in the US – Christmas could be the rescue",
-        "summary": "Congress in the US must agree on the state budget this week to avoid a shutdown of the government apparatus, something that usually creates chaos in air travel among other things."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T22:15:56+01:00"
       }
     }
   ]
