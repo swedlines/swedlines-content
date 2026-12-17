@@ -1,19 +1,20 @@
 {
-  "generated_at": "2026-12-17T07:15:48+01:00",
-  "count": 27,
+  "generated_at": "2026-12-17T07:30:57+01:00",
+  "count": 28,
   "stories": [
     {
       "id": "e67add751cf8",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "svd",
         "aftonbladet",
         "di",
         "sr",
-        "svt"
+        "svt",
+        "tv4"
       ],
       "first_published_at": "2026-12-17T05:55:41+01:00",
-      "last_published_at": "2026-12-17T06:36:29+01:00",
+      "last_published_at": "2026-12-17T07:16:07+01:00",
       "lead": {
         "id": "e67add751cf8",
         "schema_version": 1,
@@ -41,6 +42,18 @@
         }
       },
       "items": [
+        {
+          "id": "719a819a1041",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/3lxwYd4K2witwIWNoVQa5S/trump-stoppar-slaepp-av-fler-epsteindokument-min-plikt-som-president",
+          "published_at": "2026-12-17T07:16:07+01:00",
+          "sv": {
+            "title": "Trump stoppar släpp av fler Epsteindokument: ”Min plikt”"
+          },
+          "en": {
+            "title": "Trump halts release of more Epstein documents: \"My duty\""
+          }
+        },
         {
           "id": "ba787f83525b",
           "source": "svt",
@@ -1260,6 +1273,65 @@
           },
           "en": {
             "title": "Zelenskyy on Trump: Takes Russia's side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "79867be2b5c4",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-17T07:04:53+01:00",
+      "last_published_at": "2026-12-17T07:24:42+01:00",
+      "lead": {
+        "id": "79867be2b5c4",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81266",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81266&utm_medium=rss",
+        "published_at": "2026-12-17T07:04:53+01:00",
+        "fetched_at": "2026-12-17T07:15:32+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Väpnat rån i villa i Tyresö"
+        },
+        "en": {
+          "title": "Armed robbery at house in Tyresö"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T07:15:42+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0bd8640e81f3",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/vapnat-ran-i-tyreso-par-blev-bundna-och-misshandlade",
+          "published_at": "2026-12-17T07:24:42+01:00",
+          "sv": {
+            "title": "Väpnat rån i Tyresö – par blev bundna och misshandlade"
+          },
+          "en": {
+            "title": "Armed robbery in Tyresö – couple tied up and assaulted"
+          }
+        },
+        {
+          "id": "79867be2b5c4",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81266",
+          "published_at": "2026-12-17T07:04:53+01:00",
+          "sv": {
+            "title": "Väpnat rån i villa i Tyresö"
+          },
+          "en": {
+            "title": "Armed robbery at house in Tyresö"
           }
         }
       ]
