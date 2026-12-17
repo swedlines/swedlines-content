@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:15:58+01:00",
-  "count": 26,
+  "generated_at": "2026-12-17T09:30:52+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "e67add751cf8",
@@ -124,6 +124,94 @@
           },
           "en": {
             "title": "Trump vetoes Epstein bill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7b5bffedccab",
+      "source_count": 4,
+      "sources": [
+        "expressen",
+        "svt",
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-17T09:07:49+01:00",
+      "last_published_at": "2026-12-17T09:27:34+01:00",
+      "lead": {
+        "id": "7b5bffedccab",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e6a63812-f674-4428-a79d-2f11e4745da4",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e6a63812-f674-4428-a79d-2f11e4745da4",
+        "published_at": "2026-12-17T09:07:49+01:00",
+        "fetched_at": "2026-12-17T09:15:46+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Identifierad – efter 23 år",
+          "summary": "Död man hittades nedgrävd i trädgård",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Identified – after 23 years",
+          "summary": "Dead man found buried in garden"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T09:15:53+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "48d340994de7",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/vkO6WX/misstankt-styckmordad-man-identifierad-efter-23-ar",
+          "published_at": "2026-12-17T09:27:34+01:00",
+          "sv": {
+            "title": "Misstänkt styckmördad man identifierad efter 23 år"
+          },
+          "en": {
+            "title": "Suspected dismemberment victim identified after 23 years"
+          }
+        },
+        {
+          "id": "54e1d9c24f7e",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81268",
+          "published_at": "2026-12-17T09:16:42+01:00",
+          "sv": {
+            "title": "Styckmördad man identifierad efter 23 år"
+          },
+          "en": {
+            "title": "Dismembered man identified after 23 years"
+          }
+        },
+        {
+          "id": "6b442ada71bb",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/skane/styckad-manskropp-identifierad-efter-23-ar",
+          "published_at": "2026-12-17T09:14:45+01:00",
+          "sv": {
+            "title": "Styckad manskropp i Malmö identifierad efter 23 år"
+          },
+          "en": {
+            "title": "Dismembered male body in Malmö identified after 23 years"
+          }
+        },
+        {
+          "id": "7b5bffedccab",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e6a63812-f674-4428-a79d-2f11e4745da4",
+          "published_at": "2026-12-17T09:07:49+01:00",
+          "sv": {
+            "title": "Identifierad – efter 23 år"
+          },
+          "en": {
+            "title": "Identified – after 23 years"
           }
         }
       ]
