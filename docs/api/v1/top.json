@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:15:49+01:00",
+  "generated_at": "2026-12-17T19:45:44+01:00",
   "count": 30,
   "stories": [
     {
@@ -2701,6 +2701,130 @@
       ]
     },
     {
+      "id": "764cb4d86eae",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "svt"
+      ],
+      "first_published_at": "2026-12-17T18:31:00+01:00",
+      "last_published_at": "2026-12-17T19:34:57+01:00",
+      "lead": {
+        "id": "764cb4d86eae",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9367442",
+        "guid": "rss:sr.se/article/9367442",
+        "published_at": "2026-12-17T18:31:00+01:00",
+        "fetched_at": "2026-12-17T18:45:40+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Regeringen öppnar för mer elpengar – Skåne kräver snabba ryck",
+          "summary": "Skånska politiker kräver snabba åtgärder mot höga elpriser i södra Sverige. Energiminister Carl-Oskar Bohlin (M) säger att delar av Svenska kraftnäts flaskhalsintäkter kan återbetalas till hushåll och företag, men ger inget besked om belopp eller tidpunkt.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Government opens up to more electricity money – Skåne demands swift action",
+          "summary": "Politicians in Skåne demand swift measures against high electricity prices in southern Sweden. Energy Minister Carl-Oskar Bohlin (M) says parts of Svenska kraftnät's congestion income could be repaid to households and businesses, but gives no decision on amount or timing."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T18:45:51+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "023a98ed43bd",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot",
+          "published_at": "2026-12-17T19:34:57+01:00",
+          "sv": {
+            "title": "Brevet från danska EU-kommissionären som regeringen lutar sig emot"
+          },
+          "en": {
+            "title": "The letter from the Danish EU commissioner that the government is leaning on"
+          }
+        },
+        {
+          "id": "764cb4d86eae",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9367442",
+          "published_at": "2026-12-17T18:31:00+01:00",
+          "sv": {
+            "title": "Regeringen öppnar för mer elpengar – Skåne kräver snabba ryck"
+          },
+          "en": {
+            "title": "Government opens up to more electricity money – Skåne demands swift action"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a13d1ee5ba36",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-17T19:21:52+01:00",
+      "last_published_at": "2026-12-17T19:32:17+01:00",
+      "lead": {
+        "id": "a13d1ee5ba36",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal",
+        "guid": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal?utm_medium=rss",
+        "published_at": "2026-12-17T19:21:52+01:00",
+        "fetched_at": "2026-12-17T19:30:48+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Brand på äldreboende i Mölndal",
+          "summary": "En person har förts till sjukhus med allvarliga skador i samband med en brand på ett äldreboende i…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Fire at care home in Mölndal",
+          "summary": "One person has been taken to hospital with serious injuries in connection with a fire at a care home in…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T19:30:53+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "aff37406fcb3",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b2e2d819-c5fb-4413-8a8d-806e17505bff",
+          "published_at": "2026-12-17T19:32:17+01:00",
+          "sv": {
+            "title": "Brand på äldreboende"
+          },
+          "en": {
+            "title": "Fire at care home"
+          }
+        },
+        {
+          "id": "a13d1ee5ba36",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal",
+          "published_at": "2026-12-17T19:21:52+01:00",
+          "sv": {
+            "title": "Brand på äldreboende i Mölndal"
+          },
+          "en": {
+            "title": "Fire at care home in Mölndal"
+          }
+        }
+      ]
+    },
+    {
       "id": "cd064ea05735",
       "source_count": 2,
       "sources": [
@@ -2821,144 +2945,6 @@
           },
           "en": {
             "title": "Man dies after traffic accident in Mellerud"
-          }
-        }
-      ]
-    },
-    {
-      "id": "af6240a7d245",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-17T12:17:33+01:00",
-      "last_published_at": "2026-12-17T18:00:00+01:00",
-      "lead": {
-        "id": "af6240a7d245",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/massivt-stod-for-techelitens-ai-upprop",
-        "guid": "a158ca3d-b68a-46fd-a698-3003e8a626bf",
-        "published_at": "2026-12-17T12:17:33+01:00",
-        "fetched_at": "2026-12-17T12:30:58+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/8547a9d2-e029-4830-9ac4-a7e88964091f.jpeg?width=600",
-        "sv": {
-          "title": "Massivt stöd för techelitens AI-upprop",
-          "summary": "Techprofilerna bakom AI-uppropet Sverige 2030 kräver att staten ska agera som under pandemin. Då satsade regeringen 200 miljarder kronor om året – nästan lika mycket som försvarsanslaget och en åttondel av hela statsbudgeten.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Massive support for tech elite's AI appeal",
-          "summary": "The tech leaders behind the AI appeal Sweden 2030 demand that the state act as it did during the pandemic. The government then spent SEK 200 billion a year – almost as much as the defence appropriation and one eighth of the entire national budget."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T12:31:06+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ef6de06713d5",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/opinion/miljopartiet-kristersson-nar-tanker-du-skriva-under-ai-uppropet",
-          "published_at": "2026-12-17T18:00:00+01:00",
-          "sv": {
-            "title": "Miljöpartiet: ”Kristersson, när tänker du skriva under AI-uppropet?”"
-          },
-          "en": {
-            "title": "Green Party: \"Kristersson, when will you sign the AI appeal?\""
-          }
-        },
-        {
-          "id": "af6240a7d245",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/massivt-stod-for-techelitens-ai-upprop",
-          "published_at": "2026-12-17T12:17:33+01:00",
-          "sv": {
-            "title": "Massivt stöd för techelitens AI-upprop"
-          },
-          "en": {
-            "title": "Massive support for tech elite's AI appeal"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3986478c43a7",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-17T09:00:00+01:00",
-      "last_published_at": "2026-12-17T17:23:37+01:00",
-      "lead": {
-        "id": "3986478c43a7",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sport/gladjebeskedet-vi-sander-mff-och-rosengard-i-damalsvenskan",
-        "guid": "fa1cbafa-c9a7-4b26-9fde-85916db0f0ab",
-        "published_at": "2026-12-17T09:00:00+01:00",
-        "fetched_at": "2026-12-17T09:00:54+01:00",
-        "category": "sports",
-        "image_url": "https://static.bonniernews.se/ba/b760a464-139a-45ca-aecb-0a7d018b1137.jpeg?width=600",
-        "sv": {
-          "title": "Glädjebeskedet: Sydsvenskan sänder MFF och FCR i damallsvenskan",
-          "summary": "Sydsvenskan kommer med en tidig julklapp till fotbollsälskaren. Nu står det klart att vi sänder Malmö FF och FC Rosengård i damallsvenskan de tre kommande säsongerna. – Vi vet att det finns ett stort intresse, säger Sydsvenskans sportchef Ulf Jarevik.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Great news: Sydsvenskan to broadcast MFF and FCR in the women's Allsvenskan",
-          "summary": "Sydsvenskan is delivering an early Christmas present to football fans. It is now confirmed that we will broadcast Malmö FF and FC Rosengård in the women's Allsvenskan over the next three seasons. – We know there is great interest, says Sydsvenskan's sports editor Ulf Jarevik."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T09:01:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "80ceaf3a6f9e",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/landslagsmalvakter-jublar-over-tv-satsning-synlighet-ar-avgorande",
-          "published_at": "2026-12-17T17:23:37+01:00",
-          "sv": {
-            "title": "Landslagsmålvakter jublar över tv-satsning: ”Synlighet är avgörande”"
-          },
-          "en": {
-            "title": "National team goalkeepers cheer TV push: \"Visibility is crucial\""
-          }
-        },
-        {
-          "id": "6df7add36558",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/malmostjarnorna-jublar-over-sydsvenskans-tv-satsning-fan-vad-harligt",
-          "published_at": "2026-12-17T10:07:18+01:00",
-          "sv": {
-            "title": "Malmöstjärnorna jublar över Sydsvenskans tv-satsning: ”Fan vad härligt”"
-          },
-          "en": {
-            "title": "Malmö stars cheer Sydsvenskan's TV push: ”Fan vad härligt”"
-          }
-        },
-        {
-          "id": "3986478c43a7",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/gladjebeskedet-vi-sander-mff-och-rosengard-i-damalsvenskan",
-          "published_at": "2026-12-17T09:00:00+01:00",
-          "sv": {
-            "title": "Glädjebeskedet: Sydsvenskan sänder MFF och FCR i damallsvenskan"
-          },
-          "en": {
-            "title": "Great news: Sydsvenskan to broadcast MFF and FCR in the women's Allsvenskan"
           }
         }
       ]

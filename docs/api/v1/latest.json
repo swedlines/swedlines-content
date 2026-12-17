@@ -1,7 +1,85 @@
 {
-  "generated_at": "2026-12-17T19:30:54+01:00",
+  "generated_at": "2026-12-17T19:45:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "023a98ed43bd",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot",
+      "guid": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot",
+      "published_at": "2026-12-17T19:34:57+01:00",
+      "fetched_at": "2026-12-17T19:45:32+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Brevet från danska EU-kommissionären som regeringen lutar sig emot",
+        "summary": "Ett brev från den danska EU-kommissionären Dan Jørgensen gör att regeringen anser sig ha ”tolkningsutrymmet” att återföra delar av flaskhalsintäkterna till svenska hushåll och företag. SVT Nyheter har tagit del av brevet i sin helhet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The letter from the Danish EU commissioner that the government is leaning on",
+        "summary": "A letter from Danish EU Commissioner Dan Jørgensen gives the government what it sees as \"room for interpretation\" to return parts of the congestion income to Swedish households and companies. SVT Nyheter has seen the letter in full."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T19:45:41+01:00"
+      }
+    },
+    {
+      "id": "aff37406fcb3",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b2e2d819-c5fb-4413-8a8d-806e17505bff",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b2e2d819-c5fb-4413-8a8d-806e17505bff",
+      "published_at": "2026-12-17T19:32:17+01:00",
+      "fetched_at": "2026-12-17T19:45:35+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Brand på äldreboende",
+        "summary": "En allvarligt skadad",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire at care home",
+        "summary": "One seriously injured"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T19:45:41+01:00"
+      }
+    },
+    {
+      "id": "587515c98852",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/anthropic-lanserar-dikteringstjanst",
+      "guid": "1486ddcb-8631-44ba-9c0e-a7058c250225",
+      "published_at": "2026-12-17T19:28:06+01:00",
+      "fetched_at": "2026-12-17T19:45:36+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Anthropic lanserar dikteringstjänst",
+        "summary": "AI-bolaget Anthropic lanserar ett verktyg som låter användare diktera text i nästan alla program på datorn via AI-assistenten Claude. Det rapporterar Reuters.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Anthropic launches dictation service",
+        "summary": "The AI company Anthropic is launching a tool that lets users dictate text into almost any program on their computer via its AI assistant Claude. Reuters reports."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T19:45:41+01:00"
+      }
+    },
     {
       "id": "a13d1ee5ba36",
       "schema_version": 1,
@@ -785,6 +863,35 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T18:16:03+01:00"
+      }
+    },
+    {
+      "id": "eb8a8230c684",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4gklbZmErFzKxD1zYJD1CJ/kullgrens-ryter-ifran-mot-granstoelderna-snor-saker-av-andra",
+      "guid": "4gklbZmErFzKxD1zYJD1CJ",
+      "published_at": "2026-12-17T18:03:19+01:00",
+      "fetched_at": "2026-12-17T19:45:36+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Efter fem"
+      ],
+      "sv": {
+        "title": "Ministern ryter ifrån mot julgransstölderna: ”Snor saker av andra”",
+        "summary": "Om en vecka är det julafton och det är hög tid att ta in granen. Men ett problem för markägare där ute är att granar stjäls från deras mark. Någon som har reagerat på att markägare blir av med granar är jord- och skogsbruksminister Peter Kullgren, som bland annat har uppmärksammat ämnet i sina…",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Minister roars against Christmas tree thefts: \"They steal from others\"",
+        "summary": "Christmas Eve is one week away and it is high time to bring in the tree. But a problem for landowners out there is that spruce trees are being stolen from their land. Someone who has reacted to landowners losing trees is Minister for Agriculture, Food and Forestry Peter Kullgren, who among other things has highlighted the issue in his..."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T19:45:41+01:00"
       }
     },
     {
@@ -5229,112 +5336,6 @@
       },
       "en": {
         "title": "Government's decision: this is when the electricity support arrives"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T14:01:05+01:00"
-      }
-    },
-    {
-      "id": "83451a874df8",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/podcast/politikrummet-1/darfor-petade-s-peter-hultqvist",
-      "guid": "https://www.expressen.se/podcast/politikrummet-1/darfor-petade-s-peter-hultqvist/",
-      "published_at": "2026-12-17T13:53:31+01:00",
-      "fetched_at": "2026-12-17T14:00:56+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Därför petade S Peter Hultqvist",
-        "summary": "Socialdemokraterna har en ny linje mot SD. Vart är partiet på väg? Och vad innebär petningen av Peter Hultqvist? Lyssna på ”Politikrummet”.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "This is why the Social Democrats dropped Peter Hultqvist",
-        "summary": "The Social Democrats have a new line towards the Sweden Democrats. Where is the party heading? And what does the ousting of Peter Hultqvist mean? Listen to \"Politikrummet\"."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T14:01:05+01:00"
-      }
-    },
-    {
-      "id": "bc08adbee09a",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/jonkoping/sa-jobbar-polisen-mot-de-grova-kryptoranen",
-      "guid": "https://www.svt.se/nyheter/lokalt/jonkoping/sa-jobbar-polisen-mot-de-grova-kryptoranen",
-      "published_at": "2026-12-17T13:52:06+01:00",
-      "fetched_at": "2026-12-17T14:00:53+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Så jobbar polisen mot de grova kryptorånen",
-        "summary": "Under hösten har polisen jobbat för att förhindra grova brott kopplat till kryptovaluta. Ett sextiotal personer har gripits, ofta i närheten av de tilltänkta offrens hem.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "How the police are working against the major crypto robberies",
-        "summary": "During the autumn, the police have worked to prevent serious crimes linked to cryptocurrency. Some sixty people have been arrested, often near the intended victims' homes."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T14:01:05+01:00"
-      }
-    },
-    {
-      "id": "9a0e4f60fb42",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/rekordhog-efterfragan-pa-kol",
-      "guid": "e9b44ba6-0f39-4e0d-96af-cbad55bbd701",
-      "published_at": "2026-12-17T13:49:17+01:00",
-      "fetched_at": "2026-12-17T14:00:57+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/a9f918a7-ef64-407b-80db-817fa208b06f.jpg?width=600",
-      "sv": {
-        "title": "Rekordhög efterfrågan på kol",
-        "summary": "Den globala efterfrågan på kol är rekordhög, visar en färsk rapport från Internationella energirådet (IEA).",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Record-high demand for coal",
-        "summary": "Global demand for coal is at a record high, according to a recent report from the International Energy Agency (IEA)."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T14:01:05+01:00"
-      }
-    },
-    {
-      "id": "507bd4d88b86",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/breda-uppgangar-pa-borsen-ai-bolag-lyfter",
-      "guid": "1b6980f0-49af-40d3-9733-7030e798e1ac",
-      "published_at": "2026-12-17T13:47:18+01:00",
-      "fetched_at": "2026-12-17T14:00:57+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/fb0f9322-3749-47b1-a18c-e60274752c3e.jpeg?width=600",
-      "sv": {
-        "title": "Breda uppgångar på börsen – AI-bolag lyfter",
-        "summary": "Stockholmsbörsen vänder upp efter två nedgångsdagar. Vid 13.40-tiden stiger breda index 0,9 procent. Flera tunga industribolag handlas upp – men för Hemnet fortsätter kursfallen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Broad gains on the stock market – AI companies lift",
-        "summary": "The Stockholm Stock Exchange is rising after two days of declines. At around 13.40, broad indices are up 0.9 percent. Several heavyweight industrial companies are being bought up, but Hemnet's share price decline continues."
       },
       "translation": {
         "status": "done",
