@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T06:45:44+01:00",
-  "count": 28,
+  "generated_at": "2026-12-17T07:01:07+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "e67add751cf8",
@@ -798,6 +798,82 @@
       ]
     },
     {
+      "id": "dff639b039a8",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "sydsvenskan",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-17T05:50:11+01:00",
+      "last_published_at": "2026-12-17T06:49:46+01:00",
+      "lead": {
+        "id": "dff639b039a8",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/R1y1E2/facket-om-elkrisen-jobben-kan-hamna-utomlands",
+        "guid": "https://www.svd.se/a/R1y1E2/facket-om-elkrisen-jobben-kan-hamna-utomlands?utm_medium=rss",
+        "published_at": "2026-12-17T05:50:11+01:00",
+        "fetched_at": "2026-12-17T06:00:56+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/6ed49d6c-4701-31ad-b588-81e4f7b6f988?format=auto&s=402c101db7442319d6fc23fd5d78d34ab2b6ef91&w=1000",
+        "sv": {
+          "title": "Facket om elkrisen: Jobben kan hamna utomlands",
+          "summary": "Företag tvingas dra ner i elkrisen. Jobb och investeringar hotas, noterar ett oroligt fackförbund.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Union on electricity crisis: Jobs could end up abroad",
+          "summary": "Companies are forced to cut back amid the electricity crisis. Jobs and investments are under threat, a worried trade union notes."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T06:01:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "908f2d82330e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/facket-om-elkrisen-jobben-kan-hamna-utomlands",
+          "published_at": "2026-12-17T06:49:46+01:00",
+          "sv": {
+            "title": "Facket om elkrisen: Jobben kan hamna utomlands"
+          },
+          "en": {
+            "title": "Union on electricity crisis: Jobs may end up abroad"
+          }
+        },
+        {
+          "id": "9a5bc31717a0",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/facket-om-elkrisen-jobben-kan-hamna-utomlands",
+          "published_at": "2026-12-17T06:00:03+01:00",
+          "sv": {
+            "title": "Facket om elkrisen: Jobben kan hamna utomlands"
+          },
+          "en": {
+            "title": "Union on electricity crisis: Jobs could end up abroad"
+          }
+        },
+        {
+          "id": "dff639b039a8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/R1y1E2/facket-om-elkrisen-jobben-kan-hamna-utomlands",
+          "published_at": "2026-12-17T05:50:11+01:00",
+          "sv": {
+            "title": "Facket om elkrisen: Jobben kan hamna utomlands"
+          },
+          "en": {
+            "title": "Union on electricity crisis: Jobs could end up abroad"
+          }
+        }
+      ]
+    },
+    {
       "id": "e75a69157c7c",
       "source_count": 3,
       "sources": [
@@ -1398,69 +1474,6 @@
           },
           "en": {
             "title": "Fewer study abroad – but now it may turn"
-          }
-        }
-      ]
-    },
-    {
-      "id": "dff639b039a8",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-17T05:50:11+01:00",
-      "last_published_at": "2026-12-17T06:00:03+01:00",
-      "lead": {
-        "id": "dff639b039a8",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/R1y1E2/facket-om-elkrisen-jobben-kan-hamna-utomlands",
-        "guid": "https://www.svd.se/a/R1y1E2/facket-om-elkrisen-jobben-kan-hamna-utomlands?utm_medium=rss",
-        "published_at": "2026-12-17T05:50:11+01:00",
-        "fetched_at": "2026-12-17T06:00:56+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/6ed49d6c-4701-31ad-b588-81e4f7b6f988?format=auto&s=402c101db7442319d6fc23fd5d78d34ab2b6ef91&w=1000",
-        "sv": {
-          "title": "Facket om elkrisen: Jobben kan hamna utomlands",
-          "summary": "Företag tvingas dra ner i elkrisen. Jobb och investeringar hotas, noterar ett oroligt fackförbund.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Union on electricity crisis: Jobs could end up abroad",
-          "summary": "Companies are forced to cut back amid the electricity crisis. Jobs and investments are under threat, a worried trade union notes."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T06:01:10+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9a5bc31717a0",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/facket-om-elkrisen-jobben-kan-hamna-utomlands",
-          "published_at": "2026-12-17T06:00:03+01:00",
-          "sv": {
-            "title": "Facket om elkrisen: Jobben kan hamna utomlands"
-          },
-          "en": {
-            "title": "Union on electricity crisis: Jobs could end up abroad"
-          }
-        },
-        {
-          "id": "dff639b039a8",
-          "source": "svd",
-          "url": "https://www.svd.se/a/R1y1E2/facket-om-elkrisen-jobben-kan-hamna-utomlands",
-          "published_at": "2026-12-17T05:50:11+01:00",
-          "sv": {
-            "title": "Facket om elkrisen: Jobben kan hamna utomlands"
-          },
-          "en": {
-            "title": "Union on electricity crisis: Jobs could end up abroad"
           }
         }
       ]
@@ -2086,69 +2099,6 @@
           },
           "en": {
             "title": "Luxury deal: L'Oréal buys into Armani"
-          }
-        }
-      ]
-    },
-    {
-      "id": "5026ca314f2e",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-16T18:42:40+01:00",
-      "last_published_at": "2026-12-16T19:00:59+01:00",
-      "lead": {
-        "id": "5026ca314f2e",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/9BEkLE/frankrike-vill-infora-sociala-medier-forbud-i-april",
-        "guid": "https://www.aftonbladet.se/nyheter/a/9BEkLE/frankrike-vill-infora-sociala-medier-forbud-i-april?utm_medium=rss",
-        "published_at": "2026-12-16T18:42:40+01:00",
-        "fetched_at": "2026-12-16T18:45:34+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/e26d94e4-6465-38b5-9150-a9fca16badb5?format=auto&s=ea41c6bea33baf5c9f4ba47f1b91ca5de890c8a3&w=1000",
-        "sv": {
-          "title": "Frankrike vill införa sociala medier-förbud i april",
-          "summary": "Den franska regeringen vill införa ett förbud mot sociala medier för barn under 15 år redan den 1…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "France wants to introduce social media ban in April",
-          "summary": "The French government wants to introduce a ban on social media for children under 15 as early as 1…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T18:45:40+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "842558815ae1",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/frankrike-vill-infora-sociala-medier-forbud-i-april",
-          "published_at": "2026-12-16T19:00:59+01:00",
-          "sv": {
-            "title": "Frankrike vill införa sociala medier-förbud i april"
-          },
-          "en": {
-            "title": "France wants to introduce social media ban in April"
-          }
-        },
-        {
-          "id": "5026ca314f2e",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/9BEkLE/frankrike-vill-infora-sociala-medier-forbud-i-april",
-          "published_at": "2026-12-16T18:42:40+01:00",
-          "sv": {
-            "title": "Frankrike vill införa sociala medier-förbud i april"
-          },
-          "en": {
-            "title": "France wants to introduce social media ban in April"
           }
         }
       ]
