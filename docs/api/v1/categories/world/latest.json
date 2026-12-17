@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-17T06:31:03+01:00",
+  "generated_at": "2026-12-17T06:45:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ba787f83525b",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/utrikes/trump-stoppar-epsteinlag-kort-innan-deadline",
+      "guid": "https://www.svt.se/nyheter/utrikes/trump-stoppar-epsteinlag-kort-innan-deadline",
+      "published_at": "2026-12-17T06:36:29+01:00",
+      "fetched_at": "2026-12-17T06:45:31+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trump stoppar Epsteinlag – kort innan deadline",
+        "summary": "Donald Trump stoppar lagförslaget om att släppa fler dokument ur Epsteinutredningen. Presidenten lade sitt veto kort innan lagen skulle träda i kraft. ”Det är gårdagens nyheter”, skriver Trump.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump blocks Epstein bill – shortly before deadline",
+        "summary": "Donald Trump blocks the bill on releasing more documents from the Epstein investigation. The president vetoed it shortly before the law was due to take effect. \"It's yesterday's news,\" Trump writes."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T06:45:42+01:00"
+      }
+    },
     {
       "id": "4087e619ac0c",
       "schema_version": 1,
@@ -5311,29 +5337,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T12:46:09+01:00"
-      }
-    },
-    {
-      "id": "de190ee6794b",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81210",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81210&utm_medium=rss",
-      "published_at": "2026-12-15T09:19:36+01:00",
-      "fetched_at": "2026-12-15T09:31:06+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Flygplanskrock på terminal i New York"
-      },
-      "en": {
-        "title": "Airplane collision at terminal in New York"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T12:46:19+01:00"
       }
     }
   ]
