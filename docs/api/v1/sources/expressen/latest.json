@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-17T16:15:57+01:00",
+  "generated_at": "2026-12-17T16:45:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4bbccf11fc86",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7a5a1f3a-3070-4c5e-b53f-ffe34508f971",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7a5a1f3a-3070-4c5e-b53f-ffe34508f971",
+      "published_at": "2026-12-17T16:40:49+01:00",
+      "fetched_at": "2026-12-17T16:45:38+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Kongressen trotsar Trump om Epstein",
+        "summary": "Kongressen röstar jag till ny Epsteinlag",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Congress defies Trump over Epstein",
+        "summary": "Congress votes through new Epstein law"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T16:45:46+01:00"
+      }
+    },
     {
       "id": "344e9fb3c8f1",
       "schema_version": 1,
@@ -5165,32 +5191,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T12:16:03+01:00"
-      }
-    },
-    {
-      "id": "b356e288d288",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/stopp-for-elsparkcyklar-i-sls-spartrafik",
-      "guid": "https://www.expressen.se/nyheter/sverige/stopp-for-elsparkcyklar-i-sls-spartrafik/",
-      "published_at": "2026-12-14T11:59:13+01:00",
-      "fetched_at": "2026-12-14T12:01:30+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Stopp för elsparkcyklar i SL:s spårtrafik",
-        "summary": "SL skärper sina regler kring. Nu blir det förbjudet att ta med elsparkcyklar i hela SL:s spårtrafik.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Ban on e-scooters on SL's rail services",
-        "summary": "SL is tightening its rules on. It will now be banned to bring e-scooters on all of SL's rail services."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-14T12:01:39+01:00"
       }
     }
   ]
