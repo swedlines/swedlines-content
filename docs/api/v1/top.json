@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:15:57+01:00",
+  "generated_at": "2026-12-17T15:31:13+01:00",
   "count": 30,
   "stories": [
     {
@@ -844,7 +844,7 @@
         "svt"
       ],
       "first_published_at": "2026-12-17T14:45:16+01:00",
-      "last_published_at": "2026-12-17T14:55:13+01:00",
+      "last_published_at": "2026-12-17T15:24:08+01:00",
       "lead": {
         "id": "6f52d2712111",
         "schema_version": 1,
@@ -872,6 +872,18 @@
         }
       },
       "items": [
+        {
+          "id": "70bf87911e0b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/6PkBdO/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning",
+          "published_at": "2026-12-17T15:24:08+01:00",
+          "sv": {
+            "title": "Vilma Andersson ska psykutredas på nytt"
+          },
+          "en": {
+            "title": "Vilma Andersson to undergo new psychiatric evaluation"
+          }
+        },
         {
           "id": "10aec6770289",
           "source": "svt",
@@ -2441,6 +2453,81 @@
       ]
     },
     {
+      "id": "1404f28e4059",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "sr"
+      ],
+      "first_published_at": "2026-12-17T14:24:07+01:00",
+      "last_published_at": "2026-12-17T15:20:00+01:00",
+      "lead": {
+        "id": "1404f28e4059",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/ecb-skruvar-upp-rantan-energichocken-mer-ihallande",
+        "guid": "c7178b6d-4028-46d9-8009-fe9242a0a35e",
+        "published_at": "2026-12-17T14:24:07+01:00",
+        "fetched_at": "2026-12-17T14:31:07+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/7dc7da3a-7513-4b35-a823-4686f1e8810b.jpeg?width=600",
+        "sv": {
+          "title": "ECB skruvar upp räntan: ”Energichocken mer ihållande”",
+          "summary": "Europeiska centralbanken höjer som väntat räntan. ”Energichocken som började i mars har visat sig vara mer ihållande under de senaste månaderna”, skriver ECB – som nu höjer sin inflationsprognos för nästa år.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "ECB turns up rates: \"Energy shock more persistent\"",
+          "summary": "The European Central Bank is raising rates as expected. \"The energy shock that began in March has proven more persistent in recent months\", writes the ECB – which is now raising its inflation forecast for next year."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T14:31:16+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b92e37e3dae2",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9367195",
+          "published_at": "2026-12-17T15:20:00+01:00",
+          "sv": {
+            "title": "ECB höjer styrräntan för tredje gången i år"
+          },
+          "en": {
+            "title": "ECB raises key rate for third time this year"
+          }
+        },
+        {
+          "id": "9aeed62cfd96",
+          "source": "di",
+          "url": "https://www.di.se/ditv/nyheter/ecb-hojer-rantan-lagarde-haller-presstraff",
+          "published_at": "2026-12-17T14:40:00+01:00",
+          "sv": {
+            "title": "ECB höjer räntan - Lagarde håller pressträff"
+          },
+          "en": {
+            "title": "ECB raises rates - Lagarde holds press conference"
+          }
+        },
+        {
+          "id": "1404f28e4059",
+          "source": "di",
+          "url": "https://www.di.se/live/ecb-skruvar-upp-rantan-energichocken-mer-ihallande",
+          "published_at": "2026-12-17T14:24:07+01:00",
+          "sv": {
+            "title": "ECB skruvar upp räntan: ”Energichocken mer ihållande”"
+          },
+          "en": {
+            "title": "ECB turns up rates: \"Energy shock more persistent\""
+          }
+        }
+      ]
+    },
+    {
       "id": "22d2dd7160f0",
       "source_count": 2,
       "sources": [
@@ -2635,68 +2722,6 @@
           },
           "en": {
             "title": "New million-kronor support for Göteborg live venues"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9b6fd2fc58fd",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-17T13:08:08+01:00",
-      "last_published_at": "2026-12-17T14:51:27+01:00",
-      "lead": {
-        "id": "9b6fd2fc58fd",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/inrikes/nytt-vinterpaket-till-ukraina-idag",
-        "guid": "https://www.svt.se/nyheter/inrikes/nytt-vinterpaket-till-ukraina-idag",
-        "published_at": "2026-12-17T13:08:08+01:00",
-        "fetched_at": "2026-12-17T13:15:30+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Nytt vinterpaket till Ukraina",
-          "summary": "Regeringen tog på torsdagen beslut om ett nytt paket med stöd till Ukraina inför vintern. Sammanlagt ska 534 miljoner kronor användas för energistöd och humanitära insatser.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New winter package for Ukraine",
-          "summary": "The government on Thursday decided on a new package of support for Ukraine ahead of winter. In total, SEK 534 million is to be used for energy support and humanitarian efforts."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T13:15:40+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "61f238888c29",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/PvyPwX/nytt-mangmiljonstod-ska-hjalpa-ukraina-i-vinter",
-          "published_at": "2026-12-17T14:51:27+01:00",
-          "sv": {
-            "title": "Nytt mångmiljonstöd ska hjälpa Ukraina i vinter"
-          },
-          "en": {
-            "title": "New multi-million support to help Ukraine this winter"
-          }
-        },
-        {
-          "id": "9b6fd2fc58fd",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/inrikes/nytt-vinterpaket-till-ukraina-idag",
-          "published_at": "2026-12-17T13:08:08+01:00",
-          "sv": {
-            "title": "Nytt vinterpaket till Ukraina"
-          },
-          "en": {
-            "title": "New winter package for Ukraine"
           }
         }
       ]
