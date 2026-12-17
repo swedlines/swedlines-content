@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-17T09:01:07+01:00",
+  "generated_at": "2026-12-17T09:15:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7b5bffedccab",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e6a63812-f674-4428-a79d-2f11e4745da4",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e6a63812-f674-4428-a79d-2f11e4745da4",
+      "published_at": "2026-12-17T09:07:49+01:00",
+      "fetched_at": "2026-12-17T09:15:46+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Identifierad – efter 23 år",
+        "summary": "Död man hittades nedgrävd i trädgård",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Identified – after 23 years",
+        "summary": "Dead man found buried in garden"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T09:15:53+01:00"
+      }
+    },
     {
       "id": "b43064e5a3e3",
       "schema_version": 1,
@@ -5385,35 +5411,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-13T16:01:18+01:00"
-      }
-    },
-    {
-      "id": "cf9ccd8dcdb8",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/3RqdpwmE9oIW9s2beI3vsc/gw-sagar-vilma-anderssons-foersvar-fatt-juridiken-om-bakfoten",
-      "guid": "3RqdpwmE9oIW9s2beI3vsc",
-      "published_at": "2026-12-13T15:43:29+01:00",
-      "fetched_at": "2026-12-13T15:45:43+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "GW sågar Vilma Anderssons försvar: ”Fått juridiken om bakfoten”",
-        "summary": "Övertygad om livstids fängelse • ”Han är ju inte frisk”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "GW slams Vilma Andersson's defence: ”Got the law on the back foot”",
-        "summary": "Convinced of life imprisonment • ”He is not well, after all”"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T15:45:47+01:00"
       }
     }
   ]

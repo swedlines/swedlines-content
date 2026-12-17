@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:01:07+01:00",
+  "generated_at": "2026-12-17T09:15:58+01:00",
   "count": 26,
   "stories": [
     {
@@ -1207,6 +1207,131 @@
       ]
     },
     {
+      "id": "23fe28380617",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "di"
+      ],
+      "first_published_at": "2026-12-17T08:09:00+01:00",
+      "last_published_at": "2026-12-17T09:04:22+01:00",
+      "lead": {
+        "id": "23fe28380617",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9366610",
+        "guid": "rss:sr.se/article/9366610",
+        "published_at": "2026-12-17T08:09:00+01:00",
+        "fetched_at": "2026-12-17T08:15:36+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Wagenius (C): Legalisera cannabis och månggifte",
+          "summary": "Hanna Wagenius, ny centerpartistisk landsbygdsminsiter, säger i P1 morgon att hon tycker att Sverige bör legalisera cannabis. Hon vill också avkriminalisera sexköp. Det tror hon skulle kunna stärka den utsatta gruppen kvinnor som säljer sex. Hon vill även tillåta polygami, alltså månggifte.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Wagenius (C): Legalise cannabis and polygamy",
+          "summary": "Hanna Wagenius, new Centre Party rural affairs minister, says on P1 Morgon that she believes Sweden should legalise cannabis. She also wants to decriminalise the purchase of sex. She believes this could strengthen the vulnerable group of women who sell sex. She also wants to allow polygamy, i.e. plural marriage."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T08:15:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4b9c8d361653",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ministern-legalisera-cannabis-och-tillat-manggifte",
+          "published_at": "2026-12-17T09:04:22+01:00",
+          "sv": {
+            "title": "Ministern: Legalisera cannabis och tillåt månggifte"
+          },
+          "en": {
+            "title": "Minister: Legalise cannabis and allow polygamy"
+          }
+        },
+        {
+          "id": "23fe28380617",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9366610",
+          "published_at": "2026-12-17T08:09:00+01:00",
+          "sv": {
+            "title": "Wagenius (C): Legalisera cannabis och månggifte"
+          },
+          "en": {
+            "title": "Wagenius (C): Legalise cannabis and polygamy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "131333d6b670",
+      "source_count": 2,
+      "sources": [
+        "dn",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-17T08:22:06+01:00",
+      "last_published_at": "2026-12-17T08:40:19+01:00",
+      "lead": {
+        "id": "131333d6b670",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sverige/hoga-halter-skadliga-amnen-i-cheddarost",
+        "guid": "https://www.dn.se/sverige/hoga-halter-skadliga-amnen-i-cheddarost/",
+        "published_at": "2026-12-17T08:22:06+01:00",
+        "fetched_at": "2026-12-17T08:31:01+01:00",
+        "category": "sweden",
+        "image_url": "https://static.bonniernews.se/ba/2bbd40fb-b1b7-4caa-b663-5f9eb62e0dd2.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Höga halter skadliga ämnen i cheddarost",
+          "summary": "Ostar med vaxöverdrag kan innehålla höga halter skadlig mineralolja. Det gäller både ostbrickans cheddarpuck och barnens mellanmålsfavorit Babybel. I Råd & Röns test ligger tre av fyra över de nya gränsvärden som införs vid årsskiftet – och allra värst är en cheddarpuck.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "High levels of harmful substances found in cheddar cheese",
+          "summary": "Waxed cheeses may contain high levels of harmful mineral oil. This applies both to the cheddar puck on the cheese board and to the children's snack favourite Babybel. In Råd & Rön's test, three of four are above the new limit values introduced at the turn of the year, and the cheddar puck is the worst."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T08:31:08+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4229b6353957",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/mM1MbL/hoga-halter-skadliga-amnen-i-vaxade-ostar",
+          "published_at": "2026-12-17T08:40:19+01:00",
+          "sv": {
+            "title": "Höga halter skadliga ämnen i vaxade ostar"
+          },
+          "en": {
+            "title": "High levels of harmful substances in waxed cheeses"
+          }
+        },
+        {
+          "id": "131333d6b670",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/hoga-halter-skadliga-amnen-i-cheddarost",
+          "published_at": "2026-12-17T08:22:06+01:00",
+          "sv": {
+            "title": "Höga halter skadliga ämnen i cheddarost"
+          },
+          "en": {
+            "title": "High levels of harmful substances found in cheddar cheese"
+          }
+        }
+      ]
+    },
+    {
       "id": "4cc651bed103",
       "source_count": 2,
       "sources": [
@@ -1841,130 +1966,6 @@
           },
           "en": {
             "title": "Sweden ends with a win – finish seventh at the EHF Euro"
-          }
-        }
-      ]
-    },
-    {
-      "id": "cd03f5edbdc7",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-16T21:12:51+01:00",
-      "last_published_at": "2026-12-16T21:15:44+01:00",
-      "lead": {
-        "id": "cd03f5edbdc7",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/wd8314/vitost-aterkallas-risk-for-salmonella",
-        "guid": "https://www.aftonbladet.se/nyheter/a/wd8314/vitost-aterkallas-risk-for-salmonella?utm_medium=rss",
-        "published_at": "2026-12-16T21:12:51+01:00",
-        "fetched_at": "2026-12-16T21:15:46+01:00",
-        "category": "other",
-        "sv": {
-          "title": "Vitost återkallas – risk för salmonella",
-          "summary": "Vitost av märkena NK ost och Rify återkallas eftersom det finns risk för salmonella, enligt…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Cheese recalled over salmonella risk",
-          "summary": "Vitost under the NK ost and Rify brands is being recalled due to the risk of salmonella, according to…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T21:15:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "bfaaddc78c14",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/vitost-aterkallas-risk-for-salmonella",
-          "published_at": "2026-12-16T21:15:44+01:00",
-          "sv": {
-            "title": "Vitost återkallas – risk för salmonella"
-          },
-          "en": {
-            "title": "Cheese recalled over salmonella risk"
-          }
-        },
-        {
-          "id": "cd03f5edbdc7",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/wd8314/vitost-aterkallas-risk-for-salmonella",
-          "published_at": "2026-12-16T21:12:51+01:00",
-          "sv": {
-            "title": "Vitost återkallas – risk för salmonella"
-          },
-          "en": {
-            "title": "Cheese recalled over salmonella risk"
-          }
-        }
-      ]
-    },
-    {
-      "id": "91ac7f938544",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "dn"
-      ],
-      "first_published_at": "2026-12-16T21:09:09+01:00",
-      "last_published_at": "2026-12-16T21:09:23+01:00",
-      "lead": {
-        "id": "91ac7f938544",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/sverige/kristersson-de-kidnappar-ukraina",
-        "guid": "https://www.expressen.se/nyheter/sverige/kristersson-de-kidnappar-ukraina/",
-        "published_at": "2026-12-16T21:09:09+01:00",
-        "fetched_at": "2026-12-16T21:15:47+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Kristersson: De kidnappar Ukraina",
-          "summary": "Den svenska irritationen är stor över de EU-länder – främst Ungern – som inte vill vara med och stötta ett nytt lån till Ukraina. – De kidnappar oss och de kidnappar Ukraina, säger statsminister Ulf Kristersson (M).",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Kristersson: They are kidnapping Ukraine",
-          "summary": "Swedish irritation is great over the EU countries – primarily Hungary – that do not want to join in supporting a new loan to Ukraine. \"They are kidnapping us and they are kidnapping Ukraine,\" says Prime Minister Ulf Kristersson (M)."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-16T21:15:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e8433500c705",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/kristersson-de-kidnappar-ukraina",
-          "published_at": "2026-12-16T21:09:23+01:00",
-          "sv": {
-            "title": "Kristersson: De kidnappar Ukraina"
-          },
-          "en": {
-            "title": "Kristersson: They are kidnapping Ukraine"
-          }
-        },
-        {
-          "id": "91ac7f938544",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/kristersson-de-kidnappar-ukraina",
-          "published_at": "2026-12-16T21:09:09+01:00",
-          "sv": {
-            "title": "Kristersson: De kidnappar Ukraina"
-          },
-          "en": {
-            "title": "Kristersson: They are kidnapping Ukraine"
           }
         }
       ]
