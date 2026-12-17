@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-17T07:30:57+01:00",
+  "generated_at": "2026-12-17T08:45:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "619efcade799",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=78598d1e-316f-4967-bac8-7ee10b8bb156",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=78598d1e-316f-4967-bac8-7ee10b8bb156",
+      "published_at": "2026-12-17T08:32:27+01:00",
+      "fetched_at": "2026-12-17T08:45:41+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Strul i pendeltågstrafiken",
+        "summary": "Elfel i morgonrusningen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Disruption in commuter train traffic",
+        "summary": "Electrical fault in the morning rush hour"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T08:45:49+01:00"
+      }
+    },
     {
       "id": "0bd8640e81f3",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T02:15:46+01:00"
-      }
-    },
-    {
-      "id": "ddfaa3fc5e28",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/trumps-kusliga-varning-till-landet-kommer-att-ske",
-      "guid": "https://www.expressen.se/nyheter/varlden/trumps-kusliga-varning-till-landet-kommer-att-ske/",
-      "published_at": "2026-12-14T00:32:19+01:00",
-      "fetched_at": "2026-12-14T00:45:45+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Trumps ”kusliga” varning till landet: ”Kommer att ske”",
-        "summary": "Trump har flera gånger hotat Kuba. Nu har presidenten skickat en ”kuslig” varning till nationen som står ”på randen till en fördjupad kris”, enligt australiska News.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trump's \"creepy\" warning to the country: \"Will happen\"",
-        "summary": "Trump has repeatedly threatened Cuba. Now the president has sent a \"creepy\" warning to the nation, which is \"on the brink of a deeper crisis\", according to Australian News."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-14T00:45:49+01:00"
       }
     }
   ]
