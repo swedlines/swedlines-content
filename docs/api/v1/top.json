@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:01:22+01:00",
+  "generated_at": "2026-12-17T16:15:57+01:00",
   "count": 30,
   "stories": [
     {
@@ -844,7 +844,7 @@
         "svt"
       ],
       "first_published_at": "2026-12-17T14:45:16+01:00",
-      "last_published_at": "2026-12-17T15:24:08+01:00",
+      "last_published_at": "2026-12-17T16:00:02+01:00",
       "lead": {
         "id": "6f52d2712111",
         "schema_version": 1,
@@ -872,6 +872,18 @@
         }
       },
       "items": [
+        {
+          "id": "40b907c66367",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/krim/vilma-anderssons-anhorige-om-aren-fore-mordet",
+          "published_at": "2026-12-17T16:00:02+01:00",
+          "sv": {
+            "title": "Vilma Anderssons anhörige om åren före mordet"
+          },
+          "en": {
+            "title": "Vilma Andersson's relatives on the years before the murder"
+          }
+        },
         {
           "id": "70bf87911e0b",
           "source": "svd",
@@ -2529,6 +2541,69 @@
       ]
     },
     {
+      "id": "2662f037b872",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-17T15:55:31+01:00",
+      "last_published_at": "2026-12-17T16:07:40+01:00",
+      "lead": {
+        "id": "2662f037b872",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/allra-grundare-doms-for-miljongava-till-sambo",
+        "guid": "66db6125-50af-4a39-a5d2-009660fc1846",
+        "published_at": "2026-12-17T15:55:31+01:00",
+        "fetched_at": "2026-12-17T16:01:07+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/15cd5c5f-9474-4507-a7cf-630c8f97a0c3.jpg?width=600",
+        "sv": {
+          "title": "Allra-grundare döms för miljongåva till sambo",
+          "summary": "En av grundarna till pensionsbolaget Allra döms i Högsta domstolen till ett års fängelse för grov oredlighet mot borgenärer, rapporterar Dagens Juridik.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Allra founder convicted over million gift to cohabiting partner",
+          "summary": "One of the founders of pension company Allra is sentenced by the Supreme Court to one year in prison for aggravated dishonesty against creditors, Dagens Juridik reports."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T16:01:19+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "5ab55740ceab",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/allra-grundare-doms-for-miljongava-till-sambo",
+          "published_at": "2026-12-17T16:07:40+01:00",
+          "sv": {
+            "title": "Allra-grundare döms för miljongåva till sambo"
+          },
+          "en": {
+            "title": "Allra founder convicted over million gift to cohabiting partner"
+          }
+        },
+        {
+          "id": "2662f037b872",
+          "source": "di",
+          "url": "https://www.di.se/live/allra-grundare-doms-for-miljongava-till-sambo",
+          "published_at": "2026-12-17T15:55:31+01:00",
+          "sv": {
+            "title": "Allra-grundare döms för miljongåva till sambo"
+          },
+          "en": {
+            "title": "Allra founder convicted over million gift to cohabiting partner"
+          }
+        }
+      ]
+    },
+    {
       "id": "fcd3f877fa7b",
       "source_count": 2,
       "sources": [
@@ -2650,81 +2725,6 @@
           },
           "en": {
             "title": "Reports: Deleted files may shed light on Liam Nebel's motive"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1404f28e4059",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sr"
-      ],
-      "first_published_at": "2026-12-17T14:24:07+01:00",
-      "last_published_at": "2026-12-17T15:20:00+01:00",
-      "lead": {
-        "id": "1404f28e4059",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/ecb-skruvar-upp-rantan-energichocken-mer-ihallande",
-        "guid": "c7178b6d-4028-46d9-8009-fe9242a0a35e",
-        "published_at": "2026-12-17T14:24:07+01:00",
-        "fetched_at": "2026-12-17T14:31:07+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/7dc7da3a-7513-4b35-a823-4686f1e8810b.jpeg?width=600",
-        "sv": {
-          "title": "ECB skruvar upp räntan: ”Energichocken mer ihållande”",
-          "summary": "Europeiska centralbanken höjer som väntat räntan. ”Energichocken som började i mars har visat sig vara mer ihållande under de senaste månaderna”, skriver ECB – som nu höjer sin inflationsprognos för nästa år.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "ECB turns up rates: \"Energy shock more persistent\"",
-          "summary": "The European Central Bank is raising rates as expected. \"The energy shock that began in March has proven more persistent in recent months\", writes the ECB – which is now raising its inflation forecast for next year."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T14:31:16+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "b92e37e3dae2",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9367195",
-          "published_at": "2026-12-17T15:20:00+01:00",
-          "sv": {
-            "title": "ECB höjer styrräntan för tredje gången i år"
-          },
-          "en": {
-            "title": "ECB raises key rate for third time this year"
-          }
-        },
-        {
-          "id": "9aeed62cfd96",
-          "source": "di",
-          "url": "https://www.di.se/ditv/nyheter/ecb-hojer-rantan-lagarde-haller-presstraff",
-          "published_at": "2026-12-17T14:40:00+01:00",
-          "sv": {
-            "title": "ECB höjer räntan - Lagarde håller pressträff"
-          },
-          "en": {
-            "title": "ECB raises rates - Lagarde holds press conference"
-          }
-        },
-        {
-          "id": "1404f28e4059",
-          "source": "di",
-          "url": "https://www.di.se/live/ecb-skruvar-upp-rantan-energichocken-mer-ihallande",
-          "published_at": "2026-12-17T14:24:07+01:00",
-          "sv": {
-            "title": "ECB skruvar upp räntan: ”Energichocken mer ihållande”"
-          },
-          "en": {
-            "title": "ECB turns up rates: \"Energy shock more persistent\""
           }
         }
       ]
