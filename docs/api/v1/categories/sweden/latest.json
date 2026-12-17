@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-17T10:46:15+01:00",
+  "generated_at": "2026-12-17T11:16:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a6e4a83015d6",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/ost/efter-campusbussolyckan-foraren-frias",
+      "guid": "https://www.svt.se/nyheter/lokalt/ost/efter-campusbussolyckan-foraren-frias",
+      "published_at": "2026-12-17T11:03:48+01:00",
+      "fetched_at": "2026-12-17T11:15:42+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Efter campusbussolyckan – chauffören frias",
+        "summary": "I september förra året välte en campusbuss ner på en åker utanför Linköping. Föraren åtalades och nu meddelar tingsrätten att han frias.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "After the campus bus crash – driver acquitted",
+        "summary": "Last September a campus bus overturned into a field outside Linköping. The driver was charged, and the district court now announces that he is acquitted."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T11:15:55+01:00"
+      }
+    },
     {
       "id": "6724306b3623",
       "schema_version": 1,
@@ -5412,32 +5438,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T05:45:57+01:00"
-      }
-    },
-    {
-      "id": "e667ab210bf8",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/staffanstorp/trafikolycka-i-staffanstorp-omEuO",
-      "guid": "8ae73f2d-09ee-41fe-9938-efa0f022edff",
-      "published_at": "2026-12-14T05:26:46+01:00",
-      "fetched_at": "2026-12-14T05:30:59+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Trafikolycka i Staffanstorp",
-        "summary": "Tidig måndagsmorgon larmades SOS Alarm om en singelolycka i Staffanstorp. Framme på plats blev det klart att händelsen hade stor trafikpåverkan.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Traffic Accident in Staffanstorp",
-        "summary": "Early Monday morning, SOS Alarm was alerted to a single-vehicle accident in Staffanstorp. On arrival, it became clear the incident had a major impact on traffic."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-14T05:31:04+01:00"
       }
     }
   ]
