@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-17T19:01:07+01:00",
+  "generated_at": "2026-12-17T19:30:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a13d1ee5ba36",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal",
+      "guid": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal?utm_medium=rss",
+      "published_at": "2026-12-17T19:21:52+01:00",
+      "fetched_at": "2026-12-17T19:30:48+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Brand på äldreboende i Mölndal",
+        "summary": "En person har förts till sjukhus med allvarliga skador i samband med en brand på ett äldreboende i…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire at care home in Mölndal",
+        "summary": "One person has been taken to hospital with serious injuries in connection with a fire at a care home in…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T19:30:53+01:00"
+      }
+    },
     {
       "id": "9c4fa2ba2954",
       "schema_version": 1,
@@ -5402,33 +5428,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T14:15:57+01:00"
-      }
-    },
-    {
-      "id": "9cfd8bde38df",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/ekonomi/fel-vid-aterstart-av-ringhals-4",
-      "guid": "334af855-e691-4555-9991-c972c4cbf374",
-      "published_at": "2026-12-14T13:44:10+01:00",
-      "fetched_at": "2026-12-14T13:45:54+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/6c920a06-f133-4eb7-a895-a5fa6e331ce0.jpg?width=600",
-      "sv": {
-        "title": "Fel vid återstart av Ringhals 4",
-        "summary": "Det strular vid återstarten av ena reaktorn vid Ringhals kärnkraftverk.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Fault during restart of Ringhals 4",
-        "summary": "There are problems with the restart of one of the reactors at the Ringhals nuclear power plant."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-14T13:45:59+01:00"
       }
     }
   ]
