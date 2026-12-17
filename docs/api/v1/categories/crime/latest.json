@@ -1,7 +1,60 @@
 {
-  "generated_at": "2026-12-17T12:46:03+01:00",
+  "generated_at": "2026-12-17T13:01:10+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "551f76c0f369",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/busschauffor-frias-efter-allvarlig-olycka",
+      "guid": "25febf85-ab25-4516-9d19-6016472e1ef2",
+      "published_at": "2026-12-17T12:59:07+01:00",
+      "fetched_at": "2026-12-17T13:01:03+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/9866506c-93d4-48f6-b8d1-ef3e15a1f0ef.jpg?width=600",
+      "sv": {
+        "title": "Busschaufför frias efter allvarlig olycka",
+        "summary": "Bussen hade 52 passagerare ombord, varav flera skadades allvarligt när fordonet körde av vägen och välte. Nu frias busschauffören efter olyckan på E4 utanför Linköping.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Bus driver acquitted after serious accident",
+        "summary": "The bus had 52 passengers on board, several of whom were seriously injured when the vehicle left the road and overturned. The bus driver is now acquitted following the accident on the E4 outside Linköping."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T13:01:07+01:00"
+      }
+    },
+    {
+      "id": "a8500934f108",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9366982",
+      "guid": "rss:sr.se/article/9366982",
+      "published_at": "2026-12-17T12:58:00+01:00",
+      "fetched_at": "2026-12-17T13:00:57+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Rättsläkarna: Vilma Andersson har spelat sjuk",
+        "summary": "Mordåtalade Vilma Andersson kan ha försökt anpassa sina svar i den rättspsykiatriska utredningen för att bli dömd till rättspsykiatrisk vård, uppgav tingsrätten i dag under rättegångens sista dag.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Forensic doctors: Vilma Andersson has feigned illness",
+        "summary": "Vilma Andersson, charged with murder, may have tried to adapt her answers in the forensic psychiatric assessment in order to be convicted to forensic psychiatric care, the district court said today on the final day of the trial."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T13:01:07+01:00"
+      }
+    },
     {
       "id": "a206d3cfe38e",
       "schema_version": 1,
@@ -5337,59 +5390,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T11:45:59+01:00"
-      }
-    },
-    {
-      "id": "13a3b62aa0c9",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/ost/person-under-18-misstankt-efter-dodsolyckan-i-motala",
-      "guid": "https://www.svt.se/nyheter/lokalt/ost/person-under-18-misstankt-efter-dodsolyckan-i-motala",
-      "published_at": "2026-12-14T11:27:25+01:00",
-      "fetched_at": "2026-12-14T11:45:47+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Person under 18 misstänkt efter dödsolyckan i Motala",
-        "summary": "En person under 18 år är misstänkt för brott efter dödsolyckan i Motala förra torsdagen. Det rapporterar Corren.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Person under 18 suspected after fatal accident in Motala",
-        "summary": "A person under 18 is suspected of a crime after the fatal accident in Motala last Thursday. Corren reports."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-14T11:45:59+01:00"
-      }
-    },
-    {
-      "id": "55a8bc4ef853",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/dJmd2o/kvinna-hittad-dod-polisen-utreder-mord",
-      "guid": "https://www.aftonbladet.se/nyheter/a/dJmd2o/kvinna-hittad-dod-polisen-utreder-mord?utm_medium=rss",
-      "published_at": "2026-12-14T11:26:07+01:00",
-      "fetched_at": "2026-12-14T11:31:12+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/db530e27-f538-39b8-ba7b-3873941d8116?format=auto&s=931f0c15d355c6ff7a491569539e2389f1170d88&w=1000",
-      "sv": {
-        "title": "Kvinna hittad död – polisen utreder mord",
-        "summary": "En kvinna i 55-årsåldern har hittats död i Ängelholm. En man i 65-årsåldern har gripits, skriver…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Woman found dead – police investigate murder",
-        "summary": "A woman in her 55s has been found dead in Ängelholm. A man in his 65s has been arrested, writes…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-14T11:31:22+01:00"
       }
     }
   ]
