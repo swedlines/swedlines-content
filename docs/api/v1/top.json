@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:45:43+01:00",
+  "generated_at": "2026-12-17T16:01:22+01:00",
   "count": 30,
   "stories": [
     {
@@ -2529,6 +2529,69 @@
       ]
     },
     {
+      "id": "fcd3f877fa7b",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-17T15:35:56+01:00",
+      "last_published_at": "2026-12-17T15:45:32+01:00",
+      "lead": {
+        "id": "fcd3f877fa7b",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/PvyPJz/handelsministern-alice-huang-lar-atalas-snart",
+        "guid": "https://www.svd.se/a/PvyPJz/handelsministern-alice-huang-lar-atalas-snart?utm_medium=rss",
+        "published_at": "2026-12-17T15:35:56+01:00",
+        "fetched_at": "2026-12-17T15:45:32+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/9260c451-526d-3b3f-a0c6-0ce209da07bb?format=auto&s=c8bfa44ef3f0d4b0cf4e63fe61686096d68f7f6d&w=1000",
+        "sv": {
+          "title": "Handelsministern: Alice Huang lär åtalas snart",
+          "summary": "USA:s handelsminister Howard Lutnick säger att han förväntar sig att spionanklagade Alice Huang, som…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Commerce secretary: Alice Huang likely to be charged soon",
+          "summary": "US Commerce Secretary Howard Lutnick says he expects espionage-charged Alice Huang, who…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T15:45:38+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c4943461d6fa",
+          "source": "di",
+          "url": "https://www.di.se/live/lutnick-atal-mot-alice-huang-kommer-mycket-snart",
+          "published_at": "2026-12-17T15:45:32+01:00",
+          "sv": {
+            "title": "Lutnick: Åtal mot Alice Huang kommer mycket snart"
+          },
+          "en": {
+            "title": "Lutnick: Charges against Alice Huang coming very soon"
+          }
+        },
+        {
+          "id": "fcd3f877fa7b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/PvyPJz/handelsministern-alice-huang-lar-atalas-snart",
+          "published_at": "2026-12-17T15:35:56+01:00",
+          "sv": {
+            "title": "Handelsministern: Alice Huang lär åtalas snart"
+          },
+          "en": {
+            "title": "Commerce secretary: Alice Huang likely to be charged soon"
+          }
+        }
+      ]
+    },
+    {
       "id": "07717cebd5b4",
       "source_count": 2,
       "sources": [
@@ -2662,68 +2725,6 @@
           },
           "en": {
             "title": "ECB turns up rates: \"Energy shock more persistent\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "22d2dd7160f0",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-17T05:30:00+01:00",
-      "last_published_at": "2026-12-17T15:12:21+01:00",
-      "lead": {
-        "id": "22d2dd7160f0",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/vastmanland/frustrerade-elever-kritiserar-skolsituationen-efter-skoldadet-i-fagersta",
-        "guid": "https://www.svt.se/nyheter/lokalt/vastmanland/frustrerade-elever-kritiserar-skolsituationen-efter-skoldadet-i-fagersta",
-        "published_at": "2026-12-17T05:30:00+01:00",
-        "fetched_at": "2026-12-17T06:00:54+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Frustrerade elever kritiserar skolsituationen efter skoldådet i Fagersta",
-          "summary": "Trångt, kallt, högljutt – efter månader med undervisning i tillfälliga lokaler efter attacken på Brinellskolan i Fagersta har flera elever fått nog. Nu kräver de ett datum för återgång – och ifrågasätter omfattningen av den pågående renoveringen.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Frustrated pupils criticise school situation after school shooting in Fagersta",
-          "summary": "Cramped, cold, noisy – after months of teaching in temporary premises following the attack at Brinellskolan in Fagersta, several pupils have had enough. Now they demand a date for their return – and question the scope of the ongoing renovation."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T06:01:10+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "40e91187b0fe",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Oy3rmq/skoldadet-i-fagersta-darfor-utreder-sapo",
-          "published_at": "2026-12-17T15:12:21+01:00",
-          "sv": {
-            "title": "Säpo om skoldådet: Följt sedan start"
-          },
-          "en": {
-            "title": "Säpo on school shooting: Followed since start"
-          }
-        },
-        {
-          "id": "22d2dd7160f0",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/frustrerade-elever-kritiserar-skolsituationen-efter-skoldadet-i-fagersta",
-          "published_at": "2026-12-17T05:30:00+01:00",
-          "sv": {
-            "title": "Frustrerade elever kritiserar skolsituationen efter skoldådet i Fagersta"
-          },
-          "en": {
-            "title": "Frustrated pupils criticise school situation after school shooting in Fagersta"
           }
         }
       ]
