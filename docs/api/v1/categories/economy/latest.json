@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-17T13:31:02+01:00",
+  "generated_at": "2026-12-17T13:45:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f428a8ef7558",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1500bd76-ad92-4e3f-af49-0eec9dc700a9",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1500bd76-ad92-4e3f-af49-0eec9dc700a9",
+      "published_at": "2026-12-17T13:44:05+01:00",
+      "fetched_at": "2026-12-17T13:45:38+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Beslutet – då kommer elstöd",
+        "summary": "Regeringens beslut",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The decision – electricity subsidy is coming",
+        "summary": "The government's decision"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T13:45:41+01:00"
+      }
+    },
     {
       "id": "87e0779300a5",
       "schema_version": 1,
@@ -633,6 +659,35 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T12:15:50+01:00"
+      }
+    },
+    {
+      "id": "bfb956088f80",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/5PSCqKekNAkMPmD0unxZCq/daerfoer-slipper-tyska-hushall-svenska-elprischocker",
+      "guid": "5PSCqKekNAkMPmD0unxZCq",
+      "published_at": "2026-12-17T11:54:25+01:00",
+      "fetched_at": "2026-12-17T13:45:38+01:00",
+      "category": "economy",
+      "feed_categories": [
+        "Nyhetsmorgon"
+      ],
+      "sv": {
+        "title": "Därför slipper tyska hushåll svenska elprischocker",
+        "summary": "Vägrar elprisområden • ”Finns ingen chans att de skulle införa”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "This is why German households are spared Swedish electricity price shocks",
+        "summary": "Refuses bidding zones • \"There is no chance they would introduce it\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T13:45:41+01:00"
       }
     },
     {
@@ -5196,59 +5251,6 @@
       "en": {
         "title": "Pandox sells Oslo property",
         "summary": "Pandox has agreed to sell Scandic Solli in Oslo to Storebrand Livsforsikring. The purchase price is based on an underlying property value of NOK 675 million before deferred tax, which is higher than the carrying value both as of the end of the third quarter this year and last year."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T15:15:45+01:00"
-      }
-    },
-    {
-      "id": "957014ca4666",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/jm-satter-igang-projekt-i-stockholm",
-      "guid": "9b3482ae-006e-41a4-b113-3a745df0c0e3",
-      "published_at": "2026-12-16T15:08:47+01:00",
-      "fetched_at": "2026-12-16T15:15:38+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "JM sätter igång projekt i Stockholm",
-        "summary": "Bostadsutvecklingsbolaget JM produktionsstartar ett projekt som omfattar ett 26 våningar högt punkthus med två kommersiella lokaler i Axelsberg i Stockholm.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "JM starts project in Stockholm",
-        "summary": "Housing developer JM is starting production on a project comprising a 26-storey point block with two commercial premises in Axelsberg, Stockholm."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T15:15:45+01:00"
-      }
-    },
-    {
-      "id": "5c670e660ca0",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/debatt/ge-oss-en-ny-politisk-strategi-inte-bara-nya-talespersoner",
-      "guid": "e4ec01f3-e103-4808-a261-3935513ad541",
-      "published_at": "2026-12-16T15:08:21+01:00",
-      "fetched_at": "2026-12-16T15:15:38+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/1735ea18-1b60-471c-aece-7851fc46695d.jpeg?width=600",
-      "sv": {
-        "title": "Ge oss en ny politisk strategi – inte bara nya talespersoner",
-        "summary": "Sverige behöver ett starkt socialdemokratiskt alternativ. Det finns redan en politisk riktning för ett sådant – men vi behöver en partiledning som vill företräda den, skriver Linn Svansbo, S-debattör.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Give us a new political strategy – not just new spokespersons",
-        "summary": "Sweden needs a strong social democratic alternative. There is already a political direction for one – but we need a party leadership that wants to represent it, writes Linn Svansbo, S debater."
       },
       "translation": {
         "status": "done",

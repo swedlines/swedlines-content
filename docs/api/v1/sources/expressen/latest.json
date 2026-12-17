@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-17T13:31:02+01:00",
+  "generated_at": "2026-12-17T13:45:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f428a8ef7558",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1500bd76-ad92-4e3f-af49-0eec9dc700a9",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1500bd76-ad92-4e3f-af49-0eec9dc700a9",
+      "published_at": "2026-12-17T13:44:05+01:00",
+      "fetched_at": "2026-12-17T13:45:38+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Beslutet – då kommer elstöd",
+        "summary": "Regeringens beslut",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The decision – electricity subsidy is coming",
+        "summary": "The government's decision"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T13:45:41+01:00"
+      }
+    },
     {
       "id": "7ac13a82444f",
       "schema_version": 1,
@@ -5165,32 +5191,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T10:01:30+01:00"
-      }
-    },
-    {
-      "id": "11bbb213c8a1",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/atal-drojer-ytterligare-efter-fagerstadadet",
-      "guid": "https://www.expressen.se/nyheter/sverige/atal-drojer-ytterligare-efter-fagerstadadet/",
-      "published_at": "2026-12-14T09:09:45+01:00",
-      "fetched_at": "2026-12-14T09:15:46+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Åtal dröjer ytterligare efter Fagerstadådet",
-        "summary": "Åklagaren har begärt ytterligare förlängd åtalstid efter skoldådet i Fagersta. Åtal ska nu vara väckt senast den 12 januari, enligt ett pressmeddelande.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Charges delayed further after Fagersta school shooting",
-        "summary": "The prosecutor has requested a further extension of the charging deadline after the school shooting in Fagersta. Charges must now be brought no later than 12 January, according to a press release."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-14T09:15:51+01:00"
       }
     }
   ]
