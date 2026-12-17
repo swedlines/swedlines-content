@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-17T14:01:10+01:00",
+  "generated_at": "2026-12-17T14:31:22+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6265cc4036b7",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/nodlage-utlyst-i-jattestaden",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/nodlage-utlyst-i-jattestaden",
+      "published_at": "2026-12-17T14:14:04+01:00",
+      "fetched_at": "2026-12-17T14:31:07+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Nödläge utlyst i jättestaden",
+        "summary": "Flera döda i skyfallen • Här ligger varning kvar",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "State of emergency declared in major city",
+        "summary": "Several dead in the downpours • Here the warning remains"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T14:31:16+01:00"
+      }
+    },
     {
       "id": "83451a874df8",
       "schema_version": 1,
@@ -5165,32 +5191,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T11:01:18+01:00"
-      }
-    },
-    {
-      "id": "d4a3f011e574",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/putins-ord-efter-fiaskot-ar-klar-for-strid",
-      "guid": "https://www.expressen.se/nyheter/varlden/putins-ord-efter-fiaskot-ar-klar-for-strid/",
-      "published_at": "2026-12-14T10:11:15+01:00",
-      "fetched_at": "2026-12-14T10:15:41+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Putins ord efter fiaskot: Är klar för strid",
-        "summary": "Misslyckade flygtester och uppskjutningsolyckor. Utvecklingen av den ryska skräckroboten Satan-2, som kan bära kärnstridsspetsar, har kantats av förseningar. Nu hävdar Vladimir Putin att den är ”i stridsberedskap”, rapporterar den ryska statliga nyhetsbyrån Tass.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Putin's words after fiasco: Ready for combat",
-        "summary": "Failed flight tests and launch accidents. Development of the Russian \"terror missile\" Satan-2, which can carry nuclear warheads, has been marked by delays. Now Vladimir Putin claims it is \"on combat alert\", reports the Russian state news agency Tass."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-14T10:15:46+01:00"
       }
     }
   ]
