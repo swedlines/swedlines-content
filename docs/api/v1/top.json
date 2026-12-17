@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:01:00+01:00",
+  "generated_at": "2026-12-17T21:15:52+01:00",
   "count": 30,
   "stories": [
     {
@@ -2888,6 +2888,69 @@
       ]
     },
     {
+      "id": "178356553f96",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "sr"
+      ],
+      "first_published_at": "2026-12-17T16:19:44+01:00",
+      "last_published_at": "2026-12-17T21:06:00+01:00",
+      "lead": {
+        "id": "178356553f96",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/8PB92d/frankrike-oroas-av-israeliska-bosattarplaner",
+        "guid": "https://www.aftonbladet.se/nyheter/a/8PB92d/frankrike-oroas-av-israeliska-bosattarplaner?utm_medium=rss",
+        "published_at": "2026-12-17T16:19:44+01:00",
+        "fetched_at": "2026-12-17T16:30:46+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/2eaa5c8d-2718-3ab2-b62a-18017a3a270c?format=auto&s=98949e483716bef9f02386b6c8a7dae3a0d64efc&w=1000",
+        "sv": {
+          "title": "Frankrike ”oroas” av israeliska bosättarplaner",
+          "summary": "Israel har godkänt att gå vidare med planer på tusentals nya bostäder på den ockuperade Västbanken.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "France 'worried' by Israeli settler plans",
+          "summary": "Israel has approved moving ahead with plans for thousands of new homes in the occupied West Bank."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T16:30:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ef9edd7b8b14",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9367512",
+          "published_at": "2026-12-17T21:06:00+01:00",
+          "sv": {
+            "title": "Eisenkot godkänner nya bosättningar på Västbanken"
+          },
+          "en": {
+            "title": "Eisenkot approves new settlements on the West Bank"
+          }
+        },
+        {
+          "id": "178356553f96",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/8PB92d/frankrike-oroas-av-israeliska-bosattarplaner",
+          "published_at": "2026-12-17T16:19:44+01:00",
+          "sv": {
+            "title": "Frankrike ”oroas” av israeliska bosättarplaner"
+          },
+          "en": {
+            "title": "France 'worried' by Israeli settler plans"
+          }
+        }
+      ]
+    },
+    {
       "id": "764cb4d86eae",
       "source_count": 2,
       "sources": [
@@ -3007,68 +3070,6 @@
           },
           "en": {
             "title": "Fire at care home in Mölndal"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9e365d360a78",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-17T17:49:49+01:00",
-      "last_published_at": "2026-12-17T18:12:01+01:00",
-      "lead": {
-        "id": "9e365d360a78",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c1f19967-798e-4621-8ab7-0fe4a518c08b",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=c1f19967-798e-4621-8ab7-0fe4a518c08b",
-        "published_at": "2026-12-17T17:49:49+01:00",
-        "fetched_at": "2026-12-17T18:01:03+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Man död efter trafikolycka i Mellerud",
-          "summary": "Krockade på E45",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Man dies after traffic accident in Mellerud",
-          "summary": "Collided on the E45"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T18:01:13+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3934a522c964",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/1v7V7X/man-dod-i-trafikolycka-pa-e45",
-          "published_at": "2026-12-17T18:12:01+01:00",
-          "sv": {
-            "title": "Man död i trafikolycka på E45"
-          },
-          "en": {
-            "title": "Man dead in traffic accident on E45"
-          }
-        },
-        {
-          "id": "9e365d360a78",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c1f19967-798e-4621-8ab7-0fe4a518c08b",
-          "published_at": "2026-12-17T17:49:49+01:00",
-          "sv": {
-            "title": "Man död efter trafikolycka i Mellerud"
-          },
-          "en": {
-            "title": "Man dies after traffic accident in Mellerud"
           }
         }
       ]
