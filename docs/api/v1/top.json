@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:16:01+01:00",
+  "generated_at": "2026-12-17T06:31:03+01:00",
   "count": 27,
   "stories": [
     {
@@ -227,7 +227,7 @@
         "sr"
       ],
       "first_published_at": "2026-12-17T05:55:41+01:00",
-      "last_published_at": "2026-12-17T06:13:00+01:00",
+      "last_published_at": "2026-12-17T06:20:16+01:00",
       "lead": {
         "id": "e67add751cf8",
         "schema_version": 1,
@@ -255,6 +255,18 @@
         }
       },
       "items": [
+        {
+          "id": "4087e619ac0c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81264",
+          "published_at": "2026-12-17T06:20:16+01:00",
+          "sv": {
+            "title": "Trump använder veto – stoppar Epstein-förslag"
+          },
+          "en": {
+            "title": "Trump uses veto – blocks Epstein bill"
+          }
+        },
         {
           "id": "d81e76e25c7f",
           "source": "sr",
@@ -773,6 +785,94 @@
       ]
     },
     {
+      "id": "e75a69157c7c",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "gp",
+        "sr"
+      ],
+      "first_published_at": "2026-12-17T03:29:47+01:00",
+      "last_published_at": "2026-12-17T06:13:00+01:00",
+      "lead": {
+        "id": "e75a69157c7c",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/nLwLGn/at-flodhast-fick-mjaltbrand",
+        "guid": "https://www.aftonbladet.se/nyheter/a/nLwLGn/at-flodhast-fick-mjaltbrand?utm_medium=rss",
+        "published_at": "2026-12-17T03:29:47+01:00",
+        "fetched_at": "2026-12-17T03:30:42+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/c403d7f6-39ef-3aa3-a8c9-4fe2492c1058?format=auto&s=529748d80d956a3ed5a201c9781bc7cfc8baffc6&w=1000",
+        "sv": {
+          "title": "Åt flodhäst – fick mjältbrand",
+          "summary": "Minst fem människor har avlidit i mjältbrand i Kenya efter att ha ätit smittat…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ate hippo – got anthrax",
+          "summary": "At least five people have died of anthrax in Kenya after eating infected…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T03:30:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2dc2604333d1",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9366573",
+          "published_at": "2026-12-17T06:13:00+01:00",
+          "sv": {
+            "title": "Fem döda i mjältbrand – åt smittat flodhästkött"
+          },
+          "en": {
+            "title": "Five dead in anthrax – after eating infected hippo meat"
+          }
+        },
+        {
+          "id": "7d2661c1bdaa",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/fem-doda-i-kenya-efter-att-ha-atit-kott-fran-smittad-flodhast.02c19403-b87c-5873-9f4a-4a41d3155f91",
+          "published_at": "2026-12-17T05:43:36+01:00",
+          "sv": {
+            "title": "Åt smittat flodhästkött – fem döda"
+          },
+          "en": {
+            "title": "Ate infected hippo meat – five dead"
+          }
+        },
+        {
+          "id": "36134b6f00c3",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/j3z3Oo/kenya-flodhast-smittad-av-mjaltbrand-fem-doda",
+          "published_at": "2026-12-17T03:37:17+01:00",
+          "sv": {
+            "title": "Minst fem döda – åt smittad flodhäst"
+          },
+          "en": {
+            "title": "At least five dead – after eating infected hippo"
+          }
+        },
+        {
+          "id": "e75a69157c7c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/nLwLGn/at-flodhast-fick-mjaltbrand",
+          "published_at": "2026-12-17T03:29:47+01:00",
+          "sv": {
+            "title": "Åt flodhäst – fick mjältbrand"
+          },
+          "en": {
+            "title": "Ate hippo – got anthrax"
+          }
+        }
+      ]
+    },
+    {
       "id": "b1953c7b3ae0",
       "source_count": 3,
       "sources": [
@@ -1285,81 +1385,6 @@
           },
           "en": {
             "title": "Union on electricity crisis: Jobs could end up abroad"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e75a69157c7c",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "gp"
-      ],
-      "first_published_at": "2026-12-17T03:29:47+01:00",
-      "last_published_at": "2026-12-17T05:43:36+01:00",
-      "lead": {
-        "id": "e75a69157c7c",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/nLwLGn/at-flodhast-fick-mjaltbrand",
-        "guid": "https://www.aftonbladet.se/nyheter/a/nLwLGn/at-flodhast-fick-mjaltbrand?utm_medium=rss",
-        "published_at": "2026-12-17T03:29:47+01:00",
-        "fetched_at": "2026-12-17T03:30:42+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/c403d7f6-39ef-3aa3-a8c9-4fe2492c1058?format=auto&s=529748d80d956a3ed5a201c9781bc7cfc8baffc6&w=1000",
-        "sv": {
-          "title": "Åt flodhäst – fick mjältbrand",
-          "summary": "Minst fem människor har avlidit i mjältbrand i Kenya efter att ha ätit smittat…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ate hippo – got anthrax",
-          "summary": "At least five people have died of anthrax in Kenya after eating infected…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T03:30:47+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "7d2661c1bdaa",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/varlden/fem-doda-i-kenya-efter-att-ha-atit-kott-fran-smittad-flodhast.02c19403-b87c-5873-9f4a-4a41d3155f91",
-          "published_at": "2026-12-17T05:43:36+01:00",
-          "sv": {
-            "title": "Åt smittat flodhästkött – fem döda"
-          },
-          "en": {
-            "title": "Ate infected hippo meat – five dead"
-          }
-        },
-        {
-          "id": "36134b6f00c3",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/j3z3Oo/kenya-flodhast-smittad-av-mjaltbrand-fem-doda",
-          "published_at": "2026-12-17T03:37:17+01:00",
-          "sv": {
-            "title": "Minst fem döda – åt smittad flodhäst"
-          },
-          "en": {
-            "title": "At least five dead – after eating infected hippo"
-          }
-        },
-        {
-          "id": "e75a69157c7c",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLwLGn/at-flodhast-fick-mjaltbrand",
-          "published_at": "2026-12-17T03:29:47+01:00",
-          "sv": {
-            "title": "Åt flodhäst – fick mjältbrand"
-          },
-          "en": {
-            "title": "Ate hippo – got anthrax"
           }
         }
       ]

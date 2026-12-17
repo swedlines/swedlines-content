@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-17T06:16:01+01:00",
+  "generated_at": "2026-12-17T06:31:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "67128d0ca4ba",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e8066e75-9765-45b2-98aa-02d182eed017",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e8066e75-9765-45b2-98aa-02d182eed017",
+      "published_at": "2026-12-17T06:25:13+01:00",
+      "fetched_at": "2026-12-17T06:30:55+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Vättern krymper",
+        "summary": "Stora mängder vatten borta, enligt P4",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Lake Vättern is shrinking",
+        "summary": "Large amounts of water gone, according to P4"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-17T06:31:01+01:00"
+      }
+    },
     {
       "id": "f464442ac4a7",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-13T22:15:47+01:00"
-      }
-    },
-    {
-      "id": "0e3011b9f452",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/serbiska-vapen-och-ammunition-har-salts-till-ukraina-via-mellanhander",
-      "guid": "https://www.expressen.se/nyheter/varlden/serbiska-vapen-och-ammunition-har-salts-till-ukraina-via-mellanhander/",
-      "published_at": "2026-12-13T21:58:20+01:00",
-      "fetched_at": "2026-12-13T22:01:17+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Serbiska vapen och ammunition har sålts till Ukraina via mellanhänder",
-        "summary": "Det spekuleras i om explosionen i sprängämnesfabriken utanför Belgrad är ett sabotage utfört av ryska aktörer. I så fall kan vapenaffärer vara ett möjligt motiv. Serbiska vapentillverkare har nämligen sålt försvarsmateriel till Ukraina via mellanhänder, skriver New York Times.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Serbian weapons and ammunition have been sold to Ukraine via intermediaries",
-        "summary": "It is being speculated whether the explosion at the explosives factory outside Belgrade was sabotage carried out by Russian actors. If so, arms deals could be a possible motive. Serbian arms manufacturers have indeed sold defence materiel to Ukraine via intermediaries, according to the New York Times."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T22:01:25+01:00"
       }
     }
   ]
