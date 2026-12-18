@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-18T13:01:09+01:00",
+  "generated_at": "2026-12-18T13:15:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b837ede88207",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9367761",
+      "guid": "rss:sr.se/article/9367761",
+      "published_at": "2026-12-18T13:02:00+01:00",
+      "fetched_at": "2026-12-18T13:15:41+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Satsar på egen lösning – vill slippa molnberoende",
+        "summary": "Detbatten har varit intensiv efter Ekots granskning av myndigheters användning av amerikanska molntjänster. Nu meddelar Försäkringskassan att man satsar på att utveckla en helt egen kommunikationslösning, som också kan bli tillgänglig för andra.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Going it alone – wants to avoid cloud dependence",
+        "summary": "The debate has been intense after Ekot's investigation into authorities' use of American cloud services. Now the Social Insurance Agency announces it is investing in developing an entirely own communication solution, which may also be made available to others."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T13:15:49+01:00"
+      }
+    },
     {
       "id": "cba8c972c7e7",
       "schema_version": 1,
@@ -5440,39 +5466,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T21:01:11+01:00"
-      }
-    },
-    {
-      "id": "959355a6639e",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/vastsverige/frontalkrock-mellan-buss-och-personbil.735684d7-41f6-59be-ae1c-f78412137aeb",
-      "guid": "735684d7-41f6-59be-ae1c-f78412137aeb",
-      "published_at": "2026-12-15T13:26:00+01:00",
-      "fetched_at": "2026-12-15T13:45:40+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Västsverige",
-        "Tagg: breaking-GP",
-        "Tagg: Vänersborg",
-        "Tagg: E45"
-      ],
-      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
-      "sv": {
-        "title": "Frontalkrock mellan buss och personbil",
-        "summary": "Olycka på E45 • Ambulanshelikopter larmad.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Head-on collision between bus and car",
-        "summary": "Accident on E45 • Ambulance helicopter dispatched."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T13:45:46+01:00"
       }
     }
   ]
