@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:16:17+01:00",
+  "generated_at": "2026-12-18T19:30:59+01:00",
   "count": 30,
   "stories": [
     {
@@ -2799,6 +2799,66 @@
       ]
     },
     {
+      "id": "fa888abafc0a",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "dn"
+      ],
+      "first_published_at": "2026-12-18T07:30:21+01:00",
+      "last_published_at": "2026-12-18T19:23:43+01:00",
+      "lead": {
+        "id": "fa888abafc0a",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/dJmv8q/ny-vag-av-grova-kryptoran-i-sverige",
+        "guid": "https://www.svd.se/a/dJmv8q/ny-vag-av-grova-kryptoran-i-sverige?utm_medium=rss",
+        "published_at": "2026-12-18T07:30:21+01:00",
+        "fetched_at": "2026-12-18T07:45:46+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/604c1808-847f-364f-8fc5-5b363383e978?format=auto&s=d8bf989024ba771a61f48f2814001db84dbae6f3&w=1000",
+        "sv": {
+          "title": "Ny våg av grova kryptorån i Sverige"
+        },
+        "en": {
+          "title": "New wave of aggravated crypto robberies in Sweden"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T07:45:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "06c6aa7be968",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/poliskallor-kryptoran-kopplas-till-lacka-hos-brittisk-digitalbank",
+          "published_at": "2026-12-18T19:23:43+01:00",
+          "sv": {
+            "title": "Poliskällor: Kryptorån kopplas till läcka hos brittisk digitalbank"
+          },
+          "en": {
+            "title": "Police sources: Crypto heists linked to leak at British digital bank"
+          }
+        },
+        {
+          "id": "fa888abafc0a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJmv8q/ny-vag-av-grova-kryptoran-i-sverige",
+          "published_at": "2026-12-18T07:30:21+01:00",
+          "sv": {
+            "title": "Ny våg av grova kryptorån i Sverige"
+          },
+          "en": {
+            "title": "New wave of aggravated crypto robberies in Sweden"
+          }
+        }
+      ]
+    },
+    {
       "id": "3b72404a6f79",
       "source_count": 2,
       "sources": [
@@ -2919,69 +2979,6 @@
           },
           "en": {
             "title": "Teenage girl remanded in custody after shooting in Gävle"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ebd16876cb0d",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-18T14:35:28+01:00",
-      "last_published_at": "2026-12-18T15:26:18+01:00",
-      "lead": {
-        "id": "ebd16876cb0d",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sport/hammarbylegendaren-avslutar-karriaren",
-        "guid": "39aabdd7-5891-4ba8-89e7-99b61279c6be",
-        "published_at": "2026-12-18T14:35:28+01:00",
-        "fetched_at": "2026-12-18T14:45:42+01:00",
-        "category": "sports",
-        "image_url": "https://static.bonniernews.se/ba/a6f705b5-e168-4400-9af2-4d0cf4b1cbe7.jpg?width=600",
-        "sv": {
-          "title": "Hammarbylegendaren avslutar karriären",
-          "summary": "Hammarbylegendaren Nahir Besara, 35, avslutar fotbollskarriären. ”Jag känner stor tacksamhet”, säger han i ett uttalande.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Hammarby legend ends his career",
-          "summary": "Hammarby legend Nahir Besara, 35, is ending his football career. “I feel great gratitude,” he says in a statement."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T14:45:55+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c2ca058e8a8f",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/nahir-besara-avslutar-karriaren-slutet-kandes-inte-bra",
-          "published_at": "2026-12-18T15:26:18+01:00",
-          "sv": {
-            "title": "Nahir Besara avslutar karriären: ”Slutet kändes inte bra”"
-          },
-          "en": {
-            "title": "Nahir Besara ends his career: \"The ending didn't feel good\""
-          }
-        },
-        {
-          "id": "ebd16876cb0d",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/hammarbylegendaren-avslutar-karriaren",
-          "published_at": "2026-12-18T14:35:28+01:00",
-          "sv": {
-            "title": "Hammarbylegendaren avslutar karriären"
-          },
-          "en": {
-            "title": "Hammarby legend ends his career"
           }
         }
       ]
