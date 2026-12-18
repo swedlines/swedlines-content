@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:15:52+01:00",
+  "generated_at": "2026-12-18T13:31:00+01:00",
   "count": 30,
   "stories": [
     {
@@ -182,115 +182,18 @@
       ]
     },
     {
-      "id": "c1f5d459067c",
-      "source_count": 5,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "di",
-        "sr",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-18T12:53:27+01:00",
-      "last_published_at": "2026-12-18T13:13:51+01:00",
-      "lead": {
-        "id": "c1f5d459067c",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81305",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81305&utm_medium=rss",
-        "published_at": "2026-12-18T12:53:27+01:00",
-        "fetched_at": "2026-12-18T13:00:53+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Polisen utsatt för cyberattack"
-        },
-        "en": {
-          "title": "Police hit by cyberattack"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T13:01:02+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "4f27af94b5a3",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/polisens-jagaruppgifter-kan-ha-lackt-i-cyberattack",
-          "published_at": "2026-12-18T13:13:51+01:00",
-          "sv": {
-            "title": "Polisens jägaruppgifter kan ha läckt i cyberattack"
-          },
-          "en": {
-            "title": "Police hunting-data may have leaked in cyberattack"
-          }
-        },
-        {
-          "id": "48b5123d6bb0",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9368002",
-          "published_at": "2026-12-18T13:09:00+01:00",
-          "sv": {
-            "title": "Polisen uppger att de utsatts för cyberattack"
-          },
-          "en": {
-            "title": "Police say they have been hit by cyberattack"
-          }
-        },
-        {
-          "id": "49a377e80ba6",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/polisens-systemleverantor-utsatt-for-cyberattack",
-          "published_at": "2026-12-18T12:57:47+01:00",
-          "sv": {
-            "title": "Polisens systemleverantör utsatt för cyberattack"
-          },
-          "en": {
-            "title": "Police system supplier hit by cyberattack"
-          }
-        },
-        {
-          "id": "6cf47215b6ed",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/aGWK3M/polisens-systemleverantor-utsatt-for-cyberattack",
-          "published_at": "2026-12-18T12:56:09+01:00",
-          "sv": {
-            "title": "Polisens systemleverantör utsatt för cyberattack"
-          },
-          "en": {
-            "title": "Police system supplier hit by cyberattack"
-          }
-        },
-        {
-          "id": "c1f5d459067c",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81305",
-          "published_at": "2026-12-18T12:53:27+01:00",
-          "sv": {
-            "title": "Polisen utsatt för cyberattack"
-          },
-          "en": {
-            "title": "Police hit by cyberattack"
-          }
-        }
-      ]
-    },
-    {
       "id": "e5bef0cd960e",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "svd",
         "sydsvenskan",
         "expressen",
         "di",
-        "sr"
+        "sr",
+        "gp"
       ],
       "first_published_at": "2026-12-18T12:13:08+01:00",
-      "last_published_at": "2026-12-18T12:54:00+01:00",
+      "last_published_at": "2026-12-18T13:16:00+01:00",
       "lead": {
         "id": "e5bef0cd960e",
         "schema_version": 1,
@@ -319,6 +222,18 @@
         }
       },
       "items": [
+        {
+          "id": "03966f7f94b8",
+          "source": "gp",
+          "url": "https://www.gp.se/ekonomi/volvo-cars-saljer-fabriker-ska-anvanda-pengarna-till-nya-bilar.f395c74e-7c0f-58b1-8c96-3a0e9fca7197",
+          "published_at": "2026-12-18T13:16:00+01:00",
+          "sv": {
+            "title": "Volvo Cars säljer fabriker – ska använda pengarna till nya bilar"
+          },
+          "en": {
+            "title": "Volvo Cars sells factories – will use the money for new cars"
+          }
+        },
         {
           "id": "e90590e41264",
           "source": "sr",
@@ -389,6 +304,117 @@
           },
           "en": {
             "title": "Volvo Cars sells factory in China"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1f5d459067c",
+      "source_count": 6,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "di",
+        "sr",
+        "sydsvenskan",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-18T12:53:27+01:00",
+      "last_published_at": "2026-12-18T13:13:51+01:00",
+      "lead": {
+        "id": "c1f5d459067c",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81305",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81305&utm_medium=rss",
+        "published_at": "2026-12-18T12:53:27+01:00",
+        "fetched_at": "2026-12-18T13:00:53+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Polisen utsatt för cyberattack"
+        },
+        "en": {
+          "title": "Police hit by cyberattack"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T13:01:02+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8d03e867d962",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e6cec560-e154-4af7-9af7-20f857dd0761",
+          "published_at": "2026-12-18T13:13:51+01:00",
+          "sv": {
+            "title": "Polisen utsatt för IT-attack"
+          },
+          "en": {
+            "title": "Police hit by IT attack"
+          }
+        },
+        {
+          "id": "4f27af94b5a3",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/polisens-jagaruppgifter-kan-ha-lackt-i-cyberattack",
+          "published_at": "2026-12-18T13:13:51+01:00",
+          "sv": {
+            "title": "Polisens jägaruppgifter kan ha läckt i cyberattack"
+          },
+          "en": {
+            "title": "Police hunting-data may have leaked in cyberattack"
+          }
+        },
+        {
+          "id": "48b5123d6bb0",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368002",
+          "published_at": "2026-12-18T13:09:00+01:00",
+          "sv": {
+            "title": "Polisen uppger att de utsatts för cyberattack"
+          },
+          "en": {
+            "title": "Police say they have been hit by cyberattack"
+          }
+        },
+        {
+          "id": "49a377e80ba6",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/polisens-systemleverantor-utsatt-for-cyberattack",
+          "published_at": "2026-12-18T12:57:47+01:00",
+          "sv": {
+            "title": "Polisens systemleverantör utsatt för cyberattack"
+          },
+          "en": {
+            "title": "Police system supplier hit by cyberattack"
+          }
+        },
+        {
+          "id": "6cf47215b6ed",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/aGWK3M/polisens-systemleverantor-utsatt-for-cyberattack",
+          "published_at": "2026-12-18T12:56:09+01:00",
+          "sv": {
+            "title": "Polisens systemleverantör utsatt för cyberattack"
+          },
+          "en": {
+            "title": "Police system supplier hit by cyberattack"
+          }
+        },
+        {
+          "id": "c1f5d459067c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81305",
+          "published_at": "2026-12-18T12:53:27+01:00",
+          "sv": {
+            "title": "Polisen utsatt för cyberattack"
+          },
+          "en": {
+            "title": "Police hit by cyberattack"
           }
         }
       ]
