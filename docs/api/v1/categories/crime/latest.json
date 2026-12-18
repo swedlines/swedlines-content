@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-18T06:01:21+01:00",
+  "generated_at": "2026-12-18T06:30:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b0baaf80e220",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/sonen-som-slog-ihjal-sin-mamma",
+      "guid": "4553bd0e-100f-4001-b26c-f95aa9772e71",
+      "published_at": "2026-12-18T06:30:00+01:00",
+      "fetched_at": "2026-12-18T06:30:53+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Sonen som slog ihjäl sin mamma",
+        "summary": "Utifrån ser det ut att bli en lycklig vecka för familjen. Dottern har gift sig och mammans lägenhet på Kroksbäck är full med tillresta släktingar. Men den 30-årige sonen har isolerat sig. Dagen efter bröllopet är han våldsam och förvirrad. Han känner inte igen sina familjemedlemmar.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "The son who killed his mother",
+        "summary": "On the surface, it looks set to be a happy week for the family. The daughter has married, and the mother's flat in Kroksbäck is full of visiting relatives. But the 30-year-old son has isolated himself. The day after the wedding, he is violent and confused. He does not recognise his family members."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T06:30:57+01:00"
+      }
+    },
     {
       "id": "d6f006386432",
       "schema_version": 1,
@@ -5328,33 +5354,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T12:45:36+01:00"
-      }
-    },
-    {
-      "id": "dc6d6d9c467f",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/podcasts/episode/412497",
-      "guid": "https://www.aftonbladet.se/podcasts/episode/412497?utm_medium=rss",
-      "published_at": "2026-12-15T10:14:37+01:00",
-      "fetched_at": "2026-12-15T10:15:44+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/d27171c2-4125-3d83-b1b7-8e7285d5dc92?format=auto&s=af47b5dfe6743c2332eee516ee821fe6e1a62921&w=1000",
-      "sv": {
-        "title": "Rättegången mot Vilma Andersson – Dag 4: Vittnena",
-        "summary": "Hördes i rättegången mot Vilma Andersson",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trial of Vilma Andersson – Day 4: The witnesses",
-        "summary": "Heard in the trial of Vilma Andersson"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T12:45:45+01:00"
       }
     }
   ]
