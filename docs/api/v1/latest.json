@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-18T23:16:09+01:00",
+  "generated_at": "2026-12-18T23:30:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "983eed626d90",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=71f5e857-8d65-499e-900a-0b55054c9b67",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=71f5e857-8d65-499e-900a-0b55054c9b67",
+      "published_at": "2026-12-18T23:19:48+01:00",
+      "fetched_at": "2026-12-18T23:30:47+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trump planerar möte med Kim Jong-Un",
+        "summary": "”Bra relation”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump plans meeting with Kim Jong-Un",
+        "summary": "\"Good relationship\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T23:30:52+01:00"
+      }
+    },
+    {
+      "id": "7f5b1df734b3",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9368515",
+      "guid": "rss:sr.se/article/9368515",
+      "published_at": "2026-12-18T23:15:00+01:00",
+      "fetched_at": "2026-12-18T23:30:44+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Brandmän döms för att ha startat bränder – 138 döda",
+        "summary": "I Chile har en domstol dömt sju brandmän till fängelse i upp till 38 år för att ha startat bränder som orsakade 138 människors död, det rapporterar AFP. Bränderna rasade i kuststaden Viña del Mar i februari 2024.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Firefighters convicted of starting fires – 138 dead",
+        "summary": "In Chile, a court has sentenced seven firefighters to up to 38 years in prison for starting fires that caused the deaths of 138 people, AFP reports. The fires raged in the coastal city of Viña del Mar in February 2024."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T23:30:52+01:00"
+      }
+    },
     {
       "id": "a741de200ae3",
       "schema_version": 1,
@@ -54,6 +106,37 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T23:16:07+01:00"
+      }
+    },
+    {
+      "id": "3d1fbea051ae",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/varlden/mangione-slipper-livstid-far-35-ar.a8da3956-b744-583c-87f7-c63893f70710",
+      "guid": "a8da3956-b744-583c-87f7-c63893f70710",
+      "published_at": "2026-12-18T22:55:38+01:00",
+      "fetched_at": "2026-12-18T23:30:49+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Världen",
+        "Tagg: Luigi Mangione"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/fb8cc945-2577-396e-8a95-1c9f5bb43b5f",
+      "sv": {
+        "title": "Mangione slipper livstid – får 35 år",
+        "summary": "Sköt vd:n på öppen gata",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Mangione avoids life sentence – gets 35 years",
+        "summary": "Shot the CEO on an open street"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T23:30:52+01:00"
       }
     },
     {
@@ -5305,86 +5388,6 @@
       "en": {
         "title": "Diesel oil in the sea at Vinga – municipalities alerted",
         "summary": "To coastal municipalities around Göteborg: Be prepared"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T15:01:07+01:00"
-      }
-    },
-    {
-      "id": "73731f5811ac",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sport/ett-scoutingrad-mff-s-losning-pa-problemet",
-      "guid": "5c0d53a5-5aac-4b8f-b3e5-f90cae2a2167",
-      "published_at": "2026-12-18T14:58:57+01:00",
-      "fetched_at": "2026-12-18T15:01:00+01:00",
-      "category": "sports",
-      "image_url": "https://static.bonniernews.se/ba/9f5f1fd1-bd5d-4dce-847e-dc7ee5a33605.jpeg?width=600",
-      "sv": {
-        "title": "Ett scoutingråd – MFF:s lösning på problemet",
-        "summary": "Nyligen gick MFF och chefsscouten Jeffrey Aubynn skilda vägar. En ny lösning är på plats. Det blir ett scoutingråd som leds av sportchefen Philip Berglund.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "A scouting council – MFF's solution to the problem",
-        "summary": "Recently MFF and chief scout Jeffrey Aubynn parted ways. A new solution is in place. There will be a scouting council led by sporting director Philip Berglund."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T15:01:07+01:00"
-      }
-    },
-    {
-      "id": "0fb729b5b739",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/debatt/gor-battre-halsa-till-sveriges-nasta-konkurrensfordel",
-      "guid": "5bf3ce13-a290-48e9-837b-dc49e3df2436",
-      "published_at": "2026-12-18T14:57:53+01:00",
-      "fetched_at": "2026-12-18T15:16:06+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/c7c61e4c-44ed-4200-944c-0bbae2c1439b.jpeg?width=600",
-      "sv": {
-        "title": "Gör bättre hälsa till Sveriges nästa konkurrensfördel",
-        "summary": "Den regering som lyckas förena snabbare patientnytta med uthållig finansiering och starkare konkurrenskraft kan göra Sverige till ett internationellt föredöme, skriver företrädare för det tysk-svenska näringslivet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Making better health Sweden's next competitive advantage",
-        "summary": "The government that succeeds in combining faster patient benefit with sustainable financing and stronger competitiveness can make Sweden an international model, write representatives of the German-Swedish business community."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T15:16:11+01:00"
-      }
-    },
-    {
-      "id": "e29e8ab428ed",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/personalkris-pa-medicinkliniken-i-skelleftea-ingen-far-semester-under-jul",
-      "guid": "https://www.svt.se/nyheter/lokalt/vasterbotten/personalkris-pa-medicinkliniken-i-skelleftea-ingen-far-semester-under-jul",
-      "published_at": "2026-12-18T14:56:45+01:00",
-      "fetched_at": "2026-12-18T15:00:54+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Personalkris på Medicinkliniken i Skellefteå – ingen får semester under jul",
-        "summary": "Personalkrisen på Medicinkliniken i Skellefteå fortsätter. Ingen i personalen får semester – varken över jul, nyår eller trettonhelgen. – Det är väldigt tråkigt att det ska behöva vara så här, säger Jenny Olsson, ordförande för Vårdförbundet i Västerbotten.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Staff crisis at the Medicine Clinic in Skellefteå – no one gets holiday over Christmas",
-        "summary": "The staff crisis at the Medicine Clinic in Skellefteå continues. No one on the staff gets holiday – neither over Christmas, New Year's nor Epiphany. \"It is very sad that it has to be like this,\" says Jenny Olsson, chair of the Swedish Association of Health Professionals in Västerbotten."
       },
       "translation": {
         "status": "done",
