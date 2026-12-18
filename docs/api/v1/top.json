@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:31:08+01:00",
+  "generated_at": "2026-12-18T14:46:00+01:00",
   "count": 30,
   "stories": [
     {
@@ -363,13 +363,13 @@
       "sources": [
         "sr",
         "svt",
+        "svd",
         "aftonbladet",
         "expressen",
-        "svd",
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-18T13:57:00+01:00",
-      "last_published_at": "2026-12-18T14:15:53+01:00",
+      "last_published_at": "2026-12-18T14:40:05+01:00",
       "lead": {
         "id": "afd9662b4cde",
         "schema_version": 1,
@@ -397,6 +397,18 @@
         }
       },
       "items": [
+        {
+          "id": "582a400a2a50",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/liam-nebel-haktas-for-terroristbrott",
+          "published_at": "2026-12-18T14:40:05+01:00",
+          "sv": {
+            "title": "Liam Nebel häktas för terroristbrott"
+          },
+          "en": {
+            "title": "Liam Nebel remanded in custody for terrorist offences"
+          }
+        },
         {
           "id": "b172cabf88d2",
           "source": "sydsvenskan",
@@ -440,6 +452,18 @@
           "published_at": "2026-12-18T14:03:34+01:00",
           "sv": {
             "title": "Häktas för terroristbrott efter Fagerstadådet"
+          },
+          "en": {
+            "title": "Remanded for terrorist offences after the Fagersta attack"
+          }
+        },
+        {
+          "id": "47bdf9ad48aa",
+          "source": "svd",
+          "url": "https://www.svd.se/a/1v7Wze/fagerstadadet-haktad-for-terroristbrott",
+          "published_at": "2026-12-18T14:03:34+01:00",
+          "sv": {
+            "title": "Häktas för terrorbrott efter Fagerstadådet"
           },
           "en": {
             "title": "Remanded for terrorist offences after the Fagersta attack"
@@ -1771,6 +1795,158 @@
       ]
     },
     {
+      "id": "3fd54f3ae2d0",
+      "source_count": 3,
+      "sources": [
+        "sydsvenskan",
+        "dn",
+        "svd"
+      ],
+      "first_published_at": "2026-12-18T06:00:00+01:00",
+      "last_published_at": "2026-12-18T14:30:00+01:00",
+      "lead": {
+        "id": "3fd54f3ae2d0",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/kultur/den-alskade-lysande-spel-av-javier-bardem-i-dramat-om-en-far-och-dotter",
+        "guid": "7fe573d1-557c-41f4-8e76-1db41a9a76d7",
+        "published_at": "2026-12-18T06:00:00+01:00",
+        "fetched_at": "2026-12-18T06:01:05+01:00",
+        "category": "culture",
+        "image_url": "https://static.bonniernews.se/ba/5c6e8bab-95ba-47a0-8ab2-6d041687342e.jpeg?width=600",
+        "sv": {
+          "title": "”Den älskade” Lysande spel av Javier Bardem i dramat om en far och dotter",
+          "summary": "Den spanska filmen har samma tema som norska succén ”Sentimental value”.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "“The Beloved” Javier Bardem shines in drama about a father and daughter",
+          "summary": "The Spanish film has the same theme as the Norwegian hit “Sentimental Value”."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T06:01:12+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "049943e12748",
+          "source": "svd",
+          "url": "https://www.svd.se/a/ezPJmQ/masterligt-bardem-har-sallan-varit-battre",
+          "published_at": "2026-12-18T14:30:00+01:00",
+          "sv": {
+            "title": "Mästerligt – Bardem har sällan varit bättre"
+          },
+          "en": {
+            "title": "Masterful – Bardem has rarely been better"
+          }
+        },
+        {
+          "id": "ad841982131c",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/javier-bardems-alfahanne-forsoker-charma-besvikn-dottern-med-en-filmroll",
+          "published_at": "2026-12-18T07:00:00+01:00",
+          "sv": {
+            "title": "Javier Bardems alfahanne försöker charma besvikn dottern med en filmroll"
+          },
+          "en": {
+            "title": "Javier Bardem's alpha male tries to charm disappointed daughter with a film role"
+          }
+        },
+        {
+          "id": "3fd54f3ae2d0",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/kultur/den-alskade-lysande-spel-av-javier-bardem-i-dramat-om-en-far-och-dotter",
+          "published_at": "2026-12-18T06:00:00+01:00",
+          "sv": {
+            "title": "”Den älskade” Lysande spel av Javier Bardem i dramat om en far och dotter"
+          },
+          "en": {
+            "title": "“The Beloved” Javier Bardem shines in drama about a father and daughter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "32c81347ff75",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svt",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-18T13:45:12+01:00",
+      "last_published_at": "2026-12-18T13:57:31+01:00",
+      "lead": {
+        "id": "32c81347ff75",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/R1yKQ2/18-arig-svensk-gripen-i-spanien-for-grova-brott",
+        "guid": "https://www.aftonbladet.se/nyheter/a/R1yKQ2/18-arig-svensk-gripen-i-spanien-for-grova-brott?utm_medium=rss",
+        "published_at": "2026-12-18T13:45:12+01:00",
+        "fetched_at": "2026-12-18T14:00:54+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/983ed944-f86d-3a06-9372-876c86a7060d?format=auto&s=a010c49aa1a6a82a38b9a38875bab0e45525c67d&w=1000",
+        "sv": {
+          "title": "18-årig svensk gripen i Spanien för grova brott",
+          "summary": "En 18-årig svensk man som har varit internationellt efterlyst har gripits i Fuengirola i Spanien.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "18-year-old Swede arrested in Spain for serious crimes",
+          "summary": "An 18-year-old Swedish man who has been internationally wanted has been arrested in Fuengirola in Spain."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T14:01:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "561b163aba4e",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/18-arig-svensk-gripen-i-spanien-for-grova-brott",
+          "published_at": "2026-12-18T13:57:31+01:00",
+          "sv": {
+            "title": "18-årig svensk gripen i Spanien för grova brott"
+          },
+          "en": {
+            "title": "18-year-old Swede arrested in Spain for serious crimes"
+          }
+        },
+        {
+          "id": "57daacc6226a",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/jonkoping/svensk-18-aring-gripen-i-spanien-misstankt-for-grova-bedragerier",
+          "published_at": "2026-12-18T13:49:55+01:00",
+          "sv": {
+            "title": "Svensk 18-åring gripen i Spanien misstänkt för grova bedrägerier"
+          },
+          "en": {
+            "title": "Swedish 18-year-old arrested in Spain on suspicion of aggravated fraud"
+          }
+        },
+        {
+          "id": "32c81347ff75",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R1yKQ2/18-arig-svensk-gripen-i-spanien-for-grova-brott",
+          "published_at": "2026-12-18T13:45:12+01:00",
+          "sv": {
+            "title": "18-årig svensk gripen i Spanien för grova brott"
+          },
+          "en": {
+            "title": "18-year-old Swede arrested in Spain for serious crimes"
+          }
+        }
+      ]
+    },
+    {
       "id": "3a6cb5bfe348",
       "source_count": 3,
       "sources": [
@@ -2519,69 +2695,6 @@
       ]
     },
     {
-      "id": "32c81347ff75",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-18T13:45:12+01:00",
-      "last_published_at": "2026-12-18T13:57:31+01:00",
-      "lead": {
-        "id": "32c81347ff75",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/R1yKQ2/18-arig-svensk-gripen-i-spanien-for-grova-brott",
-        "guid": "https://www.aftonbladet.se/nyheter/a/R1yKQ2/18-arig-svensk-gripen-i-spanien-for-grova-brott?utm_medium=rss",
-        "published_at": "2026-12-18T13:45:12+01:00",
-        "fetched_at": "2026-12-18T14:00:54+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/983ed944-f86d-3a06-9372-876c86a7060d?format=auto&s=a010c49aa1a6a82a38b9a38875bab0e45525c67d&w=1000",
-        "sv": {
-          "title": "18-årig svensk gripen i Spanien för grova brott",
-          "summary": "En 18-årig svensk man som har varit internationellt efterlyst har gripits i Fuengirola i Spanien.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "18-year-old Swede arrested in Spain for serious crimes",
-          "summary": "An 18-year-old Swedish man who has been internationally wanted has been arrested in Fuengirola in Spain."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T14:01:03+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "561b163aba4e",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/18-arig-svensk-gripen-i-spanien-for-grova-brott",
-          "published_at": "2026-12-18T13:57:31+01:00",
-          "sv": {
-            "title": "18-årig svensk gripen i Spanien för grova brott"
-          },
-          "en": {
-            "title": "18-year-old Swede arrested in Spain for serious crimes"
-          }
-        },
-        {
-          "id": "32c81347ff75",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/R1yKQ2/18-arig-svensk-gripen-i-spanien-for-grova-brott",
-          "published_at": "2026-12-18T13:45:12+01:00",
-          "sv": {
-            "title": "18-årig svensk gripen i Spanien för grova brott"
-          },
-          "en": {
-            "title": "18-year-old Swede arrested in Spain for serious crimes"
-          }
-        }
-      ]
-    },
-    {
       "id": "3a3b303de9f6",
       "source_count": 2,
       "sources": [
@@ -2766,69 +2879,6 @@
           },
           "en": {
             "title": "Over 200 pupils absent after wave of stomach bug"
-          }
-        }
-      ]
-    },
-    {
-      "id": "4b4ca58cae6e",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-18T12:05:06+01:00",
-      "last_published_at": "2026-12-18T12:08:17+01:00",
-      "lead": {
-        "id": "4b4ca58cae6e",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/j3zkQq/danmark-koper-luftvarn-i-miljardaffar",
-        "guid": "https://www.aftonbladet.se/nyheter/a/j3zkQq/danmark-koper-luftvarn-i-miljardaffar?utm_medium=rss",
-        "published_at": "2026-12-18T12:05:06+01:00",
-        "fetched_at": "2026-12-18T12:15:39+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/cf3ad48b-c1c9-369a-bda8-0bdc73c74212?format=auto&s=301949806ee581d88f79de11c52e752d91c39362&w=1000",
-        "sv": {
-          "title": "Danmark köper luftvärn i miljardaffär",
-          "summary": "Danmark köper ett fransk-italienskt luftvärnssystem för motsvarande drygt 12 miljarder svenska…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Denmark buys air defence in billion deal",
-          "summary": "Denmark is buying a Franco-Italian air defence system for the equivalent of just over SEK 12 billion…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T12:15:53+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "7d994b552d81",
-          "source": "di",
-          "url": "https://www.di.se/live/danmark-koper-luftvarn-i-miljardaffar",
-          "published_at": "2026-12-18T12:08:17+01:00",
-          "sv": {
-            "title": "Danmark köper luftvärn i miljardaffär"
-          },
-          "en": {
-            "title": "Denmark buys air defence in billion-dollar deal"
-          }
-        },
-        {
-          "id": "4b4ca58cae6e",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/j3zkQq/danmark-koper-luftvarn-i-miljardaffar",
-          "published_at": "2026-12-18T12:05:06+01:00",
-          "sv": {
-            "title": "Danmark köper luftvärn i miljardaffär"
-          },
-          "en": {
-            "title": "Denmark buys air defence in billion deal"
           }
         }
       ]
