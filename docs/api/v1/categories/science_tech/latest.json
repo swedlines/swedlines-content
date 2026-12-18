@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-18T05:45:50+01:00",
+  "generated_at": "2026-12-18T06:15:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "34dd5bd625db",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/O4c9PGSwL0L37MZcznGAQ/myndigheten-larmar-sannolikt-med-stoerre-angrepp",
+      "guid": "O4c9PGSwL0L37MZcznGAQ",
+      "published_at": "2026-12-18T06:10:21+01:00",
+      "fetched_at": "2026-12-18T06:15:41+01:00",
+      "category": "science_tech",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Myndigheten larmar: Sannolikt med större angrepp",
+        "summary": "De senaste två veckorna har 241 dataintrång där personuppgifter läckt rapporterats till Integritetsskyddsmyndigheten. Coop, Akademibokhandeln och Ryanair hör till de företag vars kunder drabbats. Förklaringen stavas artificiell intelligens.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Authority warns: Larger attacks likely",
+        "summary": "In the past two weeks, 241 data breaks exposing personal data have been reported to the Swedish Authority for Privacy Protection. Coop, Akademibokhandeln and Ryanair are among the companies whose customers have been affected. The explanation is artificial intelligence."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T06:15:47+01:00"
+      }
+    },
     {
       "id": "3c7b5596c269",
       "schema_version": 1,
@@ -5371,40 +5400,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-04T06:31:15+01:00"
-      }
-    },
-    {
-      "id": "f44887fd973e",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/goteborg/efter-kommunens-vadjan-google-maps-andrar.353aa4b7-ee29-5a07-8cf3-831642bd95b2",
-      "guid": "353aa4b7-ee29-5a07-8cf3-831642bd95b2",
-      "published_at": "2026-12-04T05:48:08+01:00",
-      "fetched_at": "2026-12-04T06:15:50+01:00",
-      "category": "science_tech",
-      "feed_categories": [
-        "Göteborg",
-        "Tagg: Samhällsredaktionen",
-        "Tagg: Trafikverket",
-        "Tagg: Trafik",
-        "Tagg: Google"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/4f5df63b-5096-3849-bd9c-e6f77c63e7ae",
-      "sv": {
-        "title": "Googles svar efter kaoset kopplat till Lundbytunneln",
-        "summary": "Bidrog till trafikkaos på Hisingen – nu svarar teknikjätten.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Google’s response after the chaos linked to the Lundbytunneln",
-        "summary": "Contributed to traffic chaos on Hisingen – now the tech giant responds."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-04T06:16:06+01:00"
       }
     }
   ]
