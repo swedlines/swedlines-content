@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:45:48+01:00",
+  "generated_at": "2026-12-18T02:15:56+01:00",
   "count": 30,
   "stories": [
     {
@@ -1590,6 +1590,81 @@
       ]
     },
     {
+      "id": "bb17d3c5a7ac",
+      "source_count": 3,
+      "sources": [
+        "svt",
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-17T20:25:37+01:00",
+      "last_published_at": "2026-12-18T02:04:41+01:00",
+      "lead": {
+        "id": "bb17d3c5a7ac",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/utrikes/de-har-lagt-ut-mycket-sjominor-har-i-hormuzsundet",
+        "guid": "https://www.svt.se/nyheter/utrikes/de-har-lagt-ut-mycket-sjominor-har-i-hormuzsundet",
+        "published_at": "2026-12-17T20:25:37+01:00",
+        "fetched_at": "2026-12-17T20:30:49+01:00",
+        "category": "world",
+        "sv": {
+          "title": "”De har lagt ut mycket sjöminor här i Hormuzsundet”",
+          "summary": "USA fortsätter att blockera iranska skepp och Iran försöker kontrollera övriga fartyg i sundet. Nu hoppas den iranska befolkningen på att kriget ska ta slut.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "\"They have laid many sea mines here in the Strait of Hormuz\"",
+          "summary": "The US continues to blockade Iranian ships and Iran is trying to control other vessels in the strait. Now the Iranian population hopes the war will end."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T20:31:00+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "52ac89b7de06",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/qORkq0/iran-tankrar-exploderade-i-hormuz",
+          "published_at": "2026-12-18T02:04:41+01:00",
+          "sv": {
+            "title": "Iran: Tankrar exploderade i Hormuz"
+          },
+          "en": {
+            "title": "Iran: Oil tankers exploded in Hormuz"
+          }
+        },
+        {
+          "id": "460612efb18c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/53nj51/iran-tankrar-exploderade-i-hormuz",
+          "published_at": "2026-12-18T02:04:41+01:00",
+          "sv": {
+            "title": "Iran: Tankrar exploderade i Hormuz"
+          },
+          "en": {
+            "title": "Iran: Oil tankers exploded in Hormuz"
+          }
+        },
+        {
+          "id": "bb17d3c5a7ac",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/de-har-lagt-ut-mycket-sjominor-har-i-hormuzsundet",
+          "published_at": "2026-12-17T20:25:37+01:00",
+          "sv": {
+            "title": "”De har lagt ut mycket sjöminor här i Hormuzsundet”"
+          },
+          "en": {
+            "title": "\"They have laid many sea mines here in the Strait of Hormuz\""
+          }
+        }
+      ]
+    },
+    {
       "id": "ef668b19b3e5",
       "source_count": 3,
       "sources": [
@@ -2875,81 +2950,6 @@
           },
           "en": {
             "title": "Reports: Deleted files may shed light on Liam Nebel's motive"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1404f28e4059",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sr"
-      ],
-      "first_published_at": "2026-12-17T14:24:07+01:00",
-      "last_published_at": "2026-12-17T15:20:00+01:00",
-      "lead": {
-        "id": "1404f28e4059",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/ecb-skruvar-upp-rantan-energichocken-mer-ihallande",
-        "guid": "c7178b6d-4028-46d9-8009-fe9242a0a35e",
-        "published_at": "2026-12-17T14:24:07+01:00",
-        "fetched_at": "2026-12-17T14:31:07+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/7dc7da3a-7513-4b35-a823-4686f1e8810b.jpeg?width=600",
-        "sv": {
-          "title": "ECB skruvar upp räntan: ”Energichocken mer ihållande”",
-          "summary": "Europeiska centralbanken höjer som väntat räntan. ”Energichocken som började i mars har visat sig vara mer ihållande under de senaste månaderna”, skriver ECB – som nu höjer sin inflationsprognos för nästa år.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "ECB turns up rates: \"Energy shock more persistent\"",
-          "summary": "The European Central Bank is raising rates as expected. \"The energy shock that began in March has proven more persistent in recent months\", writes the ECB – which is now raising its inflation forecast for next year."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T14:31:16+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "b92e37e3dae2",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9367195",
-          "published_at": "2026-12-17T15:20:00+01:00",
-          "sv": {
-            "title": "ECB höjer styrräntan för tredje gången i år"
-          },
-          "en": {
-            "title": "ECB raises key rate for third time this year"
-          }
-        },
-        {
-          "id": "9aeed62cfd96",
-          "source": "di",
-          "url": "https://www.di.se/ditv/nyheter/ecb-hojer-rantan-lagarde-haller-presstraff",
-          "published_at": "2026-12-17T14:40:00+01:00",
-          "sv": {
-            "title": "ECB höjer räntan - Lagarde håller pressträff"
-          },
-          "en": {
-            "title": "ECB raises rates - Lagarde holds press conference"
-          }
-        },
-        {
-          "id": "1404f28e4059",
-          "source": "di",
-          "url": "https://www.di.se/live/ecb-skruvar-upp-rantan-energichocken-mer-ihallande",
-          "published_at": "2026-12-17T14:24:07+01:00",
-          "sv": {
-            "title": "ECB skruvar upp räntan: ”Energichocken mer ihållande”"
-          },
-          "en": {
-            "title": "ECB turns up rates: \"Energy shock more persistent\""
           }
         }
       ]
