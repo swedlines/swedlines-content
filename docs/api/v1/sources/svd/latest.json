@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-18T12:15:57+01:00",
+  "generated_at": "2026-12-18T13:01:09+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c1f5d459067c",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81305",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81305&utm_medium=rss",
+      "published_at": "2026-12-18T12:53:27+01:00",
+      "fetched_at": "2026-12-18T13:00:53+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Polisen utsatt för cyberattack"
+      },
+      "en": {
+        "title": "Police hit by cyberattack"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T13:01:02+01:00"
+      }
+    },
     {
       "id": "e3771f239d7a",
       "schema_version": 1,
@@ -5186,32 +5209,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T21:15:53+01:00"
-      }
-    },
-    {
-      "id": "84da7463a2fc",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/6Pk91L/rysk-robotattack-mot-kiev-explosioner",
-      "guid": "https://www.svd.se/a/6Pk91L/rysk-robotattack-mot-kiev-explosioner?utm_medium=rss",
-      "published_at": "2026-12-15T20:50:10+01:00",
-      "fetched_at": "2026-12-15T21:01:04+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Rysk robotattack mot Kiev: ”Explosioner”",
-        "summary": "Ryssland har attackerat Ukrainas huvudstad med ballistiska robotar, uppger stadens borgmästare…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Russian robot attack on Kyiv: \"Explosions\"",
-        "summary": "Russia has attacked Ukraine's capital with ballistic missiles, according to the city's mayor…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T21:01:11+01:00"
       }
     }
   ]
