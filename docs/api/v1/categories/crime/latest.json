@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-18T22:01:02+01:00",
+  "generated_at": "2026-12-18T22:15:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ee959d320e19",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/6N213ESgBwvhvsmq4wirjD/mangione-beraettelsen-att-jag-skulle-vara-hjaelte-aer-bakvaend",
+      "guid": "6N213ESgBwvhvsmq4wirjD",
+      "published_at": "2026-12-18T22:06:01+01:00",
+      "fetched_at": "2026-12-18T22:15:43+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Utrikesnyheter"
+      ],
+      "sv": {
+        "title": "Mangione ångerfull i rätten: ”Jag vill återigen be om ursäkt”",
+        "summary": "28-årige Luigi Mangione står åtalad i såväl federal som delstatlig domstol för att ha skjutit det amerikanska försäkringsbolaget United Healthcares vd Brian Thompson till döds på Manhattan i december 2024. På fredagen, drygt två år efter händelsen, väntas domen falla i federal domstol.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Mangione remorseful in court: \"I want to once again apologise\"",
+        "summary": "28-year-old Luigi Mangione is charged in both federal and state court with having shot and killed Brian Thompson, CEO of the US health insurer United Healthcare, in Manhattan in December 2024. On Friday, just over two years after the incident, the verdict is expected to be delivered in federal court."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T22:15:49+01:00"
+      }
+    },
     {
       "id": "b6e7bea74efa",
       "schema_version": 1,
@@ -5300,33 +5329,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T15:15:45+01:00"
-      }
-    },
-    {
-      "id": "41b6792f945a",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/kvinna-som-dodade-sin-bebis-doms-till-vard",
-      "guid": "49f06a23-5243-4a05-94d6-9a835a7f860f",
-      "published_at": "2026-12-16T14:23:38+01:00",
-      "fetched_at": "2026-12-16T14:31:00+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/2f1cae50-6486-41af-b083-35e9161306bb.jpg?width=600",
-      "sv": {
-        "title": "Kvinna som dödade sin bebis döms till vård",
-        "summary": "En kvinna i Mora döms för mord efter att ha bragt sitt eget spädbarn om livet i somras. Hon döms till rättspsykiatrisk vård, rapporterar SVT Dalarna.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Woman who killed her baby sentenced to care",
-        "summary": "A woman in Mora is convicted of murder after killing her own infant this summer. She is sentenced to forensic psychiatric care, SVT Dalarna reports."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T14:31:16+01:00"
       }
     }
   ]

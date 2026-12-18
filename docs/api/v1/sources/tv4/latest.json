@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-18T22:01:02+01:00",
+  "generated_at": "2026-12-18T22:15:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ee959d320e19",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/6N213ESgBwvhvsmq4wirjD/mangione-beraettelsen-att-jag-skulle-vara-hjaelte-aer-bakvaend",
+      "guid": "6N213ESgBwvhvsmq4wirjD",
+      "published_at": "2026-12-18T22:06:01+01:00",
+      "fetched_at": "2026-12-18T22:15:43+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Utrikesnyheter"
+      ],
+      "sv": {
+        "title": "Mangione ångerfull i rätten: ”Jag vill återigen be om ursäkt”",
+        "summary": "28-årige Luigi Mangione står åtalad i såväl federal som delstatlig domstol för att ha skjutit det amerikanska försäkringsbolaget United Healthcares vd Brian Thompson till döds på Manhattan i december 2024. På fredagen, drygt två år efter händelsen, väntas domen falla i federal domstol.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Mangione remorseful in court: \"I want to once again apologise\"",
+        "summary": "28-year-old Luigi Mangione is charged in both federal and state court with having shot and killed Brian Thompson, CEO of the US health insurer United Healthcare, in Manhattan in December 2024. On Friday, just over two years after the incident, the verdict is expected to be delivered in federal court."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T22:15:49+01:00"
+      }
+    },
     {
       "id": "c07fd168b2ee",
       "schema_version": 1,
@@ -5753,35 +5782,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T20:01:30+01:00"
-      }
-    },
-    {
-      "id": "c0d763ec439f",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/4f2rRrx3VhtknZktOiS0uP/sa-mycket-knarkar-stockholmarna",
-      "guid": "4f2rRrx3VhtknZktOiS0uP",
-      "published_at": "2026-12-10T19:41:00+01:00",
-      "fetched_at": "2026-12-10T19:45:49+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Så mycket knarkar stockholmarna",
-        "summary": "Stockholms stad har sedan fyra år tillbaka mätt avloppsvatten för att kartlägga droganvändningen i staden. Avloppsvattnet har analyserats för bland annat kokain, cannabis, amfetamin, ecstasy, tramadol och klormetkatinon, även kallat kristall.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "This is how much Stockholmers take drugs",
-        "summary": "For four years, the City of Stockholm has measured wastewater to map drug use in the city. The wastewater has been analysed for, among other things, cocaine, cannabis, amphetamine, ecstasy, tramadol and clormetkatinone, also known as crystal."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T19:45:58+01:00"
       }
     }
   ]

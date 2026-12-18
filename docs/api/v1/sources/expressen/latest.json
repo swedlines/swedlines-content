@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-18T20:45:50+01:00",
+  "generated_at": "2026-12-18T22:15:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ab5075c5edb0",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/ukrainsk-attack-mot-ryska-oljan",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/ukrainsk-attack-mot-ryska-oljan",
+      "published_at": "2026-12-18T22:09:17+01:00",
+      "fetched_at": "2026-12-18T22:15:43+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Attackerar Putins olja",
+        "summary": "Ukrainas nya drönaranfall",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Attacks on Putin's oil",
+        "summary": "Ukraine's new drone strikes"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T22:15:49+01:00"
+      }
+    },
     {
       "id": "5f0866b3c109",
       "schema_version": 1,
@@ -5165,32 +5191,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T12:45:45+01:00"
-      }
-    },
-    {
-      "id": "44b4f1c56945",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/ekonomi/tech/apple-skjuter-upp-kritiserad-funktion",
-      "guid": "https://www.expressen.se/ekonomi/tech/apple-skjuter-upp-kritiserad-funktion/",
-      "published_at": "2026-12-15T10:02:29+01:00",
-      "fetched_at": "2026-12-15T10:15:44+01:00",
-      "category": "science_tech",
-      "sv": {
-        "title": "Apple skjuter upp kritiserad funktion",
-        "summary": "Apple Watch-funktionerna som gör att klockan lyssnar på ljudet i omgivningen försenas. Apple vill ”förfina” dem.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Apple postpones criticised feature",
-        "summary": "Apple Watch features that let the watch listen to ambient sound are being delayed. Apple wants to “refine” them."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T12:46:09+01:00"
       }
     }
   ]
