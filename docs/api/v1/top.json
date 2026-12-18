@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:01:18+01:00",
+  "generated_at": "2026-12-18T16:31:19+01:00",
   "count": 30,
   "stories": [
     {
@@ -2692,6 +2692,69 @@
       ]
     },
     {
+      "id": "16d4334af1b5",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-18T16:14:42+01:00",
+      "last_published_at": "2026-12-18T16:18:58+01:00",
+      "lead": {
+        "id": "16d4334af1b5",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/dJmGlO/tonarsflicka-haktas-efter-skjutning-i-gavle",
+        "guid": "https://www.aftonbladet.se/nyheter/a/dJmGlO/tonarsflicka-haktas-efter-skjutning-i-gavle?utm_medium=rss",
+        "published_at": "2026-12-18T16:14:42+01:00",
+        "fetched_at": "2026-12-18T16:15:46+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/99ccc012-90b8-380c-9ef5-c5f311bb6859?format=auto&s=5551066a50a836b32d8768079894846fb33fe177&w=1000",
+        "sv": {
+          "title": "Tonårsflicka häktas efter skjutning i Gävle",
+          "summary": "En 16-årig flicka häktas misstänkt för medhjälp till mordförsök, rapporterar Gefle Dagblad.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Teenage girl remanded in custody after shooting in Gävle",
+          "summary": "A 16-year-old girl is remanded in custody on suspicion of accessory to attempted murder, Gefle Dagblad reports."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T16:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c75193eb384c",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=173c288a-e40e-4103-a770-a742775bd0e5",
+          "published_at": "2026-12-18T16:18:58+01:00",
+          "sv": {
+            "title": "Tonårsflicka häktas efter skjutning i Gävle"
+          },
+          "en": {
+            "title": "Teenage girl remanded in custody after shooting in Gävle"
+          }
+        },
+        {
+          "id": "16d4334af1b5",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJmGlO/tonarsflicka-haktas-efter-skjutning-i-gavle",
+          "published_at": "2026-12-18T16:14:42+01:00",
+          "sv": {
+            "title": "Tonårsflicka häktas efter skjutning i Gävle"
+          },
+          "en": {
+            "title": "Teenage girl remanded in custody after shooting in Gävle"
+          }
+        }
+      ]
+    },
+    {
       "id": "ebd16876cb0d",
       "source_count": 2,
       "sources": [
@@ -2877,69 +2940,6 @@
           },
           "en": {
             "title": "Ayman Ali, 22, sentenced for the bus murder in Tyresö"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3a3b303de9f6",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-18T11:05:49+01:00",
-      "last_published_at": "2026-12-18T12:56:35+01:00",
-      "lead": {
-        "id": "3a3b303de9f6",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/utbrett-fusk-under-black-week",
-        "guid": "135df718-c87d-4066-96f1-a73306433d61",
-        "published_at": "2026-12-18T11:05:49+01:00",
-        "fetched_at": "2026-12-18T11:15:56+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/19900b3b-00f5-4d5d-b00a-c4219a31fa51.jpeg?width=600",
-        "sv": {
-          "title": "Utbrett fusk under Black Week",
-          "summary": "Ungefär 30 procent av företagen som Konsumentverket granskade under Black Week bröt mot prisinformationslagen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Widespread cheating during Black Week",
-          "summary": "About 30 percent of the companies that the Swedish Consumer Agency inspected during Black Week breached the price information act."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T11:16:10+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f5101e7dc6cc",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/granskning-utbrett-fusk-under-black-week",
-          "published_at": "2026-12-18T12:56:35+01:00",
-          "sv": {
-            "title": "Granskning: Utbrett fusk under Black Week"
-          },
-          "en": {
-            "title": "Investigation: Widespread cheating during Black Week"
-          }
-        },
-        {
-          "id": "3a3b303de9f6",
-          "source": "di",
-          "url": "https://www.di.se/live/utbrett-fusk-under-black-week",
-          "published_at": "2026-12-18T11:05:49+01:00",
-          "sv": {
-            "title": "Utbrett fusk under Black Week"
-          },
-          "en": {
-            "title": "Widespread cheating during Black Week"
           }
         }
       ]
