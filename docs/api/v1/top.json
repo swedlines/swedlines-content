@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:01:08+01:00",
+  "generated_at": "2026-12-18T14:16:26+01:00",
   "count": 30,
   "stories": [
     {
@@ -183,17 +183,18 @@
     },
     {
       "id": "ea8b2d29dff4",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "di",
         "svt",
         "svd",
         "sydsvenskan",
         "expressen",
-        "sr"
+        "sr",
+        "dn"
       ],
       "first_published_at": "2026-12-18T11:13:39+01:00",
-      "last_published_at": "2026-12-18T13:46:53+01:00",
+      "last_published_at": "2026-12-18T14:13:41+01:00",
       "lead": {
         "id": "ea8b2d29dff4",
         "schema_version": 1,
@@ -222,6 +223,30 @@
         }
       },
       "items": [
+        {
+          "id": "d840a3c51290",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/l-toppen-staten-ska-inte-aga-stegra",
+          "published_at": "2026-12-18T14:13:41+01:00",
+          "sv": {
+            "title": "L-toppen: Staten ska inte äga Stegra"
+          },
+          "en": {
+            "title": "Liberal leader: State should not own Stegra"
+          }
+        },
+        {
+          "id": "569fb62dcbfe",
+          "source": "dn",
+          "url": "https://www.dn.se/ekonomi/uppgifter-staten-kan-bli-delagare-i-stegra",
+          "published_at": "2026-12-18T14:11:35+01:00",
+          "sv": {
+            "title": "Uppgifter: Staten kan bli delägare i Stegra"
+          },
+          "en": {
+            "title": "Reports: State could become co-owner of Stegra"
+          }
+        },
         {
           "id": "3f043b3689ac",
           "source": "di",
@@ -316,6 +341,120 @@
           },
           "en": {
             "title": "Sources to Di: State to become new major owner of Stegra"
+          }
+        }
+      ]
+    },
+    {
+      "id": "afd9662b4cde",
+      "source_count": 6,
+      "sources": [
+        "sr",
+        "svt",
+        "aftonbladet",
+        "expressen",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-18T13:57:00+01:00",
+      "last_published_at": "2026-12-18T14:15:53+01:00",
+      "lead": {
+        "id": "afd9662b4cde",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9368093",
+        "guid": "rss:sr.se/article/9368093",
+        "published_at": "2026-12-18T13:57:00+01:00",
+        "fetched_at": "2026-12-18T14:00:52+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Nebel häktas misstänkt för terroristbrott",
+          "summary": "Liam Nebel, den 18-åring som misstänks för skolattacken i fagersta, har nu häktats misstänkt för terrorbrott. Han är sedan tidigare häktad för attacken.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Nebel remanded in custody on suspicion of terrorist offences",
+          "summary": "Liam Nebel, the 18-year-old suspected of the school attack in Fagersta, has now been remanded in custody on suspicion of terrorist offences. He was already remanded in custody for the attack."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T14:01:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b172cabf88d2",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/fagerstadadet-haktad-for-terroristbrott",
+          "published_at": "2026-12-18T14:15:53+01:00",
+          "sv": {
+            "title": "Häktas för terroristbrott efter Fagerstadådet"
+          },
+          "en": {
+            "title": "Remanded for terrorist offences after the Fagersta attack"
+          }
+        },
+        {
+          "id": "4baf94599f25",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81310",
+          "published_at": "2026-12-18T14:07:54+01:00",
+          "sv": {
+            "title": "Häktas misstänkt för terrorbrott – efter Fagerstadådet"
+          },
+          "en": {
+            "title": "Remanded on suspicion of terrorist offences – after the Fagersta attack"
+          }
+        },
+        {
+          "id": "6a505212c456",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=23f53900-e863-4964-acc6-f2e770ddd162",
+          "published_at": "2026-12-18T14:07:43+01:00",
+          "sv": {
+            "title": "Liam Nebel häktas för terrorbrott"
+          },
+          "en": {
+            "title": "Liam Nebel remanded for terrorist offences"
+          }
+        },
+        {
+          "id": "491329c27b03",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/M51d2J/fagerstadadet-haktad-for-terroristbrott",
+          "published_at": "2026-12-18T14:03:34+01:00",
+          "sv": {
+            "title": "Häktas för terroristbrott efter Fagerstadådet"
+          },
+          "en": {
+            "title": "Remanded for terrorist offences after the Fagersta attack"
+          }
+        },
+        {
+          "id": "fac3f7e4325e",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/liam-nebel-haktas-misstankt-for-terroristbrott",
+          "published_at": "2026-12-18T14:03:32+01:00",
+          "sv": {
+            "title": "Liam Nebel häktas misstänkt för terroristbrott"
+          },
+          "en": {
+            "title": "Liam Nebel remanded on suspicion of terrorist offences"
+          }
+        },
+        {
+          "id": "afd9662b4cde",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368093",
+          "published_at": "2026-12-18T13:57:00+01:00",
+          "sv": {
+            "title": "Nebel häktas misstänkt för terroristbrott"
+          },
+          "en": {
+            "title": "Nebel remanded in custody on suspicion of terrorist offences"
           }
         }
       ]
@@ -1045,6 +1184,95 @@
           },
           "en": {
             "title": "Youngest, most expensive and best – she wins the Diamantbollen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "63c96fcf63c5",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "expressen",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-18T14:04:04+01:00",
+      "last_published_at": "2026-12-18T14:14:30+01:00",
+      "lead": {
+        "id": "63c96fcf63c5",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/Pvy02z/18-aring-mordades-pa-bussen-flera-doms",
+        "guid": "https://www.aftonbladet.se/nyheter/a/Pvy02z/18-aring-mordades-pa-bussen-flera-doms?utm_medium=rss",
+        "published_at": "2026-12-18T14:04:04+01:00",
+        "fetched_at": "2026-12-18T14:16:05+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/7bfcf408-c417-3148-80be-9d8ff3577d4f?format=auto&s=47afb4a8722b71de65bdf15b3a83e8320285dcca&w=1000",
+        "sv": {
+          "title": "Mördades på bussen – skytt döms till livstid",
+          "summary": "Den 18-årige mannen hade just gått på bussen utanför skolan när en man klev ombord och sköt honom i…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Murdered on the bus – shooter sentenced to life",
+          "summary": "The 18-year-old had just boarded the bus outside the school when a man got on and shot him in…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T14:16:20+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6efc45e7e92d",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/mordades-pa-bussen-skytt-doms-till-livstid",
+          "published_at": "2026-12-18T14:14:30+01:00",
+          "sv": {
+            "title": "Mördades på bussen – skytt döms till livstid"
+          },
+          "en": {
+            "title": "Murdered on the bus – shooter sentenced to life"
+          }
+        },
+        {
+          "id": "4dd09a1e58a7",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=4343d671-3c4b-4e31-8966-f07945bfada4",
+          "published_at": "2026-12-18T14:06:10+01:00",
+          "sv": {
+            "title": "Livstid för bussmordet"
+          },
+          "en": {
+            "title": "Life sentence for the bus murder"
+          }
+        },
+        {
+          "id": "886375d99c21",
+          "source": "svd",
+          "url": "https://www.svd.se/a/mM1zn4/18-aring-mordades-pa-bussen-flera-doms",
+          "published_at": "2026-12-18T14:04:04+01:00",
+          "sv": {
+            "title": "Mördades på bussen – skytt döms till livstid"
+          },
+          "en": {
+            "title": "Murdered on the bus – shooter sentenced to life"
+          }
+        },
+        {
+          "id": "63c96fcf63c5",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Pvy02z/18-aring-mordades-pa-bussen-flera-doms",
+          "published_at": "2026-12-18T14:04:04+01:00",
+          "sv": {
+            "title": "Mördades på bussen – skytt döms till livstid"
+          },
+          "en": {
+            "title": "Murdered on the bus – shooter sentenced to life"
           }
         }
       ]
@@ -2189,6 +2417,71 @@
       ]
     },
     {
+      "id": "1e798a506892",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "svd"
+      ],
+      "first_published_at": "2026-12-18T14:02:40+01:00",
+      "last_published_at": "2026-12-18T14:04:14+01:00",
+      "lead": {
+        "id": "1e798a506892",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/14yVuEhl1JTYUzsf8tTgU2/ayman-ali-22-doems-foer-bussmordet-i-tyresoe",
+        "guid": "14yVuEhl1JTYUzsf8tTgU2",
+        "published_at": "2026-12-18T14:02:40+01:00",
+        "fetched_at": "2026-12-18T14:16:05+01:00",
+        "category": "crime",
+        "feed_categories": [
+          "Inrikes"
+        ],
+        "sv": {
+          "title": "Ayman Ali, 22, döms för bussmordet i Tyresö",
+          "summary": "Ghaith var inte måltavlan, enligt åklagaren. Han var bara på väg hem från skolan med bussen på eftermiddagen den 25 mars i år. – Han var alltid den roligaste människan i rummet. Den snällaste. Jätteomtänksam person.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Ayman Ali, 22, sentenced for the bus murder in Tyresö",
+          "summary": "Ghaith was not the target, according to the prosecutor. He was just on his way home from school on the bus in the afternoon of 25 March this year. – He was always the funniest person in the room. The kindest. A very thoughtful person."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T14:16:20+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "34cee93faa1f",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81309",
+          "published_at": "2026-12-18T14:04:14+01:00",
+          "sv": {
+            "title": "Döms till livstid efter bussmordet i Tyresö"
+          },
+          "en": {
+            "title": "Sentenced to life after the bus murder in Tyresö"
+          }
+        },
+        {
+          "id": "1e798a506892",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/14yVuEhl1JTYUzsf8tTgU2/ayman-ali-22-doems-foer-bussmordet-i-tyresoe",
+          "published_at": "2026-12-18T14:02:40+01:00",
+          "sv": {
+            "title": "Ayman Ali, 22, döms för bussmordet i Tyresö"
+          },
+          "en": {
+            "title": "Ayman Ali, 22, sentenced for the bus murder in Tyresö"
+          }
+        }
+      ]
+    },
+    {
       "id": "32c81347ff75",
       "source_count": 2,
       "sources": [
@@ -2499,212 +2792,6 @@
           },
           "en": {
             "title": "Denmark buys air defence in billion deal"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7639014455c0",
-      "source_count": 2,
-      "sources": [
-        "gp",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-18T05:52:13+01:00",
-      "last_published_at": "2026-12-18T11:58:08+01:00",
-      "lead": {
-        "id": "7639014455c0",
-        "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/nyheter/goteborg/nu-monterar-kustbevakningen-kulsprutor-har-ovar-de-utanfor-goteborg.476a83ac-17cc-5756-a8f0-7150f9677ea7",
-        "guid": "476a83ac-17cc-5756-a8f0-7150f9677ea7",
-        "published_at": "2026-12-18T05:52:13+01:00",
-        "fetched_at": "2026-12-18T06:30:53+01:00",
-        "category": "sweden",
-        "feed_categories": [
-          "Göteborg",
-          "Tagg: Göteborg",
-          "Tagg: Vapen",
-          "Tagg: Myndigheter",
-          "Tagg: Försvarsmakten",
-          "Tagg: Samhällsredaktionen",
-          "Tagg: Kustbevakningen, KBV"
-        ],
-        "image_url": "https://vcdn.polarismedia.no/ae7de8e0-ea33-3cfd-ac9e-6ef678ec4113",
-        "sv": {
-          "title": "Kustbevakningen rustar fartyg – med kulsprutor",
-          "summary": "Åtta av Kustbevakningens fartyg ska få kulsprutor för att kunna dra sig ur eskalerande situationer. Här övar de utanför Göteborg.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Coast Guard arms vessels – with machine guns",
-          "summary": "Eight of the Coast Guard's vessels are to be fitted with machine guns so they can withdraw from escalating situations. Here they train off Göteborg."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T06:30:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "bdd092e0a58b",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/5LcOMwhdr4RA9RQPT1h5Fz/kustbevakningen-bevaepnar-fartyg-med-kulsprutor-sjaelvskydd",
-          "published_at": "2026-12-18T11:58:08+01:00",
-          "sv": {
-            "title": "Kustbevakningen beväpnar fartyg med kulsprutor: ”Självskydd”"
-          },
-          "en": {
-            "title": "Coast Guard arms ships with machine guns: “Self-defence”"
-          }
-        },
-        {
-          "id": "7639014455c0",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/nu-monterar-kustbevakningen-kulsprutor-har-ovar-de-utanfor-goteborg.476a83ac-17cc-5756-a8f0-7150f9677ea7",
-          "published_at": "2026-12-18T05:52:13+01:00",
-          "sv": {
-            "title": "Kustbevakningen rustar fartyg – med kulsprutor"
-          },
-          "en": {
-            "title": "Coast Guard arms vessels – with machine guns"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a862d22f7061",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-18T09:45:31+01:00",
-      "last_published_at": "2026-12-18T11:52:20+01:00",
-      "lead": {
-        "id": "a862d22f7061",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81294",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81294&utm_medium=rss",
-        "published_at": "2026-12-18T09:45:31+01:00",
-        "fetched_at": "2026-12-18T10:00:55+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Tidigare minister KU-anmäls efter SvD:s granskning"
-        },
-        "en": {
-          "title": "Former minister reported to the Constitutional Committee after SvD investigation"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T10:01:03+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e8115716d5a4",
-          "source": "svd",
-          "url": "https://www.svd.se/a/2v3qzy/s-anmaler-den-tidigare-utrikesministern-till-ku",
-          "published_at": "2026-12-18T11:52:20+01:00",
-          "sv": {
-            "title": "S anmäler den tidigare utrikesministern till KU"
-          },
-          "en": {
-            "title": "S reports former foreign minister to KU"
-          }
-        },
-        {
-          "id": "cd038021668d",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5f559410-b1f4-4137-8119-a53248b1a417",
-          "published_at": "2026-12-18T09:51:27+01:00",
-          "sv": {
-            "title": "S anmäler ex-ministern"
-          },
-          "en": {
-            "title": "The Social Democrats report former minister"
-          }
-        },
-        {
-          "id": "a862d22f7061",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81294",
-          "published_at": "2026-12-18T09:45:31+01:00",
-          "sv": {
-            "title": "Tidigare minister KU-anmäls efter SvD:s granskning"
-          },
-          "en": {
-            "title": "Former minister reported to the Constitutional Committee after SvD investigation"
-          }
-        }
-      ]
-    },
-    {
-      "id": "8ac2a04c3724",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-18T10:37:56+01:00",
-      "last_published_at": "2026-12-18T10:42:29+01:00",
-      "lead": {
-        "id": "8ac2a04c3724",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/Oy3WV3/japan-storsatsar-pa-forsvaret",
-        "guid": "https://www.aftonbladet.se/nyheter/a/Oy3WV3/japan-storsatsar-pa-forsvaret?utm_medium=rss",
-        "published_at": "2026-12-18T10:37:56+01:00",
-        "fetched_at": "2026-12-18T10:45:42+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/e1e9b6c3-eda1-3cea-8a3b-dbd45671b6be?format=auto&s=fea4beda68aeb853f33708096ba694578aeff2bd&w=1000",
-        "sv": {
-          "title": "Japan storsatsar på försvaret",
-          "summary": "Japan skärper sin nationella säkerhetsstrategi, uppger regeringen i ett uttalande på fredagen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Japan invests heavily in defence",
-          "summary": "Japan is tightening its national security strategy, the government says in a statement on Friday."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T10:45:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a66f658a1856",
-          "source": "di",
-          "url": "https://www.di.se/live/japan-storsatsar-pa-forsvaret",
-          "published_at": "2026-12-18T10:42:29+01:00",
-          "sv": {
-            "title": "Japan storsatsar på försvaret"
-          },
-          "en": {
-            "title": "Japan goes big on defence"
-          }
-        },
-        {
-          "id": "8ac2a04c3724",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Oy3WV3/japan-storsatsar-pa-forsvaret",
-          "published_at": "2026-12-18T10:37:56+01:00",
-          "sv": {
-            "title": "Japan storsatsar på försvaret"
-          },
-          "en": {
-            "title": "Japan invests heavily in defence"
           }
         }
       ]
