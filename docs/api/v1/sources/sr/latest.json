@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-18T21:15:52+01:00",
+  "generated_at": "2026-12-18T22:30:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bb6d918e5128",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9368463",
+      "guid": "rss:sr.se/article/9368463",
+      "published_at": "2026-12-18T22:27:00+01:00",
+      "fetched_at": "2026-12-18T22:30:43+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Luigi Mangione döms till över 35 års fängelse",
+        "summary": "Luigi Mangione döms till över 35 års fängelse av en federal domstol i New York. Det efter dödsskjutningen av sjukförsäkrings-vd:n Brian Thompson i december 2024. Dagens rättegång gällde inte själva mordet i sig utan att Luigi Mangione stalkat Brian Thompson vilket ledde till hans död.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Luigi Mangione sentenced to more than 35 years in prison",
+        "summary": "Luigi Mangione is sentenced to more than 35 years in prison by a federal court in New York. This follows the fatal shooting of health insurance CEO Brian Thompson in December 2024. Today's trial did not concern the murder itself but that Luigi Mangione stalked Brian Thompson, which led to his death."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T22:30:49+01:00"
+      }
+    },
     {
       "id": "b30dd268c7ac",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T16:45:51+01:00"
-      }
-    },
-    {
-      "id": "9567f540e595",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9361563",
-      "guid": "rss:sr.se/article/9361563",
-      "published_at": "2026-12-12T15:57:00+01:00",
-      "fetched_at": "2026-12-12T16:01:12+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Vittnet i Baric: Människor sprang ut på gatorna i panik",
-        "summary": "Minst 11 människor har dött och 1 600 personer skadats i en serie explosioner vid en sprängämnesfabrik utanför Serbiens huvudstad Belgrad. Hela samhället Baric där fabriken ligger har evakuerats.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Witness in Baric: People ran into the streets in panic",
-        "summary": "At least 11 people have died and 1,600 have been injured in a series of explosions at an explosives factory outside Serbia's capital Belgrade. The entire town of Baric, where the factory is located, has been evacuated."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T16:01:21+01:00"
       }
     }
   ]
