@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-18T19:16:17+01:00",
+  "generated_at": "2026-12-18T20:16:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d052935ff21b",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/utrikes/ukraina-iran-gaza-ai-okar-tempot-i-krig",
+      "guid": "https://www.svt.se/nyheter/utrikes/ukraina-iran-gaza-ai-okar-tempot-i-krig",
+      "published_at": "2026-12-18T20:05:37+01:00",
+      "fetched_at": "2026-12-18T20:15:45+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Ukraina, Iran, Gaza: AI ökar tempot i krig",
+        "summary": "AI har blivit ett allt viktigare inslag i krigen i Ukraina, Gaza och Iran. Nu efterlyses tydligare regler för hur artificiell intelligens används på slagfältet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Ukraine, Iran, Gaza: AI speeds up war",
+        "summary": "AI has become an increasingly important element in the wars in Ukraine, Gaza and Iran. Clearer rules are now being called for on how artificial intelligence is used on the battlefield."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T20:15:55+01:00"
+      }
+    },
     {
       "id": "378482559b6e",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T09:45:52+01:00"
-      }
-    },
-    {
-      "id": "dcc62588f11e",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/nya-sjukdomsfall-pa-ssab-trots-att-arbetsplatsen-ar-stangd",
-      "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/nya-sjukdomsfall-pa-ssab-trots-att-arbetsplatsen-ar-stangd",
-      "published_at": "2026-12-13T13:12:53+01:00",
-      "fetched_at": "2026-12-13T13:30:58+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Nya sjukdomsfall på SSAB – trots att arbetsplatsen är stängd",
-        "summary": "I lördags fick ytterligare fyra arbetare vid det nya stålverksbygget på SSAB i Luleå sjukdomssymtom. Det bekräftar SSAB för SVT. Arbetsplatsen stängdes nyligen på grund av tidigare sjukdomsfall.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "New cases of illness at SSAB – even though the workplace is closed",
-        "summary": "On Saturday, four more workers at the new steelworks construction site at SSAB in Luleå developed symptoms of illness. SSAB confirmed this to SVT. The workplace was recently closed due to earlier cases of illness."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T13:31:05+01:00"
       }
     }
   ]
