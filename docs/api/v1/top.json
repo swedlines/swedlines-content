@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:31:03+01:00",
+  "generated_at": "2026-12-18T12:45:53+01:00",
   "count": 29,
   "stories": [
     {
@@ -1116,6 +1116,81 @@
       ]
     },
     {
+      "id": "3a6cb5bfe348",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "gp",
+        "dn"
+      ],
+      "first_published_at": "2026-12-18T09:40:46+01:00",
+      "last_published_at": "2026-12-18T12:42:26+01:00",
+      "lead": {
+        "id": "3a6cb5bfe348",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/expert-sa-ska-du-tanka-infor-trippelsmockan-i-jul",
+        "guid": "https://www.expressen.se/nyheter/sverige/expert-sa-ska-du-tanka-infor-trippelsmockan-i-jul/",
+        "published_at": "2026-12-18T09:40:46+01:00",
+        "fetched_at": "2026-12-18T09:45:47+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Expert: Så ska du tänka inför trippelsmockan i jul",
+          "summary": "Snart är julen här – tillsammans med en trippelsmocka av virus. Experten Björn Olsen berättar hur man ska tänka inför storhelgen. – Köp julkappar i tid, det är mycket listigare, säger han.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Expert: How to prepare for the triple virus threat this Christmas",
+          "summary": "Christmas is almost here – along with a triple threat of viruses. Expert Björn Olsen explains how to prepare for the holidays. \"Buy Christmas presents in time, it's much smarter,\" he says."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T09:45:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0fffd0a32602",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/trippla-smittor-chatta-med-magnus-gisslen",
+          "published_at": "2026-12-18T12:42:26+01:00",
+          "sv": {
+            "title": "Trippla smittor – chatta med Magnus Gisslén"
+          },
+          "en": {
+            "title": "Triple infections – chat with Magnus Gisslén"
+          }
+        },
+        {
+          "id": "83ac67be6b39",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/sverige/stall-dina-fragor-om-trippelsmittan-infor-jul.f705157c-ab2b-5962-b57b-297272accb05",
+          "published_at": "2026-12-18T10:53:11+01:00",
+          "sv": {
+            "title": "Fråga Gisslén – om trippelsmittan i jul"
+          },
+          "en": {
+            "title": "Ask Gisslén – about the triple infection in winter"
+          }
+        },
+        {
+          "id": "3a6cb5bfe348",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/expert-sa-ska-du-tanka-infor-trippelsmockan-i-jul",
+          "published_at": "2026-12-18T09:40:46+01:00",
+          "sv": {
+            "title": "Expert: Så ska du tänka inför trippelsmockan i jul"
+          },
+          "en": {
+            "title": "Expert: How to prepare for the triple virus threat this Christmas"
+          }
+        }
+      ]
+    },
+    {
       "id": "4cc1de3a8b14",
       "source_count": 3,
       "sources": [
@@ -2001,68 +2076,6 @@
           },
           "en": {
             "title": "Former minister reported to the Constitutional Committee after SvD investigation"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3a6cb5bfe348",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "gp"
-      ],
-      "first_published_at": "2026-12-18T09:40:46+01:00",
-      "last_published_at": "2026-12-18T10:53:11+01:00",
-      "lead": {
-        "id": "3a6cb5bfe348",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/sverige/expert-sa-ska-du-tanka-infor-trippelsmockan-i-jul",
-        "guid": "https://www.expressen.se/nyheter/sverige/expert-sa-ska-du-tanka-infor-trippelsmockan-i-jul/",
-        "published_at": "2026-12-18T09:40:46+01:00",
-        "fetched_at": "2026-12-18T09:45:47+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Expert: Så ska du tänka inför trippelsmockan i jul",
-          "summary": "Snart är julen här – tillsammans med en trippelsmocka av virus. Experten Björn Olsen berättar hur man ska tänka inför storhelgen. – Köp julkappar i tid, det är mycket listigare, säger han.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Expert: How to prepare for the triple virus threat this Christmas",
-          "summary": "Christmas is almost here – along with a triple threat of viruses. Expert Björn Olsen explains how to prepare for the holidays. \"Buy Christmas presents in time, it's much smarter,\" he says."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T09:45:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "83ac67be6b39",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/sverige/stall-dina-fragor-om-trippelsmittan-infor-jul.f705157c-ab2b-5962-b57b-297272accb05",
-          "published_at": "2026-12-18T10:53:11+01:00",
-          "sv": {
-            "title": "Fråga Gisslén – om trippelsmittan i jul"
-          },
-          "en": {
-            "title": "Ask Gisslén – about the triple infection in winter"
-          }
-        },
-        {
-          "id": "3a6cb5bfe348",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/expert-sa-ska-du-tanka-infor-trippelsmockan-i-jul",
-          "published_at": "2026-12-18T09:40:46+01:00",
-          "sv": {
-            "title": "Expert: Så ska du tänka inför trippelsmockan i jul"
-          },
-          "en": {
-            "title": "Expert: How to prepare for the triple virus threat this Christmas"
           }
         }
       ]
