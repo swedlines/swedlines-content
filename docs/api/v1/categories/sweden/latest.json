@@ -1,7 +1,72 @@
 {
-  "generated_at": "2026-12-18T17:16:16+01:00",
+  "generated_at": "2026-12-18T17:31:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b8d0b4badf3b",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=dd7e7e67-be1d-4cc0-9c57-9f21839352d3",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=dd7e7e67-be1d-4cc0-9c57-9f21839352d3",
+      "published_at": "2026-12-18T17:21:21+01:00",
+      "fetched_at": "2026-12-18T17:30:54+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Tåg krockat med träd",
+        "summary": "Stopp i flera timmar",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Train collides with tree",
+        "summary": "Stoppage for several hours"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T17:31:01+01:00"
+      }
+    },
+    {
+      "id": "3e1f0d2b57dd",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/sa-ska-du-tanka-i-jultrafiken.fd5fbdc8-83ab-5fa3-a500-fa31f78910f2",
+      "guid": "fd5fbdc8-83ab-5fa3-a500-fa31f78910f2",
+      "published_at": "2026-12-18T17:13:21+01:00",
+      "fetched_at": "2026-12-18T17:30:55+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Göteborg",
+        "Tagg: breaking-GP",
+        "Tagg: Trafik",
+        "Tagg: Trafikverket",
+        "Tagg: Olyckor",
+        "Tagg: Halka",
+        "Tagg: Järnvägar",
+        "Tagg: Snöröjning",
+        "Tagg: Tågtrafik",
+        "Tagg: Väder"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/44575246-cd45-39bb-bee6-18eeab2e1a85",
+      "sv": {
+        "title": "Trafikverket: Så ska du tänka i jultrafiken",
+        "summary": "Vägarna du ska välja • Motsägelsefulla rådet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Transport Administration: This is how to think about holiday traffic",
+        "summary": "The roads you should choose • Contradictory advice."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T17:31:01+01:00"
+      }
+    },
     {
       "id": "20ab08826c3b",
       "schema_version": 1,
@@ -5406,59 +5471,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T19:01:11+01:00"
-      }
-    },
-    {
-      "id": "a1f08535ada7",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/sormland/totalstopp-pa-e20-utanfor-eskilstuna",
-      "guid": "https://www.svt.se/nyheter/lokalt/sormland/totalstopp-pa-e20-utanfor-eskilstuna",
-      "published_at": "2026-12-15T18:48:48+01:00",
-      "fetched_at": "2026-12-15T19:01:00+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Stopp på E20 utanför Eskilstuna",
-        "summary": "En singelolycka har inträffat på E20 utanför Eskilstuna och vägen är just nu avstängd mellan trafikplats Gröndal och trafikplats Folkesta.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Stoppage on E20 outside Eskilstuna",
-        "summary": "A single-vehicle accident has occurred on the E20 outside Eskilstuna and the road is currently closed between the Gröndal and Folkesta junctions."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T19:01:11+01:00"
-      }
-    },
-    {
-      "id": "76050b4d1752",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/frystorkat-for-miljoner-ska-matta-i-kris",
-      "guid": "471ee5e6-1939-4046-873e-c8625736a35c",
-      "published_at": "2026-12-15T18:43:09+01:00",
-      "fetched_at": "2026-12-15T18:45:40+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/c57e0e3a-bc45-48df-b202-ff92012bea9c.jpg?width=600",
-      "sv": {
-        "title": "Frystorkat för miljoner ska mätta i kris",
-        "summary": "Som en del i att öka beredskapen har Livsmedelsverket köpt in frystorkad mat som håller i 25 år. Den ska lagras i norra Sverige för att finnas till hands i händelse av kris eller krig.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Freeze-dried food for millions to feed in crisis",
-        "summary": "As part of efforts to increase preparedness, the Food Agency has bought freeze-dried food that keeps for 25 years. It will be stored in northern Sweden to be on hand in the event of crisis or war."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T18:45:45+01:00"
       }
     }
   ]
