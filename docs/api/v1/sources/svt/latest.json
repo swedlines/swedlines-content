@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-18T20:45:50+01:00",
+  "generated_at": "2026-12-18T22:45:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b5697e3cde9a",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york",
+      "guid": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york",
+      "published_at": "2026-12-18T22:28:03+01:00",
+      "fetched_at": "2026-12-18T22:45:39+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Luigi Mangione döms för mord på vd i New York",
+        "summary": "Luigi Mangione döms till över 35 års fängelse efter mordet på United Healthcares vd Brian Thompson, rapporterar CNN.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Luigi Mangione convicted of murdering CEO in New York",
+        "summary": "Luigi Mangione is sentenced to over 35 years in prison for the murder of United Healthcare CEO Brian Thompson, reports CNN."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-18T22:45:48+01:00"
+      }
+    },
     {
       "id": "acee2b3efcf5",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-13T16:45:47+01:00"
-      }
-    },
-    {
-      "id": "f52b10592e54",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/skane/tre-katter-doda-efter-brand-i-eslov",
-      "guid": "https://www.svt.se/nyheter/lokalt/skane/tre-katter-doda-efter-brand-i-eslov",
-      "published_at": "2026-12-13T15:53:37+01:00",
-      "fetched_at": "2026-12-13T16:01:09+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Tre katter döda efter brand i Eslöv",
-        "summary": "En brand i en högtalare utvecklades till en kraftig lägenhetsbrand i centrala Eslöv. Tre personer har förts till sjukhus efter att ha andats in rök, och tre katter har dött.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Three cats dead after fire in Eslöv",
-        "summary": "A fire in a loudspeaker developed into a severe apartment fire in central Eslöv. Three people have been taken to hospital after inhaling smoke, and three cats have died."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-13T16:01:18+01:00"
       }
     }
   ]
