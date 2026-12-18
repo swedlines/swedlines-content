@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T07:45:55+01:00",
-  "count": 18,
+  "generated_at": "2026-12-18T08:01:03+01:00",
+  "count": 19,
   "stories": [
     {
       "id": "3316783563a3",
@@ -939,6 +939,95 @@
       ]
     },
     {
+      "id": "5bb714d64d98",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan",
+        "di",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-18T07:48:33+01:00",
+      "last_published_at": "2026-12-18T07:57:50+01:00",
+      "lead": {
+        "id": "5bb714d64d98",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/4EzRbo/nya-attacker-mot-krimbron",
+        "guid": "https://www.aftonbladet.se/nyheter/a/4EzRbo/nya-attacker-mot-krimbron?utm_medium=rss",
+        "published_at": "2026-12-18T07:48:33+01:00",
+        "fetched_at": "2026-12-18T08:00:49+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/942a347f-083c-34ec-ab1a-e7e03ab1ce2f?format=auto&s=5146127b17c8273ff981e83f7b6ac6d2fd264c7a&w=1000",
+        "sv": {
+          "title": "Nya attacker mot Krimbron",
+          "summary": "Krimbron utsattes för upprepade attacker av ukrainska styrkor under natten mot fredagen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New attacks on Crimea bridge",
+          "summary": "The Crimea bridge was subjected to repeated attacks by Ukrainian forces during the night to Friday."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T08:00:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7d41e8b93a55",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/2g8ckgXUvLNbYHRvdkPDoI/krimbron-bombad-igen",
+          "published_at": "2026-12-18T07:57:50+01:00",
+          "sv": {
+            "title": "Krimbron bombad – igen"
+          },
+          "en": {
+            "title": "Crimea bridge bombed again"
+          }
+        },
+        {
+          "id": "e3630506a01d",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/nya-attacker-mot-krimbron",
+          "published_at": "2026-12-18T07:56:07+01:00",
+          "sv": {
+            "title": "Nya attacker mot Krimbron"
+          },
+          "en": {
+            "title": "New attacks on Crimea bridge"
+          }
+        },
+        {
+          "id": "419f9546ee38",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/nya-attacker-mot-krimbron",
+          "published_at": "2026-12-18T07:53:27+01:00",
+          "sv": {
+            "title": "Nya attacker mot Krimbron"
+          },
+          "en": {
+            "title": "New attacks on Crimea bridge"
+          }
+        },
+        {
+          "id": "5bb714d64d98",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/4EzRbo/nya-attacker-mot-krimbron",
+          "published_at": "2026-12-18T07:48:33+01:00",
+          "sv": {
+            "title": "Nya attacker mot Krimbron"
+          },
+          "en": {
+            "title": "New attacks on Crimea bridge"
+          }
+        }
+      ]
+    },
+    {
       "id": "149462f99f4d",
       "source_count": 4,
       "sources": [
@@ -1023,6 +1112,93 @@
           },
           "en": {
             "title": "Hacked grocery giant hits farmers – “total catastrophe”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a13d1ee5ba36",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "expressen",
+        "gp"
+      ],
+      "first_published_at": "2026-12-17T19:21:52+01:00",
+      "last_published_at": "2026-12-18T07:44:25+01:00",
+      "lead": {
+        "id": "a13d1ee5ba36",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal",
+        "guid": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal?utm_medium=rss",
+        "published_at": "2026-12-17T19:21:52+01:00",
+        "fetched_at": "2026-12-17T19:30:48+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Brand på äldreboende i Mölndal",
+          "summary": "En person har förts till sjukhus med allvarliga skador i samband med en brand på ett äldreboende i…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Fire at care home in Mölndal",
+          "summary": "One person has been taken to hospital with serious injuries in connection with a fire at a care home in…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-17T19:30:53+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e19793b05f21",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/storgoteborg/aldre-kvinna-dod-efter-brand-pa-aldreboende-i-molndal.d9dbb77a-ed21-5495-bbf3-403f0cd87e93",
+          "published_at": "2026-12-18T07:44:25+01:00",
+          "sv": {
+            "title": "Äldre kvinna död efter brand"
+          },
+          "en": {
+            "title": "Elderly woman dies after fire"
+          }
+        },
+        {
+          "id": "1d3cf6bbb113",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6e26d2f7-f405-49be-aec8-ce2b60edf2a8",
+          "published_at": "2026-12-18T07:29:26+01:00",
+          "sv": {
+            "title": "Äldre kvinna död efter brand på äldreboende"
+          },
+          "en": {
+            "title": "Elderly woman dies after fire at care home"
+          }
+        },
+        {
+          "id": "aff37406fcb3",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b2e2d819-c5fb-4413-8a8d-806e17505bff",
+          "published_at": "2026-12-17T19:32:17+01:00",
+          "sv": {
+            "title": "Brand på äldreboende"
+          },
+          "en": {
+            "title": "Fire at care home"
+          }
+        },
+        {
+          "id": "a13d1ee5ba36",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal",
+          "published_at": "2026-12-17T19:21:52+01:00",
+          "sv": {
+            "title": "Brand på äldreboende i Mölndal"
+          },
+          "en": {
+            "title": "Fire at care home in Mölndal"
           }
         }
       ]
@@ -1496,151 +1672,63 @@
       ]
     },
     {
-      "id": "cd064ea05735",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "dn",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-17T15:54:38+01:00",
-      "last_published_at": "2026-12-17T19:51:58+01:00",
-      "lead": {
-        "id": "cd064ea05735",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/dJmLAB/skanda-flaggan-tillbaka-hos-carl-johan-de-geer",
-        "guid": "https://www.svd.se/a/dJmLAB/skanda-flaggan-tillbaka-hos-carl-johan-de-geer?utm_medium=rss",
-        "published_at": "2026-12-17T15:54:38+01:00",
-        "fetched_at": "2026-12-17T16:01:05+01:00",
-        "category": "culture",
-        "image_url": "https://akamai.vgc.no/v2/images/d7b14957-23f1-3f56-a76d-19511d6a6db3?format=auto&s=6e745eabed375f16ddc46bb5916b0e38060bea85&w=1000",
-        "sv": {
-          "title": "”Skända flaggan” tillbaka hos Carl Johan De Geer",
-          "summary": "För en symbolisk summa har konstnären Carl Johan De Geer fått köpa tillbaka elva av sina beslagtagna…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "“Desecrate the flag” back with Carl Johan De Geer",
-          "summary": "For a symbolic sum, artist Carl Johan De Geer has bought back eleven of his seized…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T16:01:19+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "70197295c65c",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/23CsqcYUSEiRZnLuOPMQi/far-tillbaka-flaggan-efter-59-ar",
-          "published_at": "2026-12-17T19:51:58+01:00",
-          "sv": {
-            "title": "Får tillbaka ”Flaggan” – efter 59 år"
-          },
-          "en": {
-            "title": "Gets back “The Flag” – after 59 years"
-          }
-        },
-        {
-          "id": "588a9ac671ff",
-          "source": "dn",
-          "url": "https://www.dn.se/kultur/har-far-carl-johan-de-geer-tillbaka-skanda-flaggan",
-          "published_at": "2026-12-17T18:36:51+01:00",
-          "sv": {
-            "title": "Här får Carl Johan De Geer tillbaka ”Skända flaggan”"
-          },
-          "en": {
-            "title": "Carl Johan De Geer gets “Skända flaggan” back"
-          }
-        },
-        {
-          "id": "cd064ea05735",
-          "source": "svd",
-          "url": "https://www.svd.se/a/dJmLAB/skanda-flaggan-tillbaka-hos-carl-johan-de-geer",
-          "published_at": "2026-12-17T15:54:38+01:00",
-          "sv": {
-            "title": "”Skända flaggan” tillbaka hos Carl Johan De Geer"
-          },
-          "en": {
-            "title": "“Desecrate the flag” back with Carl Johan De Geer"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a13d1ee5ba36",
+      "id": "7b987ce3f4ea",
       "source_count": 2,
       "sources": [
-        "aftonbladet",
-        "expressen"
+        "expressen",
+        "sr"
       ],
-      "first_published_at": "2026-12-17T19:21:52+01:00",
-      "last_published_at": "2026-12-18T07:29:26+01:00",
+      "first_published_at": "2026-12-18T05:39:37+01:00",
+      "last_published_at": "2026-12-18T07:55:00+01:00",
       "lead": {
-        "id": "a13d1ee5ba36",
+        "id": "7b987ce3f4ea",
         "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal",
-        "guid": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal?utm_medium=rss",
-        "published_at": "2026-12-17T19:21:52+01:00",
-        "fetched_at": "2026-12-17T19:30:48+01:00",
-        "category": "sweden",
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/varlden/elizabeth-holmes-aklagarna-dolde-bevis",
+        "guid": "https://www.expressen.se/nyheter/varlden/elizabeth-holmes-aklagarna-dolde-bevis/",
+        "published_at": "2026-12-18T05:39:37+01:00",
+        "fetched_at": "2026-12-18T05:45:41+01:00",
+        "category": "crime",
         "sv": {
-          "title": "Brand på äldreboende i Mölndal",
-          "summary": "En person har förts till sjukhus med allvarliga skador i samband med en brand på ett äldreboende i…",
+          "title": "Elizabeth Holmes: Åklagarna dolde bevis",
+          "summary": "Den bedrägeridömda Theranos-grundaren Elizabeth Holmes hävdar att åklagarsidan undanhållit bevis som kan rentvå henne.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Fire at care home in Mölndal",
-          "summary": "One person has been taken to hospital with serious injuries in connection with a fire at a care home in…"
+          "title": "Elizabeth Holmes: Prosecutors concealed evidence",
+          "summary": "The fraud-convicted Theranos founder Elizabeth Holmes claims that the prosecution withheld evidence that could clear her."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-17T19:30:53+01:00"
+          "translated_at": "2026-12-18T05:45:48+01:00"
         }
       },
       "items": [
         {
-          "id": "1d3cf6bbb113",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6e26d2f7-f405-49be-aec8-ce2b60edf2a8",
-          "published_at": "2026-12-18T07:29:26+01:00",
+          "id": "53dcf30f7dd4",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9367609",
+          "published_at": "2026-12-18T07:55:00+01:00",
           "sv": {
-            "title": "Äldre kvinna död efter brand på äldreboende"
+            "title": "Elizabeth Holmes: Åklagaren har dolt bevis"
           },
           "en": {
-            "title": "Elderly woman dies after fire at care home"
+            "title": "Elizabeth Holmes: Prosecutor has concealed evidence"
           }
         },
         {
-          "id": "aff37406fcb3",
+          "id": "7b987ce3f4ea",
           "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b2e2d819-c5fb-4413-8a8d-806e17505bff",
-          "published_at": "2026-12-17T19:32:17+01:00",
+          "url": "https://www.expressen.se/nyheter/varlden/elizabeth-holmes-aklagarna-dolde-bevis",
+          "published_at": "2026-12-18T05:39:37+01:00",
           "sv": {
-            "title": "Brand på äldreboende"
+            "title": "Elizabeth Holmes: Åklagarna dolde bevis"
           },
           "en": {
-            "title": "Fire at care home"
-          }
-        },
-        {
-          "id": "a13d1ee5ba36",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/dJmkvO/brand-pa-aldreboende-i-molndal",
-          "published_at": "2026-12-17T19:21:52+01:00",
-          "sv": {
-            "title": "Brand på äldreboende i Mölndal"
-          },
-          "en": {
-            "title": "Fire at care home in Mölndal"
+            "title": "Elizabeth Holmes: Prosecutors concealed evidence"
           }
         }
       ]
