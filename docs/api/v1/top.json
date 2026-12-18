@@ -1,186 +1,7 @@
 {
-  "generated_at": "2026-12-18T23:30:54+01:00",
+  "generated_at": "2026-12-18T23:45:44+01:00",
   "count": 30,
   "stories": [
-    {
-      "id": "2544fff9f792",
-      "source_count": 8,
-      "sources": [
-        "tv4",
-        "expressen",
-        "gp",
-        "aftonbladet",
-        "sydsvenskan",
-        "svt",
-        "svd",
-        "dn"
-      ],
-      "first_published_at": "2026-12-18T10:56:45+01:00",
-      "last_published_at": "2026-12-18T11:45:27+01:00",
-      "lead": {
-        "id": "2544fff9f792",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/58KXKIzZ7dHstl8Cr5bLvL/foerloeste-barn-trots-foerbud-nu-kommer-domen",
-        "guid": "58KXKIzZ7dHstl8Cr5bLvL",
-        "published_at": "2026-12-18T10:56:45+01:00",
-        "fetched_at": "2026-12-18T11:00:51+01:00",
-        "category": "crime",
-        "feed_categories": [
-          "/"
-        ],
-        "sv": {
-          "title": "Förlöste barn trots förbud – nu kommer domen",
-          "summary": "Den tidigare barnmorskan Agneta Bergenheim, 76, fortsatte att hjälpa kvinnor att föda barn i hemmet trots att hon förbjudits att arbeta av Inspektionen för vård och omsorg (Ivo). Nu kommer domen mot henne i Alingsås tingsrätt.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Delivered babies despite ban – verdict now coming",
-          "summary": "Former midwife Agneta Bergenheim, 76, continued to help women give birth at home despite being banned from working by the Health and Social Care Inspectorate (IVO). The verdict against her is now coming in the Alingsås district court."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T11:00:58+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5e740deadf67",
-          "source": "svd",
-          "url": "https://www.svd.se/a/z0r6jb/tidigare-barnmorskan-agneta-bergenheim-domd-for-brott-mot-patientsakerhetslagen",
-          "published_at": "2026-12-18T11:45:27+01:00",
-          "sv": {
-            "title": "Trots förbudet – bistod vid hemförlossningar"
-          },
-          "en": {
-            "title": "Despite ban – assisted home births"
-          }
-        },
-        {
-          "id": "d2f3a7989557",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/hon-fortsatte-med-hemfodslar-trots-forbud-doms",
-          "published_at": "2026-12-18T11:33:50+01:00",
-          "sv": {
-            "title": "Hon fortsatte med hemfödslar trots förbud – döms"
-          },
-          "en": {
-            "title": "She continued with home births despite ban – sentenced"
-          }
-        },
-        {
-          "id": "69c3c67ca48c",
-          "source": "svd",
-          "url": "https://www.svd.se/a/8PBOwG/forloste-trots-forbud-polariserad-debatt",
-          "published_at": "2026-12-18T11:21:01+01:00",
-          "sv": {
-            "title": "Förlöste trots förbud – polariserad debatt"
-          },
-          "en": {
-            "title": "Delivered babies despite ban – polarised debate"
-          }
-        },
-        {
-          "id": "3f826493bb22",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/53nWVE/forloste-trots-forbud-polariserad-debatt",
-          "published_at": "2026-12-18T11:21:01+01:00",
-          "sv": {
-            "title": "Förlöste trots förbud – polariserad debatt"
-          },
-          "en": {
-            "title": "Delivered babies despite ban – polarised debate"
-          }
-        },
-        {
-          "id": "5e9b897c0dcd",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vast/barnmorskan-agneta-bergenheim-doms-for-brott-mot-patientsakerhetslagen",
-          "published_at": "2026-12-18T11:07:16+01:00",
-          "sv": {
-            "title": "Barnmorskan Agneta Bergenheim döms för brott mot patientsäkerhetslagen"
-          },
-          "en": {
-            "title": "Midwife Agneta Bergenheim convicted of breaching the Patient Safety Act"
-          }
-        },
-        {
-          "id": "cf98cc549fdd",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/tidigare-barnmorska-doms-for-hemforlossning",
-          "published_at": "2026-12-18T11:07:01+01:00",
-          "sv": {
-            "title": "Tidigare barnmorska döms för hemförlossning"
-          },
-          "en": {
-            "title": "Former midwife convicted of home birth"
-          }
-        },
-        {
-          "id": "fe819083b2f7",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/4EzRgq/barnmorskan-doms-i-alingsas-tingsratt",
-          "published_at": "2026-12-18T11:05:41+01:00",
-          "sv": {
-            "title": "Tidigare barnmorskan Agneta Bergenheim döms"
-          },
-          "en": {
-            "title": "Former midwife Agneta Bergenheim convicted"
-          }
-        },
-        {
-          "id": "6168db77d087",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/z0r6Wr/tidigare-barnmorska-doms-for-hemforlossning",
-          "published_at": "2026-12-18T11:05:26+01:00",
-          "sv": {
-            "title": "Tidigare barnmorska döms för hemförlossning"
-          },
-          "en": {
-            "title": "Former midwife convicted of home birth"
-          }
-        },
-        {
-          "id": "97cf755711e2",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/vastsverige/barnmorskan-agneta-bergenheim-falls.32bfc068-350c-5e03-b005-7bb1160b1f67",
-          "published_at": "2026-12-18T11:04:56+01:00",
-          "sv": {
-            "title": "Barnmorskan Agneta Bergenheim döms för brott"
-          },
-          "en": {
-            "title": "Midwife Agneta Bergenheim sentenced for crimes"
-          }
-        },
-        {
-          "id": "03e898048060",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/barnmorskan-agneta-bergenheim-atalad-nu-kommer-domen",
-          "published_at": "2026-12-18T10:57:48+01:00",
-          "sv": {
-            "title": "Barnmorskan Agneta Bergenheim åtalad – nu kommer domen"
-          },
-          "en": {
-            "title": "Midwife Agneta Bergenheim charged – verdict now coming"
-          }
-        },
-        {
-          "id": "2544fff9f792",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/58KXKIzZ7dHstl8Cr5bLvL/foerloeste-barn-trots-foerbud-nu-kommer-domen",
-          "published_at": "2026-12-18T10:56:45+01:00",
-          "sv": {
-            "title": "Förlöste barn trots förbud – nu kommer domen"
-          },
-          "en": {
-            "title": "Delivered babies despite ban – verdict now coming"
-          }
-        }
-      ]
-    },
     {
       "id": "ea8b2d29dff4",
       "source_count": 7,
@@ -2938,6 +2759,68 @@
           },
           "en": {
             "title": "New wave of aggravated crypto robberies in Sweden"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3b72404a6f79",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "svd"
+      ],
+      "first_published_at": "2026-12-18T15:17:18+01:00",
+      "last_published_at": "2026-12-18T18:16:32+01:00",
+      "lead": {
+        "id": "3b72404a6f79",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/sormland/rattegangen-mot-frida-karlssons-stalker-gors-om-olyckligt",
+        "guid": "https://www.svt.se/nyheter/lokalt/sormland/rattegangen-mot-frida-karlssons-stalker-gors-om-olyckligt",
+        "published_at": "2026-12-18T15:17:18+01:00",
+        "fetched_at": "2026-12-18T15:30:44+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Rättegången mot Frida Karlssons stalker görs om: ”Olyckligt”",
+          "summary": "Den pågående rättegången mot skidstjärnan Frida Karlssons stalker ställs in och kommer att tas om. Det meddelar Eskilstuna tingsrätt. – Det är olyckligt att den pågående förhandlingen behöver ställas in, men det är viktigt att tingsrätten får ett fullständigt underlag, säger Olof Zachrisson, rådman.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Retrial ordered in trial against Frida Karlsson's stalker: \"Unfortunate\"",
+          "summary": "The ongoing trial against ski star Frida Karlsson's stalker is being cancelled and will be retried. Eskilstuna district court announced this. – It is unfortunate that the ongoing proceedings must be cancelled, but it is important that the district court gets a complete basis, says Olof Zachrisson, judge."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-18T15:30:53+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4d46ff526d1a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Qrx89W/rattegangen-mot-stalkern-tas-om",
+          "published_at": "2026-12-18T18:16:32+01:00",
+          "sv": {
+            "title": "Rättegången mot stalkern tas om"
+          },
+          "en": {
+            "title": "Trial against the stalker to be retried"
+          }
+        },
+        {
+          "id": "3b72404a6f79",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/sormland/rattegangen-mot-frida-karlssons-stalker-gors-om-olyckligt",
+          "published_at": "2026-12-18T15:17:18+01:00",
+          "sv": {
+            "title": "Rättegången mot Frida Karlssons stalker görs om: ”Olyckligt”"
+          },
+          "en": {
+            "title": "Retrial ordered in trial against Frida Karlsson's stalker: \"Unfortunate\""
           }
         }
       ]
