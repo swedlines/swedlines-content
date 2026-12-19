@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-19T07:01:16+01:00",
+  "generated_at": "2026-12-19T07:15:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8c1f32a75efc",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/politik/mohamsson-l-vill-se-samarbete-med-sd",
+      "guid": "https://www.expressen.se/nyheter/politik/mohamsson-l-vill-se-samarbete-med-sd/",
+      "published_at": "2026-12-19T07:13:30+01:00",
+      "fetched_at": "2026-12-19T07:15:43+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Mohamsson (L) vill se samarbete med SD",
+        "summary": "Den nya regeringen ska samarbeta med ”alla partier”. Enligt Simona Mohamsson (L) är det uppenbara valet att vända sig till SD. – Jag tycker att vi ska samarbeta med det parti som står oss närmast, säger hon i Ekots lördagsintervju.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Mohamsson (L) wants cooperation with SD",
+        "summary": "The new government is to cooperate with \"all parties\". According to Simona Mohamsson (L), the obvious choice is to turn to the SD. – I think we should cooperate with the party closest to us, she says in Ekot's Saturday interview."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T07:15:47+01:00"
+      }
+    },
     {
       "id": "f038b372155d",
       "schema_version": 1,
@@ -5293,43 +5319,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T13:31:00+01:00"
-      }
-    },
-    {
-      "id": "92ba0a24bba9",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/politik/bohlin-m-utesluter-inte-v-forslag-om-sverigepriser.984abef4-f517-591c-838c-01574bd79658",
-      "guid": "984abef4-f517-591c-838c-01574bd79658",
-      "published_at": "2026-12-15T12:55:55+01:00",
-      "fetched_at": "2026-12-15T13:15:44+01:00",
-      "category": "politics",
-      "feed_categories": [
-        "Politik",
-        "Tagg: Carl-Oskar Bohlin",
-        "Tagg: Nooshi Dadgostar",
-        "Tagg: Vänsterpartiet",
-        "Tagg: Elproduktion",
-        "Tagg: Elpriser",
-        "Tagg: El",
-        "Tagg: Näringsdepartementet"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/0f856b69-700f-3f5c-8992-c108760ca361",
-      "sv": {
-        "title": "Bohlin (M) utesluter inte V-förslag om Sverigepriser",
-        "summary": "Energiministern: Bra att Vänsterpartiet ställer ut förslag på bordet som inte fullt ut har genomlysts tidigare”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Bohlin (M) does not rule out Left Party proposal on Swedish prices",
-        "summary": "Energy minister: Good that the Left Party is putting forward a proposal on the table that has not been fully scrutinised previously\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T13:15:50+01:00"
       }
     }
   ]
