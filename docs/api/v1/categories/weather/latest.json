@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-19T20:01:02+01:00",
+  "generated_at": "2026-12-19T21:16:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f5fa881c6ffd",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/vadret/smhi-om-julvadret-det-later-skanskt",
+      "guid": "99a223ef-30f7-446a-a4c2-374b0eceb27e",
+      "published_at": "2026-12-19T21:01:33+01:00",
+      "fetched_at": "2026-12-19T21:15:53+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "SMHI om julvädret: ”Det låter skånskt”",
+        "summary": "Den som drömmer om en vit och torr jul i Skåne får drömma lite till. Det milda och gråa decembervädret ser ut att hålla i sig hela veckan. Och det finns risk för regn.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SMHI on Christmas weather: \"That sounds Skåne-like\"",
+        "summary": "Those dreaming of a white and dry Christmas in Skåne will have to keep dreaming. The mild and grey December weather looks set to last all week. And there is a risk of rain."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T21:15:57+01:00"
+      }
+    },
     {
       "id": "1b7f2ca8ff45",
       "schema_version": 1,
@@ -5354,33 +5380,6 @@
       "en": {
         "title": "A metre of snow expected here: 'Hope the forecast is wrong'",
         "summary": "Red warning • Plane had to turn back in the air"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "claude-code",
-        "model": "claude-fable-5-1",
-        "prompt_version": "2026-11-14",
-        "translated_at": "2026-11-14T15:00:40+01:00"
-      }
-    },
-    {
-      "id": "c5075086b925",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/william-rojer-sno-hela-natten-lar-bli-stokigt",
-      "guid": "https://www.dn.se/sverige/william-rojer-sno-hela-natten-lar-bli-stokigt/",
-      "published_at": "2026-11-12T18:47:55+01:00",
-      "fetched_at": "2026-11-14T14:36:04+01:00",
-      "category": "weather",
-      "image_url": "https://static.bonniernews.se/ba/de8e8b8b-de13-4279-93e7-6096470beb0f.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "William röjer snö hela natten: ”Lär bli stökigt”",
-        "summary": "Snöröjaren William Andersson har varit ute och röjt snö sedan klockan 12 – och räknar med att hålla på hela natten. – Det lär bli jävligt stökigt, säger han.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "William clears snow all night: 'Going to be messy'",
-        "summary": "Snow clearer William Andersson has been out clearing snow since 12 o'clock – and expects to carry on all night. – It is going to be bloody messy, he says."
       },
       "translation": {
         "status": "done",
