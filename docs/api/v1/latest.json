@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-12-19T21:45:49+01:00",
+  "generated_at": "2026-12-19T22:01:10+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8afa5cc7bca1",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9368700",
+      "guid": "rss:sr.se/article/9368700",
+      "published_at": "2026-12-19T21:49:00+01:00",
+      "fetched_at": "2026-12-19T22:01:00+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Åtta döda i israeliska attacker i Gaza på lördagen",
+        "summary": "Åtta personer har dödats i israeliska attacker i Gaza i dag. Bland annat dödades en man och en kvinna i 40-årsåldern samt en tonårig flicka, i en attack mot ett flyktingläger, uppger lokala hälsomyndigheter. Enligt Israels militär riktades attacken mot en Hamasmedlem i området.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Eight killed in Israeli attacks in Gaza on Saturday",
+        "summary": "Eight people have been killed in Israeli attacks in Gaza today. Among them, a man and a woman in their 40s and a teenage girl were killed in an attack on a refugee camp, local health authorities report. According to Israel's military, the attack targeted a Hamas member in the area."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T22:01:08+01:00"
+      }
+    },
+    {
+      "id": "236193f68396",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=671d2f7e-b826-4bab-8520-1e7d4a952d09",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=671d2f7e-b826-4bab-8520-1e7d4a952d09",
+      "published_at": "2026-12-19T21:45:01+01:00",
+      "fetched_at": "2026-12-19T22:01:03+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Kuba svarar på USA:s hot"
+      },
+      "en": {
+        "title": "Cuba responds to US threats"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T22:01:08+01:00"
+      }
+    },
     {
       "id": "e1d151e03d69",
       "schema_version": 1,
@@ -5384,60 +5433,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T11:15:45+01:00"
-      }
-    },
-    {
-      "id": "9e14fecf3061",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Oy3aeb/har-ar-krypen-som-bor-i-granen",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Oy3aeb/har-ar-krypen-som-bor-i-granen?utm_medium=rss",
-      "published_at": "2026-12-19T11:00:13+01:00",
-      "fetched_at": "2026-12-19T11:01:10+01:00",
-      "category": "other",
-      "image_url": "https://akamai.vgc.no/v2/images/374aa11b-f11d-317d-ac58-84e8f6dced0f?format=auto&s=a3ed4802ef5fdfb5187e5bebd17a1f28fe611902&w=1000",
-      "sv": {
-        "title": "Här är krypen som bor i granen",
-        "summary": "Oavsett om du hugger egen gran i skogen eller köper på torget kan du räkna med att få hem en del…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Here are the bugs that live in the Christmas tree",
-        "summary": "Whether you cut your own tree in the forest or buy one at the market, you can expect to bring home a number of…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T11:01:18+01:00"
-      }
-    },
-    {
-      "id": "22717936dae6",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/debatt/sank-trosklarna-in-pa-bostadsmarknaden",
-      "guid": "6e4f3c45-d233-4d34-95a1-16de5ae286b3",
-      "published_at": "2026-12-19T11:00:00+01:00",
-      "fetched_at": "2026-12-19T11:30:51+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/f5b401c5-8f52-4a6d-ba54-12bf630172db.jpeg?width=600",
-      "sv": {
-        "title": "Sänk trösklarna in på bostadsmarknaden",
-        "summary": "Bostadsmarknaden stänger ute unga vuxna och människor med samhällsviktiga yrken. Sociala lån och hållbarhetslänkade lån kan bidra till att minska problemen, skriver SBAB:s hållbarhetschef Karin Stenmar och chefsekonom Robert Boije.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Lower the thresholds to the housing market",
-        "summary": "The housing market shuts out young adults and people in essential occupations. Social loans and sustainability-linked loans can help reduce the problems, write SBAB's head of sustainability Karin Stenmar and chief economist Robert Boije."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T11:30:57+01:00"
       }
     }
   ]
