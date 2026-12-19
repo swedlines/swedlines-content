@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:31:07+01:00",
+  "generated_at": "2026-12-19T17:01:08+01:00",
   "count": 30,
   "stories": [
     {
@@ -1159,6 +1159,69 @@
       ]
     },
     {
+      "id": "8105bd042dbe",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-19T15:56:32+01:00",
+      "last_published_at": "2026-12-19T16:50:34+01:00",
+      "lead": {
+        "id": "8105bd042dbe",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/tre-elbolag-domda-for-att-ha-vilselett-kunder",
+        "guid": "3fa33887-887d-45a8-b405-5b8c45b6b4e0",
+        "published_at": "2026-12-19T15:56:32+01:00",
+        "fetched_at": "2026-12-19T16:01:07+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/ff30f868-1409-4772-844e-97bfae0493bf.jpeg?width=600",
+        "sv": {
+          "title": "Tre elbolag dömda för att ha vilselett kunder",
+          "summary": "Elbolagen Cheap Energy, Stockholms Elbolag och Svealands Elbolag, som alla ingår i Elify Energy Group, vilseleder sina kunder, slås fast i en dom från Patent- och marknadsöverdomstolen. Bolagen måste ändra sin marknadsföring, annars får de betala miljonvite.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Three electricity companies convicted of misleading customers",
+          "summary": "The electricity companies Cheap Energy, Stockholms Elbolag and Svealands Elbolag, all part of Elify Energy Group, mislead their customers, the Patent and Market Court of Appeal has ruled. The companies must change their marketing, or they will have to pay millions in fines."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T16:01:12+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "db23cb812b8c",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/tre-elbolag-doms-for-vilseledande-reklam",
+          "published_at": "2026-12-19T16:50:34+01:00",
+          "sv": {
+            "title": "Tre elbolag döms för vilseledande reklam"
+          },
+          "en": {
+            "title": "Three electricity companies convicted of misleading advertising"
+          }
+        },
+        {
+          "id": "8105bd042dbe",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/tre-elbolag-domda-for-att-ha-vilselett-kunder",
+          "published_at": "2026-12-19T15:56:32+01:00",
+          "sv": {
+            "title": "Tre elbolag dömda för att ha vilselett kunder"
+          },
+          "en": {
+            "title": "Three electricity companies convicted of misleading customers"
+          }
+        }
+      ]
+    },
+    {
       "id": "7633a4843c00",
       "source_count": 2,
       "sources": [
@@ -2245,69 +2308,6 @@
           },
           "en": {
             "title": "Trump's Christmas: Golf, Israel visit and new staff"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f378f9c20fd1",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "gp"
-      ],
-      "first_published_at": "2026-12-18T20:04:54+01:00",
-      "last_published_at": "2026-12-19T06:00:45+01:00",
-      "lead": {
-        "id": "f378f9c20fd1",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/7P5RGB/ministern-sa-paverkas-julfirandet-av-smittan",
-        "guid": "https://www.aftonbladet.se/nyheter/a/7P5RGB/ministern-sa-paverkas-julfirandet-av-smittan?utm_medium=rss",
-        "published_at": "2026-12-18T20:04:54+01:00",
-        "fetched_at": "2026-12-18T20:15:48+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/d47db5df-cbbb-39b2-87ff-cae563ed6f81?format=auto&s=facb7ab0809b1ea627057048ba2e9917cdfc1122&w=1000",
-        "sv": {
-          "title": "Ministern: Så påverkas julfirandet av smittan",
-          "summary": "Uppmaningen ✓ Då kommer toppen",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Minister: This is how Christmas celebrations are affected by the infection",
-          "summary": "The call ✓ Then comes the peak"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T20:15:55+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "35ef10959732",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/sverige/sa-ser-smittspridningen-ut-i-sverige-da-kan-smittotoppen-komma.2e3b1a47-17c8-546a-9cea-1983c00f09c6",
-          "published_at": "2026-12-19T06:00:45+01:00",
-          "sv": {
-            "title": "Så ser smittan ut – där du ska fira jul"
-          },
-          "en": {
-            "title": "This is how the infection looks – where you are going to celebrate Christmas"
-          }
-        },
-        {
-          "id": "f378f9c20fd1",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/7P5RGB/ministern-sa-paverkas-julfirandet-av-smittan",
-          "published_at": "2026-12-18T20:04:54+01:00",
-          "sv": {
-            "title": "Ministern: Så påverkas julfirandet av smittan"
-          },
-          "en": {
-            "title": "Minister: This is how Christmas celebrations are affected by the infection"
           }
         }
       ]
