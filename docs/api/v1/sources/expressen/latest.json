@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-19T11:01:20+01:00",
+  "generated_at": "2026-12-19T11:31:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e9fb68e3752e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=4a8e41bd-55d7-4d28-9d42-72637afaa290",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=4a8e41bd-55d7-4d28-9d42-72637afaa290",
+      "published_at": "2026-12-19T11:16:20+01:00",
+      "fetched_at": "2026-12-19T11:30:51+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Tågolycka",
+        "summary": "Tågtrafiken står still",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Train accident",
+        "summary": "Train traffic is at a standstill"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T11:30:57+01:00"
+      }
+    },
+    {
+      "id": "009512e0c7d5",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/har-dyker-algen-upp--mitt-i-direktsandning-",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-dyker-algen-upp--mitt-i-direktsandning-",
+      "published_at": "2026-12-19T11:16:18+01:00",
+      "fetched_at": "2026-12-19T11:30:51+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Här dyker älg upp – mitt i direktsändning",
+        "summary": "Överrumplas i Alaska – reporterns reaktion",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Moose appears – in the middle of a live broadcast",
+        "summary": "Caught off guard in Alaska – the reporter's reaction"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T11:30:57+01:00"
+      }
+    },
     {
       "id": "a897975ef434",
       "schema_version": 1,
@@ -5142,58 +5194,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T17:31:03+01:00"
-      }
-    },
-    {
-      "id": "e27af68a9a03",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/varlden/trumps-utspel-nu-ar-den-forstord-",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/trumps-utspel-nu-ar-den-forstord-",
-      "published_at": "2026-12-15T17:06:21+01:00",
-      "fetched_at": "2026-12-15T17:15:56+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Trumps bisarra utspel – mot världsledaren",
-        "summary": "Pekar ut detaljen mitt i rundturen: ”Nu är det förstört”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trump's bizarre remark – aimed at world leader",
-        "summary": "Points out a detail in the middle of the tour: \"Now it's ruined\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T17:16:03+01:00"
-      }
-    },
-    {
-      "id": "db3dfe14dd2d",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/socialdemokraterna-moblerar-om-de-far-nya-uppdrag",
-      "guid": "https://www.expressen.se/nyheter/politik/socialdemokraterna-moblerar-om-de-far-nya-uppdrag/",
-      "published_at": "2026-12-15T16:57:47+01:00",
-      "fetched_at": "2026-12-15T17:00:56+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Socialdemokraterna möblerar om – de får nya uppdrag",
-        "summary": "Socialdemokraterna stuvar om i partiet. Ett par riksdagsledamöter får nya, tunga uppdrag. – Där regeringen står handfallen kommer vi socialdemokrater att agera, för Sveriges och svenska folkets bästa, säger Magdalena Andersson.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Social Democrats reshuffle – new assignments for them",
-        "summary": "The Social Democrats are reshuffling within the party. A few Riksdag members get new, weighty assignments. \"Where the government stands helpless, we Social Democrats will act, for the best of Sweden and the Swedish people,\" says Magdalena Andersson."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T17:01:03+01:00"
       }
     }
   ]

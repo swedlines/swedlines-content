@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T11:15:50+01:00",
-  "count": 21,
+  "generated_at": "2026-12-19T11:31:00+01:00",
+  "count": 20,
   "stories": [
     {
       "id": "0e4c7658a0cd",
@@ -227,7 +227,7 @@
         "svd"
       ],
       "first_published_at": "2026-12-19T08:26:58+01:00",
-      "last_published_at": "2026-12-19T11:04:45+01:00",
+      "last_published_at": "2026-12-19T11:29:00+01:00",
       "lead": {
         "id": "b7b750f3192f",
         "schema_version": 1,
@@ -256,6 +256,18 @@
         }
       },
       "items": [
+        {
+          "id": "3ef2c0277ed8",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368583",
+          "published_at": "2026-12-19T11:29:00+01:00",
+          "sv": {
+            "title": "Åklagaren bekräftar: Gärningspersonerna var ute efter kryptovaluta"
+          },
+          "en": {
+            "title": "Prosecutor confirms: Perpetrators were after cryptocurrency"
+          }
+        },
         {
           "id": "697d5333055a",
           "source": "svd",
@@ -504,6 +516,81 @@
           },
           "en": {
             "title": "Former prosecutor: Grounds to suspect bribery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9af3a8cd700a",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-19T10:51:00+01:00",
+      "last_published_at": "2026-12-19T11:30:00+01:00",
+      "lead": {
+        "id": "9af3a8cd700a",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9368570",
+        "guid": "rss:sr.se/article/9368570",
+        "published_at": "2026-12-19T10:51:00+01:00",
+        "fetched_at": "2026-12-19T11:01:08+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Misstänkt svensk häktad för människosmuggling i Estland",
+          "summary": "En svensk 25-åring sitter häktad misstänkt för människosmuggling i Estland, uppger estnisk polis för TV4 Nyheterna. 25-åringen misstänks ha planerat att smuggla sex somaliska migranter från Estland till Sverige.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Suspected Swede remanded in custody for people smuggling in Estonia",
+          "summary": "A 25-year-old Swede is remanded in custody on suspicion of people smuggling in Estonia, Estonian police tell TV4 Nyheterna. The 25-year-old is suspected of having planned to smuggle six Somali migrants from Estonia to Sweden."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T11:01:18+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c235bdc9af65",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/svensk-gripen-for-manniskosmuggling-i-estland",
+          "published_at": "2026-12-19T11:30:00+01:00",
+          "sv": {
+            "title": "Svensk gripen för människosmuggling i Estland"
+          },
+          "en": {
+            "title": "Swedish man arrested for people smuggling in Estonia"
+          }
+        },
+        {
+          "id": "c67ca8d24958",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0rVbO/svensk-gripen-for-manniskosmuggling-i-estland",
+          "published_at": "2026-12-19T11:15:03+01:00",
+          "sv": {
+            "title": "Svensk gripen för människosmuggling i Estland"
+          },
+          "en": {
+            "title": "Swedish man arrested for human smuggling in Estonia"
+          }
+        },
+        {
+          "id": "9af3a8cd700a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368570",
+          "published_at": "2026-12-19T10:51:00+01:00",
+          "sv": {
+            "title": "Misstänkt svensk häktad för människosmuggling i Estland"
+          },
+          "en": {
+            "title": "Suspected Swede remanded in custody for people smuggling in Estonia"
           }
         }
       ]
@@ -819,68 +906,6 @@
           },
           "en": {
             "title": "Quits – warns of “AI Chernobyl”"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9af3a8cd700a",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-19T10:51:00+01:00",
-      "last_published_at": "2026-12-19T11:15:03+01:00",
-      "lead": {
-        "id": "9af3a8cd700a",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9368570",
-        "guid": "rss:sr.se/article/9368570",
-        "published_at": "2026-12-19T10:51:00+01:00",
-        "fetched_at": "2026-12-19T11:01:08+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Misstänkt svensk häktad för människosmuggling i Estland",
-          "summary": "En svensk 25-åring sitter häktad misstänkt för människosmuggling i Estland, uppger estnisk polis för TV4 Nyheterna. 25-åringen misstänks ha planerat att smuggla sex somaliska migranter från Estland till Sverige.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Suspected Swede remanded in custody for people smuggling in Estonia",
-          "summary": "A 25-year-old Swede is remanded in custody on suspicion of people smuggling in Estonia, Estonian police tell TV4 Nyheterna. The 25-year-old is suspected of having planned to smuggle six Somali migrants from Estonia to Sweden."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T11:01:18+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c67ca8d24958",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/z0rVbO/svensk-gripen-for-manniskosmuggling-i-estland",
-          "published_at": "2026-12-19T11:15:03+01:00",
-          "sv": {
-            "title": "Svensk gripen för människosmuggling i Estland"
-          },
-          "en": {
-            "title": "Swedish man arrested for human smuggling in Estonia"
-          }
-        },
-        {
-          "id": "9af3a8cd700a",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9368570",
-          "published_at": "2026-12-19T10:51:00+01:00",
-          "sv": {
-            "title": "Misstänkt svensk häktad för människosmuggling i Estland"
-          },
-          "en": {
-            "title": "Suspected Swede remanded in custody for people smuggling in Estonia"
           }
         }
       ]
@@ -1520,69 +1545,6 @@
           },
           "en": {
             "title": "Suspected oil spill in Brazil"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a741de200ae3",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-18T23:08:22+01:00",
-      "last_published_at": "2026-12-18T23:19:48+01:00",
-      "lead": {
-        "id": "a741de200ae3",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/Qrx81P/trump-planerar-mote-med-nordkoreas-kim-jong-un",
-        "guid": "https://www.aftonbladet.se/nyheter/a/Qrx81P/trump-planerar-mote-med-nordkoreas-kim-jong-un?utm_medium=rss",
-        "published_at": "2026-12-18T23:08:22+01:00",
-        "fetched_at": "2026-12-18T23:16:03+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/1f45cc64-5310-34ce-b8d3-80d69bd96e69?format=auto&s=7a8a201768c3b20833cc9ff2758ba169280f9dee&w=1000",
-        "sv": {
-          "title": "Trump planerar möte med Nordkoreas Kim Jong-Un",
-          "summary": "USA:s president Donald Trump säger att ett möte med Nordkoreas ledare Kim Jong-Un är planerat till…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Trump plans meeting with North Korea's Kim Jong-Un",
-          "summary": "US President Donald Trump says a meeting with North Korean leader Kim Jong-Un is planned for…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T23:16:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "983eed626d90",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=71f5e857-8d65-499e-900a-0b55054c9b67",
-          "published_at": "2026-12-18T23:19:48+01:00",
-          "sv": {
-            "title": "Trump planerar möte med Kim Jong-Un"
-          },
-          "en": {
-            "title": "Trump plans meeting with Kim Jong-Un"
-          }
-        },
-        {
-          "id": "a741de200ae3",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Qrx81P/trump-planerar-mote-med-nordkoreas-kim-jong-un",
-          "published_at": "2026-12-18T23:08:22+01:00",
-          "sv": {
-            "title": "Trump planerar möte med Nordkoreas Kim Jong-Un"
-          },
-          "en": {
-            "title": "Trump plans meeting with North Korea's Kim Jong-Un"
           }
         }
       ]
