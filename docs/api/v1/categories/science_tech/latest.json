@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-19T10:45:57+01:00",
+  "generated_at": "2026-12-19T11:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6c2f18eb4feb",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/ekonomi/flytande-datacenter-pa-vag-till-norge",
+      "guid": "fc120395-b61b-4e7e-8412-50ff772dded5",
+      "published_at": "2026-12-19T10:51:58+01:00",
+      "fetched_at": "2026-12-19T11:01:11+01:00",
+      "category": "science_tech",
+      "image_url": "https://static.bonniernews.se/ba/46c798f1-f869-4151-88a9-8ffad25e9913.jpg?width=600",
+      "sv": {
+        "title": "Flytande datacenter på väg till Norge",
+        "summary": "En prototyp av ett flytande datacenter ska placeras utanför den norska kusten nära Stavanger.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Floating data centre heading to Norway",
+        "summary": "A prototype of a floating data centre is to be placed off the Norwegian coast near Stavanger."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T11:01:18+01:00"
+      }
+    },
     {
       "id": "83f47a25aa74",
       "schema_version": 1,
@@ -5374,35 +5401,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-05T11:01:28+01:00"
-      }
-    },
-    {
-      "id": "b97b64af7d2f",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/6zXnbEaNnC4OKmpTZG0gTE/kraever-paus-i-ai-utvecklingen-kaenns-vaeldigt-akut",
-      "guid": "6zXnbEaNnC4OKmpTZG0gTE",
-      "published_at": "2026-12-05T09:42:56+01:00",
-      "fetched_at": "2026-12-05T11:31:02+01:00",
-      "category": "science_tech",
-      "feed_categories": [
-        "Nyhetsmorgon"
-      ],
-      "sv": {
-        "title": "Kräver paus i AI-utvecklingen: ”Känns väldigt akut”",
-        "summary": "Jonas von Essen, en av initiativtagarna till lördagens demonstration, pekar på hur AI på kort tid har löst avancerade matematiska problem och upptäckt sårbarheter i mjukvara.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Calls for pause in AI development: \"Feels very urgent\"",
-        "summary": "Jonas von Essen, one of the initiators of Saturday's demonstration, points to how AI has in a short time solved advanced mathematical problems and discovered vulnerabilities in software."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-05T11:31:07+01:00"
       }
     }
   ]
