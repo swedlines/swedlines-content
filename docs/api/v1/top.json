@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:01:03+01:00",
-  "count": 18,
+  "generated_at": "2026-12-19T10:15:47+01:00",
+  "count": 20,
   "stories": [
     {
       "id": "a9e3209c3192",
@@ -118,6 +118,107 @@
       ]
     },
     {
+      "id": "0e4c7658a0cd",
+      "source_count": 5,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "svd",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-19T03:43:00+01:00",
+      "last_published_at": "2026-12-19T10:05:05+01:00",
+      "lead": {
+        "id": "0e4c7658a0cd",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9367799",
+        "guid": "rss:sr.se/article/9367799",
+        "published_at": "2026-12-19T03:43:00+01:00",
+        "fetched_at": "2026-12-19T04:00:53+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Nya Epsteinfiler väcker hopp hos norska utredare",
+          "summary": "Om fler filer släpps kan det innebära nya bevis i de pågående brottsutredningarna säger Marianne Bender, åklagare vid den norska motsvarigheten till ekobrottsmyndigheten, Økokrim.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "New Epstein files raise hopes among Norwegian investigators",
+          "summary": "If more files are released, it could mean new evidence in the ongoing criminal investigations, says Marianne Bender, prosecutor at the Norwegian equivalent of the Economic Crime Authority, Økokrim."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T04:00:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "59c03e7b7dee",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/hon-hoppas-pa-rattvisa-med-nya-epsteinfilerna",
+          "published_at": "2026-12-19T10:05:05+01:00",
+          "sv": {
+            "title": "Hon hoppas på rättvisa med nya Epsteinfilerna"
+          },
+          "en": {
+            "title": "She hopes for justice with the new Epstein files"
+          }
+        },
+        {
+          "id": "8b151168c3e2",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/hon-hoppas-pa-rattvisa-med-nya-epsteinfilerna",
+          "published_at": "2026-12-19T09:05:33+01:00",
+          "sv": {
+            "title": "Hon hoppas på rättvisa med nya Epsteinfilerna"
+          },
+          "en": {
+            "title": "She hopes for justice with the new Epstein files"
+          }
+        },
+        {
+          "id": "6cc6c48e8e83",
+          "source": "svd",
+          "url": "https://www.svd.se/a/4EzxmG/hon-hoppas-pa-rattvisa-med-nya-epsteinfilerna",
+          "published_at": "2026-12-19T09:00:13+01:00",
+          "sv": {
+            "title": "Hon hoppas på rättvisa med nya Epsteinfilerna"
+          },
+          "en": {
+            "title": "She hopes for justice with the new Epstein files"
+          }
+        },
+        {
+          "id": "0d06adc5574c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/8PBxEW/hon-hoppas-pa-rattvisa-med-nya-epsteinfilerna",
+          "published_at": "2026-12-19T09:00:13+01:00",
+          "sv": {
+            "title": "Hon hoppas på rättvisa med nya Epsteinfilerna"
+          },
+          "en": {
+            "title": "She hopes for justice with the new Epstein files"
+          }
+        },
+        {
+          "id": "0e4c7658a0cd",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9367799",
+          "published_at": "2026-12-19T03:43:00+01:00",
+          "sv": {
+            "title": "Nya Epsteinfiler väcker hopp hos norska utredare"
+          },
+          "en": {
+            "title": "New Epstein files raise hopes among Norwegian investigators"
+          }
+        }
+      ]
+    },
+    {
       "id": "4b091ac02d79",
       "source_count": 5,
       "sources": [
@@ -227,94 +328,6 @@
           },
           "en": {
             "title": "Mohamsson (L) wants to cooperate with SD"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0e4c7658a0cd",
-      "source_count": 4,
-      "sources": [
-        "sr",
-        "aftonbladet",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-19T03:43:00+01:00",
-      "last_published_at": "2026-12-19T09:05:33+01:00",
-      "lead": {
-        "id": "0e4c7658a0cd",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9367799",
-        "guid": "rss:sr.se/article/9367799",
-        "published_at": "2026-12-19T03:43:00+01:00",
-        "fetched_at": "2026-12-19T04:00:53+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Nya Epsteinfiler väcker hopp hos norska utredare",
-          "summary": "Om fler filer släpps kan det innebära nya bevis i de pågående brottsutredningarna säger Marianne Bender, åklagare vid den norska motsvarigheten till ekobrottsmyndigheten, Økokrim.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "New Epstein files raise hopes among Norwegian investigators",
-          "summary": "If more files are released, it could mean new evidence in the ongoing criminal investigations, says Marianne Bender, prosecutor at the Norwegian equivalent of the Economic Crime Authority, Økokrim."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T04:00:59+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "8b151168c3e2",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/hon-hoppas-pa-rattvisa-med-nya-epsteinfilerna",
-          "published_at": "2026-12-19T09:05:33+01:00",
-          "sv": {
-            "title": "Hon hoppas på rättvisa med nya Epsteinfilerna"
-          },
-          "en": {
-            "title": "She hopes for justice with the new Epstein files"
-          }
-        },
-        {
-          "id": "6cc6c48e8e83",
-          "source": "svd",
-          "url": "https://www.svd.se/a/4EzxmG/hon-hoppas-pa-rattvisa-med-nya-epsteinfilerna",
-          "published_at": "2026-12-19T09:00:13+01:00",
-          "sv": {
-            "title": "Hon hoppas på rättvisa med nya Epsteinfilerna"
-          },
-          "en": {
-            "title": "She hopes for justice with the new Epstein files"
-          }
-        },
-        {
-          "id": "0d06adc5574c",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/8PBxEW/hon-hoppas-pa-rattvisa-med-nya-epsteinfilerna",
-          "published_at": "2026-12-19T09:00:13+01:00",
-          "sv": {
-            "title": "Hon hoppas på rättvisa med nya Epsteinfilerna"
-          },
-          "en": {
-            "title": "She hopes for justice with the new Epstein files"
-          }
-        },
-        {
-          "id": "0e4c7658a0cd",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9367799",
-          "published_at": "2026-12-19T03:43:00+01:00",
-          "sv": {
-            "title": "Nya Epsteinfiler väcker hopp hos norska utredare"
-          },
-          "en": {
-            "title": "New Epstein files raise hopes among Norwegian investigators"
           }
         }
       ]
@@ -630,6 +643,132 @@
           },
           "en": {
             "title": "Quits – warns of “AI Chernobyl”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5d80e09cd5f5",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-19T10:02:14+01:00",
+      "last_published_at": "2026-12-19T10:02:14+01:00",
+      "lead": {
+        "id": "5d80e09cd5f5",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/9BExrq/usa-saljer-vapen-till-israel-rundar-kongressen",
+        "guid": "https://www.svd.se/a/9BExrq/usa-saljer-vapen-till-israel-rundar-kongressen?utm_medium=rss",
+        "published_at": "2026-12-19T10:02:14+01:00",
+        "fetched_at": "2026-12-19T10:15:36+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/95ad592e-bc76-3c5b-be7e-2cffc9156097?format=auto&s=0f257d92700a0e889e379d2b4e4f24a946bd2b38&w=1000",
+        "sv": {
+          "title": "USA säljer vapen till Israel – rundar kongressen",
+          "summary": "Vita huset godkänner vapenförsäljning till Israel för 6 miljarder dollar – trots invändningar från…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "USA sells weapons to Israel – bypasses Congress",
+          "summary": "The White House approves arms sales to Israel worth 6 billion dollars – despite objections from…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T10:15:43+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ae79ccb28e89",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/yz7V9g/usa-saljer-vapen-till-israel-rundar-kongressen",
+          "published_at": "2026-12-19T10:02:14+01:00",
+          "sv": {
+            "title": "USA säljer vapen till Israel – rundar kongressen"
+          },
+          "en": {
+            "title": "USA sells weapons to Israel – bypasses Congress"
+          }
+        },
+        {
+          "id": "5d80e09cd5f5",
+          "source": "svd",
+          "url": "https://www.svd.se/a/9BExrq/usa-saljer-vapen-till-israel-rundar-kongressen",
+          "published_at": "2026-12-19T10:02:14+01:00",
+          "sv": {
+            "title": "USA säljer vapen till Israel – rundar kongressen"
+          },
+          "en": {
+            "title": "USA sells weapons to Israel – bypasses Congress"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e95a881d471a",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-19T10:00:17+01:00",
+      "last_published_at": "2026-12-19T10:00:58+01:00",
+      "lead": {
+        "id": "e95a881d471a",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/PvyaOp/varsta-elpriset-kan-vara-bakom-oss",
+        "guid": "https://www.svd.se/a/PvyaOp/varsta-elpriset-kan-vara-bakom-oss?utm_medium=rss",
+        "published_at": "2026-12-19T10:00:17+01:00",
+        "fetched_at": "2026-12-19T10:15:36+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/d45762b1-cb90-318f-930a-af9dbd27a553?format=auto&s=7a6659e2a8f15972ab24fd4378d20fb8ed8e1b01&w=1000",
+        "sv": {
+          "title": "Värsta elpriset kan vara bakom oss",
+          "summary": "Vinterns värsta elprismånad i södra Sverige kan redan ha passerat. Snittpriset på el i december…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "The worst electricity price may be behind us",
+          "summary": "The worst electricity price month of the winter in southern Sweden may already have passed. The average electricity price in December…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T10:15:43+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2f9603c39e98",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/varsta-elpriset-kan-vara-bakom-oss",
+          "published_at": "2026-12-19T10:00:58+01:00",
+          "sv": {
+            "title": "Värsta elpriset kan vara bakom oss"
+          },
+          "en": {
+            "title": "The worst electricity price may be behind us"
+          }
+        },
+        {
+          "id": "e95a881d471a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/PvyaOp/varsta-elpriset-kan-vara-bakom-oss",
+          "published_at": "2026-12-19T10:00:17+01:00",
+          "sv": {
+            "title": "Värsta elpriset kan vara bakom oss"
+          },
+          "en": {
+            "title": "The worst electricity price may be behind us"
           }
         }
       ]

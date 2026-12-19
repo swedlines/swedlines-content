@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-19T10:01:03+01:00",
+  "generated_at": "2026-12-19T10:15:47+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "24060a33fee0",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b2c96256-e1d0-48d1-9a4d-ef98a613f07f",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b2c96256-e1d0-48d1-9a4d-ef98a613f07f",
+      "published_at": "2026-12-19T10:00:11+01:00",
+      "fetched_at": "2026-12-19T10:15:37+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Butiksrekord",
+        "summary": "61 miljoner kronor – på en dag",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Shop record",
+        "summary": "61 million kronor – in one day"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T10:15:43+01:00"
+      }
+    },
     {
       "id": "2bce6baecd62",
       "schema_version": 1,
@@ -5165,32 +5191,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T16:01:09+01:00"
-      }
-    },
-    {
-      "id": "e60ff324ccfe",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/norrtalje-sjukhus-i-stabslage-okning-av-covid-och-influensa",
-      "guid": "https://www.expressen.se/nyheter/sverige/norrtalje-sjukhus-i-stabslage-okning-av-covid-och-influensa/",
-      "published_at": "2026-12-15T15:17:14+01:00",
-      "fetched_at": "2026-12-15T15:30:58+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Norrtälje sjukhus i stabsläge: Ökning av covid och influensa",
-        "summary": "Antalet fall av influensa och covid ökar. Nu går Norrtälje upp i stabsläge – och inför regler både för patienter och personal.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Norrtälje hospital on emergency footing: rise in covid and influenza",
-        "summary": "Cases of influenza and covid are increasing. Norrtälje is now moving to emergency footing – and introducing rules for both patients and staff."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T15:31:03+01:00"
       }
     }
   ]
