@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T07:45:54+01:00",
-  "count": 19,
+  "generated_at": "2026-12-19T08:01:13+01:00",
+  "count": 18,
   "stories": [
     {
       "id": "a9e3209c3192",
@@ -523,6 +523,81 @@
       ]
     },
     {
+      "id": "5f9d358c60e4",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "expressen",
+        "sr"
+      ],
+      "first_published_at": "2026-12-19T04:26:42+01:00",
+      "last_published_at": "2026-12-19T07:50:00+01:00",
+      "lead": {
+        "id": "5f9d358c60e4",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/3B6xJv/flera-doda-i-oversvamning-i-ecuador",
+        "guid": "https://www.aftonbladet.se/nyheter/a/3B6xJv/flera-doda-i-oversvamning-i-ecuador?utm_medium=rss",
+        "published_at": "2026-12-19T04:26:42+01:00",
+        "fetched_at": "2026-12-19T04:30:55+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Flera döda i översvämning i Ecuador",
+          "summary": "Minst nio personer har omkommit sedan en kraftig översvämning drabbat staden San Vicente i Ecuador.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Several dead in flood in Ecuador",
+          "summary": "At least nine people have died since a severe flood hit the city of San Vicente in Ecuador."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T04:31:02+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8470cb5ce413",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368540",
+          "published_at": "2026-12-19T07:50:00+01:00",
+          "sv": {
+            "title": "Tiotal döda i översvämningar i Ecuador"
+          },
+          "en": {
+            "title": "Dozens dead in floods in Ecuador"
+          }
+        },
+        {
+          "id": "5ba16b82356c",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9c616ebe-ab23-4d64-b442-bf7d19401000",
+          "published_at": "2026-12-19T05:21:29+01:00",
+          "sv": {
+            "title": "Dödlig översvämning"
+          },
+          "en": {
+            "title": "Deadly flooding"
+          }
+        },
+        {
+          "id": "5f9d358c60e4",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/3B6xJv/flera-doda-i-oversvamning-i-ecuador",
+          "published_at": "2026-12-19T04:26:42+01:00",
+          "sv": {
+            "title": "Flera döda i översvämning i Ecuador"
+          },
+          "en": {
+            "title": "Several dead in flood in Ecuador"
+          }
+        }
+      ]
+    },
+    {
       "id": "6e98d31aefcd",
       "source_count": 3,
       "sources": [
@@ -670,6 +745,68 @@
           },
           "en": {
             "title": "Quits – warns of “AI Chernobyl”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d8b32baeb0f8",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "gp"
+      ],
+      "first_published_at": "2026-12-19T00:01:07+01:00",
+      "last_published_at": "2026-12-19T07:54:19+01:00",
+      "lead": {
+        "id": "d8b32baeb0f8",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=03a5bf35-5a13-435e-9317-664e764bf634",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=03a5bf35-5a13-435e-9317-664e764bf634",
+        "published_at": "2026-12-19T00:01:07+01:00",
+        "fetched_at": "2026-12-19T00:15:42+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Helikopter över Göteborg – söker efter misstänkta",
+          "summary": "Två personer jagas av helikopter",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Helicopter over Göteborg – searching for suspects",
+          "summary": "Two people are being hunted by helicopter"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T00:15:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7fe32826570a",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/misstankt-kidnappningsforsok-i-johanneberg-helikopterjakt-efter-garningsman.be6755ce-2ed1-543b-92b3-375119a01e2b",
+          "published_at": "2026-12-19T07:54:19+01:00",
+          "sv": {
+            "title": "Misstänkt kidnappningsförsök i Johanneberg – helikopterjakt efter gärningsmän"
+          },
+          "en": {
+            "title": "Suspected kidnapping attempt in Johanneberg – helicopter chase for perpetrators"
+          }
+        },
+        {
+          "id": "d8b32baeb0f8",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=03a5bf35-5a13-435e-9317-664e764bf634",
+          "published_at": "2026-12-19T00:01:07+01:00",
+          "sv": {
+            "title": "Helikopter över Göteborg – söker efter misstänkta"
+          },
+          "en": {
+            "title": "Helicopter over Göteborg – searching for suspects"
           }
         }
       ]
@@ -921,68 +1058,6 @@
           },
           "en": {
             "title": "Minister: This is how Christmas celebrations are affected by the infection"
-          }
-        }
-      ]
-    },
-    {
-      "id": "5f9d358c60e4",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-19T04:26:42+01:00",
-      "last_published_at": "2026-12-19T05:21:29+01:00",
-      "lead": {
-        "id": "5f9d358c60e4",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/3B6xJv/flera-doda-i-oversvamning-i-ecuador",
-        "guid": "https://www.aftonbladet.se/nyheter/a/3B6xJv/flera-doda-i-oversvamning-i-ecuador?utm_medium=rss",
-        "published_at": "2026-12-19T04:26:42+01:00",
-        "fetched_at": "2026-12-19T04:30:55+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Flera döda i översvämning i Ecuador",
-          "summary": "Minst nio personer har omkommit sedan en kraftig översvämning drabbat staden San Vicente i Ecuador.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Several dead in flood in Ecuador",
-          "summary": "At least nine people have died since a severe flood hit the city of San Vicente in Ecuador."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T04:31:02+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5ba16b82356c",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9c616ebe-ab23-4d64-b442-bf7d19401000",
-          "published_at": "2026-12-19T05:21:29+01:00",
-          "sv": {
-            "title": "Dödlig översvämning"
-          },
-          "en": {
-            "title": "Deadly flooding"
-          }
-        },
-        {
-          "id": "5f9d358c60e4",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/3B6xJv/flera-doda-i-oversvamning-i-ecuador",
-          "published_at": "2026-12-19T04:26:42+01:00",
-          "sv": {
-            "title": "Flera döda i översvämning i Ecuador"
-          },
-          "en": {
-            "title": "Several dead in flood in Ecuador"
           }
         }
       ]
@@ -1303,132 +1378,6 @@
           },
           "en": {
             "title": "Clas Ohlson worsened terms – 100 have left"
-          }
-        }
-      ]
-    },
-    {
-      "id": "eb38f6a05f9a",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "svd"
-      ],
-      "first_published_at": "2026-12-18T15:48:30+01:00",
-      "last_published_at": "2026-12-18T19:58:43+01:00",
-      "lead": {
-        "id": "eb38f6a05f9a",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/skattesmall-for-xylem-far-betala-halv-miljard",
-        "guid": "b8d199fd-475d-43eb-9dde-e6f0ab3f5018",
-        "published_at": "2026-12-18T15:48:30+01:00",
-        "fetched_at": "2026-12-18T16:01:00+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/9db642f5-12f5-49f8-819d-372b37191dfc.jpeg?width=600",
-        "sv": {
-          "title": "Skattesmäll för Xylem – får betala halv miljard",
-          "summary": "Xylem, den före detta Ericsson-storägaren ITT:s svenska pumpavknoppning, ska betala en halv miljard i skatt efter en dom i en flerårig process mot Skatteverket.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Tax blow for Xylem – must pay half a billion",
-          "summary": "Xylem, the former major Ericsson shareholder ITT's Swedish pump spin-off, must pay half a billion in tax following a ruling in a multi-year case against the Tax Agency."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T16:01:13+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0a2ffab5c1cb",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Lo1k0V/nya-skattesmallar-skakar-riskkapitalet",
-          "published_at": "2026-12-18T19:58:43+01:00",
-          "sv": {
-            "title": "Miljardsmällen: ”Gedigen utredning”"
-          },
-          "en": {
-            "title": "The billion-kronor blow: ”Thorough investigation”"
-          }
-        },
-        {
-          "id": "eb38f6a05f9a",
-          "source": "di",
-          "url": "https://www.di.se/live/skattesmall-for-xylem-far-betala-halv-miljard",
-          "published_at": "2026-12-18T15:48:30+01:00",
-          "sv": {
-            "title": "Skattesmäll för Xylem – får betala halv miljard"
-          },
-          "en": {
-            "title": "Tax blow for Xylem – must pay half a billion"
-          }
-        }
-      ]
-    },
-    {
-      "id": "eb0f2890d170",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-18T16:25:58+01:00",
-      "last_published_at": "2026-12-18T19:55:00+01:00",
-      "lead": {
-        "id": "eb0f2890d170",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/R1y4y2/nu-oppnar-nya-bussterminalen-i-slussen",
-        "guid": "https://www.aftonbladet.se/nyheter/a/R1y4y2/nu-oppnar-nya-bussterminalen-i-slussen?utm_medium=rss",
-        "published_at": "2026-12-18T16:25:58+01:00",
-        "fetched_at": "2026-12-18T16:31:06+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/a70dabb2-cb43-308c-bf03-317640b1ea63?format=auto&s=1df493df087300fa0ffddb8b4cfde86e44796e4e&w=1000",
-        "sv": {
-          "title": "Nu öppnar nya bussterminalen i Slussen",
-          "summary": "Under lördagen öppnar till slut Slussens bussterminal i Stockholm – efter åtta års väntan.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New bus terminal in Slussen opens",
-          "summary": "On Saturday, Slussen's bus terminal in Stockholm finally opens – after eight years of waiting."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T16:31:17+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e902a2c619e0",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Br3Mwl/en-katedral-i-berget-nu-oppnar-bussterminalen",
-          "published_at": "2026-12-18T19:55:00+01:00",
-          "sv": {
-            "title": "En katedral i berget – nu öppnar bussterminalen"
-          },
-          "en": {
-            "title": "A cathedral in the rock – bus terminal now opens"
-          }
-        },
-        {
-          "id": "eb0f2890d170",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/R1y4y2/nu-oppnar-nya-bussterminalen-i-slussen",
-          "published_at": "2026-12-18T16:25:58+01:00",
-          "sv": {
-            "title": "Nu öppnar nya bussterminalen i Slussen"
-          },
-          "en": {
-            "title": "New bus terminal in Slussen opens"
           }
         }
       ]

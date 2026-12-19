@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-19T07:01:16+01:00",
+  "generated_at": "2026-12-19T08:01:13+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8470cb5ce413",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9368540",
+      "guid": "rss:sr.se/article/9368540",
+      "published_at": "2026-12-19T07:50:00+01:00",
+      "fetched_at": "2026-12-19T08:00:59+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Tiotal döda i översvämningar i Ecuador",
+        "summary": "Minst ett tiotal personer har omkommit i kraftiga översvämningar i Ecuador. De flesta dödsfallen har skett i kuststaden San Vicente, där räddningstjänst uppger att ett tiotal personer också saknas. Även Manta, som är populärt bland turister och surfare, har drabbats",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Dozens dead in floods in Ecuador",
+        "summary": "At least a dozen people have died in heavy flooding in Ecuador. Most of the deaths have occurred in the coastal city of San Vicente, where the rescue service says around ten people are also missing. Manta, popular with tourists and surfers, has also been hit"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T08:01:10+01:00"
+      }
+    },
     {
       "id": "bcdf7b4bfe94",
       "schema_version": 1,
@@ -5306,35 +5332,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T22:01:05+01:00"
-      }
-    },
-    {
-      "id": "20017762b3cb",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1tVCs5QbHboZbF8PfP8hWy/afd-har-redan-foerklarat-krig-mot-public-service",
-      "guid": "1tVCs5QbHboZbF8PfP8hWy",
-      "published_at": "2026-12-16T21:34:50+01:00",
-      "fetched_at": "2026-12-16T21:45:39+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Utrikesnyheter"
-      ],
-      "sv": {
-        "title": "AfD har redan förklarat krig mot public service",
-        "summary": "Det har gått drygt en vecka sedan Ulrich Siegmund valdes till regeringschef i tyska delstaten Sachsen-Anhalt, efter en omstridd omröstning. Han är den första högernationalisten på en så betydelsefull maktposition i Tyskland sedan andra världskriget.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "AfD has already declared war on public service",
-        "summary": "It has been just over a week since Ulrich Siegmund was elected head of government in the German state of Saxony-Anhalt after a disputed vote. He is the first far-right nationalist in such an important position of power in Germany since the Second World War."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T21:45:46+01:00"
       }
     }
   ]
