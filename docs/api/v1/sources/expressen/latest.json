@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-19T07:45:54+01:00",
+  "generated_at": "2026-12-19T08:15:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "675d8e90f20f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/misstankt-manniskorov-i-goteborg",
+      "guid": "https://www.expressen.se/nyheter/sverige/misstankt-manniskorov-i-goteborg/",
+      "published_at": "2026-12-19T08:05:24+01:00",
+      "fetched_at": "2026-12-19T08:15:40+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Misstänkt människorov i Göteborg",
+        "summary": "En man blev utdragen ur sin lägenhet och slagen. Därefter pågick en helikopterjakt i Göteborg efter gärningspersonerna. Polisen tror att det rör sig om ett försök till kryptorån, enligt uppgift till Aftonbladet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected kidnapping in Göteborg",
+        "summary": "A man was dragged out of his apartment and beaten. A helicopter chase then followed in Göteborg in pursuit of the perpetrators. Police believe it was an attempted crypto robbery, according to information given to Aftonbladet."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T08:15:46+01:00"
+      }
+    },
     {
       "id": "19256ae63883",
       "schema_version": 1,
@@ -5165,32 +5191,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T14:31:00+01:00"
-      }
-    },
-    {
-      "id": "d68c89beb978",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=64208eea-0bd2-455d-8db8-c64bf3ab55e0",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=64208eea-0bd2-455d-8db8-c64bf3ab55e0",
-      "published_at": "2026-12-15T14:09:12+01:00",
-      "fetched_at": "2026-12-15T14:15:41+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Deporterades från Thailand",
-        "summary": "Svensk greps på Arlanda",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Deported from Thailand",
-        "summary": "Swede arrested at Arlanda"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T14:15:48+01:00"
       }
     }
   ]
