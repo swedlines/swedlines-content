@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-19T14:30:54+01:00",
+  "generated_at": "2026-12-19T15:01:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "69e2077c6d3a",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/R1ya7O/polisens-varnings-sms-de-kan-bli-maltavlor",
+      "guid": "https://www.aftonbladet.se/nyheter/a/R1ya7O/polisens-varnings-sms-de-kan-bli-maltavlor?utm_medium=rss",
+      "published_at": "2026-12-19T14:51:34+01:00",
+      "fetched_at": "2026-12-19T15:00:53+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/326a4cf5-dfdf-3c4e-8c18-afcd6d5b4aaf?format=auto&s=4f3e80d927bd1e7807613868d5bfaa03dbd58ee8&w=1000",
+      "sv": {
+        "title": "Polisens kryptovarning – de kan bli måltavlor",
+        "summary": "Polisen skickar varnings-sms till personer som finns på läckta listor över personer med tillgångar i…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police warning over crypto – they could become targets",
+        "summary": "Police are sending warning texts to people who appear on leaked lists of people with assets in…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T15:01:00+01:00"
+      }
+    },
     {
       "id": "c14f1bad0841",
       "schema_version": 1,
@@ -641,6 +668,40 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T08:15:46+01:00"
+      }
+    },
+    {
+      "id": "7334e6c13835",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/krim/misstankt-kidnappningsforsok-i-johanneberg-helikopterjakt-efter-garningsman.be6755ce-2ed1-543b-92b3-375119a01e2b",
+      "guid": "be6755ce-2ed1-543b-92b3-375119a01e2b",
+      "published_at": "2026-12-19T07:54:19+01:00",
+      "fetched_at": "2026-12-19T15:00:55+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Krim",
+        "Tagg: breaking-GP",
+        "Tagg: Göteborg",
+        "Tagg: Vapenbrott",
+        "Tagg: Polisen"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/15fe372c-561a-396a-9a50-e28d8dde3bd2",
+      "sv": {
+        "title": "Misstanken: Kryptorånare slog till i Johanneberg",
+        "summary": "Man överfallen i sin bostad under fredagen • Gärningsmännen jagades med helikopter.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspicion: Crypto robbers strike in Johanneberg",
+        "summary": "Man assaulted in his home on Friday • Perpetrators hunted by helicopter."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T15:01:00+01:00"
       }
     },
     {
@@ -5287,55 +5348,6 @@
       "en": {
         "title": "Suspected dismemberment victim identified after 23 years",
         "summary": "A dismembered male body found buried in a garden in Malmö 23 years ago has now been…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T09:30:49+01:00"
-      }
-    },
-    {
-      "id": "54e1d9c24f7e",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81268",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81268&utm_medium=rss",
-      "published_at": "2026-12-17T09:16:42+01:00",
-      "fetched_at": "2026-12-17T09:30:42+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Styckmördad man identifierad efter 23 år"
-      },
-      "en": {
-        "title": "Dismembered man identified after 23 years"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T09:30:49+01:00"
-      }
-    },
-    {
-      "id": "6b442ada71bb",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/skane/styckad-manskropp-identifierad-efter-23-ar",
-      "guid": "https://www.svt.se/nyheter/lokalt/skane/styckad-manskropp-identifierad-efter-23-ar",
-      "published_at": "2026-12-17T09:14:45+01:00",
-      "fetched_at": "2026-12-17T09:30:41+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Styckad manskropp i Malmö identifierad efter 23 år",
-        "summary": "I juni 2003 anträffades en styckad manskropp nedgrävd i en trädgård i ett koloniområde i stadsdelen Kirseberg i Malmö. Nu har mannen identifierats.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Dismembered male body in Malmö identified after 23 years",
-        "summary": "In June 2003, a dismembered male body was found buried in a garden in a allotment area in the Kirseberg district of Malmö. The man has now been identified."
       },
       "translation": {
         "status": "done",
