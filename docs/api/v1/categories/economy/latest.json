@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-19T13:15:54+01:00",
+  "generated_at": "2026-12-19T13:30:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9b16164de7ba",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/53nVMK/johanna-26-om-personalflykten-fran-clas-ohlson-domedagskansla",
+      "guid": "https://www.aftonbladet.se/nyheter/a/53nVMK/johanna-26-om-personalflykten-fran-clas-ohlson-domedagskansla?utm_medium=rss",
+      "published_at": "2026-12-19T13:21:54+01:00",
+      "fetched_at": "2026-12-19T13:30:50+01:00",
+      "category": "economy",
+      "image_url": "https://akamai.vgc.no/v2/images/6ee41207-c927-3ba0-acfc-b9ba4c7e6c9f?format=auto&s=0e2f48439ed66edd986518b17a4094920c400d55&w=1000",
+      "sv": {
+        "title": "Johanna, 26, om personalflykten från Clas Ohlson: ”Domedagskänsla”",
+        "summary": "Lagerarbetaren Johanna, 26, har fått sänkt lön",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Johanna, 26, on the staff exodus from Clas Ohlson: \"Doomsday feeling\"",
+        "summary": "Warehouse worker Johanna, 26, has had her pay cut"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T13:30:56+01:00"
+      }
+    },
+    {
+      "id": "bedd20749539",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/ryss-pekas-ut-for-bomb-i-kiev-dodade-militarer",
+      "guid": "08151091-8381-4460-a329-2a9e4d8fb676",
+      "published_at": "2026-12-19T13:10:40+01:00",
+      "fetched_at": "2026-12-19T13:30:51+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/7d72cff1-c7c9-4506-a7ed-9251c62b9187.jpg?width=600",
+      "sv": {
+        "title": "Ryss pekas ut för bomb i Kiev – dödade militärer",
+        "summary": "En rysk man anklagas för förra veckans dödliga bilbomb i Kiev, rapporterar The Kyiv Independent.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Russian man named as suspect in Kyiv bombing that killed soldiers",
+        "summary": "A Russian man is charged over last week's fatal car bomb in Kyiv, reports The Kyiv Independent."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T13:30:56+01:00"
+      }
+    },
     {
       "id": "89f9dfbb7715",
       "schema_version": 1,
@@ -5273,56 +5327,6 @@
       "en": {
         "title": "Stock market opens cautiously",
         "summary": "After the \"plot-land rally on steroids\" on Wall Street and Thursday's strong close finishing in the green, the Stockholm Stock Exchange opens Friday trading slightly higher."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T09:30:59+01:00"
-      }
-    },
-    {
-      "id": "7c5524f85900",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/fastighetsaffarer/huset-i-oxie-salt-igen-efter-kort-tid",
-      "guid": "55a02365-fc2e-41a5-90c1-8cd97072bb7c",
-      "published_at": "2026-12-18T09:13:44+01:00",
-      "fetched_at": "2026-12-18T09:15:41+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Huset i Oxie sålt igen efter kort tid"
-      },
-      "en": {
-        "title": "House in Oxie sold again after short time"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T09:15:46+01:00"
-      }
-    },
-    {
-      "id": "ad18d83f615c",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/nyheter/leksakskedjan-br-ateruppstar-i-sverige-siktar-pa-40-butiker",
-      "guid": "0e650922-c1e8-41c9-bd16-a00b92814ee3",
-      "published_at": "2026-12-18T09:09:32+01:00",
-      "fetched_at": "2026-12-18T09:30:53+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/c424ac22-0f98-4472-ad61-65c9ee3acd3d.jpeg?width=600",
-      "sv": {
-        "title": "Leksakskedjan BR återuppstår i Sverige – siktar på 40 butiker",
-        "summary": "Åtta år efter den omskrivna konkursen är den danska leksakskedjan BR på väg tillbaka till Sverige. Målet är att ha 40 butiker och tusen anställda inom några år.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Toy chain BR returns to Sweden – aims for 40 stores",
-        "summary": "Eight years after the much-discussed bankruptcy, Danish toy chain BR is on its way back to Sweden. The goal is to have 40 stores and a thousand employees within a few years."
       },
       "translation": {
         "status": "done",
