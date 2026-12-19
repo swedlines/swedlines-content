@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-19T08:30:55+01:00",
+  "generated_at": "2026-12-19T09:01:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "413cbd2dc6d6",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9368552",
+      "guid": "rss:sr.se/article/9368552",
+      "published_at": "2026-12-19T08:58:00+01:00",
+      "fetched_at": "2026-12-19T09:00:49+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Misstänkt rånförsök – kan ha varit ute efter krypto",
+        "summary": "Polisen i Göteborg larmades under fredagskvällen om ett rånförsök i en bostad och enligt uppgifter till Aftonbladet, ska det röra sig om ett försök till ett kryptorån. Gärningsmännen ska ha ringt på dörren och när en man öppnade dörren tog de tag i mannen och slog honom.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Suspected robbery attempt – may have been after crypto",
+        "summary": "Police in Göteborg were alerted on Friday evening to a robbery attempt at a residence and, according to information to Aftonbladet, it is believed to have been an attempted crypto robbery. The perpetrators reportedly rang the doorbell and when a man opened the door, they grabbed him and hit him."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T09:00:56+01:00"
+      }
+    },
     {
       "id": "b7b750f3192f",
       "schema_version": 1,
@@ -5310,33 +5336,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T21:45:46+01:00"
-      }
-    },
-    {
-      "id": "abc3edd5f02c",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/JnJa5X/laste-dodsannonser-slog-till-mot-de-dodas-hem",
-      "guid": "https://www.aftonbladet.se/nyheter/a/JnJa5X/laste-dodsannonser-slog-till-mot-de-dodas-hem?utm_medium=rss",
-      "published_at": "2026-12-16T21:00:00+01:00",
-      "fetched_at": "2026-12-16T21:01:00+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/196efa62-6229-31f3-8885-433f552664e3?format=auto&s=0e2d6eeba8c06045e2a9f6bdae52d026b7138619&w=1000",
-      "sv": {
-        "title": "Läste dödsannonser – slog till mot de dödas hem",
-        "summary": "Tydliga mönstret: 1-8 dagar ✓ Polisens råd",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Read obituaries – then hit the homes of the dead",
-        "summary": "Clear pattern: 1-8 days ✓ Police advice"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T21:01:06+01:00"
       }
     }
   ]
