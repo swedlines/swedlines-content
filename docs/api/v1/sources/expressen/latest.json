@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-19T05:15:49+01:00",
+  "generated_at": "2026-12-19T05:30:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5ba16b82356c",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9c616ebe-ab23-4d64-b442-bf7d19401000",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=9c616ebe-ab23-4d64-b442-bf7d19401000",
+      "published_at": "2026-12-19T05:21:29+01:00",
+      "fetched_at": "2026-12-19T05:30:47+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Dödlig översvämning",
+        "summary": "Flera döda i Ecuador",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Deadly flooding",
+        "summary": "Several dead in Ecuador"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T05:30:52+01:00"
+      }
+    },
     {
       "id": "5d2640b754f0",
       "schema_version": 1,
@@ -5165,32 +5191,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T13:31:00+01:00"
-      }
-    },
-    {
-      "id": "db77c87b0fc1",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/krim/skoldadet-i-fagersta-utreds-som-terrorbrott",
-      "guid": "https://www.expressen.se/nyheter/krim/skoldadet-i-fagersta-utreds-som-terrorbrott/",
-      "published_at": "2026-12-15T12:49:14+01:00",
-      "fetched_at": "2026-12-15T12:52:46+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Skoldådet i Fagersta utreds som terrorbrott",
-        "summary": "Liam Nebel, 18, misstänks för att ha huggit ihjäl en person och skadat andra med ett svärd på en skola i Fagersta. Nu meddelar åklagaren att dådet utreds som ett terrorbrott.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Fagersta school attack investigated as terrorist offence",
-        "summary": "Liam Nebel, 18, is suspected of having stabbed a person to death and injured others with a sword at a school in Fagersta. The prosecutor now says the attack is being investigated as a terrorist offence."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T12:52:53+01:00"
       }
     }
   ]

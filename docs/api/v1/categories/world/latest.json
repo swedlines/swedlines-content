@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-19T05:01:02+01:00",
+  "generated_at": "2026-12-19T05:30:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5ba16b82356c",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9c616ebe-ab23-4d64-b442-bf7d19401000",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=9c616ebe-ab23-4d64-b442-bf7d19401000",
+      "published_at": "2026-12-19T05:21:29+01:00",
+      "fetched_at": "2026-12-19T05:30:47+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Dödlig översvämning",
+        "summary": "Flera döda i Ecuador",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Deadly flooding",
+        "summary": "Several dead in Ecuador"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T05:30:52+01:00"
+      }
+    },
     {
       "id": "681b73323ee0",
       "schema_version": 1,
@@ -5308,35 +5334,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T21:30:48+01:00"
-      }
-    },
-    {
-      "id": "bba7d2118849",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1IzvxZXBSTsC7i6Fwgc76U/foerbandschefen-hela-ukraina-vaentar-pa-svenska-gripenplanen",
-      "guid": "1IzvxZXBSTsC7i6Fwgc76U",
-      "published_at": "2026-12-16T20:59:54+01:00",
-      "fetched_at": "2026-12-16T21:15:47+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Utrikesnyheter"
-      ],
-      "sv": {
-        "title": "Förbandschefen: ”Hela Ukraina väntar” – på svenska Gripenplanen",
-        "summary": "Piloterna står redo • 16 flygplan väntas efter årsskiftet",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Squadron commander: \"All of Ukraine is waiting\" – on the Swedish Gripen plane",
-        "summary": "The pilots are ready • 16 aircraft are expected after the turn of the year"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T21:15:54+01:00"
       }
     }
   ]
