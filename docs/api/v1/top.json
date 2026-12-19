@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:15:49+01:00",
+  "generated_at": "2026-12-19T20:30:54+01:00",
   "count": 29,
   "stories": [
     {
@@ -990,6 +990,82 @@
       ]
     },
     {
+      "id": "e32779d751bf",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-19T18:27:08+01:00",
+      "last_published_at": "2026-12-19T20:16:28+01:00",
+      "lead": {
+        "id": "e32779d751bf",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/QrxEoW/800-kilo-kopparkabel-hittades-i-bil-man-gripen",
+        "guid": "https://www.aftonbladet.se/nyheter/a/QrxEoW/800-kilo-kopparkabel-hittades-i-bil-man-gripen?utm_medium=rss",
+        "published_at": "2026-12-19T18:27:08+01:00",
+        "fetched_at": "2026-12-19T18:30:49+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/b742e73a-8103-3928-a500-86807715d3ce?format=auto&s=e0e3e7786887b554d2d0a9fe414ffd5157ad3b88&w=1000",
+        "sv": {
+          "title": "800 kilo kopparkabel hittades i bil – man gripen",
+          "summary": "Tullen stoppade en tungt lastad skåpbil utanför Nynäshamn. I fordonet hittades nästan 800 kilo…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "800 kilos of copper cable found in car – man arrested",
+          "summary": "Customs stopped a heavily loaded van outside Nynäshamn. Nearly 800 kilos were found in the vehicle…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T18:30:56+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "25c67a68ccea",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=a138144c-965b-4127-9254-4cc7b031b41b",
+          "published_at": "2026-12-19T20:16:28+01:00",
+          "sv": {
+            "title": "Hade 793 kilo koppar i bilen"
+          },
+          "en": {
+            "title": "Had 793 kilos of copper in the car"
+          }
+        },
+        {
+          "id": "0ce07d5e29df",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81341",
+          "published_at": "2026-12-19T18:28:20+01:00",
+          "sv": {
+            "title": "Greps – med 800 kilo koppar i bilen"
+          },
+          "en": {
+            "title": "Arrested – with 800 kilos of copper in car"
+          }
+        },
+        {
+          "id": "e32779d751bf",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/QrxEoW/800-kilo-kopparkabel-hittades-i-bil-man-gripen",
+          "published_at": "2026-12-19T18:27:08+01:00",
+          "sv": {
+            "title": "800 kilo kopparkabel hittades i bil – man gripen"
+          },
+          "en": {
+            "title": "800 kilos of copper cable found in car – man arrested"
+          }
+        }
+      ]
+    },
+    {
       "id": "5928ef7fbac7",
       "source_count": 3,
       "sources": [
@@ -1449,69 +1525,6 @@
           },
           "en": {
             "title": "Despite traffic chaos – 17,890 watch outdoor match"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e32779d751bf",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-19T18:27:08+01:00",
-      "last_published_at": "2026-12-19T18:28:20+01:00",
-      "lead": {
-        "id": "e32779d751bf",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/QrxEoW/800-kilo-kopparkabel-hittades-i-bil-man-gripen",
-        "guid": "https://www.aftonbladet.se/nyheter/a/QrxEoW/800-kilo-kopparkabel-hittades-i-bil-man-gripen?utm_medium=rss",
-        "published_at": "2026-12-19T18:27:08+01:00",
-        "fetched_at": "2026-12-19T18:30:49+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/b742e73a-8103-3928-a500-86807715d3ce?format=auto&s=e0e3e7786887b554d2d0a9fe414ffd5157ad3b88&w=1000",
-        "sv": {
-          "title": "800 kilo kopparkabel hittades i bil – man gripen",
-          "summary": "Tullen stoppade en tungt lastad skåpbil utanför Nynäshamn. I fordonet hittades nästan 800 kilo…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "800 kilos of copper cable found in car – man arrested",
-          "summary": "Customs stopped a heavily loaded van outside Nynäshamn. Nearly 800 kilos were found in the vehicle…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T18:30:56+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0ce07d5e29df",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81341",
-          "published_at": "2026-12-19T18:28:20+01:00",
-          "sv": {
-            "title": "Greps – med 800 kilo koppar i bilen"
-          },
-          "en": {
-            "title": "Arrested – with 800 kilos of copper in car"
-          }
-        },
-        {
-          "id": "e32779d751bf",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/QrxEoW/800-kilo-kopparkabel-hittades-i-bil-man-gripen",
-          "published_at": "2026-12-19T18:27:08+01:00",
-          "sv": {
-            "title": "800 kilo kopparkabel hittades i bil – man gripen"
-          },
-          "en": {
-            "title": "800 kilos of copper cable found in car – man arrested"
           }
         }
       ]
