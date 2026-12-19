@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:15:50+01:00",
+  "generated_at": "2026-12-19T08:30:55+01:00",
   "count": 17,
   "stories": [
     {
@@ -674,6 +674,69 @@
       ]
     },
     {
+      "id": "b4fa728552fb",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-19T06:19:17+01:00",
+      "last_published_at": "2026-12-19T08:13:26+01:00",
+      "lead": {
+        "id": "b4fa728552fb",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/Oy33Vq/jurist-om-moderna-museets-lyxresor-skal-att-misstanka-mutbrott",
+        "guid": "https://www.svd.se/a/Oy33Vq/jurist-om-moderna-museets-lyxresor-skal-att-misstanka-mutbrott?utm_medium=rss",
+        "published_at": "2026-12-19T06:19:17+01:00",
+        "fetched_at": "2026-12-19T06:30:50+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/3dd7a096-5236-39ef-a4fb-b1dad50776d7?format=auto&s=9804ed565e88b4710356c2994d45b31fbb1c55b7&w=1000",
+        "sv": {
+          "title": "Tidigare åklagare: Skäl att misstänka mutbrott",
+          "summary": "Anställda på Moderna museet har bjudits på lyxiga resor. Leif Görts, tidigare åklagare vid…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Former prosecutor: Grounds to suspect bribery",
+          "summary": "Employees at Moderna museet have been treated to luxury trips. Leif Görts, former prosecutor at…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T06:30:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "224e7cca3cc1",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/aklagaren-fore-intranget-risk-for-brott-mot-busch",
+          "published_at": "2026-12-19T08:13:26+01:00",
+          "sv": {
+            "title": "Åklagaren före intrånget: Risk för brott mot Busch"
+          },
+          "en": {
+            "title": "Prosecutor before the break-in: Risk of crime against Busch"
+          }
+        },
+        {
+          "id": "b4fa728552fb",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Oy33Vq/jurist-om-moderna-museets-lyxresor-skal-att-misstanka-mutbrott",
+          "published_at": "2026-12-19T06:19:17+01:00",
+          "sv": {
+            "title": "Tidigare åklagare: Skäl att misstänka mutbrott"
+          },
+          "en": {
+            "title": "Former prosecutor: Grounds to suspect bribery"
+          }
+        }
+      ]
+    },
+    {
       "id": "d8b32baeb0f8",
       "source_count": 2,
       "sources": [
@@ -1247,73 +1310,6 @@
           },
           "en": {
             "title": "Data breach at Bianca Ingrosso's makeup company"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ab1e6da21dbe",
-      "source_count": 2,
-      "sources": [
-        "gp",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-18T10:19:17+01:00",
-      "last_published_at": "2026-12-18T20:26:37+01:00",
-      "lead": {
-        "id": "ab1e6da21dbe",
-        "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/ekonomi/omkring-100-medarbetare-har-lamnat-clas-ohlson.e5fb8d66-5bd6-58c8-901d-eba1bb3abe65",
-        "guid": "e5fb8d66-5bd6-58c8-901d-eba1bb3abe65",
-        "published_at": "2026-12-18T10:19:17+01:00",
-        "fetched_at": "2026-12-18T10:30:49+01:00",
-        "category": "economy",
-        "feed_categories": [
-          "Ekonomi",
-          "Tagg: breaking-GP"
-        ],
-        "image_url": "https://vcdn.polarismedia.no/92df1b0f-e1df-32c8-bdb2-1d563c15fbb6",
-        "sv": {
-          "title": "Clas Ohlson försämrade villkoren – 100 har lämnat",
-          "summary": "Facket kritiskt efter att bolaget registrerat storvinst: ”Helt galet”.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Clas Ohlson worsened terms – 100 have left",
-          "summary": "Union critical after the company registered a huge profit: \"Completely crazy\"."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-18T10:30:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "4e9ab4dcdb46",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/1q7W163CXeEPHDLizLT95l/uppmanar-till-bojkott-av-clas-ohlson-inga-julklappar-hos-er",
-          "published_at": "2026-12-18T20:26:37+01:00",
-          "sv": {
-            "title": "Uppmanar till bojkott av Clas Ohlson: ”Inga julklappar hos er”"
-          },
-          "en": {
-            "title": "Calls for boycott of Clas Ohlson: \"No Christmas presents from you\""
-          }
-        },
-        {
-          "id": "ab1e6da21dbe",
-          "source": "gp",
-          "url": "https://www.gp.se/ekonomi/omkring-100-medarbetare-har-lamnat-clas-ohlson.e5fb8d66-5bd6-58c8-901d-eba1bb3abe65",
-          "published_at": "2026-12-18T10:19:17+01:00",
-          "sv": {
-            "title": "Clas Ohlson försämrade villkoren – 100 har lämnat"
-          },
-          "en": {
-            "title": "Clas Ohlson worsened terms – 100 have left"
           }
         }
       ]
