@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:15:54+01:00",
+  "generated_at": "2026-12-19T22:31:12+01:00",
   "count": 30,
   "stories": [
     {
@@ -1607,6 +1607,69 @@
       ]
     },
     {
+      "id": "7cc9b1471124",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-19T22:25:16+01:00",
+      "last_published_at": "2026-12-19T22:25:17+01:00",
+      "lead": {
+        "id": "7cc9b1471124",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/QrxE8J/tusentals-demonstrerar-mot-israels-nya-regering",
+        "guid": "https://www.aftonbladet.se/nyheter/a/QrxE8J/tusentals-demonstrerar-mot-israels-nya-regering?utm_medium=rss",
+        "published_at": "2026-12-19T22:25:16+01:00",
+        "fetched_at": "2026-12-19T22:31:06+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/c0d47ca2-4cb4-3b94-ae85-c648a112f685?format=auto&s=3e57846ceede1ccd1a65bce6c7bd5d5fcf0dc1a4&w=1000",
+        "sv": {
+          "title": "Tusentals demonstrerar mot Israels nya regering",
+          "summary": "Den tidigare israeliske premiärministern Benjamin Netanyahu uppmanar till kamp mot den nya…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Thousands demonstrate against Israel's new government",
+          "summary": "Former Israeli prime minister Benjamin Netanyahu calls for a fight against the new…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T22:31:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ad959a07e5b5",
+          "source": "svd",
+          "url": "https://www.svd.se/a/vkO89l/tusentals-demonstrerar-mot-israels-nya-regering",
+          "published_at": "2026-12-19T22:25:17+01:00",
+          "sv": {
+            "title": "Tusentals demonstrerar mot Israels nya regering"
+          },
+          "en": {
+            "title": "Thousands demonstrate against Israel's new government"
+          }
+        },
+        {
+          "id": "7cc9b1471124",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/QrxE8J/tusentals-demonstrerar-mot-israels-nya-regering",
+          "published_at": "2026-12-19T22:25:16+01:00",
+          "sv": {
+            "title": "Tusentals demonstrerar mot Israels nya regering"
+          },
+          "en": {
+            "title": "Thousands demonstrate against Israel's new government"
+          }
+        }
+      ]
+    },
+    {
       "id": "9e350850e954",
       "source_count": 2,
       "sources": [
@@ -2355,69 +2418,6 @@
           },
           "en": {
             "title": "Here are the bugs that live in the Christmas tree"
-          }
-        }
-      ]
-    },
-    {
-      "id": "800311f8ca3c",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-19T10:35:28+01:00",
-      "last_published_at": "2026-12-19T10:51:58+01:00",
-      "lead": {
-        "id": "800311f8ca3c",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/flytande-datacenter-pa-vag-till-norge",
-        "guid": "f3486216-c29d-468e-8515-3a42d0ef162d",
-        "published_at": "2026-12-19T10:35:28+01:00",
-        "fetched_at": "2026-12-19T10:45:47+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/9a75010f-56fd-4411-86b6-59d2c8304e53.jpg?width=600",
-        "sv": {
-          "title": "Flytande datacenter på väg till Norge",
-          "summary": "En prototyp av ett flytande datacenter ska placeras utanför den norska kusten nära Stavanger.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Floating data centre on its way to Norway",
-          "summary": "A prototype of a floating data centre is set to be placed off the Norwegian coast near Stavanger."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T10:45:53+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6c2f18eb4feb",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/flytande-datacenter-pa-vag-till-norge",
-          "published_at": "2026-12-19T10:51:58+01:00",
-          "sv": {
-            "title": "Flytande datacenter på väg till Norge"
-          },
-          "en": {
-            "title": "Floating data centre heading to Norway"
-          }
-        },
-        {
-          "id": "800311f8ca3c",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/flytande-datacenter-pa-vag-till-norge",
-          "published_at": "2026-12-19T10:35:28+01:00",
-          "sv": {
-            "title": "Flytande datacenter på väg till Norge"
-          },
-          "en": {
-            "title": "Floating data centre on its way to Norway"
           }
         }
       ]
