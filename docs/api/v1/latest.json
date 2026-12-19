@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-19T07:15:51+01:00",
+  "generated_at": "2026-12-19T07:31:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ac09165ffe95",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/kultur/ekg-nej-dar-la-jag-in-mitt-veto-for-julbordet",
+      "guid": "https://www.dn.se/kultur/ekg-nej-dar-la-jag-in-mitt-veto-for-julbordet/",
+      "published_at": "2026-12-19T07:30:00+01:00",
+      "fetched_at": "2026-12-19T07:30:55+01:00",
+      "category": "culture",
+      "image_url": "https://static.bonniernews.se/ba/fa243a1e-b5b4-4bc1-a1ff-20601de15360.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "EKG: Nej, där la jag in mitt veto för julbordet",
+        "summary": "Att ta bort eller lägga till något på julbordet kan vara traumatiskt. Hur ska det gå för EKG och Blixten i år?",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "EKG: No, that's where I put my veto on the Christmas buffet",
+        "summary": "Adding or removing something from the Christmas buffet can be traumatic. How will it go for EKG and Blixten this year?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T07:31:04+01:00"
+      }
+    },
     {
       "id": "8c1f32a75efc",
       "schema_version": 1,
@@ -26,6 +53,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T07:15:47+01:00"
+      }
+    },
+    {
+      "id": "a40aa15ac96b",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/veckans-viktigaste-fran-di-s-nyhetstjanster-_VOyp",
+      "guid": "70c39c4b-1a1d-46d3-b48f-ad6676565fb7",
+      "published_at": "2026-12-19T07:12:20+01:00",
+      "fetched_at": "2026-12-19T07:30:57+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/45077de6-cadd-4d4f-bc9c-6ab4592baaa4.jpeg?width=600",
+      "sv": {
+        "title": "Veckans viktigaste från Di:s nyhetstjänster",
+        "summary": "EU:s energikommissionär Dan Jørgensen lovar teknikneutralitet i kommande lagstiftning – och öppnar därmed för att kärnkraft kan tas med i nästa stora energipaket.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "This week's most important from Di's news services",
+        "summary": "EU Energy Commissioner Dan Jørgensen promises technology neutrality in upcoming legislation, and thereby opens the door for nuclear power to be included in the next major energy package."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T07:31:04+01:00"
       }
     },
     {
@@ -5405,58 +5459,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T17:31:01+01:00"
-      }
-    },
-    {
-      "id": "bb49b1b13b9e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/magdalena-andersson-om-sd-samarbete-kommer-aldrig-forhandla",
-      "guid": "https://www.expressen.se/nyheter/politik/magdalena-andersson-om-sd-samarbete-kommer-aldrig-forhandla/",
-      "published_at": "2026-12-18T17:17:04+01:00",
-      "fetched_at": "2026-12-18T17:30:54+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "Magdalena Andersson om SD-samarbete: ”Kommer aldrig förhandla”",
-        "summary": "S-profilen Max Jerneck tycker att partiet behöver samarbeta med SD i sakfrågor. Men det kommer inte hända, säger partiledare Magdalena Andersson. – Det är en djupt ideologisk ståndpunkt. Vi är ju varandras politiska motpoler, säger hon i en intervju med DN.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Magdalena Andersson on SD cooperation: \"Will never negotiate\"",
-        "summary": "Social Democrat figure Max Jerneck believes the party needs to cooperate with the Sweden Democrats on policy issues. But that will not happen, says party leader Magdalena Andersson. – It is a deeply ideological position. We are each other's political opponents, she says in an interview with DN."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T17:31:01+01:00"
-      }
-    },
-    {
-      "id": "c317478dfd6b",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/jonkoping/efterratten-for-aldre-dras-in-i-eksjo-det-ar-bedrovligt",
-      "guid": "https://www.svt.se/nyheter/lokalt/jonkoping/efterratten-for-aldre-dras-in-i-eksjo-det-ar-bedrovligt",
-      "published_at": "2026-12-18T17:14:19+01:00",
-      "fetched_at": "2026-12-18T18:45:39+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Efterrätten för äldre dras in i Eksjö: ”Det är bedrövligt”",
-        "summary": "Politikerna i Eksjö har beslutat att de äldre på boenden i kommunen endast kommer att serveras efterrätt fem dagen i veckan i stället för sju. – Jag blir rörd i negativ bemärkelse, det är bedrövligt, säger Eksjöbon Barbro Orrby.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Dessert for elderly dropped in Eksjö: \"It is appalling\"",
-        "summary": "Eksjö's politicians have decided that elderly residents of care homes in the municipality will only be served dessert five days a week instead of seven. \"I am moved in a negative sense, it is appalling,\" says Eksjö resident Barbro Orrby."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T18:45:46+01:00"
       }
     }
   ]
