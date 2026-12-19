@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-19T09:01:02+01:00",
+  "generated_at": "2026-12-19T09:31:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0bdd945add20",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/nils-littorin-och-medierna-vem-ar-idioten",
+      "guid": "b50817c4-d467-4605-a0bb-02400a3a62a6",
+      "published_at": "2026-12-19T09:30:00+01:00",
+      "fetched_at": "2026-12-19T09:30:58+01:00",
+      "category": "culture",
+      "image_url": "https://static.bonniernews.se/ba/77bec7ac-9572-4f31-ac9e-7d51e62f3700.jpeg?width=600",
+      "sv": {
+        "title": "Nils Littorin och medierna – vem är idioten?"
+      },
+      "en": {
+        "title": "Nils Littorin and the media – who is the idiot?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-19T09:31:01+01:00"
+      }
+    },
     {
       "id": "b83e103d99bd",
       "schema_version": 1,
@@ -5596,33 +5620,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T19:15:51+01:00"
-      }
-    },
-    {
-      "id": "d95b69f01402",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/wd88dG/grotkaoset-felix-forsvarar-utskallda-plastkorven",
-      "guid": "https://www.aftonbladet.se/nyheter/a/wd88dG/grotkaoset-felix-forsvarar-utskallda-plastkorven?utm_medium=rss",
-      "published_at": "2026-12-15T18:37:34+01:00",
-      "fetched_at": "2026-12-15T18:45:39+01:00",
-      "category": "culture",
-      "image_url": "https://akamai.vgc.no/v2/images/b00f40b8-abf0-3de9-9ad4-8b2eb68226ea?format=auto&s=a536f6dbaa41d592dec59156d0203886302002ec&w=1000",
-      "sv": {
-        "title": "Grötkaoset: Felix försvarar utskällda plastkorven",
-        "summary": "Felix: ”Klipp först, kläm sedan” ✓ Hånas",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Porridge chaos: Felix defends the scorned plastic sausage",
-        "summary": "Felix: “Cut first, squeeze after” ✓ Mocked"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T18:45:45+01:00"
       }
     }
   ]
