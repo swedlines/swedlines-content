@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:01:08+01:00",
+  "generated_at": "2026-12-20T20:15:49+01:00",
   "count": 26,
   "stories": [
     {
@@ -277,6 +277,95 @@
           },
           "en": {
             "title": "Claims election fraud"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8dd77c335e3b",
+      "source_count": 4,
+      "sources": [
+        "di",
+        "expressen",
+        "sr",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-20T19:34:09+01:00",
+      "last_published_at": "2026-12-20T20:07:36+01:00",
+      "lead": {
+        "id": "8dd77c335e3b",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka",
+        "guid": "ab832696-8304-451c-a77f-c636a554b6d1",
+        "published_at": "2026-12-20T19:34:09+01:00",
+        "fetched_at": "2026-12-20T19:45:44+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/d2852570-298e-4dc6-928a-e7530a531a45.jpg?width=600",
+        "sv": {
+          "title": "Ikea drabbat av dataläcka",
+          "summary": "Ikeakunders namn och mejladresser kan ha röjts i en dataläcka hos en recencionstjänst.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ikea hit by data leak",
+          "summary": "Names and email addresses of Ikea customers may have been exposed in a data leak at a review service."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T19:45:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "193afc32a968",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/ikea-drabbat-av-datalacka",
+          "published_at": "2026-12-20T20:07:36+01:00",
+          "sv": {
+            "title": "Ikea drabbat av dataläcka"
+          },
+          "en": {
+            "title": "Ikea hit by data leak"
+          }
+        },
+        {
+          "id": "011f35501d4a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368858",
+          "published_at": "2026-12-20T19:51:00+01:00",
+          "sv": {
+            "title": "Ikea drabbat av dataläcka"
+          },
+          "en": {
+            "title": "Ikea hit by data leak"
+          }
+        },
+        {
+          "id": "87902ac67358",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0d395ef4-23a3-4361-a03d-2e1d4ee856e8",
+          "published_at": "2026-12-20T19:36:44+01:00",
+          "sv": {
+            "title": "Dataläcka hos Ikea"
+          },
+          "en": {
+            "title": "Data leak at Ikea"
+          }
+        },
+        {
+          "id": "8dd77c335e3b",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka",
+          "published_at": "2026-12-20T19:34:09+01:00",
+          "sv": {
+            "title": "Ikea drabbat av dataläcka"
+          },
+          "en": {
+            "title": "Ikea hit by data leak"
           }
         }
       ]
@@ -891,82 +980,6 @@
           },
           "en": {
             "title": "JD Vance booed after election fiasco"
-          }
-        }
-      ]
-    },
-    {
-      "id": "8dd77c335e3b",
-      "source_count": 3,
-      "sources": [
-        "di",
-        "expressen",
-        "sr"
-      ],
-      "first_published_at": "2026-12-20T19:34:09+01:00",
-      "last_published_at": "2026-12-20T19:51:00+01:00",
-      "lead": {
-        "id": "8dd77c335e3b",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka",
-        "guid": "ab832696-8304-451c-a77f-c636a554b6d1",
-        "published_at": "2026-12-20T19:34:09+01:00",
-        "fetched_at": "2026-12-20T19:45:44+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/d2852570-298e-4dc6-928a-e7530a531a45.jpg?width=600",
-        "sv": {
-          "title": "Ikea drabbat av dataläcka",
-          "summary": "Ikeakunders namn och mejladresser kan ha röjts i en dataläcka hos en recencionstjänst.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ikea hit by data leak",
-          "summary": "Names and email addresses of Ikea customers may have been exposed in a data leak at a review service."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T19:45:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "011f35501d4a",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9368858",
-          "published_at": "2026-12-20T19:51:00+01:00",
-          "sv": {
-            "title": "Ikea drabbat av dataläcka"
-          },
-          "en": {
-            "title": "Ikea hit by data leak"
-          }
-        },
-        {
-          "id": "87902ac67358",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0d395ef4-23a3-4361-a03d-2e1d4ee856e8",
-          "published_at": "2026-12-20T19:36:44+01:00",
-          "sv": {
-            "title": "Dataläcka hos Ikea"
-          },
-          "en": {
-            "title": "Data leak at Ikea"
-          }
-        },
-        {
-          "id": "8dd77c335e3b",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka",
-          "published_at": "2026-12-20T19:34:09+01:00",
-          "sv": {
-            "title": "Ikea drabbat av dataläcka"
-          },
-          "en": {
-            "title": "Ikea hit by data leak"
           }
         }
       ]
