@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-20T19:45:51+01:00",
+  "generated_at": "2026-12-20T20:01:08+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4fa0a9e2bd74",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/expressens-adventschatt",
+      "guid": "https://www.expressen.se/nyheter/sverige/expressens-adventschatt/",
+      "published_at": "2026-12-20T19:43:40+01:00",
+      "fetched_at": "2026-12-20T20:00:59+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Expressens adventschatt",
+        "summary": "Har du under året gjort något som inte var så snällt? Kanske du gjort sönder saker, sagt något dumt eller skällt. Är du rädd att tomten inte kommer ge dig en klapp? Lösningen finns i Expressens app.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Expressen's Advent chat",
+        "summary": "Have you done anything this year that was not so nice? Maybe you broke things, said something stupid or shouted at someone. Are you afraid that Santa will not give you a present? The solution is in the Expressen app."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T20:01:05+01:00"
+      }
+    },
     {
       "id": "87902ac67358",
       "schema_version": 1,
@@ -5165,32 +5191,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T15:15:45+01:00"
-      }
-    },
-    {
-      "id": "ad5afebf33cd",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/kungligt/tv4-falls-for-sjukhusbild-pa-mette-marit",
-      "guid": "https://www.expressen.se/nyheter/kungligt/tv4-falls-for-sjukhusbild-pa-mette-marit/",
-      "published_at": "2026-12-16T14:45:02+01:00",
-      "fetched_at": "2026-12-16T15:00:56+01:00",
-      "category": "culture",
-      "sv": {
-        "title": "TV4 fälls för sjukhusbild på Mette-Marit",
-        "summary": "Norska hovet anmälde TV4 för en smygbild på drottning Mette-Marit på Rikshospitalet i Oslo. Nu fälls kanalen av medieombudsmannen. – Jag accepterar beslutet, men vi har gjort en annan bedömning, säger Fredrick Malmberg, ansvarig utgivare.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "TV4 found in breach over hospital image of Mette-Marit",
-        "summary": "The Norwegian royal household reported TV4 for a secretly filmed image of Queen Mette-Marit at Rikshospitalet in Oslo. Now the channel has been found in breach by the media ombudsman. \"I accept the decision, but we have made a different assessment,\" says Fredrick Malmberg, responsible publisher."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T15:01:02+01:00"
       }
     }
   ]

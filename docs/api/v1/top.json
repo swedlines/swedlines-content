@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T19:45:51+01:00",
-  "count": 27,
+  "generated_at": "2026-12-20T20:01:08+01:00",
+  "count": 26,
   "stories": [
     {
       "id": "f63fe158a088",
@@ -896,6 +896,82 @@
       ]
     },
     {
+      "id": "8dd77c335e3b",
+      "source_count": 3,
+      "sources": [
+        "di",
+        "expressen",
+        "sr"
+      ],
+      "first_published_at": "2026-12-20T19:34:09+01:00",
+      "last_published_at": "2026-12-20T19:51:00+01:00",
+      "lead": {
+        "id": "8dd77c335e3b",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka",
+        "guid": "ab832696-8304-451c-a77f-c636a554b6d1",
+        "published_at": "2026-12-20T19:34:09+01:00",
+        "fetched_at": "2026-12-20T19:45:44+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/d2852570-298e-4dc6-928a-e7530a531a45.jpg?width=600",
+        "sv": {
+          "title": "Ikea drabbat av dataläcka",
+          "summary": "Ikeakunders namn och mejladresser kan ha röjts i en dataläcka hos en recencionstjänst.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ikea hit by data leak",
+          "summary": "Names and email addresses of Ikea customers may have been exposed in a data leak at a review service."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T19:45:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "011f35501d4a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368858",
+          "published_at": "2026-12-20T19:51:00+01:00",
+          "sv": {
+            "title": "Ikea drabbat av dataläcka"
+          },
+          "en": {
+            "title": "Ikea hit by data leak"
+          }
+        },
+        {
+          "id": "87902ac67358",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0d395ef4-23a3-4361-a03d-2e1d4ee856e8",
+          "published_at": "2026-12-20T19:36:44+01:00",
+          "sv": {
+            "title": "Dataläcka hos Ikea"
+          },
+          "en": {
+            "title": "Data leak at Ikea"
+          }
+        },
+        {
+          "id": "8dd77c335e3b",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka",
+          "published_at": "2026-12-20T19:34:09+01:00",
+          "sv": {
+            "title": "Ikea drabbat av dataläcka"
+          },
+          "en": {
+            "title": "Ikea hit by data leak"
+          }
+        }
+      ]
+    },
+    {
       "id": "542d1bf2f7a5",
       "source_count": 3,
       "sources": [
@@ -1356,69 +1432,6 @@
           },
           "en": {
             "title": "Cuba's leader on US threats: Hell awaits"
-          }
-        }
-      ]
-    },
-    {
-      "id": "8dd77c335e3b",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-20T19:34:09+01:00",
-      "last_published_at": "2026-12-20T19:36:44+01:00",
-      "lead": {
-        "id": "8dd77c335e3b",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka",
-        "guid": "ab832696-8304-451c-a77f-c636a554b6d1",
-        "published_at": "2026-12-20T19:34:09+01:00",
-        "fetched_at": "2026-12-20T19:45:44+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/d2852570-298e-4dc6-928a-e7530a531a45.jpg?width=600",
-        "sv": {
-          "title": "Ikea drabbat av dataläcka",
-          "summary": "Ikeakunders namn och mejladresser kan ha röjts i en dataläcka hos en recencionstjänst.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ikea hit by data leak",
-          "summary": "Names and email addresses of Ikea customers may have been exposed in a data leak at a review service."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T19:45:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "87902ac67358",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0d395ef4-23a3-4361-a03d-2e1d4ee856e8",
-          "published_at": "2026-12-20T19:36:44+01:00",
-          "sv": {
-            "title": "Dataläcka hos Ikea"
-          },
-          "en": {
-            "title": "Data leak at Ikea"
-          }
-        },
-        {
-          "id": "8dd77c335e3b",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka",
-          "published_at": "2026-12-20T19:34:09+01:00",
-          "sv": {
-            "title": "Ikea drabbat av dataläcka"
-          },
-          "en": {
-            "title": "Ikea hit by data leak"
           }
         }
       ]
@@ -2111,69 +2124,6 @@
           },
           "en": {
             "title": "Despite electricity price shock – few investments in wind power"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b97e0d09503a",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-20T08:00:12+01:00",
-      "last_published_at": "2026-12-20T08:00:19+01:00",
-      "lead": {
-        "id": "b97e0d09503a",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/6PkyAo/rikspolischefen-lyckats-reducera-gangen-kraftigt",
-        "guid": "https://www.aftonbladet.se/nyheter/a/6PkyAo/rikspolischefen-lyckats-reducera-gangen-kraftigt?utm_medium=rss",
-        "published_at": "2026-12-20T08:00:12+01:00",
-        "fetched_at": "2026-12-20T08:00:52+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/9d299c6d-0e41-35a4-bdee-d570d0ae4b35?format=auto&s=7d042983fb225e768a1c6be92b1a075cf905a4c4&w=1000",
-        "sv": {
-          "title": "Rikspolischefen: Lyckats reducera gängen kraftigt",
-          "summary": "Skjutningar och sprängningar minskar kraftigt – och antalet ungdomar som begår våldsdåd åt gängen…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "National Police Commissioner: Has succeeded in sharply reducing the gangs",
-          "summary": "Shootings and bombings are falling sharply – and the number of young people committing violent acts for the gangs has nearly halved in one year…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T08:01:02+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cafebf8c6a15",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/rikspolischefen-lyckats-reducera-gangen-kraftigt",
-          "published_at": "2026-12-20T08:00:19+01:00",
-          "sv": {
-            "title": "Rikspolischefen: Lyckats reducera gängen kraftigt"
-          },
-          "en": {
-            "title": "National Police Commissioner: Has succeeded in sharply reducing the gangs"
-          }
-        },
-        {
-          "id": "b97e0d09503a",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/6PkyAo/rikspolischefen-lyckats-reducera-gangen-kraftigt",
-          "published_at": "2026-12-20T08:00:12+01:00",
-          "sv": {
-            "title": "Rikspolischefen: Lyckats reducera gängen kraftigt"
-          },
-          "en": {
-            "title": "National Police Commissioner: Has succeeded in sharply reducing the gangs"
           }
         }
       ]
