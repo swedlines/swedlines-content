@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-20T20:01:08+01:00",
+  "generated_at": "2026-12-20T20:45:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "89b65317f8d4",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=dc5a9731-806e-4b5b-991e-4360b7af6bc8",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=dc5a9731-806e-4b5b-991e-4360b7af6bc8",
+      "published_at": "2026-12-20T20:29:52+01:00",
+      "fetched_at": "2026-12-20T20:45:46+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Explosion – en allvarligt skadad",
+        "summary": "Ung person allvarligt skadad",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Explosion – one seriously injured",
+        "summary": "Young person seriously injured"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T20:45:52+01:00"
+      }
+    },
     {
       "id": "4fa0a9e2bd74",
       "schema_version": 1,
@@ -5165,32 +5191,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T15:45:39+01:00"
-      }
-    },
-    {
-      "id": "390f900b2223",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/bohlin-om-elpriserna-existentiellt-hot",
-      "guid": "https://www.expressen.se/nyheter/politik/bohlin-om-elpriserna-existentiellt-hot/",
-      "published_at": "2026-12-16T15:11:53+01:00",
-      "fetched_at": "2026-12-16T15:15:38+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Bohlin om elpriserna: Existentiellt hot",
-        "summary": "Elpriserna skenar i södra Sverige. Energiminister Carl-Oskar Bohlin beskriver situationen som ett existentiellt hot. – Priset på gas definierar om människor har råd att köpa julklappar eller inte, så kan vi inte ha det, säger han.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Bohlin on electricity prices: Existential threat",
-        "summary": "Electricity prices are soaring in southern Sweden. Energy minister Carl-Oskar Bohlin describes the situation as an existential threat. \"The price of gas determines whether people can afford Christmas presents or not, and we can't have that,\" he says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T15:15:45+01:00"
       }
     }
   ]
