@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T21:01:06+01:00",
-  "count": 23,
+  "generated_at": "2026-12-20T21:30:59+01:00",
+  "count": 22,
   "stories": [
     {
       "id": "f63fe158a088",
@@ -282,6 +282,131 @@
       ]
     },
     {
+      "id": "51dd5f115cc1",
+      "source_count": 5,
+      "sources": [
+        "aftonbladet",
+        "di",
+        "sr",
+        "dn",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-20T07:20:31+01:00",
+      "last_published_at": "2026-12-20T21:26:37+01:00",
+      "lead": {
+        "id": "51dd5f115cc1",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/r8We1a/ny-attack-mot-krimbron-200-projektiler",
+        "guid": "https://www.aftonbladet.se/nyheter/a/r8We1a/ny-attack-mot-krimbron-200-projektiler?utm_medium=rss",
+        "published_at": "2026-12-20T07:20:31+01:00",
+        "fetched_at": "2026-12-20T07:30:53+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Ny attack mot Krimbron – ”200 projektiler”",
+          "summary": "Ukraina har än en gång attackerat bron mellan Ryssland och ockuperade Krim, uppger ryska myndigheter.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New attack on Crimean Bridge – \"200 projectiles\"",
+          "summary": "Ukraine has once again attacked the bridge between Russia and occupied Crimea, Russian authorities report."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T07:31:00+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "87e52eadafde",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/putins-stolthet-och-gladje-under-attack-igen",
+          "published_at": "2026-12-20T21:26:37+01:00",
+          "sv": {
+            "title": "Putins ”stolthet och glädje” under attack – igen"
+          },
+          "en": {
+            "title": "Putin's 'pride and joy' under attack again"
+          }
+        },
+        {
+          "id": "40c235429ac5",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/nya-ukrainska-attacker-mot-krimbron",
+          "published_at": "2026-12-20T17:44:51+01:00",
+          "sv": {
+            "title": "Nya ukrainska attacker mot Krimbron"
+          },
+          "en": {
+            "title": "New Ukrainian attacks on Crimea bridge"
+          }
+        },
+        {
+          "id": "33a0ccfec5d3",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/uppgifter-ryssland-gor-om-tagspar-till-bilvag-pa-skadade-krimbron",
+          "published_at": "2026-12-20T15:09:05+01:00",
+          "sv": {
+            "title": "Uppgifter: Ryssland gör om tågspår till bilväg på skadade Krimbron"
+          },
+          "en": {
+            "title": "Reports: Russia converts railway tracks into road on damaged Crimea bridge"
+          }
+        },
+        {
+          "id": "751334d7747f",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368789",
+          "published_at": "2026-12-20T13:36:00+01:00",
+          "sv": {
+            "title": "Nya ukrainska attacker mot Krimbron: ”Prestigeprojekt för Putin”"
+          },
+          "en": {
+            "title": "New Ukrainian attacks on Crimean bridge: “Prestige project for Putin”"
+          }
+        },
+        {
+          "id": "2833c7ba51af",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ryssland-nya-attacker-mot-krimbron",
+          "published_at": "2026-12-20T11:06:17+01:00",
+          "sv": {
+            "title": "Ryssland: Nya attacker mot Krimbron"
+          },
+          "en": {
+            "title": "Russia: New attacks on the Crimean bridge"
+          }
+        },
+        {
+          "id": "09fe6159c457",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ny-attack-mot-krimbron-200-projektiler",
+          "published_at": "2026-12-20T08:15:56+01:00",
+          "sv": {
+            "title": "Ny attack mot Krimbron – ”200 projektiler”"
+          },
+          "en": {
+            "title": "New attack on Crimea bridge – \"200 projectiles\""
+          }
+        },
+        {
+          "id": "51dd5f115cc1",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/r8We1a/ny-attack-mot-krimbron-200-projektiler",
+          "published_at": "2026-12-20T07:20:31+01:00",
+          "sv": {
+            "title": "Ny attack mot Krimbron – ”200 projektiler”"
+          },
+          "en": {
+            "title": "New attack on Crimean Bridge – \"200 projectiles\""
+          }
+        }
+      ]
+    },
+    {
       "id": "8dd77c335e3b",
       "source_count": 5,
       "sources": [
@@ -379,118 +504,6 @@
           },
           "en": {
             "title": "Ikea hit by data leak"
-          }
-        }
-      ]
-    },
-    {
-      "id": "51dd5f115cc1",
-      "source_count": 4,
-      "sources": [
-        "aftonbladet",
-        "di",
-        "sr",
-        "dn"
-      ],
-      "first_published_at": "2026-12-20T07:20:31+01:00",
-      "last_published_at": "2026-12-20T17:44:51+01:00",
-      "lead": {
-        "id": "51dd5f115cc1",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/r8We1a/ny-attack-mot-krimbron-200-projektiler",
-        "guid": "https://www.aftonbladet.se/nyheter/a/r8We1a/ny-attack-mot-krimbron-200-projektiler?utm_medium=rss",
-        "published_at": "2026-12-20T07:20:31+01:00",
-        "fetched_at": "2026-12-20T07:30:53+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Ny attack mot Krimbron – ”200 projektiler”",
-          "summary": "Ukraina har än en gång attackerat bron mellan Ryssland och ockuperade Krim, uppger ryska myndigheter.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New attack on Crimean Bridge – \"200 projectiles\"",
-          "summary": "Ukraine has once again attacked the bridge between Russia and occupied Crimea, Russian authorities report."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T07:31:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "40c235429ac5",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/nya-ukrainska-attacker-mot-krimbron",
-          "published_at": "2026-12-20T17:44:51+01:00",
-          "sv": {
-            "title": "Nya ukrainska attacker mot Krimbron"
-          },
-          "en": {
-            "title": "New Ukrainian attacks on Crimea bridge"
-          }
-        },
-        {
-          "id": "33a0ccfec5d3",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/uppgifter-ryssland-gor-om-tagspar-till-bilvag-pa-skadade-krimbron",
-          "published_at": "2026-12-20T15:09:05+01:00",
-          "sv": {
-            "title": "Uppgifter: Ryssland gör om tågspår till bilväg på skadade Krimbron"
-          },
-          "en": {
-            "title": "Reports: Russia converts railway tracks into road on damaged Crimea bridge"
-          }
-        },
-        {
-          "id": "751334d7747f",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9368789",
-          "published_at": "2026-12-20T13:36:00+01:00",
-          "sv": {
-            "title": "Nya ukrainska attacker mot Krimbron: ”Prestigeprojekt för Putin”"
-          },
-          "en": {
-            "title": "New Ukrainian attacks on Crimean bridge: “Prestige project for Putin”"
-          }
-        },
-        {
-          "id": "2833c7ba51af",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/ryssland-nya-attacker-mot-krimbron",
-          "published_at": "2026-12-20T11:06:17+01:00",
-          "sv": {
-            "title": "Ryssland: Nya attacker mot Krimbron"
-          },
-          "en": {
-            "title": "Russia: New attacks on the Crimean bridge"
-          }
-        },
-        {
-          "id": "09fe6159c457",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/ny-attack-mot-krimbron-200-projektiler",
-          "published_at": "2026-12-20T08:15:56+01:00",
-          "sv": {
-            "title": "Ny attack mot Krimbron – ”200 projektiler”"
-          },
-          "en": {
-            "title": "New attack on Crimea bridge – \"200 projectiles\""
-          }
-        },
-        {
-          "id": "51dd5f115cc1",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/r8We1a/ny-attack-mot-krimbron-200-projektiler",
-          "published_at": "2026-12-20T07:20:31+01:00",
-          "sv": {
-            "title": "Ny attack mot Krimbron – ”200 projektiler”"
-          },
-          "en": {
-            "title": "New attack on Crimean Bridge – \"200 projectiles\""
           }
         }
       ]
@@ -1162,6 +1175,69 @@
       ]
     },
     {
+      "id": "0fb3aab0d1cb",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "sr"
+      ],
+      "first_published_at": "2026-12-20T19:55:09+01:00",
+      "last_published_at": "2026-12-20T21:22:00+01:00",
+      "lead": {
+        "id": "0fb3aab0d1cb",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/nvidia-kan-fa-nya-restriktioner-pa-chipexport",
+        "guid": "7e26e26d-770d-4b67-9adc-e0dd7d7705a4",
+        "published_at": "2026-12-20T19:55:09+01:00",
+        "fetched_at": "2026-12-20T20:01:00+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/84580b6f-8e96-4675-ba93-1f6e59883c83.jpeg?width=600",
+        "sv": {
+          "title": "Nvidia kan få nya restriktioner på chipexport",
+          "summary": "USA:s senat har röstat för att skärpa restriktionerna för export av mikrochip. Tre förslag som ska öka kontrollen över export går vidare till representanthuset som väntas rösta om frågan under måndagen. Syftet är att förhindra att chip hamnar i Kina.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Nvidia may face new restrictions on chip exports",
+          "summary": "The US Senate has voted to tighten restrictions on exports of microchips. Three proposals aimed at increasing control over exports move on to the House of Representatives, which is expected to vote on the matter on Monday. The aim is to prevent chips from ending up in China."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T20:01:05+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ac91dbc7ce8b",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368869",
+          "published_at": "2026-12-20T21:22:00+01:00",
+          "sv": {
+            "title": "USA väntas införa restriktioner för export av mikrochip"
+          },
+          "en": {
+            "title": "US expected to introduce restrictions on microchip exports"
+          }
+        },
+        {
+          "id": "0fb3aab0d1cb",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/nvidia-kan-fa-nya-restriktioner-pa-chipexport",
+          "published_at": "2026-12-20T19:55:09+01:00",
+          "sv": {
+            "title": "Nvidia kan få nya restriktioner på chipexport"
+          },
+          "en": {
+            "title": "Nvidia may face new restrictions on chip exports"
+          }
+        }
+      ]
+    },
+    {
       "id": "beeebabbbc6f",
       "source_count": 2,
       "sources": [
@@ -1723,132 +1799,6 @@
           },
           "en": {
             "title": "Moa Lundgren earns a free pass to the Tour de Ski after a successful weekend"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7fcf7fbe5349",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-20T09:18:07+01:00",
-      "last_published_at": "2026-12-20T09:23:24+01:00",
-      "lead": {
-        "id": "7fcf7fbe5349",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/dJmjEo/fick-alla-tander-utdragna-samtidigt-dog",
-        "guid": "https://www.aftonbladet.se/nyheter/a/dJmjEo/fick-alla-tander-utdragna-samtidigt-dog?utm_medium=rss",
-        "published_at": "2026-12-20T09:18:07+01:00",
-        "fetched_at": "2026-12-20T09:30:39+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/1ba3284b-0515-3c05-ad28-468ea49886a7?format=auto&s=3f8a40aac49f84add2fe88cfe4322bf0dcd271ee&w=1000",
-        "sv": {
-          "title": "Fick alla tänder utdragna samtidigt – dog",
-          "summary": "En 80-årig man fick samtliga tänder utdragna på en klinik i Helsingfors – och dog av blödningen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Had All Teeth Pulled Out at Once – Died",
-          "summary": "An 80-year-old man had all his teeth pulled out at a clinic in Helsinki – and died from the bleeding."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T09:30:44+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "25e1f528ab7b",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/fick-alla-tander-utdragna-samtidigt-dog",
-          "published_at": "2026-12-20T09:23:24+01:00",
-          "sv": {
-            "title": "Fick alla tänder utdragna samtidigt – dog"
-          },
-          "en": {
-            "title": "Had All Teeth Pulled Out at Once – Died"
-          }
-        },
-        {
-          "id": "7fcf7fbe5349",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/dJmjEo/fick-alla-tander-utdragna-samtidigt-dog",
-          "published_at": "2026-12-20T09:18:07+01:00",
-          "sv": {
-            "title": "Fick alla tänder utdragna samtidigt – dog"
-          },
-          "en": {
-            "title": "Had All Teeth Pulled Out at Once – Died"
-          }
-        }
-      ]
-    },
-    {
-      "id": "597861b63fb9",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "di"
-      ],
-      "first_published_at": "2026-12-20T09:00:17+01:00",
-      "last_published_at": "2026-12-20T09:20:21+01:00",
-      "lead": {
-        "id": "597861b63fb9",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/ekonomi/trots-elprischock-fa-satsningar-pa-vindkraft",
-        "guid": "78c65ccb-578b-44f3-9405-80095845658f",
-        "published_at": "2026-12-20T09:00:17+01:00",
-        "fetched_at": "2026-12-20T09:01:05+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/2b38d781-7a0d-4cca-869a-05ba728b0b3d.jpg?width=600",
-        "sv": {
-          "title": "Trots elprischock – få satsningar på vindkraft",
-          "summary": "Höga elpriser gör satsningar på ny kraftproduktion mer lönsamma. Men investeringarna i mer kraft från sol, vind och energilagring står och stampar, visar branschsiffror.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Despite electricity price shock – few investments in wind power",
-          "summary": "High electricity prices make new power production investments more profitable. But investments in more power from solar, wind and energy storage are stalling, industry figures show."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T09:01:09+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ba593e1d1550",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/trots-elprischock-fa-satsningar-pa-vindkraft",
-          "published_at": "2026-12-20T09:20:21+01:00",
-          "sv": {
-            "title": "Trots elprischock – få satsningar på vindkraft"
-          },
-          "en": {
-            "title": "Despite Electricity Price Shock – Few Wind Power Investments"
-          }
-        },
-        {
-          "id": "597861b63fb9",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/trots-elprischock-fa-satsningar-pa-vindkraft",
-          "published_at": "2026-12-20T09:00:17+01:00",
-          "sv": {
-            "title": "Trots elprischock – få satsningar på vindkraft"
-          },
-          "en": {
-            "title": "Despite electricity price shock – few investments in wind power"
           }
         }
       ]
