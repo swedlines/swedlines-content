@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:45:46+01:00",
+  "generated_at": "2026-12-20T09:01:13+01:00",
   "count": 15,
   "stories": [
     {
@@ -636,6 +636,82 @@
       ]
     },
     {
+      "id": "9e350850e954",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "tv4",
+        "di"
+      ],
+      "first_published_at": "2026-12-19T21:38:02+01:00",
+      "last_published_at": "2026-12-20T08:45:19+01:00",
+      "lead": {
+        "id": "9e350850e954",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/WmqxoL/kubas-ledare-om-usa-hot-helvetet-vantar",
+        "guid": "https://www.aftonbladet.se/nyheter/a/WmqxoL/kubas-ledare-om-usa-hot-helvetet-vantar?utm_medium=rss",
+        "published_at": "2026-12-19T21:38:02+01:00",
+        "fetched_at": "2026-12-19T21:45:41+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/d2fcb28a-68ac-3581-a8ee-5f2859cab4f0?format=auto&s=b1116b7737c327450f0d96c61fda7b4dc22c0015&w=1000",
+        "sv": {
+          "title": "Kubas ledare om USA-hot: Helvetet väntar",
+          "summary": "Kubas president Miguel Díaz-Canel svarar på rykten om och hotet från USA om militära insatser på ön.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Cuba's leader on US threats: Hell awaits",
+          "summary": "Cuban President Miguel Díaz-Canel responds to rumours of and the threat from the US of military action on the island."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T21:45:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b80fc351b322",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/kubas-ledare-om-usa-hot-helvetet-vantar",
+          "published_at": "2026-12-20T08:45:19+01:00",
+          "sv": {
+            "title": "Kubas ledare om USA-hot: Helvetet väntar"
+          },
+          "en": {
+            "title": "Cuba's leader on US threat: Hell awaits"
+          }
+        },
+        {
+          "id": "e1d151e03d69",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/6alvQecU08FzWAji3H7c4E/svaret-till-trump-helvetet-pa-jorden-kommer-braka-loss",
+          "published_at": "2026-12-19T21:42:15+01:00",
+          "sv": {
+            "title": "Svaret till Trump: ”Helvetet på jorden kommer braka loss”"
+          },
+          "en": {
+            "title": "Response to Trump: \"Hell on earth will break loose\""
+          }
+        },
+        {
+          "id": "9e350850e954",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/WmqxoL/kubas-ledare-om-usa-hot-helvetet-vantar",
+          "published_at": "2026-12-19T21:38:02+01:00",
+          "sv": {
+            "title": "Kubas ledare om USA-hot: Helvetet väntar"
+          },
+          "en": {
+            "title": "Cuba's leader on US threats: Hell awaits"
+          }
+        }
+      ]
+    },
+    {
       "id": "1b6760ebc270",
       "source_count": 3,
       "sources": [
@@ -1180,69 +1256,6 @@
           },
           "en": {
             "title": "New US attack on alleged drug boat"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9e350850e954",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-19T21:38:02+01:00",
-      "last_published_at": "2026-12-19T21:42:15+01:00",
-      "lead": {
-        "id": "9e350850e954",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/WmqxoL/kubas-ledare-om-usa-hot-helvetet-vantar",
-        "guid": "https://www.aftonbladet.se/nyheter/a/WmqxoL/kubas-ledare-om-usa-hot-helvetet-vantar?utm_medium=rss",
-        "published_at": "2026-12-19T21:38:02+01:00",
-        "fetched_at": "2026-12-19T21:45:41+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/d2fcb28a-68ac-3581-a8ee-5f2859cab4f0?format=auto&s=b1116b7737c327450f0d96c61fda7b4dc22c0015&w=1000",
-        "sv": {
-          "title": "Kubas ledare om USA-hot: Helvetet väntar",
-          "summary": "Kubas president Miguel Díaz-Canel svarar på rykten om och hotet från USA om militära insatser på ön.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Cuba's leader on US threats: Hell awaits",
-          "summary": "Cuban President Miguel Díaz-Canel responds to rumours of and the threat from the US of military action on the island."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T21:45:47+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e1d151e03d69",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/6alvQecU08FzWAji3H7c4E/svaret-till-trump-helvetet-pa-jorden-kommer-braka-loss",
-          "published_at": "2026-12-19T21:42:15+01:00",
-          "sv": {
-            "title": "Svaret till Trump: ”Helvetet på jorden kommer braka loss”"
-          },
-          "en": {
-            "title": "Response to Trump: \"Hell on earth will break loose\""
-          }
-        },
-        {
-          "id": "9e350850e954",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/WmqxoL/kubas-ledare-om-usa-hot-helvetet-vantar",
-          "published_at": "2026-12-19T21:38:02+01:00",
-          "sv": {
-            "title": "Kubas ledare om USA-hot: Helvetet väntar"
-          },
-          "en": {
-            "title": "Cuba's leader on US threats: Hell awaits"
           }
         }
       ]
