@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-20T13:45:51+01:00",
+  "generated_at": "2026-12-20T14:45:47+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7fe90012e852",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/sverige/slut-pa-covidtest-pa-de-flesta-apotek",
+      "guid": "https://www.dn.se/sverige/slut-pa-covidtest-pa-de-flesta-apotek/",
+      "published_at": "2026-12-20T14:38:29+01:00",
+      "fetched_at": "2026-12-20T14:45:38+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/a8eab5bd-6269-46cc-9c72-46cb5aa5ccf2.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Slut på covidtest på de flesta apotek",
+        "summary": "Covidtesten är slut på många håll i landet, även på nätapoteken. – Den plötsliga ökningen av efterfrågan var svår att förutse, säger Elin Jarl, kommunikationschef på Apoteket. Trots den kraftiga smittspridningen är testning ingenting som rekommenderas.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Covid tests run out at most pharmacies",
+        "summary": "Covid tests have run out in many parts of the country, including at online pharmacies. \"The sudden surge in demand was difficult to foresee,\" says Elin Jarl, communications manager at Apoteket. Despite the sharp spread of infection, testing is not recommended."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T14:45:45+01:00"
+      }
+    },
+    {
+      "id": "b93813c997d7",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/Xo6ego/kraftig-brand-i-industrilokal",
+      "guid": "https://www.aftonbladet.se/nyheter/a/Xo6ego/kraftig-brand-i-industrilokal?utm_medium=rss",
+      "published_at": "2026-12-20T13:43:14+01:00",
+      "fetched_at": "2026-12-20T14:45:39+01:00",
+      "category": "sweden",
+      "image_url": "https://akamai.vgc.no/v2/images/283ec6d1-6a11-389d-a075-7af55017b492?format=auto&s=f47d9b0c65b490bcbde19028859290c690a10728&w=1000",
+      "sv": {
+        "title": "Kraftig brand i industrilokal",
+        "summary": "”Mycket brandmän” på plats",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Major fire in industrial premises",
+        "summary": "\"Many firefighters\" on site"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T14:45:45+01:00"
+      }
+    },
     {
       "id": "3176d1c75efa",
       "schema_version": 1,
@@ -5428,56 +5482,6 @@
       "en": {
         "title": "Parking fees to ward off shortage as 300 start work at mega-construction project",
         "summary": "Stricter parking rules are expected in central Lomma when the upper secondary school and the new municipal hall open next year. The municipality is preparing to meet the increased need as around 300 employees and 850 upper secondary students arrive."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T14:01:07+01:00"
-      }
-    },
-    {
-      "id": "74a8e3284070",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Lo10Kp/sofia-far-30-000-kronor-fran-sixten-gemzells-fond",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Lo10Kp/sofia-far-30-000-kronor-fran-sixten-gemzells-fond?utm_medium=rss",
-      "published_at": "2026-12-16T13:54:18+01:00",
-      "fetched_at": "2026-12-16T14:00:59+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/f234cd76-1389-3f55-af37-9c42d8199da4?format=auto&s=3a6dc333e631a2f8bb31cb4f9804fe2baf622876&w=1000",
-      "sv": {
-        "title": "Sofia får 30 000 kronor – vill hjälpa andra"
-      },
-      "en": {
-        "title": "Sofia receives SEK 30,000 – wants to help others"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T14:01:07+01:00"
-      }
-    },
-    {
-      "id": "4d975b909cfa",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/sormland/domkapitlet-i-strangnas-avvisar-birgitta-eds-brev",
-      "guid": "https://www.svt.se/nyheter/lokalt/sormland/domkapitlet-i-strangnas-avvisar-birgitta-eds-brev",
-      "published_at": "2026-12-16T13:50:44+01:00",
-      "fetched_at": "2026-12-16T14:00:57+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Domkapitlet i Strängnäs avvisar Birgitta Eds brev",
-        "summary": "I ett brev till domkapitlet i Strängnäs bad Birgitta Ed om att utredningen av henne skulle återupptas. Men det önskemålet har nu avvisats av domkapitlet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Strängnäs Chapter rejects Birgitta Ed's letter",
-        "summary": "In a letter to the Strängnäs Chapter, Birgitta Ed asked that the investigation into her be resumed. However, the chapter has now rejected this request."
       },
       "translation": {
         "status": "done",
