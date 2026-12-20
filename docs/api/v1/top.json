@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T20:15:49+01:00",
-  "count": 26,
+  "generated_at": "2026-12-20T20:30:55+01:00",
+  "count": 25,
   "stories": [
     {
       "id": "f63fe158a088",
@@ -283,11 +283,12 @@
     },
     {
       "id": "8dd77c335e3b",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "di",
         "expressen",
         "sr",
+        "tv4",
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-20T19:34:09+01:00",
@@ -330,6 +331,18 @@
           },
           "en": {
             "title": "Ikea hit by data leak"
+          }
+        },
+        {
+          "id": "555e44ca2241",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/1TziXmsdos5ai090PYLoln/datalaecka-pa-ikea-svenska-kunder-drabbade",
+          "published_at": "2026-12-20T19:51:42+01:00",
+          "sv": {
+            "title": "Dataläcka på Ikea: ”Vet inte omfattningen just nu”"
+          },
+          "en": {
+            "title": "Data leak at Ikea: \"Don't know the extent yet\""
           }
         },
         {
@@ -883,103 +896,6 @@
           },
           "en": {
             "title": "Crisis meetings at the UN – no new leader in place"
-          }
-        }
-      ]
-    },
-    {
-      "id": "dbfc09abbe53",
-      "source_count": 4,
-      "sources": [
-        "svd",
-        "sr",
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-19T22:32:35+01:00",
-      "last_published_at": "2026-12-20T08:28:59+01:00",
-      "lead": {
-        "id": "dbfc09abbe53",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81346",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81346&utm_medium=rss",
-        "published_at": "2026-12-19T22:32:35+01:00",
-        "fetched_at": "2026-12-19T22:45:36+01:00",
-        "category": "world",
-        "sv": {
-          "title": "JD Vance utbuad efter valfiaskot"
-        },
-        "en": {
-          "title": "JD Vance booed after election fiasco"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T22:45:43+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "8b0c866fea23",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/vances-ilska-efter-buropen-lyft-pa-era-arslen",
-          "published_at": "2026-12-20T08:28:59+01:00",
-          "sv": {
-            "title": "Vances ilska efter buropen: Lyft på era arslen"
-          },
-          "en": {
-            "title": "Vance's anger after boos: Lift your arses"
-          }
-        },
-        {
-          "id": "e08fadfceab4",
-          "source": "svd",
-          "url": "https://www.svd.se/a/QrxEkV/vances-ilska-efter-buropen-lyft-pa-era-arslen",
-          "published_at": "2026-12-20T08:12:56+01:00",
-          "sv": {
-            "title": "Vances ilska efter buropen: Lyft på era arslen"
-          },
-          "en": {
-            "title": "Vance's anger after booing: Lift your arses"
-          }
-        },
-        {
-          "id": "6cbcf968063d",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/KLplA5/vances-ilska-efter-buropen-lyft-pa-era-arslen",
-          "published_at": "2026-12-20T08:12:55+01:00",
-          "sv": {
-            "title": "Vances ilska efter buropen: Lyft på era arslen"
-          },
-          "en": {
-            "title": "Vance's anger after booing: Lift your arses"
-          }
-        },
-        {
-          "id": "e0408e0adc2a",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9368715",
-          "published_at": "2026-12-20T05:12:00+01:00",
-          "sv": {
-            "title": "JD Vance buades ut av konservativa under tal"
-          },
-          "en": {
-            "title": "JD Vance booed by conservatives during speech"
-          }
-        },
-        {
-          "id": "dbfc09abbe53",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81346",
-          "published_at": "2026-12-19T22:32:35+01:00",
-          "sv": {
-            "title": "JD Vance utbuad efter valfiaskot"
-          },
-          "en": {
-            "title": "JD Vance booed after election fiasco"
           }
         }
       ]
