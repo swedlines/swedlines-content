@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:30:58+01:00",
+  "generated_at": "2026-12-20T19:45:51+01:00",
   "count": 27,
   "stories": [
     {
@@ -1361,6 +1361,69 @@
       ]
     },
     {
+      "id": "8dd77c335e3b",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-20T19:34:09+01:00",
+      "last_published_at": "2026-12-20T19:36:44+01:00",
+      "lead": {
+        "id": "8dd77c335e3b",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka",
+        "guid": "ab832696-8304-451c-a77f-c636a554b6d1",
+        "published_at": "2026-12-20T19:34:09+01:00",
+        "fetched_at": "2026-12-20T19:45:44+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/d2852570-298e-4dc6-928a-e7530a531a45.jpg?width=600",
+        "sv": {
+          "title": "Ikea drabbat av dataläcka",
+          "summary": "Ikeakunders namn och mejladresser kan ha röjts i en dataläcka hos en recencionstjänst.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ikea hit by data leak",
+          "summary": "Names and email addresses of Ikea customers may have been exposed in a data leak at a review service."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T19:45:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "87902ac67358",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0d395ef4-23a3-4361-a03d-2e1d4ee856e8",
+          "published_at": "2026-12-20T19:36:44+01:00",
+          "sv": {
+            "title": "Dataläcka hos Ikea"
+          },
+          "en": {
+            "title": "Data leak at Ikea"
+          }
+        },
+        {
+          "id": "8dd77c335e3b",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka",
+          "published_at": "2026-12-20T19:34:09+01:00",
+          "sv": {
+            "title": "Ikea drabbat av dataläcka"
+          },
+          "en": {
+            "title": "Ikea hit by data leak"
+          }
+        }
+      ]
+    },
+    {
       "id": "beeebabbbc6f",
       "source_count": 2,
       "sources": [
@@ -2111,68 +2174,6 @@
           },
           "en": {
             "title": "National Police Commissioner: Has succeeded in sharply reducing the gangs"
-          }
-        }
-      ]
-    },
-    {
-      "id": "d8444c8a3d22",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "sr"
-      ],
-      "first_published_at": "2026-12-20T07:09:55+01:00",
-      "last_published_at": "2026-12-20T07:43:00+01:00",
-      "lead": {
-        "id": "d8444c8a3d22",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=4ec7b367-fae9-4b42-b285-82223c9f9923",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=4ec7b367-fae9-4b42-b285-82223c9f9923",
-        "published_at": "2026-12-20T07:09:55+01:00",
-        "fetched_at": "2026-12-20T07:15:35+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "GTA 6 förbjuds",
-          "summary": "Landet säger nej",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "GTA 6 banned",
-          "summary": "Country says no"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T07:15:39+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9fc5a21ec9f8",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9368728",
-          "published_at": "2026-12-20T07:43:00+01:00",
-          "sv": {
-            "title": "Populära spelet förbjuds i Iran"
-          },
-          "en": {
-            "title": "Popular game banned in Iran"
-          }
-        },
-        {
-          "id": "d8444c8a3d22",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=4ec7b367-fae9-4b42-b285-82223c9f9923",
-          "published_at": "2026-12-20T07:09:55+01:00",
-          "sv": {
-            "title": "GTA 6 förbjuds"
-          },
-          "en": {
-            "title": "GTA 6 banned"
           }
         }
       ]
