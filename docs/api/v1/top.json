@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T11:15:46+01:00",
-  "count": 15,
+  "generated_at": "2026-12-20T11:31:00+01:00",
+  "count": 16,
   "stories": [
     {
       "id": "f63fe158a088",
@@ -715,6 +715,68 @@
           },
           "en": {
             "title": "Nine executed in Jordan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e800c0546381",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-20T07:08:55+01:00",
+      "last_published_at": "2026-12-20T11:29:01+01:00",
+      "lead": {
+        "id": "e800c0546381",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=314fa527-bc4e-462a-aaad-852771576c1c",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=314fa527-bc4e-462a-aaad-852771576c1c",
+        "published_at": "2026-12-20T07:08:55+01:00",
+        "fetched_at": "2026-12-20T07:15:35+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Misstänkt mordförsök",
+          "summary": "Man till sjukhus",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Suspected attempted murder",
+          "summary": "Man taken to hospital"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T07:15:39+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "46c5516f2731",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/6cVnup1feIapIqYoMvn6Nr/sopmaffia-med-koppling-till-sverige-avsloejad-180-misstaenkta",
+          "published_at": "2026-12-20T11:29:01+01:00",
+          "sv": {
+            "title": "”Sopmaffia” med koppling till Sverige avslöjad – 180 misstänkta"
+          },
+          "en": {
+            "title": "\"Garbage mafia\" with links to Sweden exposed – 180 suspects"
+          }
+        },
+        {
+          "id": "e800c0546381",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=314fa527-bc4e-462a-aaad-852771576c1c",
+          "published_at": "2026-12-20T07:08:55+01:00",
+          "sv": {
+            "title": "Misstänkt mordförsök"
+          },
+          "en": {
+            "title": "Suspected attempted murder"
           }
         }
       ]
