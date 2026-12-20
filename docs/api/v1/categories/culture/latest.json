@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-20T12:15:53+01:00",
+  "generated_at": "2026-12-20T12:45:42+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e5b05df44190",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d8adfb1a-61e8-4dc7-b8af-a10c6dcf9031",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d8adfb1a-61e8-4dc7-b8af-a10c6dcf9031",
+      "published_at": "2026-12-20T12:43:09+01:00",
+      "fetched_at": "2026-12-20T12:45:35+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "6 000 konstverk beslagtagna",
+        "summary": "Internationella ligan",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "6,000 artworks seized",
+        "summary": "International league"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T12:45:40+01:00"
+      }
+    },
     {
       "id": "8976814cca22",
       "schema_version": 1,
@@ -5598,42 +5624,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T16:01:05+01:00"
-      }
-    },
-    {
-      "id": "76e06f241b1f",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/livsstil/basta-vintageklapparna-fran-gucci-till-kokbok.d867b948-37a7-5a12-8093-b80583bcd6e3",
-      "guid": "d867b948-37a7-5a12-8093-b80583bcd6e3",
-      "published_at": "2026-12-16T15:46:48+01:00",
-      "fetched_at": "2026-12-16T16:15:39+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Livsstil",
-        "Tagg: Butiker",
-        "Tagg: Second hand",
-        "Tagg: Årets julklapp",
-        "Tagg: Brädspel",
-        "Tagg: Handel",
-        "Tagg: Hjälp mig - BEHOV"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/424d288e-f1c7-31d8-8872-45b7be927e47",
-      "sv": {
-        "title": "Bästa second hand – julklapparna i Göteborg",
-        "summary": "Så löser du klapparna second hand. Experten: ”Fantastiskt utbud i Göteborg”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Best second-hand – the Christmas presents in Göteborg",
-        "summary": "This is how you solve the presents second-hand. The expert: \"Fantastic selection in Göteborg\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T16:15:48+01:00"
       }
     }
   ]
