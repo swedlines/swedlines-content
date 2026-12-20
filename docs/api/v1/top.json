@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:45:45+01:00",
+  "generated_at": "2026-12-20T19:15:51+01:00",
   "count": 26,
   "stories": [
     {
@@ -896,6 +896,81 @@
       ]
     },
     {
+      "id": "542d1bf2f7a5",
+      "source_count": 3,
+      "sources": [
+        "svt",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-20T17:15:46+01:00",
+      "last_published_at": "2026-12-20T19:12:54+01:00",
+      "lead": {
+        "id": "542d1bf2f7a5",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/sport/handboll/norge-missar-em-medalj-efter-nytt-jattedrama",
+        "guid": "https://www.svt.se/sport/handboll/norge-missar-em-medalj-efter-nytt-jattedrama",
+        "published_at": "2026-12-20T17:15:46+01:00",
+        "fetched_at": "2026-12-20T17:30:47+01:00",
+        "category": "sports",
+        "sv": {
+          "title": "Norge missar EM-medalj – efter nytt jättedrama",
+          "summary": "En olycka kommer sällan ensam. Norge förlorade bronsmatchen efter ytterligare ett förlängningsdrama mot Ungern. – Jag är helt mållös, säger NRK:s expert Camilla Herrem.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Norway miss EM medal – after another huge drama",
+          "summary": "Misfortune never comes alone. Norway lost the bronze medal match after yet another extra-time drama against Hungary. – I am completely speechless, says NRK expert Camilla Herrem."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T17:30:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "95dfa898779b",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/norge-lamnar-in-protest-efter-missad-em-medalj",
+          "published_at": "2026-12-20T19:12:54+01:00",
+          "sv": {
+            "title": "Norge lämnar in protest efter missad EM-medalj"
+          },
+          "en": {
+            "title": "Norway files protest after missing European Championship medal"
+          }
+        },
+        {
+          "id": "8b98b609757e",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/norskt-fiasko-missar-em-medalj-efter-drama",
+          "published_at": "2026-12-20T17:30:05+01:00",
+          "sv": {
+            "title": "Norskt fiasko – missar EM-medalj efter drama"
+          },
+          "en": {
+            "title": "Norway miss out on EM medal after drama"
+          }
+        },
+        {
+          "id": "542d1bf2f7a5",
+          "source": "svt",
+          "url": "https://www.svt.se/sport/handboll/norge-missar-em-medalj-efter-nytt-jattedrama",
+          "published_at": "2026-12-20T17:15:46+01:00",
+          "sv": {
+            "title": "Norge missar EM-medalj – efter nytt jättedrama"
+          },
+          "en": {
+            "title": "Norway miss EM medal – after another huge drama"
+          }
+        }
+      ]
+    },
+    {
       "id": "923cb9c9c23d",
       "source_count": 3,
       "sources": [
@@ -1281,68 +1356,6 @@
           },
           "en": {
             "title": "Cuba's leader on US threats: Hell awaits"
-          }
-        }
-      ]
-    },
-    {
-      "id": "542d1bf2f7a5",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-20T17:15:46+01:00",
-      "last_published_at": "2026-12-20T17:30:05+01:00",
-      "lead": {
-        "id": "542d1bf2f7a5",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/sport/handboll/norge-missar-em-medalj-efter-nytt-jattedrama",
-        "guid": "https://www.svt.se/sport/handboll/norge-missar-em-medalj-efter-nytt-jattedrama",
-        "published_at": "2026-12-20T17:15:46+01:00",
-        "fetched_at": "2026-12-20T17:30:47+01:00",
-        "category": "sports",
-        "sv": {
-          "title": "Norge missar EM-medalj – efter nytt jättedrama",
-          "summary": "En olycka kommer sällan ensam. Norge förlorade bronsmatchen efter ytterligare ett förlängningsdrama mot Ungern. – Jag är helt mållös, säger NRK:s expert Camilla Herrem.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Norway miss EM medal – after another huge drama",
-          "summary": "Misfortune never comes alone. Norway lost the bronze medal match after yet another extra-time drama against Hungary. – I am completely speechless, says NRK expert Camilla Herrem."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T17:30:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "8b98b609757e",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/norskt-fiasko-missar-em-medalj-efter-drama",
-          "published_at": "2026-12-20T17:30:05+01:00",
-          "sv": {
-            "title": "Norskt fiasko – missar EM-medalj efter drama"
-          },
-          "en": {
-            "title": "Norway miss out on EM medal after drama"
-          }
-        },
-        {
-          "id": "542d1bf2f7a5",
-          "source": "svt",
-          "url": "https://www.svt.se/sport/handboll/norge-missar-em-medalj-efter-nytt-jattedrama",
-          "published_at": "2026-12-20T17:15:46+01:00",
-          "sv": {
-            "title": "Norge missar EM-medalj – efter nytt jättedrama"
-          },
-          "en": {
-            "title": "Norway miss EM medal – after another huge drama"
           }
         }
       ]
