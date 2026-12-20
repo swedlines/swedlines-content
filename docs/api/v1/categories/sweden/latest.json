@@ -1,7 +1,69 @@
 {
-  "generated_at": "2026-12-20T06:01:10+01:00",
+  "generated_at": "2026-12-20T06:31:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9302783e3c09",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/lund/bussen-kor-bara-forbi-nar-de-ska-till-jobbet",
+      "guid": "8dd48369-45c2-4d6e-866a-86242327de68",
+      "published_at": "2026-12-20T06:30:00+01:00",
+      "fetched_at": "2026-12-20T06:30:52+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/e99593ac-ec59-4b21-8452-e3692de94bc6.jpeg?width=600",
+      "sv": {
+        "title": "Bussen kör bara förbi när de ska till jobbet",
+        "summary": "Dubbeldäckarna togs bort eftersom de var för stora. Nu är det vanliga bussar som trafikerar linjerna Skåneexpressen 1 och 2. Det har lett till att alla inte får plats. – I onsdags körde han bara förbi, säger Anette Larsson, som pendlar från Gårdstånga till Lund.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The bus only drives past when they're going to work",
+        "summary": "The double-decker buses were removed because they were too big. Now regular buses run the Skåneexpressen 1 and 2 routes. This has meant not everyone can get on. – On Wednesday he just drove past, says Anette Larsson, who commutes from Gårdstånga to Lund."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T06:30:57+01:00"
+      }
+    },
+    {
+      "id": "6b7884de668f",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/ekonomi/har-ar-de-seglivade-myterna-om-din-elforbrukning.5032152c-622a-5f75-9951-4b1f4dab6564",
+      "guid": "5032152c-622a-5f75-9951-4b1f4dab6564",
+      "published_at": "2026-12-20T06:11:06+01:00",
+      "fetched_at": "2026-12-20T06:30:52+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Ekonomi",
+        "Tagg: Privatekonomi söndag",
+        "Tagg: El",
+        "Tagg: Energi",
+        "Tagg: Energianvändning",
+        "Tagg: Privatekonomi"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/d31110e2-cdd7-32a8-a286-5579a7149a55",
+      "sv": {
+        "title": "Tio myter om hur du sparar el",
+        "summary": "Experten: ”Det här gör skillnad på riktigt”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Ten myths about how to save electricity",
+        "summary": "The expert: \"This really makes a difference\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T06:30:57+01:00"
+      }
+    },
     {
       "id": "6a441769fa4a",
       "schema_version": 1,
@@ -5426,55 +5488,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T10:15:48+01:00"
-      }
-    },
-    {
-      "id": "4afe61291eb3",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81241",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81241&utm_medium=rss",
-      "published_at": "2026-12-16T10:03:11+01:00",
-      "fetched_at": "2026-12-16T10:15:37+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Polisinsats i Stockholm efter gaslukt"
-      },
-      "en": {
-        "title": "Police operation in Stockholm after gas smell"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T10:15:48+01:00"
-      }
-    },
-    {
-      "id": "959d70a2d049",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/stockholm/kraftig-gaslukt-i-stockholm-trafik-sparras-av",
-      "guid": "https://www.svt.se/nyheter/lokalt/stockholm/kraftig-gaslukt-i-stockholm-trafik-sparras-av",
-      "published_at": "2026-12-16T10:02:59+01:00",
-      "fetched_at": "2026-12-16T11:15:37+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Gasläcka i Vasastan åtgärdat – ingen fara för allmänheten",
-        "summary": "Polis och räddningstjänst larmades på onsdagen till en Vasastan i Stockholm där det luktade kraftigt i en fastighet. Ett gasrör hade skadats i ett elomläggningsarbete – det luktade illa, men var inte farligt.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Gas leak in Vasastan fixed – no danger to the public",
-        "summary": "Police and the rescue service were alerted on Wednesday to a property in Vasastan, Stockholm, where there was a strong smell. A gas pipe had been damaged during electrical rework. It smelled bad but was not dangerous."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T11:15:59+01:00"
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T06:15:47+01:00",
-  "count": 17,
+  "generated_at": "2026-12-20T06:31:02+01:00",
+  "count": 15,
   "stories": [
     {
       "id": "fddc67e7032b",
@@ -169,12 +169,13 @@
     },
     {
       "id": "f63fe158a088",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "aftonbladet",
         "dn",
         "expressen",
         "svd",
+        "tv4",
         "sydsvenskan",
         "sr"
       ],
@@ -230,6 +231,18 @@
           },
           "en": {
             "title": "Many arrested and police injured in protests in Israel"
+          }
+        },
+        {
+          "id": "a356056c6561",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261220-israeldemo1-f1c7c536/manga-gripna-och-skadade-poliser-i-protester-i-israel",
+          "published_at": "2026-12-20T00:19:40+01:00",
+          "sv": {
+            "title": "Våldsamma protester i Israel i natt"
+          },
+          "en": {
+            "title": "Violent protests in Israel tonight"
           }
         },
         {
@@ -483,6 +496,95 @@
           },
           "en": {
             "title": "Thousands demonstrate against Israel's new government"
+          }
+        }
+      ]
+    },
+    {
+      "id": "60794daf2dfd",
+      "source_count": 3,
+      "sources": [
+        "gp",
+        "expressen",
+        "svd"
+      ],
+      "first_published_at": "2026-12-20T03:32:07+01:00",
+      "last_published_at": "2026-12-20T06:14:28+01:00",
+      "lead": {
+        "id": "60794daf2dfd",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/nyheter/goteborg/valdsamt-jatteslagsmal-pa-hisingen-i-natt.97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
+        "guid": "97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
+        "published_at": "2026-12-20T03:32:07+01:00",
+        "fetched_at": "2026-12-20T04:01:01+01:00",
+        "category": "crime",
+        "feed_categories": [
+          "Göteborg",
+          "Tagg: breaking-GP"
+        ],
+        "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+        "sv": {
+          "title": "Våldsamt jätteslagsmål på Hisingen i natt"
+        },
+        "en": {
+          "title": "Violent mass brawl in Hisingen tonight"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T04:01:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cb8841ebbbbf",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81348",
+          "published_at": "2026-12-20T06:14:28+01:00",
+          "sv": {
+            "title": "Slagsmål i Göteborg – 30 maskerade personer"
+          },
+          "en": {
+            "title": "Brawl in Göteborg – 30 masked people"
+          }
+        },
+        {
+          "id": "c418d6e7d1ab",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/jatteslagsmal-vid-festlokal-pa-hisingen",
+          "published_at": "2026-12-20T04:51:29+01:00",
+          "sv": {
+            "title": "Jätteslagsmål vid festlokal på Hisingen"
+          },
+          "en": {
+            "title": "Huge brawl at a party venue on Hisingen"
+          }
+        },
+        {
+          "id": "7267d02581ec",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29023f5f-8f30-4df1-8fe3-6c97c69b0dd5",
+          "published_at": "2026-12-20T04:03:01+01:00",
+          "sv": {
+            "title": "Jätteslagsmål i Göteborg"
+          },
+          "en": {
+            "title": "Huge brawl in Göteborg"
+          }
+        },
+        {
+          "id": "60794daf2dfd",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/valdsamt-jatteslagsmal-pa-hisingen-i-natt.97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
+          "published_at": "2026-12-20T03:32:07+01:00",
+          "sv": {
+            "title": "Våldsamt jätteslagsmål på Hisingen i natt"
+          },
+          "en": {
+            "title": "Violent mass brawl in Hisingen tonight"
           }
         }
       ]
@@ -803,82 +905,6 @@
       ]
     },
     {
-      "id": "5928ef7fbac7",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-19T11:17:52+01:00",
-      "last_published_at": "2026-12-19T18:17:35+01:00",
-      "lead": {
-        "id": "5928ef7fbac7",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/4Ezx0R/fransk-polis-rustar-infor-vantad-jatteprotest",
-        "guid": "https://www.aftonbladet.se/nyheter/a/4Ezx0R/fransk-polis-rustar-infor-vantad-jatteprotest?utm_medium=rss",
-        "published_at": "2026-12-19T11:17:52+01:00",
-        "fetched_at": "2026-12-19T11:30:50+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/fa277b66-0f42-3a13-867d-d48a28433dbe?format=auto&s=4e93a00c943366d994a80faaee3403a20d15a030&w=1000",
-        "sv": {
-          "title": "Fransk polis rustar inför väntad jätteprotest",
-          "summary": "Frankrike kraftsamlar inför dagens väntade jätteprotester. Runt 70 000 poliser och gendarmer har…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "French police gear up for expected mass protest",
-          "summary": "France mobilises ahead of today's expected mass protests. Around 70,000 police officers and gendarmes have…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T11:30:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "910bda54f82f",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/qo1Af8wK5sXlZcSWGbhYp/hundratals-gripna-i-franska-demonstrationer",
-          "published_at": "2026-12-19T18:17:35+01:00",
-          "sv": {
-            "title": "Hundratals gripna i franska demonstrationer"
-          },
-          "en": {
-            "title": "Hundreds arrested in French demonstrations"
-          }
-        },
-        {
-          "id": "b2cad5f5386d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/7P5xQB/fransk-polis-rustar-infor-vantad-jatteprotest",
-          "published_at": "2026-12-19T11:17:52+01:00",
-          "sv": {
-            "title": "”Högriskdag” får fransk polis att rusta"
-          },
-          "en": {
-            "title": "\"High-risk day\" has French police gearing up"
-          }
-        },
-        {
-          "id": "5928ef7fbac7",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/4Ezx0R/fransk-polis-rustar-infor-vantad-jatteprotest",
-          "published_at": "2026-12-19T11:17:52+01:00",
-          "sv": {
-            "title": "Fransk polis rustar inför väntad jätteprotest"
-          },
-          "en": {
-            "title": "French police gear up for expected mass protest"
-          }
-        }
-      ]
-    },
-    {
       "id": "1b6760ebc270",
       "source_count": 2,
       "sources": [
@@ -995,82 +1021,6 @@
           },
           "en": {
             "title": "JD Vance booed after election fiasco"
-          }
-        }
-      ]
-    },
-    {
-      "id": "60794daf2dfd",
-      "source_count": 2,
-      "sources": [
-        "gp",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-20T03:32:07+01:00",
-      "last_published_at": "2026-12-20T04:51:29+01:00",
-      "lead": {
-        "id": "60794daf2dfd",
-        "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/nyheter/goteborg/valdsamt-jatteslagsmal-pa-hisingen-i-natt.97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
-        "guid": "97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
-        "published_at": "2026-12-20T03:32:07+01:00",
-        "fetched_at": "2026-12-20T04:01:01+01:00",
-        "category": "crime",
-        "feed_categories": [
-          "Göteborg",
-          "Tagg: breaking-GP"
-        ],
-        "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
-        "sv": {
-          "title": "Våldsamt jätteslagsmål på Hisingen i natt"
-        },
-        "en": {
-          "title": "Violent mass brawl in Hisingen tonight"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T04:01:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c418d6e7d1ab",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/jatteslagsmal-vid-festlokal-pa-hisingen",
-          "published_at": "2026-12-20T04:51:29+01:00",
-          "sv": {
-            "title": "Jätteslagsmål vid festlokal på Hisingen"
-          },
-          "en": {
-            "title": "Huge brawl at a party venue on Hisingen"
-          }
-        },
-        {
-          "id": "7267d02581ec",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29023f5f-8f30-4df1-8fe3-6c97c69b0dd5",
-          "published_at": "2026-12-20T04:03:01+01:00",
-          "sv": {
-            "title": "Jätteslagsmål i Göteborg"
-          },
-          "en": {
-            "title": "Huge brawl in Göteborg"
-          }
-        },
-        {
-          "id": "60794daf2dfd",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/valdsamt-jatteslagsmal-pa-hisingen-i-natt.97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
-          "published_at": "2026-12-20T03:32:07+01:00",
-          "sv": {
-            "title": "Våldsamt jätteslagsmål på Hisingen i natt"
-          },
-          "en": {
-            "title": "Violent mass brawl in Hisingen tonight"
           }
         }
       ]
@@ -1322,68 +1272,6 @@
           },
           "en": {
             "title": "French police disperse demonstrators in Paris"
-          }
-        }
-      ]
-    },
-    {
-      "id": "cf48ab85c80b",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-19T17:58:02+01:00",
-      "last_published_at": "2026-12-19T18:28:23+01:00",
-      "lead": {
-        "id": "cf48ab85c80b",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sport/trots-trafikkaoset-17-890-sag-utomhusmatchen",
-        "guid": "b9dd3c35-a155-460b-98e0-c60700c181b8",
-        "published_at": "2026-12-19T17:58:02+01:00",
-        "fetched_at": "2026-12-19T18:01:01+01:00",
-        "category": "sports",
-        "sv": {
-          "title": "Trots trafikkaoset – 17 890 såg utomhusmatchen",
-          "summary": "Trots trafikkaos blev den första utomhusmatchen i Sverige på 13 år en publiksuccé. Totalt 17 890 åskådare var på plats när Brynäs besegrade Färjestad på Tierp arena i SHL-ishockeyn.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Despite traffic chaos – 17,890 watch outdoor match",
-          "summary": "Despite traffic chaos, the first outdoor match in Sweden in 13 years was a success with the crowds. A total of 17,890 spectators were present when Brynäs beat Färjestad at Tierp arena in the SHL ice hockey league."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T18:01:04+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a35fa4b82cbe",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/trots-trafikkaoset-17-890-sag-utomhusmatchen",
-          "published_at": "2026-12-19T18:28:23+01:00",
-          "sv": {
-            "title": "Trots trafikkaoset – 17 890 såg utomhusmatchen"
-          },
-          "en": {
-            "title": "Despite traffic chaos – 17,890 watch outdoor match"
-          }
-        },
-        {
-          "id": "cf48ab85c80b",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/trots-trafikkaoset-17-890-sag-utomhusmatchen",
-          "published_at": "2026-12-19T17:58:02+01:00",
-          "sv": {
-            "title": "Trots trafikkaoset – 17 890 såg utomhusmatchen"
-          },
-          "en": {
-            "title": "Despite traffic chaos – 17,890 watch outdoor match"
           }
         }
       ]
