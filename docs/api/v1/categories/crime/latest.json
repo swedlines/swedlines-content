@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-20T17:45:50+01:00",
+  "generated_at": "2026-12-20T18:01:11+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2f7d02ef57ae",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/lund/man-utpressade-sina-foraldrar-doms-till-fangelse",
+      "guid": "2dd7b702-9233-445f-a5e2-50d8c273037f",
+      "published_at": "2026-12-20T18:00:00+01:00",
+      "fetched_at": "2026-12-20T18:01:03+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/4249d294-77d2-4a8d-8a6c-fd2bb40e5c75.jpeg?width=600",
+      "sv": {
+        "title": "Man utpressade sina föräldrar – döms till fängelse",
+        "summary": "Föräldrarna var förtvivlade över den vuxna sonens narkotikamissbruk och försökte hjälpa. En dag kom han knivbeväpnad till familjens restaurang och hotade sin pappa till livet. Nu får sonen fängelse för att ha utpressat och hotat föräldrarna.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man extorted his parents – sentenced to prison",
+        "summary": "The parents were desperate over their adult son's narcotics abuse and tried to help. One day he came to the family's restaurant armed with a knife and threatened his father's life. Now the son is sentenced to prison for extorting and threatening his parents."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T18:01:09+01:00"
+      }
+    },
     {
       "id": "c7149ef3a018",
       "schema_version": 1,
@@ -5342,32 +5369,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T13:01:07+01:00"
-      }
-    },
-    {
-      "id": "a206d3cfe38e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9c43a6d1-2ecd-443f-9fe1-4c1857faf8c4",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=9c43a6d1-2ecd-443f-9fe1-4c1857faf8c4",
-      "published_at": "2026-12-17T12:40:51+01:00",
-      "fetched_at": "2026-12-17T12:45:46+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Misstänkta i Sigtunafallet släpps",
-        "summary": "Åtalade för brott på Sigtuna",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Suspects in the Sigtuna case released",
-        "summary": "Charged with crimes in Sigtuna"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T12:45:54+01:00"
       }
     }
   ]
