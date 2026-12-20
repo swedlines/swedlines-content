@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-20T04:01:10+01:00",
+  "generated_at": "2026-12-20T04:15:42+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7267d02581ec",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29023f5f-8f30-4df1-8fe3-6c97c69b0dd5",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=29023f5f-8f30-4df1-8fe3-6c97c69b0dd5",
+      "published_at": "2026-12-20T04:03:01+01:00",
+      "fetched_at": "2026-12-20T04:15:36+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Jätteslagsmål i Göteborg",
+        "summary": "Flera till sjukhus",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Huge brawl in Göteborg",
+        "summary": "Several taken to hospital"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T04:15:40+01:00"
+      }
+    },
     {
       "id": "eb817783a461",
       "schema_version": 1,
@@ -5165,32 +5191,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T02:45:39+01:00"
-      }
-    },
-    {
-      "id": "06cfb37722f2",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/gatan-om-rysk-domedagsradio-lost-efter-51-ar",
-      "guid": "https://www.expressen.se/nyheter/varlden/gatan-om-rysk-domedagsradio-lost-efter-51-ar/",
-      "published_at": "2026-12-16T01:11:37+01:00",
-      "fetched_at": "2026-12-16T01:15:51+01:00",
-      "category": "science_tech",
-      "sv": {
-        "title": "Gåtan om rysk domedagsradio löst efter 51 år",
-        "summary": "Rysslands ”domedagsradio” har varit ett mysterium i decennier. Efter 51 år har en expert avslöjat hemligheten bakom de ryska radiosändningarna, skriver exilryska nyhetssajten Meduza.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Mystery of Russian 'doomsday radio' solved after 51 years",
-        "summary": "Russia's \"doomsday radio\" has been a mystery for decades. After 51 years, an expert has revealed the secret behind the Russian radio transmissions, reports the exiled Russian news site Meduza."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T01:15:55+01:00"
       }
     }
   ]

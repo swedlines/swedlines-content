@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T03:30:53+01:00",
-  "count": 17,
+  "generated_at": "2026-12-20T04:15:42+01:00",
+  "count": 16,
   "stories": [
     {
       "id": "fddc67e7032b",
@@ -1081,6 +1081,70 @@
       ]
     },
     {
+      "id": "60794daf2dfd",
+      "source_count": 2,
+      "sources": [
+        "gp",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-20T03:32:07+01:00",
+      "last_published_at": "2026-12-20T04:03:01+01:00",
+      "lead": {
+        "id": "60794daf2dfd",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/nyheter/goteborg/valdsamt-jatteslagsmal-pa-hisingen-i-natt.97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
+        "guid": "97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
+        "published_at": "2026-12-20T03:32:07+01:00",
+        "fetched_at": "2026-12-20T04:01:01+01:00",
+        "category": "crime",
+        "feed_categories": [
+          "Göteborg",
+          "Tagg: breaking-GP"
+        ],
+        "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+        "sv": {
+          "title": "Våldsamt jätteslagsmål på Hisingen i natt"
+        },
+        "en": {
+          "title": "Violent mass brawl in Hisingen tonight"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T04:01:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7267d02581ec",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29023f5f-8f30-4df1-8fe3-6c97c69b0dd5",
+          "published_at": "2026-12-20T04:03:01+01:00",
+          "sv": {
+            "title": "Jätteslagsmål i Göteborg"
+          },
+          "en": {
+            "title": "Huge brawl in Göteborg"
+          }
+        },
+        {
+          "id": "60794daf2dfd",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/valdsamt-jatteslagsmal-pa-hisingen-i-natt.97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
+          "published_at": "2026-12-20T03:32:07+01:00",
+          "sv": {
+            "title": "Våldsamt jätteslagsmål på Hisingen i natt"
+          },
+          "en": {
+            "title": "Violent mass brawl in Hisingen tonight"
+          }
+        }
+      ]
+    },
+    {
       "id": "2cbd22e9f7a5",
       "source_count": 2,
       "sources": [
@@ -1326,131 +1390,6 @@
           },
           "en": {
             "title": "Despite traffic chaos – 17,890 watch outdoor match"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7633a4843c00",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-19T16:12:18+01:00",
-      "last_published_at": "2026-12-19T16:14:12+01:00",
-      "lead": {
-        "id": "7633a4843c00",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/QrxaLq/huthirorelsen-sju-doda-i-saudiska-attacker",
-        "guid": "https://www.aftonbladet.se/nyheter/a/QrxaLq/huthirorelsen-sju-doda-i-saudiska-attacker?utm_medium=rss",
-        "published_at": "2026-12-19T16:12:18+01:00",
-        "fetched_at": "2026-12-19T16:15:47+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/bfe00a23-7403-3137-95fc-438831b7db47?format=auto&s=8b85bb5c42f7d00dbe4b0d5bc00d7326d3756596&w=1000",
-        "sv": {
-          "title": "Huthirörelsen: Sju döda i saudiska attacker",
-          "summary": "Sju människor har dödats i saudiska flygattacker mot huvudstaden Sanaa, uppger Huthirörelsens…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Houthi movement: Seven dead in Saudi attacks",
-          "summary": "Seven people have been killed in Saudi airstrikes on the capital Sanaa, according to the Houthi movement…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T16:15:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a7d68be70e8e",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/huthirorelsen-sju-doda-i-saudiska-attacker",
-          "published_at": "2026-12-19T16:14:12+01:00",
-          "sv": {
-            "title": "Huthirörelsen: Sju döda i saudiska attacker"
-          },
-          "en": {
-            "title": "Houthi movement: Seven dead in Saudi attacks"
-          }
-        },
-        {
-          "id": "7633a4843c00",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/QrxaLq/huthirorelsen-sju-doda-i-saudiska-attacker",
-          "published_at": "2026-12-19T16:12:18+01:00",
-          "sv": {
-            "title": "Huthirörelsen: Sju döda i saudiska attacker"
-          },
-          "en": {
-            "title": "Houthi movement: Seven dead in Saudi attacks"
-          }
-        }
-      ]
-    },
-    {
-      "id": "df5754566bd9",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "sr"
-      ],
-      "first_published_at": "2026-12-19T14:57:47+01:00",
-      "last_published_at": "2026-12-19T16:14:00+01:00",
-      "lead": {
-        "id": "df5754566bd9",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa",
-        "guid": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa",
-        "published_at": "2026-12-19T14:57:47+01:00",
-        "fetched_at": "2026-12-19T15:00:50+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Stigande dödstal efter haveri nära Lampedusa",
-          "summary": "Ytterligare kroppar har hittats i havet efter fredagens båtolycka utanför den italienska ön Lampedusa. Minst 19 människor har omkommit.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Death toll rises after shipwreck near Lampedusa",
-          "summary": "More bodies have been found in the sea after Friday's boat disaster off the Italian island of Lampedusa. At least 19 people have died."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-19T15:01:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "590326e77f69",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9368650",
-          "published_at": "2026-12-19T16:14:00+01:00",
-          "sv": {
-            "title": "Flera hittade döda efter båtolycka vid Lampedusa"
-          },
-          "en": {
-            "title": "Several found dead after boat disaster off Lampedusa"
-          }
-        },
-        {
-          "id": "df5754566bd9",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa",
-          "published_at": "2026-12-19T14:57:47+01:00",
-          "sv": {
-            "title": "Stigande dödstal efter haveri nära Lampedusa"
-          },
-          "en": {
-            "title": "Death toll rises after shipwreck near Lampedusa"
           }
         }
       ]
