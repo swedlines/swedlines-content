@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T07:15:41+01:00",
-  "count": 14,
+  "generated_at": "2026-12-20T07:31:02+01:00",
+  "count": 15,
   "stories": [
     {
       "id": "f63fe158a088",
@@ -247,6 +247,108 @@
       ]
     },
     {
+      "id": "60794daf2dfd",
+      "source_count": 4,
+      "sources": [
+        "gp",
+        "aftonbladet",
+        "expressen",
+        "svd"
+      ],
+      "first_published_at": "2026-12-20T03:32:07+01:00",
+      "last_published_at": "2026-12-20T06:14:28+01:00",
+      "lead": {
+        "id": "60794daf2dfd",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/nyheter/goteborg/valdsamt-jatteslagsmal-pa-hisingen-i-natt.97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
+        "guid": "97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
+        "published_at": "2026-12-20T03:32:07+01:00",
+        "fetched_at": "2026-12-20T04:01:01+01:00",
+        "category": "crime",
+        "feed_categories": [
+          "Göteborg",
+          "Tagg: breaking-GP"
+        ],
+        "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+        "sv": {
+          "title": "Våldsamt jätteslagsmål på Hisingen i natt"
+        },
+        "en": {
+          "title": "Violent mass brawl in Hisingen tonight"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T04:01:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cb8841ebbbbf",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81348",
+          "published_at": "2026-12-20T06:14:28+01:00",
+          "sv": {
+            "title": "Slagsmål i Göteborg – 30 maskerade personer"
+          },
+          "en": {
+            "title": "Brawl in Göteborg – 30 masked people"
+          }
+        },
+        {
+          "id": "c418d6e7d1ab",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/jatteslagsmal-vid-festlokal-pa-hisingen",
+          "published_at": "2026-12-20T04:51:29+01:00",
+          "sv": {
+            "title": "Jätteslagsmål vid festlokal på Hisingen"
+          },
+          "en": {
+            "title": "Huge brawl at a party venue on Hisingen"
+          }
+        },
+        {
+          "id": "7267d02581ec",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29023f5f-8f30-4df1-8fe3-6c97c69b0dd5",
+          "published_at": "2026-12-20T04:03:01+01:00",
+          "sv": {
+            "title": "Jätteslagsmål i Göteborg"
+          },
+          "en": {
+            "title": "Huge brawl in Göteborg"
+          }
+        },
+        {
+          "id": "41381e3c8e03",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/M51mXR/jatteslagsmal-i-festlokal-pa-hisingen",
+          "published_at": "2026-12-20T04:02:36+01:00",
+          "sv": {
+            "title": "Jätteslagsmål vid festlokal på Hisingen"
+          },
+          "en": {
+            "title": "Huge brawl at event venue in Hisingen"
+          }
+        },
+        {
+          "id": "60794daf2dfd",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/valdsamt-jatteslagsmal-pa-hisingen-i-natt.97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
+          "published_at": "2026-12-20T03:32:07+01:00",
+          "sv": {
+            "title": "Våldsamt jätteslagsmål på Hisingen i natt"
+          },
+          "en": {
+            "title": "Violent mass brawl in Hisingen tonight"
+          }
+        }
+      ]
+    },
+    {
       "id": "7cc9b1471124",
       "source_count": 4,
       "sources": [
@@ -406,95 +508,6 @@
           },
           "en": {
             "title": "Nine executed in Jordan"
-          }
-        }
-      ]
-    },
-    {
-      "id": "60794daf2dfd",
-      "source_count": 3,
-      "sources": [
-        "gp",
-        "expressen",
-        "svd"
-      ],
-      "first_published_at": "2026-12-20T03:32:07+01:00",
-      "last_published_at": "2026-12-20T06:14:28+01:00",
-      "lead": {
-        "id": "60794daf2dfd",
-        "schema_version": 1,
-        "source": "gp",
-        "url": "https://www.gp.se/nyheter/goteborg/valdsamt-jatteslagsmal-pa-hisingen-i-natt.97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
-        "guid": "97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
-        "published_at": "2026-12-20T03:32:07+01:00",
-        "fetched_at": "2026-12-20T04:01:01+01:00",
-        "category": "crime",
-        "feed_categories": [
-          "Göteborg",
-          "Tagg: breaking-GP"
-        ],
-        "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
-        "sv": {
-          "title": "Våldsamt jätteslagsmål på Hisingen i natt"
-        },
-        "en": {
-          "title": "Violent mass brawl in Hisingen tonight"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T04:01:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cb8841ebbbbf",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81348",
-          "published_at": "2026-12-20T06:14:28+01:00",
-          "sv": {
-            "title": "Slagsmål i Göteborg – 30 maskerade personer"
-          },
-          "en": {
-            "title": "Brawl in Göteborg – 30 masked people"
-          }
-        },
-        {
-          "id": "c418d6e7d1ab",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/jatteslagsmal-vid-festlokal-pa-hisingen",
-          "published_at": "2026-12-20T04:51:29+01:00",
-          "sv": {
-            "title": "Jätteslagsmål vid festlokal på Hisingen"
-          },
-          "en": {
-            "title": "Huge brawl at a party venue on Hisingen"
-          }
-        },
-        {
-          "id": "7267d02581ec",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29023f5f-8f30-4df1-8fe3-6c97c69b0dd5",
-          "published_at": "2026-12-20T04:03:01+01:00",
-          "sv": {
-            "title": "Jätteslagsmål i Göteborg"
-          },
-          "en": {
-            "title": "Huge brawl in Göteborg"
-          }
-        },
-        {
-          "id": "60794daf2dfd",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/valdsamt-jatteslagsmal-pa-hisingen-i-natt.97320578-cd3a-5bc8-9e76-bcfe9dd44f23",
-          "published_at": "2026-12-20T03:32:07+01:00",
-          "sv": {
-            "title": "Våldsamt jätteslagsmål på Hisingen i natt"
-          },
-          "en": {
-            "title": "Violent mass brawl in Hisingen tonight"
           }
         }
       ]
@@ -810,6 +823,68 @@
           },
           "en": {
             "title": "800 kilos of copper cable found in car – man arrested"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4dad0bf92c13",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-20T05:30:08+01:00",
+      "last_published_at": "2026-12-20T07:29:08+01:00",
+      "lead": {
+        "id": "4dad0bf92c13",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/vast/ny-strid-om-lokets-arv-har-ar-60-aringens-nya-drag",
+        "guid": "https://www.svt.se/nyheter/lokalt/vast/ny-strid-om-lokets-arv-har-ar-60-aringens-nya-drag",
+        "published_at": "2026-12-20T05:30:08+01:00",
+        "fetched_at": "2026-12-20T05:30:46+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Ny strid om ”Lokets” arv – här är 60-åringens nya drag",
+          "summary": "Bingolotto-profilen Leif ”Loket” Olsson jagades på miljoner av en 60-årig man. Ett försök som misslyckades medan ”Loket” ännu var i livet. Men nu gör 60-åringen ett nytt drag för att komma åt arvet.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New fight over \"Loket\"'s legacy – here is the 60-year-old's new move",
+          "summary": "Bingolotto personality Leif \"Loket\" Olsson was chased for millions by a 60-year-old man. An attempt that failed while \"Loket\" was still alive. But now the 60-year-old is making a new move to get at the inheritance."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T05:30:58+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "1cb2d5a3d6c0",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/vagrar-ge-sig-vill-ha-miljoner-fran-lokets-arv",
+          "published_at": "2026-12-20T07:29:08+01:00",
+          "sv": {
+            "title": "Vägrar ge sig – vill ha miljoner från Lokets arv"
+          },
+          "en": {
+            "title": "Refuses to give up – wants millions from Loket's estate"
+          }
+        },
+        {
+          "id": "4dad0bf92c13",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vast/ny-strid-om-lokets-arv-har-ar-60-aringens-nya-drag",
+          "published_at": "2026-12-20T05:30:08+01:00",
+          "sv": {
+            "title": "Ny strid om ”Lokets” arv – här är 60-åringens nya drag"
+          },
+          "en": {
+            "title": "New fight over \"Loket\"'s legacy – here is the 60-year-old's new move"
           }
         }
       ]
