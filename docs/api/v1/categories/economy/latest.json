@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-20T22:15:48+01:00",
+  "generated_at": "2026-12-20T22:30:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ed2ee93de5b2",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/uppskjutet-uppskjutet",
+      "guid": "3f9f2940-3f2b-492d-aea2-b111282aea4e",
+      "published_at": "2026-12-20T22:24:13+01:00",
+      "fetched_at": "2026-12-20T22:30:50+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/863c6b16-06fa-4c46-85ea-72b156ce885e.jpeg?width=600",
+      "sv": {
+        "title": "Uppskjutet uppskjutet",
+        "summary": "Space X har avbrutit och skjutit upp en testflygning av en Starship-raket vid Starbase i Texas, USA. Det rapporterar bland andra CNBC.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Postponed again",
+        "summary": "SpaceX has aborted and postponed a test flight of a Starship rocket at Starbase in Texas, USA. CNBC is among those reporting this."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T22:30:53+01:00"
+      }
+    },
     {
       "id": "758db1cc7276",
       "schema_version": 1,
@@ -5345,33 +5372,6 @@
       "en": {
         "title": "Swedish industrial giant hit by German hacker attack",
         "summary": "Hackers recently managed to exploit the German engine manufacturer Deutz to intrude on the company's customers. Among the customers are at least three Swedish industrial giants: Epiroc, Sandvik and Atlas Copco."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T15:30:53+01:00"
-      }
-    },
-    {
-      "id": "6e83adab6344",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/analys/lat-inte-stegra-bli-ett-nytt-sas",
-      "guid": "211e2eb1-c146-4dba-b891-20c819198bd3",
-      "published_at": "2026-12-18T15:20:03+01:00",
-      "fetched_at": "2026-12-18T15:30:47+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/9b21402b-a48d-43a5-855d-e16c8cb308e1.jpeg?width=600",
-      "sv": {
-        "title": "Låt inte Stegra bli ett nytt SAS",
-        "summary": "Svenska skattebetalare får inte bli Wallenbergarnas gisslan ännu en gång. Senast, i SAS, slutade det i katastrof. Gör inte om samma misstag i Stegra.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Don't let Stegra become a new SAS",
-        "summary": "Swedish taxpayers must not become the Wallenbergs' hostage once again. Last time, with SAS, it ended in disaster. Don't make the same mistake with Stegra."
       },
       "translation": {
         "status": "done",
