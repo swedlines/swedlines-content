@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T09:30:46+01:00",
-  "count": 14,
+  "generated_at": "2026-12-20T10:15:58+01:00",
+  "count": 15,
   "stories": [
     {
       "id": "f63fe158a088",
-      "source_count": 7,
+      "source_count": 8,
       "sources": [
         "aftonbladet",
         "dn",
@@ -12,10 +12,11 @@
         "svd",
         "tv4",
         "sydsvenskan",
-        "sr"
+        "sr",
+        "di"
       ],
       "first_published_at": "2026-12-19T20:12:51+01:00",
-      "last_published_at": "2026-12-20T02:11:00+01:00",
+      "last_published_at": "2026-12-20T10:00:10+01:00",
       "lead": {
         "id": "f63fe158a088",
         "schema_version": 1,
@@ -44,6 +45,18 @@
         }
       },
       "items": [
+        {
+          "id": "5bf91bc9f5ff",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/valdsam-protest-i-israel-over-40-poliser-skadade",
+          "published_at": "2026-12-20T10:00:10+01:00",
+          "sv": {
+            "title": "Våldsam protest i Israel – över 40 poliser skadade"
+          },
+          "en": {
+            "title": "Violent protest in Israel – over 40 police officers injured"
+          }
+        },
         {
           "id": "188fddc66f0c",
           "source": "sr",
@@ -539,6 +552,82 @@
           },
           "en": {
             "title": "Thousands demonstrate against Israel's new government"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2e2796eb263",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-20T10:06:16+01:00",
+      "last_published_at": "2026-12-20T10:09:16+01:00",
+      "lead": {
+        "id": "c2e2796eb263",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/4EzVpV/statsministern-i-sitt-jultal-en-svar-tid",
+        "guid": "https://www.aftonbladet.se/nyheter/a/4EzVpV/statsministern-i-sitt-jultal-en-svar-tid?utm_medium=rss",
+        "published_at": "2026-12-20T10:06:16+01:00",
+        "fetched_at": "2026-12-20T10:15:47+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/e295c0b6-96a4-33c4-bdce-9b83cf28e2ce?format=auto&s=1be224ea0509bc15f2cdeb41c5b1510a652b02e7&w=1000",
+        "sv": {
+          "title": "Statsministern i sitt jultal: ”En svår tid”",
+          "summary": "Statsminister Ulf Kristersson (M) påminner i sitt jultal om det allvarliga säkerhetsläget – med…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "PM in his Christmas speech: ”A difficult time”",
+          "summary": "Prime Minister Ulf Kristersson (M) reminds people in his Christmas speech of the serious security situation – with…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T10:15:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cad529a80a55",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/statsministern-i-sitt-jultal-en-svar-tid",
+          "published_at": "2026-12-20T10:09:16+01:00",
+          "sv": {
+            "title": "Statsministern i sitt jultal: ”En svår tid”"
+          },
+          "en": {
+            "title": "PM in his Christmas speech: ”A difficult time”"
+          }
+        },
+        {
+          "id": "eebcc43d17e9",
+          "source": "svd",
+          "url": "https://www.svd.se/a/7P5y84/statsministern-i-sitt-jultal-en-svar-tid",
+          "published_at": "2026-12-20T10:06:16+01:00",
+          "sv": {
+            "title": "Statsministern i sitt jultal: ”En svår tid”"
+          },
+          "en": {
+            "title": "PM in his Christmas speech: ”A difficult time”"
+          }
+        },
+        {
+          "id": "c2e2796eb263",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/4EzVpV/statsministern-i-sitt-jultal-en-svar-tid",
+          "published_at": "2026-12-20T10:06:16+01:00",
+          "sv": {
+            "title": "Statsministern i sitt jultal: ”En svår tid”"
+          },
+          "en": {
+            "title": "PM in his Christmas speech: ”A difficult time”"
           }
         }
       ]
