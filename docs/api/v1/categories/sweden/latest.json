@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-20T16:15:52+01:00",
+  "generated_at": "2026-12-20T16:31:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "09256743db6e",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9368815",
+      "guid": "rss:sr.se/article/9368815",
+      "published_at": "2026-12-20T16:19:00+01:00",
+      "fetched_at": "2026-12-20T16:30:46+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Vad säger ni till de som är rädda för vaccin?",
+        "summary": "Hur rädd behöver man vara för vaccinet, undrar flera lyssnare. Statsepidemolog Anders Johansson, Folkhälsomyndigheten, svarar. ”Man behöver inte vara rädd, för det är väl prövade vacciner, men ska inte tvinga på någon vaccin”, säger han.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "What do you say to those who are afraid of vaccines?",
+        "summary": "How afraid does one need to be of the vaccine, several listeners ask. State epidemiologist Anders Johansson, Public Health Agency, responds. \"You don't need to be afraid, because they are well-tested vaccines, but no one should be forced to take a vaccine\", he says."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-20T16:30:55+01:00"
+      }
+    },
     {
       "id": "155332808cf9",
       "schema_version": 1,
@@ -5460,32 +5486,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T15:31:00+01:00"
-      }
-    },
-    {
-      "id": "a4fce51b7921",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/sormland/har-fulparkerar-epa-ungdomarna-sina-bilar-i-strangnas",
-      "guid": "https://www.svt.se/nyheter/lokalt/sormland/har-fulparkerar-epa-ungdomarna-sina-bilar-i-strangnas",
-      "published_at": "2026-12-16T14:51:33+01:00",
-      "fetched_at": "2026-12-16T15:00:53+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Här fulparkerar EPA-ungdomarna sina bilar i Strängnäs",
-        "summary": "Uppbrända däck, felparkeringar och brandlarm som går titt som tätt i parkeringsgaraget i Strängnäs resecentrum. Det är några av de problem som EPA-ungdomarna och unga vuxna, ställer till med enligt kommunen.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Here is where EPA youths park their cars illegally in Strängnäs",
-        "summary": "Burnt tyres, illegal parking and fire alarms going off again and again in the parking garage at Strängnäs resecentrum. These are some of the problems caused by EPA youths and young adults, according to the municipality."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T15:01:02+01:00"
       }
     }
   ]

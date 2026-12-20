@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T16:15:52+01:00",
-  "count": 19,
+  "generated_at": "2026-12-20T16:31:00+01:00",
+  "count": 21,
   "stories": [
     {
       "id": "f63fe158a088",
@@ -795,6 +795,82 @@
       ]
     },
     {
+      "id": "3fe6ecaf2d9e",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-20T16:16:18+01:00",
+      "last_published_at": "2026-12-20T16:21:12+01:00",
+      "lead": {
+        "id": "3fe6ecaf2d9e",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/4EzXEg/dadgostar-i-jultal-vi-kravde-respekt-av-c",
+        "guid": "https://www.aftonbladet.se/nyheter/a/4EzXEg/dadgostar-i-jultal-vi-kravde-respekt-av-c?utm_medium=rss",
+        "published_at": "2026-12-20T16:16:18+01:00",
+        "fetched_at": "2026-12-20T16:30:47+01:00",
+        "category": "politics",
+        "image_url": "https://akamai.vgc.no/v2/images/0bf29c36-397b-3b73-8fda-6a344925dc41?format=auto&s=6402520d7cd3e279e9a364a79c4767939506af20&w=1000",
+        "sv": {
+          "title": "Dadgostar i jultal: Vi krävde respekt av C",
+          "summary": "Vänsterledaren Nooshi Dadgostar ger en känga till Centerpartiet i sitt jultal.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Dadgostar in Christmas speech: We demanded respect from the Centre Party",
+          "summary": "Left Party leader Nooshi Dadgostar takes a swipe at the Centre Party in her Christmas speech."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T16:30:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d524b28acd19",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/dadgostar-vi-kravde-respekt-av-c",
+          "published_at": "2026-12-20T16:21:12+01:00",
+          "sv": {
+            "title": "Dadgostar: Vi krävde respekt av C"
+          },
+          "en": {
+            "title": "Dadgostar: We demanded respect from the Centre Party"
+          }
+        },
+        {
+          "id": "b76d861bcc70",
+          "source": "svd",
+          "url": "https://www.svd.se/a/7P54Pw/dadgostar-i-jultal-vi-kravde-respekt-av-c",
+          "published_at": "2026-12-20T16:16:19+01:00",
+          "sv": {
+            "title": "Dadgostar i jultal: Vi krävde respekt av C"
+          },
+          "en": {
+            "title": "Dadgostar in Christmas speech: We demanded respect from the Centre Party"
+          }
+        },
+        {
+          "id": "3fe6ecaf2d9e",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/4EzXEg/dadgostar-i-jultal-vi-kravde-respekt-av-c",
+          "published_at": "2026-12-20T16:16:18+01:00",
+          "sv": {
+            "title": "Dadgostar i jultal: Vi krävde respekt av C"
+          },
+          "en": {
+            "title": "Dadgostar in Christmas speech: We demanded respect from the Centre Party"
+          }
+        }
+      ]
+    },
+    {
       "id": "9e350850e954",
       "source_count": 3,
       "sources": [
@@ -941,6 +1017,69 @@
           },
           "en": {
             "title": "Nine executed in Jordan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ccff674df5b8",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "sr"
+      ],
+      "first_published_at": "2026-12-20T13:03:27+01:00",
+      "last_published_at": "2026-12-20T16:25:00+01:00",
+      "lead": {
+        "id": "ccff674df5b8",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/ezPelQ/tiotusentals-i-protester-till-stod-for-hizbollah",
+        "guid": "https://www.aftonbladet.se/nyheter/a/ezPelQ/tiotusentals-i-protester-till-stod-for-hizbollah?utm_medium=rss",
+        "published_at": "2026-12-20T13:03:27+01:00",
+        "fetched_at": "2026-12-20T13:15:50+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/ba878d60-49ef-31fd-88d7-3ab621e7def7?format=auto&s=1444c4a666d6df041e181d062fd45ca1037787ab&w=1000",
+        "sv": {
+          "title": "Tiotusentals i protester till stöd för Hizbollah",
+          "summary": "Över 75 000 Hizbollahanhängare har samlats i en ovanligt stor protest i centrala Beirut, enligt…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Tens of thousands protest in support of Hezbollah",
+          "summary": "Over 75,000 Hezbollah supporters have gathered in an unusually large protest in central Beirut, according to…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T13:15:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c0e397f6021d",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368832",
+          "published_at": "2026-12-20T16:25:00+01:00",
+          "sv": {
+            "title": "Skottlossning vid protester i Libanon – en död"
+          },
+          "en": {
+            "title": "Shooting at protests in Lebanon – one dead"
+          }
+        },
+        {
+          "id": "ccff674df5b8",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/ezPelQ/tiotusentals-i-protester-till-stod-for-hizbollah",
+          "published_at": "2026-12-20T13:03:27+01:00",
+          "sv": {
+            "title": "Tiotusentals i protester till stöd för Hizbollah"
+          },
+          "en": {
+            "title": "Tens of thousands protest in support of Hezbollah"
           }
         }
       ]
