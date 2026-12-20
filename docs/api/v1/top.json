@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T05:31:01+01:00",
-  "count": 16,
+  "generated_at": "2026-12-20T06:01:10+01:00",
+  "count": 18,
   "stories": [
     {
       "id": "fddc67e7032b",
@@ -892,6 +892,69 @@
       ]
     },
     {
+      "id": "6e0c1c8a68fc",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-20T06:00:16+01:00",
+      "last_published_at": "2026-12-20T06:00:17+01:00",
+      "lead": {
+        "id": "6e0c1c8a68fc",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/6PkyvQ/krismoten-i-fn-har-ingen-ny-ledare",
+        "guid": "https://www.aftonbladet.se/nyheter/a/6PkyvQ/krismoten-i-fn-har-ingen-ny-ledare?utm_medium=rss",
+        "published_at": "2026-12-20T06:00:16+01:00",
+        "fetched_at": "2026-12-20T06:00:51+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/b51920da-362d-3aa8-8f7a-51f9793ebdaa?format=auto&s=7d2ee5055f1f17983ab3d2428f5b0e032057d5f4&w=1000",
+        "sv": {
+          "title": "Krismöten i FN – har ingen ny ledare",
+          "summary": "Vid årsskiftet måste FN ha en ny ledare på plats – då lämnar generalsekreterare António Guterres.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Crisis meetings at the UN – no new leader in place",
+          "summary": "By the turn of the year the UN must have a new leader in place – when Secretary-General António Guterres leaves."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-20T06:01:04+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "67f7d0917a4c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/AR3X9n/krismoten-i-fn-har-ingen-ny-ledare",
+          "published_at": "2026-12-20T06:00:17+01:00",
+          "sv": {
+            "title": "Krismöten i FN – har ingen ny ledare"
+          },
+          "en": {
+            "title": "Crisis meetings at the UN – no new leader in place"
+          }
+        },
+        {
+          "id": "6e0c1c8a68fc",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/6PkyvQ/krismoten-i-fn-har-ingen-ny-ledare",
+          "published_at": "2026-12-20T06:00:16+01:00",
+          "sv": {
+            "title": "Krismöten i FN – har ingen ny ledare"
+          },
+          "en": {
+            "title": "Crisis meetings at the UN – no new leader in place"
+          }
+        }
+      ]
+    },
+    {
       "id": "1b6760ebc270",
       "source_count": 2,
       "sources": [
@@ -1272,6 +1335,69 @@
           },
           "en": {
             "title": "Virus testing of sewage is being halted: \"Affects preparedness\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "df1321c0d814",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-19T17:07:59+01:00",
+      "last_published_at": "2026-12-19T19:55:47+01:00",
+      "lead": {
+        "id": "df1321c0d814",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/fransk-polis-skingrar-demonstranter-i-paris",
+        "guid": "a582a785-a971-4bce-9d40-43955d75e4c8",
+        "published_at": "2026-12-19T17:07:59+01:00",
+        "fetched_at": "2026-12-19T17:15:39+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/4dcc5ca0-f411-48ca-9cca-45f96b21ab16.jpg?width=600",
+        "sv": {
+          "title": "Fransk polis skingrar demonstranter i Paris",
+          "summary": "Runt 70 000 poliser och gendarmer har satts in i Frankrike för att stävja eventuellt våld i samband med väntade massprotester.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "French police disperse demonstrators in Paris",
+          "summary": "Around 70,000 police and gendarmes have been deployed across France to curb possible violence in connection with expected mass protests."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-19T17:15:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "43ecb62b301b",
+          "source": "aftonbladet",
+          "url": "https://tv.aftonbladet.se/video/412846",
+          "published_at": "2026-12-19T19:55:47+01:00",
+          "sv": {
+            "title": "Nya protester i Frankrike – polis har skingrat demonstranter"
+          },
+          "en": {
+            "title": "New protests in France – police have dispersed demonstrators"
+          }
+        },
+        {
+          "id": "df1321c0d814",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/fransk-polis-skingrar-demonstranter-i-paris",
+          "published_at": "2026-12-19T17:07:59+01:00",
+          "sv": {
+            "title": "Fransk polis skingrar demonstranter i Paris"
+          },
+          "en": {
+            "title": "French police disperse demonstrators in Paris"
           }
         }
       ]
