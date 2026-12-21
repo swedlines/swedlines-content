@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-21T19:16:03+01:00",
+  "generated_at": "2026-12-21T21:16:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f9cf5b763ecf",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/YicqlULS0ovPykNwauToZ/ryska-draget-duvor-anvaends-som-droenare",
+      "guid": "YicqlULS0ovPykNwauToZ",
+      "published_at": "2026-12-21T21:00:41+01:00",
+      "fetched_at": "2026-12-21T21:16:05+01:00",
+      "category": "science_tech",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Ryska draget: Duvor används som drönare",
+        "summary": "Ryska företaget Neiry hävdar att de kan styra vart duvor flyger genom att skicka elektriska signaler till deras hjärnor. Utöver det utrustas även duvorna med hjärnimplantat, gps, solpaneler och kameror, enligt företaget.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Russian move: Pigeons used as drones",
+        "summary": "Russian company Neiry claims it can steer where pigeons fly by sending electrical signals to their brains. According to the company, the pigeons are also equipped with brain implants, GPS, solar panels and cameras."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T21:16:14+01:00"
+      }
+    },
     {
       "id": "1cd7b94f330a",
       "schema_version": 1,
@@ -5392,33 +5421,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-08T12:01:25+01:00"
-      }
-    },
-    {
-      "id": "72b7475d3310",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/nasa-har-slappt-unika-rymdbilder",
-      "guid": "9b3ce330-358e-4523-a9d0-e46d6e2d738b",
-      "published_at": "2026-12-08T06:04:48+01:00",
-      "fetched_at": "2026-12-08T06:15:47+01:00",
-      "category": "science_tech",
-      "image_url": "https://static.bonniernews.se/ba/d099db29-4843-4e7b-8450-782d02005d3b.jpg?width=600",
-      "sv": {
-        "title": "Nasa har släppt unika rymdbilder",
-        "summary": "USA:s rymdstyrelse Nasa har släppt de första bilderna från rymdteleskopet Roman.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Nasa has released unique space images",
-        "summary": "The US space agency Nasa has released the first images from the Roman space telescope."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-08T06:15:56+01:00"
       }
     }
   ]
