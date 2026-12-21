@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T14:15:52+01:00",
+  "generated_at": "2026-12-21T14:31:07+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e85ec55f6f66",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9369340",
+      "guid": "rss:sr.se/article/9369340",
+      "published_at": "2026-12-21T14:26:00+01:00",
+      "fetched_at": "2026-12-21T14:30:51+01:00",
+      "category": "science_tech",
+      "sv": {
+        "title": "Problem med BankID – felsökning pågår",
+        "summary": "BankID har driftstörningar just nu, rapporterar flera medier. ”Vi har precis upptäckt det här och felsökning pågår”, säger pressansvarig Charlotte Pataky till Aftonbladet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Problems with BankID – troubleshooting underway",
+        "summary": "BankID is experiencing disruptions right now, several media outlets report. “We have just discovered this and troubleshooting is underway,” says press officer Charlotte Pataky to Aftonbladet."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T14:31:03+01:00"
+      }
+    },
     {
       "id": "581661816c09",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T12:45:16+01:00"
-      }
-    },
-    {
-      "id": "1cb1b23020ff",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9362069",
-      "guid": "rss:sr.se/article/9362069",
-      "published_at": "2026-12-15T11:00:00+01:00",
-      "fetched_at": "2026-12-15T11:15:37+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Fick rätt om oskäliga hyror – nu måste de flytta",
-        "summary": "Drygt 200 hyresgäster på Bättringsvägen i Vällingby har fått besked om att de måste flytta, bara några månader efter att deras hyror sänktes. Hyrorna sänktes efter att Hyresnämnden bedömt att Stockholms stads bostadsstiftelse SHIS tagit ut oskäligt höga hyror.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Got right on unreasonable rents – now they must move",
-        "summary": "Just over 200 tenants on Bättringsvägen in Vällingby have been told they must move, only a few months after their rents were lowered. The rents were lowered after the Rent Tribunal judged that Stockholm city's housing foundation SHIS had charged unreasonably high rents."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T12:45:36+01:00"
       }
     }
   ]

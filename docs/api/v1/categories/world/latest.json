@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-21T14:15:52+01:00",
+  "generated_at": "2026-12-21T14:31:07+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6fe9f9ecf3b8",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/7KJI0NdPd71ifbWVInds0R/moskva-slar-tillbaka-efter-utpekandet-informationsattack",
+      "guid": "7KJI0NdPd71ifbWVInds0R",
+      "published_at": "2026-12-21T14:25:52+01:00",
+      "fetched_at": "2026-12-21T14:30:53+01:00",
+      "category": "world",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Moskva slår tillbaka efter utpekandet: ”Informationsattack”",
+        "summary": "Den 12 december skakades sprängämnesfabriken Prva Iskra i Barič, utanför Belgrad, av en serie kraftiga explosioner. På fredagen hade dödssiffran stigit till 16 personer och omkring 1 700 hade skadats, rapporterar AP.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Moscow hits back after being named: “Information attack”",
+        "summary": "On 12 December, the explosives factory Prva Iskra in Barič, outside Belgrade, was shaken by a series of powerful explosions. By Friday the death toll had risen to 16 people and around 1,700 had been injured, AP reports."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T14:31:03+01:00"
+      }
+    },
     {
       "id": "87c190f0326e",
       "schema_version": 1,
@@ -5291,29 +5320,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T12:15:46+01:00"
-      }
-    },
-    {
-      "id": "2690817854af",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81336",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81336&utm_medium=rss",
-      "published_at": "2026-12-19T11:33:08+01:00",
-      "fetched_at": "2026-12-19T11:45:40+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Våldsam brand på fransk försvarsfabrik"
-      },
-      "en": {
-        "title": "Violent fire at French defence factory"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T11:45:46+01:00"
       }
     }
   ]
