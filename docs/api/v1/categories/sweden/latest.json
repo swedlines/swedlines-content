@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T15:16:01+01:00",
+  "generated_at": "2026-12-21T15:31:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6679e2843c14",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/g30j21/kalvsylta-aterkallas-risk-for-listeria",
+      "guid": "https://www.aftonbladet.se/nyheter/a/g30j21/kalvsylta-aterkallas-risk-for-listeria?utm_medium=rss",
+      "published_at": "2026-12-21T15:23:17+01:00",
+      "fetched_at": "2026-12-21T15:30:53+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Kalvsylta återkallas – risk för listeria",
+        "summary": "Kalvsylta av varumärket Andersson & Tillman återkallas eftersom den kan innehålla listeria.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Veal sylta recalled – risk of listeria",
+        "summary": "Veal sylta under the Andersson & Tillman brand is being recalled because it may contain listeria."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T15:31:02+01:00"
+      }
+    },
     {
       "id": "a5295fe21300",
       "schema_version": 1,
@@ -5443,32 +5469,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T13:01:07+01:00"
-      }
-    },
-    {
-      "id": "bcfbde1c4a5e",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/jonkoping/vatterns-laga-nivaer-tvingas-grava-ur-botten-i-visingsohamnen",
-      "guid": "https://www.svt.se/nyheter/lokalt/jonkoping/vatterns-laga-nivaer-tvingas-grava-ur-botten-i-visingsohamnen",
-      "published_at": "2026-12-17T12:30:50+01:00",
-      "fetched_at": "2026-12-17T12:45:43+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Vätterns låga nivåer – tvingas gräva ur botten i Visingsöhamnen",
-        "summary": "Vätterns låga vattennivåer tvingar nu Trafikverket att gräva ur botten i Visingsöhamnen för att färjorna ska kunna köra tung trafik. Trafikverket har fått klartecken från Länsstyrelsen för åtgärderna.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Low levels in Vättern – forced to dredge the bottom at Visingsöhamnen",
-        "summary": "Low water levels in Vättern are forcing the Transport Administration to dredge the bottom at Visingsöhamnen so that ferries can carry heavy traffic. The Transport Administration has received the go-ahead from the County Administrative Board for the measures."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T12:45:54+01:00"
       }
     }
   ]
