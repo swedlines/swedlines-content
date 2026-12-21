@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:15:52+01:00",
+  "generated_at": "2026-12-22T00:45:40+01:00",
   "count": 30,
   "stories": [
     {
@@ -2290,82 +2290,6 @@
       ]
     },
     {
-      "id": "42cf2be38a44",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-21T12:32:07+01:00",
-      "last_published_at": "2026-12-21T12:40:20+01:00",
-      "lead": {
-        "id": "42cf2be38a44",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/r8WX8R/sa-blir-jultrafiken-forhoppningsvis-lite-lugnare",
-        "guid": "https://www.svd.se/a/r8WX8R/sa-blir-jultrafiken-forhoppningsvis-lite-lugnare?utm_medium=rss",
-        "published_at": "2026-12-21T12:32:07+01:00",
-        "fetched_at": "2026-12-21T12:45:57+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/3ec25066-ed32-33ce-b8a9-5277ed2ab204?format=auto&s=d4a115f5c36edaf94767dfdc0c39086ba6e29977&w=1000",
-        "sv": {
-          "title": "Så blir jultrafiken: ”Förhoppningsvis lite lugnare”",
-          "summary": "Jultrafiken väntas bli mer utspridd i år – men på tisdag och onsdag ökar trycket på vägarna.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "This is how the Christmas traffic will be: \"Hopefully a bit calmer\"",
-          "summary": "Christmas traffic is expected to be more spread out this year – but on Tuesday and Wednesday the pressure on the roads increases."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T12:46:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f66648e3daae",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/sa-blir-jultrafiken-forhoppningsvis-lite-lugnare",
-          "published_at": "2026-12-21T12:40:20+01:00",
-          "sv": {
-            "title": "Så blir jultrafiken: ”Förhoppningsvis lite lugnare”"
-          },
-          "en": {
-            "title": "This is how the Christmas traffic will be: \"Hopefully a bit calmer\""
-          }
-        },
-        {
-          "id": "745e867f528a",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Ebw5bA/sa-blir-jultrafiken-forhoppningsvis-lite-lugnare",
-          "published_at": "2026-12-21T12:32:07+01:00",
-          "sv": {
-            "title": "Så blir jultrafiken: ”Förhoppningsvis lite lugnare”"
-          },
-          "en": {
-            "title": "This is how the Christmas traffic will be: \"Hopefully a bit calmer\""
-          }
-        },
-        {
-          "id": "42cf2be38a44",
-          "source": "svd",
-          "url": "https://www.svd.se/a/r8WX8R/sa-blir-jultrafiken-forhoppningsvis-lite-lugnare",
-          "published_at": "2026-12-21T12:32:07+01:00",
-          "sv": {
-            "title": "Så blir jultrafiken: ”Förhoppningsvis lite lugnare”"
-          },
-          "en": {
-            "title": "This is how the Christmas traffic will be: \"Hopefully a bit calmer\""
-          }
-        }
-      ]
-    },
-    {
       "id": "9c200cde4eeb",
       "source_count": 2,
       "sources": [
@@ -2618,6 +2542,69 @@
           },
           "en": {
             "title": "Sources: Former army chief arrested over harbour explosion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "56e4e1f54208",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-21T13:00:00+01:00",
+      "last_published_at": "2026-12-21T20:02:30+01:00",
+      "lead": {
+        "id": "56e4e1f54208",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/skane/skanska-christoffer-domdes-till-28-ars-fangelse-i-kambodja-nu-far-han-komma-hem",
+        "guid": "9619fc78-b70f-4ff7-8b21-e84b99323393",
+        "published_at": "2026-12-21T13:00:00+01:00",
+        "fetched_at": "2026-12-21T13:01:00+01:00",
+        "category": "world",
+        "image_url": "https://static.bonniernews.se/ba/1b2fe1d6-1f03-484e-947b-6bde5f82e87c.jpeg?width=600",
+        "sv": {
+          "title": "Skånska Christoffer dömdes till 28 års fängelse i Kambodja – nu får han komma hem",
+          "summary": "I tolv år satt Christoffer Ekelund från Klippan i fängelse i Kambodja innan han hamnade på en svensk anstalt. Nu har han benådats av regeringen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Skåne native Christoffer was sentenced to 28 years in prison in Cambodia – now he can come home",
+          "summary": "Christoffer Ekelund from Klippan spent twelve years in prison in Cambodia before ending up in a Swedish institution. The government has now pardoned him."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-21T13:01:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f47f94e63d63",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/bkzjaB/efter-15-ar-i-fangelse-nu-far-christoffer-45-komma-hem",
+          "published_at": "2026-12-21T20:02:30+01:00",
+          "sv": {
+            "title": "Efter 15 år i fängelse – nu får Christoffer, 45, komma hem"
+          },
+          "en": {
+            "title": "After 15 years in prison – now Christoffer, 45, is allowed to come home"
+          }
+        },
+        {
+          "id": "56e4e1f54208",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/skane/skanska-christoffer-domdes-till-28-ars-fangelse-i-kambodja-nu-far-han-komma-hem",
+          "published_at": "2026-12-21T13:00:00+01:00",
+          "sv": {
+            "title": "Skånska Christoffer dömdes till 28 års fängelse i Kambodja – nu får han komma hem"
+          },
+          "en": {
+            "title": "Skåne native Christoffer was sentenced to 28 years in prison in Cambodia – now he can come home"
           }
         }
       ]
