@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T08:46:14+01:00",
-  "count": 16,
+  "generated_at": "2026-12-21T09:01:18+01:00",
+  "count": 15,
   "stories": [
     {
       "id": "51dd5f115cc1",
@@ -419,6 +419,82 @@
       ]
     },
     {
+      "id": "f76c2a544895",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan",
+        "sr"
+      ],
+      "first_published_at": "2026-12-21T08:23:01+01:00",
+      "last_published_at": "2026-12-21T08:56:00+01:00",
+      "lead": {
+        "id": "f76c2a544895",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/M51qPE/250-migranter-funna-efter-flykt-fran-olager",
+        "guid": "https://www.aftonbladet.se/nyheter/a/M51qPE/250-migranter-funna-efter-flykt-fran-olager?utm_medium=rss",
+        "published_at": "2026-12-21T08:23:01+01:00",
+        "fetched_at": "2026-12-21T08:30:49+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/fac7348c-a404-393a-a7f4-e788277114de?format=auto&s=d827a78c807c3aa448c47698a43e717b876fb9e8&w=1000",
+        "sv": {
+          "title": "250 migranter funna efter flykt från öläger",
+          "summary": "Hundratals migranter har räddats i Thailands skärgård – dagar efter att två män flytt från ett läger…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "250 migrants found after fleeing beer camp",
+          "summary": "Hundreds of migrants have been rescued in the Thai archipelago – days after two men fled from a camp…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-21T08:30:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e804fafc507c",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9368974",
+          "published_at": "2026-12-21T08:56:00+01:00",
+          "sv": {
+            "title": "240 migranter räddade i Thailand – hölls fångna på öar"
+          },
+          "en": {
+            "title": "240 migrants rescued in Thailand – held captive on islands"
+          }
+        },
+        {
+          "id": "6a8fe3c00c6f",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/250-migranter-funna-efter-flykt-fran-olager",
+          "published_at": "2026-12-21T08:44:43+01:00",
+          "sv": {
+            "title": "250 migranter funna efter flykt från öläger"
+          },
+          "en": {
+            "title": "250 migrants found after fleeing island camp"
+          }
+        },
+        {
+          "id": "f76c2a544895",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/M51qPE/250-migranter-funna-efter-flykt-fran-olager",
+          "published_at": "2026-12-21T08:23:01+01:00",
+          "sv": {
+            "title": "250 migranter funna efter flykt från öläger"
+          },
+          "en": {
+            "title": "250 migrants found after fleeing beer camp"
+          }
+        }
+      ]
+    },
+    {
       "id": "7be5a9bec70a",
       "source_count": 3,
       "sources": [
@@ -792,168 +868,6 @@
           },
           "en": {
             "title": "Shooting in Upplands-Bro"
-          }
-        }
-      ]
-    },
-    {
-      "id": "89b65317f8d4",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-20T20:29:52+01:00",
-      "last_published_at": "2026-12-20T20:47:26+01:00",
-      "lead": {
-        "id": "89b65317f8d4",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=dc5a9731-806e-4b5b-991e-4360b7af6bc8",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=dc5a9731-806e-4b5b-991e-4360b7af6bc8",
-        "published_at": "2026-12-20T20:29:52+01:00",
-        "fetched_at": "2026-12-20T20:45:46+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Explosion – en allvarligt skadad",
-          "summary": "Ung person allvarligt skadad",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Explosion – one seriously injured",
-          "summary": "Young person seriously injured"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T20:45:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "be8564de8f21",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/explosion-i-norrtalje-barn-allvarligt-skadat",
-          "published_at": "2026-12-20T20:47:26+01:00",
-          "sv": {
-            "title": "Explosion i Norrtälje – barn allvarligt skadat"
-          },
-          "en": {
-            "title": "Explosion in Norrtälje – child seriously injured"
-          }
-        },
-        {
-          "id": "e3bb893ae02e",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Wmqe2r/ung-person-allvarligt-skadad-i-explosion",
-          "published_at": "2026-12-20T20:44:04+01:00",
-          "sv": {
-            "title": "Ung person allvarligt skadad i explosion"
-          },
-          "en": {
-            "title": "Young person seriously injured in explosion"
-          }
-        },
-        {
-          "id": "e1f2fdaed007",
-          "source": "svd",
-          "url": "https://www.svd.se/a/nLwOPd/ung-person-allvarligt-skadad-i-explosion",
-          "published_at": "2026-12-20T20:44:04+01:00",
-          "sv": {
-            "title": "Ung person allvarligt skadad i explosion"
-          },
-          "en": {
-            "title": "Young person seriously injured in explosion"
-          }
-        },
-        {
-          "id": "feaa008dab30",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81364",
-          "published_at": "2026-12-20T20:34:10+01:00",
-          "sv": {
-            "title": "Ung person allvarligt skadad efter explosion"
-          },
-          "en": {
-            "title": "Young person seriously injured after explosion"
-          }
-        },
-        {
-          "id": "89b65317f8d4",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=dc5a9731-806e-4b5b-991e-4360b7af6bc8",
-          "published_at": "2026-12-20T20:29:52+01:00",
-          "sv": {
-            "title": "Explosion – en allvarligt skadad"
-          },
-          "en": {
-            "title": "Explosion – one seriously injured"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f76c2a544895",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-21T08:23:01+01:00",
-      "last_published_at": "2026-12-21T08:44:43+01:00",
-      "lead": {
-        "id": "f76c2a544895",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/M51qPE/250-migranter-funna-efter-flykt-fran-olager",
-        "guid": "https://www.aftonbladet.se/nyheter/a/M51qPE/250-migranter-funna-efter-flykt-fran-olager?utm_medium=rss",
-        "published_at": "2026-12-21T08:23:01+01:00",
-        "fetched_at": "2026-12-21T08:30:49+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/fac7348c-a404-393a-a7f4-e788277114de?format=auto&s=d827a78c807c3aa448c47698a43e717b876fb9e8&w=1000",
-        "sv": {
-          "title": "250 migranter funna efter flykt från öläger",
-          "summary": "Hundratals migranter har räddats i Thailands skärgård – dagar efter att två män flytt från ett läger…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "250 migrants found after fleeing beer camp",
-          "summary": "Hundreds of migrants have been rescued in the Thai archipelago – days after two men fled from a camp…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T08:30:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6a8fe3c00c6f",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/250-migranter-funna-efter-flykt-fran-olager",
-          "published_at": "2026-12-21T08:44:43+01:00",
-          "sv": {
-            "title": "250 migranter funna efter flykt från öläger"
-          },
-          "en": {
-            "title": "250 migrants found after fleeing island camp"
-          }
-        },
-        {
-          "id": "f76c2a544895",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/M51qPE/250-migranter-funna-efter-flykt-fran-olager",
-          "published_at": "2026-12-21T08:23:01+01:00",
-          "sv": {
-            "title": "250 migranter funna efter flykt från öläger"
-          },
-          "en": {
-            "title": "250 migrants found after fleeing beer camp"
           }
         }
       ]
