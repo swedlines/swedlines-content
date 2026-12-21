@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-21T17:46:09+01:00",
+  "generated_at": "2026-12-21T18:01:12+01:00",
   "count": 30,
   "stories": [
     {
       "id": "11bd0b94646e",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "svd",
         "aftonbladet",
         "svt",
         "sydsvenskan",
         "expressen",
-        "di"
+        "di",
+        "sr"
       ],
       "first_published_at": "2026-12-21T14:24:30+01:00",
-      "last_published_at": "2026-12-21T14:40:21+01:00",
+      "last_published_at": "2026-12-21T17:46:00+01:00",
       "lead": {
         "id": "11bd0b94646e",
         "schema_version": 1,
@@ -42,6 +43,18 @@
         }
       },
       "items": [
+        {
+          "id": "48a786c7368a",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9369571",
+          "published_at": "2026-12-21T17:46:00+01:00",
+          "sv": {
+            "title": "Elskatten sänks 2027 – kompensation till hushåll dröjer"
+          },
+          "en": {
+            "title": "Electricity tax cut in 2027 – compensation for households delayed"
+          }
+        },
         {
           "id": "24f9df2b08fb",
           "source": "di",
@@ -2076,81 +2089,6 @@
       ]
     },
     {
-      "id": "bd1bbb060df4",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-21T05:33:31+01:00",
-      "last_published_at": "2026-12-21T06:00:29+01:00",
-      "lead": {
-        "id": "bd1bbb060df4",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/noje/musik/ikoniske-artisten-frankie-valli-dod",
-        "guid": "https://www.expressen.se/noje/musik/ikoniske-artisten-frankie-valli-dod/",
-        "published_at": "2026-12-21T05:33:31+01:00",
-        "fetched_at": "2026-12-21T05:45:46+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "Ikoniske artisten Frankie Valli död",
-          "summary": "Frankie Valli, sångare i den legendariska sånggruppen The Four Seasons, har dött. Han blev 92 år gammal.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Iconic artist Frankie Valli dead",
-          "summary": "Frankie Valli, singer in the legendary vocal group The Four Seasons, has died. He was 92 years old."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T05:46:01+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "06cc4c7413d3",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/familj/sangaren-frankie-valli-dod",
-          "published_at": "2026-12-21T06:00:29+01:00",
-          "sv": {
-            "title": "Sångaren Frankie Valli död"
-          },
-          "en": {
-            "title": "Singer Frankie Valli dead"
-          }
-        },
-        {
-          "id": "efc9dc5564ad",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81371",
-          "published_at": "2026-12-21T05:45:46+01:00",
-          "sv": {
-            "title": "Sångaren Frankie Valli död"
-          },
-          "en": {
-            "title": "Singer Frankie Valli dead"
-          }
-        },
-        {
-          "id": "bd1bbb060df4",
-          "source": "expressen",
-          "url": "https://www.expressen.se/noje/musik/ikoniske-artisten-frankie-valli-dod",
-          "published_at": "2026-12-21T05:33:31+01:00",
-          "sv": {
-            "title": "Ikoniske artisten Frankie Valli död"
-          },
-          "en": {
-            "title": "Iconic artist Frankie Valli dead"
-          }
-        }
-      ]
-    },
-    {
       "id": "3680e7155c2d",
       "source_count": 2,
       "sources": [
@@ -2462,6 +2400,69 @@
           },
           "en": {
             "title": "Greenland's leader prepared for US kidnapping"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e57a58ce461f",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-21T10:58:52+01:00",
+      "last_published_at": "2026-12-21T12:05:25+01:00",
+      "lead": {
+        "id": "e57a58ce461f",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/4Ez0yg/kina-bekraftar-mersvirus-forsta-fallen-pa-15-ar",
+        "guid": "https://www.aftonbladet.se/nyheter/a/4Ez0yg/kina-bekraftar-mersvirus-forsta-fallen-pa-15-ar?utm_medium=rss",
+        "published_at": "2026-12-21T10:58:52+01:00",
+        "fetched_at": "2026-12-21T11:01:22+01:00",
+        "category": "science_tech",
+        "image_url": "https://akamai.vgc.no/v2/images/c0664e94-0eed-3005-8178-b8b19dfa8f0b?format=auto&s=03b0fc309471b399417e04e8f2aa5578e864d1eb&w=1000",
+        "sv": {
+          "title": "Kina bekräftar mersvirus – första fallen på 15 år",
+          "summary": "Kina bekräftar tre fall av coronaviruset mers, en av de smittade har avlidit i sjukdomen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "China confirms MERS virus – first cases in 15 years",
+          "summary": "China confirms three cases of the MERS coronavirus, and one of the infected people has died from the disease."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-21T11:01:31+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4092bdbcc571",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/kina-bekraftar-fall-av-mersvirus",
+          "published_at": "2026-12-21T12:05:25+01:00",
+          "sv": {
+            "title": "Kina bekräftar fall av mersvirus"
+          },
+          "en": {
+            "title": "China confirms cases of MERS virus"
+          }
+        },
+        {
+          "id": "e57a58ce461f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/4Ez0yg/kina-bekraftar-mersvirus-forsta-fallen-pa-15-ar",
+          "published_at": "2026-12-21T10:58:52+01:00",
+          "sv": {
+            "title": "Kina bekräftar mersvirus – första fallen på 15 år"
+          },
+          "en": {
+            "title": "China confirms MERS virus – first cases in 15 years"
           }
         }
       ]

@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T17:30:55+01:00",
+  "generated_at": "2026-12-21T18:01:12+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d829a6bf2962",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9369431",
+      "guid": "rss:sr.se/article/9369431",
+      "published_at": "2026-12-21T17:44:00+01:00",
+      "fetched_at": "2026-12-21T18:00:57+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Tonåringar misstänks för terrorplaner mot partihögkvarter i Paris",
+        "summary": "Två tonåringar har häktats i Frankrike misstänkta för terrorplaner mot bland annat vänsterpartiet Det okuvade Frankrikes högkvarter i Paris. Partiet kritiserar att det inte informerats om hotet utan läste om det först flera månader senare i tidningen Le Monde.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Teenagers suspected of plotting terror attacks against party headquarters in Paris",
+        "summary": "Two teenagers have been remanded in custody in France on suspicion of plotting terror attacks against, among others, the Left Party The Unbowed France's headquarters in Paris. The party criticises not having been informed of the threat and reading about it only several months later in the newspaper Le Monde."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T18:01:09+01:00"
+      }
+    },
     {
       "id": "d7de6218be38",
       "schema_version": 1,
@@ -5291,32 +5317,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T15:30:53+01:00"
-      }
-    },
-    {
-      "id": "df5754566bd9",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa",
-      "guid": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa",
-      "published_at": "2026-12-19T14:57:47+01:00",
-      "fetched_at": "2026-12-19T15:00:50+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Stigande dödstal efter haveri nära Lampedusa",
-        "summary": "Ytterligare kroppar har hittats i havet efter fredagens båtolycka utanför den italienska ön Lampedusa. Minst 19 människor har omkommit.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Death toll rises after shipwreck near Lampedusa",
-        "summary": "More bodies have been found in the sea after Friday's boat disaster off the Italian island of Lampedusa. At least 19 people have died."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T15:01:00+01:00"
       }
     }
   ]

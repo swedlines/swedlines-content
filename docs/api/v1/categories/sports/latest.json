@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T17:01:13+01:00",
+  "generated_at": "2026-12-21T18:01:12+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "be18bdcd6130",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/publiken-flydde-markliga-avbrottet-i-matchen",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/publiken-flydde-markliga-avbrottet-i-matchen",
+      "published_at": "2026-12-21T17:45:14+01:00",
+      "fetched_at": "2026-12-21T18:00:59+01:00",
+      "category": "sports",
+      "sv": {
+        "title": "Plötsligt slänger sig alla ner under matchen – efter hotet",
+        "summary": "Tvingas avbryta matchen efter oväntade hotet • Flyr undan",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suddenly everyone drops to the ground during the match – after the threat",
+        "summary": "Forced to interrupt the match after an unexpected threat • Flee"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T18:01:09+01:00"
+      }
+    },
     {
       "id": "537f046dec64",
       "schema_version": 1,
@@ -5565,32 +5591,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T21:31:03+01:00"
-      }
-    },
-    {
-      "id": "21117034430d",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sport/sverige-till-vm-final-krossade-schweiz",
-      "guid": "6c7d0382-7f54-455e-b22a-022244473a11",
-      "published_at": "2026-12-12T21:03:12+01:00",
-      "fetched_at": "2026-12-12T21:15:47+01:00",
-      "category": "sports",
-      "sv": {
-        "title": "Sverige till VM-final – krossade Schweiz",
-        "summary": "Sverige är klart för sin 16:e raka VM-final i innebandy. Där väntar Tjeckien.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Sweden into World Championship final – crushed Switzerland",
-        "summary": "Sweden is through to its 16th straight World Championship final in floorball. Czechia awaits there."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T21:15:50+01:00"
       }
     }
   ]
