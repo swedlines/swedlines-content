@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T11:15:58+01:00",
-  "count": 18,
+  "generated_at": "2026-12-21T11:31:10+01:00",
+  "count": 19,
   "stories": [
     {
       "id": "b86a19712bcb",
@@ -794,6 +794,69 @@
           },
           "en": {
             "title": "Shooting in Upplands-Bro"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8176c663307d",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "svt"
+      ],
+      "first_published_at": "2026-12-21T10:50:28+01:00",
+      "last_published_at": "2026-12-21T11:23:29+01:00",
+      "lead": {
+        "id": "8176c663307d",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/kristersson-inget-beslut-om-stegra",
+        "guid": "45543505-8e1d-4a61-8591-d1435bfaf782",
+        "published_at": "2026-12-21T10:50:28+01:00",
+        "fetched_at": "2026-12-21T11:01:24+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/0afe13fb-c45c-4837-945f-0ed55713a184.jpeg?width=600",
+        "sv": {
+          "title": "Kristersson: Inget beslut om Stegra",
+          "summary": "Inget beslut är fattat om staten ska gå in i Stegra, enligt statsminister Ulf Kristersson (M). ”Det är klart att staten i alla normala situationer inte ska gå in och äga företag”, säger han.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Kristersson: No decision on Stegra",
+          "summary": "No decision has been made on whether the state will enter Stegra, according to Prime Minister Ulf Kristersson (M). \"It is clear that in all normal situations the state should not step in and own companies\", he says."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-21T11:01:31+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e39084c5cdee",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/norrbotten/kristersson-om-stegra-for-tidigt-att-ge-besked",
+          "published_at": "2026-12-21T11:23:29+01:00",
+          "sv": {
+            "title": "Kristersson om Stegra: För tidigt att ge besked"
+          },
+          "en": {
+            "title": "Kristersson on Stegra: too early to say"
+          }
+        },
+        {
+          "id": "8176c663307d",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/kristersson-inget-beslut-om-stegra",
+          "published_at": "2026-12-21T10:50:28+01:00",
+          "sv": {
+            "title": "Kristersson: Inget beslut om Stegra"
+          },
+          "en": {
+            "title": "Kristersson: No decision on Stegra"
           }
         }
       ]
