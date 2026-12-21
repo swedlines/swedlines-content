@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T13:45:55+01:00",
+  "generated_at": "2026-12-21T14:01:18+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ea1bfefcdc7e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/krim/en-misstankt-for-kryptoran",
+      "guid": "https://www.expressen.se/nyheter/krim/en-misstankt-for-kryptoran/",
+      "published_at": "2026-12-21T13:57:50+01:00",
+      "fetched_at": "2026-12-21T14:01:06+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "En misstänkt för kryptorån",
+        "summary": "En person har delgivits misstanke efter det misstänkta kryptorånet i Tyresö i förra veckan. Det rapporterar Aftonbladet med hänvisning till handlingar från tingsrätten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "One suspect in crypto robbery",
+        "summary": "A person has been served with suspicion following the suspected crypto robbery in Tyresö last week. Aftonbladet reports, citing documents from the district court."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T14:01:13+01:00"
+      }
+    },
     {
       "id": "b5f548920ef0",
       "schema_version": 1,
@@ -78,6 +104,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T13:45:53+01:00"
+      }
+    },
+    {
+      "id": "084211dc8693",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/xJ4X5Q/en-misstankt-efter-kryptoranet-i-tyreso",
+      "guid": "https://www.aftonbladet.se/nyheter/a/xJ4X5Q/en-misstankt-efter-kryptoranet-i-tyreso?utm_medium=rss",
+      "published_at": "2026-12-21T13:03:13+01:00",
+      "fetched_at": "2026-12-21T14:01:05+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/4f5c7834-9494-3e28-baa2-a3075ce83826?format=auto&s=7f5debcab88d76a79b3d01317cd28243499a7d8f&w=1000",
+      "sv": {
+        "title": "En misstänkt efter kryptorånet i Tyresö",
+        "summary": "Person gripen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "One suspect after crypto robbery in Tyresö",
+        "summary": "Person arrested"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T14:01:13+01:00"
       }
     },
     {
@@ -5325,62 +5378,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T18:16:03+01:00"
-      }
-    },
-    {
-      "id": "eb8a8230c684",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/4gklbZmErFzKxD1zYJD1CJ/kullgrens-ryter-ifran-mot-granstoelderna-snor-saker-av-andra",
-      "guid": "4gklbZmErFzKxD1zYJD1CJ",
-      "published_at": "2026-12-17T18:03:19+01:00",
-      "fetched_at": "2026-12-17T19:45:36+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Efter fem"
-      ],
-      "sv": {
-        "title": "Ministern ryter ifrån mot julgransstölderna: ”Snor saker av andra”",
-        "summary": "Om en vecka är det julafton och det är hög tid att ta in granen. Men ett problem för markägare där ute är att granar stjäls från deras mark. Någon som har reagerat på att markägare blir av med granar är jord- och skogsbruksminister Peter Kullgren, som bland annat har uppmärksammat ämnet i sina…",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Minister roars against Christmas tree thefts: \"They steal from others\"",
-        "summary": "Christmas Eve is one week away and it is high time to bring in the tree. But a problem for landowners out there is that spruce trees are being stolen from their land. Someone who has reacted to landowners losing trees is Minister for Agriculture, Food and Forestry Peter Kullgren, who among other things has highlighted the issue in his..."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T19:45:41+01:00"
-      }
-    },
-    {
-      "id": "4747c3f363cf",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/noah-25-lanade-ut-sin-telefon-da-slog-bedragarna-till",
-      "guid": "a43cb501-eada-4909-8879-b3a74d31181d",
-      "published_at": "2026-12-17T18:00:00+01:00",
-      "fetched_at": "2026-12-17T18:01:05+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/dcd83337-05e1-44c4-849f-9a25e81b7717.jpeg?width=600",
-      "sv": {
-        "title": "Noah, 25, lånade ut sin telefon – då slog bedragarna till",
-        "summary": "Noah Buchanan från Malmö lånade ut sin mobil. Det slutade med att bedragare kapade hans bank-id, och nu strömmar inkassokraven in. – Jag är livrädd, jag vet inte vad som kan komma härnäst.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Noah, 25, lent out his phone – then the fraudsters struck",
-        "summary": "Noah Buchanan from Malmö lent out his mobile. It ended with fraudsters hijacking his BankID, and now the debt collection demands are pouring in. – I'm terrified, I don't know what could come next."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T18:01:13+01:00"
       }
     }
   ]
