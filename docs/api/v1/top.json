@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T05:15:49+01:00",
-  "count": 14,
+  "generated_at": "2026-12-21T06:01:14+01:00",
+  "count": 15,
   "stories": [
     {
       "id": "51dd5f115cc1",
@@ -338,6 +338,81 @@
           },
           "en": {
             "title": "Email storm against politicians: \"Completely bombed out\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "bd1bbb060df4",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-21T05:33:31+01:00",
+      "last_published_at": "2026-12-21T06:00:29+01:00",
+      "lead": {
+        "id": "bd1bbb060df4",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/noje/musik/ikoniske-artisten-frankie-valli-dod",
+        "guid": "https://www.expressen.se/noje/musik/ikoniske-artisten-frankie-valli-dod/",
+        "published_at": "2026-12-21T05:33:31+01:00",
+        "fetched_at": "2026-12-21T05:45:46+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Ikoniske artisten Frankie Valli död",
+          "summary": "Frankie Valli, sångare i den legendariska sånggruppen The Four Seasons, har dött. Han blev 92 år gammal.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Iconic artist Frankie Valli dead",
+          "summary": "Frankie Valli, singer in the legendary vocal group The Four Seasons, has died. He was 92 years old."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-21T05:46:01+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "06cc4c7413d3",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/familj/sangaren-frankie-valli-dod",
+          "published_at": "2026-12-21T06:00:29+01:00",
+          "sv": {
+            "title": "Sångaren Frankie Valli död"
+          },
+          "en": {
+            "title": "Singer Frankie Valli dead"
+          }
+        },
+        {
+          "id": "efc9dc5564ad",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81371",
+          "published_at": "2026-12-21T05:45:46+01:00",
+          "sv": {
+            "title": "Sångaren Frankie Valli död"
+          },
+          "en": {
+            "title": "Singer Frankie Valli dead"
+          }
+        },
+        {
+          "id": "bd1bbb060df4",
+          "source": "expressen",
+          "url": "https://www.expressen.se/noje/musik/ikoniske-artisten-frankie-valli-dod",
+          "published_at": "2026-12-21T05:33:31+01:00",
+          "sv": {
+            "title": "Ikoniske artisten Frankie Valli död"
+          },
+          "en": {
+            "title": "Iconic artist Frankie Valli dead"
           }
         }
       ]
@@ -744,76 +819,64 @@
       ]
     },
     {
-      "id": "923cb9c9c23d",
-      "source_count": 3,
+      "id": "8e853efd1ad5",
+      "source_count": 2,
       "sources": [
-        "expressen",
-        "aftonbladet",
-        "svd"
+        "svd",
+        "sydsvenskan"
       ],
-      "first_published_at": "2026-12-20T17:26:20+01:00",
-      "last_published_at": "2026-12-20T17:55:43+01:00",
+      "first_published_at": "2026-12-21T06:00:12+01:00",
+      "last_published_at": "2026-12-21T06:00:45+01:00",
       "lead": {
-        "id": "923cb9c9c23d",
+        "id": "8e853efd1ad5",
         "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2565e9ae-fc7d-4b72-85ab-cc78ae09b84e",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2565e9ae-fc7d-4b72-85ab-cc78ae09b84e",
-        "published_at": "2026-12-20T17:26:20+01:00",
-        "fetched_at": "2026-12-20T17:30:50+01:00",
-        "category": "sweden",
+        "source": "svd",
+        "url": "https://www.svd.se/a/0v4Xw2/expert-kuba-svarare-not-att-knacka",
+        "guid": "https://www.svd.se/a/0v4Xw2/expert-kuba-svarare-not-att-knacka?utm_medium=rss",
+        "published_at": "2026-12-21T06:00:12+01:00",
+        "fetched_at": "2026-12-21T06:00:57+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/8121f917-2dee-3350-acc6-05f5227bef01?format=auto&s=1bb870f3acf3825a376415bd9413ae1504527867&w=1000",
         "sv": {
-          "title": "Lastbil i brand på E4",
-          "summary": "Stopp på E4",
+          "title": "Expert: Kuba ”svårare nöt att knäcka”",
+          "summary": "USA:s president Donald Trump ”vill få Kuba avklarat” innan hans tid vid makten är slut.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Lorry on fire on E4",
-          "summary": "Stoppage on E4"
+          "title": "Expert: Cuba a \"harder nut to crack\"",
+          "summary": "US President Donald Trump \"wants to get Cuba sorted\" before his time in power ends."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-20T17:30:57+01:00"
+          "translated_at": "2026-12-21T06:01:10+01:00"
         }
       },
       "items": [
         {
-          "id": "b21d4dc57f10",
+          "id": "c281a0284bcf",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/expert-kuba-svarare-not-att-knacka",
+          "published_at": "2026-12-21T06:00:45+01:00",
+          "sv": {
+            "title": "Expert: Kuba ”svårare nöt att knäcka”"
+          },
+          "en": {
+            "title": "Expert: Cuba a \"harder nut to crack\""
+          }
+        },
+        {
+          "id": "8e853efd1ad5",
           "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81361",
-          "published_at": "2026-12-20T17:55:43+01:00",
+          "url": "https://www.svd.se/a/0v4Xw2/expert-kuba-svarare-not-att-knacka",
+          "published_at": "2026-12-21T06:00:12+01:00",
           "sv": {
-            "title": "Lastbil i lågor – stopp på E4"
+            "title": "Expert: Kuba ”svårare nöt att knäcka”"
           },
           "en": {
-            "title": "Truck in flames – E4 blocked"
-          }
-        },
-        {
-          "id": "353bf74728d1",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/z0rQ9w/lastbil-i-brand-e4-avstangd",
-          "published_at": "2026-12-20T17:52:14+01:00",
-          "sv": {
-            "title": "Lastbil i brand – E4 avstängd"
-          },
-          "en": {
-            "title": "Truck on fire – E4 closed"
-          }
-        },
-        {
-          "id": "923cb9c9c23d",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2565e9ae-fc7d-4b72-85ab-cc78ae09b84e",
-          "published_at": "2026-12-20T17:26:20+01:00",
-          "sv": {
-            "title": "Lastbil i brand på E4"
-          },
-          "en": {
-            "title": "Lorry on fire on E4"
+            "title": "Expert: Cuba a \"harder nut to crack\""
           }
         }
       ]
@@ -826,7 +889,7 @@
         "di"
       ],
       "first_published_at": "2026-12-21T01:40:29+01:00",
-      "last_published_at": "2026-12-21T05:10:31+01:00",
+      "last_published_at": "2026-12-21T05:56:07+01:00",
       "lead": {
         "id": "468aee778e43",
         "schema_version": 1,
@@ -855,6 +918,18 @@
         }
       },
       "items": [
+        {
+          "id": "11ae1f5fff43",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/tva-fartyg-i-hormuzsundet-traffade-av-projektiler",
+          "published_at": "2026-12-21T05:56:07+01:00",
+          "sv": {
+            "title": "Två fartyg i Hormuzsundet träffade av projektiler"
+          },
+          "en": {
+            "title": "Two ships in the Strait of Hormuz hit by projectiles"
+          }
+        },
         {
           "id": "8b13b249e40e",
           "source": "di",
