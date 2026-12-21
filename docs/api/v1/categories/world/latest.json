@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T16:45:52+01:00",
+  "generated_at": "2026-12-21T17:01:13+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bc9f7d02fc07",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9369524",
+      "guid": "rss:sr.se/article/9369524",
+      "published_at": "2026-12-21T16:55:00+01:00",
+      "fetched_at": "2026-12-21T17:00:53+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Attacker mot fraktfartyg i Hormuzsundet har tredubblats",
+        "summary": "Senaste dagarna har flera fraktfartyg attackerats på väg genom Hormuzsundet. Enligt organisationer som övervakar sjöfarten genom det strategiskt viktiga sundet har det skett en markant ökning i antalet attacker de senaste månaderna.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Attacks on cargo ships in Strait of Hormuz have tripled",
+        "summary": "Several cargo ships have been attacked in recent days on their way through the Strait of Hormuz. According to organisations that monitor shipping through the strategically important strait, there has been a marked increase in the number of attacks in recent months."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T17:01:10+01:00"
+      }
+    },
     {
       "id": "1e8a7f0c3318",
       "schema_version": 1,
@@ -5292,32 +5318,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T14:45:56+01:00"
-      }
-    },
-    {
-      "id": "7f9adee98e90",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/minst-17-doda-efter-batolyckan-utanfor-italien",
-      "guid": "9e0bb482-55ed-450e-a299-d8e18496e86d",
-      "published_at": "2026-12-19T14:17:22+01:00",
-      "fetched_at": "2026-12-19T14:30:45+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Minst 17 döda efter båtolyckan utanför Italien",
-        "summary": "Italienska brandmän har hittat ytterligare två kroppar efter båtolyckan utanför den italienska ön Lampedusa som inträffade under fredagen. Minst 17 människor har omkommit.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "At least 17 dead after boat disaster off Italy",
-        "summary": "Italian firefighters have found two more bodies after the boat disaster off the Italian island of Lampedusa that occurred on Friday. At least 17 people have died."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T14:30:49+01:00"
       }
     }
   ]
