@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T11:31:10+01:00",
+  "generated_at": "2026-12-21T11:46:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "66975f93b4d8",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/har-ryker-lejonbroderna-ihop-i-valdsam-strid",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-ryker-lejonbroderna-ihop-i-valdsam-strid",
+      "published_at": "2026-12-21T11:34:01+01:00",
+      "fetched_at": "2026-12-21T11:45:38+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Vänder sig om – smäller direkt",
+        "summary": "Lejonhanen inte ensam på savannen – dyker upp från buskarna",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Turns around – strikes immediately",
+        "summary": "The lion is not alone on the savannah – emerges from the bushes"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T11:45:52+01:00"
+      }
+    },
     {
       "id": "941c4362445b",
       "schema_version": 1,
@@ -54,6 +80,37 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T11:31:05+01:00"
+      }
+    },
+    {
+      "id": "0a7acd1b3351",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyhetsshowen/god-jul-dina-uppgifter-ar-lackta-fran-annu-ett-foretag.38aa6b18-a0f2-550f-aeff-5341daa5cf83",
+      "guid": "38aa6b18-a0f2-550f-aeff-5341daa5cf83",
+      "published_at": "2026-12-21T11:12:56+01:00",
+      "fetched_at": "2026-12-21T11:45:38+01:00",
+      "category": "other",
+      "feed_categories": [
+        "Nyhetsshowen",
+        "Tagg: Nyhetsshowen"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/446eaee3-05a3-36a0-ab9f-8d1e9b357485",
+      "sv": {
+        "title": "Nyhetsshowen 21 december*God jul, dina uppgifter är läckta från ännu ett företag",
+        "summary": "Kändisarnas agg mot GP, lantishund vilse i stan och vem blir ny FN-chef?",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Nyhetsshowen 21 december*Merry Christmas, your data has leaked from yet another company",
+        "summary": "Celebrities' grudge against GP, a stray country dog lost in town, and who will be the new UN chief?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T11:45:52+01:00"
       }
     },
     {
@@ -5482,59 +5539,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T00:15:50+01:00"
-      }
-    },
-    {
-      "id": "811f38d28b43",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1512508",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1512508&utm_medium=rss",
-      "published_at": "2026-12-11T22:35:33+01:00",
-      "fetched_at": "2026-12-12T00:01:17+01:00",
-      "category": "other",
-      "image_url": "https://akamai.vgc.no/v2/images/798857e0-d08b-313d-b4bb-09dbc36ec859?format=auto&s=a8060171cb6205c229832c575b70d448032e8b02&w=684",
-      "sv": {
-        "title": "Var världens äldsta människa – dog",
-        "summary": "Hon tar över rekordet",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Was the world's oldest person – died",
-        "summary": "She takes over the record"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T00:01:22+01:00"
-      }
-    },
-    {
-      "id": "b18cca789d73",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/11-december-missa-inte-dagens-nyheter",
-      "guid": "https://www.dn.se/sverige/11-december-missa-inte-dagens-nyheter/",
-      "published_at": "2026-12-11T21:00:49+01:00",
-      "fetched_at": "2026-12-11T21:01:13+01:00",
-      "category": "other",
-      "sv": {
-        "title": "11 december: Missa inte dagens nyheter",
-        "summary": "Ebba Busch kritisk mot personskyddet, Ukrainakrigets dödliga zon och Sture Bergwall är död – här är nyheterna du inte får missa från dagen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "11 December: Don't Miss Today's News",
-        "summary": "Ebba Busch critical of the personal protection arrangements, the deadly zone of the Ukraine war and Sture Bergwall is dead – here are the news items you mustn't miss from today."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-11T21:01:23+01:00"
       }
     }
   ]
