@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T15:31:06+01:00",
+  "generated_at": "2026-12-21T15:46:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "166d55cb0bd8",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/har-gar-mannen-till-attack-med-eldkastaren",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-gar-mannen-till-attack-med-eldkastaren",
+      "published_at": "2026-12-21T15:44:02+01:00",
+      "fetched_at": "2026-12-21T15:45:48+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Stoppas – går till attack med eldkastare",
+        "summary": "Upprepar vansinniga draget i Nottingham • Nu döms mannen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Stopped – goes on attack with flamethrower",
+        "summary": "Repeats the crazy move in Nottingham • Now the man is convicted"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T15:45:58+01:00"
+      }
+    },
     {
       "id": "0688ef608abb",
       "schema_version": 1,
@@ -5344,32 +5370,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T23:46:00+01:00"
-      }
-    },
-    {
-      "id": "089c818a7b11",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/smaland/man-skadad-av-vasst-tillhygge-i-vastervik",
-      "guid": "https://www.svt.se/nyheter/lokalt/smaland/man-skadad-av-vasst-tillhygge-i-vastervik",
-      "published_at": "2026-12-17T20:40:22+01:00",
-      "fetched_at": "2026-12-17T20:45:58+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Man skadad av vasst tillhygge i Västervik",
-        "summary": "En man skadades av ett vasst tillhygge och fördes sedan till sjukhus med oklara skador. En misstänkt kvinna är gripen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Man injured by sharp object in Västervik",
-        "summary": "A man was injured by a sharp object and then taken to hospital with unclear injuries. A suspected woman has been arrested."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T20:46:09+01:00"
       }
     }
   ]

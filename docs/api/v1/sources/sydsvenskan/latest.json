@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T15:31:06+01:00",
+  "generated_at": "2026-12-21T15:46:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "25b481dfd936",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/kalvsylta-aterkallas-risk-for-listeria",
+      "guid": "d576af33-42b6-4cf3-86cb-c7d802e5038a",
+      "published_at": "2026-12-21T15:33:57+01:00",
+      "fetched_at": "2026-12-21T15:45:51+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Kalvsylta återkallas – risk för listeria",
+        "summary": "Kalvsylta av varumärket Andersson & Tillman återkallas eftersom den kan innehålla listeria.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Veal sylta recalled – risk of listeria",
+        "summary": "Veal sylta under the Andersson & Tillman brand is being recalled because it may contain listeria."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T15:45:58+01:00"
+      }
+    },
     {
       "id": "0688ef608abb",
       "schema_version": 1,
@@ -5240,33 +5266,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T08:15:43+01:00"
-      }
-    },
-    {
-      "id": "419f9546ee38",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/nya-attacker-mot-krimbron",
-      "guid": "10b8cc48-e11a-4b33-8c2e-21e1e7761773",
-      "published_at": "2026-12-18T07:53:27+01:00",
-      "fetched_at": "2026-12-18T08:00:51+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/7eddbedb-66f5-4e6a-9146-350ffc96c1ed.jpg?width=600",
-      "sv": {
-        "title": "Nya attacker mot Krimbron",
-        "summary": "Krimbron utsattes för upprepade attacker av ukrainska styrkor under natten mot fredagen. Det rapporterar Kyiv Independent med hänvisning till uppgifter i olika Telegramkanaler.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New attacks on Crimea bridge",
-        "summary": "The Crimea bridge was subjected to repeated attacks by Ukrainian forces during the night to Friday. Kyiv Independent reports, citing information in various Telegram channels."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T08:00:57+01:00"
       }
     }
   ]
