@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-21T18:15:55+01:00",
+  "generated_at": "2026-12-21T20:45:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d9b8312a677a",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/i-kvall-intraffar-vintersolstandet-sen-blir-det-ljusare.8523d114-5c93-5f51-9e2d-f40585f23056",
+      "guid": "8523d114-5c93-5f51-9e2d-f40585f23056",
+      "published_at": "2026-12-21T20:34:33+01:00",
+      "fetched_at": "2026-12-21T20:45:43+01:00",
+      "category": "weather",
+      "feed_categories": [
+        "Göteborg",
+        "Tagg: breaking-GP",
+        "Tagg: SMHI",
+        "Tagg: Solen",
+        "Tagg: Göteborg",
+        "Tagg: *HN uppdatera",
+        "Tagg: Uppdatera mig - BEHOV"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/b5574df9-68b2-3b5a-93b6-cea4ee978051",
+      "sv": {
+        "title": "Ikväll inträffar vintersolståndet – nu blir det ljusare",
+        "summary": "Årets kortaste dag följs av årets längsta natt.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Winter solstice falls tonight – it gets lighter now",
+        "summary": "The year's shortest day is followed by the year's longest night."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T20:45:49+01:00"
+      }
+    },
     {
       "id": "73aaadbe9a9c",
       "schema_version": 1,
@@ -5355,33 +5391,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-15T19:01:18+01:00"
-      }
-    },
-    {
-      "id": "c138728eecc7",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/z0GOGr/varning-for-plotslig-ishalka",
-      "guid": "https://www.aftonbladet.se/nyheter/a/z0GOGr/varning-for-plotslig-ishalka?utm_medium=rss",
-      "published_at": "2026-11-15T18:48:37+01:00",
-      "fetched_at": "2026-11-15T19:15:39+01:00",
-      "category": "weather",
-      "image_url": "https://akamai.vgc.no/v2/images/54351fea-ddff-3999-bdee-d41cdce443cc?format=auto&s=8552b15cbe56f5655254518100553a53146ed01f&w=1000",
-      "sv": {
-        "title": "SMHI: Varning för plötslig ishalka",
-        "summary": "SMHI: Regn faller på kalla vägbanor",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SMHI: Warning for sudden black ice",
-        "summary": "SMHI: Rain is falling on cold road surfaces"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-15T19:15:45+01:00"
       }
     }
   ]
