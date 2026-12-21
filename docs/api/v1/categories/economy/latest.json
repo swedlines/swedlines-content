@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-21T17:30:55+01:00",
+  "generated_at": "2026-12-21T17:46:09+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d6d461a1c955",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/borsen-steg-for-tredje-dagen-i-rad",
+      "guid": "7a424398-4f2e-4f5c-81a0-1db141d49501",
+      "published_at": "2026-12-21T17:38:29+01:00",
+      "fetched_at": "2026-12-21T17:46:01+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/57497d52-f926-47a5-bdab-0521cd348124.jpeg?width=600",
+      "sv": {
+        "title": "Börsen steg för tredje dagen i rad",
+        "summary": "Stockholmsbörsen steg för tredje handelsdagen i rad på måndagen. En läkemedelsduo åkte däremot på en rejäla snytingar efter FDA-bakslag.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Stocks rise for a third day in a row",
+        "summary": "The Stockholm stock exchange rose for a third trading day in a row on Monday. A pharmaceutical duo, however, took a heavy tumble after setbacks from the FDA."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T17:46:06+01:00"
+      }
+    },
     {
       "id": "380a619bc30d",
       "schema_version": 1,
@@ -5328,33 +5355,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-20T11:45:43+01:00"
-      }
-    },
-    {
-      "id": "2833c7ba51af",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/nyheter/ryssland-nya-attacker-mot-krimbron",
-      "guid": "aa5f9431-91bd-47de-a476-8ca837f5f9a7",
-      "published_at": "2026-12-20T11:06:17+01:00",
-      "fetched_at": "2026-12-20T11:15:38+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/3cc0487e-923e-4903-8e50-593d49542709.jpg?width=600",
-      "sv": {
-        "title": "Ryssland: Nya attacker mot Krimbron",
-        "summary": "Ukraina har än en gång attackerat bron mellan Ryssland och ockuperade Krim, uppger ryska myndigheter.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Russia: New attacks on the Crimean bridge",
-        "summary": "Ukraine has once again attacked the bridge between Russia and occupied Crimea, Russian authorities report."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-20T11:15:43+01:00"
       }
     }
   ]
