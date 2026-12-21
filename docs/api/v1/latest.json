@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-21T23:30:49+01:00",
+  "generated_at": "2026-12-21T23:45:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "aa406a9adb92",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/har-brinner-350-elbilar-efter-storm",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-brinner-350-elbilar-efter-storm",
+      "published_at": "2026-12-21T23:39:42+01:00",
+      "fetched_at": "2026-12-21T23:45:52+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "350 bilar i brand – efter storm i svenskfavoriten",
+        "summary": "Kaosväder i svenskfavoriten • Saltvatten kom in i bilbatterier",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "350 cars on fire – after storm in Svenskfavoriten",
+        "summary": "Chaotic weather in Svenskfavoriten • Salt water got into car batteries"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T23:45:57+01:00"
+      }
+    },
+    {
+      "id": "2a0e13a20a11",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/utrikes/experten-om-uppgifter-om-att-usa-kan-ga-in-i-kuba-en-pa-fyra",
+      "guid": "https://www.svt.se/nyheter/utrikes/experten-om-uppgifter-om-att-usa-kan-ga-in-i-kuba-en-pa-fyra",
+      "published_at": "2026-12-21T23:31:11+01:00",
+      "fetched_at": "2026-12-21T23:45:48+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Experten om uppgifter om att USA kan gå in i Kuba: ”En på fyra”",
+        "summary": "Donald Trump har sagt att han vill se Kuba ”avklarat” innan han lämnar Vita huset. Kuba hotar med ”ett rent helvete” om USA går in. – Det är en déjà vu-känsla från hur det gick till inför interventionen i Venezuela, säger Latinamerikakännaren Fredrik Uggla.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Expert on reports that the USA may move into Cuba: \"One in four\"",
+        "summary": "Donald Trump has said he wants to see Cuba \"settled\" before he leaves the White House. Cuba threatens \"a living hell\" if the USA intervenes. – It has a déjà vu feeling of how it went before the intervention in Venezuela, says Latin America expert Fredrik Uggla."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T23:45:57+01:00"
+      }
+    },
     {
       "id": "4895bff42e70",
       "schema_version": 1,
@@ -5380,59 +5432,6 @@
       "en": {
         "title": "Truck and car have collided on E4 between Jönköping and Gränna",
         "summary": "A truck and a car are reported to have collided on the E4 at the height of Vätterleden in the northbound lane. It is unclear how serious the accident is, but according to the first reports it is expected to cause some traffic disruption."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T15:45:58+01:00"
-      }
-    },
-    {
-      "id": "9ce38dde4990",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/inrikes/kalvsylta-aterkallas-risk-for-listeria",
-      "guid": "https://www.svt.se/nyheter/inrikes/kalvsylta-aterkallas-risk-for-listeria",
-      "published_at": "2026-12-21T15:39:22+01:00",
-      "fetched_at": "2026-12-21T15:45:45+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Kalvsylta återkallas – risk för listeria",
-        "summary": "Kalvsylta av varumärket Andersson & Tillman återkallas eftersom den kan innehålla listeria.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Veal sylta recalled – risk of listeria",
-        "summary": "Veal sylta under the Andersson & Tillman brand is being recalled because it may contain listeria."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T15:45:58+01:00"
-      }
-    },
-    {
-      "id": "f6535f12bd0c",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/julgront-pa-wall-street-for-fjarde-dagen-i-rad",
-      "guid": "7367cfae-e401-4274-ab62-d7504ffaed76",
-      "published_at": "2026-12-21T15:35:43+01:00",
-      "fetched_at": "2026-12-21T15:45:49+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/6fe0103d-af45-4687-b87a-5a80aa7604fb.jpeg?width=600",
-      "sv": {
-        "title": "Julgrönt på Wall Street för fjärde dagen i rad",
-        "summary": "New York-börsernas breda index stiger för fjärde handelsdagen i rad och laddar för tomterally, efter ett par skakiga månader. Chipbolagen går i ojämn takt efter att den amerikanska senaten lagt fram lagförslag om exportkontroller för chip.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Christmas green on Wall Street for fourth day in a row",
-        "summary": "The New York exchanges' broad indexes rise for the fourth trading day in a row and gear up for the Santa Claus rally, after a few shaky months. Chip companies are moving unevenly after the US Senate put forward a bill on export controls for chips."
       },
       "translation": {
         "status": "done",

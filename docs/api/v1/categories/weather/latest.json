@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T22:01:04+01:00",
+  "generated_at": "2026-12-21T23:45:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "aa406a9adb92",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/har-brinner-350-elbilar-efter-storm",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/har-brinner-350-elbilar-efter-storm",
+      "published_at": "2026-12-21T23:39:42+01:00",
+      "fetched_at": "2026-12-21T23:45:52+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "350 bilar i brand – efter storm i svenskfavoriten",
+        "summary": "Kaosväder i svenskfavoriten • Saltvatten kom in i bilbatterier",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "350 cars on fire – after storm in Svenskfavoriten",
+        "summary": "Chaotic weather in Svenskfavoriten • Salt water got into car batteries"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T23:45:57+01:00"
+      }
+    },
     {
       "id": "a03ff80d0468",
       "schema_version": 1,
@@ -5368,33 +5394,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-17T11:15:55+01:00"
-      }
-    },
-    {
-      "id": "0c2a722578b3",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/3BJ1Q9/medan-klimattoppmotet-i-antalya-pagar-diskuteras-ater-hotet-mot-golfstrommen",
-      "guid": "https://www.svd.se/a/3BJ1Q9/medan-klimattoppmotet-i-antalya-pagar-diskuteras-ater-hotet-mot-golfstrommen?utm_medium=rss",
-      "published_at": "2026-11-17T05:40:10+01:00",
-      "fetched_at": "2026-11-17T05:45:43+01:00",
-      "category": "weather",
-      "image_url": "https://akamai.vgc.no/v2/images/06e71729-1527-3414-9317-c97e3ce5e29b?format=auto&s=00f837d89723bf2007b1a320bcffb76fa75c6ae1&w=1000",
-      "sv": {
-        "title": "Då kan det bli 50 minus i Sverige",
-        "summary": "Då kan det bli 50 minus i Sverige • Hotet sågs som osannolikt – nu ett nationellt säkerhetshot.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Then it could be minus 50 in Sweden",
-        "summary": "Then it could be minus 50 in Sweden • The threat was seen as unlikely – now a national security threat."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-17T05:45:51+01:00"
       }
     }
   ]
