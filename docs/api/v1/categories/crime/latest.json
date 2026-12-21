@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T10:01:19+01:00",
+  "generated_at": "2026-12-21T10:15:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "337e8d1dc924",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=717580aa-550f-4538-9992-42015f45d98b",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=717580aa-550f-4538-9992-42015f45d98b",
+      "published_at": "2026-12-21T10:04:59+01:00",
+      "fetched_at": "2026-12-21T10:15:50+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Bad man fimpa på perrong – blev slagen",
+        "summary": "Bad man att fimpa – blev slagen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man who flicked cigarette butt on platform was beaten",
+        "summary": "Man who was told not to flick cigarette butt – was beaten"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T10:15:57+01:00"
+      }
+    },
     {
       "id": "1dc439581651",
       "schema_version": 1,
@@ -5351,32 +5377,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T15:15:52+01:00"
-      }
-    },
-    {
-      "id": "10aec6770289",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/inrikes/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning",
-      "guid": "https://www.svt.se/nyheter/inrikes/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning",
-      "published_at": "2026-12-17T14:55:13+01:00",
-      "fetched_at": "2026-12-17T15:00:51+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Vilma Andersson ska genomgå ny rättspsykiatrisk utredning",
-        "summary": "Mordanklagade Vilma Andersson har tidigare genomgått en rättspsykiatrisk undersökning som visade att han är frisk nog att dömas till fängelse. Under torsdagen kom beskedet att han ska genomgå en sy sådan.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Vilma Andersson to undergo new forensic psychiatric evaluation",
-        "summary": "Murder suspect Vilma Andersson previously underwent a forensic psychiatric examination which found he is healthy enough to be sentenced to prison. On Thursday came the news that he will undergo a new such examination."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T15:01:03+01:00"
       }
     }
   ]
