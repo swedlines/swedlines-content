@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T09:45:54+01:00",
+  "generated_at": "2026-12-21T10:01:19+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "73ad6999c7fc",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9369003",
+      "guid": "rss:sr.se/article/9369003",
+      "published_at": "2026-12-21T09:44:00+01:00",
+      "fetched_at": "2026-12-21T10:01:03+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Ung person skadad i explosion – pyroteknik bakom",
+        "summary": "En person i yngre tonåren skadades allvarligt i en explosion på Väddö utanför Norrtälje på söndagskvällen. Personen hade hanterat pyrotekniska ämnen, enligt Ami Hedenborg, presstalesperson vid polisen i region Stockholm.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Young person injured in explosion – fireworks behind it",
+        "summary": "A person in their early teens was seriously injured in an explosion on Väddö outside Norrtälje on Sunday evening. The person had been handling pyrotechnic substances, according to Ami Hedenborg, police press spokesperson in the Stockholm region."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T10:01:16+01:00"
+      }
+    },
     {
       "id": "6cd8e3150c6f",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T12:47:15+01:00"
-      }
-    },
-    {
-      "id": "11d48b22b807",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9364679",
-      "guid": "rss:sr.se/article/9364679",
-      "published_at": "2026-12-15T04:39:00+01:00",
-      "fetched_at": "2026-12-15T04:45:42+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Anklagelsen: Domaren lät AI skriva domarna",
-        "summary": "I Italien anklagas en domare i Turin för att ha använt AI för att skriva domar, det skriver tidningen La Stampa. Domaren anklagas för att 2024 ha låtit AI skriva 27 domar. I flera av domarna fanns hänvisningar till rättspraxis som inte ens existerar. Domaren nekar till anklagelserna.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The accusation: Judge let AI write the rulings",
-        "summary": "In Italy, a judge in Turin is accused of having used AI to write rulings, reports the newspaper La Stampa. The judge is accused of having let AI write 27 rulings in 2024. Several of the rulings contained references to case law that does not even exist. The judge denies the accusations."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T12:47:47+01:00"
       }
     }
   ]
