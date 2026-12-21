@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-21T11:01:34+01:00",
+  "generated_at": "2026-12-21T11:15:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5aed3ad27fa0",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/412763",
+      "guid": "https://tv.aftonbladet.se/video/412763?utm_medium=rss",
+      "published_at": "2026-12-21T11:07:09+01:00",
+      "fetched_at": "2026-12-21T11:15:45+01:00",
+      "category": "sweden",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/6a9606ececd7ddb46d0ca7764fa3abb9.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Här räddas mannen ur den brinnande bilen",
+        "summary": "Räddas från lågorna av förbipasserande",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Here the man is rescued from the burning car",
+        "summary": "Rescued from the flames by passers-by"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T11:15:55+01:00"
+      }
+    },
     {
       "id": "fc392276e76f",
       "schema_version": 1,
@@ -5427,33 +5454,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T08:15:45+01:00"
-      }
-    },
-    {
-      "id": "945d43daa499",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/lund/nya-konstverket-orsakade-olycka-kommunen-fick-ta-till-akutatgard",
-      "guid": "fba643fa-a712-4620-b93a-19f7ab24af9d",
-      "published_at": "2026-12-17T06:58:00+01:00",
-      "fetched_at": "2026-12-17T07:00:58+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/03b19382-7151-4b06-8a81-4cd8293ad842.jpeg?width=600",
-      "sv": {
-        "title": "Nya konstverket orsakade olycka – kommunen fick ta till akutåtgärd",
-        "summary": "En person i permobil skadades efter ett fall från fontänen vid den nya skulpturen ”Kvarleva” på Botulfsplatsen. Nu ska fontänen få en ny utformning. – Vi tar detta på stort allvar, säger Sara Andersson, projektledare för Botulfsplatsen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New artwork caused accident – municipality had to take emergency action",
-        "summary": "A person in a mobility scooter was injured after falling from the fountain by the new sculpture \"Kvarleva\" at Botulfsplatsen. The fountain is now to be redesigned. \"We are taking this very seriously,\" says Sara Andersson, project manager for Botulfsplatsen."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T07:01:04+01:00"
       }
     }
   ]
