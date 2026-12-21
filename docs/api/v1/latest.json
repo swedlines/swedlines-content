@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-21T09:16:12+01:00",
+  "generated_at": "2026-12-21T09:31:08+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "fc0cb7c60149",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/malmo-stad-var-finns-barnen-i-er-tillsyn",
+      "guid": "1e70ff9d-c4a0-4a63-9966-e05acda74d2b",
+      "published_at": "2026-12-21T09:30:00+01:00",
+      "fetched_at": "2026-12-21T09:31:02+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/493871fa-1f3c-4f7b-aaef-f9e936a666e3.jpeg?width=600",
+      "sv": {
+        "title": "Malmö stad, var finns barnen i er tillsyn?"
+      },
+      "en": {
+        "title": "Malmö city, where are the children in your supervision?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T09:31:06+01:00"
+      }
+    },
+    {
+      "id": "cb7efbb768b7",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/stormen-slar-till-mot-semesteron-badgaster-varnas",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/stormen-slar-till-mot-semesteron-badgaster-varnas",
+      "published_at": "2026-12-21T09:15:57+01:00",
+      "fetched_at": "2026-12-21T09:31:00+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Larmet på semesterön",
+        "summary": "Spanska myndigheternas strandvarning efter bilderna: Håll er borta",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Alarm on the holiday island",
+        "summary": "Spanish authorities' beach warning after the pictures: Stay away"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T09:31:06+01:00"
+      }
+    },
     {
       "id": "0cac643ed9de",
       "schema_version": 1,
@@ -5350,61 +5400,6 @@
       "en": {
         "title": "New electricity support – how much you can get back",
         "summary": "The high electricity bills of this autumn and winter have hit many households hard."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-20T20:01:05+01:00"
-      }
-    },
-    {
-      "id": "555e44ca2241",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1TziXmsdos5ai090PYLoln/datalaecka-pa-ikea-svenska-kunder-drabbade",
-      "guid": "1TziXmsdos5ai090PYLoln",
-      "published_at": "2026-12-20T19:51:42+01:00",
-      "fetched_at": "2026-12-20T20:30:45+01:00",
-      "category": "economy",
-      "feed_categories": [
-        "Inrikes"
-      ],
-      "sv": {
-        "title": "Dataläcka på Ikea: ”Vet inte omfattningen just nu”",
-        "summary": "Ikeakunders namn och mejladresser kan ha röjts i en dataläcka hos en recensionstjänst. ”Vi har nyligen fått kännedom om en informationssäkerhetsincident hos en extern tjänsteleverantör som hanterar kundbetyg och recensioner på uppdrag av Ikea”, skriver Ikea Sveriges presskontakt Joakim Borgudd i…",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Data leak at Ikea: \"Don't know the extent yet\"",
-        "summary": "Ikea customers' names and email addresses may have been exposed in a data leak at a review service. \"We have recently become aware of an information security incident at an external service provider that handles customer ratings and reviews on behalf of Ikea,\" writes Ikea Sweden press contact Joakim Borgudd in..."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-20T20:30:52+01:00"
-      }
-    },
-    {
-      "id": "011f35501d4a",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9368858",
-      "guid": "rss:sr.se/article/9368858",
-      "published_at": "2026-12-20T19:51:00+01:00",
-      "fetched_at": "2026-12-20T20:00:57+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Ikea drabbat av dataläcka",
-        "summary": "Kunder hos Ikea kan ha fått sina namn och mejladresser röjda i en dataläcka hos en extern leverantör som hanterar kundbetyg och recensioner åt företaget. Enligt ett meddelande på Ikea Finlands sajt står det att den som köpt en produkt under 2024 eller tidigare kan ha berörts av incidenten.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Ikea hit by data leak",
-        "summary": "Ikea customers may have had their names and email addresses exposed in a data leak at an external supplier that handles customer ratings and reviews for the company. According to a notice on Ikea Finland's website, anyone who bought a product in 2024 or earlier may have been affected by the incident."
       },
       "translation": {
         "status": "done",
