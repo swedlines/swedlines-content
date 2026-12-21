@@ -1,7 +1,96 @@
 {
-  "generated_at": "2026-12-21T14:01:18+01:00",
+  "generated_at": "2026-12-21T14:15:52+01:00",
   "count": 30,
   "stories": [
+    {
+      "id": "9026ad2c25cf",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "expressen",
+        "sydsvenskan",
+        "sr"
+      ],
+      "first_published_at": "2026-12-21T12:59:05+01:00",
+      "last_published_at": "2026-12-21T14:07:00+01:00",
+      "lead": {
+        "id": "9026ad2c25cf",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/53nMRO/tva-isbjornar-skots-till-dods-pa-island",
+        "guid": "https://www.aftonbladet.se/nyheter/a/53nMRO/tva-isbjornar-skots-till-dods-pa-island?utm_medium=rss",
+        "published_at": "2026-12-21T12:59:05+01:00",
+        "fetched_at": "2026-12-21T13:00:56+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/5bc99cc2-c332-3ea8-b285-79adac4c0864?format=auto&s=12e9d162955a5a2942faa31066893b0f6a2ddeec&w=1000",
+        "sv": {
+          "title": "Två isbjörnar sköts till döds på Island",
+          "summary": "Två isbjörnar har skjutits till döds på Island, där det är ovanligt att de syns till.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Two polar bears shot dead in Iceland",
+          "summary": "Two polar bears have been shot dead in Iceland, where they are rarely seen."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-21T13:01:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "581661816c09",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9369317",
+          "published_at": "2026-12-21T14:07:00+01:00",
+          "sv": {
+            "title": "Två isbjörnar skjutna på Island"
+          },
+          "en": {
+            "title": "Two polar bears shot in Iceland"
+          }
+        },
+        {
+          "id": "5db00d07a5a0",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/tva-isbjornar-skots-till-dods-pa-island",
+          "published_at": "2026-12-21T13:18:11+01:00",
+          "sv": {
+            "title": "Två isbjörnar sköts till döds på Island"
+          },
+          "en": {
+            "title": "Two polar bears shot dead in Iceland"
+          }
+        },
+        {
+          "id": "3aa9e53c1e8e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=659ef3fa-379e-4e2a-9e10-c7ebc32ac490",
+          "published_at": "2026-12-21T13:04:03+01:00",
+          "sv": {
+            "title": "Isbjörnar skjutna vid isländsk by"
+          },
+          "en": {
+            "title": "Polar bears shot at Icelandic village"
+          }
+        },
+        {
+          "id": "9026ad2c25cf",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/53nMRO/tva-isbjornar-skots-till-dods-pa-island",
+          "published_at": "2026-12-21T12:59:05+01:00",
+          "sv": {
+            "title": "Två isbjörnar sköts till döds på Island"
+          },
+          "en": {
+            "title": "Two polar bears shot dead in Iceland"
+          }
+        }
+      ]
+    },
     {
       "id": "b86a19712bcb",
       "source_count": 4,
@@ -340,82 +429,6 @@
           },
           "en": {
             "title": "Kristersson: No decision on Stegra"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9026ad2c25cf",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "expressen",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-21T12:59:05+01:00",
-      "last_published_at": "2026-12-21T13:18:11+01:00",
-      "lead": {
-        "id": "9026ad2c25cf",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/53nMRO/tva-isbjornar-skots-till-dods-pa-island",
-        "guid": "https://www.aftonbladet.se/nyheter/a/53nMRO/tva-isbjornar-skots-till-dods-pa-island?utm_medium=rss",
-        "published_at": "2026-12-21T12:59:05+01:00",
-        "fetched_at": "2026-12-21T13:00:56+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/5bc99cc2-c332-3ea8-b285-79adac4c0864?format=auto&s=12e9d162955a5a2942faa31066893b0f6a2ddeec&w=1000",
-        "sv": {
-          "title": "Två isbjörnar sköts till döds på Island",
-          "summary": "Två isbjörnar har skjutits till döds på Island, där det är ovanligt att de syns till.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Two polar bears shot dead in Iceland",
-          "summary": "Two polar bears have been shot dead in Iceland, where they are rarely seen."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T13:01:03+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5db00d07a5a0",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/tva-isbjornar-skots-till-dods-pa-island",
-          "published_at": "2026-12-21T13:18:11+01:00",
-          "sv": {
-            "title": "Två isbjörnar sköts till döds på Island"
-          },
-          "en": {
-            "title": "Two polar bears shot dead in Iceland"
-          }
-        },
-        {
-          "id": "3aa9e53c1e8e",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=659ef3fa-379e-4e2a-9e10-c7ebc32ac490",
-          "published_at": "2026-12-21T13:04:03+01:00",
-          "sv": {
-            "title": "Isbjörnar skjutna vid isländsk by"
-          },
-          "en": {
-            "title": "Polar bears shot at Icelandic village"
-          }
-        },
-        {
-          "id": "9026ad2c25cf",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/53nMRO/tva-isbjornar-skots-till-dods-pa-island",
-          "published_at": "2026-12-21T12:59:05+01:00",
-          "sv": {
-            "title": "Två isbjörnar sköts till döds på Island"
-          },
-          "en": {
-            "title": "Two polar bears shot dead in Iceland"
           }
         }
       ]
@@ -1023,6 +1036,69 @@
           },
           "en": {
             "title": "Manchester United's nightmare: Spend Christmas as relegation candidates"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2ed511146352",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svt"
+      ],
+      "first_published_at": "2026-12-21T07:57:22+01:00",
+      "last_published_at": "2026-12-21T14:07:51+01:00",
+      "lead": {
+        "id": "2ed511146352",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/r8WbM8/gronlands-ledare-var-redo-for-usa-kidnappning",
+        "guid": "https://www.aftonbladet.se/nyheter/a/r8WbM8/gronlands-ledare-var-redo-for-usa-kidnappning?utm_medium=rss",
+        "published_at": "2026-12-21T07:57:22+01:00",
+        "fetched_at": "2026-12-21T08:00:51+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/e2bd2e8f-850c-3501-bbf4-936ba88978f1?format=auto&s=e926af927107c24f8aa470d1d5df31c4c58347ad&w=1000",
+        "sv": {
+          "title": "Grönlands ledare var redo för USA-kidnappning",
+          "summary": "När krisen med USA var som värst tog Grönlands regeringschef höjd för ett scenario där amerikanska…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Greenland's leader prepared for US kidnapping",
+          "summary": "At the height of the crisis with the US, Greenland's prime minister considered a scenario in which American…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-21T08:00:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "87c190f0326e",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/gronlands-ledare-var-redo-for-usa-kidnappning",
+          "published_at": "2026-12-21T14:07:51+01:00",
+          "sv": {
+            "title": "Grönlands ledare var redo för USA-kidnappning"
+          },
+          "en": {
+            "title": "Greenland's leader was prepared for US kidnapping"
+          }
+        },
+        {
+          "id": "2ed511146352",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/r8WbM8/gronlands-ledare-var-redo-for-usa-kidnappning",
+          "published_at": "2026-12-21T07:57:22+01:00",
+          "sv": {
+            "title": "Grönlands ledare var redo för USA-kidnappning"
+          },
+          "en": {
+            "title": "Greenland's leader prepared for US kidnapping"
           }
         }
       ]
@@ -2031,81 +2107,6 @@
           },
           "en": {
             "title": "Expert: Cuba a \"harder nut to crack\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "468aee778e43",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-21T01:40:29+01:00",
-      "last_published_at": "2026-12-21T05:56:07+01:00",
-      "lead": {
-        "id": "468aee778e43",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/KLpe55/fartyg-i-hormuzsundet-traffat-av-projektil",
-        "guid": "https://www.aftonbladet.se/nyheter/a/KLpe55/fartyg-i-hormuzsundet-traffat-av-projektil?utm_medium=rss",
-        "published_at": "2026-12-21T01:40:29+01:00",
-        "fetched_at": "2026-12-21T01:45:47+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/ad3a3726-42c3-37e2-97b1-772aced800a1?format=auto&s=0c3f1d8ad3d84d4d501e7bdcd6381262e9b44e4c&w=1000",
-        "sv": {
-          "title": "Fartyg i Hormuzsundet träffat av projektil",
-          "summary": "Ett fartyg i Hormuzsundet har träffats av en ”okänd projektil”, enligt den brittiska…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ship in Strait of Hormuz hit by projectile",
-          "summary": "A ship in the Strait of Hormuz has been hit by an \"unknown projectile\", according to the British…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T01:45:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "11ae1f5fff43",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/tva-fartyg-i-hormuzsundet-traffade-av-projektiler",
-          "published_at": "2026-12-21T05:56:07+01:00",
-          "sv": {
-            "title": "Två fartyg i Hormuzsundet träffade av projektiler"
-          },
-          "en": {
-            "title": "Two ships in the Strait of Hormuz hit by projectiles"
-          }
-        },
-        {
-          "id": "8b13b249e40e",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/tva-fartyg-i-hormuzsundet-traffat-av-projektil",
-          "published_at": "2026-12-21T05:10:31+01:00",
-          "sv": {
-            "title": "Två fartyg i Hormuzsundet träffat av projektil"
-          },
-          "en": {
-            "title": "Two ships in the Strait of Hormuz hit by projectile"
-          }
-        },
-        {
-          "id": "468aee778e43",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/KLpe55/fartyg-i-hormuzsundet-traffat-av-projektil",
-          "published_at": "2026-12-21T01:40:29+01:00",
-          "sv": {
-            "title": "Fartyg i Hormuzsundet träffat av projektil"
-          },
-          "en": {
-            "title": "Ship in Strait of Hormuz hit by projectile"
           }
         }
       ]
