@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T18:01:12+01:00",
+  "generated_at": "2026-12-21T18:15:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "73aaadbe9a9c",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/vader/hoppet-ute-regn-pa-jul",
+      "guid": "https://www.expressen.se/nyheter/vader/hoppet-ute-regn-pa-jul/",
+      "published_at": "2026-12-21T18:09:35+01:00",
+      "fetched_at": "2026-12-21T18:15:43+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Hoppet ute: Regn på jul",
+        "summary": "Drömmen om en vit jul i södra Sverige levde ett tag. Men inte längre. – Där det ligger snö i dag kommer det nog fortsätta vara vara snö till jul, säger Max Lindberg Stoltz, meteorolog på SMHI.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Hopes of snow dashed: rain at Christmas",
+        "summary": "The dream of a white Christmas in southern Sweden lived on for a while. But no longer. – Where there is snow today, there will probably still be snow at Christmas, says Max Lindberg Stoltz, meteorologist at SMHI."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T18:15:50+01:00"
+      }
+    },
     {
       "id": "be18bdcd6130",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T15:45:38+01:00"
-      }
-    },
-    {
-      "id": "6f52d2712111",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=253be03e-aa83-4ac9-b9fe-591a91f118b6",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=253be03e-aa83-4ac9-b9fe-591a91f118b6",
-      "published_at": "2026-12-17T14:45:16+01:00",
-      "fetched_at": "2026-12-17T15:00:54+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Ny psykutredning",
-        "summary": "Beskedet om Vilma Andersson, enligt DN",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New psychiatric evaluation",
-        "summary": "The news about Vilma Andersson, according to DN"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T15:01:03+01:00"
       }
     }
   ]

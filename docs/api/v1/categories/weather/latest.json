@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-21T16:45:52+01:00",
+  "generated_at": "2026-12-21T18:15:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "73aaadbe9a9c",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/vader/hoppet-ute-regn-pa-jul",
+      "guid": "https://www.expressen.se/nyheter/vader/hoppet-ute-regn-pa-jul/",
+      "published_at": "2026-12-21T18:09:35+01:00",
+      "fetched_at": "2026-12-21T18:15:43+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Hoppet ute: Regn på jul",
+        "summary": "Drömmen om en vit jul i södra Sverige levde ett tag. Men inte längre. – Där det ligger snö i dag kommer det nog fortsätta vara vara snö till jul, säger Max Lindberg Stoltz, meteorolog på SMHI.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Hopes of snow dashed: rain at Christmas",
+        "summary": "The dream of a white Christmas in southern Sweden lived on for a while. But no longer. – Where there is snow today, there will probably still be snow at Christmas, says Max Lindberg Stoltz, meteorologist at SMHI."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-21T18:15:50+01:00"
+      }
+    },
     {
       "id": "410029aabfae",
       "schema_version": 1,
@@ -5356,33 +5382,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-15T19:15:45+01:00"
-      }
-    },
-    {
-      "id": "f6a87f77ab76",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/skane/ta-det-lugnt-i-trafiken-risk-for-ishalka-i-veckan",
-      "guid": "113626e1-2d48-4e33-9e1a-3d56d3f25f8b",
-      "published_at": "2026-11-15T14:00:00+01:00",
-      "fetched_at": "2026-11-15T14:01:12+01:00",
-      "category": "weather",
-      "image_url": "https://static.bonniernews.se/ba/c861d102-086c-4cd4-aa44-c7900f5091b5.jpeg?width=600",
-      "sv": {
-        "title": "Ta det lugnt i trafiken – risk för ishalka i veckan",
-        "summary": "Regn och rusk dagtid, men risk för ishalka om temperaturen rasar nattetid. Jourhavande meterolog Linnea Rehn Wittskog uppmanar skånska trafikanter att ta det lugnt i veckan.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Take it easy in traffic – risk of black ice this week",
-        "summary": "Rain and sleet during the day, but risk of black ice if temperatures plunge at night. On-duty meteorologist Linnea Rehn Wittskog urges road users in Skåne to take it easy this week."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-15T14:01:16+01:00"
       }
     }
   ]
