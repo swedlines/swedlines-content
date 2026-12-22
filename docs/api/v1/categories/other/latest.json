@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-22T05:45:57+01:00",
+  "generated_at": "2026-12-22T09:16:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1d70272611f4",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/kultur/varldens-gang/heter-det-god-jul-god-fortsattning-eller-gott-slut.b333bf56-32a2-5ea2-a2d0-d769d3f9b6aa",
+      "guid": "b333bf56-32a2-5ea2-a2d0-d769d3f9b6aa",
+      "published_at": "2026-12-22T08:59:44+01:00",
+      "fetched_at": "2026-12-22T09:16:02+01:00",
+      "category": "other",
+      "feed_categories": [
+        "Världens gång",
+        "Tagg: Världens gång",
+        "Tagg: Kåseri"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/0bef5e4e-e16e-3357-a6b9-710fe0a04b8a",
+      "sv": {
+        "title": "Heter det ”God jul”, ”God fortsättning” eller ”Gott slut”?",
+        "summary": "Det är svårt att säga rätt när man inte ens vet vilken dag det är.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Is it \"God jul\", \"God fortsättning\" or \"Gott slut\"?",
+        "summary": "It is hard to say the right thing when you don't even know what day it is."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T09:16:09+01:00"
+      }
+    },
     {
       "id": "240c0c6822fa",
       "schema_version": 1,
@@ -5516,32 +5548,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-12T22:15:52+01:00"
-      }
-    },
-    {
-      "id": "7b6be0b9a818",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/12-december-har-ar-dagens-nyheter",
-      "guid": "https://www.dn.se/sverige/12-december-har-ar-dagens-nyheter/",
-      "published_at": "2026-12-12T21:50:38+01:00",
-      "fetched_at": "2026-12-12T22:01:13+01:00",
-      "category": "other",
-      "sv": {
-        "title": "12 december: Här är dagens nyheter",
-        "summary": "Explosion i Serbien, Martin Ådahl om Centerns framtid och Belgiens regering faller – här är nyheterna du inte får missa från dagen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "December 12: Here is today's news",
-        "summary": "Explosion in Serbia, Martin Ådahl on the Centre Party's future and Belgium's government falls – here are the news items you must not miss from today."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-12T22:01:21+01:00"
       }
     }
   ]
