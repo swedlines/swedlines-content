@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:01:06+01:00",
+  "generated_at": "2026-12-23T00:15:59+01:00",
   "count": 30,
   "stories": [
     {
@@ -2369,6 +2369,69 @@
       ]
     },
     {
+      "id": "4eaf69ea4fe8",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-23T00:01:04+01:00",
+      "last_published_at": "2026-12-23T00:01:04+01:00",
+      "lead": {
+        "id": "4eaf69ea4fe8",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/qORr8o/nytt-nba-lag-miljardbud-godkant",
+        "guid": "https://www.svd.se/a/qORr8o/nytt-nba-lag-miljardbud-godkant?utm_medium=rss",
+        "published_at": "2026-12-23T00:01:04+01:00",
+        "fetched_at": "2026-12-23T00:15:50+01:00",
+        "category": "sports",
+        "image_url": "https://akamai.vgc.no/v2/images/95316d5c-2cc6-318b-9a4d-027b9c64227f?format=auto&s=b9a21fc8585e487db8c94d67f87315f31236a015&w=1000",
+        "sv": {
+          "title": "Nytt NBA-lag – miljardbud godkänt",
+          "summary": "Las Vegas kommer att få ett NBA-lag. Detta sedan ett bud på 13 miljarder dollar, motsvarande drygt…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New NBA team – billion-dollar bid approved",
+          "summary": "Las Vegas will get an NBA team. This follows a bid of 13 billion dollars, corresponding to just over…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-23T00:15:57+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c072c67be297",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/aGWd0M/nytt-nba-lag-miljardbud-godkant",
+          "published_at": "2026-12-23T00:01:04+01:00",
+          "sv": {
+            "title": "Nytt NBA-lag – miljardbud godkänt"
+          },
+          "en": {
+            "title": "New NBA team – billion-dollar bid approved"
+          }
+        },
+        {
+          "id": "4eaf69ea4fe8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/qORr8o/nytt-nba-lag-miljardbud-godkant",
+          "published_at": "2026-12-23T00:01:04+01:00",
+          "sv": {
+            "title": "Nytt NBA-lag – miljardbud godkänt"
+          },
+          "en": {
+            "title": "New NBA team – billion-dollar bid approved"
+          }
+        }
+      ]
+    },
+    {
       "id": "0d4395ec0b0d",
       "source_count": 2,
       "sources": [
@@ -2806,65 +2869,6 @@
           },
           "en": {
             "title": "Mayor of Belgrade arrested on suspicion of corruption"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e6159f04a6f3",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-22T13:04:59+01:00",
-      "last_published_at": "2026-12-22T14:57:18+01:00",
-      "lead": {
-        "id": "e6159f04a6f3",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81454",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81454&utm_medium=rss",
-        "published_at": "2026-12-22T13:04:59+01:00",
-        "fetched_at": "2026-12-22T13:15:37+01:00",
-        "category": "sports",
-        "sv": {
-          "title": "Sundling står över Tour de Ski"
-        },
-        "en": {
-          "title": "Sundling skips Tour de Ski"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-22T13:15:56+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5d475461ceb7",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/sundling-star-over-tour-de-ski",
-          "published_at": "2026-12-22T14:57:18+01:00",
-          "sv": {
-            "title": "Sundling står över Tour de Ski"
-          },
-          "en": {
-            "title": "Sundling skips Tour de Ski"
-          }
-        },
-        {
-          "id": "e6159f04a6f3",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81454",
-          "published_at": "2026-12-22T13:04:59+01:00",
-          "sv": {
-            "title": "Sundling står över Tour de Ski"
-          },
-          "en": {
-            "title": "Sundling skips Tour de Ski"
           }
         }
       ]
