@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:45:53+01:00",
-  "count": 24,
+  "generated_at": "2026-12-22T10:01:09+01:00",
+  "count": 19,
   "stories": [
     {
       "id": "c379925d8e0e",
@@ -520,191 +520,77 @@
       ]
     },
     {
-      "id": "9026ad2c25cf",
-      "source_count": 4,
+      "id": "615c0280c49b",
+      "source_count": 3,
       "sources": [
-        "aftonbladet",
-        "expressen",
-        "sydsvenskan",
-        "sr"
+        "dn",
+        "svt",
+        "expressen"
       ],
-      "first_published_at": "2026-12-21T12:59:05+01:00",
-      "last_published_at": "2026-12-21T21:55:00+01:00",
+      "first_published_at": "2026-12-21T19:18:52+01:00",
+      "last_published_at": "2026-12-22T09:45:49+01:00",
       "lead": {
-        "id": "9026ad2c25cf",
+        "id": "615c0280c49b",
         "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/53nMRO/tva-isbjornar-skots-till-dods-pa-island",
-        "guid": "https://www.aftonbladet.se/nyheter/a/53nMRO/tva-isbjornar-skots-till-dods-pa-island?utm_medium=rss",
-        "published_at": "2026-12-21T12:59:05+01:00",
-        "fetched_at": "2026-12-21T13:00:56+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/5bc99cc2-c332-3ea8-b285-79adac4c0864?format=auto&s=12e9d162955a5a2942faa31066893b0f6a2ddeec&w=1000",
+        "source": "dn",
+        "url": "https://www.dn.se/sverige/polischefen-om-brattasmorden-svart-att-komma-vidare",
+        "guid": "https://www.dn.se/sverige/polischefen-om-brattasmorden-svart-att-komma-vidare/",
+        "published_at": "2026-12-21T19:18:52+01:00",
+        "fetched_at": "2026-12-21T19:30:51+01:00",
+        "category": "crime",
+        "image_url": "https://static.bonniernews.se/ba/5b829ed8-78c3-4285-81f9-b2ae55ea2b90.jpeg?io=1&width=1000",
         "sv": {
-          "title": "Två isbjörnar sköts till döds på Island",
-          "summary": "Två isbjörnar har skjutits till döds på Island, där det är ovanligt att de syns till.",
+          "title": "Polischefen om Brattåsmorden: ”Svårt att komma vidare”",
+          "summary": "Ett nytt dna-spår kan leda till att den 45-åring som dömts för inblandning i dubbelmordet i Brattås frias i hovrätten. Dna-spåren från brottsplatsen kan ha varit sista chansen att hitta mördaren. – Det kommer att vara svårt att komma vidare, säger polischefen Pontus Fälldin.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Two polar bears shot dead in Iceland",
-          "summary": "Two polar bears have been shot dead in Iceland, where they are rarely seen."
+          "title": "Police chief on the Brattås murders: \"Hard to move forward\"",
+          "summary": "A new DNA trace could lead to the 45-year-old convicted of involvement in the Brattås double murder being acquitted on appeal. DNA traces from the crime scene may have been the last chance to find the killer. \"It will be difficult to move forward,\" says police chief Pontus Fälldin."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T13:01:03+01:00"
+          "translated_at": "2026-12-21T19:30:58+01:00"
         }
       },
       "items": [
         {
-          "id": "0c498157ac09",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9369664",
-          "published_at": "2026-12-21T21:55:00+01:00",
-          "sv": {
-            "title": "Experten: Smältande isar driver isbjörnar mot Island"
-          },
-          "en": {
-            "title": "Expert: Melting ice drives polar bears towards Iceland"
-          }
-        },
-        {
-          "id": "581661816c09",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9369317",
-          "published_at": "2026-12-21T14:07:00+01:00",
-          "sv": {
-            "title": "Två isbjörnar skjutna på Island"
-          },
-          "en": {
-            "title": "Two polar bears shot in Iceland"
-          }
-        },
-        {
-          "id": "5db00d07a5a0",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/tva-isbjornar-skots-till-dods-pa-island",
-          "published_at": "2026-12-21T13:18:11+01:00",
-          "sv": {
-            "title": "Två isbjörnar sköts till döds på Island"
-          },
-          "en": {
-            "title": "Two polar bears shot dead in Iceland"
-          }
-        },
-        {
-          "id": "3aa9e53c1e8e",
+          "id": "a00edb4f0b88",
           "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=659ef3fa-379e-4e2a-9e10-c7ebc32ac490",
-          "published_at": "2026-12-21T13:04:03+01:00",
+          "url": "https://www.expressen.se/nyheter/sverige/21-ar-efter-brattasmorden-nu-kommer-hovrattsdomen",
+          "published_at": "2026-12-22T09:45:49+01:00",
           "sv": {
-            "title": "Isbjörnar skjutna vid isländsk by"
+            "title": "21 år efter Brattåsmorden – nu kommer hovrättsdomen"
           },
           "en": {
-            "title": "Polar bears shot at Icelandic village"
+            "title": "21 years after the Brattås murders – now the court of appeal ruling is coming"
           }
         },
         {
-          "id": "9026ad2c25cf",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/53nMRO/tva-isbjornar-skots-till-dods-pa-island",
-          "published_at": "2026-12-21T12:59:05+01:00",
+          "id": "56943b592af0",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/i-dag-kommer-hovrattens-dom-om-brattasmorden",
+          "published_at": "2026-12-22T05:30:00+01:00",
           "sv": {
-            "title": "Två isbjörnar sköts till döds på Island"
+            "title": "I dag kommer hovrättens dom om Brattåsmorden"
           },
           "en": {
-            "title": "Two polar bears shot dead in Iceland"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1cd7b94f330a",
-      "source_count": 4,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "tv4",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-21T19:04:54+01:00",
-      "last_published_at": "2026-12-21T21:50:00+01:00",
-      "lead": {
-        "id": "1cd7b94f330a",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/pMpmBw/morkt-dystert-och-deppigt-nu-vander-det",
-        "guid": "https://www.svd.se/a/pMpmBw/morkt-dystert-och-deppigt-nu-vander-det?utm_medium=rss",
-        "published_at": "2026-12-21T19:04:54+01:00",
-        "fetched_at": "2026-12-21T19:15:52+01:00",
-        "category": "science_tech",
-        "image_url": "https://akamai.vgc.no/v2/images/bc59a732-c954-3060-bf3a-06f9ce52c772?format=auto&s=05a879eb8aad02c1a7c234f3b2075d4649f1bdf2&w=1000",
-        "sv": {
-          "title": "Mörkt, dystert och deppigt? Nu vänder det",
-          "summary": "Måndagen den 21 december klockan 21.50 står solen som allra lägst på norra halvklotet.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Dark, gloomy and depressing? Now it turns",
-          "summary": "On Monday 21 December at 21.50, the sun reaches its lowest point in the Northern Hemisphere."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T19:16:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "379936428688",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/morkt-dystert-och-deppigt-nu-vander-det",
-          "published_at": "2026-12-21T21:50:00+01:00",
-          "sv": {
-            "title": "Mörkt, dystert och deppigt? Nu vänder det"
-          },
-          "en": {
-            "title": "Dark, gloomy and depressing? Now it turns"
+            "title": "Today the court of appeal's verdict on the Brattås murders"
           }
         },
         {
-          "id": "7a16bba25e1c",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/1767g8teYM5hioenp3AQAT/haer-har-man-inte-sett-solen-pa-en-manad-nu-vaender-det",
-          "published_at": "2026-12-21T21:46:40+01:00",
+          "id": "615c0280c49b",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/polischefen-om-brattasmorden-svart-att-komma-vidare",
+          "published_at": "2026-12-21T19:18:52+01:00",
           "sv": {
-            "title": "Här har man inte sett solen på en månad – nu vänder det"
+            "title": "Polischefen om Brattåsmorden: ”Svårt att komma vidare”"
           },
           "en": {
-            "title": "Here no one has seen the sun for a month – now it turns"
-          }
-        },
-        {
-          "id": "a6eb753d2c68",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/AR3WrA/morkt-dystert-och-deppigt-nu-vander-det",
-          "published_at": "2026-12-21T19:04:54+01:00",
-          "sv": {
-            "title": "Mörkt, dystert och deppigt? Nu vänder det"
-          },
-          "en": {
-            "title": "Dark, gloomy and depressing? Now it turns"
-          }
-        },
-        {
-          "id": "1cd7b94f330a",
-          "source": "svd",
-          "url": "https://www.svd.se/a/pMpmBw/morkt-dystert-och-deppigt-nu-vander-det",
-          "published_at": "2026-12-21T19:04:54+01:00",
-          "sv": {
-            "title": "Mörkt, dystert och deppigt? Nu vänder det"
-          },
-          "en": {
-            "title": "Dark, gloomy and depressing? Now it turns"
+            "title": "Police chief on the Brattås murders: \"Hard to move forward\""
           }
         }
       ]
@@ -932,233 +818,6 @@
           },
           "en": {
             "title": "North Korea strengthens nuclear arsenal"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2ed511146352",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svt",
-        "svd"
-      ],
-      "first_published_at": "2026-12-21T07:57:22+01:00",
-      "last_published_at": "2026-12-21T21:59:21+01:00",
-      "lead": {
-        "id": "2ed511146352",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/r8WbM8/gronlands-ledare-var-redo-for-usa-kidnappning",
-        "guid": "https://www.aftonbladet.se/nyheter/a/r8WbM8/gronlands-ledare-var-redo-for-usa-kidnappning?utm_medium=rss",
-        "published_at": "2026-12-21T07:57:22+01:00",
-        "fetched_at": "2026-12-21T08:00:51+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/e2bd2e8f-850c-3501-bbf4-936ba88978f1?format=auto&s=e926af927107c24f8aa470d1d5df31c4c58347ad&w=1000",
-        "sv": {
-          "title": "Grönlands ledare var redo för USA-kidnappning",
-          "summary": "När krisen med USA var som värst tog Grönlands regeringschef höjd för ett scenario där amerikanska…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Greenland's leader prepared for US kidnapping",
-          "summary": "At the height of the crisis with the US, Greenland's prime minister considered a scenario in which American…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T08:00:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "72191330d3b4",
-          "source": "svd",
-          "url": "https://www.svd.se/a/4EzG79/gronlands-regering-planerade-for-att-usa-kunde-gripa-regeringschefen",
-          "published_at": "2026-12-21T21:59:21+01:00",
-          "sv": {
-            "title": "Grönlands hemliga plan under krisen med USA"
-          },
-          "en": {
-            "title": "Greenland's secret plan during the crisis with the US"
-          }
-        },
-        {
-          "id": "87c190f0326e",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/gronlands-ledare-var-redo-for-usa-kidnappning",
-          "published_at": "2026-12-21T14:07:51+01:00",
-          "sv": {
-            "title": "Grönlands ledare var redo för USA-kidnappning"
-          },
-          "en": {
-            "title": "Greenland's leader was prepared for US kidnapping"
-          }
-        },
-        {
-          "id": "2ed511146352",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/r8WbM8/gronlands-ledare-var-redo-for-usa-kidnappning",
-          "published_at": "2026-12-21T07:57:22+01:00",
-          "sv": {
-            "title": "Grönlands ledare var redo för USA-kidnappning"
-          },
-          "en": {
-            "title": "Greenland's leader prepared for US kidnapping"
-          }
-        }
-      ]
-    },
-    {
-      "id": "074b977fdf1a",
-      "source_count": 3,
-      "sources": [
-        "dn",
-        "gp",
-        "svd"
-      ],
-      "first_published_at": "2026-12-21T08:44:04+01:00",
-      "last_published_at": "2026-12-21T21:59:06+01:00",
-      "lead": {
-        "id": "074b977fdf1a",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sverige/nu-infaller-vintersolstandet-blir-lite-ljusare",
-        "guid": "https://www.dn.se/sverige/nu-infaller-vintersolstandet-blir-lite-ljusare/",
-        "published_at": "2026-12-21T08:44:04+01:00",
-        "fetched_at": "2026-12-21T08:45:55+01:00",
-        "category": "weather",
-        "image_url": "https://static.bonniernews.se/ba/410e7f30-ecd4-4599-aa8d-30c8c7235927.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Nu infaller vintersolståndet: ”Blir lite ljusare”",
-          "summary": "I kväll händer det. Vintersolståndet infaller. – Från och med nu kommer det att bli lite ljusare, säger meteorologen Marie Staerk.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Winter solstice arrives: “It's getting a little brighter”",
-          "summary": "Tonight it happens. The winter solstice arrives. – From now on it will be a little brighter, says meteorologist Marie Staerk."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T08:46:11+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a03ff80d0468",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81433",
-          "published_at": "2026-12-21T21:59:06+01:00",
-          "sv": {
-            "title": "Nu vänder det: Vintersolståndet är här"
-          },
-          "en": {
-            "title": "Now it turns: The winter solstice is here"
-          }
-        },
-        {
-          "id": "d9b8312a677a",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/i-kvall-intraffar-vintersolstandet-sen-blir-det-ljusare.8523d114-5c93-5f51-9e2d-f40585f23056",
-          "published_at": "2026-12-21T20:34:33+01:00",
-          "sv": {
-            "title": "Ikväll inträffar vintersolståndet – nu blir det ljusare"
-          },
-          "en": {
-            "title": "Winter solstice falls tonight – it gets lighter now"
-          }
-        },
-        {
-          "id": "074b977fdf1a",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/nu-infaller-vintersolstandet-blir-lite-ljusare",
-          "published_at": "2026-12-21T08:44:04+01:00",
-          "sv": {
-            "title": "Nu infaller vintersolståndet: ”Blir lite ljusare”"
-          },
-          "en": {
-            "title": "Winter solstice arrives: “It's getting a little brighter”"
-          }
-        }
-      ]
-    },
-    {
-      "id": "333f3be51537",
-      "source_count": 3,
-      "sources": [
-        "sr",
-        "aftonbladet",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-21T18:54:00+01:00",
-      "last_published_at": "2026-12-21T21:49:11+01:00",
-      "lead": {
-        "id": "333f3be51537",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9369554",
-        "guid": "rss:sr.se/article/9369554",
-        "published_at": "2026-12-21T18:54:00+01:00",
-        "fetched_at": "2026-12-21T19:00:59+01:00",
-        "category": "other",
-        "sv": {
-          "title": "Årets kortaste dag: ”Nu går vi mot ljusare tider”",
-          "summary": "Idag är det vintersolstånd, när dagen är som kortast och natten är som längst. ”Man vet att det sker och då kommer det där hoppet, nu går vi mot ljusare tider”, säger julgransförsäljaren Mats Persson.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Year's shortest day: \"Now we are heading toward brighter times\"",
-          "summary": "Today is the winter solstice, when the day is at its shortest and the night at its longest. \"You know it happens and then that hope comes, now we are heading toward brighter times,\" says Christmas tree seller Mats Persson."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T19:01:08+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "64b1720c4edc",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=89a017a1-0a1a-4721-9aec-81c94fdd41c6",
-          "published_at": "2026-12-21T21:49:11+01:00",
-          "sv": {
-            "title": "Nu vänder det mot ljusare tider"
-          },
-          "en": {
-            "title": "Now it turns towards brighter times"
-          }
-        },
-        {
-          "id": "89dbe5efac4f",
-          "source": "aftonbladet",
-          "url": "https://tv.aftonbladet.se/video/412852/arets-moerkaste-dag-aer-haer",
-          "published_at": "2026-12-21T21:21:21+01:00",
-          "sv": {
-            "title": "Årets mörkaste dag är här"
-          },
-          "en": {
-            "title": "The darkest day of the year is here"
-          }
-        },
-        {
-          "id": "333f3be51537",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9369554",
-          "published_at": "2026-12-21T18:54:00+01:00",
-          "sv": {
-            "title": "Årets kortaste dag: ”Nu går vi mot ljusare tider”"
-          },
-          "en": {
-            "title": "Year's shortest day: \"Now we are heading toward brighter times\""
           }
         }
       ]
@@ -1599,69 +1258,6 @@
           },
           "en": {
             "title": "War in Ukraine makes bacteria more dangerous"
-          }
-        }
-      ]
-    },
-    {
-      "id": "615c0280c49b",
-      "source_count": 2,
-      "sources": [
-        "dn",
-        "svt"
-      ],
-      "first_published_at": "2026-12-21T19:18:52+01:00",
-      "last_published_at": "2026-12-22T05:30:00+01:00",
-      "lead": {
-        "id": "615c0280c49b",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/sverige/polischefen-om-brattasmorden-svart-att-komma-vidare",
-        "guid": "https://www.dn.se/sverige/polischefen-om-brattasmorden-svart-att-komma-vidare/",
-        "published_at": "2026-12-21T19:18:52+01:00",
-        "fetched_at": "2026-12-21T19:30:51+01:00",
-        "category": "crime",
-        "image_url": "https://static.bonniernews.se/ba/5b829ed8-78c3-4285-81f9-b2ae55ea2b90.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Polischefen om Brattåsmorden: ”Svårt att komma vidare”",
-          "summary": "Ett nytt dna-spår kan leda till att den 45-åring som dömts för inblandning i dubbelmordet i Brattås frias i hovrätten. Dna-spåren från brottsplatsen kan ha varit sista chansen att hitta mördaren. – Det kommer att vara svårt att komma vidare, säger polischefen Pontus Fälldin.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Police chief on the Brattås murders: \"Hard to move forward\"",
-          "summary": "A new DNA trace could lead to the 45-year-old convicted of involvement in the Brattås double murder being acquitted on appeal. DNA traces from the crime scene may have been the last chance to find the killer. \"It will be difficult to move forward,\" says police chief Pontus Fälldin."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T19:30:58+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "56943b592af0",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/i-dag-kommer-hovrattens-dom-om-brattasmorden",
-          "published_at": "2026-12-22T05:30:00+01:00",
-          "sv": {
-            "title": "I dag kommer hovrättens dom om Brattåsmorden"
-          },
-          "en": {
-            "title": "Today the court of appeal's verdict on the Brattås murders"
-          }
-        },
-        {
-          "id": "615c0280c49b",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/polischefen-om-brattasmorden-svart-att-komma-vidare",
-          "published_at": "2026-12-21T19:18:52+01:00",
-          "sv": {
-            "title": "Polischefen om Brattåsmorden: ”Svårt att komma vidare”"
-          },
-          "en": {
-            "title": "Police chief on the Brattås murders: \"Hard to move forward\""
           }
         }
       ]
