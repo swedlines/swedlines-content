@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:01:21+01:00",
+  "generated_at": "2026-12-22T06:16:07+01:00",
   "count": 200,
   "items": [
     {
@@ -30,6 +30,32 @@
       }
     },
     {
+      "id": "e0f08fe3342e",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9369429",
+      "guid": "rss:sr.se/article/9369429",
+      "published_at": "2026-12-22T06:00:00+01:00",
+      "fetched_at": "2026-12-22T06:15:41+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Näringsministerns konkurser – över 20 skattemiljoner förlorade",
+        "summary": "Den nyblivna näringsministern Elisabeth Thand Ringqvist (C) har profilerat sig som affärsängel och näringslivsproffs. Men Ekots och P4:s kartläggning visar att sju av de företag som hon själv investerat i på senare år har gått i konkurs.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Business minister's bankruptcies – over 20 million in taxpayer money lost",
+        "summary": "Newly appointed business minister Elisabeth Thand Ringqvist (C) has positioned herself as a business angel and business professional. But a survey by Ekot and P4 shows that seven of the companies she herself has invested in in recent years have gone bankrupt."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T06:16:01+01:00"
+      }
+    },
+    {
       "id": "0369fefdf8fa",
       "schema_version": 1,
       "source": "svd",
@@ -54,6 +80,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T06:01:17+01:00"
+      }
+    },
+    {
+      "id": "2487e1a8ba22",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/nya-lagar-2027-sa-paverkar-de-dig",
+      "guid": "https://www.expressen.se/nyheter/sverige/nya-lagar-2027-sa-paverkar-de-dig/",
+      "published_at": "2026-12-22T05:58:32+01:00",
+      "fetched_at": "2026-12-22T06:15:44+01:00",
+      "category": "politics",
+      "sv": {
+        "title": "Nya lagar 2027 – så påverkar de dig",
+        "summary": "Socialbidraget minskas för stora familjer och det ska bli lättare att få ersättning om appar eller AI-program orsakar skador. Det är några nya lagar och förordningar som träder i kraft den 1 januari.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New laws in 2027 – how they affect you",
+        "summary": "Social assistance is being reduced for large families, and it will become easier to get compensation if apps or AI programmes cause harm. These are some of the new laws and regulations that take effect on 1 January."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T06:16:01+01:00"
       }
     },
     {
@@ -5303,59 +5355,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T10:46:05+01:00"
-      }
-    },
-    {
-      "id": "97ddbcb8840c",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/m-storst-i-ny-matning-tva-partier-under-sparren",
-      "guid": "https://www.expressen.se/nyheter/politik/m-storst-i-ny-matning-tva-partier-under-sparren/",
-      "published_at": "2026-12-17T08:46:00+01:00",
-      "fetched_at": "2026-12-17T09:00:52+01:00",
-      "category": "politics",
-      "sv": {
-        "title": "M störst i ny mätning – två partier under spärren",
-        "summary": "Moderaterna rusar i opinionen – och är nu det största partiet. Det visar en ny mätning från SvD/Demoskop. Samtidigt är två partier under riksdagsspärren.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "M biggest in new poll – two parties below threshold",
-        "summary": "The Moderates are surging in opinion polls – and are now the largest party. This is shown by a new poll from SvD/Demoskop. Meanwhile, two parties are below the Riksdag threshold."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T09:01:00+01:00"
-      }
-    },
-    {
-      "id": "63e45c93b278",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/landsbygdsministern-legalisera-cannabis",
-      "guid": "b4f3e4b2-e579-43ed-9413-012df2248a3f",
-      "published_at": "2026-12-17T08:41:07+01:00",
-      "fetched_at": "2026-12-17T08:45:44+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/574658c4-f396-4c88-8f05-af9c3f7f6b0d.jpg?width=600",
-      "sv": {
-        "title": "Landsbygdsministern: Legalisera cannabis",
-        "summary": "Hanna Mattsson Wagenius (C) menar att cannabis borde legaliseras, enligt en intervju i P1 Morgon. – Det tycker jag, men regeringen tycker inte det, säger hon.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Rural affairs minister: Legalise cannabis",
-        "summary": "Hanna Mattsson Wagenius (C) says cannabis should be legalised, according to an interview on P1 Morgon. \"I think so, but the government does not, she says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T08:45:49+01:00"
       }
     }
   ]
