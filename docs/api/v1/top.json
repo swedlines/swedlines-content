@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:46:05+01:00",
+  "generated_at": "2026-12-22T16:01:13+01:00",
   "count": 30,
   "stories": [
     {
@@ -16,7 +16,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-21T19:18:52+01:00",
-      "last_published_at": "2026-12-22T14:46:05+01:00",
+      "last_published_at": "2026-12-22T15:47:33+01:00",
       "lead": {
         "id": "615c0280c49b",
         "schema_version": 1,
@@ -45,6 +45,18 @@
         }
       },
       "items": [
+        {
+          "id": "961ba9910453",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/4pT1cjdZegc9jAAo4egxoe/experten-johan-jacobsson-kan-fa-miljonskadestand",
+          "published_at": "2026-12-22T15:47:33+01:00",
+          "sv": {
+            "title": "Experten: Johan Jacobsson kan få miljonskadestånd"
+          },
+          "en": {
+            "title": "Expert: Johan Jacobsson could receive millions in damages"
+          }
+        },
         {
           "id": "d7033ac6b70e",
           "source": "svd",
@@ -277,6 +289,18 @@
           },
           "en": {
             "title": "Many Centre voters regret their vote"
+          }
+        },
+        {
+          "id": "05722c154599",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kM3Px9/fyra-av-tio-c-valjare-angrar-rosten",
+          "published_at": "2026-12-22T14:35:45+01:00",
+          "sv": {
+            "title": "Fyra av tio C-väljare ångrar rösten"
+          },
+          "en": {
+            "title": "Four in ten Centre Party voters regret their vote"
           }
         },
         {
@@ -882,6 +906,106 @@
       ]
     },
     {
+      "id": "d3f97c72a9f6",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "di",
+        "dn"
+      ],
+      "first_published_at": "2026-12-22T11:38:00+01:00",
+      "last_published_at": "2026-12-22T15:51:00+01:00",
+      "lead": {
+        "id": "d3f97c72a9f6",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9369924",
+        "guid": "rss:sr.se/article/9369924",
+        "published_at": "2026-12-22T11:38:00+01:00",
+        "fetched_at": "2026-12-22T11:45:42+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Misstänkt ekonomisk brottslighet mot Försvarsmakten utreds",
+          "summary": "Försvarsmakten kan ha blivit utsatt för omfattande ekonomisk brottslighet, enligt försvaret om handlar det om betydande belopp. Det hela utreds just nu av en rad olika myndigheter. Var inom Försvarsmaktens organisation, eller när de misstänkta brotten ska ha skett vill man i nuläget inte svara på.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Suspected economic crime against the Armed Forces under investigation",
+          "summary": "The Armed Forces may have been subjected to extensive economic crime, according to the defence force, if the amounts involved are significant. The matter is currently being investigated by a number of different authorities. The defence force does not want to say, at present, where within the Armed Forces' organisation, or when the suspected crimes are alleged to have taken place."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-22T11:45:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "27d8b6f7926c",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9370322",
+          "published_at": "2026-12-22T15:51:00+01:00",
+          "sv": {
+            "title": "Pål Jonson om brottsmisstankarna: Allvarligt"
+          },
+          "en": {
+            "title": "Pål Jonson on suspected crimes: Serious"
+          }
+        },
+        {
+          "id": "2d218155c071",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/forsvarsmakten-kan-ha-utsatts-for-ekobrott-betydande-belopp",
+          "published_at": "2026-12-22T12:58:06+01:00",
+          "sv": {
+            "title": "Försvarsmakten kan ha utsatts för ekobrott: ”Betydande belopp”"
+          },
+          "en": {
+            "title": "Armed Forces may have been subjected to economic crime: \"Significant amounts\""
+          }
+        },
+        {
+          "id": "e495d5019296",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/forsvaret-kan-ha-utsatts-for-ekobrott",
+          "published_at": "2026-12-22T12:06:44+01:00",
+          "sv": {
+            "title": "Försvaret kan ha utsatts för ekobrott"
+          },
+          "en": {
+            "title": "Armed forces may have been subjected to economic crime"
+          }
+        },
+        {
+          "id": "af5ce835e0b6",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/2v3gRv/forsvaret-kan-ha-utsatts-for-ekobrott",
+          "published_at": "2026-12-22T11:51:21+01:00",
+          "sv": {
+            "title": "Försvaret kan ha utsatts för ekobrott"
+          },
+          "en": {
+            "title": "Armed Forces may have been subjected to economic crime"
+          }
+        },
+        {
+          "id": "d3f97c72a9f6",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9369924",
+          "published_at": "2026-12-22T11:38:00+01:00",
+          "sv": {
+            "title": "Misstänkt ekonomisk brottslighet mot Försvarsmakten utreds"
+          },
+          "en": {
+            "title": "Suspected economic crime against the Armed Forces under investigation"
+          }
+        }
+      ]
+    },
+    {
       "id": "6d2584253618",
       "source_count": 4,
       "sources": [
@@ -966,94 +1090,6 @@
           },
           "en": {
             "title": "Funding for six IVF attempts made permanent"
-          }
-        }
-      ]
-    },
-    {
-      "id": "d3f97c72a9f6",
-      "source_count": 4,
-      "sources": [
-        "sr",
-        "aftonbladet",
-        "di",
-        "dn"
-      ],
-      "first_published_at": "2026-12-22T11:38:00+01:00",
-      "last_published_at": "2026-12-22T12:58:06+01:00",
-      "lead": {
-        "id": "d3f97c72a9f6",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9369924",
-        "guid": "rss:sr.se/article/9369924",
-        "published_at": "2026-12-22T11:38:00+01:00",
-        "fetched_at": "2026-12-22T11:45:42+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Misstänkt ekonomisk brottslighet mot Försvarsmakten utreds",
-          "summary": "Försvarsmakten kan ha blivit utsatt för omfattande ekonomisk brottslighet, enligt försvaret om handlar det om betydande belopp. Det hela utreds just nu av en rad olika myndigheter. Var inom Försvarsmaktens organisation, eller när de misstänkta brotten ska ha skett vill man i nuläget inte svara på.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Suspected economic crime against the Armed Forces under investigation",
-          "summary": "The Armed Forces may have been subjected to extensive economic crime, according to the defence force, if the amounts involved are significant. The matter is currently being investigated by a number of different authorities. The defence force does not want to say, at present, where within the Armed Forces' organisation, or when the suspected crimes are alleged to have taken place."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-22T11:45:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2d218155c071",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/forsvarsmakten-kan-ha-utsatts-for-ekobrott-betydande-belopp",
-          "published_at": "2026-12-22T12:58:06+01:00",
-          "sv": {
-            "title": "Försvarsmakten kan ha utsatts för ekobrott: ”Betydande belopp”"
-          },
-          "en": {
-            "title": "Armed Forces may have been subjected to economic crime: \"Significant amounts\""
-          }
-        },
-        {
-          "id": "e495d5019296",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/forsvaret-kan-ha-utsatts-for-ekobrott",
-          "published_at": "2026-12-22T12:06:44+01:00",
-          "sv": {
-            "title": "Försvaret kan ha utsatts för ekobrott"
-          },
-          "en": {
-            "title": "Armed forces may have been subjected to economic crime"
-          }
-        },
-        {
-          "id": "af5ce835e0b6",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/2v3gRv/forsvaret-kan-ha-utsatts-for-ekobrott",
-          "published_at": "2026-12-22T11:51:21+01:00",
-          "sv": {
-            "title": "Försvaret kan ha utsatts för ekobrott"
-          },
-          "en": {
-            "title": "Armed Forces may have been subjected to economic crime"
-          }
-        },
-        {
-          "id": "d3f97c72a9f6",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9369924",
-          "published_at": "2026-12-22T11:38:00+01:00",
-          "sv": {
-            "title": "Misstänkt ekonomisk brottslighet mot Försvarsmakten utreds"
-          },
-          "en": {
-            "title": "Suspected economic crime against the Armed Forces under investigation"
           }
         }
       ]
