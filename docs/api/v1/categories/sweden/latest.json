@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-22T10:15:58+01:00",
+  "generated_at": "2026-12-22T10:31:09+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c61929d0b49a",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9369863",
+      "guid": "rss:sr.se/article/9369863",
+      "published_at": "2026-12-22T10:14:00+01:00",
+      "fetched_at": "2026-12-22T10:30:54+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Kritik mot Migrationsverket: Brister i kontroll av känsliga uppgifter",
+        "summary": "Migrationsverket har inte tillräckliga möjligheter att upptäcka otillåtna slagningar i sina system och behöver stärka det arbetet ännu mer, visar en granskning från Riksrevisionen.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Criticism of Migration Agency: Shortcomings in control of sensitive data",
+        "summary": "The Migration Agency does not have sufficient means to detect unauthorised database searches in its systems and needs to strengthen this work even further, according to a review from the Swedish National Audit Office."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T10:31:05+01:00"
+      }
+    },
     {
       "id": "e7ebfe69260e",
       "schema_version": 1,
@@ -5439,37 +5465,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T10:45:49+01:00"
-      }
-    },
-    {
-      "id": "e19793b05f21",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/storgoteborg/aldre-kvinna-dod-efter-brand-pa-aldreboende-i-molndal.d9dbb77a-ed21-5495-bbf3-403f0cd87e93",
-      "guid": "d9dbb77a-ed21-5495-bbf3-403f0cd87e93",
-      "published_at": "2026-12-18T07:44:25+01:00",
-      "fetched_at": "2026-12-18T08:00:50+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Storgöteborg",
-        "Tagg: breaking-GP"
-      ],
-      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
-      "sv": {
-        "title": "Äldre kvinna död efter brand",
-        "summary": "Utbröt på äldreboende i Mölndal • Anhöriga underrättade.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Elderly woman dies after fire",
-        "summary": "Broke out at a care home in Mölndal • Relatives notified."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T08:00:57+01:00"
       }
     }
   ]
