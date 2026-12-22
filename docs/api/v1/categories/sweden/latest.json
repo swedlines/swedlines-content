@@ -1,7 +1,60 @@
 {
-  "generated_at": "2026-12-22T16:31:04+01:00",
+  "generated_at": "2026-12-22T16:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4fbff1ccc586",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/lund/busshallplatser-vid-nova-stangda-for-att-undvika-trafikkaos",
+      "guid": "7cc7c5a9-4688-4ee0-8fda-ca3619689b6d",
+      "published_at": "2026-12-22T16:40:00+01:00",
+      "fetched_at": "2026-12-22T16:45:45+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/21446468-d88a-4a63-8679-044c84bdc0e1.jpeg?width=600",
+      "sv": {
+        "title": "Busshållplatser vid Nova stängda: ”För att undvika trafikkaos”",
+        "summary": "Mitt i julruschen har flera busshållplatser vid flera stora butiker stängs tillfälligt. Anledning: för mycket folk, det finns risk att bussarna fastnar i köer.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Bus stops outside Nova closed: \"To avoid traffic chaos\"",
+        "summary": "In the middle of the Christmas rush, several bus stops outside several large stores are temporarily closed. Reason: too many people, and a risk that buses get stuck in queues."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T16:45:51+01:00"
+      }
+    },
+    {
+      "id": "82f47f14eb9e",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/covidtester-slutsalda-infor-jul-har-ar-radet-till-sjuka",
+      "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/covidtester-slutsalda-infor-jul-har-ar-radet-till-sjuka",
+      "published_at": "2026-12-22T16:29:41+01:00",
+      "fetched_at": "2026-12-22T16:45:42+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Covidtester slutsålda inför jul – här är rådet till sjuka",
+        "summary": "Det är rusning efter covidtester i landet och på många håll är testerna slut – både i fysiska butiker och på nätapotek. Luleå är inget undantag men trots den kraftiga smittspridningen rekommenderas inte generell testning.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Covid tests sold out before Christmas – here is the advice for the sick",
+        "summary": "There is a rush for Covid tests across the country, and in many places the tests have sold out, both in physical stores and at online pharmacies. Luleå is no exception, but despite the sharp spread of infection, general testing is not recommended."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T16:45:51+01:00"
+      }
+    },
     {
       "id": "bdb47b5447db",
       "schema_version": 1,
@@ -5403,59 +5456,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T11:30:57+01:00"
-      }
-    },
-    {
-      "id": "69c3c67ca48c",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/8PBOwG/forloste-trots-forbud-polariserad-debatt",
-      "guid": "https://www.svd.se/a/8PBOwG/forloste-trots-forbud-polariserad-debatt?utm_medium=rss",
-      "published_at": "2026-12-18T11:21:01+01:00",
-      "fetched_at": "2026-12-18T11:30:48+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/834c3d7b-f963-38a0-a24e-20230d18b794?format=auto&s=3ed74a84ad98a8a8b7eb209323c0c4253aadb2c6&w=1000",
-      "sv": {
-        "title": "Förlöste trots förbud – polariserad debatt",
-        "summary": "Agneta Bergenheim fortsatte att jobba som hembarnmorska, trots förbud från Inspektionen för vård och…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Delivered babies despite ban – polarised debate",
-        "summary": "Agneta Bergenheim continued to work as a home midwife, despite a ban from the Health and Social Care Inspectorate (IVO) and…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T11:30:57+01:00"
-      }
-    },
-    {
-      "id": "9d42ff02cc4c",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/hade-tva-chefsjobb-samtidigt-sparkas",
-      "guid": "https://www.expressen.se/nyheter/sverige/hade-tva-chefsjobb-samtidigt-sparkas/",
-      "published_at": "2026-12-18T11:13:12+01:00",
-      "fetched_at": "2026-12-18T11:15:55+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Hade två chefsjobb samtidigt – sparkas",
-        "summary": "Förskolechefen i Göteborg började missa möten och var svår att nå. Då uppdagades att hon också arbetade som chef i Uddevalla kommun – en timmes bilväg därifrån. Nu har hon fått lämna båda jobben. – Vi ser ju verkligen allvarligt på detta, säger Maria Axberg, HR-chef i Göteborg.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Had two management jobs at once – fired",
-        "summary": "The head of a preschool in Göteborg began missing meetings and was hard to reach. It then emerged that she also worked as a manager in Uddevalla Municipality – an hour's drive away. She has now had to leave both jobs. “We take this very seriously,” says Maria Axberg, HR manager in Göteborg."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T11:16:10+01:00"
       }
     }
   ]
