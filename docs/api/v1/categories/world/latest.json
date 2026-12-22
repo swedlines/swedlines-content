@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-22T15:30:58+01:00",
+  "generated_at": "2026-12-22T15:46:05+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "900b4899e773",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9370295",
+      "guid": "rss:sr.se/article/9370295",
+      "published_at": "2026-12-22T15:34:00+01:00",
+      "fetched_at": "2026-12-22T15:45:42+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Belgrads borgmästare gripen misstänkt gripen för korruption",
+        "summary": "Från Serbien rapporteras att Belgrads borgmästare Aleksandar Sapic gripits misstänkt för korruption. Han ska ha underlåtit att redovisa sina tillgångar, enligt åklagarmyndigheten, trots upprepade förfrågningar från den statliga antikorruptionsmyndigheten.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Belgrade mayor detained on suspicion of corruption",
+        "summary": "Serbia reports that Belgrade mayor Aleksandar Sapic has been arrested on suspicion of corruption. He is alleged to have failed to declare his assets, according to the Prosecution Authority, despite repeated requests from the state anti-corruption agency."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T15:46:00+01:00"
+      }
+    },
     {
       "id": "ba9070034f3f",
       "schema_version": 1,
@@ -5294,32 +5320,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-20T13:00:56+01:00"
-      }
-    },
-    {
-      "id": "f0aa8d814c92",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/utrikes/pappa-finns-kvar-har-dodade-musikerns-son-fortsatter-att-spela-pa-operan",
-      "guid": "https://www.svt.se/nyheter/utrikes/pappa-finns-kvar-har-dodade-musikerns-son-fortsatter-att-spela-pa-operan",
-      "published_at": "2026-12-20T12:28:34+01:00",
-      "fetched_at": "2026-12-20T12:45:33+01:00",
-      "category": "world",
-      "sv": {
-        "title": "”Pappa finns kvar här” – dödade musikerns son fortsätter att spela på operan",
-        "summary": "Andrij Melnyk sitter på sin pappas plats i orkesterdiket på Ukrainas nationalopera. Båda är kontrabasister och hade skilda repetitioner dagen då operan attackerades. Andrij gick hem. Sedan fick han ett samtal från sin syster.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "\"Dad is still here\" – slain musician's son keeps playing at the opera",
-        "summary": "Andrij Melnyk sits in his father's place in the orchestra pit at Ukraine's National Opera. Both are double bass players and had separate rehearsals on the day the opera was attacked. Andrij went home. Then he received a call from his sister."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-20T12:45:40+01:00"
       }
     }
   ]
