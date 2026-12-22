@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:01:08+01:00",
+  "generated_at": "2026-12-22T09:30:59+01:00",
   "count": 23,
   "stories": [
     {
@@ -1141,6 +1141,69 @@
       ]
     },
     {
+      "id": "13b57cf6e492",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-22T09:09:04+01:00",
+      "last_published_at": "2026-12-22T09:21:30+01:00",
+      "lead": {
+        "id": "13b57cf6e492",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/9BEer5/trump-vill-ta-over-byggnad-vid-vita-huset",
+        "guid": "https://www.aftonbladet.se/nyheter/a/9BEer5/trump-vill-ta-over-byggnad-vid-vita-huset?utm_medium=rss",
+        "published_at": "2026-12-22T09:09:04+01:00",
+        "fetched_at": "2026-12-22T09:16:01+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/f70cdd18-8c12-379a-8ddc-512d7e619b04?format=auto&s=bb3fdb428e04fd2d343d893a112feddfb86a1031&w=1000",
+        "sv": {
+          "title": "Trump vill ta över byggnad vid Vita huset",
+          "summary": "USA:s regering försöker sälja en fastighet vid Vita huset till Donald Trumps egen stiftelse.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trump wants to take over building near the White House",
+          "summary": "The US government is trying to sell a property next to the White House to Donald Trump's own foundation."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-22T09:16:09+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "52c72827439e",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/trump-vill-ta-over-roda-korsets-byggnad-vid-vita-huset",
+          "published_at": "2026-12-22T09:21:30+01:00",
+          "sv": {
+            "title": "Trump vill ta över Röda korsets byggnad vid Vita huset"
+          },
+          "en": {
+            "title": "Trump wants to take over Red Cross building by the White House"
+          }
+        },
+        {
+          "id": "13b57cf6e492",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/9BEer5/trump-vill-ta-over-byggnad-vid-vita-huset",
+          "published_at": "2026-12-22T09:09:04+01:00",
+          "sv": {
+            "title": "Trump vill ta över byggnad vid Vita huset"
+          },
+          "en": {
+            "title": "Trump wants to take over building near the White House"
+          }
+        }
+      ]
+    },
+    {
       "id": "14c152c9f31a",
       "source_count": 2,
       "sources": [
@@ -1702,69 +1765,6 @@
           },
           "en": {
             "title": "Lynx population grows in Sweden"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9c200cde4eeb",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-21T21:24:54+01:00",
-      "last_published_at": "2026-12-21T21:24:55+01:00",
-      "lead": {
-        "id": "9c200cde4eeb",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/AR3WJj/zelenskyj-forstarker-forsvaret-i-zaporizjzja",
-        "guid": "https://www.aftonbladet.se/nyheter/a/AR3WJj/zelenskyj-forstarker-forsvaret-i-zaporizjzja?utm_medium=rss",
-        "published_at": "2026-12-21T21:24:54+01:00",
-        "fetched_at": "2026-12-21T21:30:46+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/588d7943-b00f-3390-a842-e97c8092276d?format=auto&s=484adabf54422b6ec97dd1a286169549360b9503&w=1000",
-        "sv": {
-          "title": "Zelenskyj förstärker försvaret i Zaporizjzja",
-          "summary": "Försvaret av hårt krigsansatta Zaporizjzja i sydöstra Ukraina förstärks, meddelade landets president…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Zelensky reinforces defence of Zaporizjzja",
-          "summary": "The defence of the heavily war-stricken Zaporizjzja in south-eastern Ukraine is being reinforced, the country's president announced…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T21:31:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "973705b2a623",
-          "source": "svd",
-          "url": "https://www.svd.se/a/pMpmVo/zelenskyj-forstarker-forsvaret-i-zaporizjzja",
-          "published_at": "2026-12-21T21:24:55+01:00",
-          "sv": {
-            "title": "Zelenskyj förstärker försvaret i Zaporizjzja"
-          },
-          "en": {
-            "title": "Zelensky reinforces defence of Zaporizjzja"
-          }
-        },
-        {
-          "id": "9c200cde4eeb",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/AR3WJj/zelenskyj-forstarker-forsvaret-i-zaporizjzja",
-          "published_at": "2026-12-21T21:24:54+01:00",
-          "sv": {
-            "title": "Zelenskyj förstärker försvaret i Zaporizjzja"
-          },
-          "en": {
-            "title": "Zelensky reinforces defence of Zaporizjzja"
           }
         }
       ]
