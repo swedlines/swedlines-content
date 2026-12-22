@@ -1,7 +1,108 @@
 {
-  "generated_at": "2026-12-22T06:30:56+01:00",
-  "count": 26,
+  "generated_at": "2026-12-22T06:46:09+01:00",
+  "count": 27,
   "stories": [
+    {
+      "id": "c379925d8e0e",
+      "source_count": 5,
+      "sources": [
+        "expressen",
+        "svd",
+        "sr",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-22T05:59:49+01:00",
+      "last_published_at": "2026-12-22T06:39:33+01:00",
+      "lead": {
+        "id": "c379925d8e0e",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=35ff20a6-24eb-4d5f-99c4-aa4637f94c62",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=35ff20a6-24eb-4d5f-99c4-aa4637f94c62",
+        "published_at": "2026-12-22T05:59:49+01:00",
+        "fetched_at": "2026-12-22T06:15:44+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Kvinna överbord på färja från Tyskland till Sverige",
+          "summary": "Föll i vattnet på färja på väg till Sverige",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Woman overboard on ferry from Germany to Sweden",
+          "summary": "Fell into the water from a ferry on its way to Sweden"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-22T06:16:01+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3fcd6cbf9684",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/kvinna-har-fallit-overbord-fran-stenafarja",
+          "published_at": "2026-12-22T06:39:33+01:00",
+          "sv": {
+            "title": "Kvinna har fallit överbord från Stenafärja"
+          },
+          "en": {
+            "title": "Woman has fallen overboard from Stenafärja"
+          }
+        },
+        {
+          "id": "9bf8970a4a6c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R1yQPW/kvinna-har-fallit-overbord-fran-stenafarja",
+          "published_at": "2026-12-22T06:22:27+01:00",
+          "sv": {
+            "title": "Kvinna har fallit överbord från Stenafärja"
+          },
+          "en": {
+            "title": "Woman falls overboard from Stena ferry"
+          }
+        },
+        {
+          "id": "adb04f2bb3de",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9369702",
+          "published_at": "2026-12-22T06:13:00+01:00",
+          "sv": {
+            "title": "Kvinna har fallit överbord på Stenafärja"
+          },
+          "en": {
+            "title": "Woman has fallen overboard from Stena ferry"
+          }
+        },
+        {
+          "id": "fa204959d5d1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81441",
+          "published_at": "2026-12-22T06:10:07+01:00",
+          "sv": {
+            "title": "Kvinna föll överbord från färja mot Sverige"
+          },
+          "en": {
+            "title": "Woman fell overboard from ferry bound for Sweden"
+          }
+        },
+        {
+          "id": "c379925d8e0e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=35ff20a6-24eb-4d5f-99c4-aa4637f94c62",
+          "published_at": "2026-12-22T05:59:49+01:00",
+          "sv": {
+            "title": "Kvinna överbord på färja från Tyskland till Sverige"
+          },
+          "en": {
+            "title": "Woman overboard on ferry from Germany to Sweden"
+          }
+        }
+      ]
+    },
     {
       "id": "642521b7e9da",
       "source_count": 5,
@@ -201,94 +302,6 @@
           },
           "en": {
             "title": "Threat from Christmas thieves: oysters get police protection"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c379925d8e0e",
-      "source_count": 4,
-      "sources": [
-        "expressen",
-        "svd",
-        "sr",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-22T05:59:49+01:00",
-      "last_published_at": "2026-12-22T06:22:27+01:00",
-      "lead": {
-        "id": "c379925d8e0e",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=35ff20a6-24eb-4d5f-99c4-aa4637f94c62",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=35ff20a6-24eb-4d5f-99c4-aa4637f94c62",
-        "published_at": "2026-12-22T05:59:49+01:00",
-        "fetched_at": "2026-12-22T06:15:44+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Kvinna överbord på färja från Tyskland till Sverige",
-          "summary": "Föll i vattnet på färja på väg till Sverige",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Woman overboard on ferry from Germany to Sweden",
-          "summary": "Fell into the water from a ferry on its way to Sweden"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-22T06:16:01+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9bf8970a4a6c",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/R1yQPW/kvinna-har-fallit-overbord-fran-stenafarja",
-          "published_at": "2026-12-22T06:22:27+01:00",
-          "sv": {
-            "title": "Kvinna har fallit överbord från Stenafärja"
-          },
-          "en": {
-            "title": "Woman falls overboard from Stena ferry"
-          }
-        },
-        {
-          "id": "adb04f2bb3de",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9369702",
-          "published_at": "2026-12-22T06:13:00+01:00",
-          "sv": {
-            "title": "Kvinna har fallit överbord på Stenafärja"
-          },
-          "en": {
-            "title": "Woman has fallen overboard from Stena ferry"
-          }
-        },
-        {
-          "id": "fa204959d5d1",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81441",
-          "published_at": "2026-12-22T06:10:07+01:00",
-          "sv": {
-            "title": "Kvinna föll överbord från färja mot Sverige"
-          },
-          "en": {
-            "title": "Woman fell overboard from ferry bound for Sweden"
-          }
-        },
-        {
-          "id": "c379925d8e0e",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=35ff20a6-24eb-4d5f-99c4-aa4637f94c62",
-          "published_at": "2026-12-22T05:59:49+01:00",
-          "sv": {
-            "title": "Kvinna överbord på färja från Tyskland till Sverige"
-          },
-          "en": {
-            "title": "Woman overboard on ferry from Germany to Sweden"
           }
         }
       ]
@@ -1162,6 +1175,68 @@
           },
           "en": {
             "title": "Year's shortest day: \"Now we are heading toward brighter times\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e0f08fe3342e",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-22T06:00:00+01:00",
+      "last_published_at": "2026-12-22T06:30:48+01:00",
+      "lead": {
+        "id": "e0f08fe3342e",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9369429",
+        "guid": "rss:sr.se/article/9369429",
+        "published_at": "2026-12-22T06:00:00+01:00",
+        "fetched_at": "2026-12-22T06:15:41+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Näringsministerns konkurser – över 20 skattemiljoner förlorade",
+          "summary": "Den nyblivna näringsministern Elisabeth Thand Ringqvist (C) har profilerat sig som affärsängel och näringslivsproffs. Men Ekots och P4:s kartläggning visar att sju av de företag som hon själv investerat i på senare år har gått i konkurs.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Business minister's bankruptcies – over 20 million in taxpayer money lost",
+          "summary": "Newly appointed business minister Elisabeth Thand Ringqvist (C) has positioned herself as a business angel and business professional. But a survey by Ekot and P4 shows that seven of the companies she herself has invested in in recent years have gone bankrupt."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-22T06:16:01+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c2726127c48f",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/fler-konkurser-for-elisabeth-thand-ringqvist-miljonsmallen",
+          "published_at": "2026-12-22T06:30:48+01:00",
+          "sv": {
+            "title": "Fler konkurser för Elisabeth Thand Ringqvist – miljonsmällen"
+          },
+          "en": {
+            "title": "More bankruptcies for Elisabeth Thand Ringqvist – the million blow"
+          }
+        },
+        {
+          "id": "e0f08fe3342e",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9369429",
+          "published_at": "2026-12-22T06:00:00+01:00",
+          "sv": {
+            "title": "Näringsministerns konkurser – över 20 skattemiljoner förlorade"
+          },
+          "en": {
+            "title": "Business minister's bankruptcies – over 20 million in taxpayer money lost"
           }
         }
       ]
