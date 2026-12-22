@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-22T13:16:00+01:00",
+  "generated_at": "2026-12-22T13:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ac3a66e87edd",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/kungligt/mette-marit-saknas-pa-bilden-sorgligt",
+      "guid": "https://www.expressen.se/nyheter/kungligt/mette-marit-saknas-pa-bilden-sorgligt/",
+      "published_at": "2026-12-22T13:34:07+01:00",
+      "fetched_at": "2026-12-22T13:45:41+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Mette-Marit saknas på bilden: ”Sorgligt”",
+        "summary": "Norska kungafamiljen har släppt sin traditionsenliga julbild. Bilden, som är den första med Haakon som kung, togs framför en julgran i Oslo förra veckan. Men två personer saknas: Marius Borg Høiby och drottning Mette-Marit. – Det är sorgligt, konstaterar Se og Hørs kungliga expert Caroline Vagle.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Mette-Marit missing from photo: \"Sad\"",
+        "summary": "The Norwegian royal family has released its traditional Christmas photo. The picture, the first with Haakon as king, was taken in front of a Christmas tree in Oslo last week. But two people are missing: Marius Borg Høiby and Queen Mette-Marit. – It is sad, says Se og Hørs royal expert Caroline Vagle."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T13:45:46+01:00"
+      }
+    },
     {
       "id": "5c0c8efb5c5f",
       "schema_version": 1,
@@ -5626,42 +5652,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T13:01:02+01:00"
-      }
-    },
-    {
-      "id": "a7d0c2c855a4",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/livsstil/tva-dagar/systembolagets-nya-ol-hojdare-och-bottennapp.c360686b-de71-5168-a03d-582c2993fed9",
-      "guid": "c360686b-de71-5168-a03d-582c2993fed9",
-      "published_at": "2026-12-18T11:59:56+01:00",
-      "fetched_at": "2026-12-18T12:30:53+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Två Dagar",
-        "Tagg: Öl",
-        "Tagg: Dryck",
-        "Tagg: Systembolaget",
-        "Tagg: Robert Lagerström",
-        "Tagg: Två Dagar",
-        "Tagg: Foodflow"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/7994a7f0-b7d5-3568-be03-6f603d2ce194",
-      "sv": {
-        "title": "Nya öl i Systembolagets fasta sortiment: ”Anonymt och tråkigt”",
-        "summary": "Robert Lagerström hittar både smakrika höjdare och vattniga besvikelser.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New beers in Systembolaget's permanent range: \"Anonymous and boring\"",
-        "summary": "Robert Lagerström finds both flavourful highlights and watery disappointments."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T12:30:58+01:00"
       }
     }
   ]
