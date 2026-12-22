@@ -1,19 +1,20 @@
 {
-  "generated_at": "2026-12-22T08:01:15+01:00",
-  "count": 26,
+  "generated_at": "2026-12-22T08:16:08+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "c379925d8e0e",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "expressen",
         "svd",
         "sr",
         "aftonbladet",
-        "sydsvenskan"
+        "sydsvenskan",
+        "gp"
       ],
       "first_published_at": "2026-12-22T05:59:49+01:00",
-      "last_published_at": "2026-12-22T06:39:33+01:00",
+      "last_published_at": "2026-12-22T07:44:01+01:00",
       "lead": {
         "id": "c379925d8e0e",
         "schema_version": 1,
@@ -41,6 +42,18 @@
         }
       },
       "items": [
+        {
+          "id": "f0dde033ab61",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/kvinna-foll-overbord-fran-stena-farja-mot-goteborg.0908f50f-fe54-5bbb-86bb-209d6af68adc",
+          "published_at": "2026-12-22T07:44:01+01:00",
+          "sv": {
+            "title": "Kvinna överbord från Stenafärja"
+          },
+          "en": {
+            "title": "Woman overboard from Stena ferry"
+          }
+        },
         {
           "id": "3fcd6cbf9684",
           "source": "sydsvenskan",
@@ -1154,6 +1167,132 @@
       ]
     },
     {
+      "id": "534febeb6e26",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-22T07:59:40+01:00",
+      "last_published_at": "2026-12-22T08:08:01+01:00",
+      "lead": {
+        "id": "534febeb6e26",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/R1yXrd/stampade-ihjal-hamstrar-for-pengar-fangslas",
+        "guid": "https://www.aftonbladet.se/nyheter/a/R1yXrd/stampade-ihjal-hamstrar-for-pengar-fangslas?utm_medium=rss",
+        "published_at": "2026-12-22T07:59:40+01:00",
+        "fetched_at": "2026-12-22T08:01:05+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/109a3dcc-2521-3c2c-9415-2e0c992050e0?format=auto&s=b8a878ce6a0e3d478f510338b2892d9b504c609f&w=1000",
+        "sv": {
+          "title": "Stampade ihjäl hamstrar för pengar – fängslas",
+          "summary": "En japansk man döms till fängelse för att ha dödat minst 55 hamstrar, filmat det – och sålt klippen…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Men Stamp Hamsters to Death for Money – Jailed",
+          "summary": "A Japanese man is sentenced to prison for killing at least 55 hamsters, filming it – and selling the clips…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-22T08:01:13+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "19f97b69d73f",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=a941335a-d921-4c65-bfe9-df80c7cbb00d",
+          "published_at": "2026-12-22T08:08:01+01:00",
+          "sv": {
+            "title": "Dödade 55 hamstrar"
+          },
+          "en": {
+            "title": "Killed 55 hamsters"
+          }
+        },
+        {
+          "id": "534febeb6e26",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R1yXrd/stampade-ihjal-hamstrar-for-pengar-fangslas",
+          "published_at": "2026-12-22T07:59:40+01:00",
+          "sv": {
+            "title": "Stampade ihjäl hamstrar för pengar – fängslas"
+          },
+          "en": {
+            "title": "Men Stamp Hamsters to Death for Money – Jailed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "14c152c9f31a",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-22T07:50:11+01:00",
+      "last_published_at": "2026-12-22T07:54:21+01:00",
+      "lead": {
+        "id": "14c152c9f31a",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/ezPRP4/branslefattigt-iran-stanger-ned-igen",
+        "guid": "https://www.svd.se/a/ezPRP4/branslefattigt-iran-stanger-ned-igen?utm_medium=rss",
+        "published_at": "2026-12-22T07:50:11+01:00",
+        "fetched_at": "2026-12-22T08:15:44+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/4d2e99b8-bc21-31e6-83ac-02d5c19fdaf7?format=auto&s=908a365188e3f9d33c97ce17e42ac4a8b8aebc31&w=1000",
+        "sv": {
+          "title": "Bränslefattigt Iran stänger ned igen",
+          "summary": "Offentliga verksamheter över hela Iran stänger ned på tisdagen – för tredje gången på en månad – för…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Fuel-poor Iran shuts down again",
+          "summary": "Public institutions across Iran shut down on Tuesday – for the third time in a month – to…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-22T08:16:03+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "032f0068b2ab",
+          "source": "di",
+          "url": "https://www.di.se/live/branslefattigt-iran-stanger-ned-igen",
+          "published_at": "2026-12-22T07:54:21+01:00",
+          "sv": {
+            "title": "Bränslefattigt Iran stänger ned igen"
+          },
+          "en": {
+            "title": "Fuel-poor Iran shuts down again"
+          }
+        },
+        {
+          "id": "14c152c9f31a",
+          "source": "svd",
+          "url": "https://www.svd.se/a/ezPRP4/branslefattigt-iran-stanger-ned-igen",
+          "published_at": "2026-12-22T07:50:11+01:00",
+          "sv": {
+            "title": "Bränslefattigt Iran stänger ned igen"
+          },
+          "en": {
+            "title": "Fuel-poor Iran shuts down again"
+          }
+        }
+      ]
+    },
+    {
       "id": "29c5b8d080b0",
       "source_count": 2,
       "sources": [
@@ -1909,69 +2048,6 @@
           },
           "en": {
             "title": "Sources: Former army chief arrested over harbour explosion"
-          }
-        }
-      ]
-    },
-    {
-      "id": "56e4e1f54208",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-21T13:00:00+01:00",
-      "last_published_at": "2026-12-21T20:02:30+01:00",
-      "lead": {
-        "id": "56e4e1f54208",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/skane/skanska-christoffer-domdes-till-28-ars-fangelse-i-kambodja-nu-far-han-komma-hem",
-        "guid": "9619fc78-b70f-4ff7-8b21-e84b99323393",
-        "published_at": "2026-12-21T13:00:00+01:00",
-        "fetched_at": "2026-12-21T13:01:00+01:00",
-        "category": "world",
-        "image_url": "https://static.bonniernews.se/ba/1b2fe1d6-1f03-484e-947b-6bde5f82e87c.jpeg?width=600",
-        "sv": {
-          "title": "Skånska Christoffer dömdes till 28 års fängelse i Kambodja – nu får han komma hem",
-          "summary": "I tolv år satt Christoffer Ekelund från Klippan i fängelse i Kambodja innan han hamnade på en svensk anstalt. Nu har han benådats av regeringen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Skåne native Christoffer was sentenced to 28 years in prison in Cambodia – now he can come home",
-          "summary": "Christoffer Ekelund from Klippan spent twelve years in prison in Cambodia before ending up in a Swedish institution. The government has now pardoned him."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-21T13:01:03+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f47f94e63d63",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/bkzjaB/efter-15-ar-i-fangelse-nu-far-christoffer-45-komma-hem",
-          "published_at": "2026-12-21T20:02:30+01:00",
-          "sv": {
-            "title": "Efter 15 år i fängelse – nu får Christoffer, 45, komma hem"
-          },
-          "en": {
-            "title": "After 15 years in prison – now Christoffer, 45, is allowed to come home"
-          }
-        },
-        {
-          "id": "56e4e1f54208",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/skane/skanska-christoffer-domdes-till-28-ars-fangelse-i-kambodja-nu-far-han-komma-hem",
-          "published_at": "2026-12-21T13:00:00+01:00",
-          "sv": {
-            "title": "Skånska Christoffer dömdes till 28 års fängelse i Kambodja – nu får han komma hem"
-          },
-          "en": {
-            "title": "Skåne native Christoffer was sentenced to 28 years in prison in Cambodia – now he can come home"
           }
         }
       ]
