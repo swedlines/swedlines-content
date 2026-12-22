@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:01:12+01:00",
+  "generated_at": "2026-12-22T14:16:14+01:00",
   "count": 30,
   "stories": [
     {
@@ -1340,6 +1340,81 @@
       ]
     },
     {
+      "id": "8c4ab4b41aeb",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "gp",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-22T13:50:53+01:00",
+      "last_published_at": "2026-12-22T13:54:45+01:00",
+      "lead": {
+        "id": "8c4ab4b41aeb",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e3cbb38e-00bd-456c-906a-aadfce52da44",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e3cbb38e-00bd-456c-906a-aadfce52da44",
+        "published_at": "2026-12-22T13:50:53+01:00",
+        "fetched_at": "2026-12-22T14:00:54+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Man gripen i Belgien efter kryptokupp",
+          "summary": "Togs i Belgien",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Man arrested in Belgium after crypto heist",
+          "summary": "Taken into custody in Belgium"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-22T14:01:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2ccfac0f53dd",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/vkOdV5/man-gripen-i-belgien-for-misstankt-ranforsok",
+          "published_at": "2026-12-22T13:54:45+01:00",
+          "sv": {
+            "title": "Man gripen i Belgien för misstänkt rånförsök"
+          },
+          "en": {
+            "title": "Man arrested in Belgium for suspected robbery attempt"
+          }
+        },
+        {
+          "id": "45825a19d730",
+          "source": "gp",
+          "url": "https://www.gp.se/krim/man-gripen-i-belgien-misstankt-for-ranforsok-i-johanneberg.acd486b9-7dd6-5898-93fc-039e844c74c2",
+          "published_at": "2026-12-22T13:51:06+01:00",
+          "sv": {
+            "title": "Man gripen i Belgien – misstänkt för rånförsök i Johanneberg"
+          },
+          "en": {
+            "title": "Man arrested in Belgium – suspected of attempted robbery in Johanneberg"
+          }
+        },
+        {
+          "id": "8c4ab4b41aeb",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e3cbb38e-00bd-456c-906a-aadfce52da44",
+          "published_at": "2026-12-22T13:50:53+01:00",
+          "sv": {
+            "title": "Man gripen i Belgien efter kryptokupp"
+          },
+          "en": {
+            "title": "Man arrested in Belgium after crypto heist"
+          }
+        }
+      ]
+    },
+    {
       "id": "f6e03532b779",
       "source_count": 3,
       "sources": [
@@ -1956,63 +2031,64 @@
       ]
     },
     {
-      "id": "8c4ab4b41aeb",
+      "id": "573f6d090c96",
       "source_count": 2,
       "sources": [
-        "expressen",
-        "aftonbladet"
+        "di",
+        "svt"
       ],
-      "first_published_at": "2026-12-22T13:50:53+01:00",
-      "last_published_at": "2026-12-22T13:54:45+01:00",
+      "first_published_at": "2026-12-22T12:59:05+01:00",
+      "last_published_at": "2026-12-22T14:06:52+01:00",
       "lead": {
-        "id": "8c4ab4b41aeb",
+        "id": "573f6d090c96",
         "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e3cbb38e-00bd-456c-906a-aadfce52da44",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e3cbb38e-00bd-456c-906a-aadfce52da44",
-        "published_at": "2026-12-22T13:50:53+01:00",
-        "fetched_at": "2026-12-22T14:00:54+01:00",
-        "category": "crime",
+        "source": "di",
+        "url": "https://www.di.se/live/ncc-doms-till-foretagsbot-efter-dodsolycka-pa-northvolt",
+        "guid": "c08a4153-8cc8-44b8-9479-e86962b53de3",
+        "published_at": "2026-12-22T12:59:05+01:00",
+        "fetched_at": "2026-12-22T13:15:38+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/ad7f6b0f-7e2a-4c11-8e95-4fb319e35492.jpeg?width=600",
         "sv": {
-          "title": "Man gripen i Belgien efter kryptokupp",
-          "summary": "Togs i Belgien",
+          "title": "NCC döms till företagsbot efter dödsolycka på Northvolt",
+          "summary": "Byggbolaget NCC döms till att betala en företagsbot på 5 miljoner kronor efter en dödsolycka på Northvolt i Skellefteå för tre år sedan.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Man arrested in Belgium after crypto heist",
-          "summary": "Taken into custody in Belgium"
+          "title": "NCC sentenced to corporate fine after fatal accident at Northvolt",
+          "summary": "Construction company NCC is sentenced to pay a corporate fine of SEK 5 million after a fatal accident at Northvolt in Skellefteå three years ago."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-22T14:01:07+01:00"
+          "translated_at": "2026-12-22T13:15:56+01:00"
         }
       },
       "items": [
         {
-          "id": "2ccfac0f53dd",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/vkOdV5/man-gripen-i-belgien-for-misstankt-ranforsok",
-          "published_at": "2026-12-22T13:54:45+01:00",
+          "id": "a5045f2a9023",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/efter-dodsolyckan-utanfor-northvolts-fabrik-ncc-doms-att-betala-fem-miljoner",
+          "published_at": "2026-12-22T14:06:52+01:00",
           "sv": {
-            "title": "Man gripen i Belgien för misstänkt rånförsök"
+            "title": "Efter dödsolyckan utanför Northvolts fabrik – NCC döms att betala fem miljoner"
           },
           "en": {
-            "title": "Man arrested in Belgium for suspected robbery attempt"
+            "title": "After fatal accident outside Northvolt factory – NCC ordered to pay five million"
           }
         },
         {
-          "id": "8c4ab4b41aeb",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e3cbb38e-00bd-456c-906a-aadfce52da44",
-          "published_at": "2026-12-22T13:50:53+01:00",
+          "id": "573f6d090c96",
+          "source": "di",
+          "url": "https://www.di.se/live/ncc-doms-till-foretagsbot-efter-dodsolycka-pa-northvolt",
+          "published_at": "2026-12-22T12:59:05+01:00",
           "sv": {
-            "title": "Man gripen i Belgien efter kryptokupp"
+            "title": "NCC döms till företagsbot efter dödsolycka på Northvolt"
           },
           "en": {
-            "title": "Man arrested in Belgium after crypto heist"
+            "title": "NCC sentenced to corporate fine after fatal accident at Northvolt"
           }
         }
       ]
@@ -2514,69 +2590,6 @@
           },
           "en": {
             "title": "Father Christmas brings lower electricity prices – lowest in a long time"
-          }
-        }
-      ]
-    },
-    {
-      "id": "b12c9e4b4159",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-22T09:50:28+01:00",
-      "last_published_at": "2026-12-22T10:42:35+01:00",
-      "lead": {
-        "id": "b12c9e4b4159",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/KLpXXe/storbanken-volvo-cars-kris-forvarras",
-        "guid": "https://www.svd.se/a/KLpXXe/storbanken-volvo-cars-kris-forvarras?utm_medium=rss",
-        "published_at": "2026-12-22T09:50:28+01:00",
-        "fetched_at": "2026-12-22T10:00:57+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/899815e9-e40d-3046-b0d6-6167e19e437e?format=auto&s=4bcb8b7a26c379cfd9c424068142c82d1fc2b990&w=1000",
-        "sv": {
-          "title": "Storbanken: Volvo Cars kris förvärras",
-          "summary": "Situationen för krisande Volvo Cars kommer att förvärras, enligt storbanken SEB som sänker sin…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Major bank: Volvo Cars crisis worsens",
-          "summary": "The situation for the struggling Volvo Cars will worsen, according to the major bank SEB, which lowers its…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-22T10:01:04+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "216415c9c41c",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/ekonomi/storbanken-volvo-cars-kris-forvarras",
-          "published_at": "2026-12-22T10:42:35+01:00",
-          "sv": {
-            "title": "Storbanken: Volvo Cars kris förvärras"
-          },
-          "en": {
-            "title": "Storbanken: Volvo Cars crisis worsens"
-          }
-        },
-        {
-          "id": "b12c9e4b4159",
-          "source": "svd",
-          "url": "https://www.svd.se/a/KLpXXe/storbanken-volvo-cars-kris-forvarras",
-          "published_at": "2026-12-22T09:50:28+01:00",
-          "sv": {
-            "title": "Storbanken: Volvo Cars kris förvärras"
-          },
-          "en": {
-            "title": "Major bank: Volvo Cars crisis worsens"
           }
         }
       ]

@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-22T14:01:12+01:00",
+  "generated_at": "2026-12-22T14:16:14+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2a4a9680fce5",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=5419a2c3-78df-4f9e-9bbd-1a1ad966a85d",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=5419a2c3-78df-4f9e-9bbd-1a1ad966a85d",
+      "published_at": "2026-12-22T13:59:55+01:00",
+      "fetched_at": "2026-12-22T14:16:04+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Problem hos Swedbank",
+        "summary": "Problem att logga in med bank-id",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Problems at Swedbank",
+        "summary": "Problems logging in with BankID"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T14:16:10+01:00"
+      }
+    },
     {
       "id": "0e7a4941d10f",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T17:01:10+01:00"
-      }
-    },
-    {
-      "id": "ea03796ee34d",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/politik/annie-loof-opererad-for-brostcancer",
-      "guid": "https://www.expressen.se/nyheter/politik/annie-loof-opererad-for-brostcancer/",
-      "published_at": "2026-12-18T16:43:02+01:00",
-      "fetched_at": "2026-12-18T16:45:43+01:00",
-      "category": "culture",
-      "sv": {
-        "title": "Annie Lööf opererad för bröstcancer",
-        "summary": "Annie Lööf har opererats för bröstcancer, det skriver den tidigare C-ledaren på Instagram. ”När hösten går mot sitt slut får jag säga det ord jag har längtat efter. Cancerfri.”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Annie Lööf operated on for breast cancer",
-        "summary": "Annie Lööf has undergone surgery for breast cancer, the former leader of the Centre Party writes on Instagram. “As autumn draws to a close, I get to say the word I have longed for. Cancer-free.”"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T16:45:51+01:00"
       }
     }
   ]
