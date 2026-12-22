@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-22T22:45:52+01:00",
+  "generated_at": "2026-12-22T23:00:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "270642aa576e",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/svolders-finanschef-dumpar-aktier-for-600-000",
+      "guid": "a7233c91-0a5f-4244-aadc-77d78bbbcf3d",
+      "published_at": "2026-12-22T22:51:31+01:00",
+      "fetched_at": "2026-12-22T23:00:49+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Svolders finanschef dumpar aktier för 600.000",
+        "summary": "Svolders finanschef Pontus Ejderhamn har i tre affärer sålt cirka 9.000 aktier i investmentbolaget för 0,6 miljoner kronor.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Svolder's finance chief dumps shares worth SEK 600,000",
+        "summary": "Svolder's finance chief Pontus Ejderhamn has sold about 9,000 shares in the investment company in three deals for SEK 0.6 million."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T23:00:52+01:00"
+      }
+    },
+    {
+      "id": "1fe726e43c46",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/forslaget-max-30-kmh-i-svenska-stader",
+      "guid": "https://www.expressen.se/nyheter/sverige/forslaget-max-30-kmh-i-svenska-stader/",
+      "published_at": "2026-12-22T22:48:17+01:00",
+      "fetched_at": "2026-12-22T23:00:48+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Förslaget: Max 30 km/h i svenska städer",
+        "summary": "Polismyndigheten, Trafikverket och Arbetsmiljöverket vill se en generell hastighetsgräns på 30 kilometer i timmen i svenska städer. Syftet är framför allt att skydda fotgängare och cyklister. ”Den potentiella nyttan är stor”, skriver de på DN Debatt.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Proposal: Max 30 km/h in Swedish cities",
+        "summary": "The Police Authority, the Transport Administration and the Swedish Work Environment Authority want a general speed limit of 30 kilometres per hour in Swedish cities. The aim is primarily to protect pedestrians and cyclists. \"The potential benefit is great\", they write in DN Debatt."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T23:00:52+01:00"
+      }
+    },
     {
       "id": "60b258931006",
       "schema_version": 1,
@@ -4048,6 +4100,33 @@
       }
     },
     {
+      "id": "68422dfe7540",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/413020",
+      "guid": "https://tv.aftonbladet.se/video/413020?utm_medium=rss",
+      "published_at": "2026-12-22T16:52:41+01:00",
+      "fetched_at": "2026-12-22T23:00:48+01:00",
+      "category": "weather",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/cc5952ede516800c715b0e1dd26f9b01.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Här flyger allt iväg i stormen",
+        "summary": "200 incidenter på ett dygn",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Everything flies away in the storm",
+        "summary": "200 incidents in one day"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-22T23:00:52+01:00"
+      }
+    },
+    {
       "id": "636c38001d42",
       "schema_version": 1,
       "source": "sr",
@@ -5329,87 +5408,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T15:30:56+01:00"
-      }
-    },
-    {
-      "id": "f0c1dcc5d346",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/7P5oAK/goteborg-satsade-pa-solceller-hotas-av-miljonsmall",
-      "guid": "https://www.aftonbladet.se/nyheter/a/7P5oAK/goteborg-satsade-pa-solceller-hotas-av-miljonsmall?utm_medium=rss",
-      "published_at": "2026-12-22T15:15:00+01:00",
-      "fetched_at": "2026-12-22T15:30:49+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/8a0b6499-bf0f-3774-8a4c-dd597a4fdf7f?format=auto&s=1898a07730af3eee7f757f211ac58c548500db1e&w=1000",
-      "sv": {
-        "title": "Bostadsrättsförening satsade på solceller – hotas av miljonsmäll",
-        "summary": "Grannar i Göteborg måste köpa loss kablar",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Housing association invested in solar cells – faces million-krona blow",
-        "summary": "Neighbours in Göteborg must buy out cables"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T15:30:56+01:00"
-      }
-    },
-    {
-      "id": "3352b11e2785",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/trycket-stiger-i-amerikanska-butiker-infor-julen",
-      "guid": "acbeb48d-dff9-4144-9d44-1e46968907ce",
-      "published_at": "2026-12-22T15:12:01+01:00",
-      "fetched_at": "2026-12-22T15:15:44+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/df261d19-cce5-45b2-b8e1-542fae8dad8f.jpeg?width=600",
-      "sv": {
-        "title": "Trycket stiger i amerikanska butiker inför julen",
-        "summary": "Jämförbar försäljning i den amerikanska detaljhandeln steg 11,6 procent under vecka 51, som avslutades den 19 december, jämfört med motsvarande vecka ett år tidigare. Det visar Johnson Redbooks index.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Pressure builds on US shops ahead of Christmas",
-        "summary": "Comparable sales in US retail rose 11.6 percent in week 51, which ended on 19 December, compared with the same week a year earlier. This is shown by the Johnson Redbooks index."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T15:15:50+01:00"
-      }
-    },
-    {
-      "id": "5cc94c6a4cd8",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/wall-street-vantas-rekylera-ned-nvidia-pressas",
-      "guid": "26efe6fb-2ab6-48d7-a32f-46be96cf502e",
-      "published_at": "2026-12-22T15:07:35+01:00",
-      "fetched_at": "2026-12-22T15:15:44+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/6367b234-2dec-4af3-9d99-ba848683cbd7.jpeg?width=600",
-      "sv": {
-        "title": "Wall Street väntas rekylera ned – Nvidia pressas",
-        "summary": "USA-börserna ser ut att inleda tisdagen på lägre nivåer efter att halvledarrelaterade aktier gått svagt i både Asien och Europa sedan den amerikanska kongressen röstat för att begränsa Kinas tillgång till avancerade AI-chip och utrustning för halvledartillverkning, ett beslut som har kritiserats…",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Wall Street set to dip – Nvidia under pressure",
-        "summary": "US stock exchanges look set to open Tuesday at lower levels after semiconductor-related shares weakened in both Asia and Europe since the US Congress voted to restrict China's access to advanced AI chips and semiconductor manufacturing equipment, a decision that has been criticised…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T15:15:50+01:00"
       }
     }
   ]
