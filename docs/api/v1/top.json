@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:45:57+01:00",
+  "generated_at": "2026-12-22T19:01:12+01:00",
   "count": 30,
   "stories": [
     {
@@ -1613,6 +1613,82 @@
       ]
     },
     {
+      "id": "1847825c12fb",
+      "source_count": 3,
+      "sources": [
+        "di",
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-22T18:52:26+01:00",
+      "last_published_at": "2026-12-22T18:58:22+01:00",
+      "lead": {
+        "id": "1847825c12fb",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/nibes-vd-gerteric-lindquist-ar-dod",
+        "guid": "383b1a48-ec54-43d9-a4c3-fce8f5fe4bea",
+        "published_at": "2026-12-22T18:52:26+01:00",
+        "fetched_at": "2026-12-22T19:00:59+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/e1f4bdfa-5db6-4299-8585-7f4f98c113f7.jpeg?width=600",
+        "sv": {
+          "title": "Nibes vd Gerteric Lindquist är död",
+          "summary": "Gerteric Lindquist, vd för Nibe i mer än 40 år, har hastigt avlidit. Det meddelar bolaget under tisdagskvällen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Nibe's CEO Gerteric Lindquist has died",
+          "summary": "Gerteric Lindquist, CEO of Nibe for more than 40 years, has died suddenly. The company announced this on Tuesday evening."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-22T19:01:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6f0a0a76f892",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3934b153-658d-4be7-ba47-43368098252c",
+          "published_at": "2026-12-22T18:58:22+01:00",
+          "sv": {
+            "title": "Gerteric Lindquist är död"
+          },
+          "en": {
+            "title": "Gerteric Lindquist has died"
+          }
+        },
+        {
+          "id": "ca230654a635",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81464",
+          "published_at": "2026-12-22T18:57:54+01:00",
+          "sv": {
+            "title": "Börsnoterade Nibes vd död"
+          },
+          "en": {
+            "title": "Listed Nibe's CEO dead"
+          }
+        },
+        {
+          "id": "1847825c12fb",
+          "source": "di",
+          "url": "https://www.di.se/live/nibes-vd-gerteric-lindquist-ar-dod",
+          "published_at": "2026-12-22T18:52:26+01:00",
+          "sv": {
+            "title": "Nibes vd Gerteric Lindquist är död"
+          },
+          "en": {
+            "title": "Nibe's CEO Gerteric Lindquist has died"
+          }
+        }
+      ]
+    },
+    {
       "id": "8bb8229acedc",
       "source_count": 3,
       "sources": [
@@ -2756,69 +2832,6 @@
           },
           "en": {
             "title": "Gotland ferry traffic after 2035 – here are the Transport Administration's two proposals"
-          }
-        }
-      ]
-    },
-    {
-      "id": "42bf6f02b646",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-22T14:31:55+01:00",
-      "last_published_at": "2026-12-22T14:35:59+01:00",
-      "lead": {
-        "id": "42bf6f02b646",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/bkzwd3/israeliska-rader-mot-lager-och-bosattare",
-        "guid": "https://www.aftonbladet.se/nyheter/a/bkzwd3/israeliska-rader-mot-lager-och-bosattare?utm_medium=rss",
-        "published_at": "2026-12-22T14:31:55+01:00",
-        "fetched_at": "2026-12-22T14:45:56+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/44baa889-65d0-3b2c-89ca-12da6f49b583?format=auto&s=028edbad72fb3376e6cea88f06858575cd7c521b&w=1000",
-        "sv": {
-          "title": "Israeliska räder mot läger – och bosättare",
-          "summary": "Israeliska styrkor har gjort flera gripanden under en räd mot ett palestinskt flyktingläger på den…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Israeli raids on camp – and settlers",
-          "summary": "Israeli forces have made several arrests during a raid on a Palestinian refugee camp in the…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-22T14:46:01+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "79b76f9dba0c",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/israeliska-rader-mot-lager-och-bosattare",
-          "published_at": "2026-12-22T14:35:59+01:00",
-          "sv": {
-            "title": "Israeliska räder mot läger – och bosättare"
-          },
-          "en": {
-            "title": "Israeli raids on camp – and settlers"
-          }
-        },
-        {
-          "id": "42bf6f02b646",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/bkzwd3/israeliska-rader-mot-lager-och-bosattare",
-          "published_at": "2026-12-22T14:31:55+01:00",
-          "sv": {
-            "title": "Israeliska räder mot läger – och bosättare"
-          },
-          "en": {
-            "title": "Israeli raids on camp – and settlers"
           }
         }
       ]
