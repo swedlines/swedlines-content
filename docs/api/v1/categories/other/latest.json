@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T20:15:44+01:00",
+  "generated_at": "2026-12-23T21:01:10+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7e5a93d52a1d",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/sverige/23-december-har-ar-dagens-nyheter",
+      "guid": "https://www.dn.se/sverige/23-december-har-ar-dagens-nyheter/",
+      "published_at": "2026-12-23T20:48:59+01:00",
+      "fetched_at": "2026-12-23T21:00:56+01:00",
+      "category": "other",
+      "sv": {
+        "title": "23 december: Här är dagens nyheter",
+        "summary": "Finland har skjutit ned misstänkt drönare, man häktad för sabotage och Clint Eastwood är död – här är nyheterna du inte får missa från dagen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "23 December: Here are today's news",
+        "summary": "Finland has shot down a suspected drone, a man has been remanded in custody for sabotage and Clint Eastwood is dead – here are the news stories you must not miss from today."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T21:01:08+01:00"
+      }
+    },
     {
       "id": "33e3242a9bd6",
       "schema_version": 1,
@@ -5513,30 +5539,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T12:52:53+01:00"
-      }
-    },
-    {
-      "id": "799244d2d25d",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/julen-en-paminnelse-om-interreligios-harmoni",
-      "guid": "4fe145d6-6b37-41ca-9703-3fbf1a0b9be8",
-      "published_at": "2026-12-15T09:30:00+01:00",
-      "fetched_at": "2026-12-15T09:31:08+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/01360051-12da-4d98-8231-421f3b429a06.jpeg?width=600",
-      "sv": {
-        "title": "Julen – en påminnelse om interreligiös harmoni"
-      },
-      "en": {
-        "title": "Christmas – a reminder of interreligious harmony"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T12:46:19+01:00"
       }
     }
   ]
