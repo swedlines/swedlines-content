@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-23T10:45:49+01:00",
+  "generated_at": "2026-12-23T11:45:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d3725b7af15f",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4QjhQEraPeC08aNC0MjX1/dolph-lundgren-om-clint-eastwood-en-stor-foerebild",
+      "guid": "4QjhQEraPeC08aNC0MjX1",
+      "published_at": "2026-12-23T11:17:40+01:00",
+      "fetched_at": "2026-12-23T11:45:37+01:00",
+      "category": "culture",
+      "feed_categories": [
+        "Nyhetsmorgon"
+      ],
+      "sv": {
+        "title": "Dolph Lundgren om Clint Eastwood: ”En stor förebild”",
+        "summary": "Beskrivs som blyg • Tränade på gym i Stockholm",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Dolph Lundgren on Clint Eastwood: \"A great role model\"",
+        "summary": "Described as shy • Trained at a gym in Stockholm"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T11:45:44+01:00"
+      }
+    },
     {
       "id": "0f3ba66333f4",
       "schema_version": 1,
@@ -5753,35 +5782,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-15T12:47:57+01:00"
-      }
-    },
-    {
-      "id": "c21c4af76099",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/4vyIiyUHHocnVl6Kg5Uv5V/sa-ser-de-nya-eurosedlarna-se-ut",
-      "guid": "4vyIiyUHHocnVl6Kg5Uv5V",
-      "published_at": "2026-12-14T21:21:21+01:00",
-      "fetched_at": "2026-12-14T21:31:20+01:00",
-      "category": "economy",
-      "feed_categories": [
-        "Utrikesnyheter"
-      ],
-      "sv": {
-        "title": "Så ser de nya eurosedlarna se ut",
-        "summary": "För första gången sedan euron infördes som kontant valuta 2002 får sedlarna helt nya motiv. På måndagen presenterade ECB det vinnande designförslaget. På sedlarnas framsidor avbildas europeiska fågelarter och vattenlandskap, från bergskällor till öppet hav.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "This is what the new euro banknotes look like",
-        "summary": "For the first time since the euro was introduced as cash currency in 2002, the banknotes get entirely new designs. On Monday the ECB presented the winning design proposal. The front sides depict European bird species and waterscapes, from mountain springs to the open sea."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-15T12:48:18+01:00"
       }
     }
   ]

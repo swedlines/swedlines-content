@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-23T11:15:51+01:00",
+  "generated_at": "2026-12-23T11:45:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c193533d3aa7",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/ytterligare-en-haktad-efter-tyresoran",
+      "guid": "3f271c7c-cb3c-49d3-b00c-4ec89f844f13",
+      "published_at": "2026-12-23T11:42:53+01:00",
+      "fetched_at": "2026-12-23T11:45:39+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/a8f9c592-7e47-4017-84dd-73e642cd700d.jpg?width=600",
+      "sv": {
+        "title": "Ytterligare en häktad efter Tyresörån",
+        "summary": "Ytterligare en man har häktats efter kryptorånet i Tyresö förra veckan.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Another man remanded in custody after Tyresö crypto robbery",
+        "summary": "Another man has been remanded in custody following last week's crypto robbery in Tyresö."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T11:45:44+01:00"
+      }
+    },
     {
       "id": "fac9d7d154a0",
       "schema_version": 1,
@@ -5439,32 +5466,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-20T05:00:56+01:00"
-      }
-    },
-    {
-      "id": "7267d02581ec",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29023f5f-8f30-4df1-8fe3-6c97c69b0dd5",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=29023f5f-8f30-4df1-8fe3-6c97c69b0dd5",
-      "published_at": "2026-12-20T04:03:01+01:00",
-      "fetched_at": "2026-12-20T04:15:36+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Jätteslagsmål i Göteborg",
-        "summary": "Flera till sjukhus",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Huge brawl in Göteborg",
-        "summary": "Several taken to hospital"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-20T04:15:40+01:00"
       }
     }
   ]
