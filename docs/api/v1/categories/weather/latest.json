@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-22T23:00:55+01:00",
+  "generated_at": "2026-12-23T10:15:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "175434b05f09",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/j3z1on/deppiga-beskedet-drar-ner-julstamningen",
+      "guid": "https://www.aftonbladet.se/nyheter/a/j3z1on/deppiga-beskedet-drar-ner-julstamningen?utm_medium=rss",
+      "published_at": "2026-12-23T10:08:44+01:00",
+      "fetched_at": "2026-12-23T10:15:35+01:00",
+      "category": "weather",
+      "image_url": "https://akamai.vgc.no/v2/images/a8ee12cd-6ba0-3235-8208-905f46e94cdb?format=auto&s=e177cf5441f86e3b88af3acf4d47e23d51e09a50&w=1000",
+      "sv": {
+        "title": "Deppiga beskedet: ”Drar ner julstämningen”",
+        "summary": "Meteorologens väderdom: ”Får vänta”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Gloomy news: \"Dampens the Christmas spirit\"",
+        "summary": "Meteorologist's weather verdict: \"Have to wait\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T10:15:40+01:00"
+      }
+    },
     {
       "id": "51c07eee4b75",
       "schema_version": 1,
@@ -5371,32 +5398,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-18T20:15:50+01:00"
-      }
-    },
-    {
-      "id": "71a28b8a7699",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9345559",
-      "guid": "rss:sr.se/article/9345559",
-      "published_at": "2026-11-18T18:30:00+01:00",
-      "fetched_at": "2026-11-18T18:45:40+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Ishalka i norra Sverige – kan bli struligt i trafiken",
-        "summary": "SMHI har utfärdat en gul varning för ishalka längs Västerbottens och Norrbottens kust, där trafiken kan påverkas under onsdagsnatten och torsdagsmorgonen. Snö väntas övergå i regn med risk för underkylt regn som fryser på vägarna.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Icy roads in northern Sweden – could make traffic tricky",
-        "summary": "SMHI has issued a yellow warning for icy roads along the coasts of Västerbotten and Norrbotten, where traffic may be affected during Wednesday night and Thursday morning. Snow is expected to turn into rain with a risk of freezing rain that freezes on the roads."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-18T18:45:55+01:00"
       }
     }
   ]
