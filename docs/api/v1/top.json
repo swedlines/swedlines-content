@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T11:15:51+01:00",
-  "count": 23,
+  "generated_at": "2026-12-23T11:31:01+01:00",
+  "count": 22,
   "stories": [
     {
       "id": "1169de586fc5",
@@ -768,6 +768,81 @@
       ]
     },
     {
+      "id": "1b7999d67623",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-23T08:29:52+01:00",
+      "last_published_at": "2026-12-23T11:21:01+01:00",
+      "lead": {
+        "id": "1b7999d67623",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/varlden/ryska-attacken-fore-vapenvilan-10-doda",
+        "guid": "https://www.expressen.se/nyheter/varlden/ryska-attacken-fore-vapenvilan-10-doda/",
+        "published_at": "2026-12-23T08:29:52+01:00",
+        "fetched_at": "2026-12-23T08:45:39+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Ryska attacken före vapenvilan – 10 döda",
+          "summary": "Julvapenvilan mellan Ryssland och Ukraina inleds natten mot julafton. I natt angrep Ryssland flera ukrainska städer med drönare och robotar. Tio personer har dött hittills, rapporterar BBC.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Russian attack before ceasefire – 10 dead",
+          "summary": "The Christmas ceasefire between Russia and Ukraine begins on the night before Christmas Eve. Overnight, Russia attacked several Ukrainian cities with drones and missiles. Ten people have died so far, BBC reports."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-23T08:45:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b0766941d1a3",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/dodliga-ryska-bombningar-infor-vapenvilan",
+          "published_at": "2026-12-23T11:21:01+01:00",
+          "sv": {
+            "title": "Dödliga ryska bombningar inför vapenvilan"
+          },
+          "en": {
+            "title": "Deadly Russian bombings ahead of ceasefire"
+          }
+        },
+        {
+          "id": "ea76d2b33089",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/dodliga-ryska-bombningar-infor-vapenvilan",
+          "published_at": "2026-12-23T10:33:42+01:00",
+          "sv": {
+            "title": "Dödliga ryska bombningar inför vapenvilan"
+          },
+          "en": {
+            "title": "Deadly Russian bombings ahead of the ceasefire"
+          }
+        },
+        {
+          "id": "1b7999d67623",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/ryska-attacken-fore-vapenvilan-10-doda",
+          "published_at": "2026-12-23T08:29:52+01:00",
+          "sv": {
+            "title": "Ryska attacken före vapenvilan – 10 döda"
+          },
+          "en": {
+            "title": "Russian attack before ceasefire – 10 dead"
+          }
+        }
+      ]
+    },
+    {
       "id": "ede967ecbeaa",
       "source_count": 3,
       "sources": [
@@ -1217,68 +1292,6 @@
           },
           "en": {
             "title": "How crypto heists have changed – more sophisticated"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1b7999d67623",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-23T08:29:52+01:00",
-      "last_published_at": "2026-12-23T10:33:42+01:00",
-      "lead": {
-        "id": "1b7999d67623",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/varlden/ryska-attacken-fore-vapenvilan-10-doda",
-        "guid": "https://www.expressen.se/nyheter/varlden/ryska-attacken-fore-vapenvilan-10-doda/",
-        "published_at": "2026-12-23T08:29:52+01:00",
-        "fetched_at": "2026-12-23T08:45:39+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Ryska attacken före vapenvilan – 10 döda",
-          "summary": "Julvapenvilan mellan Ryssland och Ukraina inleds natten mot julafton. I natt angrep Ryssland flera ukrainska städer med drönare och robotar. Tio personer har dött hittills, rapporterar BBC.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Russian attack before ceasefire – 10 dead",
-          "summary": "The Christmas ceasefire between Russia and Ukraine begins on the night before Christmas Eve. Overnight, Russia attacked several Ukrainian cities with drones and missiles. Ten people have died so far, BBC reports."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-23T08:45:46+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ea76d2b33089",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/dodliga-ryska-bombningar-infor-vapenvilan",
-          "published_at": "2026-12-23T10:33:42+01:00",
-          "sv": {
-            "title": "Dödliga ryska bombningar inför vapenvilan"
-          },
-          "en": {
-            "title": "Deadly Russian bombings ahead of the ceasefire"
-          }
-        },
-        {
-          "id": "1b7999d67623",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/ryska-attacken-fore-vapenvilan-10-doda",
-          "published_at": "2026-12-23T08:29:52+01:00",
-          "sv": {
-            "title": "Ryska attacken före vapenvilan – 10 döda"
-          },
-          "en": {
-            "title": "Russian attack before ceasefire – 10 dead"
           }
         }
       ]
@@ -1776,69 +1789,6 @@
           },
           "en": {
             "title": "Some 30 workers trapped in mine"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0d4395ec0b0d",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-22T16:39:03+01:00",
-      "last_published_at": "2026-12-22T23:21:46+01:00",
-      "lead": {
-        "id": "0d4395ec0b0d",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/nord-pool-efter-elprischocken-perfekt-storm",
-        "guid": "467fedc8-91dd-4be6-99cf-d81cc0c3366d",
-        "published_at": "2026-12-22T16:39:03+01:00",
-        "fetched_at": "2026-12-22T16:45:44+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/f9709087-7756-4321-abdd-794df1efbdfd.jpeg?width=600",
-        "sv": {
-          "title": "Nord Pool efter elprischocken: ”Perfekt storm”",
-          "summary": "En perfekt storm av samverkande faktorer ligger bakom elprischocken. Den enskilt största boven i dramat är den dyra gaskraften, som ofta sätter elpriset. Detta även i södra Sverige där gaskraft lyser med sin frånvaro. Det säger Tom Darell, vd för elbörsen Nord Pool.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Nord Pool after the electricity price shock: \"Perfect storm\"",
-          "summary": "A perfect storm of interacting factors lies behind the electricity price shock. The single biggest culprit in the drama is expensive gas power, which often sets the electricity price. This also applies in southern Sweden, where gas power is conspicuously absent. Says Tom Darell, CEO of the electricity exchange Nord Pool."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-22T16:45:51+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "7850c33585f5",
-          "source": "expressen",
-          "url": "https://www.expressen.se/ekonomi/elborsens-vd-om-hoga-priserna-perfekt-storm",
-          "published_at": "2026-12-22T23:21:46+01:00",
-          "sv": {
-            "title": "Elbörsens vd om höga priserna: ”Perfekt storm”"
-          },
-          "en": {
-            "title": "Power exchange CEO on high prices: \"Perfect storm\""
-          }
-        },
-        {
-          "id": "0d4395ec0b0d",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/nord-pool-efter-elprischocken-perfekt-storm",
-          "published_at": "2026-12-22T16:39:03+01:00",
-          "sv": {
-            "title": "Nord Pool efter elprischocken: ”Perfekt storm”"
-          },
-          "en": {
-            "title": "Nord Pool after the electricity price shock: \"Perfect storm\""
           }
         }
       ]
