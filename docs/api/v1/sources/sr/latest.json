@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T12:01:23+01:00",
+  "generated_at": "2026-12-23T12:31:10+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a58e05259889",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9370892",
+      "guid": "rss:sr.se/article/9370892",
+      "published_at": "2026-12-23T12:28:00+01:00",
+      "fetched_at": "2026-12-23T12:30:53+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Finland har skjutit ner drönare över Österbotten",
+        "summary": "Finlands flygvapen har skjutit ner en drönare i norra Österbotten strax före klockan ett. Det skriver Helsingin Sanomat. Österbotten ligger vid Finlands västra kust mot Bottenviken.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Finland has shot down drone over Ostrobothnia",
+        "summary": "The Finnish Air Force has shot down a drone in northern Ostrobothnia shortly before one o'clock. Helsingin Sanomat reports. Ostrobothnia lies on Finland's western coast facing the Gulf of Bothnia."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T12:31:04+01:00"
+      }
+    },
     {
       "id": "233fe71fa593",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T06:01:10+01:00"
-      }
-    },
-    {
-      "id": "7de743ec946c",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9366425",
-      "guid": "rss:sr.se/article/9366425",
-      "published_at": "2026-12-17T03:00:00+01:00",
-      "fetched_at": "2026-12-17T03:30:40+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Vårdfack går ihop och kräver sänkt arbetstid",
-        "summary": "I avtalsrörelsen går nu facken för sjuksköterskor och undersköterskor, Vårdförbundet och Kommunal, fram med ett gemensamt krav om sänkt arbetstid för alla som jobbar oregelbundet på kvällar, nätter och helger i vård och omsorg.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Health care unions join forces and demand shorter working hours",
-        "summary": "In the current wage negotiations, the unions for nurses and nursing assistants, Vårdförbundet and Kommunal, are putting forward a joint demand for shorter working hours for all who work irregular evenings, nights and weekends in health care and elder care."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T03:30:47+01:00"
       }
     }
   ]
