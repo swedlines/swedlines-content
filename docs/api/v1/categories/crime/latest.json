@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-22T21:15:53+01:00",
+  "generated_at": "2026-12-23T06:30:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "be8782692790",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/julaftonsmordaren-i-gummimask",
+      "guid": "5cf66160-103c-4010-86ee-8094a4c88c0e",
+      "published_at": "2026-12-23T06:30:00+01:00",
+      "fetched_at": "2026-12-23T06:30:46+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Julaftonsmördaren i gummimask",
+        "summary": "En familj går hemåt på Battersea Church Road i London. Det är julafton 2019. Den tvåårige sonen håller i en julklapp. Då dyker en man i gummimask upp och skjuter. Londons alla kameror fångar mördarens flykt till gömstället några kvarter bort.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "The Christmas Eve killer in a rubber mask",
+        "summary": "A family walks home on Battersea Church Road in London. It is Christmas Eve 2019. The two-year-old son is holding a Christmas present. Then a man in a rubber mask appears and shoots. London's cameras capture the killer's escape to a hideout a few blocks away."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T06:30:52+01:00"
+      }
+    },
     {
       "id": "7f4bcb67aa64",
       "schema_version": 1,
@@ -5450,32 +5476,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T18:30:56+01:00"
-      }
-    },
-    {
-      "id": "b974bcbff8e4",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9368657",
-      "guid": "rss:sr.se/article/9368657",
-      "published_at": "2026-12-19T17:12:00+01:00",
-      "fetched_at": "2026-12-19T17:15:36+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Varningen efter kryptorån: ”Kontakta polisen omedelbart”",
-        "summary": "Polisen varnar personer vars uppgifter finns på läckta listor kopplade till kryptovalutor, något som SVT Nyheter var först med att rapportera om. Det har varit flera misstänkta rån och rånförsök på kort tid i Sverige.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Warning after crypto robbery: \"Contact the police immediately\"",
-        "summary": "Police are warning people whose details appear on leaked lists linked to cryptocurrencies, something SVT Nyheter was first to report. There have been several suspected robberies and attempted robberies in a short time in Sweden."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T17:15:47+01:00"
       }
     }
   ]

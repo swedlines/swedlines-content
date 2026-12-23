@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T06:15:55+01:00",
+  "generated_at": "2026-12-23T06:30:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7f2177ca6bc9",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/kungligt/grattis-silvia-83-sa-firas-drottningen",
+      "guid": "https://www.expressen.se/nyheter/kungligt/grattis-silvia-83-sa-firas-drottningen/",
+      "published_at": "2026-12-23T06:16:18+01:00",
+      "fetched_at": "2026-12-23T06:30:44+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Grattis Silvia, 83 – så firas drottningen",
+        "summary": "Grattis Silvia! I dag fyller drottningen 83 år. Men den viktigaste presenten har hon redan fått.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Happy birthday Silvia, 83 – this is how the queen is celebrated",
+        "summary": "Happy birthday Silvia! Today the queen turns 83. But she has already received the most important present."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T06:30:52+01:00"
+      }
+    },
     {
       "id": "aff3e8495541",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T11:01:18+01:00"
-      }
-    },
-    {
-      "id": "9c5ef59b057b",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/investeringen-som-kapar-elkostnaden-med-20-000-kronor",
-      "guid": "https://www.expressen.se/nyheter/sverige/investeringen-som-kapar-elkostnaden-med-20-000-kronor/",
-      "published_at": "2026-12-19T10:29:02+01:00",
-      "fetched_at": "2026-12-19T10:31:09+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Investeringen som kapar elkostnaden med 20 000 kronor",
-        "summary": "Bergvärme är en dyr investering men kapar elkostnaden med omkring 20 000 kronor per år jämfört med direktverkande el. Den gör åtgärden till den mest effektiva för att minska elkostnaden för en villa som är 150 kvadratmeter eller större.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "The investment that cuts electricity costs by SEK 20,000",
-        "summary": "Ground-source heat pumps are an expensive investment but cut electricity costs by around SEK 20,000 per year compared with direct electric heating. This makes the measure the most effective way to reduce electricity costs for a villa of 150 square metres or larger."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T10:31:14+01:00"
       }
     }
   ]
