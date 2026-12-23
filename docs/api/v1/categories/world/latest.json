@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T06:30:55+01:00",
+  "generated_at": "2026-12-23T06:45:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "06b3d5f19722",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/trumps-varning-till-iran-borde-skota-sig",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/trumps-varning-till-iran-borde-skota-sig",
+      "published_at": "2026-12-23T06:35:08+01:00",
+      "fetched_at": "2026-12-23T06:45:41+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Hotar med fyra ord",
+        "summary": "Trumps känga i natt – landet pekas ut efter attacken",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Threatens with four words",
+        "summary": "Trump's jab overnight – country singled out after the attack"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T06:45:47+01:00"
+      }
+    },
     {
       "id": "9f9cc0241336",
       "schema_version": 1,
@@ -485,6 +511,35 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T01:00:58+01:00"
+      }
+    },
+    {
+      "id": "7184485152e0",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/tt-261223-moiran1-3ce323cc/usa-inga-omedelbara-planer-pa-ny-iranattack",
+      "guid": "tt-261223-moiran1-3ce323cc",
+      "published_at": "2026-12-23T00:53:22+01:00",
+      "fetched_at": "2026-12-23T06:45:42+01:00",
+      "category": "world",
+      "feed_categories": [
+        "Gadi Eisenkot"
+      ],
+      "sv": {
+        "title": "Trumps besked efter mötet: Inga omedelbara planer på ny attack",
+        "summary": "De två ledarna har under tisdagen träffats på Trumps residens Mar-a-Lago i Florida. Det är första gången de möter varandra sedan Eisenkot tillträdde som israelisk premiärminister tidigare i december.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Trump's message after meeting: No immediate plans for new attack",
+        "summary": "The two leaders met on Tuesday at Trump's residence Mar-a-Lago in Florida. It is the first time they have met since Eisenkot took office as Israeli prime minister earlier in December."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T06:45:47+01:00"
       }
     },
     {
@@ -5264,58 +5319,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T10:30:58+01:00"
-      }
-    },
-    {
-      "id": "ee42414275ca",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9368663",
-      "guid": "rss:sr.se/article/9368663",
-      "published_at": "2026-12-21T10:06:00+01:00",
-      "fetched_at": "2026-12-21T10:15:48+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Björn hjälper till när Nepal bygger nytt efter katastrofen",
-        "summary": "Nepal står inför den enorma uppgiften att bygga upp hem, skolor och samhällsviktig infrastruktur efter den dödliga katastrofen då lera och bråte slet med sig allt som kom i dess väg.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Björn helps as Nepal rebuilds after the disaster",
-        "summary": "Nepal faces the enormous task of rebuilding homes, schools and essential infrastructure after the deadly disaster in which mud and debris swept away everything in its path."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T10:15:57+01:00"
-      }
-    },
-    {
-      "id": "cb7efbb768b7",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/varlden/stormen-slar-till-mot-semesteron-badgaster-varnas",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/stormen-slar-till-mot-semesteron-badgaster-varnas",
-      "published_at": "2026-12-21T09:15:57+01:00",
-      "fetched_at": "2026-12-21T09:31:00+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Larmet på semesterön",
-        "summary": "Spanska myndigheternas strandvarning efter bilderna: Håll er borta",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Alarm on the holiday island",
-        "summary": "Spanish authorities' beach warning after the pictures: Stay away"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T09:31:06+01:00"
       }
     }
   ]
