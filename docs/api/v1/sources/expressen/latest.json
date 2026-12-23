@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T08:01:12+01:00",
+  "generated_at": "2026-12-23T08:15:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2a0d2f9d468c",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7652b799-7e47-4c43-bd1b-db7f6f5f380e",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7652b799-7e47-4c43-bd1b-db7f6f5f380e",
+      "published_at": "2026-12-23T08:09:06+01:00",
+      "fetched_at": "2026-12-23T08:15:41+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Stopp på E20",
+        "summary": "Bil har tappat sitt släp",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Stoppage on E20",
+        "summary": "Car has lost its trailer"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T08:15:49+01:00"
+      }
+    },
     {
       "id": "80aa14e7e233",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T13:15:52+01:00"
-      }
-    },
-    {
-      "id": "cb34e383872c",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/clinton-putin-har--hemlig-hallhake--pa-donald-trump",
-      "guid": "https://www.expressen.se/nyheter/varlden/clinton-putin-har--hemlig-hallhake--pa-donald-trump/",
-      "published_at": "2026-12-19T12:12:51+01:00",
-      "fetched_at": "2026-12-19T12:15:39+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Clinton: Putin har hemlig hållhake på Donald Trump",
-        "summary": "Hillary Clinton tror att Putin har utpressningsmaterial mot Trump – vilket skulle förklara den amerikanske presidentens undfallenhet mot sin ryske motsvarighet. – Jag tror att Putin har komprometterat honom, säger hon i podden ”The Long Game”.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Clinton: Putin has secret hold over Donald Trump",
-        "summary": "Hillary Clinton believes Putin has blackmail material on Trump – which would explain the US president's deference towards his Russian counterpart. – I believe Putin has compromised him, she says on the podcast \"The Long Game\"."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T12:15:46+01:00"
       }
     }
   ]
