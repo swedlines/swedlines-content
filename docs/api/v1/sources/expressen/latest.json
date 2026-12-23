@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T13:45:51+01:00",
+  "generated_at": "2026-12-23T14:01:23+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4171c1b056ec",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/krim/goran-mordades-nu-kommer-domen",
+      "guid": "https://www.expressen.se/nyheter/krim/goran-mordades-nu-kommer-domen/",
+      "published_at": "2026-12-23T13:44:51+01:00",
+      "fetched_at": "2026-12-23T14:01:11+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Göran mördades – nu kommer domen",
+        "summary": "Göran Gotthold mördades på sin gård Bälinge utanför Luleå i slutet av november förra året. Nu kommer domen mot den man och kvinna som hyrde bostad av Göran och misstänks för dådet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Göran was murdered – now the verdict is coming",
+        "summary": "Göran Gotthold was murdered at his farm Bälinge outside Luleå at the end of November last year. Now comes the verdict against the man and woman who rented housing from Göran and are suspected of the act."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T14:01:18+01:00"
+      }
+    },
     {
       "id": "c5b9a4e9d79d",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-20T04:01:07+01:00"
-      }
-    },
-    {
-      "id": "48aba8cd11aa",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/forre-ministern-avgar-efter-romansanklagelser-med-studenter",
-      "guid": "https://www.expressen.se/nyheter/varlden/forre-ministern-avgar-efter-romansanklagelser-med-studenter/",
-      "published_at": "2026-12-20T00:19:48+01:00",
-      "fetched_at": "2026-12-20T00:30:52+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Förre ministern avgår efter romansanklagelser med studenter",
-        "summary": "Chris Smith, kansler vid University of Cambridge, lämnar sin post tillfälligt efter anklagelser om sexuellt olämpligt beteende mot studenter. Han tillbakavisar anklagelserna – och riktar hård kritik mot universitetsledningen, rapporterar The Guardian.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Former minister resigns after romance allegations involving students",
-        "summary": "Chris Smith, chancellor of the University of Cambridge, is temporarily stepping down from his post after allegations of sexually inappropriate behaviour towards students. He denies the allegations – and directs harsh criticism at the university leadership, reports The Guardian."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-20T00:30:56+01:00"
       }
     }
   ]

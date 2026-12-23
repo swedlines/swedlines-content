@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:45:51+01:00",
+  "generated_at": "2026-12-23T14:01:23+01:00",
   "count": 30,
   "stories": [
     {
@@ -1019,6 +1019,81 @@
       ]
     },
     {
+      "id": "fd4bf1f3d4e7",
+      "source_count": 3,
+      "sources": [
+        "svt",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-23T12:55:49+01:00",
+      "last_published_at": "2026-12-23T13:57:26+01:00",
+      "lead": {
+        "id": "fd4bf1f3d4e7",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/vastmanland/kvinna-doms-till-16-ars-fangelse-for-knivmord-i-kungsor",
+        "guid": "https://www.svt.se/nyheter/lokalt/vastmanland/kvinna-doms-till-16-ars-fangelse-for-knivmord-i-kungsor",
+        "published_at": "2026-12-23T12:55:49+01:00",
+        "fetched_at": "2026-12-23T13:15:37+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Kvinna döms till 16 års fängelse för knivmord i Kungsör",
+          "summary": "En kvinna i 40-årsåldern stod åtalad för att ha huggit ihjäl en man i en lägenhet i Kungsör. Nu döms kvinnan till 16 års fängelse för mord.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Woman sentenced to 16 years in prison for knife murder in Kungsör",
+          "summary": "A woman in her 40s was charged with stabbing a man to death in an apartment in Kungsör. The woman has now been convicted of murder and sentenced to 16 years in prison."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-23T13:15:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "62401cda4c5f",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/kvinna-doms-till-fangelse-for-knivmord",
+          "published_at": "2026-12-23T13:57:26+01:00",
+          "sv": {
+            "title": "Kvinna döms till fängelse för knivmord"
+          },
+          "en": {
+            "title": "Woman sentenced to prison for knife murder"
+          }
+        },
+        {
+          "id": "4f55fb7ac327",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/g30Ga0/kvinna-doms-till-fangelse-for-knivmord",
+          "published_at": "2026-12-23T13:47:59+01:00",
+          "sv": {
+            "title": "Kvinna döms till fängelse för knivmord"
+          },
+          "en": {
+            "title": "Woman sentenced to prison for knife murder"
+          }
+        },
+        {
+          "id": "fd4bf1f3d4e7",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/kvinna-doms-till-16-ars-fangelse-for-knivmord-i-kungsor",
+          "published_at": "2026-12-23T12:55:49+01:00",
+          "sv": {
+            "title": "Kvinna döms till 16 års fängelse för knivmord i Kungsör"
+          },
+          "en": {
+            "title": "Woman sentenced to 16 years in prison for knife murder in Kungsör"
+          }
+        }
+      ]
+    },
+    {
       "id": "d4babf67b54f",
       "source_count": 3,
       "sources": [
@@ -1702,6 +1777,69 @@
           },
           "en": {
             "title": "Sun, beaches – and repression at Swedes' dream holiday destinations"
+          }
+        }
+      ]
+    },
+    {
+      "id": "540aefc5d75e",
+      "source_count": 2,
+      "sources": [
+        "dn",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-23T06:42:02+01:00",
+      "last_published_at": "2026-12-23T14:00:00+01:00",
+      "lead": {
+        "id": "540aefc5d75e",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/sport/ensam-mellan-afrika-och-antarktis-da-forsvann-masten",
+        "guid": "https://www.dn.se/sport/ensam-mellan-afrika-och-antarktis-da-forsvann-masten/",
+        "published_at": "2026-12-23T06:42:02+01:00",
+        "fetched_at": "2026-12-23T06:45:39+01:00",
+        "category": "other",
+        "image_url": "https://static.bonniernews.se/cfcdn-screen9/img/D/K/DK-MX7h2yKkrtOPuda2ihg_image/image.jpg?io=1&width=1000",
+        "sv": {
+          "title": "Ensam mellan Afrika och Antarktis – då försvann masten",
+          "summary": "Pär Nyman, 56, skulle ensamkappsegla runt jorden, utan gps och andra elektroniska hjälpmedel. Han startade tre dagar efter sina konkurrenter men seglade i kapp och förbi flera av dem. Sedan förlorade han masten i en storm, 1 850 kilometer sydost om Kapstaden. – Jag var i mitt rätta element.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Alone between Africa and Antarctica – then the mast disappeared",
+          "summary": "Pär Nyman, 56, was set to sail solo around the world, without GPS or other electronic aids. He started three days after his rivals but caught up with and passed several of them. Then he lost his mast in a storm, 1,850 kilometres south-east of Cape Town. – I was in my element."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-23T06:45:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "46db03417fd2",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/ensam-pa-segelbaten-mellan-afrika-och-antarktis-da-forsvann-masten",
+          "published_at": "2026-12-23T14:00:00+01:00",
+          "sv": {
+            "title": "Ensam på segelbåten mellan Afrika och Antarktis – då försvann masten"
+          },
+          "en": {
+            "title": "Alone on sailboat between Africa and Antarctica – then the mast disappeared"
+          }
+        },
+        {
+          "id": "540aefc5d75e",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/ensam-mellan-afrika-och-antarktis-da-forsvann-masten",
+          "published_at": "2026-12-23T06:42:02+01:00",
+          "sv": {
+            "title": "Ensam mellan Afrika och Antarktis – då försvann masten"
+          },
+          "en": {
+            "title": "Alone between Africa and Antarctica – then the mast disappeared"
           }
         }
       ]
@@ -2398,132 +2536,6 @@
           },
           "en": {
             "title": "That's when we're usually hungover – \"a bad fit\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "7d18ee02a81f",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-23T06:00:14+01:00",
-      "last_published_at": "2026-12-23T06:00:15+01:00",
-      "lead": {
-        "id": "7d18ee02a81f",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/nLwPzd/svenskarnas-jul-vid-natos-flank-har-varandra",
-        "guid": "https://www.aftonbladet.se/nyheter/a/nLwPzd/svenskarnas-jul-vid-natos-flank-har-varandra?utm_medium=rss",
-        "published_at": "2026-12-23T06:00:14+01:00",
-        "fetched_at": "2026-12-23T06:01:19+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/b35412b3-7c87-36a8-a2e3-c5a23d89b49e?format=auto&s=21657f2168541d5d28660343c35c1342fe71e092&w=1000",
-        "sv": {
-          "title": "Svenskarnas jul vid Natos flank: ”Har varandra”",
-          "summary": "Runt 100 svenska soldater har under julen i uppdrag att skydda Natos så kallade logistikhubb i Polen…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Swedes' Christmas at NATO's flank: \"They have each other\"",
-          "summary": "Around 100 Swedish soldiers are tasked with guarding NATO's so-called logistics hub in Poland over Christmas…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-23T06:01:29+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "886ffd96f027",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Pvy217/svenskarnas-jul-vid-natos-flank-har-varandra",
-          "published_at": "2026-12-23T06:00:15+01:00",
-          "sv": {
-            "title": "Svenskarnas jul vid Natos flank: ”Har varandra”"
-          },
-          "en": {
-            "title": "Swedes' Christmas at NATO's flank: \"They have each other\""
-          }
-        },
-        {
-          "id": "7d18ee02a81f",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLwPzd/svenskarnas-jul-vid-natos-flank-har-varandra",
-          "published_at": "2026-12-23T06:00:14+01:00",
-          "sv": {
-            "title": "Svenskarnas jul vid Natos flank: ”Har varandra”"
-          },
-          "en": {
-            "title": "Swedes' Christmas at NATO's flank: \"They have each other\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "977f868c42db",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "di"
-      ],
-      "first_published_at": "2026-12-23T05:08:47+01:00",
-      "last_published_at": "2026-12-23T05:21:44+01:00",
-      "lead": {
-        "id": "977f868c42db",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/4EzKpE/kallor-avancerade-nvidia-chip-i-iranska-dronare",
-        "guid": "https://www.aftonbladet.se/nyheter/a/4EzKpE/kallor-avancerade-nvidia-chip-i-iranska-dronare?utm_medium=rss",
-        "published_at": "2026-12-23T05:08:47+01:00",
-        "fetched_at": "2026-12-23T05:15:36+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/a454d7d2-71b0-383b-ace5-32e469c2e887?format=auto&s=fe870c3bb1f37e3649b824ed1c9e025edd1212ea&w=1000",
-        "sv": {
-          "title": "Källor: Avancerade Nvidia-chip i iranska drönare",
-          "summary": "Amerikansk underrättelsetjänst har hittat exportstoppade Nvidia-chip i iranska drönare, rapporterar…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Sources: Advanced Nvidia chips found in Iranian drones",
-          "summary": "American intelligence has found export-banned Nvidia chips in Iranian drones, reports…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-23T05:15:41+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6dd608292ea0",
-          "source": "di",
-          "url": "https://www.di.se/live/kallor-avancerade-nvidia-chip-i-iranska-dronare",
-          "published_at": "2026-12-23T05:21:44+01:00",
-          "sv": {
-            "title": "Källor: Avancerade Nvidia-chip i iranska drönare"
-          },
-          "en": {
-            "title": "Sources: Advanced Nvidia chips found in Iranian drones"
-          }
-        },
-        {
-          "id": "977f868c42db",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/4EzKpE/kallor-avancerade-nvidia-chip-i-iranska-dronare",
-          "published_at": "2026-12-23T05:08:47+01:00",
-          "sv": {
-            "title": "Källor: Avancerade Nvidia-chip i iranska drönare"
-          },
-          "en": {
-            "title": "Sources: Advanced Nvidia chips found in Iranian drones"
           }
         }
       ]
