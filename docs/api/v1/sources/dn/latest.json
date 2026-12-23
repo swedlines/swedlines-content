@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T00:15:59+01:00",
+  "generated_at": "2026-12-23T03:01:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "67b59f950661",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/kultur/clint-eastwood-ar-dod",
+      "guid": "https://www.dn.se/kultur/clint-eastwood-ar-dod/",
+      "published_at": "2026-12-23T02:56:10+01:00",
+      "fetched_at": "2026-12-23T03:00:52+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Clint Eastwood är död",
+        "summary": "Skådespelaren Clint Eastwood är död, rapporterar The New York Times. Han blev 96 år gammal.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Clint Eastwood is dead",
+        "summary": "Actor Clint Eastwood is dead, reports The New York Times. He was 96 years old."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T03:00:58+01:00"
+      }
+    },
     {
       "id": "2cabd86770a3",
       "schema_version": 1,
@@ -5370,33 +5396,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T20:15:55+01:00"
-      }
-    },
-    {
-      "id": "c8a1c7826b83",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/ekonomi/flaskhalsinkomster-sa-funkar-det",
-      "guid": "https://www.dn.se/ekonomi/flaskhalsinkomster-sa-funkar-det/",
-      "published_at": "2026-12-18T19:45:18+01:00",
-      "fetched_at": "2026-12-18T19:46:04+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/5f7f070a-d06d-4f85-af25-e9279e1577ac.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Flaskhalsinkomster – så funkar det",
-        "summary": "I höstas gick Svenska kraftnät ut med att de vill återföra delar av flaskhalsinkomsterna – som i år väntas uppgå till minst 30 miljarder – till de hårdast drabbade hushållen och företagen. Men hur uppstår egentligen flaskhalsinkomsterna och hur används de?",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Congestion income – how it works",
-        "summary": "Last autumn, Svenska kraftnät announced that it wants to return part of the congestion income – which this year is expected to amount to at least 30 billion – to the hardest-hit households and businesses. But how does congestion income actually arise, and how is it used?"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T19:46:12+01:00"
       }
     }
   ]
