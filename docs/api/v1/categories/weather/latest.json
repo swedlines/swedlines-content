@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T21:01:10+01:00",
+  "generated_at": "2026-12-23T22:01:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9287a22b4a6e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/snokaoset-pa-flygplatsen-paradox",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/snokaoset-pa-flygplatsen-paradox",
+      "published_at": "2026-12-23T21:55:01+01:00",
+      "fetched_at": "2026-12-23T22:00:56+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Snökaos på flygplatsen – strandade i timmar",
+        "summary": "Larmet från USA • Myndigheternas granskning",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Snow chaos at the airport – stranded for hours",
+        "summary": "The alarm from the USA • The authorities' review"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T22:01:01+01:00"
+      }
+    },
     {
       "id": "607c764e6761",
       "schema_version": 1,
@@ -5364,43 +5390,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-19T16:01:34+01:00"
-      }
-    },
-    {
-      "id": "e034ca124107",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/goteborg/solen-pa-vag-tillbaka-till-goteborg.a87128f8-e20b-59fb-b324-4fbb3e81dbbf",
-      "guid": "a87128f8-e20b-59fb-b324-4fbb3e81dbbf",
-      "published_at": "2026-11-19T14:06:34+01:00",
-      "fetched_at": "2026-11-19T14:31:00+01:00",
-      "category": "weather",
-      "feed_categories": [
-        "Göteborg",
-        "Tagg: Väder",
-        "Tagg: Halka",
-        "Tagg: breaking-GP",
-        "Tagg: Västkusten",
-        "Tagg: SMHI",
-        "Tagg: Meteorologi",
-        "Tagg: Nederbörd"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/41fcbf90-d063-39b2-8261-4f00faaee6cd",
-      "sv": {
-        "title": "Snart kommer solen tillbaka",
-        "summary": "SMHI: Stabilt men kallare väder i Göteborg.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The sun will soon return",
-        "summary": "SMHI: Stable but colder weather in Göteborg."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-19T14:31:07+01:00"
       }
     }
   ]
