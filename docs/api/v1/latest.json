@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T23:01:05+01:00",
+  "generated_at": "2026-12-23T23:16:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8d1a732a5af1",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/trump-om-ny-attack-maximalt-stark-attityd",
+      "guid": "https://www.expressen.se/nyheter/varlden/trump-om-ny-attack-maximalt-stark-attityd/",
+      "published_at": "2026-12-23T23:11:55+01:00",
+      "fetched_at": "2026-12-23T23:15:56+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trump om ny attack: ”Maximalt stark attityd”",
+        "summary": "Trump ”överväger” att återuppta attackerna mot Iran. Det finns en ”maximalt stark attityd” hos Israel att Iran inte får ha kärnvapen, säger presidenten till Axios.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump on new attack: \"Maximally strong attitude\"",
+        "summary": "Trump is \"considering\" resuming attacks on Iran. There is a \"maximally strong attitude\" in Israel that Iran must not have nuclear weapons, the president tells Axios."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T23:16:00+01:00"
+      }
+    },
     {
       "id": "112be496079c",
       "schema_version": 1,
@@ -5396,33 +5422,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T15:16:07+01:00"
-      }
-    },
-    {
-      "id": "77fccf6ee373",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/debatt/71-kronor-om-dagen-ar-inte-vardigt",
-      "guid": "ac1ceaf6-7a3d-46e2-8fe6-f7d5173bd424",
-      "published_at": "2026-12-23T14:12:53+01:00",
-      "fetched_at": "2026-12-23T14:15:37+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/a4e69e0b-8393-49d9-a2bf-720933c3ab82.jpeg?width=600",
-      "sv": {
-        "title": "71 kronor om dagen är inte värdigt",
-        "summary": "Rysslands attacker tvingar ukrainare att fly från krig och kyla. I Sverige kan den som saknar egna medel få klara sig på 71 kronor om dagen regeringen måste ändra villkoren för dem som söker skydd här, skriver Mark Jensen, Ambea.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SEK 71 a day is not dignified",
-        "summary": "Russia's attacks are forcing Ukrainians to flee war and cold. In Sweden, those without their own means can get by on SEK 71 a day. The government must change the conditions for those seeking protection here, writes Mark Jensen, Ambea."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T14:15:47+01:00"
       }
     }
   ]
