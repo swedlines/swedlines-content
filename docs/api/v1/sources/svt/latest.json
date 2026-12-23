@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T16:31:13+01:00",
+  "generated_at": "2026-12-23T16:45:57+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9a8344fab12d",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/smaland/stromavbrott-i-kalmar-sjukhuset-kor-pa-reservkraft",
+      "guid": "https://www.svt.se/nyheter/lokalt/smaland/stromavbrott-i-kalmar-sjukhuset-kor-pa-reservkraft",
+      "published_at": "2026-12-23T16:35:48+01:00",
+      "fetched_at": "2026-12-23T16:45:42+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Strömavbrott i Kalmar – sjukhuset kör på reservkraft",
+        "summary": "Strax före klockan 16 slogs strömmen ut i Tegelviken och Stensö i Kalmar. Länssjukhuset kör nu på reservkraft.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Power outage in Kalmar – hospital running on backup power",
+        "summary": "Shortly before 4 p.m., power went out in Tegelviken and Stensö in Kalmar. The county hospital is now running on backup power."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T16:45:52+01:00"
+      }
+    },
     {
       "id": "fb855a2a626f",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T13:15:40+01:00"
-      }
-    },
-    {
-      "id": "bcfbde1c4a5e",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/jonkoping/vatterns-laga-nivaer-tvingas-grava-ur-botten-i-visingsohamnen",
-      "guid": "https://www.svt.se/nyheter/lokalt/jonkoping/vatterns-laga-nivaer-tvingas-grava-ur-botten-i-visingsohamnen",
-      "published_at": "2026-12-17T12:30:50+01:00",
-      "fetched_at": "2026-12-17T12:45:43+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Vätterns låga nivåer – tvingas gräva ur botten i Visingsöhamnen",
-        "summary": "Vätterns låga vattennivåer tvingar nu Trafikverket att gräva ur botten i Visingsöhamnen för att färjorna ska kunna köra tung trafik. Trafikverket har fått klartecken från Länsstyrelsen för åtgärderna.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Low levels in Vättern – forced to dredge the bottom at Visingsöhamnen",
-        "summary": "Low water levels in Vättern are forcing the Transport Administration to dredge the bottom at Visingsöhamnen so that ferries can carry heavy traffic. The Transport Administration has received the go-ahead from the County Administrative Board for the measures."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T12:45:54+01:00"
       }
     }
   ]
