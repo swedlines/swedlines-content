@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T00:01:06+01:00",
+  "generated_at": "2026-12-23T01:01:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "06ff8aad7cdc",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/utrikes/30-tal-arbetare-fast-i-gruva",
+      "guid": "https://www.svt.se/nyheter/utrikes/30-tal-arbetare-fast-i-gruva",
+      "published_at": "2026-12-23T00:46:47+01:00",
+      "fetched_at": "2026-12-23T01:00:50+01:00",
+      "category": "world",
+      "sv": {
+        "title": "30-tal arbetare fast i gruva",
+        "summary": "35 gruvarbetare har fastnat i en boliviansk guldgruva norr om huvudstaden La Paz.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Some 30 workers trapped in mine",
+        "summary": "35 miners are trapped in a Bolivian gold mine north of the capital La Paz."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T01:00:58+01:00"
+      }
+    },
     {
       "id": "a96696751e1e",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T17:30:59+01:00"
-      }
-    },
-    {
-      "id": "f08ff4e26f4f",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/ost/14-kvinnor-kopplas-till-grova-valdsdad-i-region-ost",
-      "guid": "https://www.svt.se/nyheter/lokalt/ost/14-kvinnor-kopplas-till-grova-valdsdad-i-region-ost",
-      "published_at": "2026-12-16T17:08:51+01:00",
-      "fetched_at": "2026-12-16T17:15:35+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "14 kvinnor kopplas till grova våldsdåd i region Öst",
-        "summary": "Kvinnor och tjejer dras in i kriminella nätverk på samma sätt som pojkar och män. Under året har polisen sett 14 fall kopplade till grova våldsbrott – en nivå som ligger i linje med i fjol, men betydligt högre än för två år sedan.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "14 women linked to aggravated violent crimes in Öst region",
-        "summary": "Women and girls are drawn into criminal networks in the same way as boys and men. So far this year, police have seen 14 cases linked to aggravated violent crime – a level in line with last year, but significantly higher than two years ago."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T17:15:47+01:00"
       }
     }
   ]
