@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T15:31:10+01:00",
+  "generated_at": "2026-12-23T15:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "187cd7e17aa2",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=585afb64-201a-43d8-802d-f407d0cfa19f",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=585afb64-201a-43d8-802d-f407d0cfa19f",
+      "published_at": "2026-12-23T15:38:18+01:00",
+      "fetched_at": "2026-12-23T15:45:48+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Förvirringen om Mette-Marit",
+        "summary": "Hastiga ändringen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Confusion over Mette-Marit",
+        "summary": "Sudden change"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T15:45:52+01:00"
+      }
+    },
     {
       "id": "d6083354e04e",
       "schema_version": 1,
@@ -5557,33 +5583,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-20T06:15:45+01:00"
-      }
-    },
-    {
-      "id": "3fc777c1441c",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/kultur/det-ar-markligt-hur-mycket-lidande-som-kan-forklas-till-julstamning",
-      "guid": "19b37fa7-3195-446e-9f1f-1606beaac858",
-      "published_at": "2026-12-20T06:00:00+01:00",
-      "fetched_at": "2026-12-20T06:00:54+01:00",
-      "category": "culture",
-      "image_url": "https://static.bonniernews.se/ba/2976fb6f-c076-4716-bd16-992de8287d5e.jpeg?width=600",
-      "sv": {
-        "title": "Det är märkligt hur mycket lidande som kan förkläs till julstämning",
-        "summary": "Granen är sned och ger samma julkänsla som en övergiven busshållplats. Man köper dyra julklappar, som kommer att kosta hälften så mycket efter julafton. Lidandet borde infalla först till påsk men kommer redan i december. Lars Yngve leder oss genom julens Golgata.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "It is remarkable how much suffering can be disguised as Christmas cheer",
-        "summary": "The tree is crooked and gives the same Christmas feeling as an abandoned bus stop. People buy expensive Christmas presents that will cost half as much after Christmas Eve. The suffering should start at Easter but arrives already in December. Lars Yngve leads us through the Christmas Golgotha."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-20T06:01:04+01:00"
       }
     }
   ]
