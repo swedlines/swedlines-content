@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T12:31:10+01:00",
+  "generated_at": "2026-12-23T13:31:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "faadd1432f2e",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/trafik/sa-ar-laget-i-jultrafiken",
+      "guid": "1095eba5-5964-4f5b-b06b-4e450a3a2464",
+      "published_at": "2026-12-23T13:29:24+01:00",
+      "fetched_at": "2026-12-23T13:30:51+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Så är läget i jultrafiken",
+        "summary": "Ska du iväg i jul? Få koll på läget i trafiken här!",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Here's the situation on the roads over Christmas",
+        "summary": "Are you travelling over Christmas? Get an overview of the traffic situation here!"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T13:30:56+01:00"
+      }
+    },
     {
       "id": "526900a73f37",
       "schema_version": 1,
@@ -5517,33 +5543,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-14T07:31:18+01:00"
-      }
-    },
-    {
-      "id": "16ca598c7d65",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/kultur/ni-ar-helt-fran-vettet-om-ni-anvander-muse",
-      "guid": "ec56a4d1-a273-40cc-9553-e2dfe6e91fd5",
-      "published_at": "2026-12-14T06:51:13+01:00",
-      "fetched_at": "2026-12-14T07:01:14+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/468317bb-b9e4-4745-b7bc-82835335636d.png?width=600",
-      "sv": {
-        "title": "Ni är helt från vettet om ni använder Muse",
-        "summary": "Vi måste lämna ifrån oss mer privatliv än någonsin tidigare, skriver Andreas Ekström.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "You are completely out of your mind if you use Muse",
-        "summary": "We have to give up more privacy than ever before, writes Andreas Ekström."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-14T07:01:18+01:00"
       }
     }
   ]
