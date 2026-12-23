@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:45:54+01:00",
+  "generated_at": "2026-12-23T08:01:12+01:00",
   "count": 22,
   "stories": [
     {
@@ -1061,86 +1061,77 @@
       ]
     },
     {
-      "id": "8bb8229acedc",
-      "source_count": 4,
+      "id": "1cfe78e3a1a1",
+      "source_count": 3,
       "sources": [
-        "svd",
-        "tv4",
         "aftonbladet",
-        "expressen"
+        "expressen",
+        "sydsvenskan"
       ],
-      "first_published_at": "2026-12-22T17:01:36+01:00",
-      "last_published_at": "2026-12-22T19:57:19+01:00",
+      "first_published_at": "2026-12-23T07:42:46+01:00",
+      "last_published_at": "2026-12-23T07:50:40+01:00",
       "lead": {
-        "id": "8bb8229acedc",
+        "id": "1cfe78e3a1a1",
         "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81458",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81458&utm_medium=rss",
-        "published_at": "2026-12-22T17:01:36+01:00",
-        "fetched_at": "2026-12-22T17:15:38+01:00",
-        "category": "sweden",
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/Vx1BR6/rekord-300-svenskar-gripna-utomlands-i-ar",
+        "guid": "https://www.aftonbladet.se/nyheter/a/Vx1BR6/rekord-300-svenskar-gripna-utomlands-i-ar?utm_medium=rss",
+        "published_at": "2026-12-23T07:42:46+01:00",
+        "fetched_at": "2026-12-23T07:45:43+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/5dab5c96-292a-34f1-887e-48568efff630?format=auto&s=01b67dc4ccc47647c46fe44bfacb3e599ba5f767&w=1000",
         "sv": {
-          "title": "Långa köer i jultrafiken"
+          "title": "Rekord: 300 svenskar gripna utomlands i år",
+          "summary": "300 svenskar har gripits utomlands i år – en rekordhög siffra, rapporterar P3 Krim.",
+          "summary_origin": "feed"
         },
         "en": {
-          "title": "Long queues in the Christmas traffic"
+          "title": "Record: 300 Swedes arrested abroad this year",
+          "summary": "300 Swedes have been arrested abroad this year – a record high figure, reports P3 Krim."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-22T17:15:44+01:00"
+          "translated_at": "2026-12-23T07:45:52+01:00"
         }
       },
       "items": [
         {
-          "id": "ee7cebaa8006",
+          "id": "56ce93fc3ba6",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/rekord-300-svenskar-gripna-utomlands-i-ar",
+          "published_at": "2026-12-23T07:50:40+01:00",
+          "sv": {
+            "title": "Rekord: 300 svenskar gripna utomlands i år"
+          },
+          "en": {
+            "title": "Record: 300 Swedes arrested abroad this year"
+          }
+        },
+        {
+          "id": "80aa14e7e233",
           "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/trafikverkets-varning-infor-jultrafiken-stor-risk",
-          "published_at": "2026-12-22T19:57:19+01:00",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=69963e5f-58bb-472f-985f-b271cc7e3c40",
+          "published_at": "2026-12-23T07:48:46+01:00",
           "sv": {
-            "title": "Trafikverkets varning inför jultrafiken: ”Stor risk”"
+            "title": "300 svenskar gripna"
           },
           "en": {
-            "title": "Transport Administration warns ahead of Christmas traffic: \"Major risk\""
+            "title": "300 Swedes arrested"
           }
         },
         {
-          "id": "51c07eee4b75",
+          "id": "1cfe78e3a1a1",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/nLwPao/lugn-start-pa-jultrafiken-se-upp-for-halka",
-          "published_at": "2026-12-22T18:32:44+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/Vx1BR6/rekord-300-svenskar-gripna-utomlands-i-ar",
+          "published_at": "2026-12-23T07:42:46+01:00",
           "sv": {
-            "title": "Lugn start på jultrafiken – se upp för halka"
+            "title": "Rekord: 300 svenskar gripna utomlands i år"
           },
           "en": {
-            "title": "Calm start to Christmas traffic – watch out for slippery roads"
-          }
-        },
-        {
-          "id": "1abb9a68ca45",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/33rSVoKF4NdvGsOcdEHYoK/jultrafiken-aer-i-gang-boerja-julfirandet-redan-i-bilen",
-          "published_at": "2026-12-22T18:11:04+01:00",
-          "sv": {
-            "title": "Jultrafiken är i gång – ”börja julfirandet redan i bilen”"
-          },
-          "en": {
-            "title": "Christmas traffic is under way – \"start the Christmas celebrations already in the car\""
-          }
-        },
-        {
-          "id": "8bb8229acedc",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81458",
-          "published_at": "2026-12-22T17:01:36+01:00",
-          "sv": {
-            "title": "Långa köer i jultrafiken"
-          },
-          "en": {
-            "title": "Long queues in the Christmas traffic"
+            "title": "Record: 300 Swedes arrested abroad this year"
           }
         }
       ]

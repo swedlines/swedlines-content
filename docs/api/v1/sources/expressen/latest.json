@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T07:15:53+01:00",
+  "generated_at": "2026-12-23T08:01:12+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "80aa14e7e233",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=69963e5f-58bb-472f-985f-b271cc7e3c40",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=69963e5f-58bb-472f-985f-b271cc7e3c40",
+      "published_at": "2026-12-23T07:48:46+01:00",
+      "fetched_at": "2026-12-23T08:01:02+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "300 svenskar gripna",
+        "summary": "Polisens rekordsiffra",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "300 Swedes arrested",
+        "summary": "Police record figure"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T08:01:09+01:00"
+      }
+    },
     {
       "id": "da1065530010",
       "schema_version": 1,
@@ -5171,32 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T12:15:46+01:00"
-      }
-    },
-    {
-      "id": "e9fb68e3752e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=4a8e41bd-55d7-4d28-9d42-72637afaa290",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=4a8e41bd-55d7-4d28-9d42-72637afaa290",
-      "published_at": "2026-12-19T11:16:20+01:00",
-      "fetched_at": "2026-12-19T11:30:51+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Tågolycka",
-        "summary": "Tågtrafiken står still",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Train accident",
-        "summary": "Train traffic is at a standstill"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T11:30:57+01:00"
       }
     }
   ]
