@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T12:01:23+01:00",
-  "count": 25,
+  "generated_at": "2026-12-23T12:16:08+01:00",
+  "count": 26,
   "stories": [
     {
       "id": "1169de586fc5",
@@ -398,7 +398,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-23T11:48:17+01:00",
-      "last_published_at": "2026-12-23T11:59:37+01:00",
+      "last_published_at": "2026-12-23T12:03:19+01:00",
       "lead": {
         "id": "27396770f748",
         "schema_version": 1,
@@ -427,6 +427,18 @@
         }
       },
       "items": [
+        {
+          "id": "25376de7bfaa",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81481",
+          "published_at": "2026-12-23T12:03:19+01:00",
+          "sv": {
+            "title": "Influensa och covid-19 fortsätter öka"
+          },
+          "en": {
+            "title": "Influenza and covid-19 continue to rise"
+          }
+        },
         {
           "id": "4c9e9ab422e7",
           "source": "sydsvenskan",
@@ -1465,6 +1477,80 @@
           },
           "en": {
             "title": "Sun, beaches – and repression at Swedes' dream holiday destinations"
+          }
+        }
+      ]
+    },
+    {
+      "id": "78e477c38743",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "svd"
+      ],
+      "first_published_at": "2026-12-23T11:50:22+01:00",
+      "last_published_at": "2026-12-23T12:00:14+01:00",
+      "lead": {
+        "id": "78e477c38743",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=4935699e-6c89-4142-ba2d-280201c5fe20",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=4935699e-6c89-4142-ba2d-280201c5fe20",
+        "published_at": "2026-12-23T11:50:22+01:00",
+        "fetched_at": "2026-12-23T12:01:03+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Talmannen tackar",
+          "summary": "Första orden efter fruns död • ”Åh vad jag har haft roligt med dig”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Speaker thanks",
+          "summary": "First words after wife's death • “Oh, how much fun I have had with you”"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-23T12:01:17+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "667c6b0c511d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81480",
+          "published_at": "2026-12-23T12:00:14+01:00",
+          "sv": {
+            "title": "Talmannen om hustruns död: ”Tack för allt”"
+          },
+          "en": {
+            "title": "Speaker on wife's death: \"Thank you for everything\""
+          }
+        },
+        {
+          "id": "fd8106fa4761",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/talmannen-tackar-for-stodet-efter-fruns-bortgang",
+          "published_at": "2026-12-23T11:54:49+01:00",
+          "sv": {
+            "title": "Talmannen tackar för stödet efter fruns bortgång"
+          },
+          "en": {
+            "title": "Speaker thanks for support after wife's death"
+          }
+        },
+        {
+          "id": "78e477c38743",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=4935699e-6c89-4142-ba2d-280201c5fe20",
+          "published_at": "2026-12-23T11:50:22+01:00",
+          "sv": {
+            "title": "Talmannen tackar"
+          },
+          "en": {
+            "title": "Speaker thanks"
           }
         }
       ]

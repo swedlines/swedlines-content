@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-12-23T12:01:23+01:00",
+  "generated_at": "2026-12-23T12:16:08+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "02443d11c0f9",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e6bceac5-46c3-4dca-ad5c-9ce09c966247",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e6bceac5-46c3-4dca-ad5c-9ce09c966247",
+      "published_at": "2026-12-23T12:06:53+01:00",
+      "fetched_at": "2026-12-23T12:16:00+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Antalet döda ökar",
+        "summary": "Folkhälsomyndighetens larm om covid-19",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Death toll rises",
+        "summary": "The Public Health Agency's alarm about covid-19"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T12:16:06+01:00"
+      }
+    },
+    {
+      "id": "25376de7bfaa",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81481",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81481&utm_medium=rss",
+      "published_at": "2026-12-23T12:03:19+01:00",
+      "fetched_at": "2026-12-23T12:15:59+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Influensa och covid-19 fortsätter öka"
+      },
+      "en": {
+        "title": "Influenza and covid-19 continue to rise"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T12:16:06+01:00"
+      }
+    },
     {
       "id": "4c9e9ab422e7",
       "schema_version": 1,
@@ -5402,60 +5451,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T21:01:01+01:00"
-      }
-    },
-    {
-      "id": "f378f9c20fd1",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/7P5RGB/ministern-sa-paverkas-julfirandet-av-smittan",
-      "guid": "https://www.aftonbladet.se/nyheter/a/7P5RGB/ministern-sa-paverkas-julfirandet-av-smittan?utm_medium=rss",
-      "published_at": "2026-12-18T20:04:54+01:00",
-      "fetched_at": "2026-12-18T20:15:48+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/d47db5df-cbbb-39b2-87ff-cae563ed6f81?format=auto&s=facb7ab0809b1ea627057048ba2e9917cdfc1122&w=1000",
-      "sv": {
-        "title": "Ministern: Så påverkas julfirandet av smittan",
-        "summary": "Uppmaningen ✓ Då kommer toppen",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Minister: This is how Christmas celebrations are affected by the infection",
-        "summary": "The call ✓ Then comes the peak"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T20:15:55+01:00"
-      }
-    },
-    {
-      "id": "e902a2c619e0",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/Br3Mwl/en-katedral-i-berget-nu-oppnar-bussterminalen",
-      "guid": "https://www.svd.se/a/Br3Mwl/en-katedral-i-berget-nu-oppnar-bussterminalen?utm_medium=rss",
-      "published_at": "2026-12-18T19:55:00+01:00",
-      "fetched_at": "2026-12-18T20:01:05+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/aa78e554-d6ea-32ba-9628-e5e07af734ca?format=auto&s=3ad694e62ca19aaf71513df56c2e76ac33ec1c6a&w=1000",
-      "sv": {
-        "title": "En katedral i berget – nu öppnar bussterminalen",
-        "summary": "Arbetet har försenats och säkerheten kritiserats – efter åtta år öppnar Slussens nya bussterminal…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "A cathedral in the rock – bus terminal now opens",
-        "summary": "Work has been delayed and security criticised – after eight years, Slussen's new bus terminal opens…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T20:01:15+01:00"
       }
     }
   ]
