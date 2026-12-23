@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-23T16:15:56+01:00",
+  "generated_at": "2026-12-23T16:31:13+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "fb855a2a626f",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/halland/trafikolycka-e6an-halmstad-norra",
+      "guid": "https://www.svt.se/nyheter/lokalt/halland/trafikolycka-e6an-halmstad-norra",
+      "published_at": "2026-12-23T16:21:18+01:00",
+      "fetched_at": "2026-12-23T16:31:00+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Trafikolycka E6an Halmstad Norra",
+        "summary": "I riktning mot Göteborg. Flera fordon inblandade. Räddningstjänst på plats i vägrenen. Enligt vittnen rör sig folk ute på vägbanan. Larmet om olyckan kom 15.55. Under bärgningsarbetet kan delar av vägen behöva stängas av.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Traffic accident on the E6 Halmstad Norra",
+        "summary": "Heading towards Göteborg. Several vehicles involved. Rescue service on site on the shoulder. According to witnesses, people are walking on the carriageway. The alarm about the accident came at 15.55. Parts of the road may need to be closed during recovery work."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T16:31:09+01:00"
+      }
+    },
+    {
+      "id": "3a5ea73c80b2",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/parets-far-attackerades-av-hundar-full-attack",
+      "guid": "https://www.expressen.se/nyheter/sverige/parets-far-attackerades-av-hundar-full-attack/",
+      "published_at": "2026-12-23T16:13:30+01:00",
+      "fetched_at": "2026-12-23T16:31:03+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Parets får attackerades av hundar: ”Full attack”",
+        "summary": "Peter och Linnea Karlsson fick gömma i sitt eget hus i fem timmar – medan deras får låg och förblödde i hagen. Utanför sprang två varghundar omkring. – Så fort vi öppnade dörren så kom de rusande, säger Peter.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Sheep flock attacked by dogs: \"Full attack\"",
+        "summary": "Peter and Linnea Karlsson had to hide in their own house for five hours – while their sheep lay and bled to death in the pen. Outside, two wolfhounds ran around. \"As soon as we opened the door, they came rushing,\" says Peter."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T16:31:09+01:00"
+      }
+    },
     {
       "id": "ef14cae66e89",
       "schema_version": 1,
@@ -5360,70 +5412,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T19:01:01+01:00"
-      }
-    },
-    {
-      "id": "3a767ef6b085",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/sverige/darfor-finns-den-danska-modellen-inte-i-sverige.4c32efbd-5a35-56fe-a37c-15877133ef8d",
-      "guid": "4c32efbd-5a35-56fe-a37c-15877133ef8d",
-      "published_at": "2026-12-19T17:23:43+01:00",
-      "fetched_at": "2026-12-19T17:30:52+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Sverige",
-        "Tagg: Riksbanken",
-        "Tagg: Svensk dagligvaruhandel",
-        "Tagg: El",
-        "Tagg: Ica",
-        "Tagg: Danmark",
-        "Tagg: Beredskap",
-        "Tagg: Ge mig perspektiv - BEHOV"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/b56b78d8-6916-3759-b996-cedeb2b62f6b",
-      "sv": {
-        "title": "Så löser Danmark mat vid ett krig – saknas i Sverige",
-        "summary": "”Måste göra Göteborg mer berett på värre tider”.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "How Denmark solves food supply in a war – missing in Sweden",
-        "summary": "\"We must make Göteborg more prepared for worse times\"."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T17:30:59+01:00"
-      }
-    },
-    {
-      "id": "ee6326e1efe4",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://tv.aftonbladet.se/video/412817",
-      "guid": "https://tv.aftonbladet.se/video/412817?utm_medium=rss",
-      "published_at": "2026-12-19T17:18:12+01:00",
-      "fetched_at": "2026-12-19T20:00:53+01:00",
-      "category": "sweden",
-      "image_url": "https://images.stream.schibsted.media/users/ab_/images/daff84d1958a1e3eb592d8660090c982.jpg?t%5B%5D=1000x563q80",
-      "sv": {
-        "title": "Här öppnar sig ett massivt slukhål",
-        "summary": "Byggnader evakuerade",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "A massive sinkhole opens up here",
-        "summary": "Buildings evacuated"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T20:00:59+01:00"
       }
     }
   ]
