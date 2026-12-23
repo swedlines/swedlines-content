@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T22:45:53+01:00",
-  "count": 30,
+  "generated_at": "2026-12-23T23:01:05+01:00",
+  "count": 29,
   "stories": [
     {
       "id": "6d058029767f",
@@ -704,6 +704,94 @@
       ]
     },
     {
+      "id": "6ef81aa7aaeb",
+      "source_count": 4,
+      "sources": [
+        "expressen",
+        "sydsvenskan",
+        "aftonbladet",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-23T16:25:26+01:00",
+      "last_published_at": "2026-12-23T22:50:30+01:00",
+      "lead": {
+        "id": "6ef81aa7aaeb",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=cc4b7925-2f42-48a7-8dc6-f87b3268c768",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=cc4b7925-2f42-48a7-8dc6-f87b3268c768",
+        "published_at": "2026-12-23T16:25:26+01:00",
+        "fetched_at": "2026-12-23T16:31:03+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Bingolottostrul",
+          "summary": "Driftstörning inför uppesittarkvällen",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Bingolotto glitch",
+          "summary": "Service disruption ahead of the late-night special"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-23T16:31:09+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "112be496079c",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/4d1MqzSjw5OpN0Nq5ugnXa/bingolottos-svar-efter-tittarnas-ilska-beklagligt",
+          "published_at": "2026-12-23T22:50:30+01:00",
+          "sv": {
+            "title": "Bingolottos svar efter tittarnas ilska"
+          },
+          "en": {
+            "title": "Bingolotto responds after viewers' anger"
+          }
+        },
+        {
+          "id": "c265b9785b07",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Wmq1Aa/bingolottos-hemsida-lag-nere-for-manga-ville-spela",
+          "published_at": "2026-12-23T21:23:03+01:00",
+          "sv": {
+            "title": "Tittarnas raseri efter Bingolottostrulet: ”Blivit blåst”"
+          },
+          "en": {
+            "title": "Viewers furious after Bingolotto blunder: \"Been cheated\""
+          }
+        },
+        {
+          "id": "05bf87a4369f",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/strul-for-bingolottos-app-ligger-nere",
+          "published_at": "2026-12-23T16:36:31+01:00",
+          "sv": {
+            "title": "Strul för Bingolottos app – ligger nere"
+          },
+          "en": {
+            "title": "Trouble with Bingolotto's app – it is down"
+          }
+        },
+        {
+          "id": "6ef81aa7aaeb",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=cc4b7925-2f42-48a7-8dc6-f87b3268c768",
+          "published_at": "2026-12-23T16:25:26+01:00",
+          "sv": {
+            "title": "Bingolottostrul"
+          },
+          "en": {
+            "title": "Bingolotto glitch"
+          }
+        }
+      ]
+    },
+    {
       "id": "950268cd4f30",
       "source_count": 4,
       "sources": [
@@ -976,81 +1064,6 @@
           },
           "en": {
             "title": "USA extends ceasefire with China until next summer"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6ef81aa7aaeb",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "sydsvenskan",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-23T16:25:26+01:00",
-      "last_published_at": "2026-12-23T21:23:03+01:00",
-      "lead": {
-        "id": "6ef81aa7aaeb",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=cc4b7925-2f42-48a7-8dc6-f87b3268c768",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=cc4b7925-2f42-48a7-8dc6-f87b3268c768",
-        "published_at": "2026-12-23T16:25:26+01:00",
-        "fetched_at": "2026-12-23T16:31:03+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "Bingolottostrul",
-          "summary": "Driftstörning inför uppesittarkvällen",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Bingolotto glitch",
-          "summary": "Service disruption ahead of the late-night special"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-23T16:31:09+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c265b9785b07",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Wmq1Aa/bingolottos-hemsida-lag-nere-for-manga-ville-spela",
-          "published_at": "2026-12-23T21:23:03+01:00",
-          "sv": {
-            "title": "Tittarnas raseri efter Bingolottostrulet: ”Blivit blåst”"
-          },
-          "en": {
-            "title": "Viewers furious after Bingolotto blunder: \"Been cheated\""
-          }
-        },
-        {
-          "id": "05bf87a4369f",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/noje/strul-for-bingolottos-app-ligger-nere",
-          "published_at": "2026-12-23T16:36:31+01:00",
-          "sv": {
-            "title": "Strul för Bingolottos app – ligger nere"
-          },
-          "en": {
-            "title": "Trouble with Bingolotto's app – it is down"
-          }
-        },
-        {
-          "id": "6ef81aa7aaeb",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=cc4b7925-2f42-48a7-8dc6-f87b3268c768",
-          "published_at": "2026-12-23T16:25:26+01:00",
-          "sv": {
-            "title": "Bingolottostrul"
-          },
-          "en": {
-            "title": "Bingolotto glitch"
           }
         }
       ]
@@ -2496,69 +2509,6 @@
           },
           "en": {
             "title": "Speaker thanks"
-          }
-        }
-      ]
-    },
-    {
-      "id": "03886e9d98a4",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-23T10:52:21+01:00",
-      "last_published_at": "2026-12-23T10:52:22+01:00",
-      "lead": {
-        "id": "03886e9d98a4",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/Br3Bng/sa-har-kryptoranen-forandrats-mer-sofistikerade",
-        "guid": "https://www.aftonbladet.se/nyheter/a/Br3Bng/sa-har-kryptoranen-forandrats-mer-sofistikerade?utm_medium=rss",
-        "published_at": "2026-12-23T10:52:21+01:00",
-        "fetched_at": "2026-12-23T11:00:55+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/9fa1afdd-2af7-395a-b20e-44ddf2abc318?format=auto&s=3cfe3c8dba42bddeab71cde62dd11d90e6985fcf&w=1000",
-        "sv": {
-          "title": "Så har kryptorånen förändrats – mer sofistikerade",
-          "summary": "Kryptorånen har förändrats och blivit mer sofistikerade, enligt forskaren Marilyne Ordekian som…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "How crypto heists have changed – more sophisticated",
-          "summary": "Crypto heists have changed and become more sophisticated, according to researcher Marilyne Ordekian who…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-23T11:01:01+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "57d58e64a06d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Vx1BLW/sa-har-kryptoranen-forandrats-mer-sofistikerade",
-          "published_at": "2026-12-23T10:52:22+01:00",
-          "sv": {
-            "title": "Så har kryptorånen förändrats – mer sofistikerade"
-          },
-          "en": {
-            "title": "How crypto heists have changed – more sophisticated"
-          }
-        },
-        {
-          "id": "03886e9d98a4",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Br3Bng/sa-har-kryptoranen-forandrats-mer-sofistikerade",
-          "published_at": "2026-12-23T10:52:21+01:00",
-          "sv": {
-            "title": "Så har kryptorånen förändrats – mer sofistikerade"
-          },
-          "en": {
-            "title": "How crypto heists have changed – more sophisticated"
           }
         }
       ]
