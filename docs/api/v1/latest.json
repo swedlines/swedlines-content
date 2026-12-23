@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T01:45:44+01:00",
+  "generated_at": "2026-12-23T02:01:28+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1b1017f58073",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/larm-om-villabrand-i-malmo",
+      "guid": "e71047d1-0459-44e2-8ef4-9e807e361c05",
+      "published_at": "2026-12-23T01:48:49+01:00",
+      "fetched_at": "2026-12-23T02:01:24+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Larm om villabrand i Malmö",
+        "summary": "Natten till onsdag larmades SOS Alarm om en villabrand på en adress på Toftanäs i Malmö.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Alarm raised over house fire in Malmö",
+        "summary": "On Wednesday night, SOS Alarm was alerted to a house fire at an address in Toftanäs in Malmö."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T02:01:26+01:00"
+      }
+    },
     {
       "id": "78ce6103d30e",
       "schema_version": 1,
@@ -5374,35 +5400,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T16:15:52+01:00"
-      }
-    },
-    {
-      "id": "b2147afd77ef",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/5fnceerElWMeqsOxAAoxR/hoppar-av-uppesittarkvaellen",
-      "guid": "5fnceerElWMeqsOxAAoxR",
-      "published_at": "2026-12-22T15:56:11+01:00",
-      "fetched_at": "2026-12-22T16:30:54+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Nöje"
-      ],
-      "sv": {
-        "title": "David Hellenius hoppar av uppesittarkvällen",
-        "summary": "Tillsammans med Peter Magnusson skulle Hellenius göra reklam för sin nya film ”Hösten med Göran”. ”David har tyvärr drabbats av influensan, precis som så många andra, och måste därför ställa in sin medverkan i Uppesittarkvällen”, skriver John Sarafian, PR-ansvarig för Bingolotto, till TV4…",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "David Hellenius drops out of the Uppesittarkvällen",
-        "summary": "Hellenius was due to promote his new film \"Hösten med Göran\" together with Peter Magnusson. \"David has unfortunately come down with the flu, like so many others, and must therefore cancel his appearance on Uppesittarkvällen\", writes John Sarafian, PR manager for Bingolotto, to TV4…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T16:31:00+01:00"
       }
     }
   ]
