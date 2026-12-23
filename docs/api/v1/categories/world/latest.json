@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T08:31:06+01:00",
+  "generated_at": "2026-12-23T08:45:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1b7999d67623",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/ryska-attacken-fore-vapenvilan-10-doda",
+      "guid": "https://www.expressen.se/nyheter/varlden/ryska-attacken-fore-vapenvilan-10-doda/",
+      "published_at": "2026-12-23T08:29:52+01:00",
+      "fetched_at": "2026-12-23T08:45:39+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Ryska attacken före vapenvilan – 10 döda",
+        "summary": "Julvapenvilan mellan Ryssland och Ukraina inleds natten mot julafton. I natt angrep Ryssland flera ukrainska städer med drönare och robotar. Tio personer har dött hittills, rapporterar BBC.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Russian attack before ceasefire – 10 dead",
+        "summary": "The Christmas ceasefire between Russia and Ukraine begins on the night before Christmas Eve. Overnight, Russia attacked several Ukrainian cities with drones and missiles. Ten people have died so far, BBC reports."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T08:45:46+01:00"
+      }
+    },
     {
       "id": "378dcd4cf0fd",
       "schema_version": 1,
@@ -5292,33 +5318,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T11:31:05+01:00"
-      }
-    },
-    {
-      "id": "4a94e6f7741e",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/ekonomi/abramovitj-kopplas-till-putins-penningtvattsbolag",
-      "guid": "https://www.dn.se/ekonomi/abramovitj-kopplas-till-putins-penningtvattsbolag/",
-      "published_at": "2026-12-21T11:12:48+01:00",
-      "fetched_at": "2026-12-21T11:15:44+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/f694d0a0-2391-4494-97e0-e3f1964a6040.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Abramovitj kopplas till Putins penningtvättsbolag",
-        "summary": "Oligarken och den tidigare Chelsea-ägaren Roman Abramovitj hjälpte till att bygga upp bolaget A7, som används av Kreml för att kringgå sanktioner, tvätta pengar och genomföra internationella betalningar med kryptovalutor. Det framgår av insideruppgifter till Financial Times.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Abramovich linked to Putin's money-laundering company",
-        "summary": "Oligarch and former Chelsea owner Roman Abramovich helped build the company A7, which the Kremlin uses to circumvent sanctions, launder money and make international payments with cryptocurrencies. This is according to insider information to the Financial Times."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T11:15:55+01:00"
       }
     }
   ]

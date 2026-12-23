@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T08:15:51+01:00",
+  "generated_at": "2026-12-23T08:45:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1b7999d67623",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/ryska-attacken-fore-vapenvilan-10-doda",
+      "guid": "https://www.expressen.se/nyheter/varlden/ryska-attacken-fore-vapenvilan-10-doda/",
+      "published_at": "2026-12-23T08:29:52+01:00",
+      "fetched_at": "2026-12-23T08:45:39+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Ryska attacken före vapenvilan – 10 döda",
+        "summary": "Julvapenvilan mellan Ryssland och Ukraina inleds natten mot julafton. I natt angrep Ryssland flera ukrainska städer med drönare och robotar. Tio personer har dött hittills, rapporterar BBC.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Russian attack before ceasefire – 10 dead",
+        "summary": "The Christmas ceasefire between Russia and Ukraine begins on the night before Christmas Eve. Overnight, Russia attacked several Ukrainian cities with drones and missiles. Ten people have died so far, BBC reports."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T08:45:46+01:00"
+      }
+    },
     {
       "id": "2a0d2f9d468c",
       "schema_version": 1,
@@ -26,6 +52,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T08:15:49+01:00"
+      }
+    },
+    {
+      "id": "20a31156a62e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=ac342060-b004-4584-8980-11953c8e3d83",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=ac342060-b004-4584-8980-11953c8e3d83",
+      "published_at": "2026-12-23T07:48:46+01:00",
+      "fetched_at": "2026-12-23T08:45:39+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "300 svenskar gripna",
+        "summary": "Polisens rekordsiffra",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "300 Swedes arrested",
+        "summary": "Police record figure"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T08:45:46+01:00"
       }
     },
     {
@@ -5145,58 +5197,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T13:45:40+01:00"
-      }
-    },
-    {
-      "id": "e4e1a8d23e3c",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0f846a58-8138-47a5-983a-fa4f2ad3bc21",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0f846a58-8138-47a5-983a-fa4f2ad3bc21",
-      "published_at": "2026-12-19T13:10:04+01:00",
-      "fetched_at": "2026-12-19T13:15:46+01:00",
-      "category": "culture",
-      "sv": {
-        "title": "Dyrbar bok hittad",
-        "summary": "Historiska fyndet",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Precious book found",
-        "summary": "Historic find"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T13:15:52+01:00"
-      }
-    },
-    {
-      "id": "80bbbda845c9",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1a2cf74d-099a-4476-a660-51b91289e9f2",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1a2cf74d-099a-4476-a660-51b91289e9f2",
-      "published_at": "2026-12-19T12:59:56+01:00",
-      "fetched_at": "2026-12-19T13:15:46+01:00",
-      "category": "culture",
-      "sv": {
-        "title": "Då kan du inte se Kalle Anka",
-        "summary": "SVT: Funkar inte",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Then you can't watch Kalle Anka",
-        "summary": "SVT: Not working"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T13:15:52+01:00"
       }
     }
   ]
