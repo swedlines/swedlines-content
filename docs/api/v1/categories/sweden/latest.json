@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-23T13:01:03+01:00",
+  "generated_at": "2026-12-23T13:15:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "91a06874b915",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=31d8aed1-cb27-47ba-b949-6df3522cca80",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=31d8aed1-cb27-47ba-b949-6df3522cca80",
+      "published_at": "2026-12-23T13:10:14+01:00",
+      "fetched_at": "2026-12-23T13:15:40+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Lastbil brinner på E4",
+        "summary": "Långa köer på platsen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Truck on fire on E4",
+        "summary": "Long queues at the scene"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T13:15:46+01:00"
+      }
+    },
+    {
+      "id": "d4babf67b54f",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/sormland/lastbil-brinner-pa-e4-utanfor-nykoping-vagen-avstangd",
+      "guid": "https://www.svt.se/nyheter/lokalt/sormland/lastbil-brinner-pa-e4-utanfor-nykoping-vagen-avstangd",
+      "published_at": "2026-12-23T12:59:11+01:00",
+      "fetched_at": "2026-12-23T13:15:37+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Lastbil brinner på E4 utanför Nyköping – vägen avstängd",
+        "summary": "En lastbil med släp har börjat brinna på E4 utanför Nyköping. Vägen är avstängd i samband med släckningsarbetet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Truck on fire on E4 outside Nyköping – road closed",
+        "summary": "A truck with a trailer has started burning on E4 outside Nyköping. The road is closed while firefighting is under way."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T13:15:46+01:00"
+      }
+    },
     {
       "id": "c02318b0b66d",
       "schema_version": 1,
@@ -5379,59 +5431,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T06:01:09+01:00"
-      }
-    },
-    {
-      "id": "aa4ef799f63d",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/lund/trots-hoga-elpriserna-hogevall-oppet-som-vanligt",
-      "guid": "9e6bbe4f-7b19-4424-814f-ea096857c734",
-      "published_at": "2026-12-19T06:00:00+01:00",
-      "fetched_at": "2026-12-19T06:01:04+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/0baf370b-7249-40a0-b3fc-7588f69fa2d9.jpeg?width=600",
-      "sv": {
-        "title": "Trots höga elpriserna – Högevall öppet som vanligt",
-        "summary": "Högevallsbadet drar ungefär lika mycket el som 125 eluppvärmda villor. Men tack vare ett särskilt elavtal och energisparande åtgärder slipper badet akuta åtgärder i elpriskrisen. – Vi är extra noga, säger Peter Walther, chef för badet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Despite high electricity prices – Högevall open as usual",
-        "summary": "Högevall bath draws roughly as much electricity as 125 electrically heated villas. But thanks to a special electricity contract and energy-saving measures, the bath avoids emergency measures during the electricity price crisis. – We are being extra careful, says Peter Walther, head of the bath."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T06:01:09+01:00"
-      }
-    },
-    {
-      "id": "b88fb14971cb",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/per-37-dog-fick-ingen-vardhjalp-trots-upprepade-larm",
-      "guid": "https://www.svt.se/nyheter/lokalt/vasterbotten/per-37-dog-fick-ingen-vardhjalp-trots-upprepade-larm",
-      "published_at": "2026-12-19T05:30:08+01:00",
-      "fetched_at": "2026-12-19T05:45:37+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Per, 37, dog – fick ingen vård trots upprepade larm",
-        "summary": "Per Nilsson Sandin, 37 år, dog efter att ha nekats hjälp av både 1177, SOS Alarm och hälsocentralen. Istället fick han ta en taxi till akuten i Umeå där han kollapsade och dog av hjärtstopp. – Det är det värsta som har hänt, säger Pers pappa Lars Sandin.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Per, 37, died – got no care despite repeated alarms",
-        "summary": "Per Nilsson Sandin, 37, died after being refused help by 1177, SOS Alarm and the health centre. Instead he had to take a taxi to the emergency department in Umeå, where he collapsed and died of cardiac arrest. \"It is the worst thing that has happened,\" says Per's father Lars Sandin."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T05:45:44+01:00"
       }
     }
   ]
