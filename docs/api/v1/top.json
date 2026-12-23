@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:01:03+01:00",
+  "generated_at": "2026-12-23T22:15:58+01:00",
   "count": 30,
   "stories": [
     {
@@ -1705,6 +1705,68 @@
       ]
     },
     {
+      "id": "710a63e9971b",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "svd"
+      ],
+      "first_published_at": "2026-12-23T22:03:13+01:00",
+      "last_published_at": "2026-12-23T22:11:19+01:00",
+      "lead": {
+        "id": "710a63e9971b",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/usa-forlanger-vapenvila-med-kina-till-nasta-sommar",
+        "guid": "73839bf6-9d9e-43bb-b720-d8c1846bb0a4",
+        "published_at": "2026-12-23T22:03:13+01:00",
+        "fetched_at": "2026-12-23T22:15:50+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "USA förlänger vapenvila med Kina till nästa sommar",
+          "summary": "USA och Kina har kommit överens om att förlänga handelsvapenvilan, det så kallade Busanavtalet, med sex månader till den 10 juli 2027.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "USA extends ceasefire with China until next summer",
+          "summary": "The USA and China have agreed to extend the trade ceasefire, the so-called Busan Agreement, by six months to 10 July 2027."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-23T22:15:56+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d7a409d4bd12",
+          "source": "svd",
+          "url": "https://www.svd.se/a/qORM9o/usa-forlanger-tullpaus-med-kina",
+          "published_at": "2026-12-23T22:11:19+01:00",
+          "sv": {
+            "title": "USA: Förlänger tullpaus med Kina"
+          },
+          "en": {
+            "title": "USA: Extends Tariff Truce With China"
+          }
+        },
+        {
+          "id": "710a63e9971b",
+          "source": "di",
+          "url": "https://www.di.se/live/usa-forlanger-vapenvila-med-kina-till-nasta-sommar",
+          "published_at": "2026-12-23T22:03:13+01:00",
+          "sv": {
+            "title": "USA förlänger vapenvila med Kina till nästa sommar"
+          },
+          "en": {
+            "title": "USA extends ceasefire with China until next summer"
+          }
+        }
+      ]
+    },
+    {
       "id": "d586f435528c",
       "source_count": 2,
       "sources": [
@@ -2471,65 +2533,6 @@
           },
           "en": {
             "title": "How crypto heists have changed – more sophisticated"
-          }
-        }
-      ]
-    },
-    {
-      "id": "da648299684f",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-23T09:36:26+01:00",
-      "last_published_at": "2026-12-23T10:25:34+01:00",
-      "lead": {
-        "id": "da648299684f",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81477",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81477&utm_medium=rss",
-        "published_at": "2026-12-23T09:36:26+01:00",
-        "fetched_at": "2026-12-23T09:45:35+01:00",
-        "category": "culture",
-        "sv": {
-          "title": "Camilla Kvartoft lämnar SVT-programmet"
-        },
-        "en": {
-          "title": "Camilla Kvartoft leaves the SVT programme"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-23T09:45:42+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f61f6927427b",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/noje/camilla-kvartoft-lamnar-svt-s-sverige-live",
-          "published_at": "2026-12-23T10:25:34+01:00",
-          "sv": {
-            "title": "Camilla Kvartoft lämnar SVT:s ”Sverige live”"
-          },
-          "en": {
-            "title": "Camilla Kvartoft leaves SVT's \"Sverige live\""
-          }
-        },
-        {
-          "id": "da648299684f",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81477",
-          "published_at": "2026-12-23T09:36:26+01:00",
-          "sv": {
-            "title": "Camilla Kvartoft lämnar SVT-programmet"
-          },
-          "en": {
-            "title": "Camilla Kvartoft leaves the SVT programme"
           }
         }
       ]
