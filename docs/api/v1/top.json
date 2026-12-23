@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T12:45:50+01:00",
-  "count": 28,
+  "generated_at": "2026-12-23T13:01:03+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "6d058029767f",
-      "source_count": 7,
+      "source_count": 9,
       "sources": [
         "aftonbladet",
         "di",
@@ -12,10 +12,12 @@
         "sr",
         "expressen",
         "svt",
-        "sydsvenskan"
+        "sydsvenskan",
+        "gp",
+        "dn"
       ],
       "first_published_at": "2026-12-23T12:13:45+01:00",
-      "last_published_at": "2026-12-23T12:42:33+01:00",
+      "last_published_at": "2026-12-23T12:59:03+01:00",
       "lead": {
         "id": "6d058029767f",
         "schema_version": 1,
@@ -44,6 +46,30 @@
       },
       "items": [
         {
+          "id": "e5cd40f24516",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/finland-har-skjutit-ner-misstankt-dronare",
+          "published_at": "2026-12-23T12:59:03+01:00",
+          "sv": {
+            "title": "Finland har skjutit ner misstänkt drönare"
+          },
+          "en": {
+            "title": "Finland shoots down suspected drone"
+          }
+        },
+        {
+          "id": "13f871fec5d8",
+          "source": "svd",
+          "url": "https://www.svd.se/a/EbwgVa/finland-har-skjutit-ner-misstankt-dronare",
+          "published_at": "2026-12-23T12:51:47+01:00",
+          "sv": {
+            "title": "Finland har skjutit ner misstänkt drönare"
+          },
+          "en": {
+            "title": "Finland shoots down suspected drone"
+          }
+        },
+        {
           "id": "40f6317d27a0",
           "source": "di",
           "url": "https://www.di.se/nyheter/finland-har-skjutit-ned-misstankt-dronare",
@@ -53,6 +79,18 @@
           },
           "en": {
             "title": "Finland has shot down suspected drone"
+          }
+        },
+        {
+          "id": "49c87eab9ddf",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/jaktplan-har-skjutit-ned-dronare-over-centrala-finland.9feb6986-6275-575c-a5a0-2b0db5cf82ea",
+          "published_at": "2026-12-23T12:31:56+01:00",
+          "sv": {
+            "title": "Finska har skjutit ner misstänkt drönare"
+          },
+          "en": {
+            "title": "Finnish shoots down suspected drone"
           }
         },
         {
@@ -164,7 +202,7 @@
         "svd"
       ],
       "first_published_at": "2026-12-22T20:22:03+01:00",
-      "last_published_at": "2026-12-23T12:20:14+01:00",
+      "last_published_at": "2026-12-23T12:45:00+01:00",
       "lead": {
         "id": "9da2c1060804",
         "schema_version": 1,
@@ -193,6 +231,18 @@
         }
       },
       "items": [
+        {
+          "id": "258b1159c71e",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9370873",
+          "published_at": "2026-12-23T12:45:00+01:00",
+          "sv": {
+            "title": "UNHCR om pausat bistånd: ”Barn som inte kommer kunna börja skolan”"
+          },
+          "en": {
+            "title": "UNHCR on paused aid: \"Children who will not be able to start school\""
+          }
+        },
         {
           "id": "d88cefb550fd",
           "source": "svd",
@@ -2262,68 +2312,6 @@
           },
           "en": {
             "title": "Sources: Advanced Nvidia chips found in Iranian drones"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3d160dd302e4",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "svt"
-      ],
-      "first_published_at": "2026-12-23T00:45:58+01:00",
-      "last_published_at": "2026-12-23T00:46:47+01:00",
-      "lead": {
-        "id": "3d160dd302e4",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/Lo1Bgq/30-tal-arbetare-fast-i-gruva",
-        "guid": "https://www.svd.se/a/Lo1Bgq/30-tal-arbetare-fast-i-gruva?utm_medium=rss",
-        "published_at": "2026-12-23T00:45:58+01:00",
-        "fetched_at": "2026-12-23T01:00:52+01:00",
-        "category": "world",
-        "sv": {
-          "title": "30-tal arbetare fast i gruva",
-          "summary": "35 gruvarbetare har fastnat i en boliviansk guldgruva norr om huvudstaden La Paz.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Some 30 workers trapped in mine",
-          "summary": "35 miners are trapped in a Bolivian gold mine north of the capital La Paz."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-23T01:00:58+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "06ff8aad7cdc",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/30-tal-arbetare-fast-i-gruva",
-          "published_at": "2026-12-23T00:46:47+01:00",
-          "sv": {
-            "title": "30-tal arbetare fast i gruva"
-          },
-          "en": {
-            "title": "Some 30 workers trapped in mine"
-          }
-        },
-        {
-          "id": "3d160dd302e4",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Lo1Bgq/30-tal-arbetare-fast-i-gruva",
-          "published_at": "2026-12-23T00:45:58+01:00",
-          "sv": {
-            "title": "30-tal arbetare fast i gruva"
-          },
-          "en": {
-            "title": "Some 30 workers trapped in mine"
           }
         }
       ]
