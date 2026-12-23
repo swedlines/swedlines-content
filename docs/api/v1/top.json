@@ -1,19 +1,21 @@
 {
-  "generated_at": "2026-12-23T12:31:10+01:00",
+  "generated_at": "2026-12-23T12:45:50+01:00",
   "count": 28,
   "stories": [
     {
       "id": "6d058029767f",
-      "source_count": 5,
+      "source_count": 7,
       "sources": [
         "aftonbladet",
         "di",
         "svd",
         "sr",
+        "expressen",
+        "svt",
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-23T12:13:45+01:00",
-      "last_published_at": "2026-12-23T12:30:11+01:00",
+      "last_published_at": "2026-12-23T12:42:33+01:00",
       "lead": {
         "id": "6d058029767f",
         "schema_version": 1,
@@ -42,6 +44,18 @@
       },
       "items": [
         {
+          "id": "40f6317d27a0",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/finland-har-skjutit-ned-misstankt-dronare",
+          "published_at": "2026-12-23T12:42:33+01:00",
+          "sv": {
+            "title": "Finland har skjutit ned misstänkt drönare"
+          },
+          "en": {
+            "title": "Finland has shot down suspected drone"
+          }
+        },
+        {
           "id": "2d9f69013c18",
           "source": "sydsvenskan",
           "url": "https://www.sydsvenskan.se/varlden/finland-har-skjutit-ned-misstankt-dronare",
@@ -54,6 +68,30 @@
           }
         },
         {
+          "id": "645b8bd1504e",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/finland-har-skjutit-ned-misstankt-dronare",
+          "published_at": "2026-12-23T12:29:22+01:00",
+          "sv": {
+            "title": "Finland har skjutit ned misstänkt drönare"
+          },
+          "en": {
+            "title": "Finland has shot down suspected drone"
+          }
+        },
+        {
+          "id": "38d7f673e164",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/finska-flygvapnet-har-skjutit-ner-dronare",
+          "published_at": "2026-12-23T12:28:05+01:00",
+          "sv": {
+            "title": "Finska flygvapnet har skjutit ner drönare"
+          },
+          "en": {
+            "title": "Finnish Air Force has shot down drone"
+          }
+        },
+        {
           "id": "a58e05259889",
           "source": "sr",
           "url": "https://www.sverigesradio.se/artikel/9370892",
@@ -63,6 +101,18 @@
           },
           "en": {
             "title": "Finland has shot down drone over Ostrobothnia"
+          }
+        },
+        {
+          "id": "25d80f1a48f8",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/PvyBQb/finland-har-skjutit-ned-farkost",
+          "published_at": "2026-12-23T12:27:35+01:00",
+          "sv": {
+            "title": "Finland har skjutit ned farkost"
+          },
+          "en": {
+            "title": "Finland has shot down craft"
           }
         },
         {
@@ -906,95 +956,6 @@
       ]
     },
     {
-      "id": "4348bcf39763",
-      "source_count": 4,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-22T22:41:46+01:00",
-      "last_published_at": "2026-12-23T00:40:42+01:00",
-      "lead": {
-        "id": "4348bcf39763",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/kM3Lbj/intensiva-attacker-mot-ukraina-infor-vapenvila",
-        "guid": "https://www.aftonbladet.se/nyheter/a/kM3Lbj/intensiva-attacker-mot-ukraina-infor-vapenvila?utm_medium=rss",
-        "published_at": "2026-12-22T22:41:46+01:00",
-        "fetched_at": "2026-12-22T22:45:43+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/593caac8-382e-3d03-beab-b275f83b5b3f?format=auto&s=eea88e5dbf2736f2071b87fbe7b765776f15f7fd&w=1000",
-        "sv": {
-          "title": "Intensiva attacker mot Ukraina inför vapenvila",
-          "summary": "Ryssland attackerade Ukrainas huvudstad Kiev på tisdagskvällen i upptrappad krigföring inför…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Intensive attacks on Ukraine ahead of ceasefire",
-          "summary": "Russia attacked Ukraine's capital Kyiv on Tuesday evening in escalating warfare ahead of…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-22T22:45:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "91d5628e75f6",
-          "source": "expressen",
-          "url": "https://www.expressen.se/tv/nyheter/varlden/stromlost-i-kiev-efter-ryska-dronarattacker",
-          "published_at": "2026-12-23T00:40:42+01:00",
-          "sv": {
-            "title": "Kiev attackerat"
-          },
-          "en": {
-            "title": "Kyiv attacked"
-          }
-        },
-        {
-          "id": "ce2c9856ac71",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/intensiva-attacker-mot-ukraina-infor-vapenvila",
-          "published_at": "2026-12-22T23:04:04+01:00",
-          "sv": {
-            "title": "Intensiva attacker mot Ukraina inför vapenvila"
-          },
-          "en": {
-            "title": "Intense attacks on Ukraine ahead of ceasefire"
-          }
-        },
-        {
-          "id": "60b258931006",
-          "source": "svd",
-          "url": "https://www.svd.se/a/dJm0p1/intensiva-attacker-mot-ukraina-infor-vapenvila",
-          "published_at": "2026-12-22T22:41:47+01:00",
-          "sv": {
-            "title": "Intensiva attacker mot Ukraina inför vapenvila"
-          },
-          "en": {
-            "title": "Intensive attacks on Ukraine ahead of ceasefire"
-          }
-        },
-        {
-          "id": "4348bcf39763",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/kM3Lbj/intensiva-attacker-mot-ukraina-infor-vapenvila",
-          "published_at": "2026-12-22T22:41:46+01:00",
-          "sv": {
-            "title": "Intensiva attacker mot Ukraina inför vapenvila"
-          },
-          "en": {
-            "title": "Intensive attacks on Ukraine ahead of ceasefire"
-          }
-        }
-      ]
-    },
-    {
       "id": "574028f145b5",
       "source_count": 3,
       "sources": [
@@ -1603,6 +1564,69 @@
           },
           "en": {
             "title": "Sun, beaches – and repression at Swedes' dream holiday destinations"
+          }
+        }
+      ]
+    },
+    {
+      "id": "afca87c97ad8",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-23T12:30:43+01:00",
+      "last_published_at": "2026-12-23T12:40:00+01:00",
+      "lead": {
+        "id": "afca87c97ad8",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/ekonomi/billigare-kaffe-vantas-efter-nyar",
+        "guid": "937d5e4b-f597-4511-8bb6-57f9636c66db",
+        "published_at": "2026-12-23T12:30:43+01:00",
+        "fetched_at": "2026-12-23T12:30:58+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/7bccc470-6f1a-4162-8d3d-228b133d480c.jpg?width=600",
+        "sv": {
+          "title": "Billigare kaffe väntas efter nyår",
+          "summary": "Kaffet väntas bli billigare framöver, enligt en prognos från Coop Sverige. Redan i februari kan de ordinarie kaffepriserna sjunka med uppemot 10 procent.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Coffee expected to get cheaper after New Year",
+          "summary": "Coffee prices are expected to fall going forward, according to a forecast from Coop Sverige. As early as February, regular coffee prices could drop by up to 10 percent."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-23T12:31:04+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8f19811a6610",
+          "source": "di",
+          "url": "https://www.di.se/live/vandningen-spar-billigare-kaffe-efter-nyar",
+          "published_at": "2026-12-23T12:40:00+01:00",
+          "sv": {
+            "title": "Vändningen: Spår billigare kaffe efter nyår"
+          },
+          "en": {
+            "title": "Turnaround: Coffee expected to get cheaper after New Year"
+          }
+        },
+        {
+          "id": "afca87c97ad8",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/billigare-kaffe-vantas-efter-nyar",
+          "published_at": "2026-12-23T12:30:43+01:00",
+          "sv": {
+            "title": "Billigare kaffe väntas efter nyår"
+          },
+          "en": {
+            "title": "Coffee expected to get cheaper after New Year"
           }
         }
       ]

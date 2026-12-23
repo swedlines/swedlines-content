@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-23T12:16:08+01:00",
+  "generated_at": "2026-12-23T12:45:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e16c9856ff55",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/fastighetsaffarer/nya-agare-tar-over-villa-bXynZ",
+      "guid": "f5bbeefe-382d-4356-963b-8c9d9402c899",
+      "published_at": "2026-12-23T12:31:47+01:00",
+      "fetched_at": "2026-12-23T12:45:39+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Nya ägare tar över villa"
+      },
+      "en": {
+        "title": "New owners take over villa"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T12:45:44+01:00"
+      }
+    },
     {
       "id": "02443d11c0f9",
       "schema_version": 1,
@@ -5416,41 +5439,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T05:30:52+01:00"
-      }
-    },
-    {
-      "id": "f5622a568c59",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/vastsverige/insatsledaren-om-branden-fanns-inga-mojligheter-att-ta-sig-in.cd428079-36fe-50a2-8153-1a2557ecb3ce",
-      "guid": "cd428079-36fe-50a2-8153-1a2557ecb3ce",
-      "published_at": "2026-12-18T20:31:58+01:00",
-      "fetched_at": "2026-12-18T21:00:57+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Västsverige",
-        "Tagg: Tostared",
-        "Tagg: Brand",
-        "Tagg: Livräddning",
-        "Tagg: Mark",
-        "Tagg: breaking-GP"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/5f8efa39-1209-3dfc-ad8f-d3758e8427d3",
-      "sv": {
-        "title": "Insatsledaren om branden i Tostared: ”Fanns inga möjligheter att ta sig in”",
-        "summary": "Ett barn miste livet, enligt uppgifter till GP.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Incident commander on the fire in Tostared: \"There were no way to get in\"",
-        "summary": "A child lost their life, according to information to GP."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T21:01:01+01:00"
       }
     }
   ]

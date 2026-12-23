@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-23T12:31:10+01:00",
+  "generated_at": "2026-12-23T12:45:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "38d7f673e164",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/finska-flygvapnet-har-skjutit-ner-dronare",
+      "guid": "https://www.expressen.se/nyheter/varlden/finska-flygvapnet-har-skjutit-ner-dronare/",
+      "published_at": "2026-12-23T12:28:05+01:00",
+      "fetched_at": "2026-12-23T12:45:37+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Finska flygvapnet har skjutit ner drönare",
+        "summary": "Finska flygvapnet har skjutit ner en drönare. Drönaren tog sig olovligen in i finskt luftrum på onsdagen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Finnish Air Force has shot down drone",
+        "summary": "The Finnish Air Force has shot down a drone. The drone entered Finnish airspace illegally on Wednesday."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-23T12:45:44+01:00"
+      }
+    },
     {
       "id": "57850d8c59df",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T22:31:10+01:00"
-      }
-    },
-    {
-      "id": "94cfe4a89c61",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=fab41c1c-95f1-4c51-a03e-dfd2e8c3923e",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=fab41c1c-95f1-4c51-a03e-dfd2e8c3923e",
-      "published_at": "2026-12-19T22:10:40+01:00",
-      "fetched_at": "2026-12-19T22:15:43+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Kaos i Israel",
-        "summary": "Netanyahu uppmanar till kamp",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Chaos in Israel",
-        "summary": "Netanyahu calls for struggle"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T22:15:49+01:00"
       }
     }
   ]
