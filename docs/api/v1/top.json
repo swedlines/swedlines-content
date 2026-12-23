@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:01:28+01:00",
+  "generated_at": "2026-12-23T02:30:56+01:00",
   "count": 30,
   "stories": [
     {
@@ -2230,6 +2230,68 @@
       ]
     },
     {
+      "id": "8ffb56cd6bdf",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-23T02:27:44+01:00",
+      "last_published_at": "2026-12-23T02:27:45+01:00",
+      "lead": {
+        "id": "8ffb56cd6bdf",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/pMpEjW/sju-doda-i-ryska-attacker",
+        "guid": "https://www.aftonbladet.se/nyheter/a/pMpEjW/sju-doda-i-ryska-attacker?utm_medium=rss",
+        "published_at": "2026-12-23T02:27:44+01:00",
+        "fetched_at": "2026-12-23T02:30:48+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Sju döda i ryska attacker",
+          "summary": "Minst sju personer har dödats i ryska robotangrepp mot Ukraina, uppger ukrainska myndigheter enligt…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Seven dead in Russian attacks",
+          "summary": "At least seven people have been killed in Russian missile attacks on Ukraine, according to Ukrainian authorities…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-23T02:30:53+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "98c0fefc1e31",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Xo62Qb/sju-doda-i-ryska-attacker",
+          "published_at": "2026-12-23T02:27:45+01:00",
+          "sv": {
+            "title": "Sju döda i ryska attacker"
+          },
+          "en": {
+            "title": "Seven dead in Russian attacks"
+          }
+        },
+        {
+          "id": "8ffb56cd6bdf",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/pMpEjW/sju-doda-i-ryska-attacker",
+          "published_at": "2026-12-23T02:27:44+01:00",
+          "sv": {
+            "title": "Sju döda i ryska attacker"
+          },
+          "en": {
+            "title": "Seven dead in Russian attacks"
+          }
+        }
+      ]
+    },
+    {
       "id": "3d160dd302e4",
       "source_count": 2,
       "sources": [
@@ -2792,65 +2854,6 @@
           },
           "en": {
             "title": "Mayor of Belgrade arrested on suspicion of corruption"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e6159f04a6f3",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-22T13:04:59+01:00",
-      "last_published_at": "2026-12-22T14:57:18+01:00",
-      "lead": {
-        "id": "e6159f04a6f3",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81454",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81454&utm_medium=rss",
-        "published_at": "2026-12-22T13:04:59+01:00",
-        "fetched_at": "2026-12-22T13:15:37+01:00",
-        "category": "sports",
-        "sv": {
-          "title": "Sundling står över Tour de Ski"
-        },
-        "en": {
-          "title": "Sundling skips Tour de Ski"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-22T13:15:56+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5d475461ceb7",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/sundling-star-over-tour-de-ski",
-          "published_at": "2026-12-22T14:57:18+01:00",
-          "sv": {
-            "title": "Sundling står över Tour de Ski"
-          },
-          "en": {
-            "title": "Sundling skips Tour de Ski"
-          }
-        },
-        {
-          "id": "e6159f04a6f3",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81454",
-          "published_at": "2026-12-22T13:04:59+01:00",
-          "sv": {
-            "title": "Sundling står över Tour de Ski"
-          },
-          "en": {
-            "title": "Sundling skips Tour de Ski"
           }
         }
       ]
