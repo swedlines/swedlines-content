@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-24T20:31:03+01:00",
+  "generated_at": "2026-12-24T20:45:47+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "924ad4b79732",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/kungligt/kungens-julklapp-fran-kompisen-en-burk-hundmat-",
+      "guid": "https://www.expressen.se/nyheter/kungligt/kungens-julklapp-fran-kompisen-en-burk-hundmat-/",
+      "published_at": "2026-12-24T20:30:18+01:00",
+      "fetched_at": "2026-12-24T20:45:41+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Kungens julklapp från kompisen: En burk hundmat",
+        "summary": "Kungen älskade maten på Sigtunaskolan. Enligt egen utsago åt han som en häst. Det ledde till en oväntad julklapp.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The King's Christmas Gift From a Friend: A Tin of Dog Food",
+        "summary": "The King loved the food at Sigtunaskolan. By his own account, he ate like a horse. That led to an unexpected Christmas gift."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T20:45:45+01:00"
+      }
+    },
     {
       "id": "f9cdc4720483",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T13:31:06+01:00"
-      }
-    },
-    {
-      "id": "3aa9e53c1e8e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=659ef3fa-379e-4e2a-9e10-c7ebc32ac490",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=659ef3fa-379e-4e2a-9e10-c7ebc32ac490",
-      "published_at": "2026-12-21T13:04:03+01:00",
-      "fetched_at": "2026-12-21T13:15:59+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Isbjörnar skjutna vid isländsk by",
-        "summary": "Hundratals i insats på Island",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Polar bears shot at Icelandic village",
-        "summary": "Hundreds deployed in Iceland"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T13:16:07+01:00"
       }
     }
   ]
