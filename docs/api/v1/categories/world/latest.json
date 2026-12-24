@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-24T17:30:54+01:00",
+  "generated_at": "2026-12-24T17:45:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a2e1adc4d212",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=72a90a7c-3df4-4135-8b3a-0c4dbd368fd7",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=72a90a7c-3df4-4135-8b3a-0c4dbd368fd7",
+      "published_at": "2026-12-24T17:41:20+01:00",
+      "fetched_at": "2026-12-24T17:45:45+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Putin tvärvänder – efter anklagelserna",
+        "summary": "Dementerar anklagelserna",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Putin reverses course – after the accusations",
+        "summary": "Denies the accusations"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T17:45:50+01:00"
+      }
+    },
     {
       "id": "d7bb900f235e",
       "schema_version": 1,
@@ -5330,33 +5356,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T19:46:08+01:00"
-      }
-    },
-    {
-      "id": "796d3adec84a",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/z0r3rw/over-20-doda-i-jordskred-efter-el-nino",
-      "guid": "https://www.aftonbladet.se/nyheter/a/z0r3rw/over-20-doda-i-jordskred-efter-el-nino?utm_medium=rss",
-      "published_at": "2026-12-22T19:01:14+01:00",
-      "fetched_at": "2026-12-22T19:15:44+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/1fd8f20d-635c-32cb-8410-52c226311b81?format=auto&s=443637e2e39f843957fe3859179b1efe5ad5b84c&w=1000",
-      "sv": {
-        "title": "Över 20 döda i jordskred efter El Niño",
-        "summary": "Minst 23 personer, varav fem barn, har dött och omkring 100 personer har skadats i ett jordskred som…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Over 20 dead in landslide after El Niño",
-        "summary": "At least 23 people, including five children, have died and around 100 people have been injured in a landslide that…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T19:15:51+01:00"
       }
     }
   ]

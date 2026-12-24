@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-24T17:30:54+01:00",
+  "generated_at": "2026-12-24T17:45:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a2e1adc4d212",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=72a90a7c-3df4-4135-8b3a-0c4dbd368fd7",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=72a90a7c-3df4-4135-8b3a-0c4dbd368fd7",
+      "published_at": "2026-12-24T17:41:20+01:00",
+      "fetched_at": "2026-12-24T17:45:45+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Putin tvärvänder – efter anklagelserna",
+        "summary": "Dementerar anklagelserna",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Putin reverses course – after the accusations",
+        "summary": "Denies the accusations"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T17:45:50+01:00"
+      }
+    },
     {
       "id": "757a32af4bb8",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T11:45:52+01:00"
-      }
-    },
-    {
-      "id": "9e5ce9e6c411",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e2372a7c-48f4-459f-92cd-5c4a7a8f6215",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e2372a7c-48f4-459f-92cd-5c4a7a8f6215",
-      "published_at": "2026-12-21T11:24:01+01:00",
-      "fetched_at": "2026-12-21T11:30:55+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Kinas viruslarm",
-        "summary": "Första fallen i landet på 15 år – en person död",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "China virus alarm",
-        "summary": "First cases in the country in 15 years – one person dead"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T11:31:05+01:00"
       }
     }
   ]
