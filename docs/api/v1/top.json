@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:30:56+01:00",
+  "generated_at": "2026-12-24T08:45:48+01:00",
   "count": 14,
   "stories": [
     {
@@ -18,7 +18,7 @@
         "tv4"
       ],
       "first_published_at": "2026-12-23T12:13:45+01:00",
-      "last_published_at": "2026-12-24T06:32:35+01:00",
+      "last_published_at": "2026-12-24T06:59:19+01:00",
       "lead": {
         "id": "6d058029767f",
         "schema_version": 1,
@@ -46,6 +46,18 @@
         }
       },
       "items": [
+        {
+          "id": "5ef13b36821e",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/1v7bMB/nedskjutna-dronaren-hittad",
+          "published_at": "2026-12-24T06:59:19+01:00",
+          "sv": {
+            "title": "Nedskjutna drönaren hittad"
+          },
+          "en": {
+            "title": "Shot-down drone found"
+          }
+        },
         {
           "id": "48b2a57378d1",
           "source": "expressen",
@@ -266,16 +278,17 @@
     },
     {
       "id": "2be7d7b28e84",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "sr",
+        "svt",
         "svd",
         "aftonbladet",
         "sydsvenskan",
         "tv4"
       ],
       "first_published_at": "2026-12-24T07:06:00+01:00",
-      "last_published_at": "2026-12-24T07:48:45+01:00",
+      "last_published_at": "2026-12-24T08:37:26+01:00",
       "lead": {
         "id": "2be7d7b28e84",
         "schema_version": 1,
@@ -303,6 +316,18 @@
         }
       },
       "items": [
+        {
+          "id": "71f16aa0babb",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJm2vw/nedskjutna-farkosten-i-finland-hittad",
+          "published_at": "2026-12-24T08:37:26+01:00",
+          "sv": {
+            "title": "Nedskjutna farkosten i Finland hittad"
+          },
+          "en": {
+            "title": "Shot-down craft found in Finland"
+          }
+        },
         {
           "id": "077689eacdf1",
           "source": "tv4",
@@ -349,6 +374,18 @@
           },
           "en": {
             "title": "Shot-down aircraft in Finland found"
+          }
+        },
+        {
+          "id": "077e2f1165bc",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/polisen-till-yle-misstankta-dronaren-i-finland-hittad",
+          "published_at": "2026-12-24T07:06:13+01:00",
+          "sv": {
+            "title": "Polisen till Yle: Misstänkta drönaren i Finland hittad"
+          },
+          "en": {
+            "title": "Police to Yle: Suspected drone in Finland found"
           }
         },
         {
@@ -550,6 +587,81 @@
           },
           "en": {
             "title": "Bingolotto glitch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d56c02c87fa5",
+      "source_count": 3,
+      "sources": [
+        "svt",
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-24T05:30:02+01:00",
+      "last_published_at": "2026-12-24T08:32:41+01:00",
+      "lead": {
+        "id": "d56c02c87fa5",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-har-bb-i-lycksele-oppet-pa-julen-forsta-gangen-pa-sex-ar",
+        "guid": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-har-bb-i-lycksele-oppet-pa-julen-forsta-gangen-pa-sex-ar",
+        "published_at": "2026-12-24T05:30:02+01:00",
+        "fetched_at": "2026-12-24T05:45:33+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Nu har BB i Lycksele öppet på julen – första gången på sex år",
+          "summary": "Lycksele BB har haft stängt i sex år under jul- och nyår. Men nu har regionen lyckats vända bemanningskrisen och rekryterat barnmorskor. I år kan man därför hålla förlossningen och BB öppet.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Lycksele BB is open over Christmas for the first time in six years",
+          "summary": "Lycksele BB has been closed for six years over Christmas and New Year. But now the region has managed to reverse the staffing crisis and recruited midwives. This year, the maternity unit and BB can therefore remain open."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T05:45:42+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8f57743be9c2",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/juloppet-pa-bb-forsta-gangen-pa-flera-ar",
+          "published_at": "2026-12-24T08:32:41+01:00",
+          "sv": {
+            "title": "Julöppet på BB – första gången på flera år"
+          },
+          "en": {
+            "title": "BB open on Christmas – first time in several years"
+          }
+        },
+        {
+          "id": "ce0bdaf3828e",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/PvyA5J/juloppet-pa-bb-forsta-gangen-pa-flera-ar",
+          "published_at": "2026-12-24T08:28:05+01:00",
+          "sv": {
+            "title": "Julöppet på BB – första gången på flera år"
+          },
+          "en": {
+            "title": "Julöppet på BB – first time in several years"
+          }
+        },
+        {
+          "id": "d56c02c87fa5",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-har-bb-i-lycksele-oppet-pa-julen-forsta-gangen-pa-sex-ar",
+          "published_at": "2026-12-24T05:30:02+01:00",
+          "sv": {
+            "title": "Nu har BB i Lycksele öppet på julen – första gången på sex år"
+          },
+          "en": {
+            "title": "Lycksele BB is open over Christmas for the first time in six years"
           }
         }
       ]
@@ -950,68 +1062,6 @@
           },
           "en": {
             "title": "Gang member arrested in Austria"
-          }
-        }
-      ]
-    },
-    {
-      "id": "d56c02c87fa5",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-24T05:30:02+01:00",
-      "last_published_at": "2026-12-24T08:28:05+01:00",
-      "lead": {
-        "id": "d56c02c87fa5",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-har-bb-i-lycksele-oppet-pa-julen-forsta-gangen-pa-sex-ar",
-        "guid": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-har-bb-i-lycksele-oppet-pa-julen-forsta-gangen-pa-sex-ar",
-        "published_at": "2026-12-24T05:30:02+01:00",
-        "fetched_at": "2026-12-24T05:45:33+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Nu har BB i Lycksele öppet på julen – första gången på sex år",
-          "summary": "Lycksele BB har haft stängt i sex år under jul- och nyår. Men nu har regionen lyckats vända bemanningskrisen och rekryterat barnmorskor. I år kan man därför hålla förlossningen och BB öppet.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Lycksele BB is open over Christmas for the first time in six years",
-          "summary": "Lycksele BB has been closed for six years over Christmas and New Year. But now the region has managed to reverse the staffing crisis and recruited midwives. This year, the maternity unit and BB can therefore remain open."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-24T05:45:42+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ce0bdaf3828e",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/PvyA5J/juloppet-pa-bb-forsta-gangen-pa-flera-ar",
-          "published_at": "2026-12-24T08:28:05+01:00",
-          "sv": {
-            "title": "Julöppet på BB – första gången på flera år"
-          },
-          "en": {
-            "title": "Julöppet på BB – first time in several years"
-          }
-        },
-        {
-          "id": "d56c02c87fa5",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-har-bb-i-lycksele-oppet-pa-julen-forsta-gangen-pa-sex-ar",
-          "published_at": "2026-12-24T05:30:02+01:00",
-          "sv": {
-            "title": "Nu har BB i Lycksele öppet på julen – första gången på sex år"
-          },
-          "en": {
-            "title": "Lycksele BB is open over Christmas for the first time in six years"
           }
         }
       ]
