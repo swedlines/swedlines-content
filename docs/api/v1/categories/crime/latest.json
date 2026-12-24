@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-24T12:15:44+01:00",
+  "generated_at": "2026-12-24T12:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3e4521ad04b5",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/heilande-ringqvistdocka-utreds-som-hets",
+      "guid": "2aa0a326-538d-4ef4-a0e8-8e463f8d097a",
+      "published_at": "2026-12-24T12:32:48+01:00",
+      "fetched_at": "2026-12-24T12:45:42+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/fac83da2-383a-4862-b1df-2e5286300acf.jpg?width=600",
+      "sv": {
+        "title": "Heilande Ringqvistdocka utreds som hets mot folkgrupp",
+        "summary": "En skyltdocka föreställande Elisabeth Thand Ringqvist (C) som gör Hitlerhälsning har placerats vid Centerns lokaler mitt i Stockholm. Polisen utreder hets mot folkgrupp.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Heiling Ringqvist dummy investigated as incitement against an ethnic group",
+        "summary": "A shop-window dummy depicting Elisabeth Thand Ringqvist (C) giving a Hitler salute has been placed outside the Centre Party's premises in central Stockholm. The police are investigating incitement against an ethnic group."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T12:45:45+01:00"
+      }
+    },
     {
       "id": "ca0f02635532",
       "schema_version": 1,
@@ -5419,32 +5446,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T14:31:03+01:00"
-      }
-    },
-    {
-      "id": "b5f548920ef0",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Lo1Lm9/en-misstankt-efter-kryptoranet-i-tyreso",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Lo1Lm9/en-misstankt-efter-kryptoranet-i-tyreso?utm_medium=rss",
-      "published_at": "2026-12-21T13:24:21+01:00",
-      "fetched_at": "2026-12-21T13:30:54+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "En misstänkt efter kryptorånet i Tyresö",
-        "summary": "En person har delgivits misstanke efter kryptorånet i Tyresö, skriver Aftonbladet med hänvisning…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "One suspect after crypto robbery in Tyresö",
-        "summary": "A person has been named as a suspect after the crypto robbery in Tyresö, Aftonbladet reports, citing…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T13:31:06+01:00"
       }
     }
   ]
