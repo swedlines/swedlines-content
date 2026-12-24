@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-24T13:01:14+01:00",
+  "generated_at": "2026-12-24T13:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f4cb8361b244",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri",
+      "guid": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri/",
+      "published_at": "2026-12-24T13:36:04+01:00",
+      "fetched_at": "2026-12-24T13:45:41+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Misstänkt sabotage vid försvarsindustri",
+        "summary": "Säpo utreder misstänkt försök till sabotage efter att en man greps i tisdags. Enligt häktningsframställan greps den 62-åriga mannen misstänkt för ett brott begånget i ett industriområde i Karlskoga där både Saab och Bofors är verksamma.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected sabotage at defence industry",
+        "summary": "The Security Service (Säpo) is investigating a suspected attempted sabotage after a man was arrested on Tuesday. According to the application for remand, the 62-year-old man was arrested on suspicion of a crime committed in an industrial area in Karlskoga where both Saab and Bofors operate."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T13:45:45+01:00"
+      }
+    },
     {
       "id": "3e4521ad04b5",
       "schema_version": 1,
@@ -5420,32 +5446,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T14:31:03+01:00"
-      }
-    },
-    {
-      "id": "ea1bfefcdc7e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/krim/en-misstankt-for-kryptoran",
-      "guid": "https://www.expressen.se/nyheter/krim/en-misstankt-for-kryptoran/",
-      "published_at": "2026-12-21T13:57:50+01:00",
-      "fetched_at": "2026-12-21T14:01:06+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "En misstänkt för kryptorån",
-        "summary": "En person har delgivits misstanke efter det misstänkta kryptorånet i Tyresö i förra veckan. Det rapporterar Aftonbladet med hänvisning till handlingar från tingsrätten.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "One suspect in crypto robbery",
-        "summary": "A person has been served with suspicion following the suspected crypto robbery in Tyresö last week. Aftonbladet reports, citing documents from the district court."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T14:01:13+01:00"
       }
     }
   ]
