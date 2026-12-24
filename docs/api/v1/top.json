@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T14:15:46+01:00",
-  "count": 20,
+  "generated_at": "2026-12-24T14:31:03+01:00",
+  "count": 22,
   "stories": [
     {
       "id": "6d058029767f",
@@ -18,7 +18,7 @@
         "tv4"
       ],
       "first_published_at": "2026-12-23T12:13:45+01:00",
-      "last_published_at": "2026-12-24T06:59:19+01:00",
+      "last_published_at": "2026-12-24T14:17:15+01:00",
       "lead": {
         "id": "6d058029767f",
         "schema_version": 1,
@@ -46,6 +46,18 @@
         }
       },
       "items": [
+        {
+          "id": "0a2211f16a88",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29013e45-90c2-44dc-b208-47aee16e5968",
+          "published_at": "2026-12-24T14:17:15+01:00",
+          "sv": {
+            "title": "Ryska orden om finska drönaren"
+          },
+          "en": {
+            "title": "Russian comments on the Finnish drone"
+          }
+        },
         {
           "id": "5ef13b36821e",
           "source": "aftonbladet",
@@ -1265,6 +1277,130 @@
           },
           "en": {
             "title": "Pauses services after cyberattacks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f4cb8361b244",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-24T13:36:04+01:00",
+      "last_published_at": "2026-12-24T14:29:16+01:00",
+      "lead": {
+        "id": "f4cb8361b244",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri",
+        "guid": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri/",
+        "published_at": "2026-12-24T13:36:04+01:00",
+        "fetched_at": "2026-12-24T13:45:41+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Misstänkt sabotage vid försvarsindustri",
+          "summary": "Säpo utreder misstänkt försök till sabotage efter att en man greps i tisdags. Enligt häktningsframställan greps den 62-åriga mannen misstänkt för ett brott begånget i ett industriområde i Karlskoga där både Saab och Bofors är verksamma.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Suspected sabotage at defence industry",
+          "summary": "The Security Service (Säpo) is investigating a suspected attempted sabotage after a man was arrested on Tuesday. According to the application for remand, the 62-year-old man was arrested on suspicion of a crime committed in an industrial area in Karlskoga where both Saab and Bofors operate."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T13:45:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0bbbaddc4785",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/bkz21q/haktad-for-sabotageplan-nara-forsvarsindustrin",
+          "published_at": "2026-12-24T14:29:16+01:00",
+          "sv": {
+            "title": "Häktad för sabotageplan nära försvarsindustrin"
+          },
+          "en": {
+            "title": "Man remanded in custody over sabotage plot near defence industry"
+          }
+        },
+        {
+          "id": "f4cb8361b244",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri",
+          "published_at": "2026-12-24T13:36:04+01:00",
+          "sv": {
+            "title": "Misstänkt sabotage vid försvarsindustri"
+          },
+          "en": {
+            "title": "Suspected sabotage at defence industry"
+          }
+        }
+      ]
+    },
+    {
+      "id": "17489479094b",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-24T14:18:11+01:00",
+      "last_published_at": "2026-12-24T14:23:58+01:00",
+      "lead": {
+        "id": "17489479094b",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/4Ez8ka/fartyg-attackerat-utanfor-oman-flera-skadade",
+        "guid": "https://www.aftonbladet.se/nyheter/a/4Ez8ka/fartyg-attackerat-utanfor-oman-flera-skadade?utm_medium=rss",
+        "published_at": "2026-12-24T14:18:11+01:00",
+        "fetched_at": "2026-12-24T14:30:52+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Fartyg attackerat utanför Oman – flera skadade",
+          "summary": "En okänd projektil har riktats mot ett fartyg utanför Omans kust, enligt den brittiska…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Ship attacked off Oman – several injured",
+          "summary": "An unidentified projectile was aimed at a vessel off the coast of Oman, according to the British…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T14:30:58+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "72fd7cc093b3",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/tankfartyg-beskjutet-vid-hormuzsundet-flera-skadade",
+          "published_at": "2026-12-24T14:23:58+01:00",
+          "sv": {
+            "title": "Tankfartyg beskjutet vid Hormuzsundet – flera skadade"
+          },
+          "en": {
+            "title": "Tanker shot at in Strait of Hormuz – several injured"
+          }
+        },
+        {
+          "id": "17489479094b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/4Ez8ka/fartyg-attackerat-utanfor-oman-flera-skadade",
+          "published_at": "2026-12-24T14:18:11+01:00",
+          "sv": {
+            "title": "Fartyg attackerat utanför Oman – flera skadade"
+          },
+          "en": {
+            "title": "Ship attacked off Oman – several injured"
           }
         }
       ]
