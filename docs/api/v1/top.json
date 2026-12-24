@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T09:15:55+01:00",
-  "count": 15,
+  "generated_at": "2026-12-24T09:31:01+01:00",
+  "count": 16,
   "stories": [
     {
       "id": "6d058029767f",
@@ -278,17 +278,18 @@
     },
     {
       "id": "2be7d7b28e84",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "sr",
         "svt",
         "svd",
         "aftonbladet",
         "sydsvenskan",
-        "tv4"
+        "tv4",
+        "dn"
       ],
       "first_published_at": "2026-12-24T07:06:00+01:00",
-      "last_published_at": "2026-12-24T08:37:26+01:00",
+      "last_published_at": "2026-12-24T09:21:39+01:00",
       "lead": {
         "id": "2be7d7b28e84",
         "schema_version": 1,
@@ -316,6 +317,18 @@
         }
       },
       "items": [
+        {
+          "id": "61c36ac9cdc6",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/nedskjutna-foremalet-i-finland-hittat",
+          "published_at": "2026-12-24T09:21:39+01:00",
+          "sv": {
+            "title": "Nedskjutna föremålet i Finland hittat"
+          },
+          "en": {
+            "title": "Shot-down object in Finland found"
+          }
+        },
         {
           "id": "71f16aa0babb",
           "source": "svd",
@@ -1068,76 +1081,127 @@
       ]
     },
     {
-      "id": "67df799a38cd",
-      "source_count": 3,
+      "id": "d9afe6c5c744",
+      "source_count": 2,
       "sources": [
-        "aftonbladet",
         "sydsvenskan",
-        "gp"
+        "dn"
       ],
-      "first_published_at": "2026-12-23T13:02:02+01:00",
-      "last_published_at": "2026-12-23T21:20:47+01:00",
+      "first_published_at": "2026-12-24T07:15:18+01:00",
+      "last_published_at": "2026-12-24T09:28:12+01:00",
       "lead": {
-        "id": "67df799a38cd",
+        "id": "d9afe6c5c744",
         "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/3B6gy0/gangman-gripen-i-osterrike",
-        "guid": "https://www.aftonbladet.se/nyheter/a/3B6gy0/gangman-gripen-i-osterrike?utm_medium=rss",
-        "published_at": "2026-12-23T13:02:02+01:00",
-        "fetched_at": "2026-12-23T13:15:40+01:00",
-        "category": "crime",
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/sport/idrotten-larmar-i-elkrisen-nara-doden-situation",
+        "guid": "1814248e-9422-4dc2-bf79-2bb4569dfef8",
+        "published_at": "2026-12-24T07:15:18+01:00",
+        "fetched_at": "2026-12-24T07:16:00+01:00",
+        "category": "sports",
+        "image_url": "https://static.bonniernews.se/ba/71d564f3-091a-4fad-b9ab-152b9dec5276.jpg?width=600",
         "sv": {
-          "title": "Gängman gripen i Österrike",
-          "summary": "En 18-årig svensk man med tongivande roll i ett kriminellt nätverk har gripits i Österrike, skriver…",
+          "title": "Idrotten larmar i elkrisen: ”Nära döden-situation”",
+          "summary": "Elkrisen pressar svensk idrott till bristningsgränsen. Nu kräver föreningslivet, med Riksidrottsförbundet (RF) i spetsen, elstöd från regeringen. – Läget är akut, säger RF:s ordförande Anna Iwarsson.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Gang member arrested in Austria",
-          "summary": "An 18-year-old Swedish man with a leading role in a criminal network has been arrested in Austria, writes…"
+          "title": "Sports alarmed by power crisis: \"Near-death situation\"",
+          "summary": "The power crisis is pushing Swedish sport to breaking point. Now the voluntary sector, led by the Swedish Sports Confederation (RF), is demanding electricity support from the government. \"The situation is acute,\" says RF chair Anna Iwarsson."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-23T13:15:46+01:00"
+          "translated_at": "2026-12-24T07:16:08+01:00"
         }
       },
       "items": [
         {
-          "id": "a7c2285e60b4",
-          "source": "gp",
-          "url": "https://www.gp.se/krim/gangmannen-erkande-allt-efter-fem-ar-pa-flykt.a98cd095-e056-5000-b5dd-adf9ea3f499f",
-          "published_at": "2026-12-23T21:20:47+01:00",
+          "id": "5c5a614bb3dc",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/idrotten-larmar-i-elkrisen-nara-doden-situation",
+          "published_at": "2026-12-24T09:28:12+01:00",
           "sv": {
-            "title": "Gängmannen erkände allt – efter fem år på flykt"
+            "title": "Idrotten larmar i elkrisen: ”Nära döden-situation”"
           },
           "en": {
-            "title": "Gang member confessed everything – after five years on the run"
+            "title": "Sports bodies sound alarm over power crisis: \"Near-death situation\""
           }
         },
         {
-          "id": "b6268453e9ee",
+          "id": "d9afe6c5c744",
           "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/gangman-gripen-i-osterrike",
-          "published_at": "2026-12-23T13:33:58+01:00",
+          "url": "https://www.sydsvenskan.se/sport/idrotten-larmar-i-elkrisen-nara-doden-situation",
+          "published_at": "2026-12-24T07:15:18+01:00",
           "sv": {
-            "title": "Gängman gripen i Österrike"
+            "title": "Idrotten larmar i elkrisen: ”Nära döden-situation”"
           },
           "en": {
-            "title": "Gang member arrested in Austria"
+            "title": "Sports alarmed by power crisis: \"Near-death situation\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "b563533b9ac2",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-24T08:36:28+01:00",
+      "last_published_at": "2026-12-24T09:16:31+01:00",
+      "lead": {
+        "id": "b563533b9ac2",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/8PBk9E/trump-kuba-ar-fint-men-har-ingen-olja",
+        "guid": "https://www.aftonbladet.se/nyheter/a/8PBk9E/trump-kuba-ar-fint-men-har-ingen-olja?utm_medium=rss",
+        "published_at": "2026-12-24T08:36:28+01:00",
+        "fetched_at": "2026-12-24T08:45:40+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/28fa517d-e3bf-398b-b43a-8d1d74d953f1?format=auto&s=34a46025d6d29782c0d3dd93e55de2c6b7095242&w=1000",
+        "sv": {
+          "title": "Trump: Kuba är fint – men har ingen olja",
+          "summary": "Kuba har vackra stränder, men tyvärr ingen olja. Det konstaterar USA:s president Donald Trump i en…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trump: Cuba is nice – but has no oil",
+          "summary": "Cuba has beautiful beaches, but unfortunately no oil. So says US President Donald Trump in a…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T08:45:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "97f100646fa2",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/trump-kuba-ar-fint-men-saknar-olja",
+          "published_at": "2026-12-24T09:16:31+01:00",
+          "sv": {
+            "title": "Trump: Kuba är fint – men saknar olja"
+          },
+          "en": {
+            "title": "Trump: Cuba is nice – but lacks oil"
           }
         },
         {
-          "id": "67df799a38cd",
+          "id": "b563533b9ac2",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/3B6gy0/gangman-gripen-i-osterrike",
-          "published_at": "2026-12-23T13:02:02+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/8PBk9E/trump-kuba-ar-fint-men-har-ingen-olja",
+          "published_at": "2026-12-24T08:36:28+01:00",
           "sv": {
-            "title": "Gängman gripen i Österrike"
+            "title": "Trump: Kuba är fint – men har ingen olja"
           },
           "en": {
-            "title": "Gang member arrested in Austria"
+            "title": "Trump: Cuba is nice – but has no oil"
           }
         }
       ]
