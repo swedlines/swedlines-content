@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-24T15:31:14+01:00",
+  "generated_at": "2026-12-24T16:01:18+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cf3e90bcba3d",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/quiz/quiz-vad-kan-du-om-julfilmer",
+      "guid": "4c232c79-400d-4270-b0ac-2898b2851653",
+      "published_at": "2026-12-24T16:00:00+01:00",
+      "fetched_at": "2026-12-24T16:01:12+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Quiz: Vad kan du om julfilmer?",
+        "summary": "Jul jul, filmiska jul. Äntligen får man slå sig ner och stirra på dumburken. Men vad kan du egentligen om julfilmer? Testa dina kunskaper här!",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Quiz: How much do you know about Christmas movies?",
+        "summary": "Jingle bells, movie magic. Finally you can settle down and stare at the box. But how much do you actually know about Christmas movies? Test your knowledge here!"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T16:01:16+01:00"
+      }
+    },
     {
       "id": "5c523bfc1bce",
       "schema_version": 1,
@@ -5519,33 +5545,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T09:45:50+01:00"
-      }
-    },
-    {
-      "id": "95d092292e1f",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/Abdqvx/vi-har-ocksa-skal-att-vara-stolta",
-      "guid": "https://www.svd.se/a/Abdqvx/vi-har-ocksa-skal-att-vara-stolta?utm_medium=rss",
-      "published_at": "2026-12-21T08:30:00+01:00",
-      "fetched_at": "2026-12-21T08:45:56+01:00",
-      "category": "culture",
-      "image_url": "https://akamai.vgc.no/v2/images/475a7564-24a1-3bb7-9960-78bcd52ad819?format=auto&s=5e21904569452ecb0cb4a40ac6014210232831ab&w=1000",
-      "sv": {
-        "title": "Vi har också skäl att vara stolta",
-        "summary": "Intresset för europeiska motståndsmuseer ökar. Det är märkligt att Sverige än i dag saknar en sådan…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "We also have reason to be proud",
-        "summary": "Interest in European resistance museums is growing. It is strange that Sweden still lacks such a…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T08:46:11+01:00"
       }
     }
   ]
