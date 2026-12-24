@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-24T19:15:45+01:00",
+  "generated_at": "2026-12-24T19:30:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "00489c855751",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/man-pakord-av-sparvagn.be50adb8-cfbd-53a8-ac76-41be2b77d875",
+      "guid": "be50adb8-cfbd-53a8-ac76-41be2b77d875",
+      "published_at": "2026-12-24T19:24:06+01:00",
+      "fetched_at": "2026-12-24T19:30:52+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Göteborg",
+        "Tagg: breaking-GP",
+        "Tagg: Spårvagnar",
+        "Tagg: Polisen",
+        "Tagg: Gamlestaden",
+        "Tagg: Trafik"
+      ],
+      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+      "sv": {
+        "title": "Man påkörd av spårvagn i Gamlestaden",
+        "summary": "Uppges vara allvarligt skadad.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man hit by tram in Gamlestaden",
+        "summary": "Reportedly seriously injured."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T19:30:56+01:00"
+      }
+    },
     {
       "id": "b1dae98ef2bf",
       "schema_version": 1,
@@ -5396,32 +5431,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T05:15:47+01:00"
-      }
-    },
-    {
-      "id": "3dd22d1aff42",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/vast/legg-pa-agg-butiken-i-landvetters-drag-mot-buset",
-      "guid": "https://www.svt.se/nyheter/lokalt/vast/legg-pa-agg-butiken-i-landvetters-drag-mot-buset",
-      "published_at": "2026-12-20T20:39:14+01:00",
-      "fetched_at": "2026-12-20T20:45:42+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Legg på ägg – butiken i Landvetters drag mot buset",
-        "summary": "När en matbutik i Landvetter hörde om busstreck med äggkastning valde man att agera. Nu gäller därför 18-årsgräns på köp av ägg.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Put Eggs on It – Landvetter store takes action against troublemakers",
-        "summary": "When a grocery store in Landvetter heard about bus pranks involving egg-throwing, it chose to act. There is now an 18-year age limit for buying eggs."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-20T20:45:52+01:00"
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T19:15:45+01:00",
-  "count": 25,
+  "generated_at": "2026-12-24T19:30:58+01:00",
+  "count": 26,
   "stories": [
     {
       "id": "6d058029767f",
@@ -626,6 +626,107 @@
       ]
     },
     {
+      "id": "c3b14ae5be46",
+      "source_count": 5,
+      "sources": [
+        "svt",
+        "svd",
+        "expressen",
+        "aftonbladet",
+        "gp"
+      ],
+      "first_published_at": "2026-12-24T18:01:47+01:00",
+      "last_published_at": "2026-12-24T19:24:06+01:00",
+      "lead": {
+        "id": "c3b14ae5be46",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes",
+        "guid": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes",
+        "published_at": "2026-12-24T18:01:47+01:00",
+        "fetched_at": "2026-12-24T18:15:53+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Person påkörd av spårvagn i Göteborg",
+          "summary": "En person har blivit påkörd av en spårvagn i Gamlestaden i Göteborg. Personen har förts till sjukhus med ambulans. Skadeläget är ännu okänt.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Person hit by tram in Göteborg",
+          "summary": "A person has been hit by a tram in Gamlestaden in Göteborg. The person has been taken to hospital by ambulance. The extent of injuries is still unknown."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T18:16:00+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "00489c855751",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/man-pakord-av-sparvagn.be50adb8-cfbd-53a8-ac76-41be2b77d875",
+          "published_at": "2026-12-24T19:24:06+01:00",
+          "sv": {
+            "title": "Man påkörd av spårvagn i Gamlestaden"
+          },
+          "en": {
+            "title": "Man hit by tram in Gamlestaden"
+          }
+        },
+        {
+          "id": "b1dae98ef2bf",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Ebwn02/person-pakord-av-sparvagn-i-goteborg",
+          "published_at": "2026-12-24T19:09:31+01:00",
+          "sv": {
+            "title": "Person påkörd av spårvagn i Göteborg"
+          },
+          "en": {
+            "title": "Person hit by tram in Göteborg"
+          }
+        },
+        {
+          "id": "2a96bf3b4ca7",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/person-pakord-av-sparvagn-i-goteborg",
+          "published_at": "2026-12-24T18:27:12+01:00",
+          "sv": {
+            "title": "Person påkörd av spårvagn i Göteborg"
+          },
+          "en": {
+            "title": "Person hit by tram in Göteborg"
+          }
+        },
+        {
+          "id": "29e751a71dc1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81516",
+          "published_at": "2026-12-24T18:24:21+01:00",
+          "sv": {
+            "title": "Person påkörd av spårvagn i Göteborg"
+          },
+          "en": {
+            "title": "Person hit by tram in Göteborg"
+          }
+        },
+        {
+          "id": "c3b14ae5be46",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes",
+          "published_at": "2026-12-24T18:01:47+01:00",
+          "sv": {
+            "title": "Person påkörd av spårvagn i Göteborg"
+          },
+          "en": {
+            "title": "Person hit by tram in Göteborg"
+          }
+        }
+      ]
+    },
+    {
       "id": "f4cb8361b244",
       "source_count": 5,
       "sources": [
@@ -823,94 +924,6 @@
           },
           "en": {
             "title": "Rojava committees' action – Nazi-saluting doll"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c3b14ae5be46",
-      "source_count": 4,
-      "sources": [
-        "svt",
-        "svd",
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-24T18:01:47+01:00",
-      "last_published_at": "2026-12-24T19:09:31+01:00",
-      "lead": {
-        "id": "c3b14ae5be46",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes",
-        "guid": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes",
-        "published_at": "2026-12-24T18:01:47+01:00",
-        "fetched_at": "2026-12-24T18:15:53+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Person påkörd av spårvagn i Göteborg",
-          "summary": "En person har blivit påkörd av en spårvagn i Gamlestaden i Göteborg. Personen har förts till sjukhus med ambulans. Skadeläget är ännu okänt.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Person hit by tram in Göteborg",
-          "summary": "A person has been hit by a tram in Gamlestaden in Göteborg. The person has been taken to hospital by ambulance. The extent of injuries is still unknown."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-24T18:16:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "b1dae98ef2bf",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Ebwn02/person-pakord-av-sparvagn-i-goteborg",
-          "published_at": "2026-12-24T19:09:31+01:00",
-          "sv": {
-            "title": "Person påkörd av spårvagn i Göteborg"
-          },
-          "en": {
-            "title": "Person hit by tram in Göteborg"
-          }
-        },
-        {
-          "id": "2a96bf3b4ca7",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/person-pakord-av-sparvagn-i-goteborg",
-          "published_at": "2026-12-24T18:27:12+01:00",
-          "sv": {
-            "title": "Person påkörd av spårvagn i Göteborg"
-          },
-          "en": {
-            "title": "Person hit by tram in Göteborg"
-          }
-        },
-        {
-          "id": "29e751a71dc1",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81516",
-          "published_at": "2026-12-24T18:24:21+01:00",
-          "sv": {
-            "title": "Person påkörd av spårvagn i Göteborg"
-          },
-          "en": {
-            "title": "Person hit by tram in Göteborg"
-          }
-        },
-        {
-          "id": "c3b14ae5be46",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes",
-          "published_at": "2026-12-24T18:01:47+01:00",
-          "sv": {
-            "title": "Person påkörd av spårvagn i Göteborg"
-          },
-          "en": {
-            "title": "Person hit by tram in Göteborg"
           }
         }
       ]
@@ -1390,6 +1403,69 @@
           },
           "en": {
             "title": "Lycksele BB is open over Christmas for the first time in six years"
+          }
+        }
+      ]
+    },
+    {
+      "id": "03782582ec89",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "svd"
+      ],
+      "first_published_at": "2026-12-24T19:14:23+01:00",
+      "last_published_at": "2026-12-24T19:20:37+01:00",
+      "lead": {
+        "id": "03782582ec89",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/nyheter/handelskriget-trappas-upp-trump-ska-skriva-under-chipstopp",
+        "guid": "0cca2920-7727-4a9b-bda3-226c7b06140f",
+        "published_at": "2026-12-24T19:14:23+01:00",
+        "fetched_at": "2026-12-24T19:15:39+01:00",
+        "category": "economy",
+        "image_url": "https://static.bonniernews.se/ba/5835a08b-585e-48dd-b9d4-4da5b511b2ff.jpg?width=600",
+        "sv": {
+          "title": "Handelskriget trappas upp – Trump ska skriva under chipstopp",
+          "summary": "USA:s president Donald Trump säger att han kommer att underteckna en ny lag om skärpta restriktioner för export av mikrochip.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trade war escalates – Trump to sign chip export ban",
+          "summary": "US President Donald Trump says he will sign a new law tightening restrictions on the export of microchips."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T19:15:43+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d2a01cc552cb",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81518",
+          "published_at": "2026-12-24T19:20:37+01:00",
+          "sv": {
+            "title": "Trump ska godkänna lag om chiprestriktioner"
+          },
+          "en": {
+            "title": "Trump to approve law on chip restrictions"
+          }
+        },
+        {
+          "id": "03782582ec89",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/handelskriget-trappas-upp-trump-ska-skriva-under-chipstopp",
+          "published_at": "2026-12-24T19:14:23+01:00",
+          "sv": {
+            "title": "Handelskriget trappas upp – Trump ska skriva under chipstopp"
+          },
+          "en": {
+            "title": "Trade war escalates – Trump to sign chip export ban"
           }
         }
       ]
