@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-24T09:15:55+01:00",
+  "generated_at": "2026-12-24T09:45:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e2dc413d1591",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9371310",
+      "guid": "rss:sr.se/article/9371310",
+      "published_at": "2026-12-24T09:44:00+01:00",
+      "fetched_at": "2026-12-24T09:45:43+01:00",
+      "category": "science_tech",
+      "sv": {
+        "title": "Bank-id utsatta för överbelastningsattack",
+        "summary": "Under julaftonsmorgonen utsattes bank-id för en överbelastningsattack, som ledde till problem med anslutna tjänster så som Swish för vissa användare. Det bekräftar Malina Röstlund, presstalesperson på Bank-id.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "BankID hit by denial-of-service attack",
+        "summary": "On Christmas Eve morning, BankID was hit by a denial-of-service attack, which led to problems for connected services such as Swish for some users. This is confirmed by press spokesperson Malina Röstlund at BankID."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T09:45:51+01:00"
+      }
+    },
     {
       "id": "b967eed9fd49",
       "schema_version": 1,
@@ -5396,39 +5422,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-10T20:31:07+01:00"
-      }
-    },
-    {
-      "id": "3148fa4e1883",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/sverige/experten-bisarr-vag-av-natattacker-just-nu.f3030341-f3a0-57c5-ba64-bb90a976e74e",
-      "guid": "f3030341-f3a0-57c5-ba64-bb90a976e74e",
-      "published_at": "2026-12-10T19:20:52+01:00",
-      "fetched_at": "2026-12-10T19:45:50+01:00",
-      "category": "science_tech",
-      "feed_categories": [
-        "Sverige",
-        "Tagg: breaking-GP",
-        "Tagg: It-säkerhet",
-        "Tagg: IT-brott"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/f00e6c58-eb9b-3c0e-86cd-7bb7172748c2",
-      "sv": {
-        "title": "Experten: Bisarr våg av nätattacker",
-        "summary": "Slår larm och uppmanar svenska folket att lämna så få uppgifter som möjligt.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Expert: Bizarre wave of online attacks",
-        "summary": "Sounds the alarm and urges the Swedish people to leave as little information as possible."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-10T19:45:58+01:00"
       }
     }
   ]
