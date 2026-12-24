@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:31:03+01:00",
+  "generated_at": "2026-12-24T14:45:50+01:00",
   "count": 22,
   "stories": [
     {
@@ -703,6 +703,94 @@
       ]
     },
     {
+      "id": "f4cb8361b244",
+      "source_count": 4,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-24T13:36:04+01:00",
+      "last_published_at": "2026-12-24T14:44:02+01:00",
+      "lead": {
+        "id": "f4cb8361b244",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri",
+        "guid": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri/",
+        "published_at": "2026-12-24T13:36:04+01:00",
+        "fetched_at": "2026-12-24T13:45:41+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Misstänkt sabotage vid försvarsindustri",
+          "summary": "Säpo utreder misstänkt försök till sabotage efter att en man greps i tisdags. Enligt häktningsframställan greps den 62-åriga mannen misstänkt för ett brott begånget i ett industriområde i Karlskoga där både Saab och Bofors är verksamma.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Suspected sabotage at defence industry",
+          "summary": "The Security Service (Säpo) is investigating a suspected attempted sabotage after a man was arrested on Tuesday. According to the application for remand, the 62-year-old man was arrested on suspicion of a crime committed in an industrial area in Karlskoga where both Saab and Bofors operate."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T13:45:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "75aa564128d8",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/haktad-for-sabotageplan-pa-boforsomradet",
+          "published_at": "2026-12-24T14:44:02+01:00",
+          "sv": {
+            "title": "Häktad för sabotageplan på Boforsområdet"
+          },
+          "en": {
+            "title": "Foreign national remanded in custody over sabotage plot at Bofors site"
+          }
+        },
+        {
+          "id": "0c4d45d2c3d8",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/haktad-for-sabotageplan-nara-forsvarsindustrin",
+          "published_at": "2026-12-24T14:40:23+01:00",
+          "sv": {
+            "title": "Häktad för sabotageplan nära försvarsindustrin"
+          },
+          "en": {
+            "title": "Foreign national remanded in custody over sabotage plot near defence industry"
+          }
+        },
+        {
+          "id": "0bbbaddc4785",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/bkz21q/haktad-for-sabotageplan-nara-forsvarsindustrin",
+          "published_at": "2026-12-24T14:29:16+01:00",
+          "sv": {
+            "title": "Häktad för sabotageplan nära försvarsindustrin"
+          },
+          "en": {
+            "title": "Man remanded in custody over sabotage plot near defence industry"
+          }
+        },
+        {
+          "id": "f4cb8361b244",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri",
+          "published_at": "2026-12-24T13:36:04+01:00",
+          "sv": {
+            "title": "Misstänkt sabotage vid försvarsindustri"
+          },
+          "en": {
+            "title": "Suspected sabotage at defence industry"
+          }
+        }
+      ]
+    },
+    {
       "id": "ae091379ecc5",
       "source_count": 4,
       "sources": [
@@ -1277,68 +1365,6 @@
           },
           "en": {
             "title": "Pauses services after cyberattacks"
-          }
-        }
-      ]
-    },
-    {
-      "id": "f4cb8361b244",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-24T13:36:04+01:00",
-      "last_published_at": "2026-12-24T14:29:16+01:00",
-      "lead": {
-        "id": "f4cb8361b244",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri",
-        "guid": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri/",
-        "published_at": "2026-12-24T13:36:04+01:00",
-        "fetched_at": "2026-12-24T13:45:41+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Misstänkt sabotage vid försvarsindustri",
-          "summary": "Säpo utreder misstänkt försök till sabotage efter att en man greps i tisdags. Enligt häktningsframställan greps den 62-åriga mannen misstänkt för ett brott begånget i ett industriområde i Karlskoga där både Saab och Bofors är verksamma.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Suspected sabotage at defence industry",
-          "summary": "The Security Service (Säpo) is investigating a suspected attempted sabotage after a man was arrested on Tuesday. According to the application for remand, the 62-year-old man was arrested on suspicion of a crime committed in an industrial area in Karlskoga where both Saab and Bofors operate."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-24T13:45:45+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0bbbaddc4785",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/bkz21q/haktad-for-sabotageplan-nara-forsvarsindustrin",
-          "published_at": "2026-12-24T14:29:16+01:00",
-          "sv": {
-            "title": "Häktad för sabotageplan nära försvarsindustrin"
-          },
-          "en": {
-            "title": "Man remanded in custody over sabotage plot near defence industry"
-          }
-        },
-        {
-          "id": "f4cb8361b244",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/misstankt-sabotage-vid-forsvarsindustri",
-          "published_at": "2026-12-24T13:36:04+01:00",
-          "sv": {
-            "title": "Misstänkt sabotage vid försvarsindustri"
-          },
-          "en": {
-            "title": "Suspected sabotage at defence industry"
           }
         }
       ]
