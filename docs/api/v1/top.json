@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T08:45:48+01:00",
-  "count": 14,
+  "generated_at": "2026-12-24T09:15:55+01:00",
+  "count": 15,
   "stories": [
     {
       "id": "6d058029767f",
@@ -592,6 +592,82 @@
       ]
     },
     {
+      "id": "5aacae1bf290",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sr"
+      ],
+      "first_published_at": "2026-12-24T00:55:18+01:00",
+      "last_published_at": "2026-12-24T09:04:00+01:00",
+      "lead": {
+        "id": "5aacae1bf290",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wd8mwL/rio-de-janeiro-infor-turistskatt",
+        "guid": "https://www.svd.se/a/wd8mwL/rio-de-janeiro-infor-turistskatt?utm_medium=rss",
+        "published_at": "2026-12-24T00:55:18+01:00",
+        "fetched_at": "2026-12-24T01:01:03+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/63d867b1-3cfb-31b9-99f3-650e37d457fc?format=auto&s=e6b959a49957c49432615b26203680e6c0f0c224&w=1000",
+        "sv": {
+          "title": "Rio de Janeiro inför turistskatt",
+          "summary": "Snart blir det dyrare att turista i Rio de Janeiro. Den brasilianska storstaden kommer från och med…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Rio de Janeiro introduces tourist tax",
+          "summary": "Tourism in Rio de Janeiro will soon become more expensive. The Brazilian metropolis will from…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T01:01:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "caa3cc818b00",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9371296",
+          "published_at": "2026-12-24T09:04:00+01:00",
+          "sv": {
+            "title": "Brasilien inför turistskatt – då blir det dyrare"
+          },
+          "en": {
+            "title": "Brazil introduces tourist tax – it will get more expensive"
+          }
+        },
+        {
+          "id": "8fb0a44991ea",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/0v47PJ/rio-de-janeiro-infor-turistskatt",
+          "published_at": "2026-12-24T00:55:18+01:00",
+          "sv": {
+            "title": "Rio de Janeiro inför turistskatt"
+          },
+          "en": {
+            "title": "Rio de Janeiro introduces tourist tax"
+          }
+        },
+        {
+          "id": "5aacae1bf290",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wd8mwL/rio-de-janeiro-infor-turistskatt",
+          "published_at": "2026-12-24T00:55:18+01:00",
+          "sv": {
+            "title": "Rio de Janeiro inför turistskatt"
+          },
+          "en": {
+            "title": "Rio de Janeiro introduces tourist tax"
+          }
+        }
+      ]
+    },
+    {
       "id": "d56c02c87fa5",
       "source_count": 3,
       "sources": [
@@ -1067,6 +1143,68 @@
       ]
     },
     {
+      "id": "9cdc4b53f678",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-24T08:47:44+01:00",
+      "last_published_at": "2026-12-24T09:14:41+01:00",
+      "lead": {
+        "id": "9cdc4b53f678",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/AR3Mpz/bank-id-utsatt-for-attack",
+        "guid": "https://www.aftonbladet.se/nyheter/a/AR3Mpz/bank-id-utsatt-for-attack?utm_medium=rss",
+        "published_at": "2026-12-24T08:47:44+01:00",
+        "fetched_at": "2026-12-24T09:00:55+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Bank-id utsatt för attack",
+          "summary": "Bank-id är utsatt för en överbelastningsattack. Flera användare larmar om problem att använda…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Bank-id Hit by Attack",
+          "summary": "Bank-id is hit by a denial-of-service attack. Several users report problems using…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T09:01:00+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b967eed9fd49",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/bank-id-utsatt-for-attack-problemet-lost",
+          "published_at": "2026-12-24T09:14:41+01:00",
+          "sv": {
+            "title": "Bank-id utsatt för attack – problemet löst"
+          },
+          "en": {
+            "title": "Bank-id hit by attack – problem solved"
+          }
+        },
+        {
+          "id": "9cdc4b53f678",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/AR3Mpz/bank-id-utsatt-for-attack",
+          "published_at": "2026-12-24T08:47:44+01:00",
+          "sv": {
+            "title": "Bank-id utsatt för attack"
+          },
+          "en": {
+            "title": "Bank-id Hit by Attack"
+          }
+        }
+      ]
+    },
+    {
       "id": "d0c5da3dab90",
       "source_count": 2,
       "sources": [
@@ -1187,69 +1325,6 @@
           },
           "en": {
             "title": "Fire at Gekås"
-          }
-        }
-      ]
-    },
-    {
-      "id": "5aacae1bf290",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-24T00:55:18+01:00",
-      "last_published_at": "2026-12-24T00:55:18+01:00",
-      "lead": {
-        "id": "5aacae1bf290",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wd8mwL/rio-de-janeiro-infor-turistskatt",
-        "guid": "https://www.svd.se/a/wd8mwL/rio-de-janeiro-infor-turistskatt?utm_medium=rss",
-        "published_at": "2026-12-24T00:55:18+01:00",
-        "fetched_at": "2026-12-24T01:01:03+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/63d867b1-3cfb-31b9-99f3-650e37d457fc?format=auto&s=e6b959a49957c49432615b26203680e6c0f0c224&w=1000",
-        "sv": {
-          "title": "Rio de Janeiro inför turistskatt",
-          "summary": "Snart blir det dyrare att turista i Rio de Janeiro. Den brasilianska storstaden kommer från och med…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Rio de Janeiro introduces tourist tax",
-          "summary": "Tourism in Rio de Janeiro will soon become more expensive. The Brazilian metropolis will from…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-24T01:01:10+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "8fb0a44991ea",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/0v47PJ/rio-de-janeiro-infor-turistskatt",
-          "published_at": "2026-12-24T00:55:18+01:00",
-          "sv": {
-            "title": "Rio de Janeiro inför turistskatt"
-          },
-          "en": {
-            "title": "Rio de Janeiro introduces tourist tax"
-          }
-        },
-        {
-          "id": "5aacae1bf290",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wd8mwL/rio-de-janeiro-infor-turistskatt",
-          "published_at": "2026-12-24T00:55:18+01:00",
-          "sv": {
-            "title": "Rio de Janeiro inför turistskatt"
-          },
-          "en": {
-            "title": "Rio de Janeiro introduces tourist tax"
           }
         }
       ]
