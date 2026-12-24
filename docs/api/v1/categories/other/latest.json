@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-24T06:30:58+01:00",
+  "generated_at": "2026-12-24T08:30:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "69386798263f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/parkering-pa-julafton-det-galler",
+      "guid": "https://www.expressen.se/nyheter/sverige/parkering-pa-julafton-det-galler/",
+      "published_at": "2026-12-24T08:16:19+01:00",
+      "fetched_at": "2026-12-24T08:30:49+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Parkering på julafton – det gäller",
+        "summary": "En parkeringsbot i julklapp – nej tack. Här är de parkeringsregler som gäller över jul.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Parking on Christmas Eve – the rules",
+        "summary": "A parking fine in your Christmas stocking – no thanks. Here are the parking rules that apply over Christmas."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T08:30:53+01:00"
+      }
+    },
     {
       "id": "0337018c5839",
       "schema_version": 1,
@@ -5534,33 +5560,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T05:15:40+01:00"
-      }
-    },
-    {
-      "id": "df93da2a5548",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/insandare/telefonforsaljarna-har-blivit-ett-trakasseri",
-      "guid": "https://www.dn.se/insandare/telefonforsaljarna-har-blivit-ett-trakasseri/",
-      "published_at": "2026-12-16T04:45:00+01:00",
-      "fetched_at": "2026-12-16T04:45:32+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/50a708e5-4a18-465f-ac7d-85ba11cd0084.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Insändare. Telefonförsäljarna har blivit ett trakasseri",
-        "summary": "INSÄNDARE. Sedan mobilabonnemanget förnyades har det i genomsnitt ringt försäljare varje dag i flera månader. Antalet samtal har nått en nivå där jag betraktar det som trakasseri, skriver Björn Mogensen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Letter: Telemarketers have become harassment",
-        "summary": "LETTER. Since the mobile subscription was renewed, salespeople have on average called every day for several months. The number of calls has reached a level I consider harassment, writes Björn Mogensen."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T04:45:39+01:00"
       }
     }
   ]
