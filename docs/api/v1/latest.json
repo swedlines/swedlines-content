@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-24T15:31:14+01:00",
+  "generated_at": "2026-12-24T15:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cb42bbbced2f",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/wall-street-inleder-halvdagen-pa-gront-gruvbolag-pressas",
+      "guid": "8ef99b65-afd9-450e-9273-4ca35b363d4a",
+      "published_at": "2026-12-24T15:36:14+01:00",
+      "fetched_at": "2026-12-24T15:45:42+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/37248eb5-660e-406f-9a50-eddb84762ab7.jpeg?width=600",
+      "sv": {
+        "title": "Wall Street inleder halvdagen på grönt – gruvbolag pressas",
+        "summary": "Vita husets ensidiga besked på onsdagen att landet förlänger handelsvapenvilan med Kina till nästa sommar fick fart på de amerikanska börsindexen under veckans sista, förkortade, handelsdag.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Wall Street opens half-day in green – mining companies under pressure",
+        "summary": "The White House's unilateral announcement on Wednesday that the country is extending the trade truce with China until next summer gave US stock indexes a boost on the final, shortened trading day of the week."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T15:45:46+01:00"
+      }
+    },
+    {
+      "id": "a6babaecf977",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/varlden/forsvarsexpert-om-ukrainas-missil-skapar-rysk-osakerhet",
+      "guid": "https://www.dn.se/varlden/forsvarsexpert-om-ukrainas-missil-skapar-rysk-osakerhet/",
+      "published_at": "2026-12-24T15:32:01+01:00",
+      "fetched_at": "2026-12-24T15:45:41+01:00",
+      "category": "world",
+      "image_url": "https://static.bonniernews.se/ba/19c76d76-6dec-4d61-92c5-8ab99fd5cc24.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Försvarsexpert om Ukrainas missil: ”Skapar rysk osäkerhet”",
+        "summary": "Ukraina meddelar triumfatoriskt att man för första gången, med 100 procents effektivitet, attackerat ett ryskt mål med den egentillverkade roboten FP-7. Även om beskedet egentligen inte säger något mer än så, kan det ändå betyda mycket på slagfältet.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Defence expert on Ukraine's missile: \"Creates Russian uncertainty\"",
+        "summary": "Ukraine triumphantly announces that it has for the first time attacked a Russian target with the domestically produced FP-7 missile, with 100 percent effectiveness. Although the announcement does not really say anything more than that, it could still mean a lot on the battlefield."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T15:45:46+01:00"
+      }
+    },
     {
       "id": "5c523bfc1bce",
       "schema_version": 1,
@@ -5360,59 +5414,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T00:30:48+01:00"
-      }
-    },
-    {
-      "id": "6b913422976b",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/kultur/namn-och-nytt-vandelmassa-och-pareidoli",
-      "guid": "https://www.dn.se/kultur/namn-och-nytt-vandelmassa-och-pareidoli/",
-      "published_at": "2026-12-24T00:00:00+01:00",
-      "fetched_at": "2026-12-24T00:00:59+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/aa9e4ee0-9dfa-415e-b400-4f718ec31040.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Namn och Nytt: Vandelmassa och pareidoli",
-        "summary": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Namn och Nytt: Vandelmassa and pareidolia",
-        "summary": "Here is today's Namn och Nytt. A classic DN section – every day since 1909. Nowadays with columns, comics and readers' contributions."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T00:01:06+01:00"
-      }
-    },
-    {
-      "id": "caacc37c68e9",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/alskade-karina-det-kostade-mannen-allt",
-      "guid": "https://www.expressen.se/nyheter/varlden/alskade-karina-det-kostade-mannen-allt/",
-      "published_at": "2026-12-23T23:47:16+01:00",
-      "fetched_at": "2026-12-24T00:01:01+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Älskade Karina – det kostade mannen allt",
-        "summary": "Pensionären betalade miljonbelopp till den unga vackra kvinnan som han trodde var ”sitt livs kärlek”, enligt belgiska HLN. Sedan fick 70-åringen veta den bittra sanningen. Nu har han förlorat allt.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Beloved Karina – it cost the man everything",
-        "summary": "The pensioner paid millions to the young, beautiful woman he believed was \"the love of his life\", according to Belgian HLN. Then the 70-year-old learned the bitter truth. Now he has lost everything."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T00:01:06+01:00"
       }
     }
   ]
