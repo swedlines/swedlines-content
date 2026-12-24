@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T14:01:07+01:00",
-  "count": 18,
+  "generated_at": "2026-12-24T14:15:46+01:00",
+  "count": 20,
   "stories": [
     {
       "id": "6d058029767f",
@@ -427,7 +427,7 @@
         "dn"
       ],
       "first_published_at": "2026-12-24T02:04:49+01:00",
-      "last_published_at": "2026-12-24T13:45:00+01:00",
+      "last_published_at": "2026-12-24T14:07:23+01:00",
       "lead": {
         "id": "01d9a005a196",
         "schema_version": 1,
@@ -455,6 +455,18 @@
         }
       },
       "items": [
+        {
+          "id": "3f24f6bd0314",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/4rwY9eI25bDEnIcFqbk6S7/zelenskyj-kraenkningar-mot-vapenvilan-har-skett",
+          "published_at": "2026-12-24T14:07:23+01:00",
+          "sv": {
+            "title": "Zelenskyj: Kränkningar mot vapenvilan har skett"
+          },
+          "en": {
+            "title": "Zelenskyy: Violations of the ceasefire have occurred"
+          }
+        },
         {
           "id": "a1acda78ef90",
           "source": "sr",
@@ -674,6 +686,94 @@
           },
           "en": {
             "title": "Rojava committees' action – Nazi-saluting doll"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ae091379ecc5",
+      "source_count": 4,
+      "sources": [
+        "expressen",
+        "svt",
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-24T13:58:50+01:00",
+      "last_published_at": "2026-12-24T14:11:29+01:00",
+      "lead": {
+        "id": "ae091379ecc5",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=218d80c4-5d4d-4052-9b7c-f1d541e7d86e",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=218d80c4-5d4d-4052-9b7c-f1d541e7d86e",
+        "published_at": "2026-12-24T13:58:50+01:00",
+        "fetched_at": "2026-12-24T14:15:36+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Kvinna hittad död i Västerås",
+          "summary": "Kvinna hittad död – en gripen",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Woman found dead in Västerås",
+          "summary": "Woman found dead – one arrested"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T14:15:42+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "67276bdb8e3c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Xo6A0n/kvinna-hittad-dod-man-anhallen",
+          "published_at": "2026-12-24T14:11:29+01:00",
+          "sv": {
+            "title": "Kvinna hittad död – man anhållen"
+          },
+          "en": {
+            "title": "Woman found dead – man detained"
+          }
+        },
+        {
+          "id": "ee3f1a3f4cf6",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81508",
+          "published_at": "2026-12-24T14:03:34+01:00",
+          "sv": {
+            "title": "Misstänkt mord i Västerås"
+          },
+          "en": {
+            "title": "Suspected murder in Västerås"
+          }
+        },
+        {
+          "id": "0eb9958cbabd",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/kvinna-hittad-dod-i-bostad-i-vasteras-polisen-utreder-misstankt-mord",
+          "published_at": "2026-12-24T14:01:09+01:00",
+          "sv": {
+            "title": "Kvinna hittad död i bostad i Västerås – polisen utreder misstänkt mord"
+          },
+          "en": {
+            "title": "Woman found dead in home in Västerås – police investigating suspected murder"
+          }
+        },
+        {
+          "id": "ae091379ecc5",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=218d80c4-5d4d-4052-9b7c-f1d541e7d86e",
+          "published_at": "2026-12-24T13:58:50+01:00",
+          "sv": {
+            "title": "Kvinna hittad död i Västerås"
+          },
+          "en": {
+            "title": "Woman found dead in Västerås"
           }
         }
       ]
@@ -1165,6 +1265,68 @@
           },
           "en": {
             "title": "Pauses services after cyberattacks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a9a3414c5a58",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "svd"
+      ],
+      "first_published_at": "2026-12-24T12:38:00+01:00",
+      "last_published_at": "2026-12-24T14:03:49+01:00",
+      "lead": {
+        "id": "a9a3414c5a58",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9371351",
+        "guid": "rss:sr.se/article/9371351",
+        "published_at": "2026-12-24T12:38:00+01:00",
+        "fetched_at": "2026-12-24T12:45:39+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Nederländerna stoppar Metas AI-glasögon",
+          "summary": "Företaget Meta, som bland annat äger Facebook, Instagram och Whatsapp, stoppas från att sälja sina smarta glasögon i Nederländerna. En nederländsk domstol har beslutat att glasögonen innebär ett allvarligt hot mot den personliga integriteten.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Netherlands bans Meta's AI glasses",
+          "summary": "Meta, which owns Facebook, Instagram and WhatsApp among others, is barred from selling its smart glasses in the Netherlands. A Dutch court has ruled that the glasses pose a serious threat to personal privacy."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-24T12:45:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "80cdb9ce7a8d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81507",
+          "published_at": "2026-12-24T14:03:49+01:00",
+          "sv": {
+            "title": "Nederländerna förbjuder Metas glasögon"
+          },
+          "en": {
+            "title": "The Netherlands bans Meta's glasses"
+          }
+        },
+        {
+          "id": "a9a3414c5a58",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9371351",
+          "published_at": "2026-12-24T12:38:00+01:00",
+          "sv": {
+            "title": "Nederländerna stoppar Metas AI-glasögon"
+          },
+          "en": {
+            "title": "Netherlands bans Meta's AI glasses"
           }
         }
       ]

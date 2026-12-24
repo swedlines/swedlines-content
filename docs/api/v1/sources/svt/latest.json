@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-24T10:15:52+01:00",
+  "generated_at": "2026-12-24T14:15:46+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0eb9958cbabd",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/vastmanland/kvinna-hittad-dod-i-bostad-i-vasteras-polisen-utreder-misstankt-mord",
+      "guid": "https://www.svt.se/nyheter/lokalt/vastmanland/kvinna-hittad-dod-i-bostad-i-vasteras-polisen-utreder-misstankt-mord",
+      "published_at": "2026-12-24T14:01:09+01:00",
+      "fetched_at": "2026-12-24T14:15:34+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Kvinna hittad död i bostad i Västerås – polisen utreder misstänkt mord",
+        "summary": "En kvinna i 30-årsålderna hittades avliden i Haga i Västerås på julaftonsmorgonen. En man i 40-årsåldern är anhållen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Woman found dead in home in Västerås – police investigating suspected murder",
+        "summary": "A woman in her 30s was found dead in Haga in Västerås on Christmas Eve morning. A man in his 40s has been detained."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T14:15:42+01:00"
+      }
+    },
     {
       "id": "b1d63142dee4",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T17:31:06+01:00"
-      }
-    },
-    {
-      "id": "7a71b40899a3",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/inrikes/uppgifter-om-gravida-lackta-drabbade-informeras-inte",
-      "guid": "https://www.svt.se/nyheter/inrikes/uppgifter-om-gravida-lackta-drabbade-informeras-inte",
-      "published_at": "2026-12-17T16:57:08+01:00",
-      "fetched_at": "2026-12-17T17:00:53+01:00",
-      "category": "science_tech",
-      "sv": {
-        "title": "Uppgifter om gravida läckta – drabbade informeras inte",
-        "summary": "Hackare har kommit över uppgifter om graviditeter och preventivmedel från hundratals användare av appen Natural Cycles. Men de drabbade har inte informerats. SVT har gått igenom IMY-anmälningar – som visar att flera stora svenska företag utsatts för dataintrång i höst.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Pregnancy data leaked – affected users not informed",
-        "summary": "Hackers have obtained data on pregnancies and contraceptive use from hundreds of users of the Natural Cycles app. But those affected have not been informed. SVT has reviewed IMY reports – which show that several large Swedish companies were hit by data breaches this autumn."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T17:01:06+01:00"
       }
     }
   ]
