@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-24T15:15:54+01:00",
+  "generated_at": "2026-12-24T18:16:07+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c3b14ae5be46",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes",
+      "guid": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes",
+      "published_at": "2026-12-24T18:01:47+01:00",
+      "fetched_at": "2026-12-24T18:15:53+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Person påkörd av spårvagn i Göteborg",
+        "summary": "En person har blivit påkörd av en spårvagn i Gamlestaden i Göteborg. Personen har förts till sjukhus med ambulans. Skadeläget är ännu okänt.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Person hit by tram in Göteborg",
+        "summary": "A person has been hit by a tram in Gamlestaden in Göteborg. The person has been taken to hospital by ambulance. The extent of injuries is still unknown."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-24T18:16:00+01:00"
+      }
+    },
     {
       "id": "2c16b9220d57",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T18:16:03+01:00"
-      }
-    },
-    {
-      "id": "ae4f0fa1521d",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/sport/artikel/ryska-svaret-mot-europa-forradiskt",
-      "guid": "https://www.svt.se/sport/artikel/ryska-svaret-mot-europa-forradiskt",
-      "published_at": "2026-12-17T17:53:54+01:00",
-      "fetched_at": "2026-12-17T18:01:00+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Ryska svaret mot Europa: ”Förrädiskt”",
-        "summary": "EU skärper sanktionerna mot Ryssland – nu svarar landet. – Vi har fortfarande en stor strid framför oss. Den bottnar i de förrädiska beslut som regeringarna i Europeiska unionen (EU) och Kanada har fattat, säger Rysslands idrottsminister Michail Degtjarjov.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Russia's response to Europe: \"Treacherous\"",
-        "summary": "The EU is tightening sanctions against Russia – now the country is responding. – We still have a great battle ahead of us. It is rooted in the treacherous decisions that the governments of the European Union (EU) and Canada have made, says Russian sports minister Mikhail Degtyarev."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T18:01:13+01:00"
       }
     }
   ]
