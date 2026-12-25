@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T06:30:55+01:00",
+  "generated_at": "2026-12-25T07:31:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7c01824f48b8",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d3504b5c-58d5-4c63-91e8-979486c15974",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d3504b5c-58d5-4c63-91e8-979486c15974",
+      "published_at": "2026-12-25T07:26:55+01:00",
+      "fetched_at": "2026-12-25T07:30:55+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "En död i brand i Falköping",
+        "summary": "Flerbostadshus evakuerat",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "One dead in fire in Falköping",
+        "summary": "Apartment building evacuated"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T07:31:00+01:00"
+      }
+    },
     {
       "id": "41ae5fc20e96",
       "schema_version": 1,
@@ -5413,35 +5439,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T08:30:54+01:00"
-      }
-    },
-    {
-      "id": "12453c45cbff",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/2MAUMhA4O424Q5QooSTg0P/rekordmanga-barn-anvaender-fetmalaekemedel",
-      "guid": "2MAUMhA4O424Q5QooSTg0P",
-      "published_at": "2026-12-21T08:11:42+01:00",
-      "fetched_at": "2026-12-21T08:15:41+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Rekordmånga barn använder fetmaläkemedel",
-        "summary": "Allt fler personer i Sverige får läkemedel mot obesitas, och även bland barn ökar användningen. Sedan 2018 har omkring 270 000 personer hämtat ut läkemedlet, och bland barn och unga upp till 17 år är antalet behandlade högre än någonsin.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Record number of children using obesity drugs",
-        "summary": "More and more people in Sweden are getting obesity medication, and use is also rising among children. Since 2018, around 270,000 people have collected the drug, and among children and young people up to 17, the number treated is higher than ever."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T08:15:50+01:00"
       }
     }
   ]

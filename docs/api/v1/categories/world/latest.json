@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-25T07:15:52+01:00",
+  "generated_at": "2026-12-25T07:31:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9f15cb36b698",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/varlden/flera-skadade-i-ryska-attacker-i-ukraina",
+      "guid": "8d92e9aa-0089-4b71-b36d-5f77559648ad",
+      "published_at": "2026-12-25T07:28:35+01:00",
+      "fetched_at": "2026-12-25T07:30:57+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Flera skadade i ryska attacker i Ukraina",
+        "summary": "Minst fyra personer har skadats i ryska attacker mot städer och byar i den ukrainska regionen Zaporizjzja, uppger guvernör Ivan Fedorov.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Several injured in Russian attacks in Ukraine",
+        "summary": "At least four people have been injured in Russian attacks on towns and villages in the Ukrainian region of Zaporizhzhia, according to governor Ivan Fedorov."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T07:31:00+01:00"
+      }
+    },
+    {
+      "id": "fef65fd95970",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/3mQARZyLUk5WIt6IR2hGsd/haer-oevar-piloterna-dygnet-runt-foer-ryska-hotet-aer-redo-naer-som-helst",
+      "guid": "3mQARZyLUk5WIt6IR2hGsd",
+      "published_at": "2026-12-25T07:24:01+01:00",
+      "fetched_at": "2026-12-25T07:30:55+01:00",
+      "category": "world",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Här övar piloterna dygnet runt – inför ryska hotet: ”Redo när som helst”",
+        "summary": "Filip, eller Fluffy som han kallas inom Luftwaffe, tillhör den tyska Natostyrka som under en fyramånadersperiod nu bemannar basen i estländska Ämari. För att alltid vara beredd krävs ständig övning.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Here pilots train around the clock – ahead of the Russian threat: \"Ready at any moment\"",
+        "summary": "Filip, or Fluffy as he is called in the Luftwaffe, belongs to the German NATO force that is now staffing the base in Ämari, Estonia, for a four-month period. To always be prepared, constant training is required."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T07:31:00+01:00"
+      }
+    },
     {
       "id": "891b4bbc2ca1",
       "schema_version": 1,
@@ -5293,59 +5348,6 @@
       "en": {
         "title": "Swedes' Christmas at NATO's flank: \"They have each other\"",
         "summary": "Around 100 Swedish soldiers are tasked with guarding NATO's so-called logistics hub in Poland over Christmas…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T06:01:29+01:00"
-      }
-    },
-    {
-      "id": "eb3171209bf8",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/Xo6OzW/den-doende-ankan",
-      "guid": "https://www.svd.se/a/Xo6OzW/den-doende-ankan?utm_medium=rss",
-      "published_at": "2026-12-23T06:00:00+01:00",
-      "fetched_at": "2026-12-23T06:15:42+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/23079f98-1022-3614-8d62-c40db1e1a0d0?format=auto&s=f67560285f5eb098904526c586ee3879a65d06e4&w=1000",
-      "sv": {
-        "title": "Den döende ankan",
-        "summary": "Trump kan fortfarande göra skada.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The dying duck",
-        "summary": "Trump can still do damage."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T06:15:52+01:00"
-      }
-    },
-    {
-      "id": "abc5d59e9159",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9370373",
-      "guid": "rss:sr.se/article/9370373",
-      "published_at": "2026-12-23T05:57:00+01:00",
-      "fetched_at": "2026-12-23T06:01:16+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Zelenskyj: Första lyckade attacken med egen robot",
-        "summary": "Ukraina har attackerat ett ryskt militärt mål med en egentillverkad ballistisk robot, enligt Ukrainas president Volodymyr Zelenskyj. Roboten, som tillverkas av ett ukrainskt försvarsbolag, bedöms vara hälften så dyr att tillverka än den amerikanska motsvarigheten.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Zelenskyy: First successful attack with own missile",
-        "summary": "Ukraine has attacked a Russian military target with a domestically produced ballistic missile, according to Ukrainian President Volodymyr Zelenskyy. The missile, made by a Ukrainian defence company, is estimated to cost half as much to produce as its American counterpart."
       },
       "translation": {
         "status": "done",
