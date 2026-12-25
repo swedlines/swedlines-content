@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-25T15:45:50+01:00",
+  "generated_at": "2026-12-25T16:17:19+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e87103da47f8",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/3ovWj1XbxaTKMJUYd2qXfZ/hakan-84-attackerad-mitt-i-svampskogen-spelade-doed",
+      "guid": "3ovWj1XbxaTKMJUYd2qXfZ",
+      "published_at": "2026-12-25T16:15:42+01:00",
+      "fetched_at": "2026-12-25T16:17:12+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Inrikes"
+      ],
+      "sv": {
+        "title": "Håkan, 84, attackerad – mitt i svampskogen: “Spelade död”",
+        "summary": "En dag i oktober var vädret passande för svamplockning, tyckte Håkan Skånman, 84, som gav sig ut i skogen på Muskö i Stockholms skärgård. Det blev inget gult guld i korgen, och när han närmade sig fritidshuset brakade det till från en gran.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Håkan, 84, attacked – in the middle of the mushroom forest: “I played dead”",
+        "summary": "One day in October the weather seemed right for mushroom picking, thought Håkan Skånman, 84, who set off into the forest on Muskö in the Stockholm archipelago. There was no yellow gold in the basket, and as he approached the holiday home a spruce cracked loudly."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T16:17:18+01:00"
+      }
+    },
     {
       "id": "4bd7d97a76a4",
       "schema_version": 1,
@@ -5396,32 +5425,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T08:01:13+01:00"
-      }
-    },
-    {
-      "id": "958ee3e83028",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6a34deab-ff07-42f0-8331-90b4da0d96c3",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6a34deab-ff07-42f0-8331-90b4da0d96c3",
-      "published_at": "2026-12-22T07:33:40+01:00",
-      "fetched_at": "2026-12-22T07:45:36+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Bråk i lägenhet – man attackerad med kniv",
-        "summary": "Man skadad i huvudet – attackerad med kniv",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Argument in apartment – man attacked with knife",
-        "summary": "Man injured in the head – attacked with knife"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T07:45:41+01:00"
       }
     }
   ]
