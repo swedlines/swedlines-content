@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T21:15:45+01:00",
+  "generated_at": "2026-12-25T23:01:11+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f3ce817ada1e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/krim/mamma-till-gangkriminell-vraks",
+      "guid": "https://www.expressen.se/nyheter/krim/mamma-till-gangkriminell-vraks/",
+      "published_at": "2026-12-25T22:47:31+01:00",
+      "fetched_at": "2026-12-25T23:01:01+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Mamma till gängkriminell vräks",
+        "summary": "En ensamstående mamma vräks från sin hyresrätt på grund av sin son. Han kopplas till gängkriminalitet och dömdes till fängelse förra året. Det rapporterar Hem & Hyra.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Mother of gang criminal evicted",
+        "summary": "A single mother is being evicted from her rental flat because of her son. He is linked to gang crime and was sentenced to prison last year. This is reported by Hem & Hyra."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T23:01:08+01:00"
+      }
+    },
     {
       "id": "774b4744e23d",
       "schema_version": 1,
@@ -5378,35 +5404,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T10:01:04+01:00"
-      }
-    },
-    {
-      "id": "3f8a528df830",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/2oXnSKwbzL9wB5whyDHw5A/fotbollsagent-atalas-i-penningtvaettshaerva",
-      "guid": "2oXnSKwbzL9wB5whyDHw5A",
-      "published_at": "2026-12-22T09:41:25+01:00",
-      "fetched_at": "2026-12-22T09:45:40+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Fotbollsagent åtalas i penningtvättshärva",
-        "summary": "Elva personer åtalas för grova ekobrott i en härva med kopplingar till spelarövergångar mellan europeiska toppklubbar, meddelar Ekobrottsmyndigheten i ett pressmeddelande.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Football agent charged in money-laundering scheme",
-        "summary": "Eleven people are charged with aggravated economic crimes in a scheme linked to player transfers between top European clubs, the Economic Crime Authority announces in a press release."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T09:45:47+01:00"
       }
     }
   ]
