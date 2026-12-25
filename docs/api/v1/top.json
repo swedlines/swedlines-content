@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T10:15:48+01:00",
-  "count": 13,
+  "generated_at": "2026-12-25T10:31:01+01:00",
+  "count": 14,
   "stories": [
     {
       "id": "538fe8e7f481",
@@ -631,6 +631,68 @@
           },
           "en": {
             "title": "Pope hopes for longer Christmas peace"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f2e4db8d3c76",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-25T09:59:50+01:00",
+      "last_published_at": "2026-12-25T10:25:21+01:00",
+      "lead": {
+        "id": "f2e4db8d3c76",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c952622a-5b5d-434d-8d9b-44318f371129",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=c952622a-5b5d-434d-8d9b-44318f371129",
+        "published_at": "2026-12-25T09:59:50+01:00",
+        "fetched_at": "2026-12-25T10:15:41+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Stor vattenläcka",
+          "summary": "Flera stadsdelar utan vatten",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Major Water Leak",
+          "summary": "Several city districts without water"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-25T10:15:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a9ab7dc5fba5",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0rje5/stor-vattenlacka-i-uppsala-tusentals-drabbade",
+          "published_at": "2026-12-25T10:25:21+01:00",
+          "sv": {
+            "title": "Stor vattenläcka i Uppsala – tusentals drabbade"
+          },
+          "en": {
+            "title": "Major water leak in Uppsala – thousands affected"
+          }
+        },
+        {
+          "id": "f2e4db8d3c76",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=c952622a-5b5d-434d-8d9b-44318f371129",
+          "published_at": "2026-12-25T09:59:50+01:00",
+          "sv": {
+            "title": "Stor vattenläcka"
+          },
+          "en": {
+            "title": "Major Water Leak"
           }
         }
       ]

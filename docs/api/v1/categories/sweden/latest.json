@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T10:15:48+01:00",
+  "generated_at": "2026-12-25T10:31:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a9ab7dc5fba5",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/z0rje5/stor-vattenlacka-i-uppsala-tusentals-drabbade",
+      "guid": "https://www.aftonbladet.se/nyheter/a/z0rje5/stor-vattenlacka-i-uppsala-tusentals-drabbade?utm_medium=rss",
+      "published_at": "2026-12-25T10:25:21+01:00",
+      "fetched_at": "2026-12-25T10:30:51+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Stor vattenläcka i Uppsala – tusentals drabbade",
+        "summary": "En stor vattenläcka har drabbat Uppsala på juldagen efter att en vattenledning gått sönder.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Major water leak in Uppsala – thousands affected",
+        "summary": "A major water leak has hit Uppsala on Christmas Day after a water main broke."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T10:30:59+01:00"
+      }
+    },
     {
       "id": "f2e4db8d3c76",
       "schema_version": 1,
@@ -5418,33 +5444,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T11:15:55+01:00"
-      }
-    },
-    {
-      "id": "fc392276e76f",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/lika-manga-bilar-i-malmo-billiga-manadskort-hjalpte-inte",
-      "guid": "aa50dbc3-88b9-43b8-91aa-548055fcbc8e",
-      "published_at": "2026-12-21T11:00:00+01:00",
-      "fetched_at": "2026-12-21T11:01:25+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/ec79e152-7d1c-44fa-a434-0ec4e131642f.jpeg?width=600",
-      "sv": {
-        "title": "Lika många bilar i Malmö – halva priset på månadskort hjälpte inte",
-        "summary": "Halva priset för månadskorten hos Skånetrafiken minskade inte bilkörandet i Malmö. I alla fall enligt siffror som parkeringsbolaget Parkster har tagit fram.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Same number of cars in Malmö – half-price monthly passes didn't help",
-        "summary": "Half-price monthly passes from Skånetrafiken did not reduce car traffic in Malmö. At least according to figures compiled by the parking company Parkster."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T11:01:31+01:00"
       }
     }
   ]

@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T10:01:05+01:00",
+  "generated_at": "2026-12-25T10:31:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a9ab7dc5fba5",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/z0rje5/stor-vattenlacka-i-uppsala-tusentals-drabbade",
+      "guid": "https://www.aftonbladet.se/nyheter/a/z0rje5/stor-vattenlacka-i-uppsala-tusentals-drabbade?utm_medium=rss",
+      "published_at": "2026-12-25T10:25:21+01:00",
+      "fetched_at": "2026-12-25T10:30:51+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Stor vattenläcka i Uppsala – tusentals drabbade",
+        "summary": "En stor vattenläcka har drabbat Uppsala på juldagen efter att en vattenledning gått sönder.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Major water leak in Uppsala – thousands affected",
+        "summary": "A major water leak has hit Uppsala on Christmas Day after a water main broke."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T10:30:59+01:00"
+      }
+    },
     {
       "id": "101bae0cd957",
       "schema_version": 1,
@@ -5343,33 +5369,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T06:01:17+01:00"
-      }
-    },
-    {
-      "id": "d35ab7f4a1fb",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Pvyw70/kriget-i-ukraina-gor-bakterierna-farligare",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Pvyw70/kriget-i-ukraina-gor-bakterierna-farligare?utm_medium=rss",
-      "published_at": "2026-12-22T05:30:12+01:00",
-      "fetched_at": "2026-12-22T05:30:51+01:00",
-      "category": "science_tech",
-      "image_url": "https://akamai.vgc.no/v2/images/2d9b6520-bc2f-3746-9314-458bf74855c9?format=auto&s=0ea01d9670229aa6efbb30c9a5c485e6ba7f442f&w=1000",
-      "sv": {
-        "title": "Kriget i Ukraina gör bakterierna farligare",
-        "summary": "Extremt resistenta bakterier sprids på sjukhusen nära den ukrainska fronten.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "War in Ukraine makes bacteria more dangerous",
-        "summary": "Extremely resistant bacteria are spreading in hospitals near the Ukrainian front."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T05:30:58+01:00"
       }
     }
   ]
