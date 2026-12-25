@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T17:15:47+01:00",
-  "count": 21,
+  "generated_at": "2026-12-25T17:31:05+01:00",
+  "count": 22,
   "stories": [
     {
       "id": "804201b86990",
@@ -725,6 +725,107 @@
       ]
     },
     {
+      "id": "7a26d66d5e90",
+      "source_count": 5,
+      "sources": [
+        "svt",
+        "dn",
+        "expressen",
+        "sr",
+        "svd"
+      ],
+      "first_published_at": "2026-12-25T16:27:08+01:00",
+      "last_published_at": "2026-12-25T17:18:05+01:00",
+      "lead": {
+        "id": "7a26d66d5e90",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt",
+        "guid": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt",
+        "published_at": "2026-12-25T16:27:08+01:00",
+        "fetched_at": "2026-12-25T16:30:46+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Experterna om nedskjutna ryska roboten: ”Väldigt allvarligt”",
+          "summary": "Det är ”mycket sannolikt” att den kryssningsrobot som det finska försvaret sköt ner den 23 december var rysk, säger Finlands president Alexander Stubb. – En skarp kryssningsrobot i finsk luftrum i fredstid tillhör inte vanligheterna, säger överstelöjtnant Johan Huovinen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Experts on downed Russian missile: \"Very serious\"",
+          "summary": "It is \"very likely\" that the cruise missile the Finnish military shot down on 23 December was Russian, says Finnish President Alexander Stubb. – A live cruise missile in Finnish airspace in peacetime is not common, says Lieutenant Colonel Johan Huovinen."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-25T16:30:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "38da367540ce",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81535",
+          "published_at": "2026-12-25T17:18:05+01:00",
+          "sv": {
+            "title": "Ryska roboten har sprängts"
+          },
+          "en": {
+            "title": "The Russian robot has been blown up"
+          }
+        },
+        {
+          "id": "ba62f96dc753",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9371556",
+          "published_at": "2026-12-25T17:10:00+01:00",
+          "sv": {
+            "title": "Daniel Alling: Robotincidenten i Finland – en känslig fråga"
+          },
+          "en": {
+            "title": "Daniel Alling: The robot incident in Finland – a sensitive issue"
+          }
+        },
+        {
+          "id": "a316c3a18bf5",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=a7dbe16c-5c33-4250-8571-3fc376e67045",
+          "published_at": "2026-12-25T17:09:40+01:00",
+          "sv": {
+            "title": "Ryska roboten sprängd"
+          },
+          "en": {
+            "title": "Russian robot blown up"
+          }
+        },
+        {
+          "id": "f87f051b718a",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/michael-winiarski-nedskjutna-roboten-var-rysk-men-stubb-ar-forsiktig",
+          "published_at": "2026-12-25T16:55:49+01:00",
+          "sv": {
+            "title": "Michael Winiarski: Nedskjutna roboten var rysk, men Stubb är försiktig"
+          },
+          "en": {
+            "title": "Michael Winiarski: The downed drone was Russian, but Stubb is cautious"
+          }
+        },
+        {
+          "id": "7a26d66d5e90",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt",
+          "published_at": "2026-12-25T16:27:08+01:00",
+          "sv": {
+            "title": "Experterna om nedskjutna ryska roboten: ”Väldigt allvarligt”"
+          },
+          "en": {
+            "title": "Experts on downed Russian missile: \"Very serious\""
+          }
+        }
+      ]
+    },
+    {
       "id": "730b6f5c7f91",
       "source_count": 5,
       "sources": [
@@ -822,94 +923,6 @@
           },
           "en": {
             "title": "China Urges US to Stop Threatening Cuba"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7a26d66d5e90",
-      "source_count": 4,
-      "sources": [
-        "svt",
-        "dn",
-        "expressen",
-        "sr"
-      ],
-      "first_published_at": "2026-12-25T16:27:08+01:00",
-      "last_published_at": "2026-12-25T17:10:00+01:00",
-      "lead": {
-        "id": "7a26d66d5e90",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt",
-        "guid": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt",
-        "published_at": "2026-12-25T16:27:08+01:00",
-        "fetched_at": "2026-12-25T16:30:46+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Experterna om nedskjutna ryska roboten: ”Väldigt allvarligt”",
-          "summary": "Det är ”mycket sannolikt” att den kryssningsrobot som det finska försvaret sköt ner den 23 december var rysk, säger Finlands president Alexander Stubb. – En skarp kryssningsrobot i finsk luftrum i fredstid tillhör inte vanligheterna, säger överstelöjtnant Johan Huovinen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Experts on downed Russian missile: \"Very serious\"",
-          "summary": "It is \"very likely\" that the cruise missile the Finnish military shot down on 23 December was Russian, says Finnish President Alexander Stubb. – A live cruise missile in Finnish airspace in peacetime is not common, says Lieutenant Colonel Johan Huovinen."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-25T16:30:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ba62f96dc753",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9371556",
-          "published_at": "2026-12-25T17:10:00+01:00",
-          "sv": {
-            "title": "Daniel Alling: Robotincidenten i Finland – en känslig fråga"
-          },
-          "en": {
-            "title": "Daniel Alling: The robot incident in Finland – a sensitive issue"
-          }
-        },
-        {
-          "id": "a316c3a18bf5",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=a7dbe16c-5c33-4250-8571-3fc376e67045",
-          "published_at": "2026-12-25T17:09:40+01:00",
-          "sv": {
-            "title": "Ryska roboten sprängd"
-          },
-          "en": {
-            "title": "Russian robot blown up"
-          }
-        },
-        {
-          "id": "f87f051b718a",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/michael-winiarski-nedskjutna-roboten-var-rysk-men-stubb-ar-forsiktig",
-          "published_at": "2026-12-25T16:55:49+01:00",
-          "sv": {
-            "title": "Michael Winiarski: Nedskjutna roboten var rysk, men Stubb är försiktig"
-          },
-          "en": {
-            "title": "Michael Winiarski: The downed drone was Russian, but Stubb is cautious"
-          }
-        },
-        {
-          "id": "7a26d66d5e90",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt",
-          "published_at": "2026-12-25T16:27:08+01:00",
-          "sv": {
-            "title": "Experterna om nedskjutna ryska roboten: ”Väldigt allvarligt”"
-          },
-          "en": {
-            "title": "Experts on downed Russian missile: \"Very serious\""
           }
         }
       ]
@@ -1488,6 +1501,69 @@
           },
           "en": {
             "title": "Pope hopes for longer Christmas peace"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7975d257b832",
+      "source_count": 2,
+      "sources": [
+        "dn",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-25T12:05:55+01:00",
+      "last_published_at": "2026-12-25T17:22:03+01:00",
+      "lead": {
+        "id": "7975d257b832",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/kultur/magisk-eller-cynisk-har-ar-reaktionerna-pa-nya-harry-potter-serien",
+        "guid": "https://www.dn.se/kultur/magisk-eller-cynisk-har-ar-reaktionerna-pa-nya-harry-potter-serien/",
+        "published_at": "2026-12-25T12:05:55+01:00",
+        "fetched_at": "2026-12-25T12:15:38+01:00",
+        "category": "culture",
+        "image_url": "https://static.bonniernews.se/ba/8ddddc5a-85cf-4b93-8183-f893ef73f72c.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Magisk eller cynisk – här är reaktionerna på nya Harry Potter-serien",
+          "summary": "Skapad med kärlek, trogen boken – eller ett cyniskt sätt att tjäna snabba pengar? De första reaktionerna på HBO:s nya Harry Potter-serie är mestadels positiva, men undantag finns.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Magical or cynical – here are the reactions to the new Harry Potter series",
+          "summary": "Made with love, faithful to the book – or a cynical way to make quick money? The first reactions to HBO's new Harry Potter series are mostly positive, but exceptions exist."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-25T12:15:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "37d1e9fd8246",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/nya-harry-potter-serien-hyllas-av-recensenter",
+          "published_at": "2026-12-25T17:22:03+01:00",
+          "sv": {
+            "title": "Nya Harry Potter-serien hyllas av recensenter"
+          },
+          "en": {
+            "title": "New Harry Potter series praised by critics"
+          }
+        },
+        {
+          "id": "7975d257b832",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/magisk-eller-cynisk-har-ar-reaktionerna-pa-nya-harry-potter-serien",
+          "published_at": "2026-12-25T12:05:55+01:00",
+          "sv": {
+            "title": "Magisk eller cynisk – här är reaktionerna på nya Harry Potter-serien"
+          },
+          "en": {
+            "title": "Magical or cynical – here are the reactions to the new Harry Potter series"
           }
         }
       ]
