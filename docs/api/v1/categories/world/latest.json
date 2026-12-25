@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T04:01:05+01:00",
+  "generated_at": "2026-12-25T06:01:05+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e519fed10301",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/trump-lovar-svar-om-explosion-i-serbien",
+      "guid": "https://www.expressen.se/nyheter/varlden/trump-lovar-svar-om-explosion-i-serbien/",
+      "published_at": "2026-12-25T05:47:25+01:00",
+      "fetched_at": "2026-12-25T06:00:58+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trump lovar svar om explosion i Serbien",
+        "summary": "USA:s president Donald Trump lovar att ansvarsfrågan kring den dödliga explosionen i Serbien kommer att lösas snart. – Förmodligen vet vi allt inom 24 timmar, säger han till reportrar natten mot juldagen, svensk tid.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump promises answers on explosion in Serbia",
+        "summary": "US President Donald Trump promises that the question of responsibility for the deadly explosion in Serbia will be resolved soon. – Presumably we will know everything within 24 hours, he tells reporters during the night to Christmas Day, Swedish time."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T06:01:03+01:00"
+      }
+    },
     {
       "id": "911df70f3bd6",
       "schema_version": 1,
@@ -5330,32 +5356,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T06:45:47+01:00"
-      }
-    },
-    {
-      "id": "06ff8aad7cdc",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/utrikes/30-tal-arbetare-fast-i-gruva",
-      "guid": "https://www.svt.se/nyheter/utrikes/30-tal-arbetare-fast-i-gruva",
-      "published_at": "2026-12-23T00:46:47+01:00",
-      "fetched_at": "2026-12-23T01:00:50+01:00",
-      "category": "world",
-      "sv": {
-        "title": "30-tal arbetare fast i gruva",
-        "summary": "35 gruvarbetare har fastnat i en boliviansk guldgruva norr om huvudstaden La Paz.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Some 30 workers trapped in mine",
-        "summary": "35 miners are trapped in a Bolivian gold mine north of the capital La Paz."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T01:00:58+01:00"
       }
     }
   ]
