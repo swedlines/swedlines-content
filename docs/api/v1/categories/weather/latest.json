@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T21:00:58+01:00",
+  "generated_at": "2026-12-25T21:30:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "af1b36243801",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b718b557-4a69-42ad-98a2-b9c9faa376d4",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b718b557-4a69-42ad-98a2-b9c9faa376d4",
+      "published_at": "2026-12-25T21:21:34+01:00",
+      "fetched_at": "2026-12-25T21:30:50+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "SMHI förlänger gul varning för ishalka",
+        "summary": "Risk för besvärlig halka",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SMHI extends yellow warning for icy roads",
+        "summary": "Risk of difficult slippery conditions"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T21:30:55+01:00"
+      }
+    },
     {
       "id": "bcc22f863529",
       "schema_version": 1,
@@ -5377,32 +5403,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-20T14:01:29+01:00"
-      }
-    },
-    {
-      "id": "ffa0673bfa08",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/j3dnzL/smhi-forlanger-gul-snovarning",
-      "guid": "https://www.aftonbladet.se/nyheter/a/j3dnzL/smhi-forlanger-gul-snovarning?utm_medium=rss",
-      "published_at": "2026-11-20T12:11:29+01:00",
-      "fetched_at": "2026-11-20T12:15:45+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "SMHI förlänger gul snövarning",
-        "summary": "SMHI förlänger den gula varningen för snöfall i östra Svealand.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SMHI extends yellow snow warning",
-        "summary": "SMHI extends the yellow warning for snowfall in eastern Svealand."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T12:15:53+01:00"
       }
     }
   ]
