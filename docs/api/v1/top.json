@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T19:45:50+01:00",
-  "count": 22,
+  "generated_at": "2026-12-25T20:30:55+01:00",
+  "count": 23,
   "stories": [
     {
       "id": "804201b86990",
@@ -738,16 +738,17 @@
     },
     {
       "id": "7a26d66d5e90",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "svt",
         "dn",
         "expressen",
         "sr",
-        "svd"
+        "svd",
+        "aftonbladet"
       ],
       "first_published_at": "2026-12-25T16:27:08+01:00",
-      "last_published_at": "2026-12-25T17:18:05+01:00",
+      "last_published_at": "2026-12-25T20:19:25+01:00",
       "lead": {
         "id": "7a26d66d5e90",
         "schema_version": 1,
@@ -775,6 +776,18 @@
         }
       },
       "items": [
+        {
+          "id": "0b4fc0d3064f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/xJ4jEG/kryssningsroboten-var-pa-vag-mot-sverige-enligt-expert",
+          "published_at": "2026-12-25T20:19:25+01:00",
+          "sv": {
+            "title": "Expert: Roboten hade kunnat nå Sverige"
+          },
+          "en": {
+            "title": "Expert: The robot could have reached Sweden"
+          }
+        },
         {
           "id": "38da367540ce",
           "source": "svd",
@@ -1024,6 +1037,82 @@
           },
           "en": {
             "title": "Teenager suspected of terrorism offence in Norway"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6d017af7fac2",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svt",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-25T20:08:34+01:00",
+      "last_published_at": "2026-12-25T20:20:13+01:00",
+      "lead": {
+        "id": "6d017af7fac2",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/KLpAQ6/ex-topp-i-assads-regim-gripen-i-syrien",
+        "guid": "https://www.aftonbladet.se/nyheter/a/KLpAQ6/ex-topp-i-assads-regim-gripen-i-syrien?utm_medium=rss",
+        "published_at": "2026-12-25T20:08:34+01:00",
+        "fetched_at": "2026-12-25T20:15:39+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/63eb665b-2add-3b5b-8452-1471afe8979d?format=auto&s=a0f2a2002ec2e650ebe0d47699cb458c34f5df80&w=1000",
+        "sv": {
+          "title": "Ex-topp i Assads regim gripen i Syrien",
+          "summary": "Syriens tidigare biträdande försvarsminister Talal Mustafa Tlass – som tjänstgjorde under diktatorn…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Former top official in Assad's regime arrested in Syria",
+          "summary": "Syria's former deputy defence minister Talal Mustafa Tlass – who served under the dictator…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-25T20:15:44+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "be514d14fd63",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/ex-topp-i-assads-regim-gripen-i-syrien",
+          "published_at": "2026-12-25T20:20:13+01:00",
+          "sv": {
+            "title": "Ex-topp i Assads regim gripen i Syrien"
+          },
+          "en": {
+            "title": "Ex-top official in Assad's regime arrested in Syria"
+          }
+        },
+        {
+          "id": "d6704a64f9c1",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/ex-topp-i-assads-regim-gripen-i-syrien",
+          "published_at": "2026-12-25T20:13:20+01:00",
+          "sv": {
+            "title": "Ex-topp i Assads regim gripen i Syrien"
+          },
+          "en": {
+            "title": "Ex-top official in Assad's regime arrested in Syria"
+          }
+        },
+        {
+          "id": "6d017af7fac2",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/KLpAQ6/ex-topp-i-assads-regim-gripen-i-syrien",
+          "published_at": "2026-12-25T20:08:34+01:00",
+          "sv": {
+            "title": "Ex-topp i Assads regim gripen i Syrien"
+          },
+          "en": {
+            "title": "Former top official in Assad's regime arrested in Syria"
           }
         }
       ]
