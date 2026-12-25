@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T05:45:43+01:00",
+  "generated_at": "2026-12-25T06:30:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c5f2a8348d48",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=315c3e94-bec0-4693-8c6c-db365af703ae",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=315c3e94-bec0-4693-8c6c-db365af703ae",
+      "published_at": "2026-12-25T06:28:35+01:00",
+      "fetched_at": "2026-12-25T06:30:45+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Sköt fyrverkerier mot bilar",
+        "summary": "Ungdomar togs av polisen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fired fireworks at cars",
+        "summary": "Youths were taken in by police"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T06:30:53+01:00"
+      }
+    },
     {
       "id": "f3b17ddd55fb",
       "schema_version": 1,
@@ -5404,32 +5430,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T18:01:09+01:00"
-      }
-    },
-    {
-      "id": "74b186b26872",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/razzia-mot-gruvbolag-smasparare-drabbade",
-      "guid": "https://www.svt.se/nyheter/lokalt/vasterbotten/razzia-mot-gruvbolag-smasparare-drabbade",
-      "published_at": "2026-12-21T17:38:05+01:00",
-      "fetched_at": "2026-12-21T17:45:57+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Razzia mot gruvbolag – småsparare drabbade",
-        "summary": "Ekobrottsmyndigheten har genomfört en razzia mot gruvbolaget Svea Mining. Omkring 6 000 aktieägare kan ha påverkats och nästan 100 miljoner kronor har beslagtagits. – Det jag misstänker är ett ”pump and dump”-upplägg, säger Thomas Hertz, statsåklagare vid Ekobrottsmyndigheten.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Raid on mining company – small savers hit",
-        "summary": "The Economic Crime Authority has carried out a raid on the mining company Svea Mining. Around 6,000 shareholders may have been affected and almost SEK 100 million has been seized. – What I suspect is a \"pump and dump\" scheme, says Thomas Hertz, senior prosecutor at the Economic Crime Authority."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T17:46:06+01:00"
       }
     }
   ]
