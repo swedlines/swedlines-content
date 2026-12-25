@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-25T09:15:48+01:00",
+  "generated_at": "2026-12-25T09:31:19+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b4e361c3f513",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/mamma-pappa-nar-har-ni-tid-for-mig",
+      "guid": "3b3afc21-a147-4714-83db-457cf7fa48b6",
+      "published_at": "2026-12-25T09:30:00+01:00",
+      "fetched_at": "2026-12-25T09:31:13+01:00",
+      "category": "other",
+      "image_url": "https://static.bonniernews.se/ba/cde19d78-88d5-4b5d-93ca-671c8d72a082.jpeg?width=600",
+      "sv": {
+        "title": "Mamma, pappa – när har ni tid för mig?"
+      },
+      "en": {
+        "title": "Mum, Dad – when do you have time for me?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T09:31:17+01:00"
+      }
+    },
     {
       "id": "3b0e002b3de0",
       "schema_version": 1,
@@ -5202,33 +5226,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T10:01:04+01:00"
-      }
-    },
-    {
-      "id": "4a4a8713cb3c",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sport/fotbollsagent-atalas-riskerar-sex-ar",
-      "guid": "b0ee775d-4973-4df0-88ce-05e50345ada1",
-      "published_at": "2026-12-22T09:38:39+01:00",
-      "fetched_at": "2026-12-22T09:45:41+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/ba4723b6-b8c1-435b-ab2b-9d5199b8e645.jpg?width=600",
-      "sv": {
-        "title": "Fotbollsagent åtalas – riskerar sex år",
-        "summary": "En fotbollsagent som greps i Österrike i fjol åtalas nu vid Göteborgs tingsrätt, skriver Ekobrottsmyndigheten i ett pressmeddelande. Han riskerar sex års fängelse.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Football agent charged – faces six years",
-        "summary": "A football agent arrested in Austria last year is now charged at the Göteborg district court, the Economic Crime Authority writes in a press release. He faces six years in prison."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T09:45:47+01:00"
       }
     }
   ]

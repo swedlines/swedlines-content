@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-25T09:01:18+01:00",
+  "generated_at": "2026-12-25T09:31:19+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b4e361c3f513",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/mamma-pappa-nar-har-ni-tid-for-mig",
+      "guid": "3b3afc21-a147-4714-83db-457cf7fa48b6",
+      "published_at": "2026-12-25T09:30:00+01:00",
+      "fetched_at": "2026-12-25T09:31:13+01:00",
+      "category": "other",
+      "image_url": "https://static.bonniernews.se/ba/cde19d78-88d5-4b5d-93ca-671c8d72a082.jpeg?width=600",
+      "sv": {
+        "title": "Mamma, pappa – när har ni tid för mig?"
+      },
+      "en": {
+        "title": "Mum, Dad – when do you have time for me?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T09:31:17+01:00"
+      }
+    },
     {
       "id": "018867cbb984",
       "schema_version": 1,
@@ -5540,38 +5564,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T07:30:55+01:00"
-      }
-    },
-    {
-      "id": "3d5191f39861",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/kultur/varldens-gang/hel-special-maste-ha-uppfunnits-av-en-goteborgare.24848338-92be-5838-8fd8-b316a41721ee",
-      "guid": "24848338-92be-5838-8fd8-b316a41721ee",
-      "published_at": "2026-12-17T07:13:53+01:00",
-      "fetched_at": "2026-12-17T07:15:35+01:00",
-      "category": "other",
-      "feed_categories": [
-        "Världens gång",
-        "Tagg: Världens gång",
-        "Tagg: Kåseri"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/2da16928-9ad9-3715-8d7e-410df1ca99fb",
-      "sv": {
-        "title": "Hel special måste ha uppfunnits av en göteborgare",
-        "summary": "Det är en idiotisk (och underbar) uppfinning.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Hel special must have been invented by a Göteborg native",
-        "summary": "It is an idiotic (and wonderful) invention."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T07:15:42+01:00"
       }
     }
   ]

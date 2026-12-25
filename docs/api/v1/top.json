@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T09:15:48+01:00",
-  "count": 14,
+  "generated_at": "2026-12-25T09:31:19+01:00",
+  "count": 13,
   "stories": [
     {
       "id": "538fe8e7f481",
@@ -307,6 +307,82 @@
       ]
     },
     {
+      "id": "730b6f5c7f91",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-25T08:56:47+01:00",
+      "last_published_at": "2026-12-25T08:59:54+01:00",
+      "lead": {
+        "id": "730b6f5c7f91",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/JnEA3R/kina-uppmanar-usa-att-sluta-hota-kuba",
+        "guid": "https://www.aftonbladet.se/nyheter/a/JnEA3R/kina-uppmanar-usa-att-sluta-hota-kuba?utm_medium=rss",
+        "published_at": "2026-12-25T08:56:47+01:00",
+        "fetched_at": "2026-12-25T09:01:08+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/d126ed14-1ac6-3767-a190-ce4d07d79f08?format=auto&s=a747902d4956b423129f93c2c07e9169bc188897&w=1000",
+        "sv": {
+          "title": "Kina uppmanar USA att sluta hota Kuba",
+          "summary": "Kina uppmanar USA att sluta med alla hot om militära ingripanden mot Kuba.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "China Urges US to Stop Threatening Cuba",
+          "summary": "China urges the US to stop all threats of military intervention against Cuba."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-25T09:01:15+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ae5f27c3255e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/kina-uppmanar-usa-att-sluta-hota-kuba",
+          "published_at": "2026-12-25T08:59:54+01:00",
+          "sv": {
+            "title": "Kina uppmanar USA att sluta hota Kuba"
+          },
+          "en": {
+            "title": "China urges the US to stop threatening Cuba"
+          }
+        },
+        {
+          "id": "746df935e0f5",
+          "source": "svd",
+          "url": "https://www.svd.se/a/z0rjkb/kina-uppmanar-usa-att-sluta-hota-kuba",
+          "published_at": "2026-12-25T08:56:47+01:00",
+          "sv": {
+            "title": "Kina uppmanar USA att sluta hota Kuba"
+          },
+          "en": {
+            "title": "China urges US to stop threatening Cuba"
+          }
+        },
+        {
+          "id": "730b6f5c7f91",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/JnEA3R/kina-uppmanar-usa-att-sluta-hota-kuba",
+          "published_at": "2026-12-25T08:56:47+01:00",
+          "sv": {
+            "title": "Kina uppmanar USA att sluta hota Kuba"
+          },
+          "en": {
+            "title": "China Urges US to Stop Threatening Cuba"
+          }
+        }
+      ]
+    },
+    {
       "id": "faf386082d91",
       "source_count": 3,
       "sources": [
@@ -542,69 +618,6 @@
           },
           "en": {
             "title": "Putin: Ceasefire is still holding"
-          }
-        }
-      ]
-    },
-    {
-      "id": "730b6f5c7f91",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-25T08:56:47+01:00",
-      "last_published_at": "2026-12-25T08:59:54+01:00",
-      "lead": {
-        "id": "730b6f5c7f91",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/JnEA3R/kina-uppmanar-usa-att-sluta-hota-kuba",
-        "guid": "https://www.aftonbladet.se/nyheter/a/JnEA3R/kina-uppmanar-usa-att-sluta-hota-kuba?utm_medium=rss",
-        "published_at": "2026-12-25T08:56:47+01:00",
-        "fetched_at": "2026-12-25T09:01:08+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/d126ed14-1ac6-3767-a190-ce4d07d79f08?format=auto&s=a747902d4956b423129f93c2c07e9169bc188897&w=1000",
-        "sv": {
-          "title": "Kina uppmanar USA att sluta hota Kuba",
-          "summary": "Kina uppmanar USA att sluta med alla hot om militära ingripanden mot Kuba.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "China Urges US to Stop Threatening Cuba",
-          "summary": "China urges the US to stop all threats of military intervention against Cuba."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-25T09:01:15+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ae5f27c3255e",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/kina-uppmanar-usa-att-sluta-hota-kuba",
-          "published_at": "2026-12-25T08:59:54+01:00",
-          "sv": {
-            "title": "Kina uppmanar USA att sluta hota Kuba"
-          },
-          "en": {
-            "title": "China urges the US to stop threatening Cuba"
-          }
-        },
-        {
-          "id": "730b6f5c7f91",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/JnEA3R/kina-uppmanar-usa-att-sluta-hota-kuba",
-          "published_at": "2026-12-25T08:56:47+01:00",
-          "sv": {
-            "title": "Kina uppmanar USA att sluta hota Kuba"
-          },
-          "en": {
-            "title": "China Urges US to Stop Threatening Cuba"
           }
         }
       ]
@@ -976,71 +989,6 @@
           },
           "en": {
             "title": "The Far Right's European Dream: More God – less climate"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ea238ebdfc65",
-      "source_count": 2,
-      "sources": [
-        "tv4",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-24T18:15:23+01:00",
-      "last_published_at": "2026-12-24T21:16:29+01:00",
-      "lead": {
-        "id": "ea238ebdfc65",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/1MKeQvbjDGZOfqIRGZQGF9/misstaenkta-sabotageplaner-vid-kaenslig-foersvarsindustri-stoppade",
-        "guid": "1MKeQvbjDGZOfqIRGZQGF9",
-        "published_at": "2026-12-24T18:15:23+01:00",
-        "fetched_at": "2026-12-24T18:30:49+01:00",
-        "category": "crime",
-        "feed_categories": [
-          "Brott och straff"
-        ],
-        "sv": {
-          "title": "Utländsk man häktad efter misstänkta sabotageplaner",
-          "summary": "Enligt uppgifter som TV4 Nyheterna tagit del av började ärendet hos Polismyndigheten. Men när patrullerna började utreda händelsen närmare upptäcktes omständigheter som gjorde att ärendet lämnades över till Säkerhetspolisen, Säpo.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Foreign man remanded in custody after suspected sabotage plans",
-          "summary": "According to information obtained by TV4 Nyheterna, the case began with the Police Authority. But when the patrols began investigating the incident more closely, circumstances were discovered that led to the case being handed over to the Security Service, Säpo."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-24T18:30:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5f7e449cbc31",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPQm7Q/sabotage-riktat-mot-forsvarsjatte-uppger-kallor",
-          "published_at": "2026-12-24T21:16:29+01:00",
-          "sv": {
-            "title": "Uppgifter: Förberedde sabotage mot vapenjätte"
-          },
-          "en": {
-            "title": "Reports: Planned sabotage against arms giant"
-          }
-        },
-        {
-          "id": "ea238ebdfc65",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/1MKeQvbjDGZOfqIRGZQGF9/misstaenkta-sabotageplaner-vid-kaenslig-foersvarsindustri-stoppade",
-          "published_at": "2026-12-24T18:15:23+01:00",
-          "sv": {
-            "title": "Utländsk man häktad efter misstänkta sabotageplaner"
-          },
-          "en": {
-            "title": "Foreign man remanded in custody after suspected sabotage plans"
           }
         }
       ]
