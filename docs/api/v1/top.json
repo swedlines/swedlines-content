@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T09:45:50+01:00",
-  "count": 13,
+  "generated_at": "2026-12-25T10:01:05+01:00",
+  "count": 12,
   "stories": [
     {
       "id": "538fe8e7f481",
@@ -119,15 +119,16 @@
     },
     {
       "id": "730b6f5c7f91",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "aftonbladet",
         "svd",
         "expressen",
-        "di"
+        "di",
+        "sydsvenskan"
       ],
       "first_published_at": "2026-12-25T08:56:47+01:00",
-      "last_published_at": "2026-12-25T09:31:07+01:00",
+      "last_published_at": "2026-12-25T09:51:14+01:00",
       "lead": {
         "id": "730b6f5c7f91",
         "schema_version": 1,
@@ -156,6 +157,18 @@
         }
       },
       "items": [
+        {
+          "id": "5e0fd15adee7",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/kina-uppmanar-usa-att-sluta-hota-kuba",
+          "published_at": "2026-12-25T09:51:14+01:00",
+          "sv": {
+            "title": "Kina uppmanar USA att sluta hota Kuba"
+          },
+          "en": {
+            "title": "China urges US to stop threatening Cuba"
+          }
+        },
         {
           "id": "ac3693006415",
           "source": "di",
@@ -543,94 +556,6 @@
           },
           "en": {
             "title": "Pope hopes for longer Christmas peace"
-          }
-        }
-      ]
-    },
-    {
-      "id": "00f4ddb0b960",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-24T18:14:56+01:00",
-      "last_published_at": "2026-12-24T21:59:14+01:00",
-      "lead": {
-        "id": "00f4ddb0b960",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/pMpkoE/putin-vapenvilan-haller-annu",
-        "guid": "https://www.aftonbladet.se/nyheter/a/pMpkoE/putin-vapenvilan-haller-annu?utm_medium=rss",
-        "published_at": "2026-12-24T18:14:56+01:00",
-        "fetched_at": "2026-12-24T18:15:54+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/193a06d8-fb8a-3993-8c5b-7d744b0f9d1a?format=auto&s=9cf425e812c7d9a422174271d4ae4843d8beea0a&w=1000",
-        "sv": {
-          "title": "Putin: Vapenvilan håller ännu",
-          "summary": "Med undantag för några ”mindre övertramp” håller vapenvilan i Ukraina.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Putin: Ceasefire is still holding",
-          "summary": "With the exception of some \"minor violations\", the ceasefire in Ukraine is holding."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-24T18:16:00+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a82b37e0e352",
-          "source": "svd",
-          "url": "https://www.svd.se/a/4Ez8Pq/morker-i-kiev-over-jul-saknar-varme-och-el",
-          "published_at": "2026-12-24T21:59:14+01:00",
-          "sv": {
-            "title": "”Känner vad vapenvilan egentligen är värd”"
-          },
-          "en": {
-            "title": "\"Feeling what the ceasefire is really worth\""
-          }
-        },
-        {
-          "id": "a3ea58ad3c64",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/putin-vapenvilan-haller-annu",
-          "published_at": "2026-12-24T19:41:39+01:00",
-          "sv": {
-            "title": "Putin: Vapenvilan håller ännu"
-          },
-          "en": {
-            "title": "Putin: Ceasefire still holding"
-          }
-        },
-        {
-          "id": "9cd15fb20fab",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Xo6AvB/putin-vapenvilan-haller-annu",
-          "published_at": "2026-12-24T18:14:57+01:00",
-          "sv": {
-            "title": "Putin: Vapenvilan håller ännu"
-          },
-          "en": {
-            "title": "Putin: Ceasefire is still holding"
-          }
-        },
-        {
-          "id": "00f4ddb0b960",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/pMpkoE/putin-vapenvilan-haller-annu",
-          "published_at": "2026-12-24T18:14:56+01:00",
-          "sv": {
-            "title": "Putin: Vapenvilan håller ännu"
-          },
-          "en": {
-            "title": "Putin: Ceasefire is still holding"
           }
         }
       ]
