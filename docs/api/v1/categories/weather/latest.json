@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-25T08:45:45+01:00",
+  "generated_at": "2026-12-25T11:15:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b7494266e2fe",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/5bsXrrpRSUzl4GTW6J8Nf2/senaste-prognosen-vaermechock-vaentar-sa-blir-vaedret-under-nyar",
+      "guid": "5bsXrrpRSUzl4GTW6J8Nf2",
+      "published_at": "2026-12-25T11:11:14+01:00",
+      "fetched_at": "2026-12-25T11:15:37+01:00",
+      "category": "weather",
+      "feed_categories": [
+        "Vädret"
+      ],
+      "sv": {
+        "title": "Senaste prognosen: Värmechock väntar – så blir vädret under nyår",
+        "summary": "Under juldagen drar ett område med regn och snö in över landet, vilket kan göra vägarna hala i mellersta och norra Sverige där blöt nederbörd faller på kalla vägar. Den som ska ut och köra dagtid gör därför klokt i att vara försiktig.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Latest forecast: Warm shock on the way – here is the weather over New Year",
+        "summary": "On Christmas Day an area of rain and snow moves in over the country, which may make roads slippery in central and northern Sweden, where wet precipitation falls on cold roads. Anyone driving during the day is therefore advised to be careful."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T11:15:42+01:00"
+      }
+    },
     {
       "id": "76eff4df8d52",
       "schema_version": 1,
@@ -155,6 +184,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T06:45:50+01:00"
+      }
+    },
+    {
+      "id": "26060f92893c",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/6PkAX8/varnar-for-plotslig-ishalka",
+      "guid": "https://www.aftonbladet.se/nyheter/a/6PkAX8/varnar-for-plotslig-ishalka?utm_medium=rss",
+      "published_at": "2026-12-25T06:27:44+01:00",
+      "fetched_at": "2026-12-25T11:15:36+01:00",
+      "category": "weather",
+      "image_url": "https://akamai.vgc.no/v2/images/002ad986-1605-3cd9-ad52-78086404a956?format=auto&s=e883fb8180d1ce3200cc711d4f1ad2d0ef46d62b&w=1000",
+      "sv": {
+        "title": "Varnar för plötslig ishalka – gult band längs kusten",
+        "summary": "Dubbla varningar i jultrafiken",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Warns of sudden black ice – yellow band along the coast",
+        "summary": "Double warnings in the Christmas traffic"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T11:15:42+01:00"
       }
     },
     {
@@ -5342,58 +5398,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-20T12:15:53+01:00"
-      }
-    },
-    {
-      "id": "5d23dae44043",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3d6a0e27-7a2e-4a80-ab7f-10222af2e351",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3d6a0e27-7a2e-4a80-ab7f-10222af2e351",
-      "published_at": "2026-11-20T12:05:06+01:00",
-      "fetched_at": "2026-11-20T12:15:45+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "SMHI utökar snövarning",
-        "summary": "5-15 centimeter väntas",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SMHI expands snow warning",
-        "summary": "5-15 centimetres expected"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T12:15:53+01:00"
-      }
-    },
-    {
-      "id": "c5d91bc34d98",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/hanna-48-nara-olyckan-pa-e6--blixthalka-pa-flera-vagar",
-      "guid": "https://www.expressen.se/nyheter/sverige/hanna-48-nara-olyckan-pa-e6--blixthalka-pa-flera-vagar/",
-      "published_at": "2026-11-20T10:34:18+01:00",
-      "fetched_at": "2026-11-20T10:45:47+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Hanna, 48, nära olyckan på E6 – blixthalka på flera vägar",
-        "summary": "Det är snorhalt på flera håll i morgontrafiken. Hanna Sjöberg Svensson var mitt i trafikkaoset på E6. – Jag försökte bromsa, men det gick inte, säger hon.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Hanna, 48, nearly in accident on E6 – black ice on several roads",
-        "summary": "It is treacherously slippery in several places in the morning traffic. Hanna Sjöberg Svensson was in the middle of the traffic chaos on the E6. – I tried to brake, but it didn't work, she says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T10:45:54+01:00"
       }
     }
   ]
