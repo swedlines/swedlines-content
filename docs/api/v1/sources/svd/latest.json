@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-25T18:15:58+01:00",
+  "generated_at": "2026-12-25T18:46:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3de68d24ab66",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81536",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81536&utm_medium=rss",
+      "published_at": "2026-12-25T18:35:22+01:00",
+      "fetched_at": "2026-12-25T18:45:56+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man misstänkt för hets mot folkgrupp i regeringskvarteren"
+      },
+      "en": {
+        "title": "Man suspected of incitement against an ethnic group in the government district"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T18:46:02+01:00"
+      }
+    },
     {
       "id": "b79385471c37",
       "schema_version": 1,
@@ -5196,33 +5219,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T06:01:17+01:00"
-      }
-    },
-    {
-      "id": "2ca040b39a7e",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/EbwE6K/kriget-i-ukraina-gor-bakterierna-farligare",
-      "guid": "https://www.svd.se/a/EbwE6K/kriget-i-ukraina-gor-bakterierna-farligare?utm_medium=rss",
-      "published_at": "2026-12-22T05:30:12+01:00",
-      "fetched_at": "2026-12-22T05:45:43+01:00",
-      "category": "science_tech",
-      "image_url": "https://akamai.vgc.no/v2/images/2d9b6520-bc2f-3746-9314-458bf74855c9?format=auto&s=0ea01d9670229aa6efbb30c9a5c485e6ba7f442f&w=1000",
-      "sv": {
-        "title": "Kriget i Ukraina gör bakterierna farligare",
-        "summary": "Extremt resistenta bakterier sprids på sjukhusen nära den ukrainska fronten.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "War in Ukraine makes bacteria more dangerous",
-        "summary": "Extremely resistant bacteria are spreading in hospitals near the Ukrainian front."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T05:45:53+01:00"
       }
     }
   ]

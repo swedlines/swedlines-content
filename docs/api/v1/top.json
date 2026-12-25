@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T18:31:01+01:00",
-  "count": 25,
+  "generated_at": "2026-12-25T18:46:04+01:00",
+  "count": 26,
   "stories": [
     {
       "id": "804201b86990",
@@ -1589,6 +1589,68 @@
           },
           "en": {
             "title": "Pope hopes for longer Christmas peace"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2d649b72291a",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "svd"
+      ],
+      "first_published_at": "2026-12-25T17:51:03+01:00",
+      "last_published_at": "2026-12-25T18:35:22+01:00",
+      "lead": {
+        "id": "2d649b72291a",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=60ad93da-f700-4156-ab99-55e7e686660e",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=60ad93da-f700-4156-ab99-55e7e686660e",
+        "published_at": "2026-12-25T17:51:03+01:00",
+        "fetched_at": "2026-12-25T18:00:59+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Tiotal män skriker i regeringskvarteren",
+          "summary": "Polispådrag i regeringskvarteren",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Dozens of men shouting in the government district",
+          "summary": "Police deployment in the government district"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-25T18:01:04+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "3de68d24ab66",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81536",
+          "published_at": "2026-12-25T18:35:22+01:00",
+          "sv": {
+            "title": "Man misstänkt för hets mot folkgrupp i regeringskvarteren"
+          },
+          "en": {
+            "title": "Man suspected of incitement against an ethnic group in the government district"
+          }
+        },
+        {
+          "id": "2d649b72291a",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=60ad93da-f700-4156-ab99-55e7e686660e",
+          "published_at": "2026-12-25T17:51:03+01:00",
+          "sv": {
+            "title": "Tiotal män skriker i regeringskvarteren"
+          },
+          "en": {
+            "title": "Dozens of men shouting in the government district"
           }
         }
       ]
