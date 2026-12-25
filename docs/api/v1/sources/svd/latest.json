@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-25T08:01:06+01:00",
+  "generated_at": "2026-12-25T08:45:45+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "27c3401c2831",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81527",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81527&utm_medium=rss",
+      "published_at": "2026-12-25T08:33:54+01:00",
+      "fetched_at": "2026-12-25T08:45:37+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Ambulanspersonal hotad av knivman"
+      },
+      "en": {
+        "title": "Ambulance staff threatened by knife-wielding man"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T08:45:43+01:00"
+      }
+    },
     {
       "id": "e144400a75ef",
       "schema_version": 1,
@@ -5208,33 +5231,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T15:31:02+01:00"
-      }
-    },
-    {
-      "id": "7be079fa2913",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/nLwBpa/dodshot-mot-politiker-attacker-mot-araber-netanyahu-hetsar-mot-regeringen",
-      "guid": "https://www.svd.se/a/nLwBpa/dodshot-mot-politiker-attacker-mot-araber-netanyahu-hetsar-mot-regeringen?utm_medium=rss",
-      "published_at": "2026-12-21T15:04:27+01:00",
-      "fetched_at": "2026-12-21T15:15:42+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/982acc2f-9992-3c16-b78c-e7ec352c3564?format=auto&s=5e2157c265331014357d8aca46afbb6a78acd0e5&w=1000",
-      "sv": {
-        "title": "Hittade gevärskula utanför hemmet",
-        "summary": "Dödshot mot politiker, attacker mot araber och våldsamma gatuprotester.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Found rifle bullet outside home",
-        "summary": "Death threats against politicians, attacks on Arabs and violent street protests."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T15:15:58+01:00"
       }
     }
   ]
