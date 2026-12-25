@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T10:01:05+01:00",
-  "count": 12,
+  "generated_at": "2026-12-25T10:15:48+01:00",
+  "count": 13,
   "stories": [
     {
       "id": "538fe8e7f481",
@@ -409,6 +409,81 @@
       ]
     },
     {
+      "id": "6c417adf2938",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-25T06:53:25+01:00",
+      "last_published_at": "2026-12-25T09:57:21+01:00",
+      "lead": {
+        "id": "6c417adf2938",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/pMpjrX/flera-skadade-i-ryska-attacker-i-ukraina",
+        "guid": "https://www.aftonbladet.se/nyheter/a/pMpjrX/flera-skadade-i-ryska-attacker-i-ukraina?utm_medium=rss",
+        "published_at": "2026-12-25T06:53:25+01:00",
+        "fetched_at": "2026-12-25T07:00:51+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Flera skadade i ryska attacker i Ukraina",
+          "summary": "Minst fyra personer har skadats i ryska attacker mot städer och byar i den ukrainska regionen…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Several injured in Russian attacks in Ukraine",
+          "summary": "At least four people have been injured in Russian attacks on towns and villages in the Ukrainian region…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-25T07:00:56+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "78cb75578c1a",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ryska-attacker-i-ukraina-flera-skadade",
+          "published_at": "2026-12-25T09:57:21+01:00",
+          "sv": {
+            "title": "Ryska attacker i Ukraina – flera skadade"
+          },
+          "en": {
+            "title": "Russian Attacks in Ukraine – Several Injured"
+          }
+        },
+        {
+          "id": "9f15cb36b698",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/flera-skadade-i-ryska-attacker-i-ukraina",
+          "published_at": "2026-12-25T07:28:35+01:00",
+          "sv": {
+            "title": "Flera skadade i ryska attacker i Ukraina"
+          },
+          "en": {
+            "title": "Several injured in Russian attacks in Ukraine"
+          }
+        },
+        {
+          "id": "6c417adf2938",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/pMpjrX/flera-skadade-i-ryska-attacker-i-ukraina",
+          "published_at": "2026-12-25T06:53:25+01:00",
+          "sv": {
+            "title": "Flera skadade i ryska attacker i Ukraina"
+          },
+          "en": {
+            "title": "Several injured in Russian attacks in Ukraine"
+          }
+        }
+      ]
+    },
+    {
       "id": "faf386082d91",
       "source_count": 3,
       "sources": [
@@ -556,6 +631,69 @@
           },
           "en": {
             "title": "Pope hopes for longer Christmas peace"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4424281b224d",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-25T10:14:06+01:00",
+      "last_published_at": "2026-12-25T10:14:18+01:00",
+      "lead": {
+        "id": "4424281b224d",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/GPQAKm/proffsen-tror-pa-nya-borsrekord",
+        "guid": "https://www.svd.se/a/GPQAKm/proffsen-tror-pa-nya-borsrekord?utm_medium=rss",
+        "published_at": "2026-12-25T10:14:06+01:00",
+        "fetched_at": "2026-12-25T10:15:40+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/9b91981a-a564-3ea9-8402-a0de3259fa2a?format=auto&s=18356db95c6cb4570b5f3cfd6950a7e4079afaa2&w=1000",
+        "sv": {
+          "title": "Proffsen tror på nya börsrekord",
+          "summary": "Börsen avslutar året kring historiska rekordnivåer. Och resan uppåt är inte slut, enligt proffsen.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Pros Believe in New Stock Market Records",
+          "summary": "The stock market is ending the year near historic record levels. And the upward run is not over, according to the experts."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-25T10:15:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d630d061ef5e",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/proffsen-tror-pa-nya-borsrekord",
+          "published_at": "2026-12-25T10:14:18+01:00",
+          "sv": {
+            "title": "Proffsen tror på nya börsrekord"
+          },
+          "en": {
+            "title": "Pros Believe in New Stock Market Records"
+          }
+        },
+        {
+          "id": "4424281b224d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/GPQAKm/proffsen-tror-pa-nya-borsrekord",
+          "published_at": "2026-12-25T10:14:06+01:00",
+          "sv": {
+            "title": "Proffsen tror på nya börsrekord"
+          },
+          "en": {
+            "title": "Pros Believe in New Stock Market Records"
           }
         }
       ]
@@ -740,68 +878,6 @@
           },
           "en": {
             "title": "Ambulance staff threatened by knife-wielding man"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6c417adf2938",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-25T06:53:25+01:00",
-      "last_published_at": "2026-12-25T07:28:35+01:00",
-      "lead": {
-        "id": "6c417adf2938",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/pMpjrX/flera-skadade-i-ryska-attacker-i-ukraina",
-        "guid": "https://www.aftonbladet.se/nyheter/a/pMpjrX/flera-skadade-i-ryska-attacker-i-ukraina?utm_medium=rss",
-        "published_at": "2026-12-25T06:53:25+01:00",
-        "fetched_at": "2026-12-25T07:00:51+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Flera skadade i ryska attacker i Ukraina",
-          "summary": "Minst fyra personer har skadats i ryska attacker mot städer och byar i den ukrainska regionen…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Several injured in Russian attacks in Ukraine",
-          "summary": "At least four people have been injured in Russian attacks on towns and villages in the Ukrainian region…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-25T07:00:56+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9f15cb36b698",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/flera-skadade-i-ryska-attacker-i-ukraina",
-          "published_at": "2026-12-25T07:28:35+01:00",
-          "sv": {
-            "title": "Flera skadade i ryska attacker i Ukraina"
-          },
-          "en": {
-            "title": "Several injured in Russian attacks in Ukraine"
-          }
-        },
-        {
-          "id": "6c417adf2938",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/pMpjrX/flera-skadade-i-ryska-attacker-i-ukraina",
-          "published_at": "2026-12-25T06:53:25+01:00",
-          "sv": {
-            "title": "Flera skadade i ryska attacker i Ukraina"
-          },
-          "en": {
-            "title": "Several injured in Russian attacks in Ukraine"
           }
         }
       ]
