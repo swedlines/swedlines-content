@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T06:01:05+01:00",
+  "generated_at": "2026-12-25T06:15:42+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "72e9d5e306a0",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/staffanstorp/god-morgon",
+      "guid": "db59b0b3-bb66-4846-8187-72b71733e239",
+      "published_at": "2026-12-25T06:09:27+01:00",
+      "fetched_at": "2026-12-25T06:15:37+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Bilbrand i Staffanstorp",
+        "summary": "Under tidiga juldagsmorgonen kallades räddningstjänsten till en adress i Staffanstorp efter larm om bilbrand.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Car fire in Staffanstorp",
+        "summary": "In the early hours of Christmas Day, the rescue service was called to an address in Staffanstorp following an alarm about a car fire."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T06:15:40+01:00"
+      }
+    },
     {
       "id": "8c83b5958cf0",
       "schema_version": 1,
@@ -5185,33 +5211,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T06:01:17+01:00"
-      }
-    },
-    {
-      "id": "2404941787c5",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/nya-lagar-2027-sa-paverkar-de-dig",
-      "guid": "b47658e1-1f1b-4fe2-b827-92c0c8c32f35",
-      "published_at": "2026-12-22T05:45:16+01:00",
-      "fetched_at": "2026-12-22T05:45:46+01:00",
-      "category": "politics",
-      "image_url": "https://static.bonniernews.se/ba/d7128629-2c0b-4dbe-9005-4ab8e5ce5092.jpg?width=600",
-      "sv": {
-        "title": "Nya lagar 2027 – så påverkar de dig",
-        "summary": "Socialbidraget minskas för stora familjer och det ska bli lättare att få ersättning om appar eller AI-program orsakar skador. Det är några nya lagar och förordningar som träder i kraft den 1 januari.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New laws in 2027 – how they affect you",
-        "summary": "Social assistance is being reduced for large families, and it will become easier to get compensation if apps or AI programs cause harm. These are some of the new laws and ordinances that take effect on 1 January."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T05:45:53+01:00"
       }
     }
   ]

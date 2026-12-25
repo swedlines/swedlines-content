@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T05:45:43+01:00",
+  "generated_at": "2026-12-25T06:15:42+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "72e9d5e306a0",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/staffanstorp/god-morgon",
+      "guid": "db59b0b3-bb66-4846-8187-72b71733e239",
+      "published_at": "2026-12-25T06:09:27+01:00",
+      "fetched_at": "2026-12-25T06:15:37+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Bilbrand i Staffanstorp",
+        "summary": "Under tidiga juldagsmorgonen kallades räddningstjänsten till en adress i Staffanstorp efter larm om bilbrand.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Car fire in Staffanstorp",
+        "summary": "In the early hours of Christmas Day, the rescue service was called to an address in Staffanstorp following an alarm about a car fire."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T06:15:40+01:00"
+      }
+    },
     {
       "id": "f5a9f859315e",
       "schema_version": 1,
@@ -5406,32 +5432,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T07:00:58+01:00"
-      }
-    },
-    {
-      "id": "92df220f948b",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/pojke-dog-i-brand-i-tostared",
-      "guid": "https://www.expressen.se/nyheter/sverige/pojke-dog-i-brand-i-tostared/",
-      "published_at": "2026-12-21T06:05:30+01:00",
-      "fetched_at": "2026-12-21T06:16:01+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Pojke dog i brand i Tostared",
-        "summary": "Efter en villabrand i Tostared förra veckan hittades en person död. Det var en pojke. Rökdykare ska ha försökt ta sig in – men tvingats vända, enligt lokala medier.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Boy dies in fire in Tostared",
-        "summary": "Following a house fire in Tostared last week, one person was found dead. It was a boy. Smoke divers reportedly tried to get in but were forced to turn back, according to local media."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T06:16:10+01:00"
       }
     }
   ]
