@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-25T22:15:42+01:00",
+  "generated_at": "2026-12-25T22:31:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f9b89642bf5f",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/3aFCUkLtCpRBPFOcRAYkI9/vance-tappar-mark-i-de-egna-leden-far-dras-med-trumps-misslyckanden",
+      "guid": "3aFCUkLtCpRBPFOcRAYkI9",
+      "published_at": "2026-12-25T22:21:59+01:00",
+      "fetched_at": "2026-12-25T22:30:58+01:00",
+      "category": "world",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Vance tappar mark i de egna leden – ”Får dras med Trumps misslyckanden”",
+        "summary": "Stödet för USA:s vicepresident JD Vance som nästa republikanska presidentkandidat har nästan halverats bland deltagarna på den konservativa organisationen Turning Point USA:s årliga konferens AmericaFest.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Vance loses ground within his own ranks – ”Has to put up with Trump's failures”",
+        "summary": "Support for US Vice President JD Vance as the next Republican presidential candidate has nearly halved among participants at the conservative organisation Turning Point USA's annual AmericaFest conference."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T22:31:02+01:00"
+      }
+    },
+    {
+      "id": "167a27599f70",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/ezPvBR/trump-vill-gora-usa-mer-kristet-julen-nyckeln",
+      "guid": "https://www.svd.se/a/ezPvBR/trump-vill-gora-usa-mer-kristet-julen-nyckeln?utm_medium=rss",
+      "published_at": "2026-12-25T22:18:29+01:00",
+      "fetched_at": "2026-12-25T22:30:56+01:00",
+      "category": "world",
+      "image_url": "https://akamai.vgc.no/v2/images/09485e64-385c-37cd-86f2-3564f8b91b81?format=auto&s=c482338d3c34d24f357a166e3e642119aedd7377&w=1000",
+      "sv": {
+        "title": "Ny vändning för Trumps julkamp",
+        "summary": "När Trump först kom till makten lovade han att amerikanerna återigen skulle säga ”Merry Christmas”.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New twist in Trump's Christmas battle",
+        "summary": "When Trump first came to power, he promised that Americans would once again say ”Merry Christmas”."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T22:31:02+01:00"
+      }
+    },
     {
       "id": "b6329a7513b6",
       "schema_version": 1,
@@ -5326,58 +5382,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T00:30:48+01:00"
-      }
-    },
-    {
-      "id": "ae8c9ac962b3",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/forsvarsmaktens-nya-krav-pa-gotlandsfarjorna",
-      "guid": "https://www.expressen.se/nyheter/sverige/forsvarsmaktens-nya-krav-pa-gotlandsfarjorna/",
-      "published_at": "2026-12-23T23:40:41+01:00",
-      "fetched_at": "2026-12-23T23:45:36+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Försvarsmaktens nya krav på Gotlandsfärjorna",
-        "summary": "Försvarsmakten vill kunna ta över Gotlandsfärjorna vid händelse av ”förvärrat omvärldsläge”. Det framkommer av en ny utredning från Trafikverket. ”När det gäller fartygens utformning behöver militära förband, svenska och allierade, kunna transporteras”, skriver man bland annat i utredningen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The Armed Forces' new requirements for the Gotland ferries",
-        "summary": "The Armed Forces want to be able to take over the Gotland ferries in the event of a “worsened external situation”. This is according to a new investigation from the Transport Administration. “When it comes to the design of the vessels, military units, Swedish and allied, must be able to be transported”, the report states, among other things."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T23:45:40+01:00"
-      }
-    },
-    {
-      "id": "8d1a732a5af1",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/trump-om-ny-attack-maximalt-stark-attityd",
-      "guid": "https://www.expressen.se/nyheter/varlden/trump-om-ny-attack-maximalt-stark-attityd/",
-      "published_at": "2026-12-23T23:11:55+01:00",
-      "fetched_at": "2026-12-23T23:15:56+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Trump om ny attack: ”Maximalt stark attityd”",
-        "summary": "Trump ”överväger” att återuppta attackerna mot Iran. Det finns en ”maximalt stark attityd” hos Israel att Iran inte får ha kärnvapen, säger presidenten till Axios.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trump on new attack: \"Maximally strong attitude\"",
-        "summary": "Trump is \"considering\" resuming attacks on Iran. There is a \"maximally strong attitude\" in Israel that Iran must not have nuclear weapons, the president tells Axios."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T23:16:00+01:00"
       }
     }
   ]
