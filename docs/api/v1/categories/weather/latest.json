@@ -1,7 +1,60 @@
 {
-  "generated_at": "2026-12-25T00:30:56+01:00",
+  "generated_at": "2026-12-25T06:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "00640f2473af",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/kM3jQk/smhi-varning-for-ishalka",
+      "guid": "https://www.aftonbladet.se/nyheter/a/kM3jQk/smhi-varning-for-ishalka?utm_medium=rss",
+      "published_at": "2026-12-25T06:41:01+01:00",
+      "fetched_at": "2026-12-25T06:45:45+01:00",
+      "category": "weather",
+      "image_url": "https://akamai.vgc.no/v2/images/4693813a-7a80-3393-8237-ecb8ee7143d6?format=auto&s=ef80c1da13c0d89a4dcbf5dbd7c833ab9354ccf1&w=1000",
+      "sv": {
+        "title": "SMHI: Varning för ishalka",
+        "summary": "SMHI har utfärdat en gul varning för plötslig ishalka längs stora delar av Norrlandskusten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SMHI: Warning for black ice",
+        "summary": "SMHI has issued a yellow warning for sudden black ice along large parts of the Norrland coast."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T06:45:50+01:00"
+      }
+    },
+    {
+      "id": "b647bbf210a8",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7f4d3002-5623-4b3f-a53b-b14936471c01",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7f4d3002-5623-4b3f-a53b-b14936471c01",
+      "published_at": "2026-12-25T06:33:46+01:00",
+      "fetched_at": "2026-12-25T06:45:45+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "SMHI varnar för plötslig ishalka",
+        "summary": "SMHI varnar",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SMHI warns of sudden black ice",
+        "summary": "SMHI warns"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T06:45:50+01:00"
+      }
+    },
     {
       "id": "0461a8b0c315",
       "schema_version": 1,
@@ -5347,55 +5400,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-20T09:01:24+01:00"
-      }
-    },
-    {
-      "id": "efd97d3043ef",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80106",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80106&utm_medium=rss",
-      "published_at": "2026-11-20T06:08:09+01:00",
-      "fetched_at": "2026-11-20T06:15:39+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Gul vädervarning för Stockholm"
-      },
-      "en": {
-        "title": "Yellow weather warning for Stockholm"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T06:15:47+01:00"
-      }
-    },
-    {
-      "id": "9d115be75183",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/vader/smhi-varnar-for-sno-i-stockholm-och-uppsala-15-centimeter-vantas",
-      "guid": "https://www.expressen.se/nyheter/vader/smhi-varnar-for-sno-i-stockholm-och-uppsala-15-centimeter-vantas/",
-      "published_at": "2026-11-20T06:00:16+01:00",
-      "fetched_at": "2026-11-20T06:15:40+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "SMHI varnar för snö i Stockholm och Uppsala – 15 centimeter väntas",
-        "summary": "Stockholm och Uppsala kommer få sin första snösmocka för säsongen. SMHI har utfärdat en gul snö- och vindvarning. – Det väntas bli fem till femton centimeter snö, säger meteorologen Toni Fuentes.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SMHI warns of snow in Stockholm and Uppsala – 15 centimetres expected",
-        "summary": "Stockholm and Uppsala will get their first snowfall of the season. SMHI has issued a yellow snow and wind warning. \"Five to fifteen centimetres of snow is expected,\" says meteorologist Toni Fuentes."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T06:15:47+01:00"
       }
     }
   ]
