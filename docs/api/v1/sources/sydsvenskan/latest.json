@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-25T06:45:54+01:00",
+  "generated_at": "2026-12-25T07:00:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "be0b3d036aae",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/kultur/loco-chicken-kanns-som-en-parodi-pa-framtiden",
+      "guid": "51e7e9f1-1348-400e-9461-98275cd64ead",
+      "published_at": "2026-12-25T07:00:00+01:00",
+      "fetched_at": "2026-12-25T07:00:53+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/8d6272f8-af58-4b68-b9d9-a298414f37e8.jpeg?width=600",
+      "sv": {
+        "title": "Loco Chicken känns som en parodi på framtiden",
+        "summary": "En tysk snabbmatskedja har flyttat till Lund. Man måste vara galen för att vilja gå hit.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Loco Chicken feels like a parody of the future",
+        "summary": "A German fast-food chain has moved to Lund. You have to be crazy to want to go here."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T07:00:56+01:00"
+      }
+    },
     {
       "id": "f7a84ef159f4",
       "schema_version": 1,
@@ -5184,33 +5211,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T06:16:01+01:00"
-      }
-    },
-    {
-      "id": "6b933eacdca6",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/terrorstamplade-grupper-hyllas-pa-malmos-gator",
-      "guid": "aff0562a-1231-41a2-8e9b-0ea21bc0d378",
-      "published_at": "2026-12-22T06:00:00+01:00",
-      "fetched_at": "2026-12-22T06:00:59+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/b562bf68-0515-49eb-b7f1-376a385e3ab9.jpeg?width=600",
-      "sv": {
-        "title": "Terrorstämplade grupper hyllas på Malmös gator",
-        "summary": "Affischer och klistermärken till stöd för Hamas, PFLP och Hizbollah finns överallt på Malmös gator. Alla organisationerna är terrorstämplade av EU. Ett litet parti i Malmö kallar en av organisationerna sitt systerparti.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Terror-designated groups celebrated on Malmö's streets",
-        "summary": "Posters and stickers in support of Hamas, PFLP and Hezbollah are everywhere on Malmö's streets. All the organisations are designated as terrorist by the EU. A small party in Malmö calls one of the organisations its sister party."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T06:01:17+01:00"
       }
     }
   ]

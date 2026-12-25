@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-25T06:45:54+01:00",
+  "generated_at": "2026-12-25T07:00:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "14f25ab36716",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/vader/smhi-varning-for-ishalka",
+      "guid": "https://www.expressen.se/nyheter/vader/smhi-varning-for-ishalka/",
+      "published_at": "2026-12-25T06:58:08+01:00",
+      "fetched_at": "2026-12-25T07:00:52+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "SMHI: Varning för ishalka",
+        "summary": "SMHI har utfärdat en gul varning för plötslig ishalka längs stora delar av Norrlandskusten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SMHI: Warning for black ice",
+        "summary": "SMHI has issued a yellow warning for sudden black ice along large parts of the Norrland coast."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T07:00:56+01:00"
+      }
+    },
+    {
+      "id": "8a76eaece8a6",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9371448",
+      "guid": "rss:sr.se/article/9371448",
+      "published_at": "2026-12-25T06:57:00+01:00",
+      "fetched_at": "2026-12-25T07:00:50+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "SMHI varnar för ishalka längs Norrlandskusten",
+        "summary": "SMHI har utfärdat en gul varning för plötslig ishalka längs stora delar av Norrlandskusten. Varningen gäller från klockan 18 till klockan 23 i kväll. Det beror på att blöta vägar snabbt kan frysa till under fredag kväll.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "SMHI warns of black ice along the Norrland coast",
+        "summary": "SMHI has issued a yellow warning for sudden black ice along large parts of the Norrland coast. The warning applies from 6 pm to 11 pm tonight. The reason is that wet roads can quickly freeze over on Friday evening."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T07:00:56+01:00"
+      }
+    },
     {
       "id": "00640f2473af",
       "schema_version": 1,
@@ -5347,59 +5399,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-20T10:01:18+01:00"
-      }
-    },
-    {
-      "id": "da189e81b926",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/gul-snovarning-i-stockholmsomradet-m-kraver-snogeneral",
-      "guid": "https://www.dn.se/sverige/gul-snovarning-i-stockholmsomradet-m-kraver-snogeneral/",
-      "published_at": "2026-11-20T07:36:17+01:00",
-      "fetched_at": "2026-11-20T07:45:42+01:00",
-      "category": "weather",
-      "image_url": "https://static.bonniernews.se/ba/ec858724-424f-4404-85bd-844e77b1e885.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Gul snövarning i Stockholmsområdet: M kräver ”snögeneral”",
-        "summary": "SMHI har utfärdat en gul snövarning för delar av östra Svealand. Fram till lördag väntas 5-15 centimeter snö, vilket kan orsaka störningar i trafiken. Inför snöfallet kräver Moderaterna att man tillsätter en särskild kommission, för att undvika förra årets snökaos.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Yellow snow warning in the Stockholm area: Moderates demand \"snow general\"",
-        "summary": "The Swedish Meteorological and Hydrological Institute (SMHI) has issued a yellow snow warning for parts of eastern Svealand. Until Saturday, 5-15 centimetres of snow is expected, which may cause traffic disruptions. Ahead of the snowfall, the Moderates demand that a special commission be appointed to avoid last year's snow chaos."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T07:45:51+01:00"
-      }
-    },
-    {
-      "id": "63f321302261",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/JnoX1b/lastbilar-och-bil-i-krock-pa-e6",
-      "guid": "https://www.aftonbladet.se/nyheter/a/JnoX1b/lastbilar-och-bil-i-krock-pa-e6?utm_medium=rss",
-      "published_at": "2026-11-20T07:03:15+01:00",
-      "fetched_at": "2026-11-20T09:01:10+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Varning för snö och halka: ”Stora problem”",
-        "summary": "Lastbil och bil i krock",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Warning for snow and slippery roads: \"Major problems\"",
-        "summary": "Truck and car in collision"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T09:01:24+01:00"
       }
     }
   ]

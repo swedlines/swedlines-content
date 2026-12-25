@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T06:45:54+01:00",
+  "generated_at": "2026-12-25T07:00:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "14f25ab36716",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/vader/smhi-varning-for-ishalka",
+      "guid": "https://www.expressen.se/nyheter/vader/smhi-varning-for-ishalka/",
+      "published_at": "2026-12-25T06:58:08+01:00",
+      "fetched_at": "2026-12-25T07:00:52+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "SMHI: Varning för ishalka",
+        "summary": "SMHI har utfärdat en gul varning för plötslig ishalka längs stora delar av Norrlandskusten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SMHI: Warning for black ice",
+        "summary": "SMHI has issued a yellow warning for sudden black ice along large parts of the Norrland coast."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T07:00:56+01:00"
+      }
+    },
     {
       "id": "b647bbf210a8",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-21T16:30:50+01:00"
-      }
-    },
-    {
-      "id": "3e0d8844302e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/har-halsar-renen-pa-i-ica-butiken-strosade-runt",
-      "guid": "https://www.expressen.se/nyheter/sverige/har-halsar-renen-pa-i-ica-butiken-strosade-runt/",
-      "published_at": "2026-12-21T16:10:05+01:00",
-      "fetched_at": "2026-12-21T16:15:41+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Här hälsar renen på i Ica-butiken: ”Strosade runt”",
-        "summary": "Finns det några snälla kunder? Ja, det var rena rama julafton när en oväntad gäst dök upp på Ica i Idre. – Det är första gången det här händer under mina fyra år, säger butikschefen Milton Andersson, 22.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Reindeer drops in at Ica supermarket: \"Strolled around\"",
-        "summary": "Are there any friendly customers? Yes, it was pure Christmas Eve magic when an unexpected guest turned up at the Ica in Idre. \"This is the first time this has happened in my four years,\" says store manager Milton Andersson, 22."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T16:15:49+01:00"
       }
     }
   ]
