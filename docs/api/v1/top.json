@@ -1,7 +1,96 @@
 {
-  "generated_at": "2026-12-25T07:45:47+01:00",
-  "count": 11,
+  "generated_at": "2026-12-25T08:01:06+01:00",
+  "count": 10,
   "stories": [
+    {
+      "id": "538fe8e7f481",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-25T07:41:23+01:00",
+      "last_published_at": "2026-12-25T07:46:50+01:00",
+      "lead": {
+        "id": "538fe8e7f481",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/6PkAWQ/skjutningarna-rasar-forvanande",
+        "guid": "https://www.aftonbladet.se/nyheter/a/6PkAWQ/skjutningarna-rasar-forvanande?utm_medium=rss",
+        "published_at": "2026-12-25T07:41:23+01:00",
+        "fetched_at": "2026-12-25T07:45:35+01:00",
+        "category": "crime",
+        "image_url": "https://akamai.vgc.no/v2/images/b3824191-eeee-3972-99b9-f01b2a7a46ab?format=auto&s=02ca621bab83cfa2b75f9a713cc4470b0ffe1908&w=1000",
+        "sv": {
+          "title": "Skjutningarna rasar: ”Förvånande\"",
+          "summary": "Skjutvapenvåldets järngrepp om Sverige håller på att lossna. För andra året i rad har antalet…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Shootings plummet: “Surprising\"",
+          "summary": "Sweden's grip of firearms violence is starting to loosen. For the second year in a row, the number of…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-25T07:45:44+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "389556223bb3",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/skjutningarna-minskar-forvanande",
+          "published_at": "2026-12-25T07:46:50+01:00",
+          "sv": {
+            "title": "Skjutningarna minskar: ”Förvånande\""
+          },
+          "en": {
+            "title": "Shootings decline: \"Surprising\""
+          }
+        },
+        {
+          "id": "505e98f05228",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/skjutningarna-rasar-forvanande",
+          "published_at": "2026-12-25T07:41:38+01:00",
+          "sv": {
+            "title": "Skjutningarna rasar: ”Förvånande”"
+          },
+          "en": {
+            "title": "Shootings plummet: “Surprising”"
+          }
+        },
+        {
+          "id": "a6ac38aef29c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/pMpjKR/skjutningarna-rasar-forvanande",
+          "published_at": "2026-12-25T07:41:24+01:00",
+          "sv": {
+            "title": "Skjutningarna rasar: ”Förvånande\""
+          },
+          "en": {
+            "title": "Shootings plummet: “Surprising\""
+          }
+        },
+        {
+          "id": "538fe8e7f481",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/6PkAWQ/skjutningarna-rasar-forvanande",
+          "published_at": "2026-12-25T07:41:23+01:00",
+          "sv": {
+            "title": "Skjutningarna rasar: ”Förvånande\""
+          },
+          "en": {
+            "title": "Shootings plummet: “Surprising\""
+          }
+        }
+      ]
+    },
     {
       "id": "b647bbf210a8",
       "source_count": 4,
@@ -187,82 +276,6 @@
           },
           "en": {
             "title": "Trump promises answers on explosion in Serbia"
-          }
-        }
-      ]
-    },
-    {
-      "id": "538fe8e7f481",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-25T07:41:23+01:00",
-      "last_published_at": "2026-12-25T07:41:38+01:00",
-      "lead": {
-        "id": "538fe8e7f481",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/6PkAWQ/skjutningarna-rasar-forvanande",
-        "guid": "https://www.aftonbladet.se/nyheter/a/6PkAWQ/skjutningarna-rasar-forvanande?utm_medium=rss",
-        "published_at": "2026-12-25T07:41:23+01:00",
-        "fetched_at": "2026-12-25T07:45:35+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/b3824191-eeee-3972-99b9-f01b2a7a46ab?format=auto&s=02ca621bab83cfa2b75f9a713cc4470b0ffe1908&w=1000",
-        "sv": {
-          "title": "Skjutningarna rasar: ”Förvånande\"",
-          "summary": "Skjutvapenvåldets järngrepp om Sverige håller på att lossna. För andra året i rad har antalet…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Shootings plummet: “Surprising\"",
-          "summary": "Sweden's grip of firearms violence is starting to loosen. For the second year in a row, the number of…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-25T07:45:44+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "505e98f05228",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/skjutningarna-rasar-forvanande",
-          "published_at": "2026-12-25T07:41:38+01:00",
-          "sv": {
-            "title": "Skjutningarna rasar: ”Förvånande”"
-          },
-          "en": {
-            "title": "Shootings plummet: “Surprising”"
-          }
-        },
-        {
-          "id": "a6ac38aef29c",
-          "source": "svd",
-          "url": "https://www.svd.se/a/pMpjKR/skjutningarna-rasar-forvanande",
-          "published_at": "2026-12-25T07:41:24+01:00",
-          "sv": {
-            "title": "Skjutningarna rasar: ”Förvånande\""
-          },
-          "en": {
-            "title": "Shootings plummet: “Surprising\""
-          }
-        },
-        {
-          "id": "538fe8e7f481",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/6PkAWQ/skjutningarna-rasar-forvanande",
-          "published_at": "2026-12-25T07:41:23+01:00",
-          "sv": {
-            "title": "Skjutningarna rasar: ”Förvånande\""
-          },
-          "en": {
-            "title": "Shootings plummet: “Surprising\""
           }
         }
       ]
@@ -503,81 +516,6 @@
           },
           "en": {
             "title": "Putin: Ceasefire is still holding"
-          }
-        }
-      ]
-    },
-    {
-      "id": "9f3a7a619fda",
-      "source_count": 3,
-      "sources": [
-        "sr",
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-24T15:47:00+01:00",
-      "last_published_at": "2026-12-24T20:00:14+01:00",
-      "lead": {
-        "id": "9f3a7a619fda",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9371394",
-        "guid": "rss:sr.se/article/9371394",
-        "published_at": "2026-12-24T15:47:00+01:00",
-        "fetched_at": "2026-12-24T16:01:08+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Ukraina och Ryssland uppges lämna över döda soldater",
-          "summary": "Ukraina uppges ha tagit emot 251 döda, förmodade soldater, i ett utbyte med Ryssland på torsdagen, uppger ukrainska myndigheter, enligt nyhetsbyrån AFP. Ryssland uppges i sin tur ha tagit emot 22 döda soldater. Uppgifterna har inte bekräftats från ryskt håll.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Ukraine and Russia reportedly hand over dead soldiers",
-          "summary": "Ukraine reportedly received 251 dead, presumed soldiers, in an exchange with Russia on Thursday, according to Ukrainian authorities, citing the news agency AFP. Russia reportedly received 22 dead soldiers in return. The claims have not been confirmed by the Russian side."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-24T16:01:16+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "50e6dfa14de5",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/250-stupade-ukrainska-soldater-har-overlamnats",
-          "published_at": "2026-12-24T20:00:14+01:00",
-          "sv": {
-            "title": "250 stupade ukrainska soldater har överlämnats"
-          },
-          "en": {
-            "title": "250 fallen Ukrainian soldiers have been handed over"
-          }
-        },
-        {
-          "id": "e446187dcb32",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/2v3AnR/250-stupade-ukrainska-soldater-har-overlamnats",
-          "published_at": "2026-12-24T19:52:33+01:00",
-          "sv": {
-            "title": "250 stupade ukrainska soldater har överlämnats"
-          },
-          "en": {
-            "title": "250 fallen Ukrainian soldiers have been handed over"
-          }
-        },
-        {
-          "id": "9f3a7a619fda",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9371394",
-          "published_at": "2026-12-24T15:47:00+01:00",
-          "sv": {
-            "title": "Ukraina och Ryssland uppges lämna över döda soldater"
-          },
-          "en": {
-            "title": "Ukraine and Russia reportedly hand over dead soldiers"
           }
         }
       ]
