@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-25T10:01:05+01:00",
+  "generated_at": "2026-12-25T10:45:47+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a8a04be1174a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b11c4269-7c4e-45a5-87a7-d7240ff6602b",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b11c4269-7c4e-45a5-87a7-d7240ff6602b",
+      "published_at": "2026-12-25T10:30:33+01:00",
+      "fetched_at": "2026-12-25T10:45:40+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Par försvann – man död",
+        "summary": "Sökinsats efter kvinnan avslutad",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Couple disappeared – man dead",
+        "summary": "Search for the woman ended"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-25T10:45:45+01:00"
+      }
+    },
     {
       "id": "b59f678f1048",
       "schema_version": 1,
@@ -5391,35 +5417,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T00:15:50+01:00"
-      }
-    },
-    {
-      "id": "176299ad1604",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/17emzuGrpC8bmqVXIGcVLn/hittades-huvudloes-laengs-vaegen-exfrun-gripen-efter-56-ar",
-      "guid": "17emzuGrpC8bmqVXIGcVLn",
-      "published_at": "2026-12-21T22:23:26+01:00",
-      "fetched_at": "2026-12-21T22:31:14+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Utrikesnyheter"
-      ],
-      "sv": {
-        "title": "Hittades huvudlös längs vägen – exfrun gripen efter 56 år",
-        "summary": "I mars 1970 hittades en manskropp längs en snöig väg utanför den lilla orten Andover i östra New York. Kroppen saknade både huvud och händer och hade dessutom ett stort X inristat i bröstet. Sedan dess har polisen försökt lösa fallet, men förgäves.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Found headless by the roadside – ex-wife arrested after 56 years",
-        "summary": "In March 1970, a male body was found along a snowy road outside the small town of Andover in eastern New York. The body was missing both head and hands and also had a large X carved into the chest. Since then, the police have tried to solve the case, but in vain."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-21T22:31:20+01:00"
       }
     }
   ]
