@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T16:45:45+01:00",
-  "count": 25,
+  "generated_at": "2026-12-26T17:01:12+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "804201b86990",
@@ -481,7 +481,7 @@
     },
     {
       "id": "3d7f385d2d35",
-      "source_count": 7,
+      "source_count": 8,
       "sources": [
         "expressen",
         "sr",
@@ -489,10 +489,11 @@
         "tv4",
         "svd",
         "aftonbladet",
-        "di"
+        "di",
+        "svt"
       ],
       "first_published_at": "2026-12-25T22:50:09+01:00",
-      "last_published_at": "2026-12-26T09:36:00+01:00",
+      "last_published_at": "2026-12-26T16:47:22+01:00",
       "lead": {
         "id": "3d7f385d2d35",
         "schema_version": 1,
@@ -520,6 +521,18 @@
         }
       },
       "items": [
+        {
+          "id": "bcca14858769",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/timmar-efter-vapenvilan-dodliga-attacker-i-ukraina",
+          "published_at": "2026-12-26T16:47:22+01:00",
+          "sv": {
+            "title": "Timmar efter vapenvilan: Dödliga attacker i Ukraina"
+          },
+          "en": {
+            "title": "Hours after ceasefire: Deadly attacks in Ukraine"
+          }
+        },
         {
           "id": "fdf1e5f14368",
           "source": "sr",
@@ -1784,6 +1797,140 @@
           },
           "en": {
             "title": "Seven teenagers crash into a house in Denmark"
+          }
+        }
+      ]
+    },
+    {
+      "id": "32a60d8867bb",
+      "source_count": 2,
+      "sources": [
+        "gp",
+        "svd"
+      ],
+      "first_published_at": "2026-12-26T11:41:42+01:00",
+      "last_published_at": "2026-12-26T16:59:13+01:00",
+      "lead": {
+        "id": "32a60d8867bb",
+        "schema_version": 1,
+        "source": "gp",
+        "url": "https://www.gp.se/nyheter/varlden/julhelgen-som-skakade-finland-det-har-har-hant.a72beb69-50be-5fdb-8bd0-50d72136a875",
+        "guid": "a72beb69-50be-5fdb-8bd0-50d72136a875",
+        "published_at": "2026-12-26T11:41:42+01:00",
+        "fetched_at": "2026-12-26T12:15:43+01:00",
+        "category": "world",
+        "feed_categories": [
+          "Världen",
+          "Tagg: Finland",
+          "Tagg: Ryssland",
+          "Tagg: Alexander Stubb",
+          "Tagg: Petteri Orpo",
+          "Tagg: breaking-GP"
+        ],
+        "image_url": "https://vcdn.polarismedia.no/b6d3113c-af20-3606-bb86-8cf460cc93dc",
+        "sv": {
+          "title": "Julhelgen som skakade Finland – det här har hänt",
+          "summary": "Robot sköts ner • Ryskt flygplan i finskt luftrum.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Christmas holiday that shook Finland – this is what happened",
+          "summary": "Robot shot down • Russian aircraft in Finnish airspace"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-26T12:15:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6b059d15a8b1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/1v79xl/oron-i-finland-vaxer-efter-ryska-robotincidenten",
+          "published_at": "2026-12-26T16:59:13+01:00",
+          "sv": {
+            "title": "Oron i Finland: ”Litar på att vi har en bra armé”"
+          },
+          "en": {
+            "title": "Concern in Finland: \"Trusts that we have a good army\""
+          }
+        },
+        {
+          "id": "32a60d8867bb",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/julhelgen-som-skakade-finland-det-har-har-hant.a72beb69-50be-5fdb-8bd0-50d72136a875",
+          "published_at": "2026-12-26T11:41:42+01:00",
+          "sv": {
+            "title": "Julhelgen som skakade Finland – det här har hänt"
+          },
+          "en": {
+            "title": "Christmas holiday that shook Finland – this is what happened"
+          }
+        }
+      ]
+    },
+    {
+      "id": "416dd9a796c8",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-26T16:54:07+01:00",
+      "last_published_at": "2026-12-26T16:54:08+01:00",
+      "lead": {
+        "id": "416dd9a796c8",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/9BE49p/ryssland-armenien-kan-ga-ukrainskt-ode-till-motes",
+        "guid": "https://www.aftonbladet.se/nyheter/a/9BE49p/ryssland-armenien-kan-ga-ukrainskt-ode-till-motes?utm_medium=rss",
+        "published_at": "2026-12-26T16:54:07+01:00",
+        "fetched_at": "2026-12-26T17:00:53+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/4ccd4beb-a578-37df-8ae4-ae237ef039b8?format=auto&s=9e18c63f96cb133bcd0b33e7b1a6f1842297df7b&w=1000",
+        "sv": {
+          "title": "Ryssland: Armenien kan gå ”ukrainskt” öde till mötes",
+          "summary": "Chefen för Rysslands underrättelsetjänst (SVR) har nyligen hotat Armenien med att landet riskerar…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Russia: Armenia may be heading for a \"Ukrainian\" fate",
+          "summary": "The head of Russia's foreign intelligence service (SVR) has recently threatened Armenia that the country risks…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-26T17:01:04+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2883fa4d816b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/xJ4kql/ryssland-armenien-kan-ga-ukrainskt-ode-till-motes",
+          "published_at": "2026-12-26T16:54:08+01:00",
+          "sv": {
+            "title": "Ryssland: Armenien kan gå ”ukrainskt” öde till mötes"
+          },
+          "en": {
+            "title": "Russia: Armenia may be heading for a \"Ukrainian\" fate"
+          }
+        },
+        {
+          "id": "416dd9a796c8",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/9BE49p/ryssland-armenien-kan-ga-ukrainskt-ode-till-motes",
+          "published_at": "2026-12-26T16:54:07+01:00",
+          "sv": {
+            "title": "Ryssland: Armenien kan gå ”ukrainskt” öde till mötes"
+          },
+          "en": {
+            "title": "Russia: Armenia may be heading for a \"Ukrainian\" fate"
           }
         }
       ]
