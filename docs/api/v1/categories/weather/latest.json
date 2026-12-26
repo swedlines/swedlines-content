@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T04:15:51+01:00",
+  "generated_at": "2026-12-26T05:45:47+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c26b91b91f0d",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/180-skadade-om-dagen-har-halkar-flest-i-sverige",
+      "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/180-skadade-om-dagen-har-halkar-flest-i-sverige",
+      "published_at": "2026-12-26T05:30:04+01:00",
+      "fetched_at": "2026-12-26T05:45:36+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "180 skadade om dagen – här halkar flest i Sverige",
+        "summary": "Halksäsongen är i full blom och den slår inte av på takten. Kulmen nås i januari då 180 personer söker vård för halkrelaterade skador – om dagen. Värst drabbat är de nordligaste länen med Norrbotten i topp.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "180 injured a day – here is where most people slip in Sweden",
+        "summary": "The slippery season is in full swing and shows no sign of letting up. The peak comes in January, when 180 people a day seek care for slip-related injuries. The northernmost counties are hit hardest, with Norrbotten at the top."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T05:45:45+01:00"
+      }
+    },
     {
       "id": "1bef30b73e3a",
       "schema_version": 1,
@@ -5376,32 +5402,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-20T20:45:55+01:00"
-      }
-    },
-    {
-      "id": "587819a36a45",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/vader/snoovader-drar-in--varning-forlangs",
-      "guid": "https://www.expressen.se/nyheter/vader/snoovader-drar-in--varning-forlangs/",
-      "published_at": "2026-11-20T13:56:44+01:00",
-      "fetched_at": "2026-11-20T14:01:20+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Snöoväder drar in – varning förlängs",
-        "summary": "Snart drar ett kraftigare snöfall in över Stockholmsområdet. Nu förlänger SMHI den gula varningen med 12 timmar. – Det kommer att mata på med snö, säger meteorologen Marie Staerk.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Snow arrives – warning extended",
-        "summary": "A heavier snowfall is soon moving in over the Stockholm area. SMHI is now extending the yellow warning by 12 hours. \"It will keep snowing,\" says meteorologist Marie Staerk."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T14:01:29+01:00"
       }
     }
   ]
