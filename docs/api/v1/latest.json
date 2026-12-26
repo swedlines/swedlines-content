@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-26T22:15:59+01:00",
+  "generated_at": "2026-12-26T22:30:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d95b14f91762",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/svenska-jessica-49-kan-bli-forsta-kvinnan-pa-manen",
+      "guid": "https://www.expressen.se/nyheter/sverige/svenska-jessica-49-kan-bli-forsta-kvinnan-pa-manen/",
+      "published_at": "2026-12-26T22:24:51+01:00",
+      "fetched_at": "2026-12-26T22:30:50+01:00",
+      "category": "science_tech",
+      "sv": {
+        "title": "Svenska Jessica, 49, kan bli första kvinnan på månen",
+        "summary": "Snart ska det avgöras vilka astronauter som får följa med på nästa bemannade månuppdrag. En av kandidaterna är svenska Jessica Meir, 49. – Det är verkligen en fantastisk plats att vara på, säger hon.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Swedish Jessica, 49, could become the first woman on the Moon",
+        "summary": "Soon it will be decided which astronauts get to join the next crewed Moon mission. One of the candidates is Swedish Jessica Meir, 49. \"It really is a fantastic place to be,\" she says."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T22:30:57+01:00"
+      }
+    },
+    {
+      "id": "549aa14fad8e",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9371751",
+      "guid": "rss:sr.se/article/9371751",
+      "published_at": "2026-12-26T22:20:00+01:00",
+      "fetched_at": "2026-12-26T22:30:48+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Minuspris på el – men bara för dem med ”rätt” avtal",
+        "summary": "Efter en period med mycket höga elpriser i södra Sverige ligger priset nu på minus. Men den som tänker passa på att tvätta, diska eller ladda bilen för att pressa ned priset behöver ha rätt sorts elavtal.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Negative electricity prices – but only for those with the \"right\" contract",
+        "summary": "After a period of very high electricity prices in southern Sweden, the price is now negative. But anyone planning to take advantage by washing, doing the dishes or charging the car to push the price down needs the right kind of electricity contract."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T22:30:57+01:00"
+      }
+    },
     {
       "id": "78ecf93c9ce2",
       "schema_version": 1,
@@ -27,6 +79,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T22:15:54+01:00"
+      }
+    },
+    {
+      "id": "50414f0859e7",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=820a94bf-a550-4966-a7c3-f1b6b8085c52",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=820a94bf-a550-4966-a7c3-f1b6b8085c52",
+      "published_at": "2026-12-26T22:13:25+01:00",
+      "fetched_at": "2026-12-26T22:30:50+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Hizbollah-ledare dödad i Libanon",
+        "summary": "Israelisk attack: ”Omedelbart hot”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Hizbollah leader killed in Lebanon",
+        "summary": "Israeli attack: \"Imminent threat\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T22:30:57+01:00"
       }
     },
     {
@@ -5398,87 +5476,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T11:15:49+01:00"
-      }
-    },
-    {
-      "id": "16bdbe287e61",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/7P5O48/over-7000-doda-i-ebola-i-kongo",
-      "guid": "https://www.aftonbladet.se/nyheter/a/7P5O48/over-7000-doda-i-ebola-i-kongo?utm_medium=rss",
-      "published_at": "2026-12-26T11:08:20+01:00",
-      "fetched_at": "2026-12-26T11:15:41+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/155de966-7f15-39ee-9f78-76ac7cf51724?format=auto&s=5cedfd40b7cd8f1daa65a4703ed3f16b870ac823&w=1000",
-      "sv": {
-        "title": "Över 7 000 döda i ebola i Kongo",
-        "summary": "Över 7 000 personer har dött i ebola i Kongo-Kinshasa, enligt siffror från regeringen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Over 7,000 dead from Ebola in Congo",
-        "summary": "Over 7,000 people have died from Ebola in the Democratic Republic of the Congo, according to government figures."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T11:15:49+01:00"
-      }
-    },
-    {
-      "id": "6abef414e1e6",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/nyheter/pa-charter-for-att-se-is-och-sno",
-      "guid": "f0302169-c232-4e3d-a9d7-e62ba1296cc8",
-      "published_at": "2026-12-26T11:05:52+01:00",
-      "fetched_at": "2026-12-26T11:15:42+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/1d141d72-fb9b-468d-8399-51a765749d0d.jpeg?width=600",
-      "sv": {
-        "title": "På charter för att se is och snö",
-        "summary": "LULEÅ. Besöksnäringen i norra Sverige går mot en ny rekordvinter. Utländska turister åker charter till Sverige för att uppleva is, snö och norrsken. ”Det är Sveriges snabbast växande och mest okända exportmarknad”, säger Johan Söör, vd för First Camp.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Charter flights to see ice and snow",
-        "summary": "LULEÅ. The tourism industry in northern Sweden is heading for a new record winter. Foreign tourists are taking charter flights to Sweden to experience ice, snow and the northern lights. “This is Sweden's fastest-growing and least known export market,” says Johan Söör, CEO of First Camp."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T11:15:49+01:00"
-      }
-    },
-    {
-      "id": "edc960d19983",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/har-jagar-polisen-valfardsfuskarna",
-      "guid": "93f8235f-cbda-44dd-8997-2695b19880e1",
-      "published_at": "2026-12-26T11:00:19+01:00",
-      "fetched_at": "2026-12-26T11:01:05+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/84f2e700-357e-476b-b762-4a377ee04516.jpg?width=600",
-      "sv": {
-        "title": "Här jagar polisen välfärdsfuskarna",
-        "summary": "På Arlanda pågår jakten på välfärdsfuskarna – de sjukskrivna som inte är sjuka, garantipensionärerna som bara bor i Sverige på papperet och de som går på a-kassa fastän de jobbar utomlands. – Det är mycket mer utbrett än man kan föreställa sig, säger Arlandas kommunpolis Fredrik Wernerson.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Here's how police are hunting welfare cheats",
-        "summary": "At Arlanda, the hunt for welfare cheats is underway: sick-leave claimants who are not ill, guaranteed pension recipients who live in Sweden only on paper, and people drawing unemployment insurance while working abroad. \"It is far more widespread than one might imagine,\" says Arlanda municipal police officer Fredrik Wernerson."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T11:01:10+01:00"
       }
     }
   ]
