@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:01:13+01:00",
+  "generated_at": "2026-12-26T20:16:04+01:00",
   "count": 25,
   "stories": [
     {
@@ -806,6 +806,81 @@
       ]
     },
     {
+      "id": "c97e11dd9418",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "gp"
+      ],
+      "first_published_at": "2026-12-26T17:19:19+01:00",
+      "last_published_at": "2026-12-26T20:04:14+01:00",
+      "lead": {
+        "id": "c97e11dd9418",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/minuspriser-pa-el-i-soder-billigare-an-i-norr",
+        "guid": "https://www.expressen.se/nyheter/sverige/minuspriser-pa-el-i-soder-billigare-an-i-norr/",
+        "published_at": "2026-12-26T17:19:19+01:00",
+        "fetched_at": "2026-12-26T17:30:46+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Minuspriser på el i söder – billigare än i norr",
+          "summary": "Elpriset sjunker i södra Sverige. Under kvällen, natten och söndagsmorgonen är det minuspriser i SE3 och SE4 – och betydligt billigare än i norr. Nu vill Carl-Oskar Bohlin (M) att vi ska ”bygga oss ur” nya perioder med höga priser.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Negative electricity prices in the south – cheaper than in the north",
+          "summary": "Electricity prices are falling in southern Sweden. During the evening, night and Sunday morning there are negative prices in SE3 and SE4 – and significantly cheaper than in the north. Carl-Oskar Bohlin (M) now wants us to “build our way out of” new periods of high prices."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-26T17:30:53+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "34e4dd5e78bc",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/sverige/elpriset-rasar-i-soder-minuspriser-under-natten.ea44410d-de88-514e-bb07-39c07358f7c2",
+          "published_at": "2026-12-26T20:04:14+01:00",
+          "sv": {
+            "title": "Elpriset rasar i söder"
+          },
+          "en": {
+            "title": "Electricity prices plummet in the south"
+          }
+        },
+        {
+          "id": "ff3483e39f64",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Xo67Jm/minuspriset-pa-el-i-sodra-sverige",
+          "published_at": "2026-12-26T18:50:41+01:00",
+          "sv": {
+            "title": "Minuspriser på el i södra Sverige"
+          },
+          "en": {
+            "title": "Negative electricity prices in southern Sweden"
+          }
+        },
+        {
+          "id": "c97e11dd9418",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/minuspriser-pa-el-i-soder-billigare-an-i-norr",
+          "published_at": "2026-12-26T17:19:19+01:00",
+          "sv": {
+            "title": "Minuspriser på el i söder – billigare än i norr"
+          },
+          "en": {
+            "title": "Negative electricity prices in the south – cheaper than in the north"
+          }
+        }
+      ]
+    },
+    {
       "id": "416dd9a796c8",
       "source_count": 3,
       "sources": [
@@ -1242,68 +1317,6 @@
           },
           "en": {
             "title": "Major fire at car workshop"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c97e11dd9418",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-26T17:19:19+01:00",
-      "last_published_at": "2026-12-26T18:50:41+01:00",
-      "lead": {
-        "id": "c97e11dd9418",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/sverige/minuspriser-pa-el-i-soder-billigare-an-i-norr",
-        "guid": "https://www.expressen.se/nyheter/sverige/minuspriser-pa-el-i-soder-billigare-an-i-norr/",
-        "published_at": "2026-12-26T17:19:19+01:00",
-        "fetched_at": "2026-12-26T17:30:46+01:00",
-        "category": "economy",
-        "sv": {
-          "title": "Minuspriser på el i söder – billigare än i norr",
-          "summary": "Elpriset sjunker i södra Sverige. Under kvällen, natten och söndagsmorgonen är det minuspriser i SE3 och SE4 – och betydligt billigare än i norr. Nu vill Carl-Oskar Bohlin (M) att vi ska ”bygga oss ur” nya perioder med höga priser.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Negative electricity prices in the south – cheaper than in the north",
-          "summary": "Electricity prices are falling in southern Sweden. During the evening, night and Sunday morning there are negative prices in SE3 and SE4 – and significantly cheaper than in the north. Carl-Oskar Bohlin (M) now wants us to “build our way out of” new periods of high prices."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-26T17:30:53+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ff3483e39f64",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/Xo67Jm/minuspriset-pa-el-i-sodra-sverige",
-          "published_at": "2026-12-26T18:50:41+01:00",
-          "sv": {
-            "title": "Minuspriser på el i södra Sverige"
-          },
-          "en": {
-            "title": "Negative electricity prices in southern Sweden"
-          }
-        },
-        {
-          "id": "c97e11dd9418",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/minuspriser-pa-el-i-soder-billigare-an-i-norr",
-          "published_at": "2026-12-26T17:19:19+01:00",
-          "sv": {
-            "title": "Minuspriser på el i söder – billigare än i norr"
-          },
-          "en": {
-            "title": "Negative electricity prices in the south – cheaper than in the north"
           }
         }
       ]
