@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:01:07+01:00",
+  "generated_at": "2026-12-26T12:15:52+01:00",
   "count": 17,
   "stories": [
     {
@@ -1057,6 +1057,81 @@
       ]
     },
     {
+      "id": "d1e7b1e0f9c6",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-26T11:24:53+01:00",
+      "last_published_at": "2026-12-26T12:06:05+01:00",
+      "lead": {
+        "id": "d1e7b1e0f9c6",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0f3dbea5-fa42-42b8-8e30-8b14fcf6fb7d",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0f3dbea5-fa42-42b8-8e30-8b14fcf6fb7d",
+        "published_at": "2026-12-26T11:24:53+01:00",
+        "fetched_at": "2026-12-26T11:30:45+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Finska gränsbevakningen har inlett utredning – misstänkt intrång",
+          "summary": "Ryskt plan kränkte luftrum",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Finnish border guard opens investigation – suspected airspace violation",
+          "summary": "Russian plane violated airspace"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-26T11:30:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "459c64fb93f5",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/misstankt-ryskt-intrang-varade-i-tva-minuter",
+          "published_at": "2026-12-26T12:06:05+01:00",
+          "sv": {
+            "title": "Misstänkt ryskt intrång varade i två minuter"
+          },
+          "en": {
+            "title": "Suspected Russian intrusion lasted two minutes"
+          }
+        },
+        {
+          "id": "0cbd7d3fa0d2",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/bkzvWB/misstankt-ryskt-intrang-varade-i-tva-minuter",
+          "published_at": "2026-12-26T11:58:11+01:00",
+          "sv": {
+            "title": "Misstänkt ryskt intrång varade i två minuter"
+          },
+          "en": {
+            "title": "Suspected Russian airspace violation lasted two minutes"
+          }
+        },
+        {
+          "id": "d1e7b1e0f9c6",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0f3dbea5-fa42-42b8-8e30-8b14fcf6fb7d",
+          "published_at": "2026-12-26T11:24:53+01:00",
+          "sv": {
+            "title": "Finska gränsbevakningen har inlett utredning – misstänkt intrång"
+          },
+          "en": {
+            "title": "Finnish border guard opens investigation – suspected airspace violation"
+          }
+        }
+      ]
+    },
+    {
       "id": "8bd24ed4a4bd",
       "source_count": 3,
       "sources": [
@@ -1342,68 +1417,6 @@
           },
           "en": {
             "title": "Head coach: \"Toughest opener during my time\""
-          }
-        }
-      ]
-    },
-    {
-      "id": "d1e7b1e0f9c6",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-26T11:24:53+01:00",
-      "last_published_at": "2026-12-26T11:58:11+01:00",
-      "lead": {
-        "id": "d1e7b1e0f9c6",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0f3dbea5-fa42-42b8-8e30-8b14fcf6fb7d",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0f3dbea5-fa42-42b8-8e30-8b14fcf6fb7d",
-        "published_at": "2026-12-26T11:24:53+01:00",
-        "fetched_at": "2026-12-26T11:30:45+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Finska gränsbevakningen har inlett utredning – misstänkt intrång",
-          "summary": "Ryskt plan kränkte luftrum",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Finnish border guard opens investigation – suspected airspace violation",
-          "summary": "Russian plane violated airspace"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-26T11:30:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0cbd7d3fa0d2",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/bkzvWB/misstankt-ryskt-intrang-varade-i-tva-minuter",
-          "published_at": "2026-12-26T11:58:11+01:00",
-          "sv": {
-            "title": "Misstänkt ryskt intrång varade i två minuter"
-          },
-          "en": {
-            "title": "Suspected Russian airspace violation lasted two minutes"
-          }
-        },
-        {
-          "id": "d1e7b1e0f9c6",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0f3dbea5-fa42-42b8-8e30-8b14fcf6fb7d",
-          "published_at": "2026-12-26T11:24:53+01:00",
-          "sv": {
-            "title": "Finska gränsbevakningen har inlett utredning – misstänkt intrång"
-          },
-          "en": {
-            "title": "Finnish border guard opens investigation – suspected airspace violation"
           }
         }
       ]

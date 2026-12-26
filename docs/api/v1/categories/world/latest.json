@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-26T12:01:07+01:00",
+  "generated_at": "2026-12-26T12:15:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "459c64fb93f5",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/varlden/misstankt-ryskt-intrang-varade-i-tva-minuter",
+      "guid": "5e93c769-9268-4003-b981-0bb18ec15856",
+      "published_at": "2026-12-26T12:06:05+01:00",
+      "fetched_at": "2026-12-26T12:15:44+01:00",
+      "category": "world",
+      "image_url": "https://static.bonniernews.se/ba/9073eb86-b3f5-485f-8960-c22834a3eaa6.jpg?width=600",
+      "sv": {
+        "title": "Misstänkt ryskt intrång varade i två minuter",
+        "summary": "Det var ett ryskt transportplan som misstänks ha kränkt finskt luftrum på juldagskvällen, enligt Finlands gränsbevakning. Luftintrånget varade i cirka två minuter.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected Russian intrusion lasted two minutes",
+        "summary": "A Russian transport plane is suspected of violating Finnish airspace on Christmas Day evening, according to the Finnish Border Guard. The airspace intrusion lasted about two minutes."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T12:15:50+01:00"
+      }
+    },
     {
       "id": "0cbd7d3fa0d2",
       "schema_version": 1,
@@ -27,6 +54,41 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T12:01:04+01:00"
+      }
+    },
+    {
+      "id": "32a60d8867bb",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/varlden/julhelgen-som-skakade-finland-det-har-har-hant.a72beb69-50be-5fdb-8bd0-50d72136a875",
+      "guid": "a72beb69-50be-5fdb-8bd0-50d72136a875",
+      "published_at": "2026-12-26T11:41:42+01:00",
+      "fetched_at": "2026-12-26T12:15:43+01:00",
+      "category": "world",
+      "feed_categories": [
+        "Världen",
+        "Tagg: Finland",
+        "Tagg: Ryssland",
+        "Tagg: Alexander Stubb",
+        "Tagg: Petteri Orpo",
+        "Tagg: breaking-GP"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/b6d3113c-af20-3606-bb86-8cf460cc93dc",
+      "sv": {
+        "title": "Julhelgen som skakade Finland – det här har hänt",
+        "summary": "Robot sköts ner • Ryskt flygplan i finskt luftrum.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Christmas holiday that shook Finland – this is what happened",
+        "summary": "Robot shot down • Russian aircraft in Finnish airspace"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T12:15:50+01:00"
       }
     },
     {
@@ -5305,56 +5367,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T14:30:58+01:00"
-      }
-    },
-    {
-      "id": "80cdb9ce7a8d",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81507",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81507&utm_medium=rss",
-      "published_at": "2026-12-24T14:03:49+01:00",
-      "fetched_at": "2026-12-24T14:15:36+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Nederländerna förbjuder Metas glasögon"
-      },
-      "en": {
-        "title": "The Netherlands bans Meta's glasses"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T14:15:42+01:00"
-      }
-    },
-    {
-      "id": "296469950221",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/7P51M9/ryssland-uppfattar-sig-vara-i-krig-med-europa",
-      "guid": "https://www.svd.se/a/7P51M9/ryssland-uppfattar-sig-vara-i-krig-med-europa?utm_medium=rss",
-      "published_at": "2026-12-24T13:52:07+01:00",
-      "fetched_at": "2026-12-24T14:00:57+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/b7ac8e43-88ab-35d6-9406-0495fe4a961c?format=auto&s=cfd3408107ce1cad81c690d3f6255b957b893204&w=1000",
-      "sv": {
-        "title": "”Ryssland uppfattar sig vara i krig med Europa”",
-        "summary": "Ryssland anser sig vara i en krigsliknande konflikt med Europa, bedömer försvarsforskaren Oscar…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "”Russia perceives itself to be at war with Europe”",
-        "summary": "Russia considers itself to be in a war-like conflict with Europe, assesses defence researcher Oscar…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T14:01:04+01:00"
       }
     }
   ]
