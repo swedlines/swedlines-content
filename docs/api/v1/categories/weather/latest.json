@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-26T09:45:56+01:00",
+  "generated_at": "2026-12-26T10:15:57+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a4ecc3b8537f",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/xJ4kVR/smhi-utokar-halkvarning-i-norr",
+      "guid": "https://www.aftonbladet.se/nyheter/a/xJ4kVR/smhi-utokar-halkvarning-i-norr?utm_medium=rss",
+      "published_at": "2026-12-26T10:08:10+01:00",
+      "fetched_at": "2026-12-26T10:15:41+01:00",
+      "category": "weather",
+      "image_url": "https://akamai.vgc.no/v2/images/c4f2837a-8f6d-34fb-9b52-b280e03c34fc?format=auto&s=d261b246ed9aa1a0362b9e09a5ce0707bb554a13&w=1000",
+      "sv": {
+        "title": "SMHI utökar halkvarning i norr",
+        "summary": "SMHI utökar sina varningar för plötslig ishalka i norra Sverige.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SMHI extends ice-slip warning in the north",
+        "summary": "SMHI is expanding its warnings for sudden slippery ice in northern Sweden."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T10:15:54+01:00"
+      }
+    },
+    {
+      "id": "a33bddb96bb5",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81547",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81547&utm_medium=rss",
+      "published_at": "2026-12-26T10:01:47+01:00",
+      "fetched_at": "2026-12-26T10:15:40+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Flera varningar för plötslig ishalka"
+      },
+      "en": {
+        "title": "Several warnings for sudden slippery ice"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T10:15:54+01:00"
+      }
+    },
     {
       "id": "3f75d34697bf",
       "schema_version": 1,
@@ -5347,61 +5397,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-21T09:15:50+01:00"
-      }
-    },
-    {
-      "id": "5a28ea2ac944",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/42QcByYZdkHhPx0TZYW5IH/flera-olyckor-i-ovaedret-polisen-uppmanar-var-ansvarsfulla",
-      "guid": "42QcByYZdkHhPx0TZYW5IH",
-      "published_at": "2026-11-21T08:56:52+01:00",
-      "fetched_at": "2026-11-21T09:01:16+01:00",
-      "category": "weather",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Flera olyckor i ovädret – polisen uppmanar: ”Var ansvarsfulla”",
-        "summary": "SMHI har utfärdat en gul varning för snöfall i kombination med vind i delar av östra Svealand. Varningen gäller från fredag kväll fram till lunchtid på måndagen. Fram till lördag kväll kan det komma upp till 15 cm snö. Det har under natten skett flera olyckor i området kring Uppsala och Stockholm.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Several accidents in the storm – police urge: \"Be responsible\"",
-        "summary": "The SMHI has issued a yellow warning for snowfall combined with wind in parts of eastern Svealand. The warning applies from Friday evening until lunchtime on Monday. Up to 15 cm of snow may fall until Saturday evening. Several accidents have occurred overnight in the area around Uppsala and Stockholm."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T09:01:22+01:00"
-      }
-    },
-    {
-      "id": "fda9edb0c2f0",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/vader/nya-bud-kring-smhis-snovarningar-har-andrats-flera-ganger",
-      "guid": "https://www.expressen.se/nyheter/vader/nya-bud-kring-smhis-snovarningar-har-andrats-flera-ganger/",
-      "published_at": "2026-11-20T22:52:06+01:00",
-      "fetched_at": "2026-11-20T23:01:15+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Nya bud kring SMHI:s snövarningar – har ändrats flera gånger",
-        "summary": "SMHI varnar för snöfall i östra Svealand. Igen. Först förkortade myndigheten sin snövarning med två dygn – men sen dök det upp en ny varning. – Det är en uppehållsperiod emellan, säger meteorologen Anders Wettergren.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New details on SMHI's snow warnings – changed several times",
-        "summary": "SMHI warns of snowfall in eastern Svealand. Again. First the agency shortened its snow warning by two days – but then a new warning appeared. – It's a break in between, says meteorologist Anders Wettergren."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T23:01:20+01:00"
       }
     }
   ]
