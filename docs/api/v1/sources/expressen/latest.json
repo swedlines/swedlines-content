@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T17:30:58+01:00",
+  "generated_at": "2026-12-26T18:15:46+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8fbd38002965",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29cddcf0-b60c-4b1e-a13a-82c3b94836d6",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=29cddcf0-b60c-4b1e-a13a-82c3b94836d6",
+      "published_at": "2026-12-26T18:10:05+01:00",
+      "fetched_at": "2026-12-26T18:15:35+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Inbrott i bostad på Lidingö",
+        "summary": "Inbrottslarm har utlösts",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Burglary at home in Lidingö",
+        "summary": "An intrusion alarm has been triggered"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T18:15:44+01:00"
+      }
+    },
     {
       "id": "000cc859d5c7",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T22:30:59+01:00"
-      }
-    },
-    {
-      "id": "49738179df5a",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/teorin-dronarattack-efter-grus-order",
-      "guid": "https://www.expressen.se/nyheter/varlden/teorin-dronarattack-efter-grus-order/",
-      "published_at": "2026-12-22T22:12:57+01:00",
-      "fetched_at": "2026-12-22T22:15:40+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Teorin: Drönarattack – efter GRU:s order",
-        "summary": "Explosionen vid sprängämnesfabriken i Serbien orsakades av en drönarattack – som den ryska militära underrättelsetjänsten GRU gav order om. Det misstänker amerikansk och västliga underrättelsetjänster, skriver New York Times.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Theory: Drone attack – on GRU order",
-        "summary": "The explosion at the explosives factory in Serbia was caused by a drone attack that the Russian military intelligence service GRU ordered, according to suspicions held by American and Western intelligence services, writes The New York Times."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T22:15:46+01:00"
       }
     }
   ]
