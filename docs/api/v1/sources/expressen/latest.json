@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T09:15:56+01:00",
+  "generated_at": "2026-12-26T09:45:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3f75d34697bf",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=576bac80-94ed-49dd-8c3f-81f4ef63105d",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=576bac80-94ed-49dd-8c3f-81f4ef63105d",
+      "published_at": "2026-12-26T09:42:19+01:00",
+      "fetched_at": "2026-12-26T09:45:45+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Nya varningar",
+        "summary": "Ishalka i jultrafiken",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New warnings",
+        "summary": "Black ice in the Christmas traffic"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T09:45:51+01:00"
+      }
+    },
     {
       "id": "1a33c8c67e8d",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T14:16:10+01:00"
-      }
-    },
-    {
-      "id": "0e7a4941d10f",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/ebba-busch-om-hemliga-legoland-bistar-pa-olika-satt",
-      "guid": "https://www.expressen.se/nyheter/sverige/ebba-busch-om-hemliga-legoland-bistar-pa-olika-satt/",
-      "published_at": "2026-12-22T13:56:12+01:00",
-      "fetched_at": "2026-12-22T14:00:54+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Ebba Busch om hemliga Legoland: ”Bistår – på olika sätt”",
-        "summary": "Europeiska underrättelsetjänster har gått samman för att slå mot Ryssland under kodnamnet ”Legoland”. Utrikesminister Ebba Busch vill varken bekräfta eller dementera om Sverige är med. – Sverige bistår Ukraina på många olika sätt, både militärt och humanitärt, säger hon till Expressen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Ebba Busch on secret Legoland: \"Assisting – in various ways\"",
-        "summary": "European intelligence services have joined forces to strike against Russia under the code name \"Legoland\". Foreign Minister Ebba Busch will neither confirm nor deny whether Sweden is involved. – Sweden is assisting Ukraine in many different ways, both militarily and humanitarian, she tells Expressen."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T14:01:07+01:00"
       }
     }
   ]

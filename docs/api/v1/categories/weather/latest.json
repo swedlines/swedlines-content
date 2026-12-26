@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T07:01:02+01:00",
+  "generated_at": "2026-12-26T09:45:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3f75d34697bf",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=576bac80-94ed-49dd-8c3f-81f4ef63105d",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=576bac80-94ed-49dd-8c3f-81f4ef63105d",
+      "published_at": "2026-12-26T09:42:19+01:00",
+      "fetched_at": "2026-12-26T09:45:45+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Nya varningar",
+        "summary": "Ishalka i jultrafiken",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New warnings",
+        "summary": "Black ice in the Christmas traffic"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T09:45:51+01:00"
+      }
+    },
     {
       "id": "9520d5e0b49e",
       "schema_version": 1,
@@ -5376,32 +5402,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-20T23:01:20+01:00"
-      }
-    },
-    {
-      "id": "358a4342190c",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=72f206ec-c6df-4a60-8cf6-d47a479219cd",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=72f206ec-c6df-4a60-8cf6-d47a479219cd",
-      "published_at": "2026-11-20T21:46:08+01:00",
-      "fetched_at": "2026-11-20T22:01:15+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "SMHI förkortar varning – med två dygn",
-        "summary": "Förkortar snövarningen rejält",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SMHI shortens warning by two days",
-        "summary": "Significantly shortens the snow warning"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-20T22:01:22+01:00"
       }
     }
   ]
