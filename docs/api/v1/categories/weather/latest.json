@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-26T10:15:57+01:00",
+  "generated_at": "2026-12-26T12:31:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1e0740692415",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/sverige/smhi-december-lika-gra-som-vanligt",
+      "guid": "https://www.dn.se/sverige/smhi-december-lika-gra-som-vanligt/",
+      "published_at": "2026-12-26T12:21:42+01:00",
+      "fetched_at": "2026-12-26T12:30:53+01:00",
+      "category": "weather",
+      "image_url": "https://static.bonniernews.se/ba/9f5f6f6f-7e3f-4f41-8333-50f3e2f54f00.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "SMHI: December lika grå som vanligt",
+        "summary": "Känns det som att december varit mycket mörkare och tristare än vanligt? Det är av allt att döma i stort sett fel, enligt SMHI:s statistik över soltimmar. – Spontant har jag också känt att det varit mindre, säger Linnea Rehn Wittskog på SMHI.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SMHI: December as grey as usual",
+        "summary": "Does it feel like December has been much darker and bleaker than usual? According to SMHI's statistics on sunshine hours, that is by all accounts largely wrong. – I have also felt spontaneously that it has been less, says Linnea Rehn Wittskog at SMHI."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T12:31:00+01:00"
+      }
+    },
     {
       "id": "a4ecc3b8537f",
       "schema_version": 1,
@@ -5374,29 +5401,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-21T10:01:26+01:00"
-      }
-    },
-    {
-      "id": "0daf4c0b6024",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80143",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80143&utm_medium=rss",
-      "published_at": "2026-11-21T09:02:24+01:00",
-      "fetched_at": "2026-11-21T09:15:43+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Gul varning – risk för snökaos i Stockholm"
-      },
-      "en": {
-        "title": "Yellow warning – risk of snow chaos in Stockholm"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T09:15:50+01:00"
       }
     }
   ]

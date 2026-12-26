@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T12:15:52+01:00",
-  "count": 17,
+  "generated_at": "2026-12-26T12:31:02+01:00",
+  "count": 18,
   "stories": [
     {
       "id": "804201b86990",
@@ -1058,14 +1058,15 @@
     },
     {
       "id": "d1e7b1e0f9c6",
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         "expressen",
         "aftonbladet",
-        "sydsvenskan"
+        "sydsvenskan",
+        "di"
       ],
       "first_published_at": "2026-12-26T11:24:53+01:00",
-      "last_published_at": "2026-12-26T12:06:05+01:00",
+      "last_published_at": "2026-12-26T12:08:19+01:00",
       "lead": {
         "id": "d1e7b1e0f9c6",
         "schema_version": 1,
@@ -1093,6 +1094,18 @@
         }
       },
       "items": [
+        {
+          "id": "a8b0ec619df7",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/ryskt-transportplan-krankte-finskt-luftrum",
+          "published_at": "2026-12-26T12:08:19+01:00",
+          "sv": {
+            "title": "Ryskt transportplan kränkte finskt luftrum"
+          },
+          "en": {
+            "title": "Russian transport plane violated Finnish airspace"
+          }
+        },
         {
           "id": "459c64fb93f5",
           "source": "sydsvenskan",
@@ -1354,6 +1367,68 @@
           },
           "en": {
             "title": "Seven teenagers crash into a house in Denmark"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bf9de481bbe7",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-26T12:22:54+01:00",
+      "last_published_at": "2026-12-26T12:30:30+01:00",
+      "lead": {
+        "id": "bf9de481bbe7",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/AR3wWn/flera-doda-i-gaza-efter-israeliska-attacker",
+        "guid": "https://www.aftonbladet.se/nyheter/a/AR3wWn/flera-doda-i-gaza-efter-israeliska-attacker?utm_medium=rss",
+        "published_at": "2026-12-26T12:22:54+01:00",
+        "fetched_at": "2026-12-26T12:30:54+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Flera döda i Gaza efter israeliska attacker",
+          "summary": "Minst fyra personer har dödats i nya israeliska attacker mot Gaza på lördagen, uppger sjukhuskällor…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Several dead in Gaza after Israeli attacks",
+          "summary": "At least four people have been killed in new Israeli attacks on Gaza on Saturday, according to hospital sources and the Israeli military…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-26T12:31:00+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "87a48d3d1ef2",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/flera-doda-i-gaza-efter-israeliska-attacker",
+          "published_at": "2026-12-26T12:30:30+01:00",
+          "sv": {
+            "title": "Flera döda i Gaza efter israeliska attacker"
+          },
+          "en": {
+            "title": "Several dead in Gaza after Israeli attacks"
+          }
+        },
+        {
+          "id": "bf9de481bbe7",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/AR3wWn/flera-doda-i-gaza-efter-israeliska-attacker",
+          "published_at": "2026-12-26T12:22:54+01:00",
+          "sv": {
+            "title": "Flera döda i Gaza efter israeliska attacker"
+          },
+          "en": {
+            "title": "Several dead in Gaza after Israeli attacks"
           }
         }
       ]
