@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:31:09+01:00",
+  "generated_at": "2026-12-26T06:45:48+01:00",
   "count": 10,
   "stories": [
     {
@@ -1248,6 +1248,69 @@
       ]
     },
     {
+      "id": "ff6db807cb18",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-26T06:30:10+01:00",
+      "last_published_at": "2026-12-26T06:30:11+01:00",
+      "lead": {
+        "id": "ff6db807cb18",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/wd8G3L/nye-presidentens-utmaning-ryssland-och-korruption",
+        "guid": "https://www.aftonbladet.se/nyheter/a/wd8G3L/nye-presidentens-utmaning-ryssland-och-korruption?utm_medium=rss",
+        "published_at": "2026-12-26T06:30:10+01:00",
+        "fetched_at": "2026-12-26T06:30:57+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/a97cf733-20e6-3f4d-ab9c-f0a831e0257f?format=auto&s=c38bf4131d89317db709c51b75a74aa6444b8e65&w=1000",
+        "sv": {
+          "title": "Nye presidentens utmaning: Ryssland och korruption",
+          "summary": "En kemiprofessor tros bli Serbiens nästa president i valet 27 december.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New president's challenge: Russia and corruption",
+          "summary": "A chemistry professor is believed to become Serbia's next president in the 27 December election."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-26T06:31:05+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "71fc1de5c09d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/KLpmr7/nye-presidentens-utmaning-ryssland-och-korruption",
+          "published_at": "2026-12-26T06:30:11+01:00",
+          "sv": {
+            "title": "Nye presidentens utmaning: Ryssland och korruption"
+          },
+          "en": {
+            "title": "New president's challenge: Russia and corruption"
+          }
+        },
+        {
+          "id": "ff6db807cb18",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/wd8G3L/nye-presidentens-utmaning-ryssland-och-korruption",
+          "published_at": "2026-12-26T06:30:10+01:00",
+          "sv": {
+            "title": "Nye presidentens utmaning: Ryssland och korruption"
+          },
+          "en": {
+            "title": "New president's challenge: Russia and corruption"
+          }
+        }
+      ]
+    },
+    {
       "id": "d77d056cc9c9",
       "source_count": 2,
       "sources": [
@@ -1306,68 +1369,6 @@
           },
           "en": {
             "title": "Several dead in new storms"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2d649b72291a",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "svd"
-      ],
-      "first_published_at": "2026-12-25T17:51:03+01:00",
-      "last_published_at": "2026-12-25T18:35:22+01:00",
-      "lead": {
-        "id": "2d649b72291a",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=60ad93da-f700-4156-ab99-55e7e686660e",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=60ad93da-f700-4156-ab99-55e7e686660e",
-        "published_at": "2026-12-25T17:51:03+01:00",
-        "fetched_at": "2026-12-25T18:00:59+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Tiotal män skriker i regeringskvarteren",
-          "summary": "Polispådrag i regeringskvarteren",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Dozens of men shouting in the government district",
-          "summary": "Police deployment in the government district"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-25T18:01:04+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3de68d24ab66",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81536",
-          "published_at": "2026-12-25T18:35:22+01:00",
-          "sv": {
-            "title": "Man misstänkt för hets mot folkgrupp i regeringskvarteren"
-          },
-          "en": {
-            "title": "Man suspected of incitement against an ethnic group in the government district"
-          }
-        },
-        {
-          "id": "2d649b72291a",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=60ad93da-f700-4156-ab99-55e7e686660e",
-          "published_at": "2026-12-25T17:51:03+01:00",
-          "sv": {
-            "title": "Tiotal män skriker i regeringskvarteren"
-          },
-          "en": {
-            "title": "Dozens of men shouting in the government district"
           }
         }
       ]
