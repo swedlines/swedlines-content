@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T07:30:53+01:00",
-  "count": 11,
+  "generated_at": "2026-12-26T07:45:59+01:00",
+  "count": 10,
   "stories": [
     {
       "id": "804201b86990",
@@ -920,15 +920,16 @@
     },
     {
       "id": "1f1a4c64263a",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "aftonbladet",
         "svd",
         "svt",
-        "expressen"
+        "expressen",
+        "sydsvenskan"
       ],
       "first_published_at": "2026-12-26T00:42:47+01:00",
-      "last_published_at": "2026-12-26T01:28:17+01:00",
+      "last_published_at": "2026-12-26T07:36:05+01:00",
       "lead": {
         "id": "1f1a4c64263a",
         "schema_version": 1,
@@ -956,6 +957,18 @@
         }
       },
       "items": [
+        {
+          "id": "d5058f86ccf3",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/gisslandrama-pa-rattspsyk-i-nederlanderna",
+          "published_at": "2026-12-26T07:36:05+01:00",
+          "sv": {
+            "title": "Gisslandrama på rättspsyk i Nederländerna"
+          },
+          "en": {
+            "title": "Hostage drama at forensic psychiatric clinic in the Netherlands"
+          }
+        },
         {
           "id": "2b8d562f22db",
           "source": "expressen",
@@ -1096,90 +1109,77 @@
       ]
     },
     {
-      "id": "f70cbe4a6dc8",
-      "source_count": 4,
+      "id": "ff6db807cb18",
+      "source_count": 3,
       "sources": [
         "aftonbladet",
         "svd",
-        "sydsvenskan",
-        "expressen"
+        "sydsvenskan"
       ],
-      "first_published_at": "2026-12-25T19:11:35+01:00",
-      "last_published_at": "2026-12-25T19:32:54+01:00",
+      "first_published_at": "2026-12-26T06:30:10+01:00",
+      "last_published_at": "2026-12-26T07:38:21+01:00",
       "lead": {
-        "id": "f70cbe4a6dc8",
+        "id": "ff6db807cb18",
         "schema_version": 1,
         "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/vkOj0w/tonaring-misstankt-for-terrorbrott-i-norge",
-        "guid": "https://www.aftonbladet.se/nyheter/a/vkOj0w/tonaring-misstankt-for-terrorbrott-i-norge?utm_medium=rss",
-        "published_at": "2026-12-25T19:11:35+01:00",
-        "fetched_at": "2026-12-25T19:15:42+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/87518778-e3be-36ec-8c24-8ca34edb86b4?format=auto&s=27a8d4ca140c922a7b612838db3fb858d8d42589&w=1000",
+        "url": "https://www.aftonbladet.se/nyheter/a/wd8G3L/nye-presidentens-utmaning-ryssland-och-korruption",
+        "guid": "https://www.aftonbladet.se/nyheter/a/wd8G3L/nye-presidentens-utmaning-ryssland-och-korruption?utm_medium=rss",
+        "published_at": "2026-12-26T06:30:10+01:00",
+        "fetched_at": "2026-12-26T06:30:57+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/a97cf733-20e6-3f4d-ab9c-f0a831e0257f?format=auto&s=c38bf4131d89317db709c51b75a74aa6444b8e65&w=1000",
         "sv": {
-          "title": "Tonåring misstänkt för terrorbrott i Norge",
-          "summary": "En tonårspojke i Norge har gripits misstänkt för terrorbrott, rapporterar norska medier.",
+          "title": "Nye presidentens utmaning: Ryssland och korruption",
+          "summary": "En kemiprofessor tros bli Serbiens nästa president i valet 27 december.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Teenager suspected of terrorism offence in Norway",
-          "summary": "A teenage boy in Norway has been arrested on suspicion of terrorism offences, Norwegian media report."
+          "title": "New president's challenge: Russia and corruption",
+          "summary": "A chemistry professor is believed to become Serbia's next president in the 27 December election."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-25T19:15:48+01:00"
+          "translated_at": "2026-12-26T06:31:05+01:00"
         }
       },
       "items": [
         {
-          "id": "447ae53f6c08",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7298b82b-e6b5-4a21-8636-6067f21c9174",
-          "published_at": "2026-12-25T19:32:54+01:00",
-          "sv": {
-            "title": "Tonåring misstänkt för terrorbrott i Norge"
-          },
-          "en": {
-            "title": "Teenager suspected of terror offence in Norway"
-          }
-        },
-        {
-          "id": "b5831c5c32c9",
+          "id": "72ab23420b2c",
           "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/tonaring-misstankt-for-terrorbrott-i-norge",
-          "published_at": "2026-12-25T19:17:34+01:00",
+          "url": "https://www.sydsvenskan.se/varlden/nye-presidentens-utmaning-ryssland-och-korruption",
+          "published_at": "2026-12-26T07:38:21+01:00",
           "sv": {
-            "title": "Tonåring misstänkt för terrorbrott i Norge"
+            "title": "Nye presidentens utmaning: Ryssland och korruption"
           },
           "en": {
-            "title": "Teenager suspected of terror offence in Norway"
+            "title": "The new president's challenge: Russia and corruption"
           }
         },
         {
-          "id": "099457667f69",
+          "id": "71fc1de5c09d",
           "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81537",
-          "published_at": "2026-12-25T19:12:29+01:00",
+          "url": "https://www.svd.se/a/KLpmr7/nye-presidentens-utmaning-ryssland-och-korruption",
+          "published_at": "2026-12-26T06:30:11+01:00",
           "sv": {
-            "title": "Tonåring misstänkt för terrorbrott i Norge"
+            "title": "Nye presidentens utmaning: Ryssland och korruption"
           },
           "en": {
-            "title": "Teenager suspected of terrorism offence in Norway"
+            "title": "New president's challenge: Russia and corruption"
           }
         },
         {
-          "id": "f70cbe4a6dc8",
+          "id": "ff6db807cb18",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/vkOj0w/tonaring-misstankt-for-terrorbrott-i-norge",
-          "published_at": "2026-12-25T19:11:35+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/wd8G3L/nye-presidentens-utmaning-ryssland-och-korruption",
+          "published_at": "2026-12-26T06:30:10+01:00",
           "sv": {
-            "title": "Tonåring misstänkt för terrorbrott i Norge"
+            "title": "Nye presidentens utmaning: Ryssland och korruption"
           },
           "en": {
-            "title": "Teenager suspected of terrorism offence in Norway"
+            "title": "New president's challenge: Russia and corruption"
           }
         }
       ]
@@ -1330,69 +1330,6 @@
           },
           "en": {
             "title": "They win På Spåret 2026"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ff6db807cb18",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-26T06:30:10+01:00",
-      "last_published_at": "2026-12-26T06:30:11+01:00",
-      "lead": {
-        "id": "ff6db807cb18",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/wd8G3L/nye-presidentens-utmaning-ryssland-och-korruption",
-        "guid": "https://www.aftonbladet.se/nyheter/a/wd8G3L/nye-presidentens-utmaning-ryssland-och-korruption?utm_medium=rss",
-        "published_at": "2026-12-26T06:30:10+01:00",
-        "fetched_at": "2026-12-26T06:30:57+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/a97cf733-20e6-3f4d-ab9c-f0a831e0257f?format=auto&s=c38bf4131d89317db709c51b75a74aa6444b8e65&w=1000",
-        "sv": {
-          "title": "Nye presidentens utmaning: Ryssland och korruption",
-          "summary": "En kemiprofessor tros bli Serbiens nästa president i valet 27 december.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New president's challenge: Russia and corruption",
-          "summary": "A chemistry professor is believed to become Serbia's next president in the 27 December election."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-26T06:31:05+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "71fc1de5c09d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/KLpmr7/nye-presidentens-utmaning-ryssland-och-korruption",
-          "published_at": "2026-12-26T06:30:11+01:00",
-          "sv": {
-            "title": "Nye presidentens utmaning: Ryssland och korruption"
-          },
-          "en": {
-            "title": "New president's challenge: Russia and corruption"
-          }
-        },
-        {
-          "id": "ff6db807cb18",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/wd8G3L/nye-presidentens-utmaning-ryssland-och-korruption",
-          "published_at": "2026-12-26T06:30:10+01:00",
-          "sv": {
-            "title": "Nye presidentens utmaning: Ryssland och korruption"
-          },
-          "en": {
-            "title": "New president's challenge: Russia and corruption"
           }
         }
       ]

@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-26T07:15:50+01:00",
+  "generated_at": "2026-12-26T07:45:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "78d4043fc9e4",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/kultur/recension-vinter-i-p1-ulf-danielsson.cec1d421-b46f-5ae4-a9c6-220369718ef4",
+      "guid": "cec1d421-b46f-5ae4-a9c6-220369718ef4",
+      "published_at": "2026-12-26T07:21:52+01:00",
+      "fetched_at": "2026-12-26T07:45:53+01:00",
+      "category": "culture",
+      "feed_categories": [
+        "Kultur",
+        "Tagg: Recension",
+        "Tagg: Vinter i P1",
+        "Tagg: Özz Nûjen",
+        "Tagg: Olle Adolphson",
+        "Tagg: Harry Martinson"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/59a7d58e-8581-3faf-8538-98689f2072ff",
+      "sv": {
+        "title": "Trösterikt och uppfodrande vinterprat",
+        "summary": "Fysikprofessorn Ulf Danielsson försöker med tankens utsträckta fingertoppar snudda vid vår existens mening.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Comforting and uplifting winter talk",
+        "summary": "Physics professor Ulf Danielsson tries, with the outstretched fingertips of thought, to touch the meaning of our existence."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T07:45:57+01:00"
+      }
+    },
     {
       "id": "09faff52f34f",
       "schema_version": 1,
@@ -6950,36 +6985,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T07:01:13+01:00"
-      }
-    },
-    {
-      "id": "30e63f76893c",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/kultur/kulturkronika/man-ar-val-vuxen-och-tar-farval-pa-riktigt.5e746d10-290d-57e7-98f3-c433135e33e5",
-      "guid": "5e746d10-290d-57e7-98f3-c433135e33e5",
-      "published_at": "2026-12-19T06:13:56+01:00",
-      "fetched_at": "2026-12-19T06:30:52+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Kulturkrönika"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/78a55ec6-94d8-3c16-a0af-19b51713c423",
-      "sv": {
-        "title": "Man är väl vuxen och tar farväl på riktigt",
-        "summary": "Jultröjan ska fram, fakturorna ska in. Så kommer ett sms som får Agnes Lidbeck att stanna mitt i steget.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "You're grown up and say a real goodbye",
-        "summary": "The Christmas jumper comes out, the invoices come in. Then a text message makes Agnes Lidbeck stop in her tracks."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T06:30:59+01:00"
       }
     }
   ]
