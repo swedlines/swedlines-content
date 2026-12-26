@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-26T08:15:46+01:00",
+  "generated_at": "2026-12-26T08:30:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "005fdc46c0d5",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/sormland/sa-stokig-var-hemvandarkvallen-i-sormland",
+      "guid": "https://www.svt.se/nyheter/lokalt/sormland/sa-stokig-var-hemvandarkvallen-i-sormland",
+      "published_at": "2026-12-26T08:27:05+01:00",
+      "fetched_at": "2026-12-26T08:30:42+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Så stökig var hemvändarkvällen i Sörmland",
+        "summary": "Juldagen brukar vara en av de mest stökigaste dagarna på året enligt polisen, men trots mycket fylla verkar natten ha varit lugn. – Det är ett gott betyg till polisens resurser och allmänheten, som kunnat roa sig på ett tryggt sätt, säger Johnny Gustavsson, polisens presstalesperson.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "How rowdy the homecoming night was in Sörmland",
+        "summary": "Christmas Day is usually one of the most disorderly days of the year according to the police, but despite a lot of drinking the night seems to have been calm. – It is a good reflection on the police's resources and the public, who have been able to enjoy themselves in a safe way, says Johnny Gustavsson, the police press spokesperson."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T08:30:48+01:00"
+      }
+    },
+    {
+      "id": "ad1d3029fc3c",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/ekonomi/tech/dataintrangen-okar-sa-skyddar-du-dig",
+      "guid": "https://www.expressen.se/ekonomi/tech/dataintrangen-okar-sa-skyddar-du-dig/",
+      "published_at": "2026-12-26T08:16:55+01:00",
+      "fetched_at": "2026-12-26T08:30:44+01:00",
+      "category": "science_tech",
+      "sv": {
+        "title": "Dataintrången ökar – så skyddar du dig",
+        "summary": "Dataintrången har ökat kraftigt under hösten – sannolikt på grund av den snabba AI-utvecklingen, enligt experter. För den som fått sina personuppgifter läckta finns flera saker att tänka på, enligt it-säkerhetsexperten Anders Nilsson.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Data breaches are rising – here is how to protect yourself",
+        "summary": "Data breaches have increased sharply this autumn – probably due to the rapid development of AI, according to experts. For those whose personal data has been leaked, there are several things to consider, according to IT security expert Anders Nilsson."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T08:30:48+01:00"
+      }
+    },
     {
       "id": "56ffd0d25882",
       "schema_version": 1,
@@ -5399,66 +5451,6 @@
       "en": {
         "title": "The Russian missile heading toward a Finnish arms depot",
         "summary": "The missile was heading toward a Finnish arms depot"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T15:00:59+01:00"
-      }
-    },
-    {
-      "id": "ddb97a6c188e",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sport/nytt-kaos-hos-atg-kunder-kan-inte-spela",
-      "guid": "df1e9234-0fd2-44ef-8b39-dcd54a62317c",
-      "published_at": "2026-12-25T14:44:12+01:00",
-      "fetched_at": "2026-12-25T14:45:40+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/a21e20f5-9b2f-47cf-bd16-c2b71daaecae.jpg?width=600",
-      "sv": {
-        "title": "Nytt kaos hos ATG – kunder kan inte spela",
-        "summary": "ATG har återigen drabbats av tekniska problem med anledning av störningar hos Spelinspektionens avstängningssystem Spelpaus. Dagens V75 skjuts fram med en timme.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New chaos at ATG – customers unable to place bets",
-        "summary": "ATG has once again been hit by technical problems due to disruptions in the Gambling Authority's self-exclusion system Spelpaus. Today's V75 is postponed by one hour."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T14:45:43+01:00"
-      }
-    },
-    {
-      "id": "d387a1dc05c7",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/ekonomi/toppchefens-losning-for-att-inte-vara-en-pissig-pappa.4db52c7e-7548-59fd-9242-e62e0e84b53a",
-      "guid": "4db52c7e-7548-59fd-9242-e62e0e84b53a",
-      "published_at": "2026-12-25T14:37:38+01:00",
-      "fetched_at": "2026-12-25T15:00:54+01:00",
-      "category": "economy",
-      "feed_categories": [
-        "Ekonomi",
-        "Tagg: Amazon",
-        "Tagg: Andy Jassy",
-        "Tagg: Arbetsplatser"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/b3ed2aa7-8dfc-3d23-a51e-0aeb118f31db",
-      "sv": {
-        "title": "Vd:ns rutiner för att bli en bra pappa",
-        "summary": "Införde traditioner för att lösa pusslet – Andy Jassy: Skulle vara tvungen att lämna Amazon annars",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The CEO's routines for being a good father",
-        "summary": "Introduced traditions to solve the puzzle – Andy Jassy: Would have to leave Amazon otherwise"
       },
       "translation": {
         "status": "done",
