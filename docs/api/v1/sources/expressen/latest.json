@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T19:15:43+01:00",
+  "generated_at": "2026-12-26T19:30:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "70d7109badbf",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=030ccef5-5e13-40d0-a69c-e839c3dcb046",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=030ccef5-5e13-40d0-a69c-e839c3dcb046",
+      "published_at": "2026-12-26T19:20:38+01:00",
+      "fetched_at": "2026-12-26T19:30:46+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Brand i bilverkstad i Helsingborg",
+        "summary": "Brand i bilverkstad – trafiken dirigeras om",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire at car workshop in Helsingborg",
+        "summary": "Fire at car workshop – traffic diverted"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T19:30:50+01:00"
+      }
+    },
     {
       "id": "c5585926e16a",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T23:16:03+01:00"
-      }
-    },
-    {
-      "id": "1fe726e43c46",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/forslaget-max-30-kmh-i-svenska-stader",
-      "guid": "https://www.expressen.se/nyheter/sverige/forslaget-max-30-kmh-i-svenska-stader/",
-      "published_at": "2026-12-22T22:48:17+01:00",
-      "fetched_at": "2026-12-22T23:00:48+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Förslaget: Max 30 km/h i svenska städer",
-        "summary": "Polismyndigheten, Trafikverket och Arbetsmiljöverket vill se en generell hastighetsgräns på 30 kilometer i timmen i svenska städer. Syftet är framför allt att skydda fotgängare och cyklister. ”Den potentiella nyttan är stor”, skriver de på DN Debatt.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Proposal: Max 30 km/h in Swedish cities",
-        "summary": "The Police Authority, the Transport Administration and the Swedish Work Environment Authority want a general speed limit of 30 kilometres per hour in Swedish cities. The aim is primarily to protect pedestrians and cyclists. \"The potential benefit is great\", they write in DN Debatt."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T23:00:52+01:00"
       }
     }
   ]
