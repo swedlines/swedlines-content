@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T01:30:55+01:00",
+  "generated_at": "2026-12-26T02:30:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0bb3b46a3b81",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/sa-firar-trump-jul-bilderna-inifran",
+      "guid": "https://www.expressen.se/nyheter/varlden/sa-firar-trump-jul-bilderna-inifran/",
+      "published_at": "2026-12-26T02:25:52+01:00",
+      "fetched_at": "2026-12-26T02:30:50+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Så firar Trump jul – bilderna inifrån",
+        "summary": "USA:s president firande jul med pompa och ståt. – Vi ska ha det lite kul, säger han om vistelsen i Florida",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "This is how Trump celebrates Christmas – the pictures from inside",
+        "summary": "The US president celebrates Christmas with pomp and splendour. – We're going to have a bit of fun, he says about his stay in Florida"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T02:30:53+01:00"
+      }
+    },
     {
       "id": "2b8d562f22db",
       "schema_version": 1,
@@ -5441,32 +5467,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T11:15:42+01:00"
-      }
-    },
-    {
-      "id": "0e2cbf229acd",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sport/antligen-den-stora-tv-sporthelgen-ar-har",
-      "guid": "1d3455c7-9a14-4f42-b6d8-b4d600368b75",
-      "published_at": "2026-12-25T11:00:00+01:00",
-      "fetched_at": "2026-12-25T11:01:00+01:00",
-      "category": "sports",
-      "sv": {
-        "title": "Äntligen – den stora tv-sporthelgen är här",
-        "summary": "Jul och nyår är en högtid för idrottsälskare och det går nästan att titta på på direktsänd sport dygnet runt. Vi hjälper dig att hitta godbitarna.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Finally – the big TV sports weekend is here",
-        "summary": "Christmas and New Year are a time for sports fans, and direct sports broadcasts are available almost around the clock. We help you find the highlights."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T11:01:04+01:00"
       }
     }
   ]
