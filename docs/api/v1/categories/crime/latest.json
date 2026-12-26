@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T04:15:51+01:00",
+  "generated_at": "2026-12-26T05:31:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8a2a5d24bc29",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/trelleborg/man-gripen-for-misshandel-i-trelleborg",
+      "guid": "53d2f35b-e1da-4784-8e98-1d4213a9a77c",
+      "published_at": "2026-12-26T05:17:18+01:00",
+      "fetched_at": "2026-12-26T05:30:59+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man gripen för misshandel i Trelleborg",
+        "summary": "Under natten mot lördag greps en man på en adress i Trelleborg misstänkt för våld i nära relation.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man arrested for assault in Trelleborg",
+        "summary": "During the night towards Saturday, a man was arrested at an address in Trelleborg on suspicion of domestic violence."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T05:31:01+01:00"
+      }
+    },
     {
       "id": "35315bb419b3",
       "schema_version": 1,
@@ -5377,33 +5403,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T10:15:54+01:00"
-      }
-    },
-    {
-      "id": "5790516906cd",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/3B6egq/man-hittad-dod",
-      "guid": "https://www.aftonbladet.se/nyheter/a/3B6egq/man-hittad-dod?utm_medium=rss",
-      "published_at": "2026-12-22T10:09:47+01:00",
-      "fetched_at": "2026-12-22T12:01:02+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/01192067-895e-3c1a-928f-b7955f4a3d24?format=auto&s=7aaac9743027c1856abb1c894e268f6a1788badc&w=1000",
-      "sv": {
-        "title": "Man hittad död – polisen utreder mord",
-        "summary": "Misstänkt mord",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Man found dead – police investigate murder",
-        "summary": "Suspected murder"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T12:01:09+01:00"
       }
     }
   ]
