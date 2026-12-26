@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-26T07:01:02+01:00",
+  "generated_at": "2026-12-26T08:01:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d24581f73756",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/74kUlSEF2LCtUUT6auN3jB/varfoer-skulle-det-vara-ryssland",
+      "guid": "74kUlSEF2LCtUUT6auN3jB",
+      "published_at": "2026-12-26T07:49:27+01:00",
+      "fetched_at": "2026-12-26T08:00:53+01:00",
+      "category": "world",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "”Varför skulle det vara Ryssland?”",
+        "summary": "Under förra veckan rapporterade New York Times, med hänvisning till källor, att den amerikanska underrättelsetjänsten menar att ryska GRU ligger bakom explosionerna vid sprängämnesfabriken Prva Iskra i Serbien.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "\"Why would it be Russia?\"",
+        "summary": "Last week, the New York Times reported, citing sources, that US intelligence believes Russia's GRU is behind the explosions at the Prva Iskra explosives factory in Serbia."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T08:00:59+01:00"
+      }
+    },
     {
       "id": "e1a666289aed",
       "schema_version": 1,
@@ -5750,35 +5779,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T22:01:05+01:00"
-      }
-    },
-    {
-      "id": "20017762b3cb",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1tVCs5QbHboZbF8PfP8hWy/afd-har-redan-foerklarat-krig-mot-public-service",
-      "guid": "1tVCs5QbHboZbF8PfP8hWy",
-      "published_at": "2026-12-16T21:34:50+01:00",
-      "fetched_at": "2026-12-16T21:45:39+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Utrikesnyheter"
-      ],
-      "sv": {
-        "title": "AfD har redan förklarat krig mot public service",
-        "summary": "Det har gått drygt en vecka sedan Ulrich Siegmund valdes till regeringschef i tyska delstaten Sachsen-Anhalt, efter en omstridd omröstning. Han är den första högernationalisten på en så betydelsefull maktposition i Tyskland sedan andra världskriget.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "AfD has already declared war on public service",
-        "summary": "It has been just over a week since Ulrich Siegmund was elected head of government in the German state of Saxony-Anhalt after a disputed vote. He is the first far-right nationalist in such an important position of power in Germany since the Second World War."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T21:45:46+01:00"
       }
     }
   ]
