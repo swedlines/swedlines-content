@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T09:15:56+01:00",
+  "generated_at": "2026-12-26T10:30:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0b90ee47d705",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/sport/skidskytte/sant-eller-falskt-med-bjorn-ferry",
+      "guid": "https://www.svt.se/sport/skidskytte/sant-eller-falskt-med-bjorn-ferry",
+      "published_at": "2026-12-26T10:20:38+01:00",
+      "fetched_at": "2026-12-26T10:30:45+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Sant eller falskt med Björn Ferry",
+        "summary": "Vad är det Björn Ferry ångrar i livet? Här berättar den folkkäre skidskytteexperten om beslutet som grämer honom. – Jag brände 400 000 kronor på ett år, säger Ferry.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "True or False with Björn Ferry",
+        "summary": "What does Björn Ferry regret in life? Here the popular biathlon expert talks about the decision that haunts him. \"I burned SEK 400,000 in one year,\" says Ferry."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T10:30:53+01:00"
+      }
+    },
     {
       "id": "89a65b1ee80c",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T15:46:00+01:00"
-      }
-    },
-    {
-      "id": "cba8c972c7e7",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/sapmi/kiruna-sjukhus-upp-i-stabslage-influensan-okar",
-      "guid": "https://www.svt.se/nyheter/sapmi/kiruna-sjukhus-upp-i-stabslage-influensan-okar",
-      "published_at": "2026-12-18T12:51:48+01:00",
-      "fetched_at": "2026-12-18T13:00:51+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Kiruna sjukhus upp i stabsläge – influensan ökar",
-        "summary": "Kiruna sjukhus har gått upp i stabsläge på grund av den pågående influensasäsongen. Vårdplatsläget är ansträngt, konstaterar sjukhuset i ett pressmeddelande.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Kiruna hospital moves to crisis mode – influenza rising",
-        "summary": "Kiruna hospital has moved to crisis management mode due to the ongoing influenza season. The bed situation is strained, the hospital states in a press release."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T13:01:02+01:00"
       }
     }
   ]
