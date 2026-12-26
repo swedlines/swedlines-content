@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T14:15:52+01:00",
+  "generated_at": "2026-12-26T14:31:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ad09754a70e4",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=3f687662-9231-4c59-841f-169b678a3d47",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=3f687662-9231-4c59-841f-169b678a3d47",
+      "published_at": "2026-12-26T14:26:20+01:00",
+      "fetched_at": "2026-12-26T14:30:52+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Zelenskyj: 3 000 lägenhetshus strömlösa",
+        "summary": "Massiv robotattack mot Kiev",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Zelenskyy: 3,000 apartment buildings without power",
+        "summary": "Massive robot attack on Kyiv"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-26T14:30:57+01:00"
+      }
+    },
     {
       "id": "86effd0b3576",
       "schema_version": 1,
@@ -5324,33 +5350,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T17:01:09+01:00"
-      }
-    },
-    {
-      "id": "168529422f73",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/lMz5kk/paris-kastade-tvillingbebisar-fran-balkong",
-      "guid": "https://www.aftonbladet.se/nyheter/a/lMz5kk/paris-kastade-tvillingbebisar-fran-balkong?utm_medium=rss",
-      "published_at": "2026-12-24T16:28:39+01:00",
-      "fetched_at": "2026-12-24T16:30:49+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/73ba44ed-3e03-3228-be08-5a30d2cddf4d?format=auto&s=4242ba23165444c9444614523d0b55bf7ce9918e&w=1000",
-      "sv": {
-        "title": "Dådet i franska förorten: Kastade ner tvillingbebisar",
-        "summary": "Bebisar kastades från höghus ✓ Man gripen",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "The attack in the French suburb: Twin babies thrown down",
-        "summary": "Babies thrown from a high-rise ✓ Man arrested"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T16:30:55+01:00"
       }
     }
   ]
