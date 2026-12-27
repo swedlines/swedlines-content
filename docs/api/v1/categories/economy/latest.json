@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-26T22:30:59+01:00",
+  "generated_at": "2026-12-27T04:01:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "32ce77e46f1b",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9367079",
+      "guid": "rss:sr.se/article/9367079",
+      "published_at": "2026-12-27T03:52:00+01:00",
+      "fetched_at": "2026-12-27T04:00:55+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Ida lockades av IT – nu har AI tagit jobben",
+        "summary": "Arbetslösheten ökar bland ingenjörer inom Data och IT, trots att den sjunker inom andra ingenjörsområden. Anledningen tros vara AI, enligt fackförbundet Sveriges Ingenjörer.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Ida was lured by IT – now AI has taken the jobs",
+        "summary": "Unemployment is rising among engineers in Data and IT, while it falls in other engineering fields. The cause is believed to be AI, according to the union Sveriges Ingenjörer."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T04:01:00+01:00"
+      }
+    },
     {
       "id": "549aa14fad8e",
       "schema_version": 1,
@@ -5301,33 +5327,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T11:30:58+01:00"
-      }
-    },
-    {
-      "id": "22cdedeef9aa",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/ecb-ledamot-flaggar-for-fortsatta-rantehojningar",
-      "guid": "0439c5e1-6c06-4495-80fb-654a8ff6c537",
-      "published_at": "2026-12-23T11:12:18+01:00",
-      "fetched_at": "2026-12-23T11:15:43+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/23001a7b-f10f-4b84-931a-c01122a339f5.jpeg?width=600",
-      "sv": {
-        "title": "ECB-ledamot flaggar för fortsatta räntehöjningar",
-        "summary": "Trots räntehöjningen förra veckan är den europeiska centralbanken troligtvis inte färdig med att strama åt penningpolitiken.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "ECB member signals further rate hikes",
-        "summary": "Despite last week's rate hike, the European Central Bank is probably not finished tightening monetary policy."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T11:15:49+01:00"
       }
     }
   ]
