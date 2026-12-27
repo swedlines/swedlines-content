@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-27T15:45:46+01:00",
+  "generated_at": "2026-12-27T16:01:22+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6e121561f5b1",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9371907",
+      "guid": "rss:sr.se/article/9371907",
+      "published_at": "2026-12-27T15:46:00+01:00",
+      "fetched_at": "2026-12-27T16:01:12+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Tåg i Danmark evakueras – rapporter om terrorhot",
+        "summary": "Polisen i Danmark evakuerar ett tåg på Jylland. Enligt Danmarks Radio har passagerare informerats om att det rör sig om ett terrorhot. Polisen har inte bekräftat de uppgifterna utan uppger att tåget i Hørning på Jylland evakueras av ”säkerhetsskäl”. En person ska ha anhållits.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Train in Denmark evacuated – reports of terror threat",
+        "summary": "Police in Denmark are evacuating a train in Jutland. According to Danmarks Radio, passengers have been informed that it is a terror threat. Police have not confirmed that information and state that the train in Hørning in Jutland is being evacuated for \"security reasons\". One person is reported to have been detained."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T16:01:20+01:00"
+      }
+    },
+    {
+      "id": "4e03ab4e614c",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8d3e5308-a969-486f-b281-05420bb52db4",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=8d3e5308-a969-486f-b281-05420bb52db4",
+      "published_at": "2026-12-27T15:45:53+01:00",
+      "fetched_at": "2026-12-27T16:01:15+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Finland bekräftar: Rysk robot som sköts ned",
+        "summary": "Sköts ner över Finland",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Finland confirms: Russian missile shot down",
+        "summary": "Shot down over Finland"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T16:01:20+01:00"
+      }
+    },
     {
       "id": "e6454364dda6",
       "schema_version": 1,
@@ -5258,65 +5310,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T21:30:55+01:00"
-      }
-    },
-    {
-      "id": "ce1bbbaab24c",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/dJm15j/kaos-vid-matutdelning-minst-19-doda",
-      "guid": "https://www.aftonbladet.se/nyheter/a/dJm15j/kaos-vid-matutdelning-minst-19-doda?utm_medium=rss",
-      "published_at": "2026-12-25T21:11:37+01:00",
-      "fetched_at": "2026-12-25T21:15:38+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Kaos vid matutdelning – minst 19 döda",
-        "summary": "Minst 19 personer har dödats i en trängselolycka vid ett välgörenhetsevenemang på juldagen i Nigeria.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Chaos at food distribution – at least 19 dead",
-        "summary": "At least 19 people have died in a crowd crush at a charity event on Christmas Day in Nigeria."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T21:15:43+01:00"
-      }
-    },
-    {
-      "id": "83f6890e474e",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/varlden/det-har-ar-robotarna-ryssland-har-i-sin-arsenal.641ef67b-9e53-5f08-97be-967f5f60991d",
-      "guid": "641ef67b-9e53-5f08-97be-967f5f60991d",
-      "published_at": "2026-12-25T20:56:52+01:00",
-      "fetched_at": "2026-12-25T21:00:50+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Världen",
-        "Tagg: breaking-GP",
-        "Tagg: Robotar",
-        "Tagg: Krig"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/965de346-6094-3807-9d66-1a8edd7cb6e3",
-      "sv": {
-        "title": "Det här är stridsrobotarna Ryssland har i sin arsenal",
-        "summary": "Ballistiska robotar och kryssningsrobotar • Huovinen: Så stora är Rysslands lager.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "This is the missiles Russia has in its arsenal",
-        "summary": "Ballistic missiles and cruise missiles • Huovinen: This is how large Russia's stockpiles are."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T21:00:57+01:00"
       }
     }
   ]
