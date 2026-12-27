@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-27T09:15:49+01:00",
+  "generated_at": "2026-12-27T20:01:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "48378ce73332",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f4711d0f-0f0a-4ab9-8011-1349a9481693",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f4711d0f-0f0a-4ab9-8011-1349a9481693",
+      "published_at": "2026-12-27T19:52:42+01:00",
+      "fetched_at": "2026-12-27T20:01:09+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Ovädret delar Norge i två",
+        "summary": "Ovädret ställer till det rejält",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Storm splits Norway in two",
+        "summary": "The storm is causing serious disruption"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T20:01:14+01:00"
+      }
+    },
     {
       "id": "8a9a2cab65c1",
       "schema_version": 1,
@@ -5377,32 +5403,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-21T17:45:54+01:00"
-      }
-    },
-    {
-      "id": "82d8d369a217",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2ccabb23-35b7-43ab-bb0c-1c28b5aeae25",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2ccabb23-35b7-43ab-bb0c-1c28b5aeae25",
-      "published_at": "2026-11-21T14:33:17+01:00",
-      "fetched_at": "2026-11-21T14:45:47+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Färjor ställs in",
-        "summary": "Orsaken: Hårt väder",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Ferries cancelled",
-        "summary": "Reason: Severe weather"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T14:45:52+01:00"
       }
     }
   ]
