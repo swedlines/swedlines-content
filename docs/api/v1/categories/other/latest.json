@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-27T06:45:48+01:00",
+  "generated_at": "2026-12-27T07:30:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3c771ce0be81",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/kaos-pa-flygplats-bagageband-slutade-fungera",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/kaos-pa-flygplats-bagageband-slutade-fungera",
+      "published_at": "2026-12-27T07:21:28+01:00",
+      "fetched_at": "2026-12-27T07:30:42+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Detaljen slogs ut – kaos på flygplatsen",
+        "summary": "Väskhav i Düsseldorf – stora förseningar",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Detail knocked out – chaos at the airport",
+        "summary": "Bag pile-up in Düsseldorf – major delays"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T07:30:46+01:00"
+      }
+    },
     {
       "id": "9bbe423382f3",
       "schema_version": 1,
@@ -5556,33 +5582,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T18:16:08+01:00"
-      }
-    },
-    {
-      "id": "af64fbeb9fa3",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/insandare/noterat-av-dns-lasare-den-18-december-4",
-      "guid": "https://www.dn.se/insandare/noterat-av-dns-lasare-den-18-december-4/",
-      "published_at": "2026-12-18T17:02:23+01:00",
-      "fetched_at": "2026-12-18T17:16:04+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/555103ca-283b-4af4-9ccb-ae8eb3ac00ca.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Insändare. Noterat av DN:s läsare den 18 december",
-        "summary": "INSÄNDARE. Dagens Nyheters läsare ger sin syn på läget i Sverige och världen samt DN:s innehåll fredagen den 18 december.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Letters. Noted by DN readers on 18 December",
-        "summary": "LETTERS. Readers of Dagens Nyheter give their views on the situation in Sweden and the world, and on DN's content on Friday 18 December."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T17:16:14+01:00"
       }
     }
   ]

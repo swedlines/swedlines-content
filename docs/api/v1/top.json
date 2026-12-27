@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T07:01:04+01:00",
-  "count": 20,
+  "generated_at": "2026-12-27T07:30:48+01:00",
+  "count": 19,
   "stories": [
     {
       "id": "247dc36e377a",
@@ -464,6 +464,106 @@
       ]
     },
     {
+      "id": "81a2fff1cd85",
+      "source_count": 4,
+      "sources": [
+        "svt",
+        "expressen",
+        "svd",
+        "dn"
+      ],
+      "first_published_at": "2026-12-27T04:46:50+01:00",
+      "last_published_at": "2026-12-27T07:21:53+01:00",
+      "lead": {
+        "id": "81a2fff1cd85",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+        "guid": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+        "published_at": "2026-12-27T04:46:50+01:00",
+        "fetched_at": "2026-12-27T05:01:04+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Skottlossning i Tallkrogen",
+          "summary": "En stor polisinsats pågår i Tallkrogen i södra Stockholm efter en skottlossning.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Shooting in Tallkrogen",
+          "summary": "A large police operation is under way in Tallkrogen in southern Stockholm following a shooting."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-27T05:01:12+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "fe3bb6491b25",
+          "source": "dn",
+          "url": "https://www.dn.se/sverige/tva-doda-i-skjutning-i-tallkrogen",
+          "published_at": "2026-12-27T07:21:53+01:00",
+          "sv": {
+            "title": "Två döda i skjutning i Tallkrogen"
+          },
+          "en": {
+            "title": "Two dead in shooting in Tallkrogen"
+          }
+        },
+        {
+          "id": "f27f053df649",
+          "source": "svd",
+          "url": "https://www.svd.se/a/bkzxjk/tva-doda-efter-skjutning-i-tallkrogen-i-sodra-stockholm",
+          "published_at": "2026-12-27T06:29:46+01:00",
+          "sv": {
+            "title": "Två döda efter skjutning i Tallkrogen"
+          },
+          "en": {
+            "title": "Two dead after shooting in Tallkrogen"
+          }
+        },
+        {
+          "id": "8f5dd7956208",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81562",
+          "published_at": "2026-12-27T06:16:43+01:00",
+          "sv": {
+            "title": "Två döda efter skjutning i södra Stockholm"
+          },
+          "en": {
+            "title": "Two dead after shooting in southern Stockholm"
+          }
+        },
+        {
+          "id": "47c95158cb87",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/skottlossning-i-stockholm",
+          "published_at": "2026-12-27T04:52:33+01:00",
+          "sv": {
+            "title": "Skottlossning i Stockholm"
+          },
+          "en": {
+            "title": "Shooting in Stockholm"
+          }
+        },
+        {
+          "id": "81a2fff1cd85",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+          "published_at": "2026-12-27T04:46:50+01:00",
+          "sv": {
+            "title": "Skottlossning i Tallkrogen"
+          },
+          "en": {
+            "title": "Shooting in Tallkrogen"
+          }
+        }
+      ]
+    },
+    {
       "id": "32a60d8867bb",
       "source_count": 4,
       "sources": [
@@ -894,93 +994,6 @@
           },
           "en": {
             "title": "Negative electricity prices in the south – cheaper than in the north"
-          }
-        }
-      ]
-    },
-    {
-      "id": "81a2fff1cd85",
-      "source_count": 3,
-      "sources": [
-        "svt",
-        "expressen",
-        "svd"
-      ],
-      "first_published_at": "2026-12-27T04:46:50+01:00",
-      "last_published_at": "2026-12-27T06:29:46+01:00",
-      "lead": {
-        "id": "81a2fff1cd85",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
-        "guid": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
-        "published_at": "2026-12-27T04:46:50+01:00",
-        "fetched_at": "2026-12-27T05:01:04+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Skottlossning i Tallkrogen",
-          "summary": "En stor polisinsats pågår i Tallkrogen i södra Stockholm efter en skottlossning.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Shooting in Tallkrogen",
-          "summary": "A large police operation is under way in Tallkrogen in southern Stockholm following a shooting."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-27T05:01:12+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "f27f053df649",
-          "source": "svd",
-          "url": "https://www.svd.se/a/bkzxjk/tva-doda-efter-skjutning-i-tallkrogen-i-sodra-stockholm",
-          "published_at": "2026-12-27T06:29:46+01:00",
-          "sv": {
-            "title": "Två döda efter skjutning i Tallkrogen"
-          },
-          "en": {
-            "title": "Two dead after shooting in Tallkrogen"
-          }
-        },
-        {
-          "id": "8f5dd7956208",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81562",
-          "published_at": "2026-12-27T06:16:43+01:00",
-          "sv": {
-            "title": "Två döda efter skjutning i södra Stockholm"
-          },
-          "en": {
-            "title": "Two dead after shooting in southern Stockholm"
-          }
-        },
-        {
-          "id": "47c95158cb87",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/skottlossning-i-stockholm",
-          "published_at": "2026-12-27T04:52:33+01:00",
-          "sv": {
-            "title": "Skottlossning i Stockholm"
-          },
-          "en": {
-            "title": "Shooting in Stockholm"
-          }
-        },
-        {
-          "id": "81a2fff1cd85",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
-          "published_at": "2026-12-27T04:46:50+01:00",
-          "sv": {
-            "title": "Skottlossning i Tallkrogen"
-          },
-          "en": {
-            "title": "Shooting in Tallkrogen"
           }
         }
       ]
@@ -1673,68 +1686,6 @@
           },
           "en": {
             "title": "The Maldives Banned Christmas – Forced to Back Down"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7e90f493347d",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-26T19:20:06+01:00",
-      "last_published_at": "2026-12-26T19:20:38+01:00",
-      "lead": {
-        "id": "7e90f493347d",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/GPQLzJ/kraftig-brand-i-bilverkstad",
-        "guid": "https://www.aftonbladet.se/nyheter/a/GPQLzJ/kraftig-brand-i-bilverkstad?utm_medium=rss",
-        "published_at": "2026-12-26T19:20:06+01:00",
-        "fetched_at": "2026-12-26T19:30:46+01:00",
-        "category": "sweden",
-        "sv": {
-          "title": "Kraftig brand i bilverkstad",
-          "summary": "En kraftig brand har brutit ut i en bilverkstad i Helsingborg.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Major fire at car workshop",
-          "summary": "A major fire has broken out at a car workshop in Helsingborg."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-26T19:30:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "70d7109badbf",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=030ccef5-5e13-40d0-a69c-e839c3dcb046",
-          "published_at": "2026-12-26T19:20:38+01:00",
-          "sv": {
-            "title": "Brand i bilverkstad i Helsingborg"
-          },
-          "en": {
-            "title": "Fire at car workshop in Helsingborg"
-          }
-        },
-        {
-          "id": "7e90f493347d",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPQLzJ/kraftig-brand-i-bilverkstad",
-          "published_at": "2026-12-26T19:20:06+01:00",
-          "sv": {
-            "title": "Kraftig brand i bilverkstad"
-          },
-          "en": {
-            "title": "Major fire at car workshop"
           }
         }
       ]
