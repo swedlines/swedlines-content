@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:31:00+01:00",
+  "generated_at": "2026-12-27T21:45:48+01:00",
   "count": 23,
   "stories": [
     {
@@ -826,6 +826,82 @@
       ]
     },
     {
+      "id": "2562a6b108d5",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "dn",
+        "svd"
+      ],
+      "first_published_at": "2026-12-27T10:59:51+01:00",
+      "last_published_at": "2026-12-27T21:32:36+01:00",
+      "lead": {
+        "id": "2562a6b108d5",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/8PBMBw/ryssland-hackade-gps-pa-2-000-flyg-enligt-uppgifter",
+        "guid": "https://www.aftonbladet.se/nyheter/a/8PBMBw/ryssland-hackade-gps-pa-2-000-flyg-enligt-uppgifter?utm_medium=rss",
+        "published_at": "2026-12-27T10:59:51+01:00",
+        "fetched_at": "2026-12-27T11:00:49+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/5599ca0b-07bc-3527-a055-e7cd65dd9f00?format=auto&s=8e9081cd6cf43fe167bb0d1434564f907f35f9a5&w=1000",
+        "sv": {
+          "title": "Uppgifter: Ryssland hackade GPS på 2 000 flyg",
+          "summary": "Visade helt fel position i luften",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Reports: Russia hacked GPS on 2,000 flights",
+          "summary": "Showed completely wrong position in the air"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-27T11:00:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "2047f4556ae0",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wd8zOG/ryssland-misstanks-ha-mixtrat-med-flygs-gps",
+          "published_at": "2026-12-27T21:32:36+01:00",
+          "sv": {
+            "title": "Ryssland misstänks ha hackat flygplans GPS"
+          },
+          "en": {
+            "title": "Russia suspected of hacking aircraft GPS"
+          }
+        },
+        {
+          "id": "d9eafbd05d6b",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/ryssland-har-hackat-over-2-000-brittiska-flighter",
+          "published_at": "2026-12-27T16:35:01+01:00",
+          "sv": {
+            "title": "Ryssland har hackat över 2 000 brittiska flighter"
+          },
+          "en": {
+            "title": "Russia has hacked over 2,000 British flights"
+          }
+        },
+        {
+          "id": "2562a6b108d5",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/8PBMBw/ryssland-hackade-gps-pa-2-000-flyg-enligt-uppgifter",
+          "published_at": "2026-12-27T10:59:51+01:00",
+          "sv": {
+            "title": "Uppgifter: Ryssland hackade GPS på 2 000 flyg"
+          },
+          "en": {
+            "title": "Reports: Russia hacked GPS on 2,000 flights"
+          }
+        }
+      ]
+    },
+    {
       "id": "4f7ae8df2b02",
       "source_count": 3,
       "sources": [
@@ -1368,69 +1444,6 @@
           },
           "en": {
             "title": "Strömmer: Has deeply regretted what happened"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2562a6b108d5",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "dn"
-      ],
-      "first_published_at": "2026-12-27T10:59:51+01:00",
-      "last_published_at": "2026-12-27T16:35:01+01:00",
-      "lead": {
-        "id": "2562a6b108d5",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/8PBMBw/ryssland-hackade-gps-pa-2-000-flyg-enligt-uppgifter",
-        "guid": "https://www.aftonbladet.se/nyheter/a/8PBMBw/ryssland-hackade-gps-pa-2-000-flyg-enligt-uppgifter?utm_medium=rss",
-        "published_at": "2026-12-27T10:59:51+01:00",
-        "fetched_at": "2026-12-27T11:00:49+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/5599ca0b-07bc-3527-a055-e7cd65dd9f00?format=auto&s=8e9081cd6cf43fe167bb0d1434564f907f35f9a5&w=1000",
-        "sv": {
-          "title": "Uppgifter: Ryssland hackade GPS på 2 000 flyg",
-          "summary": "Visade helt fel position i luften",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Reports: Russia hacked GPS on 2,000 flights",
-          "summary": "Showed completely wrong position in the air"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-27T11:00:55+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d9eafbd05d6b",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/ryssland-har-hackat-over-2-000-brittiska-flighter",
-          "published_at": "2026-12-27T16:35:01+01:00",
-          "sv": {
-            "title": "Ryssland har hackat över 2 000 brittiska flighter"
-          },
-          "en": {
-            "title": "Russia has hacked over 2,000 British flights"
-          }
-        },
-        {
-          "id": "2562a6b108d5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/8PBMBw/ryssland-hackade-gps-pa-2-000-flyg-enligt-uppgifter",
-          "published_at": "2026-12-27T10:59:51+01:00",
-          "sv": {
-            "title": "Uppgifter: Ryssland hackade GPS på 2 000 flyg"
-          },
-          "en": {
-            "title": "Reports: Russia hacked GPS on 2,000 flights"
           }
         }
       ]
