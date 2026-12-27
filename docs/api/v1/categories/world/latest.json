@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-27T15:15:49+01:00",
+  "generated_at": "2026-12-27T15:31:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3f925353e071",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=61f09805-749f-4d36-bc22-97bfa5c8ad95",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=61f09805-749f-4d36-bc22-97bfa5c8ad95",
+      "published_at": "2026-12-27T15:21:03+01:00",
+      "fetched_at": "2026-12-27T15:30:52+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Tåg evakueras i Danmark – rapporter om terrorhot",
+        "summary": "Polispådrag i Danmark",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trains evacuated in Denmark – reports of terror threat",
+        "summary": "Police deployment in Denmark"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T15:30:57+01:00"
+      }
+    },
     {
       "id": "8e84e8768a17",
       "schema_version": 1,
@@ -5294,33 +5320,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T20:46:00+01:00"
-      }
-    },
-    {
-      "id": "be514d14fd63",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/ex-topp-i-assads-regim-gripen-i-syrien",
-      "guid": "87f2930c-cd03-420d-a833-dd8ecf5fe1e0",
-      "published_at": "2026-12-25T20:20:13+01:00",
-      "fetched_at": "2026-12-25T20:30:48+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/ada51fd8-9f51-49c1-a245-9f96de2059d4.jpg?width=600",
-      "sv": {
-        "title": "Ex-topp i Assads regim gripen i Syrien",
-        "summary": "Syriens tidigare biträdande försvarsminister Talal Mustafa Tlass – som tjänstgjorde under diktatorn Bashar al-Assads styre – har gripits, uppger landets säkerhetsstyrkor.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Ex-top official in Assad's regime arrested in Syria",
-        "summary": "Syria's former deputy defence minister Talal Mustafa Tlass – who served under dictator Bashar al-Assad's rule – has been arrested, the country's security forces report."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T20:30:51+01:00"
       }
     }
   ]
