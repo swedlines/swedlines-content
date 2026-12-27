@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-27T23:15:43+01:00",
+  "generated_at": "2026-12-28T00:15:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "58f8f415d3d3",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7170b52d-7051-4c28-b8b6-552b0fe78d9d",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7170b52d-7051-4c28-b8b6-552b0fe78d9d",
+      "published_at": "2026-12-28T00:09:49+01:00",
+      "fetched_at": "2026-12-28T00:15:43+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Mopedman körde in i polisbil",
+        "summary": "Var berusad och utan hjälm",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Moped rider crashes into police car",
+        "summary": "Was intoxicated and without a helmet"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T00:15:48+01:00"
+      }
+    },
     {
       "id": "7e1b982d8964",
       "schema_version": 1,
@@ -5370,41 +5396,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T20:45:46+01:00"
-      }
-    },
-    {
-      "id": "757462d42c90",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/krim/hemtjanstpersonal-misstanks-for-sexbrott-mot-aldre.eab1b3d1-ec26-523b-b316-6b071a60d927",
-      "guid": "eab1b3d1-ec26-523b-b316-6b071a60d927",
-      "published_at": "2026-12-22T20:03:58+01:00",
-      "fetched_at": "2026-12-22T20:15:38+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Krim",
-        "Tagg: Kungsbacka",
-        "Tagg: Lex Sarah",
-        "Tagg: Hemtjänst",
-        "Tagg: Sexuella övergrepp",
-        "Tagg: breaking-GP"
-      ],
-      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
-      "sv": {
-        "title": "Hemtjänstpersonal utreds för sexbrott i Kungsbacka",
-        "summary": "Kränkande fotografering bakom, enligt uppgifter till TV4 • Verksamhetschefen: ”Allvarligt”.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Home care staff investigated for sex crimes in Kungsbacka",
-        "summary": "Offensive photography behind it, according to information given to TV4 • Operations manager: \"Serious\"."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T20:15:43+01:00"
       }
     }
   ]
