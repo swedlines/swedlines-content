@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-27T02:45:53+01:00",
+  "generated_at": "2026-12-27T04:45:47+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8a9c57422784",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/4EzwRV/skjutning-i-bostad-i-stockholm",
+      "guid": "https://www.aftonbladet.se/nyheter/a/4EzwRV/skjutning-i-bostad-i-stockholm?utm_medium=rss",
+      "published_at": "2026-12-27T04:41:00+01:00",
+      "fetched_at": "2026-12-27T04:45:41+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/b3f3802a-998f-38e5-914b-b6ace67b83e0?format=auto&s=2eda407643bcde5f933350bea2772f1aa3a1a3a7&w=1000",
+      "sv": {
+        "title": "Skjutning i bostad i Stockholm",
+        "summary": "En stor polisinsats pågår i södra Stockholm efter en skjutning under natten mot söndagen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Shooting in home in Stockholm",
+        "summary": "A large police operation is under way in southern Stockholm after a shooting during the night towards Sunday."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T04:45:45+01:00"
+      }
+    },
     {
       "id": "0493cbd82e2e",
       "schema_version": 1,
@@ -5334,33 +5361,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T11:45:44+01:00"
-      }
-    },
-    {
-      "id": "e2abf35f6226",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/1v730G/ekonom-kan-bli-ny-premiarminister-i-serbien",
-      "guid": "https://www.aftonbladet.se/nyheter/a/1v730G/ekonom-kan-bli-ny-premiarminister-i-serbien?utm_medium=rss",
-      "published_at": "2026-12-23T11:01:14+01:00",
-      "fetched_at": "2026-12-23T11:15:42+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/ad69a166-295f-3132-ab38-94d8d10750d8?format=auto&s=d4bc5d521d2bb238cbf5a319deda776b14b1f128&w=1000",
-      "sv": {
-        "title": "Ekonom kan bli ny premiärminister i Serbien",
-        "summary": "Den tidigare centralbankschefen Dejan Soskic nomineras till premiärminister i Serbien, skriver BBC.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Economist could become new prime minister of Serbia",
-        "summary": "Former central bank governor Dejan Soskic is nominated for prime minister of Serbia, BBC reports."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T11:15:49+01:00"
       }
     }
   ]
