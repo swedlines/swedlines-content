@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-27T13:45:58+01:00",
+  "generated_at": "2026-12-27T14:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3ba015dd84c7",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9371892",
+      "guid": "rss:sr.se/article/9371892",
+      "published_at": "2026-12-27T14:34:00+01:00",
+      "fetched_at": "2026-12-27T14:45:45+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Polisanställd en av de ihjälskjutna i Tallkrogen",
+        "summary": "Två personer har skjutits ihjäl ett villaområde i Tallkrogen i södra Stockholm under natten mot söndag. Relativt kort tid efter händelsen greps två män av polisen. En av de dödade var civilanställd hos polisen, bekräftar rikspolischefen för Aftonbladet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police employee among those shot dead in Tallkrogen",
+        "summary": "Two people have been shot dead in a villa area in Tallkrogen in southern Stockholm during the night to Sunday. Relatively shortly after the incident, two men were arrested by police. One of those killed was a civilian employee of the police, the national police commissioner confirms to Aftonbladet."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T14:45:52+01:00"
+      }
+    },
     {
       "id": "e93d71d799ae",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T13:00:57+01:00"
-      }
-    },
-    {
-      "id": "41e98c692e99",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9368605",
-      "guid": "rss:sr.se/article/9368605",
-      "published_at": "2026-12-19T12:36:00+01:00",
-      "fetched_at": "2026-12-19T12:45:37+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Expert om kryptorån: “Cyberbrott och våldsbrott flyter ihop”",
-        "summary": "Ett par i 60-årsåldern rånades och misshandlades svårt i sin bostad i Tyresö natten till torsdagen. Åklagare Maria Hävermark bekräftar att gärningsmännen var ute efter kryptovaluta. De senaste månaderna har ett tjugotal misstänkta rån och rånförsök med koppling till kryptovalutor skett i Sverige.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Expert on crypto robberies: “Cyber crime and violent crime are merging”",
-        "summary": "A couple in their 60s were robbed and severely assaulted in their home in Tyresö during the night to Thursday. Prosecutor Maria Hävermark confirms that the perpetrators were after cryptocurrency. In recent months, around twenty suspected robberies and attempted robberies linked to cryptocurrencies have taken place in Sweden."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T12:45:42+01:00"
       }
     }
   ]

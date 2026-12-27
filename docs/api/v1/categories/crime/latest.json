@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-27T12:30:54+01:00",
+  "generated_at": "2026-12-27T14:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3ba015dd84c7",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9371892",
+      "guid": "rss:sr.se/article/9371892",
+      "published_at": "2026-12-27T14:34:00+01:00",
+      "fetched_at": "2026-12-27T14:45:45+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Polisanställd en av de ihjälskjutna i Tallkrogen",
+        "summary": "Två personer har skjutits ihjäl ett villaområde i Tallkrogen i södra Stockholm under natten mot söndag. Relativt kort tid efter händelsen greps två män av polisen. En av de dödade var civilanställd hos polisen, bekräftar rikspolischefen för Aftonbladet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police employee among those shot dead in Tallkrogen",
+        "summary": "Two people have been shot dead in a villa area in Tallkrogen in southern Stockholm during the night to Sunday. Relatively shortly after the incident, two men were arrested by police. One of those killed was a civilian employee of the police, the national police commissioner confirms to Aftonbladet."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T14:45:52+01:00"
+      }
+    },
     {
       "id": "c4214f79f045",
       "schema_version": 1,
@@ -5379,33 +5405,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T14:31:07+01:00"
-      }
-    },
-    {
-      "id": "152f81aaf356",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/Lo1QdR/gw-persson-kritisk-en-javla-rora",
-      "guid": "https://www.svd.se/a/Lo1QdR/gw-persson-kritisk-en-javla-rora?utm_medium=rss",
-      "published_at": "2026-12-22T14:30:22+01:00",
-      "fetched_at": "2026-12-22T14:45:55+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/ef9050dc-3b35-3502-90bf-e44b1b6629c6?format=auto&s=b166ee46043ace0d0e88346cdca041fdde5ceacf&w=1000",
-      "sv": {
-        "title": "GW Persson kritisk: ”En jävla röra”",
-        "summary": "Missade och borttappade bevis – och ett sent dna-resultat som ställde allt på ända.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "GW Persson critical: \"A bloody mess\"",
-        "summary": "Missing and lost evidence – and a late DNA result that turned everything upside down."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T14:46:01+01:00"
       }
     }
   ]
