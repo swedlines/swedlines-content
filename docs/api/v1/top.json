@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:31:02+01:00",
+  "generated_at": "2026-12-27T16:45:59+01:00",
   "count": 25,
   "stories": [
     {
@@ -1402,76 +1402,64 @@
       ]
     },
     {
-      "id": "30c68120e062",
-      "source_count": 3,
+      "id": "2562a6b108d5",
+      "source_count": 2,
       "sources": [
-        "expressen",
-        "svd",
-        "aftonbladet"
+        "aftonbladet",
+        "dn"
       ],
-      "first_published_at": "2026-12-27T04:25:12+01:00",
-      "last_published_at": "2026-12-27T04:41:00+01:00",
+      "first_published_at": "2026-12-27T10:59:51+01:00",
+      "last_published_at": "2026-12-27T16:35:01+01:00",
       "lead": {
-        "id": "30c68120e062",
+        "id": "2562a6b108d5",
         "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e91d4239-796b-4668-b5d1-7e5bb897f37c",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=e91d4239-796b-4668-b5d1-7e5bb897f37c",
-        "published_at": "2026-12-27T04:25:12+01:00",
-        "fetched_at": "2026-12-27T04:30:49+01:00",
-        "category": "crime",
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/8PBMBw/ryssland-hackade-gps-pa-2-000-flyg-enligt-uppgifter",
+        "guid": "https://www.aftonbladet.se/nyheter/a/8PBMBw/ryssland-hackade-gps-pa-2-000-flyg-enligt-uppgifter?utm_medium=rss",
+        "published_at": "2026-12-27T10:59:51+01:00",
+        "fetched_at": "2026-12-27T11:00:49+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/5599ca0b-07bc-3527-a055-e7cd65dd9f00?format=auto&s=8e9081cd6cf43fe167bb0d1434564f907f35f9a5&w=1000",
         "sv": {
-          "title": "Skottlossning i Stockholm",
-          "summary": "Polisen förtegen",
+          "title": "Uppgifter: Ryssland hackade GPS på 2 000 flyg",
+          "summary": "Visade helt fel position i luften",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Shooting in Stockholm",
-          "summary": "Police tight-lipped"
+          "title": "Reports: Russia hacked GPS on 2,000 flights",
+          "summary": "Showed completely wrong position in the air"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-27T04:30:53+01:00"
+          "translated_at": "2026-12-27T11:00:55+01:00"
         }
       },
       "items": [
         {
-          "id": "8a9c57422784",
+          "id": "d9eafbd05d6b",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/ryssland-har-hackat-over-2-000-brittiska-flighter",
+          "published_at": "2026-12-27T16:35:01+01:00",
+          "sv": {
+            "title": "Ryssland har hackat över 2 000 brittiska flighter"
+          },
+          "en": {
+            "title": "Russia has hacked over 2,000 British flights"
+          }
+        },
+        {
+          "id": "2562a6b108d5",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/4EzwRV/skjutning-i-bostad-i-stockholm",
-          "published_at": "2026-12-27T04:41:00+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/8PBMBw/ryssland-hackade-gps-pa-2-000-flyg-enligt-uppgifter",
+          "published_at": "2026-12-27T10:59:51+01:00",
           "sv": {
-            "title": "Skjutning i bostad i Stockholm"
+            "title": "Uppgifter: Ryssland hackade GPS på 2 000 flyg"
           },
           "en": {
-            "title": "Shooting in home in Stockholm"
-          }
-        },
-        {
-          "id": "4ddc7fd9f96a",
-          "source": "svd",
-          "url": "https://www.svd.se/a/7P5vR4/skjutning-i-bostad-i-stockholm",
-          "published_at": "2026-12-27T04:41:00+01:00",
-          "sv": {
-            "title": "Skjutning i bostad i Stockholm"
-          },
-          "en": {
-            "title": "Shooting in home in Stockholm"
-          }
-        },
-        {
-          "id": "30c68120e062",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=e91d4239-796b-4668-b5d1-7e5bb897f37c",
-          "published_at": "2026-12-27T04:25:12+01:00",
-          "sv": {
-            "title": "Skottlossning i Stockholm"
-          },
-          "en": {
-            "title": "Shooting in Stockholm"
+            "title": "Reports: Russia hacked GPS on 2,000 flights"
           }
         }
       ]
