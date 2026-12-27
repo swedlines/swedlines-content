@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-27T11:15:47+01:00",
+  "generated_at": "2026-12-27T11:45:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6da97098dd12",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/1MijDSupH7rr8fkLhD9QT7/grannarnas-chock-det-aer-fruktansvaert",
+      "guid": "1MijDSupH7rr8fkLhD9QT7",
+      "published_at": "2026-12-27T11:37:02+01:00",
+      "fetched_at": "2026-12-27T11:45:45+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Grannarnas chock: ”Det är fruktansvärt”",
+        "summary": "Två döda • Grannen: ”Våldet kryper närmare”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Neighbours in shock: \"It is terrible\"",
+        "summary": "Two dead • Neighbour: \"The violence is creeping closer\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T11:45:49+01:00"
+      }
+    },
     {
       "id": "4f1c71a34d2b",
       "schema_version": 1,
@@ -5747,35 +5776,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-17T20:01:06+01:00"
-      }
-    },
-    {
-      "id": "08e9487ec1e7",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/6pTirnCtv6sAPkl16M9is6/svenskarnas-favoritmust-redan-slut-nu-har-vi-toemt-lagret",
-      "guid": "6pTirnCtv6sAPkl16M9is6",
-      "published_at": "2026-12-17T18:29:12+01:00",
-      "fetched_at": "2026-12-17T18:45:43+01:00",
-      "category": "economy",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Svenskarnas favoritmust redan slut: ”Nu har vi tömt lagret”",
-        "summary": "Julmusten av märket Apotekarnes ser ut att ta slut tidigare än vanligt i år, vilket Aftonbladet var först med att rapportera. – Nu har vi tömt lagret i Falkenberg, säger Caspar Danielsson på Carlsberg till TV4 Nyheterna.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Swedes' favourite must already sold out: “We have emptied the stock”",
-        "summary": "Apotekarnes Christmas must is set to run out earlier than usual this year, Aftonbladet was first to report. – We have now emptied the stock in Falkenberg, says Caspar Danielsson at Carlsberg to TV4 Nyheterna."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-17T18:45:51+01:00"
       }
     }
   ]

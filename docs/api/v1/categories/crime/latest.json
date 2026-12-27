@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-27T11:31:02+01:00",
+  "generated_at": "2026-12-27T11:45:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6da97098dd12",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/1MijDSupH7rr8fkLhD9QT7/grannarnas-chock-det-aer-fruktansvaert",
+      "guid": "1MijDSupH7rr8fkLhD9QT7",
+      "published_at": "2026-12-27T11:37:02+01:00",
+      "fetched_at": "2026-12-27T11:45:45+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Grannarnas chock: ”Det är fruktansvärt”",
+        "summary": "Två döda • Grannen: ”Våldet kryper närmare”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Neighbours in shock: \"It is terrible\"",
+        "summary": "Two dead • Neighbour: \"The violence is creeping closer\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T11:45:49+01:00"
+      }
+    },
     {
       "id": "8bab2ce36189",
       "schema_version": 1,
@@ -5377,33 +5406,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T14:46:01+01:00"
-      }
-    },
-    {
-      "id": "6e01fd93aab1",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/1v7w0M/slapp-fangelse-pa-grund-av-sina-barn",
-      "guid": "https://www.svd.se/a/1v7w0M/slapp-fangelse-pa-grund-av-sina-barn?utm_medium=rss",
-      "published_at": "2026-12-22T14:29:32+01:00",
-      "fetched_at": "2026-12-22T14:30:52+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/310887e2-4f4d-32a4-8f80-9c782f162cb7?format=auto&s=b56129cb893b8166e6ba442fb97410dabe8d67e7&w=1000",
-      "sv": {
-        "title": "Slapp fängelse på grund av sina barn",
-        "summary": "En kvinna dömdes till fängelse för grovt bedrägeri efter att ha lagt ut falska bostadsannonser.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Avoids prison because of her children",
-        "summary": "A woman was sentenced to prison for aggravated fraud after posting fake housing ads."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T14:31:07+01:00"
       }
     }
   ]
