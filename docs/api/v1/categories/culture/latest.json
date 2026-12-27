@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-27T21:31:00+01:00",
+  "generated_at": "2026-12-27T22:46:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "99eeb638c01b",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/noje/frank-ocean-bryter-tystnaden-med-jullat",
+      "guid": "f67ddd19-5534-47bc-b5e0-8b4159d44ac8",
+      "published_at": "2026-12-27T22:40:00+01:00",
+      "fetched_at": "2026-12-27T22:46:00+01:00",
+      "category": "culture",
+      "image_url": "https://static.bonniernews.se/ba/0e10d6f0-ab19-4d69-9ec5-25e3435f8724.jpg?width=600",
+      "sv": {
+        "title": "Frank Ocean bryter tystnaden – med jullåt",
+        "summary": "Frank Ocean har inte släppt ny musik på sex år. Men nu bryter han tystnaden – med en jullåt.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Frank Ocean breaks silence – with a Christmas song",
+        "summary": "Frank Ocean has not released new music in six years. But now he is breaking his silence – with a Christmas song."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T22:46:02+01:00"
+      }
+    },
     {
       "id": "49f3067a5819",
       "schema_version": 1,
@@ -5634,35 +5661,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T19:31:00+01:00"
-      }
-    },
-    {
-      "id": "b96971e64c50",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/20uh9Sj36C0ruhKirzvtr0/teknikstrul-foer-bingolotto-timmar-foere-uppesittarkvaellen",
-      "guid": "20uh9Sj36C0ruhKirzvtr0",
-      "published_at": "2026-12-23T18:45:54+01:00",
-      "fetched_at": "2026-12-23T19:00:54+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Efter fem"
-      ],
-      "sv": {
-        "title": "Lotta Engberg om teknikstrulet – bara timmar före sändning",
-        "summary": "Förberedelserna är i full gång i Göteborg inför en av årets största tv-kvällar. Men mitt i uppladdningen har både Bingolottos app och sajt drabbats av inloggningsproblem.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Lotta Engberg on technical glitch – just hours before broadcast",
-        "summary": "Preparations are in full swing in Göteborg ahead of one of the year's biggest TV evenings. But in the middle of the build-up, both the Bingolotto app and website have suffered login problems."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T19:01:00+01:00"
       }
     }
   ]
