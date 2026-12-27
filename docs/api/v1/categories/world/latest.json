@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-27T22:46:04+01:00",
+  "generated_at": "2026-12-27T23:15:43+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e49789690455",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/storbrand-vid-rysk-flygplansfabrik-efter-rapporter-om-attack",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/storbrand-vid-rysk-flygplansfabrik-efter-rapporter-om-attack",
+      "published_at": "2026-12-27T23:04:50+01:00",
+      "fetched_at": "2026-12-27T23:15:37+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Flygplansfabrik i lågor",
+        "summary": "Flera ambulanser på plats i ryska staden",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Aircraft factory in flames",
+        "summary": "Several ambulances on site in the Russian city"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T23:15:40+01:00"
+      }
+    },
     {
       "id": "9fa8cba95888",
       "schema_version": 1,
@@ -5301,32 +5327,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T01:01:03+01:00"
-      }
-    },
-    {
-      "id": "f4dc1392b58b",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/2v3x3x/gisslandrama-pa-rattspsyk",
-      "guid": "https://www.svd.se/a/2v3x3x/gisslandrama-pa-rattspsyk?utm_medium=rss",
-      "published_at": "2026-12-26T00:42:48+01:00",
-      "fetched_at": "2026-12-26T00:45:41+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Gisslandrama på rättspsyk",
-        "summary": "Ett gisslandrama pågår på en rättspsykiatrisk klinik i nederländska Nijmegen, bekräftar polisen för…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Hostage drama at forensic psychiatric clinic",
-        "summary": "A hostage drama is under way at a forensic psychiatric clinic in Nijmegen, the Netherlands, the police confirm…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T00:45:48+01:00"
       }
     }
   ]
