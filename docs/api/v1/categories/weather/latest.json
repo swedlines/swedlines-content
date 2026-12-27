@@ -1,7 +1,44 @@
 {
-  "generated_at": "2026-12-27T20:01:16+01:00",
+  "generated_at": "2026-12-27T20:15:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9bf8290dce50",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/sa-blir-vadret-pa-nyar-och-sikten-vid-fyrverkeriet.63139a01-dfa0-5170-b7e7-0f582c798c60",
+      "guid": "63139a01-dfa0-5170-b7e7-0f582c798c60",
+      "published_at": "2026-12-27T20:07:34+01:00",
+      "fetched_at": "2026-12-27T20:15:43+01:00",
+      "category": "weather",
+      "feed_categories": [
+        "Göteborg",
+        "Tagg: Nyårsafton",
+        "Tagg: Fyrverkerier",
+        "Tagg: SMHI",
+        "Tagg: Väder",
+        "Tagg: Nederbörd",
+        "Tagg: Nyår",
+        "Tagg: breaking-GP"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/c475995c-b265-3c79-a338-bae6b3e4d3ae",
+      "sv": {
+        "title": "Så blir vädret i Göteborg på nyår – och sikten vid fyrverkeriet",
+        "summary": "Meteorologen om prognosen: ”Ostadigt”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Weather in Göteborg on New Year's Eve – and visibility at the fireworks",
+        "summary": "The meteorologist on the forecast: \"Unsettled\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T20:15:48+01:00"
+      }
+    },
     {
       "id": "48378ce73332",
       "schema_version": 1,
@@ -5377,32 +5414,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-22T07:45:45+01:00"
-      }
-    },
-    {
-      "id": "9c3504b7f361",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=238175ed-61d6-451b-900c-f773816148c8",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=238175ed-61d6-451b-900c-f773816148c8",
-      "published_at": "2026-11-21T17:38:39+01:00",
-      "fetched_at": "2026-11-21T17:45:44+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "SMHI förlänger varning – igen",
-        "summary": "Ändrar igen – då börjar snön falla",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SMHI extends warning – again",
-        "summary": "Changed again – now the snow begins to fall"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T17:45:54+01:00"
       }
     }
   ]
