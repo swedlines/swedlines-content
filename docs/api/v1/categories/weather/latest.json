@@ -1,7 +1,60 @@
 {
-  "generated_at": "2026-12-27T02:01:08+01:00",
+  "generated_at": "2026-12-27T09:15:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8a9a2cab65c1",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d3577842-246f-4ad8-b354-af2d8b5597d1",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d3577842-246f-4ad8-b354-af2d8b5597d1",
+      "published_at": "2026-12-27T09:13:24+01:00",
+      "fetched_at": "2026-12-27T09:15:40+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Gul varning för snö och vind",
+        "summary": "SMHI varnar för snö",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Yellow warning for snow and wind",
+        "summary": "SMHI warns of snow"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T09:15:47+01:00"
+      }
+    },
+    {
+      "id": "a2af31145419",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/QrxzX4/gul-varning-for-sno-och-vind-stall-in",
+      "guid": "https://www.aftonbladet.se/nyheter/a/QrxzX4/gul-varning-for-sno-och-vind-stall-in?utm_medium=rss",
+      "published_at": "2026-12-27T09:09:48+01:00",
+      "fetched_at": "2026-12-27T09:15:39+01:00",
+      "category": "weather",
+      "image_url": "https://akamai.vgc.no/v2/images/818ea0b9-62cd-332b-be49-318b8a7388c3?format=auto&s=b2c9d0b499a597bacc2186cab017a2acc20652f5&w=1000",
+      "sv": {
+        "title": "Gul varning för snö och vind – ”ställ in”",
+        "summary": "SMHI har utfärdat gula varningar för snö och vind i norra Sverige.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Yellow warning for snow and wind – \"stay home\"",
+        "summary": "SMHI has issued yellow warnings for snow and wind in northern Sweden."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T09:15:47+01:00"
+      }
+    },
     {
       "id": "ccd401c3ee1e",
       "schema_version": 1,
@@ -5350,61 +5403,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-21T14:45:52+01:00"
-      }
-    },
-    {
-      "id": "65584ffd596d",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/stokig-trafik-i-snovadret-hall-avstand",
-      "guid": "https://www.expressen.se/nyheter/sverige/stokig-trafik-i-snovadret-hall-avstand/",
-      "published_at": "2026-11-21T12:21:28+01:00",
-      "fetched_at": "2026-11-21T12:31:06+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Stökig trafik i snövädret: ”Håll avstånd”",
-        "summary": "Gul varning gäller för snöfall i östra Svealand – och flera trafikolyckor har ägt rum i Stockholm och Uppsala. Bilister har voltat av vägen och räddningstjänsten har larmats om ett tiotal trafikolyckor.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Chaotic traffic in the snow: \"Keep your distance\"",
-        "summary": "A yellow warning is in force for snowfall in eastern Svealand, and several traffic accidents have occurred in Stockholm and Uppsala. Drivers have skidded off the road, and the rescue service has been alerted to about ten traffic accidents."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T12:31:12+01:00"
-      }
-    },
-    {
-      "id": "93e5918db076",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/6KnYajDTzKuJ2g1uVsp3e0/snoekaoset-fortsaetter-kan-bildas-snoekanoner-flera-decimeter",
-      "guid": "6KnYajDTzKuJ2g1uVsp3e0",
-      "published_at": "2026-11-21T11:39:15+01:00",
-      "fetched_at": "2026-11-21T11:45:46+01:00",
-      "category": "weather",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Snökaoset fortsätter – kan bildas snökanoner: ”Flera decimeter”",
-        "summary": "Varningen gäller från fredag kväll fram till lunchtid på måndagen. Med ett kortare avbrott mellan 12.00 på lördagen och 04.00 på söndagsmorgonen. – Det kommer komma väldigt mycket nederbörd om man ser till den samlade mängden, säger TV4:s meteorolog Ulrika Elvgren.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Snow chaos continues – snow cannons may form: \"Several decimetres\"",
-        "summary": "The warning applies from Friday evening until lunchtime on Monday. With a shorter break between 12.00 on Saturday and 04.00 on Sunday morning. \"There will be a very large amount of precipitation if you look at the total amount,\" says TV4 meteorologist Ulrika Elvgren."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-21T11:45:53+01:00"
       }
     }
   ]
