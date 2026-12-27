@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-27T04:45:47+01:00",
+  "generated_at": "2026-12-27T05:01:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "47c95158cb87",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/skottlossning-i-stockholm",
+      "guid": "https://www.expressen.se/nyheter/sverige/skottlossning-i-stockholm/",
+      "published_at": "2026-12-27T04:52:33+01:00",
+      "fetched_at": "2026-12-27T05:01:09+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Skottlossning i Stockholm",
+        "summary": "En skottlossning har ägt rum i södra Stockholm. Just nu pågår en stor polisinsats med många enheter.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Shooting in Stockholm",
+        "summary": "A shooting has taken place in southern Stockholm. A large police operation with many units is currently under way."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T05:01:12+01:00"
+      }
+    },
+    {
+      "id": "81a2fff1cd85",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+      "guid": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+      "published_at": "2026-12-27T04:46:50+01:00",
+      "fetched_at": "2026-12-27T05:01:04+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Skottlossning i Tallkrogen",
+        "summary": "En stor polisinsats pågår i Tallkrogen i södra Stockholm efter en skottlossning.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Shooting in Tallkrogen",
+        "summary": "A large police operation is under way in Tallkrogen in southern Stockholm following a shooting."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T05:01:12+01:00"
+      }
+    },
     {
       "id": "4ddc7fd9f96a",
       "schema_version": 1,
@@ -5357,59 +5409,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T11:45:54+01:00"
-      }
-    },
-    {
-      "id": "ca9e10993a82",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/ett-ars-fangelse-dodskraschen-vid-triangeln",
-      "guid": "70db467f-2ecd-4589-a8fa-2c19ab67b922",
-      "published_at": "2026-12-22T11:28:59+01:00",
-      "fetched_at": "2026-12-22T11:30:50+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/6058fb77-8592-4c55-8245-78e03cae7c21.jpeg?width=600",
-      "sv": {
-        "title": "Taxichaufför får ett års fängelse för dödskraschen",
-        "summary": "Bilen framför körde långsamt. Då gasade taxichauffören upp på trottoaren för att komma förbi. Li Johansson, 58, dog och en far och hans son skadades svårt. Nu döms chauffören till ett års fängelse för dödskraschen vid Triangeln.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Taxi driver sentenced to one year in prison for fatal crash",
-        "summary": "The car ahead was driving slowly. The taxi driver then accelerated up onto the pavement to get past. Li Johansson, 58, died and a father and his son were seriously injured. The driver is now sentenced to one year in prison for the fatal crash at Triangeln."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T11:30:55+01:00"
-      }
-    },
-    {
-      "id": "755ada73e040",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/dom-om-valdtakter-pa-familjehem-faststalls",
-      "guid": "https://www.expressen.se/nyheter/sverige/dom-om-valdtakter-pa-familjehem-faststalls/",
-      "published_at": "2026-12-22T11:25:18+01:00",
-      "fetched_at": "2026-12-22T11:30:49+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Dom om våldtäkter på familjehem fastställs",
-        "summary": "Hovrätten fastställer straffet för den man i 50-årsåldern som utsatte en 17-årig flicka för våldtäkter samtidigt som hon var familjehemsplacerad hos honom.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Verdict on rapes in foster home upheld",
-        "summary": "The court of appeal upholds the sentence for the man in his 50s who subjected a 17-year-old girl to rape while she was placed in foster care with him."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T11:30:55+01:00"
       }
     }
   ]

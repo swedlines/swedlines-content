@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-27T01:47:05+01:00",
+  "generated_at": "2026-12-27T05:01:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "81a2fff1cd85",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+      "guid": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+      "published_at": "2026-12-27T04:46:50+01:00",
+      "fetched_at": "2026-12-27T05:01:04+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Skottlossning i Tallkrogen",
+        "summary": "En stor polisinsats pågår i Tallkrogen i södra Stockholm efter en skottlossning.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Shooting in Tallkrogen",
+        "summary": "A large police operation is under way in Tallkrogen in southern Stockholm following a shooting."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T05:01:12+01:00"
+      }
+    },
     {
       "id": "36c0d3941509",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-18T16:15:54+01:00"
-      }
-    },
-    {
-      "id": "3b72404a6f79",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/sormland/rattegangen-mot-frida-karlssons-stalker-gors-om-olyckligt",
-      "guid": "https://www.svt.se/nyheter/lokalt/sormland/rattegangen-mot-frida-karlssons-stalker-gors-om-olyckligt",
-      "published_at": "2026-12-18T15:17:18+01:00",
-      "fetched_at": "2026-12-18T15:30:44+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Rättegången mot Frida Karlssons stalker görs om: ”Olyckligt”",
-        "summary": "Den pågående rättegången mot skidstjärnan Frida Karlssons stalker ställs in och kommer att tas om. Det meddelar Eskilstuna tingsrätt. – Det är olyckligt att den pågående förhandlingen behöver ställas in, men det är viktigt att tingsrätten får ett fullständigt underlag, säger Olof Zachrisson, rådman.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Retrial ordered in trial against Frida Karlsson's stalker: \"Unfortunate\"",
-        "summary": "The ongoing trial against ski star Frida Karlsson's stalker is being cancelled and will be retried. Eskilstuna district court announced this. – It is unfortunate that the ongoing proceedings must be cancelled, but it is important that the district court gets a complete basis, says Olof Zachrisson, judge."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-18T15:30:53+01:00"
       }
     }
   ]

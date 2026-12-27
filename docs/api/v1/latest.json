@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-27T04:45:47+01:00",
+  "generated_at": "2026-12-27T05:01:16+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "47c95158cb87",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/skottlossning-i-stockholm",
+      "guid": "https://www.expressen.se/nyheter/sverige/skottlossning-i-stockholm/",
+      "published_at": "2026-12-27T04:52:33+01:00",
+      "fetched_at": "2026-12-27T05:01:09+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Skottlossning i Stockholm",
+        "summary": "En skottlossning har ägt rum i södra Stockholm. Just nu pågår en stor polisinsats med många enheter.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Shooting in Stockholm",
+        "summary": "A shooting has taken place in southern Stockholm. A large police operation with many units is currently under way."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T05:01:12+01:00"
+      }
+    },
+    {
+      "id": "81a2fff1cd85",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+      "guid": "https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm",
+      "published_at": "2026-12-27T04:46:50+01:00",
+      "fetched_at": "2026-12-27T05:01:04+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Skottlossning i Tallkrogen",
+        "summary": "En stor polisinsats pågår i Tallkrogen i södra Stockholm efter en skottlossning.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Shooting in Tallkrogen",
+        "summary": "A large police operation is under way in Tallkrogen in southern Stockholm following a shooting."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T05:01:12+01:00"
+      }
+    },
     {
       "id": "4ddc7fd9f96a",
       "schema_version": 1,
@@ -5368,60 +5420,6 @@
       "en": {
         "title": "Warns of \"creeping\" danger – from two directions",
         "summary": "Extreme weather costs companies billions. But the most expensive thing is not disasters such as forest fires and…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T14:01:12+01:00"
-      }
-    },
-    {
-      "id": "4a15d36f4bad",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Xo67d7/smhi-varnar-for-blixthalka",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Xo67d7/smhi-varnar-for-blixthalka?utm_medium=rss",
-      "published_at": "2026-12-26T13:46:39+01:00",
-      "fetched_at": "2026-12-26T14:01:04+01:00",
-      "category": "weather",
-      "image_url": "https://akamai.vgc.no/v2/images/6a62fccf-0174-3012-a86a-bda685117a4f?format=auto&s=75f77b53c51e8e513da15c8806525eb194b16b3a&w=1000",
-      "sv": {
-        "title": "Varning för blixthalka i annandagstrafiken",
-        "summary": "”Olyckligt”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Warning of black ice in Boxing Day traffic",
-        "summary": "\"Unfortunate\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T14:01:12+01:00"
-      }
-    },
-    {
-      "id": "61569e2fa7c5",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/53ngle/de-ska-radda-dig-om-kriget-kommer",
-      "guid": "https://www.svd.se/a/53ngle/de-ska-radda-dig-om-kriget-kommer?utm_medium=rss",
-      "published_at": "2026-12-26T13:46:39+01:00",
-      "fetched_at": "2026-12-26T14:01:04+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/ef0179e9-621d-35ff-bf41-28601bc66af6?format=auto&s=54dbbc8d0ba795c1ffa84ce74a591efcac9622ed&w=1000",
-      "sv": {
-        "title": "De ska rädda dig om kriget kommer",
-        "summary": "Ligger du skadad i ett bombat skyddsrum är det brandmännen som ska rädda dig.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "They will rescue you if war comes",
-        "summary": "If you lie injured in a bombed bomb shelter, it is the firefighters who will rescue you."
       },
       "translation": {
         "status": "done",
