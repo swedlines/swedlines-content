@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-27T10:45:56+01:00",
+  "generated_at": "2026-12-27T12:01:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c9be56508920",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=a8862b63-613c-477d-a6e1-af35977994ad",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=a8862b63-613c-477d-a6e1-af35977994ad",
+      "published_at": "2026-12-27T11:53:20+01:00",
+      "fetched_at": "2026-12-27T12:00:55+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Masskrock på E4",
+        "summary": "Bilar och lastbil i kökrock – vägen avstängd",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Mass pile-up on E4",
+        "summary": "Cars and a truck in collision – road closed"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T12:01:00+01:00"
+      }
+    },
     {
       "id": "7e512f674b10",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T15:16:07+01:00"
-      }
-    },
-    {
-      "id": "70569808221f",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=95dde3a5-cd3a-43e4-9ca2-5c11ecda7a55",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=95dde3a5-cd3a-43e4-9ca2-5c11ecda7a55",
-      "published_at": "2026-12-23T14:46:14+01:00",
-      "fetched_at": "2026-12-23T15:00:57+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "En häktas för sabotage",
-        "summary": "Säpo utreder brott",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "One remanded for sabotage",
-        "summary": "Säpo investigates crime"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T15:01:03+01:00"
       }
     }
   ]
