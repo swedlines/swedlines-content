@@ -1,7 +1,88 @@
 {
-  "generated_at": "2026-12-27T06:30:50+01:00",
+  "generated_at": "2026-12-27T06:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "625ac96e2c7a",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/man-gripen-misstankt-for-misshandel",
+      "guid": "ad8b3740-8d2b-467e-8f2d-557a58b505ec",
+      "published_at": "2026-12-27T06:40:57+01:00",
+      "fetched_at": "2026-12-27T06:45:42+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man gripen misstänkt för misshandel",
+        "summary": "Under morgonen uppger polisen att en man gripits misstänkt för misshandel i Malmö.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man arrested on suspicion of assault",
+        "summary": "In the morning, police report that a man has been arrested on suspicion of assault in Malmö."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T06:45:46+01:00"
+      }
+    },
+    {
+      "id": "61f5e4f067aa",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/dalarna/brand-spred-sig-till-villa-misstankt-mordbrand-i-rattvik",
+      "guid": "https://www.svt.se/nyheter/lokalt/dalarna/brand-spred-sig-till-villa-misstankt-mordbrand-i-rattvik",
+      "published_at": "2026-12-27T06:39:00+01:00",
+      "fetched_at": "2026-12-27T06:45:38+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Brand spred sig till villa – misstänkt mordbrand i Rättvik",
+        "summary": "En fullt utvecklad brand i en carport spred sig till en intilliggande villa i Rättvik natten till söndagen. Polisen utreder misstänkt mordbrand. – Familjen som bodde där tog sig ut, säger Patrik Fredriksson, räddningsledare.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire spread to house – suspected arson murder in Rättvik",
+        "summary": "A fully developed fire in a carport spread to an adjacent house in Rättvik during the night to Sunday. Police are investigating suspected arson murder. – The family who lived there got out, says Patrik Fredriksson, rescue leader."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T06:45:46+01:00"
+      }
+    },
+    {
+      "id": "513703401fee",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/2491zgOYxxZPLhShBbo8OD/tva-doeda-efter-skjutning-vid-villa",
+      "guid": "2491zgOYxxZPLhShBbo8OD",
+      "published_at": "2026-12-27T06:38:38+01:00",
+      "fetched_at": "2026-12-27T06:45:40+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "/"
+      ],
+      "sv": {
+        "title": "Två döda efter skjutning vid villa",
+        "summary": "Under natten mot söndagen har det pågått en stor polisinsats i södra Stockholm med anledning av en skjutning. Två personer har dött efter skottlossningen som delvis ägde rum ”helt eller delvis inne i en villa”.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Two dead after shooting at house",
+        "summary": "During the night to Sunday, a large police operation has been underway in southern Stockholm in connection with a shooting. Two people have died following the gunfire, which partly took place \"entirely or partly inside a house\"."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-27T06:45:46+01:00"
+      }
+    },
     {
       "id": "f27f053df649",
       "schema_version": 1,
@@ -5309,97 +5390,6 @@
       },
       "en": {
         "title": "One more arrested for the crypto robbery in Tyresö"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T12:16:00+01:00"
-      }
-    },
-    {
-      "id": "51b8db1b8a3d",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/domde-45-aringen-i-brattasfallet-frias-av-hovratten",
-      "guid": "https://www.dn.se/sverige/domde-45-aringen-i-brattasfallet-frias-av-hovratten/",
-      "published_at": "2026-12-22T12:06:15+01:00",
-      "fetched_at": "2026-12-22T12:15:49+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/4ee367d5-089f-4359-9e91-beda70be21dc.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Dömde 45-åringen i Brattåsfallet frias av hovrätten",
-        "summary": "Den 45-åring som i höstas dömdes i tingsrätten för medhjälp till mord på ett pensionärspar i Brattås utanför Härnösand 2005, frias av hovrätten. Även om han befann sig på platsen är det inte bevisat att han deltog i våldet, menar rätten.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "45-year-old convicted in Brattås case acquitted by court of appeal",
-        "summary": "The 45-year-old who was convicted in the district court last autumn of aiding murder of a retired couple in Brattås outside Härnösand in 2005 is acquitted by the court of appeal. Although he was at the scene, it is not proven that he took part in the violence, the court finds."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T12:16:00+01:00"
-      }
-    },
-    {
-      "id": "05c4a4cd52e8",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/krim/slog-ihjal-en-man-pa-badplats-i-molnlycke-tva-unga-doms.0fbed7c4-b924-5451-9e09-02dedcd692cb",
-      "guid": "0fbed7c4-b924-5451-9e09-02dedcd692cb",
-      "published_at": "2026-12-22T12:04:57+01:00",
-      "fetched_at": "2026-12-22T12:15:52+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Krim",
-        "Tagg: Brott och straff",
-        "Tagg: Polisen",
-        "Tagg: Mölnlycke",
-        "Tagg: Göteborg",
-        "Tagg: Härryda",
-        "Tagg: Rådasjön",
-        "Tagg: Vållande till annans död"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/96ea5eb5-170b-3db0-b70c-c188640bd827",
-      "sv": {
-        "title": "Slog ihjäl en man på badplats i Mölnlycke – två unga döms",
-        "summary": "Larmet under dödsmisshandeln: ”Dom har stampat honom på huvudet”.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Man beaten to death at bathing spot in Mölnlycke – two young people convicted",
-        "summary": "Alarm during the fatal assault: \"They have stamped on his head.\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T12:16:00+01:00"
-      }
-    },
-    {
-      "id": "c0203747039e",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/JnEXPm/ytterligare-gripen-efter-tyresoranet",
-      "guid": "https://www.aftonbladet.se/nyheter/a/JnEXPm/ytterligare-gripen-efter-tyresoranet?utm_medium=rss",
-      "published_at": "2026-12-22T12:00:10+01:00",
-      "fetched_at": "2026-12-22T12:15:49+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/19c5522b-4a16-361e-8389-5c22b8ba3e7b?format=auto&s=66250398da41759c62b900899c3647defd6fedef&w=1000",
-      "sv": {
-        "title": "Ytterligare gripen efter Tyresörånet",
-        "summary": "Misstänks för grova Tyresörånet",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "One more arrested after Tyresö robbery",
-        "summary": "Suspected of aggravated Tyresö robbery"
       },
       "translation": {
         "status": "done",
