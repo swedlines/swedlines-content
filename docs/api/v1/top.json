@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:01:10+01:00",
+  "generated_at": "2026-12-28T21:15:47+01:00",
   "count": 25,
   "stories": [
     {
@@ -2080,6 +2080,94 @@
       ]
     },
     {
+      "id": "84a9ee7b79ce",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "expressen",
+        "gp"
+      ],
+      "first_published_at": "2026-12-28T18:24:18+01:00",
+      "last_published_at": "2026-12-28T21:08:52+01:00",
+      "lead": {
+        "id": "84a9ee7b79ce",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/yz7om2/svenska-demonstrationer-efter-attacken-mot-kuba-vantat",
+        "guid": "https://www.aftonbladet.se/nyheter/a/yz7om2/svenska-demonstrationer-efter-attacken-mot-kuba-vantat?utm_medium=rss",
+        "published_at": "2026-12-28T18:24:18+01:00",
+        "fetched_at": "2026-12-28T18:30:46+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Svenska demonstrationer efter attacken mot Kuba: ”Väntat”",
+          "summary": "Efter att USA angripit Kuba samlas människor runt om i Sverige för att demonstrera mot attacken.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Swedish demonstrations after attack on Cuba: \"Expected\"",
+          "summary": "After the USA attacked Cuba, people gather across Sweden to demonstrate against the attack."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-28T18:30:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "18fcda048322",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/goteborg/hundratals-samlades-pa-gustaf-adolfs-torg-till-stod-for-kuba.f3b2b452-6d2f-5cff-be53-8d38cb9ce6a1",
+          "published_at": "2026-12-28T21:08:52+01:00",
+          "sv": {
+            "title": "Hundratals samlades i protest mot USA:s attack"
+          },
+          "en": {
+            "title": "Hundreds gather in protest against US attack"
+          }
+        },
+        {
+          "id": "53fb355691af",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/fest-och-protest-efter--attacken-mot-kuba",
+          "published_at": "2026-12-28T20:45:50+01:00",
+          "sv": {
+            "title": "Fest och protest efter attacken mot Kuba"
+          },
+          "en": {
+            "title": "Celebration and protest after the attack on Cuba"
+          }
+        },
+        {
+          "id": "b6d2081e6298",
+          "source": "svd",
+          "url": "https://www.svd.se/a/7P5aBo/svensk-kubanska-foreningen-demonstrerar-mot-usa-s-attack-pa-sergels-torg",
+          "published_at": "2026-12-28T20:42:40+01:00",
+          "sv": {
+            "title": "Angreppet splittrar demonstranter i Sverige"
+          },
+          "en": {
+            "title": "Attack splits demonstrators in Sweden"
+          }
+        },
+        {
+          "id": "84a9ee7b79ce",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/yz7om2/svenska-demonstrationer-efter-attacken-mot-kuba-vantat",
+          "published_at": "2026-12-28T18:24:18+01:00",
+          "sv": {
+            "title": "Svenska demonstrationer efter attacken mot Kuba: ”Väntat”"
+          },
+          "en": {
+            "title": "Swedish demonstrations after attack on Cuba: \"Expected\""
+          }
+        }
+      ]
+    },
+    {
       "id": "3dc7c568aa41",
       "source_count": 4,
       "sources": [
@@ -2277,81 +2365,6 @@
           },
           "en": {
             "title": "Tesla's self-driving clearance in Sweden"
-          }
-        }
-      ]
-    },
-    {
-      "id": "84a9ee7b79ce",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-28T18:24:18+01:00",
-      "last_published_at": "2026-12-28T20:45:50+01:00",
-      "lead": {
-        "id": "84a9ee7b79ce",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/yz7om2/svenska-demonstrationer-efter-attacken-mot-kuba-vantat",
-        "guid": "https://www.aftonbladet.se/nyheter/a/yz7om2/svenska-demonstrationer-efter-attacken-mot-kuba-vantat?utm_medium=rss",
-        "published_at": "2026-12-28T18:24:18+01:00",
-        "fetched_at": "2026-12-28T18:30:46+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Svenska demonstrationer efter attacken mot Kuba: ”Väntat”",
-          "summary": "Efter att USA angripit Kuba samlas människor runt om i Sverige för att demonstrera mot attacken.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Swedish demonstrations after attack on Cuba: \"Expected\"",
-          "summary": "After the USA attacked Cuba, people gather across Sweden to demonstrate against the attack."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-28T18:30:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "53fb355691af",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/fest-och-protest-efter--attacken-mot-kuba",
-          "published_at": "2026-12-28T20:45:50+01:00",
-          "sv": {
-            "title": "Fest och protest efter attacken mot Kuba"
-          },
-          "en": {
-            "title": "Celebration and protest after the attack on Cuba"
-          }
-        },
-        {
-          "id": "b6d2081e6298",
-          "source": "svd",
-          "url": "https://www.svd.se/a/7P5aBo/svensk-kubanska-foreningen-demonstrerar-mot-usa-s-attack-pa-sergels-torg",
-          "published_at": "2026-12-28T20:42:40+01:00",
-          "sv": {
-            "title": "Angreppet splittrar demonstranter i Sverige"
-          },
-          "en": {
-            "title": "Attack splits demonstrators in Sweden"
-          }
-        },
-        {
-          "id": "84a9ee7b79ce",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/yz7om2/svenska-demonstrationer-efter-attacken-mot-kuba-vantat",
-          "published_at": "2026-12-28T18:24:18+01:00",
-          "sv": {
-            "title": "Svenska demonstrationer efter attacken mot Kuba: ”Väntat”"
-          },
-          "en": {
-            "title": "Swedish demonstrations after attack on Cuba: \"Expected\""
           }
         }
       ]
