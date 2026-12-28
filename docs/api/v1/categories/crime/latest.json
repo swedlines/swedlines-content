@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-12-28T15:16:02+01:00",
+  "generated_at": "2026-12-28T15:31:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c4e555db003f",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81612",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81612&utm_medium=rss",
+      "published_at": "2026-12-28T15:23:56+01:00",
+      "fetched_at": "2026-12-28T15:30:51+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "En gripen släppt efter mordet i Tallkrogen"
+      },
+      "en": {
+        "title": "One man arrested over Tallkrogen murder released"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T15:30:57+01:00"
+      }
+    },
+    {
+      "id": "2bef8245019e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=962d3fd7-094f-4205-ab81-529ca22302dd",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=962d3fd7-094f-4205-ab81-529ca22302dd",
+      "published_at": "2026-12-28T15:22:36+01:00",
+      "fetched_at": "2026-12-28T15:30:52+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Tredje gripne mannen i Tallkrogen släppt",
+        "summary": "Misstänktes för inblandning i dubbelmordet",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Third man arrested in Tallkrogen released",
+        "summary": "Suspected of involvement in the double murder"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T15:30:57+01:00"
+      }
+    },
     {
       "id": "cfc847802683",
       "schema_version": 1,
@@ -5344,58 +5393,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T14:01:18+01:00"
-      }
-    },
-    {
-      "id": "4171c1b056ec",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/krim/goran-mordades-nu-kommer-domen",
-      "guid": "https://www.expressen.se/nyheter/krim/goran-mordades-nu-kommer-domen/",
-      "published_at": "2026-12-23T13:44:51+01:00",
-      "fetched_at": "2026-12-23T14:01:11+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Göran mördades – nu kommer domen",
-        "summary": "Göran Gotthold mördades på sin gård Bälinge utanför Luleå i slutet av november förra året. Nu kommer domen mot den man och kvinna som hyrde bostad av Göran och misstänks för dådet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Göran was murdered – now the verdict is coming",
-        "summary": "Göran Gotthold was murdered at his farm Bälinge outside Luleå at the end of November last year. Now comes the verdict against the man and woman who rented housing from Göran and are suspected of the act."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T14:01:18+01:00"
-      }
-    },
-    {
-      "id": "b6268453e9ee",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/gangman-gripen-i-osterrike",
-      "guid": "4d14c3fc-924e-48cc-8821-cc9b8c512fd1",
-      "published_at": "2026-12-23T13:33:58+01:00",
-      "fetched_at": "2026-12-23T13:45:42+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Gängman gripen i Österrike",
-        "summary": "En 18-årig svensk man med tongivande roll i ett kriminellt nätverk har gripits i Österrike, skriver polisen på sin sajt.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Gang member arrested in Austria",
-        "summary": "An 18-year-old Swedish man with a leading role in a criminal network has been arrested in Austria, the police write on their website."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T13:45:48+01:00"
       }
     }
   ]
