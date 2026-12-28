@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T06:30:52+01:00",
+  "generated_at": "2026-12-28T07:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0c8f17474530",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/varlden/skjutning-vid-tempel-i-kalifornien-flera-skadade",
+      "guid": "f1c12806-9509-420b-91c1-3e5b89771819",
+      "published_at": "2026-12-28T06:51:37+01:00",
+      "fetched_at": "2026-12-28T07:01:12+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Skjutning vid tempel i Kalifornien – flera skadade",
+        "summary": "Sex personer har behövt föras till sjukhus efter en skjutning vid ett sikhiskt tempel i Kalifornien. En person ska ha gripits, enligt lokala myndigheter.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Shooting at temple in California – several injured",
+        "summary": "Six people have had to be taken to hospital after a shooting at a Sikh temple in California. One person has reportedly been arrested, according to local authorities."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T07:01:18+01:00"
+      }
+    },
     {
       "id": "5c0a9a08ec41",
       "schema_version": 1,
@@ -5310,33 +5336,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T07:01:00+01:00"
-      }
-    },
-    {
-      "id": "71fc1de5c09d",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/KLpmr7/nye-presidentens-utmaning-ryssland-och-korruption",
-      "guid": "https://www.svd.se/a/KLpmr7/nye-presidentens-utmaning-ryssland-och-korruption?utm_medium=rss",
-      "published_at": "2026-12-26T06:30:11+01:00",
-      "fetched_at": "2026-12-26T06:45:41+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/a97cf733-20e6-3f4d-ab9c-f0a831e0257f?format=auto&s=c38bf4131d89317db709c51b75a74aa6444b8e65&w=1000",
-      "sv": {
-        "title": "Nye presidentens utmaning: Ryssland och korruption",
-        "summary": "En kemiprofessor tros bli Serbiens nästa president i valet 27 december.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New president's challenge: Russia and corruption",
-        "summary": "A chemistry professor is believed to become Serbia's next president in the election on 27 December."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T06:45:46+01:00"
       }
     }
   ]
