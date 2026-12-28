@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T16:31:00+01:00",
-  "count": 19,
+  "generated_at": "2026-12-28T16:46:00+01:00",
+  "count": 20,
   "stories": [
     {
       "id": "4b013c01b354",
@@ -17,7 +17,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-28T08:11:00+01:00",
-      "last_published_at": "2026-12-28T15:47:30+01:00",
+      "last_published_at": "2026-12-28T16:36:48+01:00",
       "lead": {
         "id": "4b013c01b354",
         "schema_version": 1,
@@ -46,6 +46,18 @@
         }
       },
       "items": [
+        {
+          "id": "316ad4b3a3d4",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/internationella-fordomanden-mot-usas-attack",
+          "published_at": "2026-12-28T16:36:48+01:00",
+          "sv": {
+            "title": "Internationella fördömanden mot USA:s attack"
+          },
+          "en": {
+            "title": "International condemnation of the US attack"
+          }
+        },
         {
           "id": "1781631a6c7e",
           "source": "aftonbladet",
@@ -1566,6 +1578,95 @@
       ]
     },
     {
+      "id": "da18d6ab3154",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "di",
+        "gp",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-28T11:56:17+01:00",
+      "last_published_at": "2026-12-28T16:37:05+01:00",
+      "lead": {
+        "id": "da18d6ab3154",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/wd8BgA/experten-om-donald-trumps-bildbevis-inifran-kuba",
+        "guid": "https://www.aftonbladet.se/nyheter/a/wd8BgA/experten-om-donald-trumps-bildbevis-inifran-kuba?utm_medium=rss",
+        "published_at": "2026-12-28T11:56:17+01:00",
+        "fetched_at": "2026-12-28T12:00:59+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/530c26f2-1c16-360d-8444-189701c9dc3b?format=auto&s=2e2e2f9f358ec2e8c75a040e855903e1b5cb00e3&w=1000",
+        "sv": {
+          "title": "Trumps ”bildbevis” inifrån Kuba: ”Helt fel design”",
+          "summary": "Expert: ”Småskaligt experimenterande”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trump's \"image evidence\" from inside Cuba: \"Completely wrong design\"",
+          "summary": "Expert: \"Small-scale experimentation\""
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-28T12:01:07+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9c81aa002aa0",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/trumps-budskap-till-kuba-hamnas-inte",
+          "published_at": "2026-12-28T16:37:05+01:00",
+          "sv": {
+            "title": "Trumps budskap till Kuba: Hämnas inte"
+          },
+          "en": {
+            "title": "Trump's message to Cuba: Do not retaliate"
+          }
+        },
+        {
+          "id": "1c3646456afe",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/trump-forsvarar-kuba-attack-kallar-det-en-felfri-bedrift.595b69a2-87f7-5c9d-9dba-b483246f8901",
+          "published_at": "2026-12-28T16:18:17+01:00",
+          "sv": {
+            "title": "Trump varnar Kuba: ”Det dummaste de kan göra”"
+          },
+          "en": {
+            "title": "Trump warns Cuba: \"The stupidest thing they could do\""
+          }
+        },
+        {
+          "id": "3b0a4cf2d267",
+          "source": "di",
+          "url": "https://www.di.se/live/trump-det-har-borde-ha-gjorts-for-langesedan",
+          "published_at": "2026-12-28T16:05:56+01:00",
+          "sv": {
+            "title": "Trump: ”Det här borde ha gjorts för längesedan”"
+          },
+          "en": {
+            "title": "Trump: \"This should have been done long ago\""
+          }
+        },
+        {
+          "id": "da18d6ab3154",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/wd8BgA/experten-om-donald-trumps-bildbevis-inifran-kuba",
+          "published_at": "2026-12-28T11:56:17+01:00",
+          "sv": {
+            "title": "Trumps ”bildbevis” inifrån Kuba: ”Helt fel design”"
+          },
+          "en": {
+            "title": "Trump's \"image evidence\" from inside Cuba: \"Completely wrong design\""
+          }
+        }
+      ]
+    },
+    {
       "id": "b752a2998c48",
       "source_count": 4,
       "sources": [
@@ -1915,64 +2016,72 @@
       ]
     },
     {
-      "id": "da18d6ab3154",
+      "id": "19f6ed78e892",
       "source_count": 2,
       "sources": [
-        "aftonbladet",
-        "di"
+        "gp",
+        "sr"
       ],
-      "first_published_at": "2026-12-28T11:56:17+01:00",
-      "last_published_at": "2026-12-28T16:05:56+01:00",
+      "first_published_at": "2026-12-28T15:15:37+01:00",
+      "last_published_at": "2026-12-28T16:43:00+01:00",
       "lead": {
-        "id": "da18d6ab3154",
+        "id": "19f6ed78e892",
         "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/wd8BgA/experten-om-donald-trumps-bildbevis-inifran-kuba",
-        "guid": "https://www.aftonbladet.se/nyheter/a/wd8BgA/experten-om-donald-trumps-bildbevis-inifran-kuba?utm_medium=rss",
-        "published_at": "2026-12-28T11:56:17+01:00",
-        "fetched_at": "2026-12-28T12:00:59+01:00",
+        "source": "gp",
+        "url": "https://www.gp.se/nyheter/varlden/kubas-utrikesminister-bryter-diplomatiska-forbindelser-med-usa.5f81805f-4e1b-5c2c-a466-de5d2f7d2d36",
+        "guid": "5f81805f-4e1b-5c2c-a466-de5d2f7d2d36",
+        "published_at": "2026-12-28T15:15:37+01:00",
+        "fetched_at": "2026-12-28T15:45:52+01:00",
         "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/530c26f2-1c16-360d-8444-189701c9dc3b?format=auto&s=2e2e2f9f358ec2e8c75a040e855903e1b5cb00e3&w=1000",
+        "feed_categories": [
+          "Världen",
+          "Tagg: breaking-GP",
+          "Tagg: Donald Trump",
+          "Tagg: Havanna",
+          "Tagg: Kuba",
+          "Tagg: USA"
+        ],
+        "image_url": "https://vcdn.polarismedia.no/c95181bc-c979-3984-b4ed-391352b7a1a4",
         "sv": {
-          "title": "Trumps ”bildbevis” inifrån Kuba: ”Helt fel design”",
-          "summary": "Expert: ”Småskaligt experimenterande”",
+          "title": "Kuba bryter diplomatiska förbindelser med USA",
+          "summary": "Det kubanska styret har fördömt USA:s attack mot en militäranläggning och ett varv i Havannas hamn på måndagen. Nu meddelar Kubas utrikesminister Bruno Rodríguez att Kuba bryter de diplomatiska förbindelserna med USA.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Trump's \"image evidence\" from inside Cuba: \"Completely wrong design\"",
-          "summary": "Expert: \"Small-scale experimentation\""
+          "title": "Cuba severs diplomatic relations with USA",
+          "summary": "The Cuban government has condemned the US attack on a military facility and a shipyard in Havana's port on Monday. Now Cuban Foreign Minister Bruno Rodríguez announces that Cuba is severing diplomatic relations with the USA."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-28T12:01:07+01:00"
+          "translated_at": "2026-12-28T15:45:59+01:00"
         }
       },
       "items": [
         {
-          "id": "3b0a4cf2d267",
-          "source": "di",
-          "url": "https://www.di.se/live/trump-det-har-borde-ha-gjorts-for-langesedan",
-          "published_at": "2026-12-28T16:05:56+01:00",
+          "id": "3671ffb8f014",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9372364",
+          "published_at": "2026-12-28T16:43:00+01:00",
           "sv": {
-            "title": "Trump: ”Det här borde ha gjorts för längesedan”"
+            "title": "Kuba bryter diplomatiska förbindelser med USA"
           },
           "en": {
-            "title": "Trump: \"This should have been done long ago\""
+            "title": "Cuba severs diplomatic relations with the USA"
           }
         },
         {
-          "id": "da18d6ab3154",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/wd8BgA/experten-om-donald-trumps-bildbevis-inifran-kuba",
-          "published_at": "2026-12-28T11:56:17+01:00",
+          "id": "19f6ed78e892",
+          "source": "gp",
+          "url": "https://www.gp.se/nyheter/varlden/kubas-utrikesminister-bryter-diplomatiska-forbindelser-med-usa.5f81805f-4e1b-5c2c-a466-de5d2f7d2d36",
+          "published_at": "2026-12-28T15:15:37+01:00",
           "sv": {
-            "title": "Trumps ”bildbevis” inifrån Kuba: ”Helt fel design”"
+            "title": "Kuba bryter diplomatiska förbindelser med USA"
           },
           "en": {
-            "title": "Trump's \"image evidence\" from inside Cuba: \"Completely wrong design\""
+            "title": "Cuba severs diplomatic relations with USA"
           }
         }
       ]
