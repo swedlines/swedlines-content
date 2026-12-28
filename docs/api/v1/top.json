@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:01:08+01:00",
-  "count": 15,
+  "generated_at": "2026-12-28T15:16:02+01:00",
+  "count": 16,
   "stories": [
     {
       "id": "4b013c01b354",
@@ -881,7 +881,7 @@
         "gp"
       ],
       "first_published_at": "2026-12-28T09:58:43+01:00",
-      "last_published_at": "2026-12-28T14:57:30+01:00",
+      "last_published_at": "2026-12-28T15:05:07+01:00",
       "lead": {
         "id": "40a701f4e50f",
         "schema_version": 1,
@@ -909,6 +909,18 @@
         }
       },
       "items": [
+        {
+          "id": "00c680b5b18a",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/malmo/kubanska-forfattaren-i-malmo-attacken-var-vantad",
+          "published_at": "2026-12-28T15:05:07+01:00",
+          "sv": {
+            "title": "Kubanska författaren i Malmö: ”Attacken var väntad”"
+          },
+          "en": {
+            "title": "Cuban author in Malmö: \"The attack was expected\""
+          }
+        },
         {
           "id": "67f58b7426eb",
           "source": "di",
@@ -1560,6 +1572,68 @@
           },
           "en": {
             "title": "Kristersson's words on the fatal shooting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5c0a9a08ec41",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-28T06:26:24+01:00",
+      "last_published_at": "2026-12-28T15:14:51+01:00",
+      "lead": {
+        "id": "5c0a9a08ec41",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/varlden/japan-avrattade-hatad-mordare",
+        "guid": "50d3b238-f77b-47bc-9c01-9c8fabe2f559",
+        "published_at": "2026-12-28T06:26:24+01:00",
+        "fetched_at": "2026-12-28T06:30:46+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Japan avrättade hatad mördare",
+          "summary": "Den man som 2016 mördade 19 människor med funktionsnedsättningar i Japan har avrättats.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Japan executes hated murderer",
+          "summary": "The man who murdered 19 people with disabilities in Japan in 2016 has been executed."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-28T06:30:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cfc847802683",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/WmqGQK/man-som-mordade-funktionsnedsatta-avrattad-i-japan",
+          "published_at": "2026-12-28T15:14:51+01:00",
+          "sv": {
+            "title": "Man som mördade funktionsnedsatta avrättad i Japan"
+          },
+          "en": {
+            "title": "Man who murdered disabled people executed in Japan"
+          }
+        },
+        {
+          "id": "5c0a9a08ec41",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/japan-avrattade-hatad-mordare",
+          "published_at": "2026-12-28T06:26:24+01:00",
+          "sv": {
+            "title": "Japan avrättade hatad mördare"
+          },
+          "en": {
+            "title": "Japan executes hated murderer"
           }
         }
       ]
