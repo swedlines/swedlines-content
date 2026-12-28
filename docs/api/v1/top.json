@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T18:45:55+01:00",
-  "count": 20,
+  "generated_at": "2026-12-28T19:01:31+01:00",
+  "count": 21,
   "stories": [
     {
       "id": "4b013c01b354",
@@ -18,7 +18,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-28T08:11:00+01:00",
-      "last_published_at": "2026-12-28T17:50:00+01:00",
+      "last_published_at": "2026-12-28T18:52:00+01:00",
       "lead": {
         "id": "4b013c01b354",
         "schema_version": 1,
@@ -47,6 +47,18 @@
         }
       },
       "items": [
+        {
+          "id": "b3c50c8b71e3",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9372465",
+          "published_at": "2026-12-28T18:52:00+01:00",
+          "sv": {
+            "title": "Havanna-bon Isabel: ”Vill ha förändring, men inte krig”"
+          },
+          "en": {
+            "title": "Havana resident Isabel: \"Want change, but not war\""
+          }
+        },
         {
           "id": "ae0f5dc4d1e7",
           "source": "sr",
@@ -2202,6 +2214,69 @@
           },
           "en": {
             "title": "German house collapse – at least 11 missing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "553588ac5a47",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-28T18:41:47+01:00",
+      "last_published_at": "2026-12-28T18:56:03+01:00",
+      "lead": {
+        "id": "553588ac5a47",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/Lo1zWQ/tonaring-i-are-forr-fran-10-meter-hogt-stup",
+        "guid": "https://www.aftonbladet.se/nyheter/a/Lo1zWQ/tonaring-i-are-forr-fran-10-meter-hogt-stup?utm_medium=rss",
+        "published_at": "2026-12-28T18:41:47+01:00",
+        "fetched_at": "2026-12-28T18:45:44+01:00",
+        "category": "sweden",
+        "image_url": "https://akamai.vgc.no/v2/images/68260d14-062c-35c7-9225-25eb02ae28f4?format=auto&s=ff31360b9f486416b687fe3bfc89078048473e5a&w=1000",
+        "sv": {
+          "title": "Tonåring föll tio meter ner för stup",
+          "summary": "Olycka i Åre ✓ ”Vet inte hur han kom dit”",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Teenager falls ten metres down a cliff",
+          "summary": "Accident in Åre ✓ \"I don't know how he got there\""
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-28T18:45:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "94bdee6de14b",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/tonaring-foll-tio-meter-nedfor-bergvagg-i-are",
+          "published_at": "2026-12-28T18:56:03+01:00",
+          "sv": {
+            "title": "Tonåring föll tio meter nedför bergvägg i Åre"
+          },
+          "en": {
+            "title": "Teenager falls ten metres down mountain face in Åre"
+          }
+        },
+        {
+          "id": "553588ac5a47",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Lo1zWQ/tonaring-i-are-forr-fran-10-meter-hogt-stup",
+          "published_at": "2026-12-28T18:41:47+01:00",
+          "sv": {
+            "title": "Tonåring föll tio meter ner för stup"
+          },
+          "en": {
+            "title": "Teenager falls ten metres down a cliff"
           }
         }
       ]
