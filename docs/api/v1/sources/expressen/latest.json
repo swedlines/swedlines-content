@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T06:15:50+01:00",
+  "generated_at": "2026-12-28T06:46:05+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "409b9b8ecbcd",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=69aed6f1-1eb3-4e18-bf57-48e62d32e70c",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=69aed6f1-1eb3-4e18-bf57-48e62d32e70c",
+      "published_at": "2026-12-28T06:29:19+01:00",
+      "fetched_at": "2026-12-28T06:46:00+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Tomten gjorde inbrott i affär",
+        "summary": "Slog till mot klädbutik",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Santa Claus breaks into shop",
+        "summary": "Struck a clothing store"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T06:46:03+01:00"
+      }
+    },
     {
       "id": "4404c0d3d8d6",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T02:00:59+01:00"
-      }
-    },
-    {
-      "id": "5d1dbaf96d1b",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/putin-ar-i-en-katastrofal-situation",
-      "guid": "https://www.expressen.se/nyheter/varlden/putin-ar-i-en-katastrofal-situation/",
-      "published_at": "2026-12-24T00:54:31+01:00",
-      "fetched_at": "2026-12-24T01:01:05+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Putin är i en ”katastrofal situation”",
-        "summary": "Problemen i Ryssland ”växer för varje dag” och Putin står inför ett farligt dilemma. Det säger USA:s förre utrikesminister Anthony Blinken till danska Børsen. – Situationen är katastrofal, säger Blinken.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Putin is in a \"catastrophic situation\"",
-        "summary": "Problems in Russia are \"growing every day\" and Putin faces a dangerous dilemma. That is what former US Secretary of State Anthony Blinken tells Danish newspaper Børsen. – The situation is catastrophic, Blinken says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T01:01:10+01:00"
       }
     }
   ]
