@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-29T00:01:10+01:00",
+  "generated_at": "2026-12-29T00:16:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6c0d919c626a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/paven-har-fatt-en-hund-nunnorna-tar-hand-om-den",
+      "guid": "https://www.expressen.se/nyheter/varlden/paven-har-fatt-en-hund-nunnorna-tar-hand-om-den/",
+      "published_at": "2026-12-29T00:03:16+01:00",
+      "fetched_at": "2026-12-29T00:15:58+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Påven har fått en hund: ”Nunnorna tar hand om den”",
+        "summary": "Påve Leo XIV har fått en fyrbent, fluffig och vit vän i Vatikanen. Nu gör den honom sällskap i den påvliga våningen. ”Nunnorna tar hand om den”, skriver Heliga stolens presskontor.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The Pope has got a dog: \"The nuns will look after it\"",
+        "summary": "Pope Leo XIV has acquired a four-legged, fluffy white companion in the Vatican. It now keeps him company in the papal apartment. \"The nuns will look after it,\" the Holy See Press Office writes."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T00:16:02+01:00"
+      }
+    },
     {
       "id": "308221dafa2e",
       "schema_version": 1,
@@ -27,6 +53,38 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T00:01:07+01:00"
+      }
+    },
+    {
+      "id": "de48566e6efe",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/varlden/julgladjen-en-nyfodd-dvargflodhast.4f15b006-60db-5fbb-9b83-e5f955ff7024",
+      "guid": "4f15b006-60db-5fbb-9b83-e5f955ff7024",
+      "published_at": "2026-12-28T23:54:16+01:00",
+      "fetched_at": "2026-12-29T00:15:59+01:00",
+      "category": "other",
+      "feed_categories": [
+        "Världen",
+        "Tagg: Zoo",
+        "Tagg: Djurpark"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/cd9d45f3-4f73-312f-a855-54f05de909e5",
+      "sv": {
+        "title": "Sötchocken: Poppys nya lillebror",
+        "summary": "Goda nyheter för den utrotningshotade arten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Sweet chocolate: Poppy's new little brother",
+        "summary": "Good news for the endangered species."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T00:16:02+01:00"
       }
     },
     {
@@ -5380,74 +5438,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T14:30:54+01:00"
-      }
-    },
-    {
-      "id": "90e2c6126311",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/varlden/det-sager-omvarldens-ledare-om-usa-s-attack-mot-kuba.9544c2bb-5c7f-5124-bd26-7dc1fc7ee995",
-      "guid": "9544c2bb-5c7f-5124-bd26-7dc1fc7ee995",
-      "published_at": "2026-12-28T14:26:14+01:00",
-      "fetched_at": "2026-12-28T14:45:38+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Världen",
-        "Tagg: Havanna",
-        "Tagg: USA",
-        "Tagg: Kuba",
-        "Tagg: CNN",
-        "Tagg: Latinamerika",
-        "Tagg: breaking-GP"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/1110e57e-583a-3b95-8f61-67055b86da2c",
-      "sv": {
-        "title": "Så reagerar omvärlden på attackerna mot Kuba",
-        "summary": "Kritiseras av tunga världsledare • ”Vapen kan inte segra över fred”.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "How the world reacts to the attacks on Cuba",
-        "summary": "Criticised by heavyweight world leaders • \"Weapons cannot triumph over peace.\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T14:45:42+01:00"
-      }
-    },
-    {
-      "id": "7b1538566a96",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/vastsverige/uddevalla-kommuns-fem-ton-tunga-jattetabbe.27848157-5746-5617-bd5a-e07672027528",
-      "guid": "27848157-5746-5617-bd5a-e07672027528",
-      "published_at": "2026-12-28T14:24:24+01:00",
-      "fetched_at": "2026-12-28T14:45:38+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Västsverige",
-        "Tagg: breaking-GP",
-        "Tagg: Uddevalla"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/681fe561-d190-3a7e-acb2-da89d9e96cef",
-      "sv": {
-        "title": "Kommunens fem ton tunga jättetabbe",
-        "summary": "Uddevalla kommuns fem ton tunga jättetabbe",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Municipality's five-ton giant blunder",
-        "summary": "Uddevalla municipality's five-ton giant blunder"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T14:45:42+01:00"
       }
     }
   ]
