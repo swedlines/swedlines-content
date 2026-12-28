@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T05:30:56+01:00",
-  "count": 11,
+  "generated_at": "2026-12-28T05:45:54+01:00",
+  "count": 12,
   "stories": [
     {
       "id": "249ef922fe81",
@@ -634,6 +634,68 @@
           },
           "en": {
             "title": "Reports: Russia hacked GPS on 2,000 flights"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c54ad0bb24cd",
+      "source_count": 2,
+      "sources": [
+        "sr",
+        "di"
+      ],
+      "first_published_at": "2026-12-28T03:40:00+01:00",
+      "last_published_at": "2026-12-28T05:30:21+01:00",
+      "lead": {
+        "id": "c54ad0bb24cd",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9371966",
+        "guid": "rss:sr.se/article/9371966",
+        "published_at": "2026-12-28T03:40:00+01:00",
+        "fetched_at": "2026-12-28T03:45:39+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Uppgifter: Ukraina har attackerat rysk vapenfabrik",
+          "summary": "Ukraina ska ha attackerat en vapenfabrik i provinsen Smolensk i Ryssland, rapporterar The Kyiv Independent, som hänvisar till ukrainska övervakningskanalen Exile Nova. En stor brand uppges ha brutit ut på platsen. Fabriken tillverkar bland annat drönare och robotar.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Reports: Ukraine has attacked Russian weapons factory",
+          "summary": "Ukraine reportedly attacked a weapons factory in the Smolensk province of Russia, The Kyiv Independent reports, citing the Ukrainian monitoring channel Exile Nova. A large fire is reported to have broken out at the site. The factory manufactures, among other things, drones and missiles."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-28T03:45:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "712b70b7ab7c",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/uppgifter-slog-till-mot-vapenfabrik",
+          "published_at": "2026-12-28T05:30:21+01:00",
+          "sv": {
+            "title": "Uppgifter: Slog till mot vapenfabrik"
+          },
+          "en": {
+            "title": "Reports: Struck weapons factory"
+          }
+        },
+        {
+          "id": "c54ad0bb24cd",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9371966",
+          "published_at": "2026-12-28T03:40:00+01:00",
+          "sv": {
+            "title": "Uppgifter: Ukraina har attackerat rysk vapenfabrik"
+          },
+          "en": {
+            "title": "Reports: Ukraine has attacked Russian weapons factory"
           }
         }
       ]

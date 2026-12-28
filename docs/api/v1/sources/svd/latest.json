@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-28T01:31:08+01:00",
+  "generated_at": "2026-12-28T05:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cf66d4a9bc8e",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81573",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81573&utm_medium=rss",
+      "published_at": "2026-12-28T05:41:07+01:00",
+      "fetched_at": "2026-12-28T05:45:42+01:00",
+      "category": "world",
+      "image_url": "https://akamai.vgc.no/v2/images/b3eb7d31-47ff-391a-9e6c-8a7f6930218a?format=auto&s=7c5e81c36b82270b75ea6c398bbfd51634528581&w=1000",
+      "sv": {
+        "title": "Trump: Tänker inte skriva under lagen"
+      },
+      "en": {
+        "title": "Trump: Will not sign the law"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T05:45:49+01:00"
+      }
+    },
     {
       "id": "e2b4c0a71bca",
       "schema_version": 1,
@@ -5177,33 +5201,6 @@
       "en": {
         "title": "Christmas traffic builds up: \"Start the celebration in the car\"",
         "summary": "Christmas traffic has got off to a calm start, but pressure on the roads is expected to increase during the afternoon."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T14:45:43+01:00"
-      }
-    },
-    {
-      "id": "5a6b8554caa6",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/Pvyzye/expert-explosion-i-serbien-kan-vara-ryskt-misstag",
-      "guid": "https://www.svd.se/a/Pvyzye/expert-explosion-i-serbien-kan-vara-ryskt-misstag?utm_medium=rss",
-      "published_at": "2026-12-23T14:31:05+01:00",
-      "fetched_at": "2026-12-23T14:45:34+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/dcfb6213-b994-3575-a925-f4c5eba4e64f?format=auto&s=d570691552481055340867e80ac389f3a4c1ccb6&w=1000",
-      "sv": {
-        "title": "Expert: Explosion i Serbien kan vara ryskt misstag",
-        "summary": "Nya underrättelser pekar mot att Ryssland kan vara inblandat i explosionen vid en sprängämnesfabrik…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Expert: Explosion in Serbia may be Russian mistake",
-        "summary": "New intelligence points to Russia possibly being involved in the explosion at an explosives factory…"
       },
       "translation": {
         "status": "done",
