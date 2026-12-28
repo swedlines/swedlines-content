@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T20:16:12+01:00",
+  "generated_at": "2026-12-28T20:30:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6de0275213d7",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=93bd7ec4-c2e2-42da-9f15-5236df474b82",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=93bd7ec4-c2e2-42da-9f15-5236df474b82",
+      "published_at": "2026-12-28T20:20:40+01:00",
+      "fetched_at": "2026-12-28T20:30:49+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Försvunnen skidåkare i Sälen",
+        "summary": "Inte kommit tillbaka efter turen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Missing skier in Sälen",
+        "summary": "Has not returned after the trip"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T20:30:54+01:00"
+      }
+    },
     {
       "id": "82e8d7110527",
       "schema_version": 1,
@@ -5459,33 +5485,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T16:31:00+01:00"
-      }
-    },
-    {
-      "id": "078e7eea8d67",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/lMzbEk/pojke-dod-i-villabranden-i-marks-kommun-jattetragiskt",
-      "guid": "https://www.aftonbladet.se/nyheter/a/lMzbEk/pojke-dod-i-villabranden-i-marks-kommun-jattetragiskt?utm_medium=rss",
-      "published_at": "2026-12-22T15:49:17+01:00",
-      "fetched_at": "2026-12-22T16:01:01+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/2f9143f5-e5c0-3930-ab36-aa8e741e155a?format=auto&s=d9643d124a08d289d46c4819630323c1a149b709&w=1000",
-      "sv": {
-        "title": "Pojke död i villabranden i Marks kommun: ”Jättetragiskt”",
-        "summary": "Skakar bygden ✓ ”Fick backa”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Boy dies in house fire in Mark Municipality: \"Incredibly tragic\"",
-        "summary": "Shakes the community ✓ \"Had to back off\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T16:01:09+01:00"
       }
     }
   ]
