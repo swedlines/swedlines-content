@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-28T07:15:48+01:00",
+  "generated_at": "2026-12-28T07:45:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d842f472cb36",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/det-ar-makt-enligt-goteborgs-makthavare.5c5fc195-b478-5fbb-b60f-1e0bdd1efba2",
+      "guid": "5c5fc195-b478-5fbb-b60f-1e0bdd1efba2",
+      "published_at": "2026-12-28T07:13:33+01:00",
+      "fetched_at": "2026-12-28T07:45:43+01:00",
+      "category": "politics",
+      "feed_categories": [
+        "Göteborg"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/742b3ce5-ad83-3335-8b23-9f09ccaddf00",
+      "sv": {
+        "title": "”Jag tycker bättre om ordet inflytande”",
+        "summary": "”Tycker egentligen mer om ordet inflytande”.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "\"I prefer the word influence\"",
+        "summary": "\"I actually prefer the word influence\"."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T07:45:48+01:00"
+      }
+    },
     {
       "id": "fa4143f2b981",
       "schema_version": 1,
@@ -5330,33 +5360,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T17:15:47+01:00"
-      }
-    },
-    {
-      "id": "d292e8ac2676",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Oy3aBV/akesson-kraver-svar-om-migrationspolitiken",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Oy3aBV/akesson-kraver-svar-om-migrationspolitiken?utm_medium=rss",
-      "published_at": "2026-12-19T13:21:39+01:00",
-      "fetched_at": "2026-12-19T13:30:50+01:00",
-      "category": "politics",
-      "image_url": "https://akamai.vgc.no/v2/images/7cf9028c-73cf-3651-8f47-eb4b8ab59919?format=auto&s=76e30a41de0596dea1ef7c74215ecf5cf5715c5f&w=1000",
-      "sv": {
-        "title": "Åkesson kräver svar om migrationspolitiken",
-        "summary": "Var står Moderaterna i migrationspolitiken? Det undrar SD-ledaren Jimmie Åkesson och partiets…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Åkesson demands answers on migration policy",
-        "summary": "Where do the Moderates stand on migration policy? That is what SD leader Jimmie Åkesson wants to know, and the party's…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T13:30:56+01:00"
       }
     }
   ]

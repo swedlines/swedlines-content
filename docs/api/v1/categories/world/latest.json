@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T07:31:22+01:00",
+  "generated_at": "2026-12-28T07:45:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "4b78b11ec363",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9372000",
+      "guid": "rss:sr.se/article/9372000",
+      "published_at": "2026-12-28T07:39:00+01:00",
+      "fetched_at": "2026-12-28T07:45:40+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Tysk huskollaps – minst 11 saknas",
+        "summary": "I Tyskland saknas minst elva personer efter att ett flerfamiljshus kollapsat i Leverkusen i natt, rapporterar tidningen Bild. Vittnen säger att de hörde en explosion innan raset.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "German house collapse – at least 11 missing",
+        "summary": "At least eleven people are missing in Germany after a multi-family building collapsed in Leverkusen overnight, the newspaper Bild reports. Witnesses say they heard an explosion before the collapse."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T07:45:48+01:00"
+      }
+    },
     {
       "id": "954ee2591868",
       "schema_version": 1,
@@ -1070,6 +1096,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-27T18:15:40+01:00"
+      }
+    },
+    {
+      "id": "790308588fd0",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/413197/ryssar-hanar-ryssland-blommiga-toner",
+      "guid": "https://tv.aftonbladet.se/video/413197/ryssar-hanar-ryssland-blommiga-toner?utm_medium=rss",
+      "published_at": "2026-12-27T17:55:38+01:00",
+      "fetched_at": "2026-12-28T07:45:42+01:00",
+      "category": "world",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/daf1d8cc485ff21cfa7787db5e4a4c16.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Ryssar hånar Ryssland: ”Blommiga toner”",
+        "summary": "Visar förfallet – under täckmantel",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Russians mock Russia: \"Flowery tones\"",
+        "summary": "Shows the decay – under the guise of"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T07:45:48+01:00"
       }
     },
     {
@@ -5285,58 +5338,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T07:30:51+01:00"
-      }
-    },
-    {
-      "id": "a3bd33203bdb",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/natos-bud--efter-ryska-krankningen",
-      "guid": "https://www.expressen.se/nyheter/varlden/natos-bud--efter-ryska-krankningen/",
-      "published_at": "2026-12-26T07:16:33+01:00",
-      "fetched_at": "2026-12-26T07:30:46+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Natos bud efter ryska kränkningen",
-        "summary": "Under onsdagen pekades Ryssland ut för att ha avfyrat en robot som var på väg mot en finsk vapendepå. Under fredagen anklagas de för att ha kränkt finskt luftrum med ett militärflygplan. – Vi kommer fortsätta stärka vårt försvar längs den östra flanken, säger Natos generalsekreterare Mark Rutte.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "NATO's response to Russian violation",
-        "summary": "On Wednesday, Russia was singled out for having fired a missile headed for a Finnish weapons depot. On Friday, it is accused of having violated Finnish airspace with a military aircraft. – We will continue to strengthen our defence along the eastern flank, says NATO Secretary General Mark Rutte."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T07:30:51+01:00"
-      }
-    },
-    {
-      "id": "e88397a62330",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/danmark/sju-tonaringar-har-kraschat-in-i-ett-hus-i-danmark",
-      "guid": "1f48d9a5-636a-48f2-a7bb-cbdf325aac0d",
-      "published_at": "2026-12-26T07:15:21+01:00",
-      "fetched_at": "2026-12-26T07:15:42+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Sju tonåringar har kraschat in i ett hus i Danmark",
-        "summary": "Sju tonåringar är skadade, varav en livshotande, efter att deras bil kraschat in i ett hus i Næstved i Danmark. Huset riskerar att rasa, enligt polisen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Seven teenagers hurt after car crashes into house in Denmark",
-        "summary": "Seven teenagers are injured, one of them life-threatening, after their car crashed into a house in Næstved, Denmark. The house risks collapsing, according to police."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T07:15:46+01:00"
       }
     }
   ]
