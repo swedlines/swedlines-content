@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T15:01:08+01:00",
+  "generated_at": "2026-12-28T16:01:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1fafea133adb",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun",
+      "guid": "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun",
+      "published_at": "2026-12-28T15:54:39+01:00",
+      "fetched_at": "2026-12-28T16:01:05+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Dataintrång hos it-leverantör till Nyköpings kommun",
+        "summary": "En första kartläggning visar att bland annat företags- och kontaktuppgifter kan ha exponerats, skriver Nyköpings kommun. Systemet är tillsvidare stängt av säkerhetsskäl.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Data breach at IT supplier to Nyköping municipality",
+        "summary": "An initial review shows that, among other things, company and contact details may have been exposed, Nyköping municipality writes. The system is closed for the time being for security reasons."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T16:01:13+01:00"
+      }
+    },
     {
       "id": "55c95321cf16",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T15:01:00+01:00"
-      }
-    },
-    {
-      "id": "cceb3de3c582",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor",
-      "guid": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor",
-      "published_at": "2026-12-19T14:24:05+01:00",
-      "fetched_at": "2026-12-19T14:30:42+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Polisen varnar personer på läckta kryptolistor",
-        "summary": "Efter flera misstänkta kryptorån har polisen nu skickat sms till personer på läckta listor – för att varna att de kan bli måltavlor. – Vi har kontaktat individer på läckta listor som en brottsförebyggande åtgärd, uppger Karin Styrenius på polisens pressavdelning.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Police warn people on leaked crypto lists",
-        "summary": "After several suspected crypto robberies, police have sent text messages to people on leaked lists to warn that they may become targets. \"We have contacted individuals on leaked lists as a crime-prevention measure,\" says Karin Styrenius of the police press office."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T14:30:49+01:00"
       }
     }
   ]

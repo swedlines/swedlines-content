@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T15:46:05+01:00",
+  "generated_at": "2026-12-28T16:01:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1fafea133adb",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun",
+      "guid": "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun",
+      "published_at": "2026-12-28T15:54:39+01:00",
+      "fetched_at": "2026-12-28T16:01:05+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Dataintrång hos it-leverantör till Nyköpings kommun",
+        "summary": "En första kartläggning visar att bland annat företags- och kontaktuppgifter kan ha exponerats, skriver Nyköpings kommun. Systemet är tillsvidare stängt av säkerhetsskäl.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Data breach at IT supplier to Nyköping municipality",
+        "summary": "An initial review shows that, among other things, company and contact details may have been exposed, Nyköping municipality writes. The system is closed for the time being for security reasons."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T16:01:13+01:00"
+      }
+    },
     {
       "id": "b7c05697ec82",
       "schema_version": 1,
@@ -5364,33 +5390,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T14:15:47+01:00"
-      }
-    },
-    {
-      "id": "62401cda4c5f",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/kvinna-doms-till-fangelse-for-knivmord",
-      "guid": "0c900f11-d527-42b3-9ece-8ad021cd9f37",
-      "published_at": "2026-12-23T13:57:26+01:00",
-      "fetched_at": "2026-12-23T14:01:13+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/57f927ff-0a79-4bb1-b331-2411c115f377.jpg?width=600",
-      "sv": {
-        "title": "Kvinna döms till fängelse för knivmord",
-        "summary": "En 41-årig kvinna i Kungsör döms till 16 års fängelse för att ha huggit ihjäl en man, rapporterar P4 Västmanland.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Woman sentenced to prison for knife murder",
-        "summary": "A 41-year-old woman in Kungsör is sentenced to 16 years in prison for stabbing a man to death, reports P4 Västmanland."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T14:01:18+01:00"
       }
     }
   ]
