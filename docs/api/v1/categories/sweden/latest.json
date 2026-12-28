@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-28T20:30:56+01:00",
+  "generated_at": "2026-12-28T22:15:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7a3c95734a4a",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/vastsverige/fyrverkeritarta-sprangd-vid-flerfamiljshus-polisen-ett-otyg.28943ce0-91e4-58bc-bd15-79d788111c7c",
+      "guid": "28943ce0-91e4-58bc-bd15-79d788111c7c",
+      "published_at": "2026-12-28T22:01:07+01:00",
+      "fetched_at": "2026-12-28T22:15:43+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Västsverige",
+        "Tagg: breaking-GP",
+        "Tagg: Samhällsredaktionen",
+        "Tagg: Skadegörelse",
+        "Tagg: Nyårsafton"
+      ],
+      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+      "sv": {
+        "title": "Fyrverkeritårta sprängd vid flerfamiljshus i Göteborg",
+        "summary": "Polisens kväll: 30 larm om bara fyrverkerier.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Firework cake blown up outside apartment block in Göteborg",
+        "summary": "Police's evening: 30 alarms about only fireworks."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T22:15:46+01:00"
+      }
+    },
     {
       "id": "6de0275213d7",
       "schema_version": 1,
@@ -5458,33 +5492,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T16:45:51+01:00"
-      }
-    },
-    {
-      "id": "bdb47b5447db",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/vkOdLp/pojke-dod-i-villabranden-i-marks-kommun",
-      "guid": "https://www.aftonbladet.se/nyheter/a/vkOdLp/pojke-dod-i-villabranden-i-marks-kommun?utm_medium=rss",
-      "published_at": "2026-12-22T16:27:48+01:00",
-      "fetched_at": "2026-12-22T16:30:53+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/48e39fc2-5915-3899-bb83-6af46771a1a7?format=auto&s=0c917873e1bb4f3d8e33f1585b182c4005986997&w=1000",
-      "sv": {
-        "title": "Pojke död i villabranden i Marks kommun",
-        "summary": "En pojke i tioårsåldern dog i den kraftiga villabranden i Marks kommun för drygt en vecka…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Boy dies in house fire in Mark Municipality",
-        "summary": "A boy in his early teens died in the severe house fire in Mark Municipality just over a week ago…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T16:31:00+01:00"
       }
     }
   ]
