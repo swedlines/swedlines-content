@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T00:15:50+01:00",
+  "generated_at": "2026-12-28T02:45:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0bd9504bd833",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/dodade-tre-manader-gammalt-spadbarn",
+      "guid": "https://www.expressen.se/nyheter/varlden/dodade-tre-manader-gammalt-spadbarn/",
+      "published_at": "2026-12-28T02:37:31+01:00",
+      "fetched_at": "2026-12-28T02:45:45+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Dödade tre månader gammalt spädbarn",
+        "summary": "22-åriga Janayizha Jones misstänks ha dödat en tre månader gammal bebis. Motivet uppges vara att barnets mamma var på dejt med Jones pojkvän.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Killed three-month-old baby",
+        "summary": "22-year-old Janayizha Jones is suspected of having killed a three-month-old baby. The motive is reportedly that the baby's mother was on a date with Jones's boyfriend."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T02:45:49+01:00"
+      }
+    },
     {
       "id": "58f8f415d3d3",
       "schema_version": 1,
@@ -5367,35 +5393,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T21:01:02+01:00"
-      }
-    },
-    {
-      "id": "142247eb03ce",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/a4nQ1kfOGwZD92lqK37Wr/josef-kiani-om-mordfoersoeket-jag-har-inga-fiender",
-      "guid": "a4nQ1kfOGwZD92lqK37Wr",
-      "published_at": "2026-12-22T20:32:08+01:00",
-      "fetched_at": "2026-12-22T20:45:41+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Josef Kiani om mordförsöket: ”Jag har inga fiender”",
-        "summary": "Under måndagen rapporterade TV4 Nyheterna om en iransk regimkritiker som besköts i sitt hem i Upplands-Bro häromdagen. Mannen, som tidigare berättat anonymt om händelsen för TV4 Nyheterna, heter Josef Kiani. Nu väljer han att träda fram med namn.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Josef Kiani on the attempted murder: \"I have no enemies\"",
-        "summary": "On Monday, TV4 Nyheterna reported that an Iranian regime critic was shot at in his home in Upplands-Bro the other day. The man, who had previously spoken anonymously about the incident to TV4 Nyheterna, is named Josef Kiani. He now chooses to come forward by name."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T20:45:46+01:00"
       }
     }
   ]
