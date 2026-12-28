@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-28T17:01:04+01:00",
+  "generated_at": "2026-12-28T17:15:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "17890a66748d",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/tva-bilar-i-krock-i-malmo-flera-skadade",
+      "guid": "5850d29d-ca49-4c31-bd71-6699279c4997",
+      "published_at": "2026-12-28T17:12:47+01:00",
+      "fetched_at": "2026-12-28T17:15:46+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/a5cc990d-bbd6-4351-b686-1916d9d51a6c.jpeg?width=600",
+      "sv": {
+        "title": "Två bilar i krock i Malmö – flera skadade",
+        "summary": "Två personbilar har krockat på Söderkulla i korsningen mellan Munkhättegatan och Tornfalksgatan.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Two cars collide in Malmö – several injured",
+        "summary": "Two passenger cars have collided at Söderkulla, at the intersection of Munkhättegatan and Tornfalksgatan."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T17:15:50+01:00"
+      }
+    },
     {
       "id": "9266e8c31513",
       "schema_version": 1,
@@ -80,6 +107,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T16:30:58+01:00"
+      }
+    },
+    {
+      "id": "b3045d4b3d9b",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/jamtland/liftvajer-lossnade-i-harjedalen-man-till-sjukhus-med-hjarnblodning",
+      "guid": "https://www.svt.se/nyheter/lokalt/jamtland/liftvajer-lossnade-i-harjedalen-man-till-sjukhus-med-hjarnblodning",
+      "published_at": "2026-12-28T16:14:34+01:00",
+      "fetched_at": "2026-12-28T17:15:41+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Liftvajer lossnade i Härjedalen – man till sjukhus med hjärnblödning",
+        "summary": "På julaftonen polisanmäldes Tännäskrökets liftanläggning efter att en vajer till en släplift ramlat ner. En man i 40-årsåldern fick den på sig och fördes med ambulanshelikopter till sjukhus.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Ski lift cable came loose in Härjedalen – man taken to hospital with brain haemorrhage",
+        "summary": "On Christmas Eve, the police were notified about the Tännäskröken lift facility after a cable to a drag lift fell down. A man in his 40s was struck by it and was taken to hospital by air ambulance."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T17:15:50+01:00"
       }
     },
     {
@@ -5429,61 +5482,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T13:45:46+01:00"
-      }
-    },
-    {
-      "id": "5aad45b83f8d",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1w3WjsRX4SCgzJyuLlFl7g/regeringen-foerlaenger-ivf-satsningen-syskonfoersoek-utreds",
-      "guid": "1w3WjsRX4SCgzJyuLlFl7g",
-      "published_at": "2026-12-22T12:58:30+01:00",
-      "fetched_at": "2026-12-22T13:01:13+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Regeringen förlänger IVF-satsningen – syskonförsök utreds",
-        "summary": "I våras avsatte Tidöregeringen 327 miljoner kronor i vårändringsbudgeten, för att dubbla antalet offentligt finansierade IVF-försök, från tre till sex. Det innebär att ofrivilligt barnlösa par får fler chanser att bli gravid utan att själva behöva bekosta behandlingen.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Government extends IVF investment – sibling trials under review",
-        "summary": "Earlier this spring, the Tidö government set aside SEK 327 million in the spring amending budget to double the number of publicly funded IVF attempts, from three to six. This means involuntarily childless couples get more chances to become pregnant without having to pay for the treatment themselves."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T13:01:18+01:00"
-      }
-    },
-    {
-      "id": "1afdfb06ea5d",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/sjukhusen-rustar-infor-smitto-smocka-over-jul",
-      "guid": "https://www.expressen.se/nyheter/sverige/sjukhusen-rustar-infor-smitto-smocka-over-jul/",
-      "published_at": "2026-12-22T12:34:13+01:00",
-      "fetched_at": "2026-12-22T12:45:44+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Sjukhusen rustar inför smitto-smocka över jul",
-        "summary": "Trippelsmällen av smittor får sjukhusen att agera. Flera har gått upp i stabsläge – och andra rustar inför de kommande långhelgerna. – Det är ett ansträngt läge just nu, säger Fredrik Sund, läkare i på Akademiska sjukhuset i Uppsala.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Hospitals prepare for infection surge over Christmas",
-        "summary": "The triple wave of infections is prompting hospitals to act. Several have moved to crisis-staff mode, and others are preparing for the coming long weekends. – The situation is strained right now, says Fredrik Sund, physician at Akademiska sjukhuset in Uppsala."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T12:45:58+01:00"
       }
     }
   ]
