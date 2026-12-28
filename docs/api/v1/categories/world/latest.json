@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T03:30:51+01:00",
+  "generated_at": "2026-12-28T03:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c54ad0bb24cd",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9371966",
+      "guid": "rss:sr.se/article/9371966",
+      "published_at": "2026-12-28T03:40:00+01:00",
+      "fetched_at": "2026-12-28T03:45:39+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Uppgifter: Ukraina har attackerat rysk vapenfabrik",
+        "summary": "Ukraina ska ha attackerat en vapenfabrik i provinsen Smolensk i Ryssland, rapporterar The Kyiv Independent, som hänvisar till ukrainska övervakningskanalen Exile Nova. En stor brand uppges ha brutit ut på platsen. Fabriken tillverkar bland annat drönare och robotar.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Reports: Ukraine has attacked Russian weapons factory",
+        "summary": "Ukraine reportedly attacked a weapons factory in the Smolensk province of Russia, The Kyiv Independent reports, citing the Ukrainian monitoring channel Exile Nova. A large fire is reported to have broken out at the site. The factory manufactures, among other things, drones and missiles."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T03:45:46+01:00"
+      }
+    },
     {
       "id": "9bba53ad29a5",
       "schema_version": 1,
@@ -5300,33 +5326,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T05:15:38+01:00"
-      }
-    },
-    {
-      "id": "00f18cad0a84",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/53ngE6/iran-australiska-flottan-en-terrororganisation",
-      "guid": "https://www.aftonbladet.se/nyheter/a/53ngE6/iran-australiska-flottan-en-terrororganisation?utm_medium=rss",
-      "published_at": "2026-12-26T04:10:57+01:00",
-      "fetched_at": "2026-12-26T04:15:46+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/7853b0b6-323c-3978-b542-7150552e8fef?format=auto&s=f949e295da7a1e21692bfde950cb7dbde4653848&w=1000",
-      "sv": {
-        "title": "Iran: Australiska flottan en terrororganisation",
-        "summary": "Iran klassar från och med nu den australiska flottan som en terroristorganisation, rapporterar The…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Iran: Australian navy a terrorist organisation",
-        "summary": "Iran is from now on classifying the Australian navy as a terrorist organisation, reports The…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T04:15:50+01:00"
       }
     }
   ]

@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T03:30:51+01:00",
+  "generated_at": "2026-12-28T03:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c54ad0bb24cd",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9371966",
+      "guid": "rss:sr.se/article/9371966",
+      "published_at": "2026-12-28T03:40:00+01:00",
+      "fetched_at": "2026-12-28T03:45:39+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Uppgifter: Ukraina har attackerat rysk vapenfabrik",
+        "summary": "Ukraina ska ha attackerat en vapenfabrik i provinsen Smolensk i Ryssland, rapporterar The Kyiv Independent, som hänvisar till ukrainska övervakningskanalen Exile Nova. En stor brand uppges ha brutit ut på platsen. Fabriken tillverkar bland annat drönare och robotar.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Reports: Ukraine has attacked Russian weapons factory",
+        "summary": "Ukraine reportedly attacked a weapons factory in the Smolensk province of Russia, The Kyiv Independent reports, citing the Ukrainian monitoring channel Exile Nova. A large fire is reported to have broken out at the site. The factory manufactures, among other things, drones and missiles."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T03:45:46+01:00"
+      }
+    },
     {
       "id": "9bba53ad29a5",
       "schema_version": 1,
@@ -5463,33 +5489,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-27T10:30:58+01:00"
-      }
-    },
-    {
-      "id": "81f850ba7700",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/tva-doda-efter-villaskjutning-i-stockholm",
-      "guid": "06cf5b12-586e-4839-b9d5-c56399c6c1c7",
-      "published_at": "2026-12-27T10:14:54+01:00",
-      "fetched_at": "2026-12-27T10:15:50+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/ea138f92-6855-49cf-83f3-014ef3e581d8.jpg?width=600",
-      "sv": {
-        "title": "Två anhållna efter dubbelmord i villaområde",
-        "summary": "Två personer har skjutits ihjäl i villaområdet i Tallkrogen i södra Stockholm under natten mot söndag. Under nattens polisinsats har två personer gripits. – De är misstänkta för mord och anhållna av åklagare, säger polisens presstalesperson Ola Österling.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Two detained after double murder in villa area",
-        "summary": "Two people were shot dead in the villa area of Tallkrogen in southern Stockholm during the night to Sunday. During the police operation overnight, two people were arrested. – They are suspected of murder and have been detained by a prosecutor, says police press spokesperson Ola Österling."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-27T10:15:52+01:00"
       }
     }
   ]
