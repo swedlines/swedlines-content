@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-28T05:15:46+01:00",
+  "generated_at": "2026-12-28T05:30:56+01:00",
   "count": 11,
   "stories": [
     {
       "id": "249ef922fe81",
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "aftonbladet",
         "svd",
         "sydsvenskan",
         "svt",
         "sr",
-        "dn"
+        "dn",
+        "expressen"
       ],
       "first_published_at": "2026-12-27T21:19:20+01:00",
-      "last_published_at": "2026-12-27T23:22:13+01:00",
+      "last_published_at": "2026-12-28T05:27:20+01:00",
       "lead": {
         "id": "249ef922fe81",
         "schema_version": 1,
@@ -42,6 +43,18 @@
         }
       },
       "items": [
+        {
+          "id": "38a64606eddf",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/myndighet-saicic-vinnare-i-serbien",
+          "published_at": "2026-12-28T05:27:20+01:00",
+          "sv": {
+            "title": "Myndighet: Saicic vinnare i Serbien"
+          },
+          "en": {
+            "title": "Authority: Saicic wins in Serbia"
+          }
+        },
         {
           "id": "a625cb702ea3",
           "source": "dn",
@@ -626,6 +639,68 @@
       ]
     },
     {
+      "id": "07a3ca9610bf",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-27T18:02:40+01:00",
+      "last_published_at": "2026-12-28T05:10:38+01:00",
+      "lead": {
+        "id": "07a3ca9610bf",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/R1y7RW/grannarnas-erbjudande-medla-mellan-usa-och-kuba",
+        "guid": "https://www.aftonbladet.se/nyheter/a/R1y7RW/grannarnas-erbjudande-medla-mellan-usa-och-kuba?utm_medium=rss",
+        "published_at": "2026-12-27T18:02:40+01:00",
+        "fetched_at": "2026-12-27T18:15:36+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Grannarnas erbjudande: Medla mellan USA och Kuba",
+          "summary": "Länder och regioner i Karibien erbjuder sig att medla mellan USA och Kuba.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Neighbours offer to mediate between the US and Cuba",
+          "summary": "Countries and regions in the Caribbean offer to mediate between the US and Cuba."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-27T18:15:40+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4296dc5f48ee",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/grannarnas-erbjudande-medla-mellan-usa-och-kuba",
+          "published_at": "2026-12-28T05:10:38+01:00",
+          "sv": {
+            "title": "Grannarnas erbjudande: Medla mellan USA och Kuba"
+          },
+          "en": {
+            "title": "Neighbours offer to mediate between USA and Cuba"
+          }
+        },
+        {
+          "id": "07a3ca9610bf",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R1y7RW/grannarnas-erbjudande-medla-mellan-usa-och-kuba",
+          "published_at": "2026-12-27T18:02:40+01:00",
+          "sv": {
+            "title": "Grannarnas erbjudande: Medla mellan USA och Kuba"
+          },
+          "en": {
+            "title": "Neighbours offer to mediate between the US and Cuba"
+          }
+        }
+      ]
+    },
+    {
       "id": "482ec20accbf",
       "source_count": 2,
       "sources": [
@@ -879,80 +954,6 @@
           },
           "en": {
             "title": "Alarm over loud bang in Tensta"
-          }
-        }
-      ]
-    },
-    {
-      "id": "75b11050e956",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "gp"
-      ],
-      "first_published_at": "2026-12-27T14:44:41+01:00",
-      "last_published_at": "2026-12-27T17:17:45+01:00",
-      "lead": {
-        "id": "75b11050e956",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=84ca2db7-159e-4665-a41a-3905df4823a2",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=84ca2db7-159e-4665-a41a-3905df4823a2",
-        "published_at": "2026-12-27T14:44:41+01:00",
-        "fetched_at": "2026-12-27T15:00:59+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Grov skadegörelse mot kyrka – fönster krossade",
-          "summary": "Grov skadegörelse mot kyrka • Alla fönster krossade",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Gross vandalism against church – windows smashed",
-          "summary": "Gross vandalism against church • All windows smashed"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-27T15:01:04+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "fc3b1316d215",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/brittmaris-foraldrars-gravplats-skadades-pa-tuve-kyrkogard.73b3fb15-34c8-54d4-b38d-e10cff6411f9",
-          "published_at": "2026-12-27T17:17:45+01:00",
-          "sv": {
-            "title": "Brittmaris föräldrars grav skadades i Göteborg: ”Hur kan man göra så?”"
-          },
-          "en": {
-            "title": "Brittmari's parents' grave damaged in Göteborg: \"How can anyone do that?\""
-          }
-        },
-        {
-          "id": "872e3d830b42",
-          "source": "gp",
-          "url": "https://www.gp.se/nyheter/goteborg/tuve-kyrka-vandaliserad-50-tal-gravar-utsatta.41f62b26-7f52-585a-8a2e-014cd394b128",
-          "published_at": "2026-12-27T15:22:41+01:00",
-          "sv": {
-            "title": "Tuve kyrka i Göteborg vandaliserad – 50-tal gravar utsatta"
-          },
-          "en": {
-            "title": "Tuve church in Göteborg vandalised – around 50 graves damaged"
-          }
-        },
-        {
-          "id": "75b11050e956",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=84ca2db7-159e-4665-a41a-3905df4823a2",
-          "published_at": "2026-12-27T14:44:41+01:00",
-          "sv": {
-            "title": "Grov skadegörelse mot kyrka – fönster krossade"
-          },
-          "en": {
-            "title": "Gross vandalism against church – windows smashed"
           }
         }
       ]
