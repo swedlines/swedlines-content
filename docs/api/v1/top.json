@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T06:01:07+01:00",
-  "count": 12,
+  "generated_at": "2026-12-28T06:15:50+01:00",
+  "count": 13,
   "stories": [
     {
       "id": "249ef922fe81",
@@ -659,6 +659,68 @@
           },
           "en": {
             "title": "Reports: Russia hacked GPS on 2,000 flights"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0bcd718d222c",
+      "source_count": 2,
+      "sources": [
+        "di",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-28T05:22:51+01:00",
+      "last_published_at": "2026-12-28T06:04:55+01:00",
+      "lead": {
+        "id": "0bcd718d222c",
+        "schema_version": 1,
+        "source": "di",
+        "url": "https://www.di.se/live/megaspeed-atalas-i-singapore",
+        "guid": "cc732465-4075-40eb-a33a-ca5acfe41695",
+        "published_at": "2026-12-28T05:22:51+01:00",
+        "fetched_at": "2026-12-28T05:30:49+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Megaspeed åtalas i Singapore",
+          "summary": "Åklagare i Singapore har under måndagen väckt åtal mot bolaget Megaspeed, vars tidigare vd bland annat anklagats för att vara en kinesisk spion.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Megaspeed charged in Singapore",
+          "summary": "Prosecutors in Singapore on Monday brought charges against the company Megaspeed, whose former CEO has among other things been accused of being a Chinese spy."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-28T05:30:53+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9f20bbb5bbd1",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/tech/megaspeed-atalas-i-singapore",
+          "published_at": "2026-12-28T06:04:55+01:00",
+          "sv": {
+            "title": "Megaspeed åtalas i Singapore"
+          },
+          "en": {
+            "title": "Megaspeed charged in Singapore"
+          }
+        },
+        {
+          "id": "0bcd718d222c",
+          "source": "di",
+          "url": "https://www.di.se/live/megaspeed-atalas-i-singapore",
+          "published_at": "2026-12-28T05:22:51+01:00",
+          "sv": {
+            "title": "Megaspeed åtalas i Singapore"
+          },
+          "en": {
+            "title": "Megaspeed charged in Singapore"
           }
         }
       ]
