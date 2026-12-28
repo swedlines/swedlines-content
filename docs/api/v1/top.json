@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:01:12+01:00",
+  "generated_at": "2026-12-28T22:45:43+01:00",
   "count": 26,
   "stories": [
     {
@@ -2383,6 +2383,82 @@
       ]
     },
     {
+      "id": "a1801193fcca",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "tv4",
+        "dn"
+      ],
+      "first_published_at": "2026-12-28T16:09:40+01:00",
+      "last_published_at": "2026-12-28T22:33:39+01:00",
+      "lead": {
+        "id": "a1801193fcca",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/kM3oRA/putin-rysk-robot-i-finland-var-ett-misstag",
+        "guid": "https://www.aftonbladet.se/nyheter/a/kM3oRA/putin-rysk-robot-i-finland-var-ett-misstag?utm_medium=rss",
+        "published_at": "2026-12-28T16:09:40+01:00",
+        "fetched_at": "2026-12-28T20:16:02+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/6f9b992f-83ff-383e-9a1f-7fce132d4dd1?format=auto&s=eadbc835f78f53ee118aeadf49c194cb1cfe4c53&w=1000",
+        "sv": {
+          "title": "Putin: ”Rysk robot i Finland var ett misstag”",
+          "summary": "”Tekniskt fel”, enligt Stubb",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Putin: \"Russian drone in Finland was a mistake\"",
+          "summary": "\"Technical fault\", according to Stubb"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-28T20:16:09+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "21cb417f8fee",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/anna-lena-lauren-putin-vill-inte-ha-nagon-eskalering-med-finland",
+          "published_at": "2026-12-28T22:33:39+01:00",
+          "sv": {
+            "title": "Anna-Lena Laurén: Putin vill inte ha någon eskalering med Finland"
+          },
+          "en": {
+            "title": "Anna-Lena Laurén: Putin does not want escalation with Finland"
+          }
+        },
+        {
+          "id": "5304b9a75321",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/2N2UM3atr7eP5rR2Z3OsJE/ska-vi-tro-pa-att-det-var-ett-misstag",
+          "published_at": "2026-12-28T20:50:35+01:00",
+          "sv": {
+            "title": "Ska vi tro på att det var ett ”misstag”?"
+          },
+          "en": {
+            "title": "Should we believe it was a \"mistake\"?"
+          }
+        },
+        {
+          "id": "a1801193fcca",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kM3oRA/putin-rysk-robot-i-finland-var-ett-misstag",
+          "published_at": "2026-12-28T16:09:40+01:00",
+          "sv": {
+            "title": "Putin: ”Rysk robot i Finland var ett misstag”"
+          },
+          "en": {
+            "title": "Putin: \"Russian drone in Finland was a mistake\""
+          }
+        }
+      ]
+    },
+    {
       "id": "b94a46c35187",
       "source_count": 3,
       "sources": [
@@ -2739,69 +2815,6 @@
           },
           "en": {
             "title": "USA attacks Cuba after months of rising tensions"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a1801193fcca",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-28T16:09:40+01:00",
-      "last_published_at": "2026-12-28T20:50:35+01:00",
-      "lead": {
-        "id": "a1801193fcca",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/kM3oRA/putin-rysk-robot-i-finland-var-ett-misstag",
-        "guid": "https://www.aftonbladet.se/nyheter/a/kM3oRA/putin-rysk-robot-i-finland-var-ett-misstag?utm_medium=rss",
-        "published_at": "2026-12-28T16:09:40+01:00",
-        "fetched_at": "2026-12-28T20:16:02+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/6f9b992f-83ff-383e-9a1f-7fce132d4dd1?format=auto&s=eadbc835f78f53ee118aeadf49c194cb1cfe4c53&w=1000",
-        "sv": {
-          "title": "Putin: ”Rysk robot i Finland var ett misstag”",
-          "summary": "”Tekniskt fel”, enligt Stubb",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Putin: \"Russian drone in Finland was a mistake\"",
-          "summary": "\"Technical fault\", according to Stubb"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-28T20:16:09+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5304b9a75321",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/2N2UM3atr7eP5rR2Z3OsJE/ska-vi-tro-pa-att-det-var-ett-misstag",
-          "published_at": "2026-12-28T20:50:35+01:00",
-          "sv": {
-            "title": "Ska vi tro på att det var ett ”misstag”?"
-          },
-          "en": {
-            "title": "Should we believe it was a \"mistake\"?"
-          }
-        },
-        {
-          "id": "a1801193fcca",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/kM3oRA/putin-rysk-robot-i-finland-var-ett-misstag",
-          "published_at": "2026-12-28T16:09:40+01:00",
-          "sv": {
-            "title": "Putin: ”Rysk robot i Finland var ett misstag”"
-          },
-          "en": {
-            "title": "Putin: \"Russian drone in Finland was a mistake\""
           }
         }
       ]
