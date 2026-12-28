@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:31:02+01:00",
-  "count": 16,
+  "generated_at": "2026-12-28T15:46:05+01:00",
+  "count": 17,
   "stories": [
     {
       "id": "4b013c01b354",
@@ -1115,7 +1115,7 @@
         "aftonbladet"
       ],
       "first_published_at": "2026-12-28T07:18:26+01:00",
-      "last_published_at": "2026-12-28T15:23:56+01:00",
+      "last_published_at": "2026-12-28T15:37:00+01:00",
       "lead": {
         "id": "59497be3c771",
         "schema_version": 1,
@@ -1143,6 +1143,18 @@
         }
       },
       "items": [
+        {
+          "id": "b7c05697ec82",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9372262",
+          "published_at": "2026-12-28T15:37:00+01:00",
+          "sv": {
+            "title": "Uppgifter: Sonen var måltavla för mordet i Tallkrogen"
+          },
+          "en": {
+            "title": "Reports: Son was target of the murder in Tallkrogen"
+          }
+        },
         {
           "id": "c4e555db003f",
           "source": "svd",
@@ -1596,6 +1608,69 @@
           },
           "en": {
             "title": "Kristersson's words on the fatal shooting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b752a2998c48",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "svd"
+      ],
+      "first_published_at": "2026-12-28T13:34:23+01:00",
+      "last_published_at": "2026-12-28T15:43:05+01:00",
+      "lead": {
+        "id": "b752a2998c48",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/varlden/professor-usa-s-attack-utan-tvekan-olaglig",
+        "guid": "9fb0a56d-0b4b-47f5-93e0-8cc1b6f84c0a",
+        "published_at": "2026-12-28T13:34:23+01:00",
+        "fetched_at": "2026-12-28T13:45:41+01:00",
+        "category": "world",
+        "image_url": "https://static.bonniernews.se/ba/a92bada2-997d-440c-8270-4ad171a92363.jpeg?width=600",
+        "sv": {
+          "title": "Lundaprofessor: ”USA:s attack utan tvekan olaglig”",
+          "summary": "Donald Trumps attack mot Kuba är utan tvekan ett brott mot folkrätten. Det säger Valentin Jeutner, professor i internationell rätt vid Lunds universitet.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Lund professor: \"USA's attack is undoubtedly illegal\"",
+          "summary": "Donald Trump's attack on Cuba is undoubtedly a violation of international law. So says Valentin Jeutner, professor of international law at Lund University."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-28T13:45:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "4c1778743436",
+          "source": "svd",
+          "url": "https://www.svd.se/a/M51exK/usa-s-attack-pa-kuba-ar-ett-svaghetstecken",
+          "published_at": "2026-12-28T15:43:05+01:00",
+          "sv": {
+            "title": "USA:s attack är ett svaghetstecken"
+          },
+          "en": {
+            "title": "US attack is a sign of weakness"
+          }
+        },
+        {
+          "id": "b752a2998c48",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/professor-usa-s-attack-utan-tvekan-olaglig",
+          "published_at": "2026-12-28T13:34:23+01:00",
+          "sv": {
+            "title": "Lundaprofessor: ”USA:s attack utan tvekan olaglig”"
+          },
+          "en": {
+            "title": "Lund professor: \"USA's attack is undoubtedly illegal\""
           }
         }
       ]
