@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T07:45:52+01:00",
+  "generated_at": "2026-12-28T08:16:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6b9ea0cee570",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9372010",
+      "guid": "rss:sr.se/article/9372010",
+      "published_at": "2026-12-28T08:11:00+01:00",
+      "fetched_at": "2026-12-28T08:15:55+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trump: Vi ha attackerat Kuba",
+        "summary": "Enligt USA:s president Donald Trump har landets militär utfört en attack mot Kuba. Texten uppdateras.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump: We have attacked Cuba",
+        "summary": "According to US President Donald Trump, the country's military has carried out an attack on Cuba. The text is being updated."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-28T08:16:01+01:00"
+      }
+    },
     {
       "id": "4b78b11ec363",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-20T06:01:04+01:00"
-      }
-    },
-    {
-      "id": "e0408e0adc2a",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9368715",
-      "guid": "rss:sr.se/article/9368715",
-      "published_at": "2026-12-20T05:12:00+01:00",
-      "fetched_at": "2026-12-20T05:15:55+01:00",
-      "category": "world",
-      "sv": {
-        "title": "JD Vance buades ut av konservativa under tal",
-        "summary": "Amerikanska vicepresidenten JD Vance buades ut av delar av publiken när han höll tal för unga konservativa på organisationen Turning Point USA:s årliga konferens i Phoenix.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "JD Vance booed by conservatives during speech",
-        "summary": "US Vice President JD Vance was booed by parts of the audience when he gave a speech to young conservatives at Turning Point USA's annual conference in Phoenix."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-20T05:16:03+01:00"
       }
     }
   ]

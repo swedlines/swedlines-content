@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T08:01:22+01:00",
-  "count": 15,
+  "generated_at": "2026-12-28T08:16:03+01:00",
+  "count": 16,
   "stories": [
     {
       "id": "249ef922fe81",
@@ -548,6 +548,94 @@
       ]
     },
     {
+      "id": "6b9ea0cee570",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "expressen",
+        "svd",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-28T08:11:00+01:00",
+      "last_published_at": "2026-12-28T08:15:04+01:00",
+      "lead": {
+        "id": "6b9ea0cee570",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9372010",
+        "guid": "rss:sr.se/article/9372010",
+        "published_at": "2026-12-28T08:11:00+01:00",
+        "fetched_at": "2026-12-28T08:15:55+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Trump: Vi ha attackerat Kuba",
+          "summary": "Enligt USA:s president Donald Trump har landets militär utfört en attack mot Kuba. Texten uppdateras.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trump: We have attacked Cuba",
+          "summary": "According to US President Donald Trump, the country's military has carried out an attack on Cuba. The text is being updated."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-28T08:16:01+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c4aa043ec260",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/usa-har-attackerat-kuba",
+          "published_at": "2026-12-28T08:15:04+01:00",
+          "sv": {
+            "title": "USA har attackerat Kuba"
+          },
+          "en": {
+            "title": "USA has attacked Cuba"
+          }
+        },
+        {
+          "id": "a066af5dbf5b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81579",
+          "published_at": "2026-12-28T08:12:32+01:00",
+          "sv": {
+            "title": "Trump: USA har attackerat Kuba"
+          },
+          "en": {
+            "title": "Trump: USA has attacked Cuba"
+          }
+        },
+        {
+          "id": "181288acb692",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1c0243a1-210e-4adf-8ac2-0e8d1850f960",
+          "published_at": "2026-12-28T08:12:32+01:00",
+          "sv": {
+            "title": "USA attackerar Kuba"
+          },
+          "en": {
+            "title": "USA attacks Cuba"
+          }
+        },
+        {
+          "id": "6b9ea0cee570",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9372010",
+          "published_at": "2026-12-28T08:11:00+01:00",
+          "sv": {
+            "title": "Trump: Vi ha attackerat Kuba"
+          },
+          "en": {
+            "title": "Trump: We have attacked Cuba"
+          }
+        }
+      ]
+    },
+    {
       "id": "4f7ae8df2b02",
       "source_count": 4,
       "sources": [
@@ -734,7 +822,7 @@
         "sydsvenskan"
       ],
       "first_published_at": "2026-12-28T07:18:26+01:00",
-      "last_published_at": "2026-12-28T07:43:54+01:00",
+      "last_published_at": "2026-12-28T08:08:09+01:00",
       "lead": {
         "id": "59497be3c771",
         "schema_version": 1,
@@ -762,6 +850,18 @@
         }
       },
       "items": [
+        {
+          "id": "f9c4bfb4db3f",
+          "source": "svd",
+          "url": "https://www.svd.se/a/bkzPPq/tredje-person-anhallen-efter-dubbelmord",
+          "published_at": "2026-12-28T08:08:09+01:00",
+          "sv": {
+            "title": "Tredje person anhållen efter dubbelmord"
+          },
+          "en": {
+            "title": "Third person detained after double murder"
+          }
+        },
         {
           "id": "819bca1f6b4b",
           "source": "sydsvenskan",
