@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-29T14:01:11+01:00",
+  "generated_at": "2026-12-29T14:16:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "863ef3888b79",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=14bbbd22-fa47-4a11-aa98-d1e074343f8e",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=14bbbd22-fa47-4a11-aa98-d1e074343f8e",
+      "published_at": "2026-12-29T14:00:09+01:00",
+      "fetched_at": "2026-12-29T14:15:55+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Oppositionsledare gripen",
+        "summary": "Bortförd från sitt hem på Kuba",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Opposition leader arrested",
+        "summary": "Taken from his home in Cuba"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T14:15:59+01:00"
+      }
+    },
     {
       "id": "743d73709845",
       "schema_version": 1,
@@ -5354,40 +5380,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T08:30:58+01:00"
-      }
-    },
-    {
-      "id": "5633bfd005ce",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/varlden/usa-har-attackerat-kuba.f58ca321-03dd-5061-aaa4-ef2b6520ef2e",
-      "guid": "f58ca321-03dd-5061-aaa4-ef2b6520ef2e",
-      "published_at": "2026-12-28T08:15:14+01:00",
-      "fetched_at": "2026-12-28T08:45:45+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Världen",
-        "Tagg: Donald Trump",
-        "Tagg: Havanna",
-        "Tagg: Kuba",
-        "Tagg: USA"
-      ],
-      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
-      "sv": {
-        "title": "Trump: USA har attackerat Kuba",
-        "summary": "Uppger att landet attackerat Havanna.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trump: USA has attacked Cuba",
-        "summary": "States that the country attacked Havana."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T08:45:49+01:00"
       }
     }
   ]
