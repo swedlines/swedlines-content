@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-29T13:15:48+01:00",
+  "generated_at": "2026-12-29T16:16:07+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9c990e4d1b58",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/sverige/ovanligt-vaderfenomen-himlen-skimrar-av-farg",
+      "guid": "https://www.dn.se/sverige/ovanligt-vaderfenomen-himlen-skimrar-av-farg/",
+      "published_at": "2026-12-29T16:04:54+01:00",
+      "fetched_at": "2026-12-29T16:15:48+01:00",
+      "category": "weather",
+      "image_url": "https://static.bonniernews.se/ba/44341bdd-bd39-4f08-9e62-ac1709832ffe.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Ovanligt väderfenomen – himlen skimrar av färg",
+        "summary": "Ett ovanligt väderfenomen har fått himlen att skimra av färg i delar av södra Sverige. Karin Wilén är en av dem som fick se det. – Jag var ute på gården, och så lyfte jag blicken, säger hon.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Unusual weather phenomenon – sky shimmers with color",
+        "summary": "An unusual weather phenomenon has made the sky shimmer with color in parts of southern Sweden. Karin Wilén is one of those who saw it. – I was out in the yard, and then I looked up, she says."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T16:16:01+01:00"
+      }
+    },
     {
       "id": "09024c8ff629",
       "schema_version": 1,
@@ -5396,35 +5423,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-22T15:15:59+01:00"
-      }
-    },
-    {
-      "id": "0b58babb70ec",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/V3O0LlTlOFOXa9qcDm2HO/risk-foer-trafikkaos-det-kan-bli-riktigt-obehagligt",
-      "guid": "V3O0LlTlOFOXa9qcDm2HO",
-      "published_at": "2026-11-22T11:02:31+01:00",
-      "fetched_at": "2026-11-22T11:15:45+01:00",
-      "category": "weather",
-      "feed_categories": [
-        "Inrikes"
-      ],
-      "sv": {
-        "title": "Risk för trafikkaos: ”Det kan bli riktigt obehagligt”",
-        "summary": "Varningen gäller från söndagen den 22 november klockan 15.00 till måndagen den 23 november klockan 12.00. – De här snöbyarna fortsätter hela vägen tills på onsdag då det upphör så det kan komma stora mängder i vissa stråk men det är stora variationer, en del får inget alls och en del får flera…",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Risk of traffic chaos: \"It could become really unpleasant\"",
-        "summary": "The warning applies from Sunday 22 November at 15.00 to Monday 23 November at 12.00. – These snow showers will continue all the way until Wednesday, when they stop, so large amounts may fall in some areas, but there are big variations, some will get nothing at all and some will get several…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-22T11:15:52+01:00"
       }
     }
   ]
