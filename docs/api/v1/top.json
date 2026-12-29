@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:31:21+01:00",
+  "generated_at": "2026-12-29T06:45:58+01:00",
   "count": 20,
   "stories": [
     {
@@ -932,6 +932,94 @@
       ]
     },
     {
+      "id": "299a2358f1e7",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-29T06:23:32+01:00",
+      "last_published_at": "2026-12-29T06:35:50+01:00",
+      "lead": {
+        "id": "299a2358f1e7",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/z0rp5v/dousa-lovar-lag-invandring-vi-star-nara-sd",
+        "guid": "https://www.aftonbladet.se/nyheter/a/z0rp5v/dousa-lovar-lag-invandring-vi-star-nara-sd?utm_medium=rss",
+        "published_at": "2026-12-29T06:23:32+01:00",
+        "fetched_at": "2026-12-29T06:30:56+01:00",
+        "category": "politics",
+        "sv": {
+          "title": "Dousa lovar låg invandring: ”Vi står nära SD”",
+          "summary": "Den nya migrationsministern Benjamin Dousa (M) lovar en stram och låg asylinvandring de kommande…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Dousa promises low immigration: “We are close to SD”",
+          "summary": "The new migration minister Benjamin Dousa (M) promises strict and low asylum immigration over the coming…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-29T06:31:16+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "deca3b955a5c",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/politik/dousa-lovar-lag-invandring-vi-star-nara-sd",
+          "published_at": "2026-12-29T06:35:50+01:00",
+          "sv": {
+            "title": "Dousa lovar låg invandring: ”Vi står nära SD”"
+          },
+          "en": {
+            "title": "Dousa promises low immigration: “We are close to the Sweden Democrats”"
+          }
+        },
+        {
+          "id": "60dc8bc7970e",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sverige/dousa-lovar-lag-invandring-vi-star-nara-sd",
+          "published_at": "2026-12-29T06:24:08+01:00",
+          "sv": {
+            "title": "Dousa lovar låg invandring: ”Vi står nära SD”"
+          },
+          "en": {
+            "title": "Dousa promises low immigration: “We are close to SD”"
+          }
+        },
+        {
+          "id": "6ed4bdcd1fdd",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wd8l6M/dousa-lovar-lag-invandring-vi-star-nara-sd",
+          "published_at": "2026-12-29T06:23:33+01:00",
+          "sv": {
+            "title": "Dousa lovar låg invandring: ”Vi står nära SD”"
+          },
+          "en": {
+            "title": "Dousa promises low immigration: “We are close to SD”"
+          }
+        },
+        {
+          "id": "299a2358f1e7",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/z0rp5v/dousa-lovar-lag-invandring-vi-star-nara-sd",
+          "published_at": "2026-12-29T06:23:32+01:00",
+          "sv": {
+            "title": "Dousa lovar låg invandring: ”Vi står nära SD”"
+          },
+          "en": {
+            "title": "Dousa promises low immigration: “We are close to SD”"
+          }
+        }
+      ]
+    },
+    {
       "id": "ae427eee9074",
       "source_count": 4,
       "sources": [
@@ -1429,81 +1517,6 @@
           },
           "en": {
             "title": "Tesla's self-driving clearance in Sweden"
-          }
-        }
-      ]
-    },
-    {
-      "id": "299a2358f1e7",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-29T06:23:32+01:00",
-      "last_published_at": "2026-12-29T06:24:08+01:00",
-      "lead": {
-        "id": "299a2358f1e7",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/z0rp5v/dousa-lovar-lag-invandring-vi-star-nara-sd",
-        "guid": "https://www.aftonbladet.se/nyheter/a/z0rp5v/dousa-lovar-lag-invandring-vi-star-nara-sd?utm_medium=rss",
-        "published_at": "2026-12-29T06:23:32+01:00",
-        "fetched_at": "2026-12-29T06:30:56+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Dousa lovar låg invandring: ”Vi står nära SD”",
-          "summary": "Den nya migrationsministern Benjamin Dousa (M) lovar en stram och låg asylinvandring de kommande…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Dousa promises low immigration: “We are close to SD”",
-          "summary": "The new migration minister Benjamin Dousa (M) promises strict and low asylum immigration over the coming…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-29T06:31:16+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "60dc8bc7970e",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/dousa-lovar-lag-invandring-vi-star-nara-sd",
-          "published_at": "2026-12-29T06:24:08+01:00",
-          "sv": {
-            "title": "Dousa lovar låg invandring: ”Vi står nära SD”"
-          },
-          "en": {
-            "title": "Dousa promises low immigration: “We are close to SD”"
-          }
-        },
-        {
-          "id": "6ed4bdcd1fdd",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wd8l6M/dousa-lovar-lag-invandring-vi-star-nara-sd",
-          "published_at": "2026-12-29T06:23:33+01:00",
-          "sv": {
-            "title": "Dousa lovar låg invandring: ”Vi står nära SD”"
-          },
-          "en": {
-            "title": "Dousa promises low immigration: “We are close to SD”"
-          }
-        },
-        {
-          "id": "299a2358f1e7",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/z0rp5v/dousa-lovar-lag-invandring-vi-star-nara-sd",
-          "published_at": "2026-12-29T06:23:32+01:00",
-          "sv": {
-            "title": "Dousa lovar låg invandring: ”Vi står nära SD”"
-          },
-          "en": {
-            "title": "Dousa promises low immigration: “We are close to SD”"
           }
         }
       ]
