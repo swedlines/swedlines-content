@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T04:45:47+01:00",
-  "count": 22,
+  "generated_at": "2026-12-29T05:15:45+01:00",
+  "count": 23,
   "stories": [
     {
       "id": "4b013c01b354",
@@ -2148,6 +2148,68 @@
           },
           "en": {
             "title": "Decline of cod in Öresund threatens fragile balance"
+          }
+        }
+      ]
+    },
+    {
+      "id": "72b88dfda91b",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-29T01:42:45+01:00",
+      "last_published_at": "2026-12-29T04:51:18+01:00",
+      "lead": {
+        "id": "72b88dfda91b",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
+        "published_at": "2026-12-29T01:42:45+01:00",
+        "fetched_at": "2026-12-29T02:00:54+01:00",
+        "category": "world",
+        "sv": {
+          "title": "USA attackerar i Iran",
+          "summary": "Slog till i Hormuzsundet",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "US attacks in Iran",
+          "summary": "Struck in the Strait of Hormuz"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-29T02:00:58+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cffae2424124",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/M510z0/usa-attackerat-iransk-dronare",
+          "published_at": "2026-12-29T04:51:18+01:00",
+          "sv": {
+            "title": "USA: Attackerat iransk drönare"
+          },
+          "en": {
+            "title": "USA: Iranian Drone Attacked"
+          }
+        },
+        {
+          "id": "72b88dfda91b",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
+          "published_at": "2026-12-29T01:42:45+01:00",
+          "sv": {
+            "title": "USA attackerar i Iran"
+          },
+          "en": {
+            "title": "US attacks in Iran"
           }
         }
       ]
