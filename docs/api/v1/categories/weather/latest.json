@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-29T16:16:07+01:00",
+  "generated_at": "2026-12-29T17:01:08+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9a4c23cc1db0",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/53n5nO/nyarsvadret-dar-du-bor-vissa-har-samre-forutsattningar",
+      "guid": "https://www.svd.se/a/53n5nO/nyarsvadret-dar-du-bor-vissa-har-samre-forutsattningar?utm_medium=rss",
+      "published_at": "2026-12-29T16:57:50+01:00",
+      "fetched_at": "2026-12-29T17:00:58+01:00",
+      "category": "weather",
+      "image_url": "https://akamai.vgc.no/v2/images/ecf85209-9c38-34c0-a7a0-752776ec16ac?format=auto&s=96a880e456341949344f10a658d097de3efdf6b0&w=1000",
+      "sv": {
+        "title": "Årets sista väderdag – så blir det vid tolvslaget",
+        "summary": "När klockan slår tolv blickar alla upp mot himlen för att se fyrverkerishowen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The year's last weather day – here's what to expect at midnight",
+        "summary": "When the clock strikes twelve, everyone looks up at the sky to watch the fireworks show."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T17:01:06+01:00"
+      }
+    },
     {
       "id": "9c990e4d1b58",
       "schema_version": 1,
@@ -5397,32 +5424,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-22T15:31:11+01:00"
-      }
-    },
-    {
-      "id": "f62b8ef1db42",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6f761836-7d21-4ba3-974d-a5b79bd6bdc3",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6f761836-7d21-4ba3-974d-a5b79bd6bdc3",
-      "published_at": "2026-11-22T15:06:52+01:00",
-      "fetched_at": "2026-11-22T15:15:44+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "SMHI utökar varning för snö",
-        "summary": "Kraftiga snöbyar drar in",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SMHI expands snow warning",
-        "summary": "Heavy snow showers are moving in"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-22T15:15:59+01:00"
       }
     }
   ]

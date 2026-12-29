@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:45:55+01:00",
+  "generated_at": "2026-12-29T17:01:08+01:00",
   "count": 30,
   "stories": [
     {
@@ -1748,6 +1748,71 @@
       ]
     },
     {
+      "id": "5ff25cb60446",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "svd"
+      ],
+      "first_published_at": "2026-12-29T15:20:31+01:00",
+      "last_published_at": "2026-12-29T16:57:22+01:00",
+      "lead": {
+        "id": "5ff25cb60446",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/4hZQFb4ZZADpRoUg5fmvBV/castros-vaedjan-till-familjen-om-trumps-plan-genomfoers",
+        "guid": "4hZQFb4ZZADpRoUg5fmvBV",
+        "published_at": "2026-12-29T15:20:31+01:00",
+        "fetched_at": "2026-12-29T15:30:50+01:00",
+        "category": "world",
+        "feed_categories": [
+          "/"
+        ],
+        "sv": {
+          "title": "Castros vädjan till familjen – om Trumps plan genomförs",
+          "summary": "Uppger källor för The Telegraph",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Castro's plea to the family – if Trump's plan is carried out",
+          "summary": "According to sources for The Telegraph"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-29T15:30:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f681632ffd56",
+          "source": "svd",
+          "url": "https://www.svd.se/a/9BE73E/castro-klev-av-men-styr-han-kuba-anda",
+          "published_at": "2026-12-29T16:57:22+01:00",
+          "sv": {
+            "title": "Castro klev av – men styr han Kuba ändå?"
+          },
+          "en": {
+            "title": "Castro steps down – but does he still run Cuba?"
+          }
+        },
+        {
+          "id": "5ff25cb60446",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/4hZQFb4ZZADpRoUg5fmvBV/castros-vaedjan-till-familjen-om-trumps-plan-genomfoers",
+          "published_at": "2026-12-29T15:20:31+01:00",
+          "sv": {
+            "title": "Castros vädjan till familjen – om Trumps plan genomförs"
+          },
+          "en": {
+            "title": "Castro's plea to the family – if Trump's plan is carried out"
+          }
+        }
+      ]
+    },
+    {
       "id": "97c8f143ee85",
       "source_count": 2,
       "sources": [
@@ -2534,69 +2599,6 @@
           },
           "en": {
             "title": "Max Hjelm: Russia is maimed – but hybrid attacks are likely to increase"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e3079ac01fff",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "tv4"
-      ],
-      "first_published_at": "2026-12-29T06:01:10+01:00",
-      "last_published_at": "2026-12-29T10:07:02+01:00",
-      "lead": {
-        "id": "e3079ac01fff",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/pendeln-har-svangt-maklare-spar-prisfall",
-        "guid": "df7ed213-c8f0-4a62-a605-c0fcdd4837ad",
-        "published_at": "2026-12-29T06:01:10+01:00",
-        "fetched_at": "2026-12-29T06:15:41+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/4cc9f4f4-e026-488b-a8cd-4b4c4810ea87.jpeg?width=600",
-        "sv": {
-          "title": "Pendeln har svängt – mäklare spår prisfall",
-          "summary": "Fler mäklare tror på sjunkande än stigande lägenhetspriser under inledningen av 2027, visar SBAB:s mäklarbarometer. Det är första gången på drygt ett år som fler ser en nedgång än en uppgång i marknaden för bostadsrätter.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "The Tide Has Turned – Brokers See Price Falls",
-          "summary": "More brokers expect falling than rising condominium prices at the start of 2027, according to SBAB's broker barometer. It is the first time in just over a year that more see a decline than an increase in the market for tenant-owned apartments."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-29T06:15:46+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3804e5e3c4db",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/1dBFldK146arT9lfTsbxLL/maeklare-tror-pa-svagare-utveckling-foer-bostadraettsspriserna",
-          "published_at": "2026-12-29T10:07:02+01:00",
-          "sv": {
-            "title": "Mäklare tror på svagare utveckling för bostadrättsspriserna"
-          },
-          "en": {
-            "title": "Estate agents expect weaker development for condominium prices"
-          }
-        },
-        {
-          "id": "e3079ac01fff",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/pendeln-har-svangt-maklare-spar-prisfall",
-          "published_at": "2026-12-29T06:01:10+01:00",
-          "sv": {
-            "title": "Pendeln har svängt – mäklare spår prisfall"
-          },
-          "en": {
-            "title": "The Tide Has Turned – Brokers See Price Falls"
           }
         }
       ]
