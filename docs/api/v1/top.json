@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:45:52+01:00",
+  "generated_at": "2026-12-29T20:01:10+01:00",
   "count": 30,
   "stories": [
     {
@@ -2229,6 +2229,83 @@
       ]
     },
     {
+      "id": "fa307989c7cc",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-29T11:05:15+01:00",
+      "last_published_at": "2026-12-29T20:00:00+01:00",
+      "lead": {
+        "id": "fa307989c7cc",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/7DCxMP801AMS7JS1EvKxcs/kvinnlig-polisanstaelld-misstaenkt-foer-sexbrott-i-arresten-mot-berusad-kvinna",
+        "guid": "7DCxMP801AMS7JS1EvKxcs",
+        "published_at": "2026-12-29T11:05:15+01:00",
+        "fetched_at": "2026-12-29T11:15:42+01:00",
+        "category": "crime",
+        "feed_categories": [
+          "Brott och straff"
+        ],
+        "sv": {
+          "title": "Kvinnlig polisanställd misstänkt för sexbrott i arresten – mot berusad kvinna",
+          "summary": "En polispatrull tog i somras med en utåtagerande kvinna med stöd av LOB, lagen om omhändertagande av berusade personer. Hon fördes till polisstationen i Malmö. Där tog tre polisanställda arrestvakter över och placerade henne i en cell.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Female police employee suspected of sex crime in custody – against intoxicated woman",
+          "summary": "A police patrol this summer took in a disruptive woman under the LOB, the Act on Taking Intoxicated Persons into Custody. She was taken to the police station in Malmö. There, three police employees took over as custody officers and placed her in a cell."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-29T11:15:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8845530c08a0",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Pvyb60/malmo-polis-ska-ha-smiskat-omhandertagen-kvinna",
+          "published_at": "2026-12-29T20:00:00+01:00",
+          "sv": {
+            "title": "Kvinnlig arrestvakt åtalas – ska ha ”ridit” på omhändertagen kvinna"
+          },
+          "en": {
+            "title": "Female custody officer charged – allegedly \"rode\" a detained woman"
+          }
+        },
+        {
+          "id": "e3f9bf8cdf2d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Ebw1Oa/arrestvakt-atalas-for-sexuellt-ofredande",
+          "published_at": "2026-12-29T12:54:53+01:00",
+          "sv": {
+            "title": "Arrestvakt åtalas för sexuellt ofredande"
+          },
+          "en": {
+            "title": "Custody officer charged with sexual harassment"
+          }
+        },
+        {
+          "id": "fa307989c7cc",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/7DCxMP801AMS7JS1EvKxcs/kvinnlig-polisanstaelld-misstaenkt-foer-sexbrott-i-arresten-mot-berusad-kvinna",
+          "published_at": "2026-12-29T11:05:15+01:00",
+          "sv": {
+            "title": "Kvinnlig polisanställd misstänkt för sexbrott i arresten – mot berusad kvinna"
+          },
+          "en": {
+            "title": "Female police employee suspected of sex crime in custody – against intoxicated woman"
+          }
+        }
+      ]
+    },
+    {
       "id": "1092c471d097",
       "source_count": 2,
       "sources": [
@@ -2666,69 +2743,6 @@
           },
           "en": {
             "title": "Ica recalls haricot verts"
-          }
-        }
-      ]
-    },
-    {
-      "id": "1c780a733e0b",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-29T10:50:40+01:00",
-      "last_published_at": "2026-12-29T13:59:11+01:00",
-      "lead": {
-        "id": "1c780a733e0b",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/sport/swenn-larsson-pa-knock-leder-i-osterrike",
-        "guid": "37a99a20-1d4c-41ab-bc32-4c5aae15a473",
-        "published_at": "2026-12-29T10:50:40+01:00",
-        "fetched_at": "2026-12-29T11:01:04+01:00",
-        "category": "sports",
-        "image_url": "https://static.bonniernews.se/ba/cbd76a3e-a7c8-471e-9e0b-6a86b92ea3d1.jpg?width=600",
-        "sv": {
-          "title": "Swenn Larsson på knock – leder i Österrike",
-          "summary": "Anna Swenn Larsson gick på knockout i första åket i världscupslalomen i österrikiska Gosau. Svenskan leder med marginal.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Swenn Larsson knocked out – leads in Austria",
-          "summary": "Anna Swenn Larsson went out in the first run of the World Cup slalom in Gosau, Austria. The Swede leads by a margin."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-29T11:01:19+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "15d08cea911a",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/swenn-larsson-tappade-ledning-och-missade-pallen",
-          "published_at": "2026-12-29T13:59:11+01:00",
-          "sv": {
-            "title": "Swenn-Larsson tappade ledning – och missade pallen"
-          },
-          "en": {
-            "title": "Swenn-Larsson lost the lead – and missed the podium"
-          }
-        },
-        {
-          "id": "1c780a733e0b",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/swenn-larsson-pa-knock-leder-i-osterrike",
-          "published_at": "2026-12-29T10:50:40+01:00",
-          "sv": {
-            "title": "Swenn Larsson på knock – leder i Österrike"
-          },
-          "en": {
-            "title": "Swenn Larsson knocked out – leads in Austria"
           }
         }
       ]
