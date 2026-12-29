@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:31:02+01:00",
+  "generated_at": "2026-12-29T21:01:14+01:00",
   "count": 30,
   "stories": [
     {
@@ -2229,6 +2229,69 @@
       ]
     },
     {
+      "id": "d6f7038a90d7",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-29T20:56:04+01:00",
+      "last_published_at": "2026-12-29T20:58:00+01:00",
+      "lead": {
+        "id": "d6f7038a90d7",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/0v4116/italien-planerar-pausa-vapen-till-ukraina",
+        "guid": "https://www.aftonbladet.se/nyheter/a/0v4116/italien-planerar-pausa-vapen-till-ukraina?utm_medium=rss",
+        "published_at": "2026-12-29T20:56:04+01:00",
+        "fetched_at": "2026-12-29T21:01:05+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/9d8a3710-9f63-3d4d-8d01-ba2da22d5708?format=auto&s=80898641d50e2a8a66e36c4ebd775f8c2518957e&w=1000",
+        "sv": {
+          "title": "Italien planerar pausa vapen till Ukraina",
+          "summary": "Italiens regering planerar att avstå från att fatta beslut om nya försändelser av vapen till Ukraina…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Italy plans pause on weapons for Ukraine",
+          "summary": "Italy's government plans to refrain from deciding on new shipments of weapons to Ukraine…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-29T21:01:12+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f48ba71b088e",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/italien-planerar-pausa-vapen-till-ukraina",
+          "published_at": "2026-12-29T20:58:00+01:00",
+          "sv": {
+            "title": "Italien planerar pausa vapen till Ukraina"
+          },
+          "en": {
+            "title": "Italy plans pause on weapons for Ukraine"
+          }
+        },
+        {
+          "id": "d6f7038a90d7",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/0v4116/italien-planerar-pausa-vapen-till-ukraina",
+          "published_at": "2026-12-29T20:56:04+01:00",
+          "sv": {
+            "title": "Italien planerar pausa vapen till Ukraina"
+          },
+          "en": {
+            "title": "Italy plans pause on weapons for Ukraine"
+          }
+        }
+      ]
+    },
+    {
       "id": "b455065ee3e5",
       "source_count": 2,
       "sources": [
@@ -2685,69 +2748,6 @@
           },
           "en": {
             "title": "Stina from Ängelholm captured unusual weather phenomenon"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a15f4b2e09bf",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "gp"
-      ],
-      "first_published_at": "2026-12-29T14:24:07+01:00",
-      "last_published_at": "2026-12-29T16:04:44+01:00",
-      "lead": {
-        "id": "a15f4b2e09bf",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/nyheter/storsta-elomradet-blir-utan-elstod-for-december",
-        "guid": "301584a8-bb30-49c1-bc2c-f47c7f1ca46a",
-        "published_at": "2026-12-29T14:24:07+01:00",
-        "fetched_at": "2026-12-29T14:30:47+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/4313ae22-bdaa-47ee-9cf6-12fbcaf036aa.jpeg?width=600",
-        "sv": {
-          "title": "Största elområdet blir utan elstöd för december",
-          "summary": "Elkunderna i mellersta Sverige blir utan elstöd för december – då snittpriset ser ut att landa 8 öre under bidragsgränsen. Däremot kan privatkunder i de södra delarna av landet räkna med en utbetalning i vår. Med två dagar kvar av månaden är snittpriset långt över gränsen.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Largest bidding zone to go without electricity subsidy for December",
-          "summary": "Electricity customers in central Sweden will not receive an electricity subsidy for December, as the average price looks set to land 8 öre below the subsidy threshold. However, private customers in the southern parts of the country can expect a payout in spring. With two days left of the month, the average price is well above the threshold."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-29T14:30:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3c3dc051bf56",
-          "source": "gp",
-          "url": "https://www.gp.se/ekonomi/inget-elstod-till-goteborgarna-for-december.0ab79d80-cbdb-5d67-b3c1-2e05d88886c7",
-          "published_at": "2026-12-29T16:04:44+01:00",
-          "sv": {
-            "title": "Inget elstöd i Göteborg för december"
-          },
-          "en": {
-            "title": "No electricity subsidy in Göteborg for December"
-          }
-        },
-        {
-          "id": "a15f4b2e09bf",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/storsta-elomradet-blir-utan-elstod-for-december",
-          "published_at": "2026-12-29T14:24:07+01:00",
-          "sv": {
-            "title": "Största elområdet blir utan elstöd för december"
-          },
-          "en": {
-            "title": "Largest bidding zone to go without electricity subsidy for December"
           }
         }
       ]
