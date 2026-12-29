@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-29T17:15:49+01:00",
+  "generated_at": "2026-12-29T17:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "942052dd05d5",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=10d57402-45ff-4938-b4af-5305bee4da73",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=10d57402-45ff-4938-b4af-5305bee4da73",
+      "published_at": "2026-12-29T17:41:24+01:00",
+      "fetched_at": "2026-12-29T17:45:44+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man gripen – antastade flicka",
+        "summary": "Man misstänks ha antastat tonåring",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Man arrested – groped girl",
+        "summary": "A man is suspected of having groped a teenager"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T17:45:52+01:00"
+      }
+    },
     {
       "id": "8658d47cea46",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T21:45:48+01:00"
-      }
-    },
-    {
-      "id": "af1b36243801",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b718b557-4a69-42ad-98a2-b9c9faa376d4",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b718b557-4a69-42ad-98a2-b9c9faa376d4",
-      "published_at": "2026-12-25T21:21:34+01:00",
-      "fetched_at": "2026-12-25T21:30:50+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "SMHI förlänger gul varning för ishalka",
-        "summary": "Risk för besvärlig halka",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SMHI extends yellow warning for icy roads",
-        "summary": "Risk of difficult slippery conditions"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T21:30:55+01:00"
       }
     }
   ]
