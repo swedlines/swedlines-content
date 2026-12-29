@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T12:45:49+01:00",
-  "count": 26,
+  "generated_at": "2026-12-29T13:01:20+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "a1801193fcca",
@@ -14,7 +14,7 @@
         "sr"
       ],
       "first_published_at": "2026-12-28T16:09:40+01:00",
-      "last_published_at": "2026-12-29T11:53:00+01:00",
+      "last_published_at": "2026-12-29T12:48:00+01:00",
       "lead": {
         "id": "a1801193fcca",
         "schema_version": 1,
@@ -43,6 +43,18 @@
         }
       },
       "items": [
+        {
+          "id": "e2abcdec73ac",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9372825",
+          "published_at": "2026-12-29T12:48:00+01:00",
+          "sv": {
+            "title": "Rapport: Ryska ursäkten kan ha varit kärnvapenhot"
+          },
+          "en": {
+            "title": "Report: Russian apology may have been nuclear threat"
+          }
+        },
         {
           "id": "95646987f658",
           "source": "sr",
@@ -137,6 +149,155 @@
           },
           "en": {
             "title": "Putin: \"Russian drone in Finland was a mistake\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "ae2d6644677e",
+      "source_count": 5,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sydsvenskan",
+        "di",
+        "sr"
+      ],
+      "first_published_at": "2026-12-29T01:37:08+01:00",
+      "last_published_at": "2026-12-29T12:56:00+01:00",
+      "lead": {
+        "id": "ae2d6644677e",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/kM3o5a/usa-s-grannar-manar-till-lugn",
+        "guid": "https://www.svd.se/a/kM3o5a/usa-s-grannar-manar-till-lugn?utm_medium=rss",
+        "published_at": "2026-12-29T01:37:08+01:00",
+        "fetched_at": "2026-12-29T01:45:39+01:00",
+        "category": "world",
+        "sv": {
+          "title": "USA:s grannar manar till lugn",
+          "summary": "Mexiko, Kanada och Brasilien sällar sig till de länder som vill se återhållsamhet efter måndagens…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "USA's neighbours urge calm",
+          "summary": "Mexico, Canada and Brazil join the countries calling for restraint after Monday's…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-29T01:45:45+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "668b84d04271",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9372828",
+          "published_at": "2026-12-29T12:56:00+01:00",
+          "sv": {
+            "title": "USA:s attack mot Kuba splittrar Latinamerika"
+          },
+          "en": {
+            "title": "US attack on Cuba splits Latin America"
+          }
+        },
+        {
+          "id": "2a1fd2c46e3f",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9372656",
+          "published_at": "2026-12-29T10:10:00+01:00",
+          "sv": {
+            "title": "USA:s attack mot Kuba – hur verkligt var det militära hotet?"
+          },
+          "en": {
+            "title": "USA's attack on Cuba – how real was the military threat?"
+          }
+        },
+        {
+          "id": "473b97f766f5",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/efter-attacken-isolerat-kuba-svagare-an-nagonsin",
+          "published_at": "2026-12-29T06:07:45+01:00",
+          "sv": {
+            "title": "Efter attacken: Isolerat Kuba svagare än någonsin"
+          },
+          "en": {
+            "title": "After the Attack: Isolated Cuba Weaker Than Ever"
+          }
+        },
+        {
+          "id": "5ccd6b5321f4",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJmAoX/efter-attacken-isolerat-kuba-svagare-an-nagonsin",
+          "published_at": "2026-12-29T06:00:11+01:00",
+          "sv": {
+            "title": "Efter attacken: Isolerat Kuba svagare än någonsin"
+          },
+          "en": {
+            "title": "After the Attack: Isolated Cuba Weaker Than Ever"
+          }
+        },
+        {
+          "id": "a62900dfd368",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kM3o4k/efter-attacken-isolerat-kuba-svagare-an-nagonsin",
+          "published_at": "2026-12-29T06:00:10+01:00",
+          "sv": {
+            "title": "Efter attacken: Isolerat Kuba svagare än någonsin"
+          },
+          "en": {
+            "title": "After the attack: isolated Cuba weaker than ever"
+          }
+        },
+        {
+          "id": "5d4449b74530",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/usa-s-grannar-manar-till-lugn-efter-kuba-attack",
+          "published_at": "2026-12-29T05:37:20+01:00",
+          "sv": {
+            "title": "USA:s grannar manar till lugn efter Kuba-attack"
+          },
+          "en": {
+            "title": "US neighbours call for calm after attack on Cuba"
+          }
+        },
+        {
+          "id": "c15c27a024e0",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/usa-s-grannar-manar-till-lugn",
+          "published_at": "2026-12-29T01:37:41+01:00",
+          "sv": {
+            "title": "USA:s grannar manar till lugn"
+          },
+          "en": {
+            "title": "USA's neighbours urge calm"
+          }
+        },
+        {
+          "id": "db2b19dd30c0",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/GPQ7Vl/usa-s-grannar-manar-till-lugn",
+          "published_at": "2026-12-29T01:37:08+01:00",
+          "sv": {
+            "title": "USA:s grannar manar till lugn"
+          },
+          "en": {
+            "title": "USA's neighbours urge calm"
+          }
+        },
+        {
+          "id": "ae2d6644677e",
+          "source": "svd",
+          "url": "https://www.svd.se/a/kM3o5a/usa-s-grannar-manar-till-lugn",
+          "published_at": "2026-12-29T01:37:08+01:00",
+          "sv": {
+            "title": "USA:s grannar manar till lugn"
+          },
+          "en": {
+            "title": "USA's neighbours urge calm"
           }
         }
       ]
@@ -286,143 +447,6 @@
           },
           "en": {
             "title": "Another suspect in Tallkrogen double murder"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ae2d6644677e",
-      "source_count": 5,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "sydsvenskan",
-        "di",
-        "sr"
-      ],
-      "first_published_at": "2026-12-29T01:37:08+01:00",
-      "last_published_at": "2026-12-29T10:10:00+01:00",
-      "lead": {
-        "id": "ae2d6644677e",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/kM3o5a/usa-s-grannar-manar-till-lugn",
-        "guid": "https://www.svd.se/a/kM3o5a/usa-s-grannar-manar-till-lugn?utm_medium=rss",
-        "published_at": "2026-12-29T01:37:08+01:00",
-        "fetched_at": "2026-12-29T01:45:39+01:00",
-        "category": "world",
-        "sv": {
-          "title": "USA:s grannar manar till lugn",
-          "summary": "Mexiko, Kanada och Brasilien sällar sig till de länder som vill se återhållsamhet efter måndagens…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "USA's neighbours urge calm",
-          "summary": "Mexico, Canada and Brazil join the countries calling for restraint after Monday's…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-29T01:45:45+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "2a1fd2c46e3f",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9372656",
-          "published_at": "2026-12-29T10:10:00+01:00",
-          "sv": {
-            "title": "USA:s attack mot Kuba – hur verkligt var det militära hotet?"
-          },
-          "en": {
-            "title": "USA's attack on Cuba – how real was the military threat?"
-          }
-        },
-        {
-          "id": "473b97f766f5",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/efter-attacken-isolerat-kuba-svagare-an-nagonsin",
-          "published_at": "2026-12-29T06:07:45+01:00",
-          "sv": {
-            "title": "Efter attacken: Isolerat Kuba svagare än någonsin"
-          },
-          "en": {
-            "title": "After the Attack: Isolated Cuba Weaker Than Ever"
-          }
-        },
-        {
-          "id": "5ccd6b5321f4",
-          "source": "svd",
-          "url": "https://www.svd.se/a/dJmAoX/efter-attacken-isolerat-kuba-svagare-an-nagonsin",
-          "published_at": "2026-12-29T06:00:11+01:00",
-          "sv": {
-            "title": "Efter attacken: Isolerat Kuba svagare än någonsin"
-          },
-          "en": {
-            "title": "After the Attack: Isolated Cuba Weaker Than Ever"
-          }
-        },
-        {
-          "id": "a62900dfd368",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/kM3o4k/efter-attacken-isolerat-kuba-svagare-an-nagonsin",
-          "published_at": "2026-12-29T06:00:10+01:00",
-          "sv": {
-            "title": "Efter attacken: Isolerat Kuba svagare än någonsin"
-          },
-          "en": {
-            "title": "After the attack: isolated Cuba weaker than ever"
-          }
-        },
-        {
-          "id": "5d4449b74530",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/usa-s-grannar-manar-till-lugn-efter-kuba-attack",
-          "published_at": "2026-12-29T05:37:20+01:00",
-          "sv": {
-            "title": "USA:s grannar manar till lugn efter Kuba-attack"
-          },
-          "en": {
-            "title": "US neighbours call for calm after attack on Cuba"
-          }
-        },
-        {
-          "id": "c15c27a024e0",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/usa-s-grannar-manar-till-lugn",
-          "published_at": "2026-12-29T01:37:41+01:00",
-          "sv": {
-            "title": "USA:s grannar manar till lugn"
-          },
-          "en": {
-            "title": "USA's neighbours urge calm"
-          }
-        },
-        {
-          "id": "db2b19dd30c0",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPQ7Vl/usa-s-grannar-manar-till-lugn",
-          "published_at": "2026-12-29T01:37:08+01:00",
-          "sv": {
-            "title": "USA:s grannar manar till lugn"
-          },
-          "en": {
-            "title": "USA's neighbours urge calm"
-          }
-        },
-        {
-          "id": "ae2d6644677e",
-          "source": "svd",
-          "url": "https://www.svd.se/a/kM3o5a/usa-s-grannar-manar-till-lugn",
-          "published_at": "2026-12-29T01:37:08+01:00",
-          "sv": {
-            "title": "USA:s grannar manar till lugn"
-          },
-          "en": {
-            "title": "USA's neighbours urge calm"
           }
         }
       ]
@@ -1416,6 +1440,71 @@
           },
           "en": {
             "title": "Bet on a Cuba attack – for ten times the stake"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa307989c7cc",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-29T11:05:15+01:00",
+      "last_published_at": "2026-12-29T12:54:53+01:00",
+      "lead": {
+        "id": "fa307989c7cc",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/7DCxMP801AMS7JS1EvKxcs/kvinnlig-polisanstaelld-misstaenkt-foer-sexbrott-i-arresten-mot-berusad-kvinna",
+        "guid": "7DCxMP801AMS7JS1EvKxcs",
+        "published_at": "2026-12-29T11:05:15+01:00",
+        "fetched_at": "2026-12-29T11:15:42+01:00",
+        "category": "crime",
+        "feed_categories": [
+          "Brott och straff"
+        ],
+        "sv": {
+          "title": "Kvinnlig polisanställd misstänkt för sexbrott i arresten – mot berusad kvinna",
+          "summary": "En polispatrull tog i somras med en utåtagerande kvinna med stöd av LOB, lagen om omhändertagande av berusade personer. Hon fördes till polisstationen i Malmö. Där tog tre polisanställda arrestvakter över och placerade henne i en cell.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Female police employee suspected of sex crime in custody – against intoxicated woman",
+          "summary": "A police patrol this summer took in a disruptive woman under the LOB, the Act on Taking Intoxicated Persons into Custody. She was taken to the police station in Malmö. There, three police employees took over as custody officers and placed her in a cell."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-29T11:15:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e3f9bf8cdf2d",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Ebw1Oa/arrestvakt-atalas-for-sexuellt-ofredande",
+          "published_at": "2026-12-29T12:54:53+01:00",
+          "sv": {
+            "title": "Arrestvakt åtalas för sexuellt ofredande"
+          },
+          "en": {
+            "title": "Custody officer charged with sexual harassment"
+          }
+        },
+        {
+          "id": "fa307989c7cc",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/7DCxMP801AMS7JS1EvKxcs/kvinnlig-polisanstaelld-misstaenkt-foer-sexbrott-i-arresten-mot-berusad-kvinna",
+          "published_at": "2026-12-29T11:05:15+01:00",
+          "sv": {
+            "title": "Kvinnlig polisanställd misstänkt för sexbrott i arresten – mot berusad kvinna"
+          },
+          "en": {
+            "title": "Female police employee suspected of sex crime in custody – against intoxicated woman"
           }
         }
       ]
