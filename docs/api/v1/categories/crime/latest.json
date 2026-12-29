@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-29T09:45:46+01:00",
+  "generated_at": "2026-12-29T10:45:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2869030d8dd5",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/trelleborg/polisinsats-i-trelleborg-stold-kontantbeslag-och-utvisning",
+      "guid": "002686e9-d636-4422-acdd-1060bfe518af",
+      "published_at": "2026-12-29T10:41:33+01:00",
+      "fetched_at": "2026-12-29T10:45:49+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Polisinsats i Trelleborg: Stöld, kontantbeslag och utvisning",
+        "summary": "En gemensam insats mellan polisen i Trelleborg och gränspolisen strax före jul uppdagade flera brott – allt från en pågående stöld och långvarig olovlig vistelse till ett stort kontantbeslag.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police operation in Trelleborg: theft, cash seizure and deportation",
+        "summary": "A joint operation by the Trelleborg police and the border police just before Christmas uncovered several crimes – everything from an ongoing theft and long-term unlawful residence to a large cash seizure."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T10:45:53+01:00"
+      }
+    },
     {
       "id": "74c05c7590eb",
       "schema_version": 1,
@@ -5378,33 +5404,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T12:15:43+01:00"
-      }
-    },
-    {
-      "id": "19ddf13ededb",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/AR3M9M/heilande-ringqvistdocka-utreds-som-hets",
-      "guid": "https://www.aftonbladet.se/nyheter/a/AR3M9M/heilande-ringqvistdocka-utreds-som-hets?utm_medium=rss",
-      "published_at": "2026-12-24T11:53:31+01:00",
-      "fetched_at": "2026-12-24T12:00:58+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/ff22d2c4-d4d1-399a-9466-2808da09ebe2?format=auto&s=7d6da5e1540490d6d08b0804d8b22329e503c417&w=1000",
-      "sv": {
-        "title": "Heilande Ringqvistdocka utreds som hets",
-        "summary": "En skyltdocka föreställande Elisabeth Thand Ringqvist (C) som gör Hitlerhälsning har placerats vid…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Heil Ringqvist doll investigated as incitement",
-        "summary": "A shop-window dummy depicting Elisabeth Thand Ringqvist (C) making a Hitler salute has been placed at…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T12:01:04+01:00"
       }
     }
   ]
