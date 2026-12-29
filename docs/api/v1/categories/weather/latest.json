@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-29T09:45:46+01:00",
+  "generated_at": "2026-12-29T11:30:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ae1991b4edbf",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/skane/stina-fran-angelholm-fangade-ovanliga-vaderfenomenet",
+      "guid": "ee4d0e03-790a-42f9-a4b5-bcfcf99f3384",
+      "published_at": "2026-12-29T11:25:18+01:00",
+      "fetched_at": "2026-12-29T11:30:51+01:00",
+      "category": "weather",
+      "image_url": "https://static.bonniernews.se/ba/3e865af9-7d7b-4f64-9533-da7103308929.jpeg?width=600",
+      "sv": {
+        "title": "Stina från Ängelholm fångade ovanliga väderfenomenet",
+        "summary": "Under tisdagsmorgonen bjöd himlen på ett ovanligt skådespel ovanför nordvästra Skåne: moln klädda i regnbågens färger. Fenomenet heter pärlemormoln och uppstår när solljus träffar iskristaller högt uppe i atmosfären.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Stina from Ängelholm captured unusual weather phenomenon",
+        "summary": "On Tuesday morning the sky put on an unusual display above northwestern Skåne: clouds dressed in the colours of the rainbow. The phenomenon is called nacreous clouds and forms when sunlight hits ice crystals high in the atmosphere."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T11:30:55+01:00"
+      }
+    },
     {
       "id": "8a535631d340",
       "schema_version": 1,
@@ -5398,33 +5425,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-22T08:45:47+01:00"
-      }
-    },
-    {
-      "id": "bce50d90a705",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/7P0wkW/orange-snovarning-risk-for-trafikkaos",
-      "guid": "https://www.aftonbladet.se/nyheter/a/7P0wkW/orange-snovarning-risk-for-trafikkaos?utm_medium=rss",
-      "published_at": "2026-11-22T07:29:50+01:00",
-      "fetched_at": "2026-11-22T07:31:02+01:00",
-      "category": "weather",
-      "image_url": "https://akamai.vgc.no/v2/images/4db66eb6-3113-36b0-914f-89ccf3158b43?format=auto&s=cf66de36355ac58d166dcef4ab125d971bcd4fe8&w=1000",
-      "sv": {
-        "title": "Orange snövarning – risk för trafikkaos",
-        "summary": "SMHI har utfärdat en orange varning för kraftigt snöfall och vind i ett omrdået kring E4:an norr om…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Orange snow warning – risk of traffic chaos",
-        "summary": "SMHI has issued an orange warning for heavy snowfall and wind in an area around the E4 north of…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-22T07:31:11+01:00"
       }
     }
   ]

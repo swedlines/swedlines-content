@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-29T11:01:22+01:00",
+  "generated_at": "2026-12-29T11:30:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c8959b8c1d13",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/polisens-uppmaning-infor-nyarsraketerna.34f6fe18-386e-5786-874e-d86901ba18d8",
+      "guid": "34f6fe18-386e-5786-874e-d86901ba18d8",
+      "published_at": "2026-12-29T11:12:34+01:00",
+      "fetched_at": "2026-12-29T11:30:50+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Göteborg",
+        "Tagg: breaking-GP",
+        "Tagg: Fyrverkerier"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/03b99fc2-65bd-3088-9ca6-5343f684a44a",
+      "sv": {
+        "title": "30 larm om fyrverkerier – polisen varnar inför nyår",
+        "summary": "30 larm – på en kväll • Polisen: ”Var nykter, använd skyddsglasögon och handskar”.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "30 alarms about fireworks – police warn ahead of New Year",
+        "summary": "30 alarms – in one evening • Police: \"Stay sober, use safety goggles and gloves\"."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T11:30:55+01:00"
+      }
+    },
     {
       "id": "8b7386943502",
       "schema_version": 1,
@@ -5459,32 +5491,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T05:30:58+01:00"
-      }
-    },
-    {
-      "id": "1b1017f58073",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/larm-om-villabrand-i-malmo",
-      "guid": "e71047d1-0459-44e2-8ef4-9e807e361c05",
-      "published_at": "2026-12-23T01:48:49+01:00",
-      "fetched_at": "2026-12-23T02:01:24+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Larm om villabrand i Malmö",
-        "summary": "Natten till onsdag larmades SOS Alarm om en villabrand på en adress på Toftanäs i Malmö.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Alarm raised over house fire in Malmö",
-        "summary": "On Wednesday night, SOS Alarm was alerted to a house fire at an address in Toftanäs in Malmö."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T02:01:26+01:00"
       }
     }
   ]
