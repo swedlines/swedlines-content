@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-29T08:01:09+01:00",
+  "generated_at": "2026-12-29T09:01:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "53515b1e9329",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/familj/minnesord-om-birgitta-johnson",
+      "guid": "76d6583b-9a1b-4566-af39-f1465be28adc",
+      "published_at": "2026-12-29T09:00:00+01:00",
+      "fetched_at": "2026-12-29T09:01:00+01:00",
+      "category": "other",
+      "image_url": "https://static.bonniernews.se/ba/a09fbddd-3167-424b-9b42-bf5b76892031.jpeg?width=600",
+      "sv": {
+        "title": "Minnesord om Birgitta Johnson",
+        "summary": "Birgitta Johnson, Lund, har avlidit i en ålder av 95 år. Hon efterlämnar fyra vuxna barn Signhild, Hedvig, Erland och Inger med familjer som närmast anhöriga.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Obituary for Birgitta Johnson",
+        "summary": "Birgitta Johnson, Lund, has died at the age of 95. She is survived by four adult children, Signhild, Hedvig, Erland and Inger, with families, as her closest relatives."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T09:01:03+01:00"
+      }
+    },
     {
       "id": "7f210a1455b8",
       "schema_version": 1,
@@ -5585,33 +5612,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-19T23:45:44+01:00"
-      }
-    },
-    {
-      "id": "e8d5bfea8e31",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/debatt/ar-det-adhd-eller-bara-brist-pa-feminism-i-samhallet",
-      "guid": "https://www.dn.se/debatt/ar-det-adhd-eller-bara-brist-pa-feminism-i-samhallet/",
-      "published_at": "2026-12-19T20:00:00+01:00",
-      "fetched_at": "2026-12-19T20:00:53+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/6a5281c0-f429-4457-b852-cd45a7837bc2.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "DN Debatt. ”Är det adhd – eller bara brist på feminism i samhället?”",
-        "summary": "DN DEBATT. Adhd-debatten har rasat under hösten. Får alltför många patienter piller? Och varför är det så många kvinnor? Svaret kan finnas bortom bättre diagnostik eller kunskap.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "DN Debate. \"Is it ADHD – or just a lack of feminism in society?\"",
-        "summary": "DN DEBATE. The ADHD debate has raged this autumn. Are too many patients being given pills? And why are there so many women? The answer may lie beyond better diagnostics or knowledge."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-19T20:00:59+01:00"
       }
     }
   ]
