@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-29T03:15:56+01:00",
+  "generated_at": "2026-12-29T04:31:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ea8fd8f86006",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7e04308b-b129-4bb9-b949-38bb1b72afdf",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7e04308b-b129-4bb9-b949-38bb1b72afdf",
+      "published_at": "2026-12-29T04:13:36+01:00",
+      "fetched_at": "2026-12-29T04:30:55+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Drunkningslarm",
+        "summary": "Insats i Nyköping",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Drowning alarm",
+        "summary": "Operation in Nyköping"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T04:30:59+01:00"
+      }
+    },
     {
       "id": "53d1415803ff",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T06:30:53+01:00"
-      }
-    },
-    {
-      "id": "fcea027b19ff",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/nyheter/varlden/trumps-julklapp-patriotrobotar-",
-      "guid": "https://www.expressen.se/tv/nyheter/varlden/trumps-julklapp-patriotrobotar-",
-      "published_at": "2026-12-25T06:02:42+01:00",
-      "fetched_at": "2026-12-25T06:15:35+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Trumps julklapp till Europa",
-        "summary": "Löftet i natt • ”Desperat behov”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trump's Christmas present to Europe",
-        "summary": "The promise overnight • \"Desperate need\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T06:15:40+01:00"
       }
     }
   ]
