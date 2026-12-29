@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T05:15:45+01:00",
-  "count": 23,
+  "generated_at": "2026-12-29T05:31:13+01:00",
+  "count": 24,
   "stories": [
     {
       "id": "4b013c01b354",
@@ -1499,6 +1499,94 @@
       ]
     },
     {
+      "id": "b9cad6aa8ca4",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2026-12-29T04:57:00+01:00",
+      "last_published_at": "2026-12-29T05:29:41+01:00",
+      "lead": {
+        "id": "b9cad6aa8ca4",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9372556",
+        "guid": "rss:sr.se/article/9372556",
+        "published_at": "2026-12-29T04:57:00+01:00",
+        "fetched_at": "2026-12-29T05:15:33+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Attacken mot Kuba hyllas i ”Lilla Havanna”",
+          "summary": "Medan den amerikanska attacken mot Kuba fördöms från flera håll, hyllas det bland många exilkubaner i Miami. Firandet i ”Lilla Havanna” i Miami har pågått ett dygn och Trumpsupportern Lisa, med kubanska rötter, hyllar den amerikanska presidenten.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Attack on Cuba Praised in \"Little Havana\"",
+          "summary": "While the American attack on Cuba is condemned from several quarters, it is praised by many Cuban exiles in Miami. Celebrations in \"Little Havana\" in Miami have been going on for a day, and Trump supporter Lisa, of Cuban roots, praises the American president."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-29T05:15:40+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "e0f1b0fb0ce4",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/usa-s-attack-mot-kuba-till-sakerhetsradet",
+          "published_at": "2026-12-29T05:29:41+01:00",
+          "sv": {
+            "title": "USA:s attack mot Kuba till säkerhetsrådet"
+          },
+          "en": {
+            "title": "US attack on Cuba goes to Security Council"
+          }
+        },
+        {
+          "id": "55413f111bd1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/53naPO/detta-vet-vi-om-usa-s-attack-mot-kuba",
+          "published_at": "2026-12-29T05:25:40+01:00",
+          "sv": {
+            "title": "Detta vet vi om USA:s attack mot Kuba"
+          },
+          "en": {
+            "title": "What we know about the US attack on Cuba"
+          }
+        },
+        {
+          "id": "2096eb471206",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/qORo2e/detta-vet-vi-om-usa-s-attack-mot-kuba",
+          "published_at": "2026-12-29T05:25:39+01:00",
+          "sv": {
+            "title": "Detta vet vi om USA:s attack mot Kuba"
+          },
+          "en": {
+            "title": "What we know about the US attack on Cuba"
+          }
+        },
+        {
+          "id": "b9cad6aa8ca4",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9372556",
+          "published_at": "2026-12-29T04:57:00+01:00",
+          "sv": {
+            "title": "Attacken mot Kuba hyllas i ”Lilla Havanna”"
+          },
+          "en": {
+            "title": "Attack on Cuba Praised in \"Little Havana\""
+          }
+        }
+      ]
+    },
+    {
       "id": "3dc7c568aa41",
       "source_count": 4,
       "sources": [
@@ -1696,6 +1784,81 @@
           },
           "en": {
             "title": "Tesla's self-driving clearance in Sweden"
+          }
+        }
+      ]
+    },
+    {
+      "id": "72b88dfda91b",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-29T01:42:45+01:00",
+      "last_published_at": "2026-12-29T05:12:55+01:00",
+      "lead": {
+        "id": "72b88dfda91b",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
+        "published_at": "2026-12-29T01:42:45+01:00",
+        "fetched_at": "2026-12-29T02:00:54+01:00",
+        "category": "world",
+        "sv": {
+          "title": "USA attackerar i Iran",
+          "summary": "Slog till i Hormuzsundet",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "US attacks in Iran",
+          "summary": "Struck in the Strait of Hormuz"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-29T02:00:58+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "25078c083d04",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/usa-attackerat-iransk-dronare",
+          "published_at": "2026-12-29T05:12:55+01:00",
+          "sv": {
+            "title": "USA: Attackerat iransk drönare"
+          },
+          "en": {
+            "title": "US: Iranian drone attacked"
+          }
+        },
+        {
+          "id": "cffae2424124",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/M510z0/usa-attackerat-iransk-dronare",
+          "published_at": "2026-12-29T04:51:18+01:00",
+          "sv": {
+            "title": "USA: Attackerat iransk drönare"
+          },
+          "en": {
+            "title": "USA: Iranian Drone Attacked"
+          }
+        },
+        {
+          "id": "72b88dfda91b",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
+          "published_at": "2026-12-29T01:42:45+01:00",
+          "sv": {
+            "title": "USA attackerar i Iran"
+          },
+          "en": {
+            "title": "US attacks in Iran"
           }
         }
       ]
@@ -2148,68 +2311,6 @@
           },
           "en": {
             "title": "Decline of cod in Öresund threatens fragile balance"
-          }
-        }
-      ]
-    },
-    {
-      "id": "72b88dfda91b",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-29T01:42:45+01:00",
-      "last_published_at": "2026-12-29T04:51:18+01:00",
-      "lead": {
-        "id": "72b88dfda91b",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
-        "published_at": "2026-12-29T01:42:45+01:00",
-        "fetched_at": "2026-12-29T02:00:54+01:00",
-        "category": "world",
-        "sv": {
-          "title": "USA attackerar i Iran",
-          "summary": "Slog till i Hormuzsundet",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "US attacks in Iran",
-          "summary": "Struck in the Strait of Hormuz"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-29T02:00:58+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cffae2424124",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/M510z0/usa-attackerat-iransk-dronare",
-          "published_at": "2026-12-29T04:51:18+01:00",
-          "sv": {
-            "title": "USA: Attackerat iransk drönare"
-          },
-          "en": {
-            "title": "USA: Iranian Drone Attacked"
-          }
-        },
-        {
-          "id": "72b88dfda91b",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=40c69d2f-9278-4a00-aa18-d40e79d71f0d",
-          "published_at": "2026-12-29T01:42:45+01:00",
-          "sv": {
-            "title": "USA attackerar i Iran"
-          },
-          "en": {
-            "title": "US attacks in Iran"
           }
         }
       ]
