@@ -1,7 +1,86 @@
 {
-  "generated_at": "2026-12-29T21:16:10+01:00",
+  "generated_at": "2026-12-29T21:30:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "07119e676e1d",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/4EzP2g/spokade-pa-museet-hyrde-in-healer",
+      "guid": "https://www.svd.se/a/4EzP2g/spokade-pa-museet-hyrde-in-healer?utm_medium=rss",
+      "published_at": "2026-12-29T21:21:06+01:00",
+      "fetched_at": "2026-12-29T21:30:51+01:00",
+      "category": "culture",
+      "image_url": "https://akamai.vgc.no/v2/images/9685c05c-46c2-379d-8efd-75107c11a43c?format=auto&s=27038315483824a5c0f86bd16ddcb07f38c5d600&w=1000",
+      "sv": {
+        "title": "Spökade på museet – hyrde in healer",
+        "summary": "Det danska Nationalmuseet i Köpenhamn lät anlita en healer. Uppdraget var att driva ut onda andar ur…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Spooked at the museum – hired a healer",
+        "summary": "Denmark's National Museum in Copenhagen had a healer brought in. The assignment was to drive evil spirits out of…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T21:30:57+01:00"
+      }
+    },
+    {
+      "id": "e1187b5ad531",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/orron-sakrar-tysk-elnatskapacitet-hojer-investeringsprognos",
+      "guid": "4c0dd798-dd35-44c5-bd32-e4d6cd16d509",
+      "published_at": "2026-12-29T21:18:33+01:00",
+      "fetched_at": "2026-12-29T21:30:53+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Orrön säkrar tysk elnätskapacitet – höjer investeringsprognos",
+        "summary": "Det Lundinkontrollerade energibolaget Orrön Energy har accepterat elnätsanslutningar i Tyskland på sammanlagt 4 GW för datacenter- och batteriprojekt. Samtidigt höjer bolaget investeringsprognosen för 2026 från 10 till 16 miljoner euro.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Orrön secures German grid capacity – raises investment forecast",
+        "summary": "Lundin-controlled energy company Orrön Energy has accepted grid connections in Germany totalling 4 GW for data centre and battery projects. At the same time, the company raises its 2026 investment forecast from EUR 10 million to EUR 16 million."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T21:30:57+01:00"
+      }
+    },
+    {
+      "id": "f17ec9061692",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/guldet-faller-mot-arslagsta",
+      "guid": "bfb51079-ba44-4e11-b23b-3bcbb195a289",
+      "published_at": "2026-12-29T21:15:27+01:00",
+      "fetched_at": "2026-12-29T21:30:53+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Guldet faller mot årslägsta",
+        "summary": "Guldpriset har inlett veckan med nya nedgångar och går mot sitt sämsta år sedan 2013.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Gold falls toward yearly low",
+        "summary": "The gold price has opened the week with further declines and is heading for its worst year since 2013."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T21:30:57+01:00"
+      }
+    },
     {
       "id": "3d45809498d6",
       "schema_version": 1,
@@ -29,6 +108,39 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T21:16:09+01:00"
+      }
+    },
+    {
+      "id": "b16b4b797c4a",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/politik/forskollarare-och-advokat-har-ar-politikernas-yrken.faddc176-2f8f-5d1d-a7bb-e5d9d01a11a0",
+      "guid": "faddc176-2f8f-5d1d-a7bb-e5d9d01a11a0",
+      "published_at": "2026-12-29T21:02:53+01:00",
+      "fetched_at": "2026-12-29T21:30:53+01:00",
+      "category": "politics",
+      "feed_categories": [
+        "Politik",
+        "Tagg: Politik Göteborg",
+        "Tagg: Arbete",
+        "Tagg: Politik"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/6aa73d36-a7b8-348d-bdff-93d437083ba8",
+      "sv": {
+        "title": "Här är toppolitikernas jobb och utbildningar",
+        "summary": "Det gjorde kommunalråden i Göteborg innan de blev politiker.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Here are the top politicians' jobs and education",
+        "summary": "That is what the municipal commissioners in Göteborg did before they became politicians."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T21:30:57+01:00"
       }
     },
     {
@@ -5321,122 +5433,6 @@
       "en": {
         "title": "Opposition leader arrested in Cuba",
         "summary": "Opposition leader Manuel Cuesta Morúa has been arrested by Cuban authorities, AFP reports. In the wake of the US attack, he was taken from his home in Havana by security agents on Monday, the opposition group he leads says."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T14:01:04+01:00"
-      }
-    },
-    {
-      "id": "308ee9553079",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/qORqL1/oppositionsledare-gripen-pa-kuba",
-      "guid": "https://www.aftonbladet.se/nyheter/a/qORqL1/oppositionsledare-gripen-pa-kuba?utm_medium=rss",
-      "published_at": "2026-12-29T13:51:40+01:00",
-      "fetched_at": "2026-12-29T14:00:56+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/56d5b89d-72fb-3e2f-9355-8c98dfeec88a?format=auto&s=b585144036782c15bd25fa985867d08d59586903&w=1000",
-      "sv": {
-        "title": "Oppositionsledare gripen på Kuba",
-        "summary": "Oppositionsledaren Manuel Cuesta Morúa har gripits av kubanska myndigheter, rapporterar AFP.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Opposition leader arrested in Cuba",
-        "summary": "Opposition leader Manuel Cuesta Morúa has been arrested by Cuban authorities, AFP reports."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T14:01:04+01:00"
-      }
-    },
-    {
-      "id": "7985c5e46494",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/varlden/tio-positiva-nyheter-fran-aret-som-gatt-2",
-      "guid": "https://www.dn.se/varlden/tio-positiva-nyheter-fran-aret-som-gatt-2/",
-      "published_at": "2026-12-29T13:51:37+01:00",
-      "fetched_at": "2026-12-29T14:00:55+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/ba/db5a6810-2782-4c3b-adb4-9a8a22da5eaf.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Tio positiva nyheter från året som gått",
-        "summary": "I en tid av krig och politisk oro kan det vara svårt att hitta ljuspunkter. DN har samlat tio positiva nyheter från året som gått.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Ten positive stories from the past year",
-        "summary": "In a time of war and political unrest it can be hard to find bright spots. DN has gathered ten positive news stories from the past year."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T14:01:04+01:00"
-      }
-    },
-    {
-      "id": "725e01a13338",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/italien-godkanner-budgeten-for-2027",
-      "guid": "44347dd6-7cc0-45cd-b959-898dd92a3c3d",
-      "published_at": "2026-12-29T13:51:24+01:00",
-      "fetched_at": "2026-12-29T14:00:57+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Italien godkänner budgeten för 2027",
-        "summary": "Italiens senat godkände på tisdagen regeringens budget för 2027, som innehåller flera skattelättnader inför nästa års parlamentsval. Det rapporterar Bloomberg News.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Italy approves 2027 budget",
-        "summary": "Italy's Senate on Tuesday approved the government's 2027 budget, which contains several tax cuts ahead of next year's parliamentary election. Bloomberg News reports."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T14:01:04+01:00"
-      }
-    },
-    {
-      "id": "cfd26503c91f",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/ekonomi/30-goteborgare-sa-hog-ar-min-hyra.6017b687-7548-5133-a440-fb84f16fb6ce",
-      "guid": "6017b687-7548-5133-a440-fb84f16fb6ce",
-      "published_at": "2026-12-29T13:47:03+01:00",
-      "fetched_at": "2026-12-29T14:00:57+01:00",
-      "category": "economy",
-      "feed_categories": [
-        "Ekonomi",
-        "Tagg: Hyresrätt",
-        "Tagg: Göteborg",
-        "Tagg: Hyresvärd",
-        "Tagg: Hyresgästföreningen",
-        "Tagg: Allmännyttan",
-        "Tagg: Bostad"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/b1aacc78-4aaa-361e-b990-b25bfeb24fb9",
-      "sv": {
-        "title": "30 göteborgare: Så hög är min hyra",
-        "summary": "Jämför din hyra med snittet i Göteborg.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "30 Göteborg residents: This is how high my rent is",
-        "summary": "Compare your rent with the average in Göteborg."
       },
       "translation": {
         "status": "done",
