@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-29T11:46:02+01:00",
+  "generated_at": "2026-12-29T12:01:09+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c3dc908e9725",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/R1ygM8/smorgastarta-aterkallas-risk-for-allergiska",
+      "guid": "https://www.aftonbladet.se/nyheter/a/R1ygM8/smorgastarta-aterkallas-risk-for-allergiska?utm_medium=rss",
+      "published_at": "2026-12-29T12:00:08+01:00",
+      "fetched_at": "2026-12-29T12:01:00+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Smörgåstårta återkallas – risk för allergiska",
+        "summary": "En smörgåstårta som kan innehålla räkor i stället för skinka återkallas, skriver producenten Nyhléns…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Sandwich cake recalled over risk of allergic reactions",
+        "summary": "A sandwich cake that may contain shrimp instead of ham is being recalled, according to the producer Nyhléns…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-29T12:01:07+01:00"
+      }
+    },
     {
       "id": "14501b59a858",
       "schema_version": 1,
@@ -5580,33 +5606,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-20T06:30:57+01:00"
-      }
-    },
-    {
-      "id": "72e57ccb7061",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/9BEklE/tove-lifvendahl-har-last-mitt-liv-med-adoptionerna-av-elisabeth-sandberg",
-      "guid": "https://www.svd.se/a/9BEklE/tove-lifvendahl-har-last-mitt-liv-med-adoptionerna-av-elisabeth-sandberg?utm_medium=rss",
-      "published_at": "2026-12-20T05:00:00+01:00",
-      "fetched_at": "2026-12-20T05:00:47+01:00",
-      "category": "other",
-      "image_url": "https://akamai.vgc.no/v2/images/c9b51bf1-8d10-3969-87af-d7e5df077f61?format=auto&s=daf940929a1c4af736dc967dcdcb53634692b114&w=450",
-      "sv": {
-        "title": "Lucka 20: Om barns rätt och vuxnas ansvar",
-        "summary": "Adoptioner är kringgärdade av katastrofer och svåra etiska val.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Door 20: On children's rights and adults' responsibility",
-        "summary": "Adoptions are surrounded by disasters and difficult ethical choices."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-20T05:00:56+01:00"
       }
     }
   ]
