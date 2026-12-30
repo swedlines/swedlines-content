@@ -1,7 +1,60 @@
 {
-  "generated_at": "2026-12-30T08:01:10+01:00",
-  "count": 130,
+  "generated_at": "2026-12-30T08:15:47+01:00",
+  "count": 135,
   "items": [
+    {
+      "id": "7b87bb6ae039",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sport/sjukdomskaos-tva-svenska-avhopp-fran-tour-de-ski",
+      "guid": "6716fa05-c932-41e0-b011-9c843b36002f",
+      "published_at": "2026-12-30T08:12:06+01:00",
+      "fetched_at": "2026-12-30T08:15:42+01:00",
+      "category": "sports",
+      "image_url": "https://static.bonniernews.se/ba/588f883b-b721-4faa-85c4-c80891965f49.jpg?width=600",
+      "sv": {
+        "title": "Sjukdomskaos – två svenska avhopp från Tour de Ski",
+        "summary": "Två svenskor har drabbats av sjukdom inför premiären av Tour de Ski i franska Les Rousses.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Illness chaos – two Swedish withdrawals from Tour de Ski",
+        "summary": "Two Swedish women have been struck by illness ahead of the opening of Tour de Ski in Les Rousses, France."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T08:15:46+01:00"
+      }
+    },
+    {
+      "id": "b5266d457a4f",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/live/brittiska-huspriser-sjunker-86QPe",
+      "guid": "57767bc1-7b3d-41a4-b798-4f5b0c1ffa90",
+      "published_at": "2026-12-30T08:06:50+01:00",
+      "fetched_at": "2026-12-30T08:15:40+01:00",
+      "category": "economy",
+      "sv": {
+        "title": "Brittiska huspriser sjunker",
+        "summary": "Huspriserna i Storbritannien sjönk med 0,4 procent i december jämfört med månaden före. Jämfört med samma månad föregående år sjönk priserna 0,1 procent, efter oförändrade priser i november.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "UK house prices fall",
+        "summary": "House prices in the United Kingdom fell by 0.4 percent in December compared with the previous month. Compared with the same month last year, prices fell by 0.1 percent, after unchanged prices in November."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T08:15:46+01:00"
+      }
+    },
     {
       "id": "690160a2f5ed",
       "schema_version": 1,
@@ -26,6 +79,59 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-30T08:01:04+01:00"
+      }
+    },
+    {
+      "id": "b259a68c7ef0",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9373294",
+      "guid": "rss:sr.se/article/9373294",
+      "published_at": "2026-12-30T07:59:00+01:00",
+      "fetched_at": "2026-12-30T08:15:38+01:00",
+      "category": "science_tech",
+      "sv": {
+        "title": "Google utsatt för hackerattack",
+        "summary": "Hackare har kommit över källkoden till två av Googles språkmodeller för AI, uppger företaget. Intrånget ska ha skett i en molnbaserad testmiljö och Google säger att det inte finns tecken på manipulerade modeller eller läckta användardata.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Google hit by hacker attack",
+        "summary": "Hackers have obtained the source code of two of Google's AI language models, the company says. The intrusion is said to have taken place in a cloud-based test environment, and Google says there are no signs of manipulated models or leaked user data."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T08:15:46+01:00"
+      }
+    },
+    {
+      "id": "c4d39805115f",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/tesla-far-ny-affar-nar-bilen-kor-sjalv",
+      "guid": "1afd5569-2cae-47af-a94f-1327e0b8d736",
+      "published_at": "2026-12-30T07:57:46+01:00",
+      "fetched_at": "2026-12-30T08:15:40+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/6576c118-5710-454d-82e3-b1ca4957e5b3.jpeg?width=600",
+      "sv": {
+        "title": "Tesla får ny affär när bilen kör själv",
+        "summary": "Efter att Tesla fått godkänt för sitt avancerade förarstöd i Sverige börjar det rullas ut i nya bilar redan till helgen och sedan även till äldre bilar. För Tesla ger det nya intäkter med månadsabonnemang på nära 1.000 kronor. Även om bilen kan köra själv är det dock föraren som har ansvaret.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Tesla gets new deal as the car drives itself",
+        "summary": "After Tesla received approval for its advanced driver assistance system in Sweden, it will begin rolling out in new cars as early as this weekend, and then to older cars as well. For Tesla, it brings new revenue with monthly subscriptions of close to SEK 1,000. Even if the car can drive itself, however, it is the driver who is responsible."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T08:15:46+01:00"
       }
     },
     {
@@ -518,6 +624,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-30T07:30:59+01:00"
+      }
+    },
+    {
+      "id": "f3254e618923",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/kM3kej/man-skot-raketer-vilt-omkring-sig",
+      "guid": "https://www.aftonbladet.se/nyheter/a/kM3kej/man-skot-raketer-vilt-omkring-sig?utm_medium=rss",
+      "published_at": "2026-12-30T07:15:19+01:00",
+      "fetched_at": "2026-12-30T08:15:39+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Fyrverkerikaos i Väst – sköt raketer ”vilt omkring sig”",
+        "summary": "Man sköt ”vilt omkring sig”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fireworks chaos in Väst – fired rockets \"wildly around\"",
+        "summary": "A man fired \"wildly around him\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T08:15:46+01:00"
       }
     },
     {
