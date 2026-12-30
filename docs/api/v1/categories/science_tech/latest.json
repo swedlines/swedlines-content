@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-30T17:15:52+01:00",
+  "generated_at": "2026-12-30T18:01:14+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a10e7f46a150",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/sverige/har-ar-arets-stora-genombrott-i-forskningen",
+      "guid": "37cd4179-4f1b-4abe-8b39-2e0349db6c6b",
+      "published_at": "2026-12-30T18:00:00+01:00",
+      "fetched_at": "2026-12-30T18:01:06+01:00",
+      "category": "science_tech",
+      "image_url": "https://static.bonniernews.se/ba/6489e1ce-8b52-4bfd-9119-726c0c73fd8c.jpg?width=600",
+      "sv": {
+        "title": "Här är årets stora genombrott i forskningen",
+        "summary": "AI tar matematikens värld med storm, läkemedel ger cancer- och hepatitsjuka hopp och teleskop visar nya sidor av rymden. Här är några av årets vetenskapliga genombrott.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Here are this year's major research breakthroughs",
+        "summary": "AI is taking the world of mathematics by storm, medicines give hope to people with cancer and hepatitis, and telescopes reveal new sides of space. Here are some of the year's scientific breakthroughs."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T18:01:12+01:00"
+      }
+    },
     {
       "id": "ca15baac4cc4",
       "schema_version": 1,
@@ -5405,32 +5432,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-16T17:30:59+01:00"
-      }
-    },
-    {
-      "id": "01349ba2aa80",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/inrikes/200-000-coopkunder-drabbade-av-dataintrang",
-      "guid": "https://www.svt.se/nyheter/inrikes/200-000-coopkunder-drabbade-av-dataintrang",
-      "published_at": "2026-12-16T16:57:27+01:00",
-      "fetched_at": "2026-12-16T17:00:55+01:00",
-      "category": "science_tech",
-      "sv": {
-        "title": "200 000 Coopkunder drabbade av dataintrång",
-        "summary": "Omkring 200 000 Coopkunder har drabbats av ett dataintrång. Personuppgifter kan ha hamnat i orätta händer.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "200,000 Coop customers affected by data breach",
-        "summary": "Around 200,000 Coop customers have been affected by a data breach. Personal data may have fallen into the wrong hands."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-16T17:01:04+01:00"
       }
     }
   ]
