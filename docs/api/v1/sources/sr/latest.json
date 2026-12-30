@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-30T07:01:04+01:00",
+  "generated_at": "2026-12-30T07:31:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "146ecd8a4e0a",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9373280",
+      "guid": "rss:sr.se/article/9373280",
+      "published_at": "2026-12-30T07:16:00+01:00",
+      "fetched_at": "2026-12-30T07:30:50+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trump: Det pågår samtal med Kuba",
+        "summary": "Efter USA:s attack mot Kuba i måndags hävdar Donald Trump att utrikesminister Marco Rubio för täta och direkta samtal med myndigheterna i Havanna. Det avvisas av Kubas president Miguel Díaz-Canel och Kuba har brutit de diplomatiska förbindelserna med USA.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Trump: Talks with Cuba are ongoing",
+        "summary": "Following the US attack on Cuba on Monday, Donald Trump claims that Secretary of State Marco Rubio has had frequent and direct talks with the authorities in Havana. This is rejected by Cuban President Miguel Díaz-Canel, and Cuba has severed diplomatic relations with the United States."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T07:30:59+01:00"
+      }
+    },
     {
       "id": "6be18cc59886",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T10:15:54+01:00"
-      }
-    },
-    {
-      "id": "5bfc418cd279",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9367443",
-      "guid": "rss:sr.se/article/9367443",
-      "published_at": "2026-12-22T06:52:00+01:00",
-      "fetched_at": "2026-12-22T07:00:57+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Torka hotar den indiska kardemummaskörden",
-        "summary": "Indien är världens näst största producent av kardemumma men nu hotas produktionen av väderfenomenet El Nino. Regnet har nästan helt uteblivit i år och en plantageägare som Ekot träffat, beräknar att halva hans skörd torkar bort.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Drought threatens India's cardamom harvest",
-        "summary": "India is the world's second-largest producer of cardamom, but production is now threatened by the El Niño weather phenomenon. Rain has almost entirely failed this year, and a plantation owner whom Ekot spoke to estimates that half his harvest will dry up."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T07:01:05+01:00"
       }
     }
   ]
