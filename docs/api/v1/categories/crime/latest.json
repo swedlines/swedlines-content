@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-12-30T09:15:51+01:00",
+  "generated_at": "2026-12-30T09:31:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "96bdf8427815",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81667",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81667&utm_medium=rss",
+      "published_at": "2026-12-30T09:29:04+01:00",
+      "fetched_at": "2026-12-30T09:30:51+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "15-årig flicka åtalas för mord i Vårby"
+      },
+      "en": {
+        "title": "15-year-old girl charged with murder in Vårby"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T09:30:58+01:00"
+      }
+    },
+    {
+      "id": "5d729fb95c3c",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=8aac6a2f-0ce4-4dff-ad26-2db4921ed63e",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=8aac6a2f-0ce4-4dff-ad26-2db4921ed63e",
+      "published_at": "2026-12-30T09:13:28+01:00",
+      "fetched_at": "2026-12-30T09:30:51+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Flicka åtalas för mord i Vårby",
+        "summary": "Pojke sköts till döds på fotbollsplan",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Girl charged with murder in Vårby",
+        "summary": "Boy shot dead on football pitch"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T09:30:58+01:00"
+      }
+    },
     {
       "id": "19f023bc404e",
       "schema_version": 1,
@@ -133,6 +182,40 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-30T09:01:04+01:00"
+      }
+    },
+    {
+      "id": "be95e082eb78",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/krim/brottsmisstankarna-forsvagade-efter-pulverbrev-i-munkedal.be4323e2-0c03-59c2-ba25-fc5de0cbdd41",
+      "guid": "be4323e2-0c03-59c2-ba25-fc5de0cbdd41",
+      "published_at": "2026-12-30T08:52:36+01:00",
+      "fetched_at": "2026-12-30T09:30:53+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Krim",
+        "Tagg: Brott och straff",
+        "Tagg: Uppdatera mig - BEHOV",
+        "Tagg: Polisen",
+        "Tagg: breaking-GP"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/5a34b288-d8a9-340a-9f42-4d7bf46eb867",
+      "sv": {
+        "title": "Polis kallades till Munkedal efter larm om pulverbrev",
+        "summary": "Brottsmisstankarna har försvagats efter larmet",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police called to Munkedal after alarm over powder letter",
+        "summary": "Suspicions of crime have weakened after the alarm"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T09:30:58+01:00"
       }
     },
     {
@@ -5332,87 +5415,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T12:15:50+01:00"
-      }
-    },
-    {
-      "id": "edc960d19983",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/har-jagar-polisen-valfardsfuskarna",
-      "guid": "93f8235f-cbda-44dd-8997-2695b19880e1",
-      "published_at": "2026-12-26T11:00:19+01:00",
-      "fetched_at": "2026-12-26T11:01:05+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/84f2e700-357e-476b-b762-4a377ee04516.jpg?width=600",
-      "sv": {
-        "title": "Här jagar polisen välfärdsfuskarna",
-        "summary": "På Arlanda pågår jakten på välfärdsfuskarna – de sjukskrivna som inte är sjuka, garantipensionärerna som bara bor i Sverige på papperet och de som går på a-kassa fastän de jobbar utomlands. – Det är mycket mer utbrett än man kan föreställa sig, säger Arlandas kommunpolis Fredrik Wernerson.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Here's how police are hunting welfare cheats",
-        "summary": "At Arlanda, the hunt for welfare cheats is underway: sick-leave claimants who are not ill, guaranteed pension recipients who live in Sweden only on paper, and people drawing unemployment insurance while working abroad. \"It is far more widespread than one might imagine,\" says Arlanda municipal police officer Fredrik Wernerson."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T11:01:10+01:00"
-      }
-    },
-    {
-      "id": "893ff3a79490",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/lMzyle/har-jagar-polisen-valfardsfuskarna",
-      "guid": "https://www.svd.se/a/lMzyle/har-jagar-polisen-valfardsfuskarna?utm_medium=rss",
-      "published_at": "2026-12-26T11:00:12+01:00",
-      "fetched_at": "2026-12-26T11:15:41+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/1767c9b4-b3f8-3573-9ed0-6ef45f0b1867?format=auto&s=177566fb35c9ba474581155ffa6553bc89924579&w=1000",
-      "sv": {
-        "title": "Här jagar polisen välfärdsfuskarna",
-        "summary": "På Arlanda pågår jakten på välfärdsfuskarna – de sjukskrivna som inte är sjuka, garantipensionärerna…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Here the police are hunting welfare cheats",
-        "summary": "At Arlanda, the hunt for welfare cheats is underway – people on sick leave who are not sick, guaranteed pension recipients…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T11:15:49+01:00"
-      }
-    },
-    {
-      "id": "c22263f026b0",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/R1yela/har-jagar-polisen-valfardsfuskarna",
-      "guid": "https://www.aftonbladet.se/nyheter/a/R1yela/har-jagar-polisen-valfardsfuskarna?utm_medium=rss",
-      "published_at": "2026-12-26T11:00:12+01:00",
-      "fetched_at": "2026-12-26T11:15:41+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/1767c9b4-b3f8-3573-9ed0-6ef45f0b1867?format=auto&s=177566fb35c9ba474581155ffa6553bc89924579&w=1000",
-      "sv": {
-        "title": "Här jagar polisen välfärdsfuskarna",
-        "summary": "På Arlanda pågår jakten på välfärdsfuskarna – de sjukskrivna som inte är sjuka, garantipensionärerna…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Here the police are hunting welfare cheats",
-        "summary": "At Arlanda, the hunt for welfare cheats is underway – people on sick leave who are not sick, guaranteed pension recipients…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T11:15:49+01:00"
       }
     }
   ]
