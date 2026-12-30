@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-30T22:31:00+01:00",
+  "generated_at": "2026-12-30T22:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "759a4cee62d9",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/kims-hot-mot-trump-efter-kuba-attacken",
+      "guid": "https://www.expressen.se/nyheter/varlden/kims-hot-mot-trump-efter-kuba-attacken/",
+      "published_at": "2026-12-30T22:31:19+01:00",
+      "fetched_at": "2026-12-30T22:45:42+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Kims hot mot Trump – efter Kuba-attacken",
+        "summary": "De har beskrivits som goda vänner. Men relationen mellan Donald Trump och Kim Jong-Un ser ut att vara frostig efter Kuba-attacken. – USA är en skurkstat som har satt världsrekord i aggression mot suveräna stater, säger Kim i ett tal på onsdagen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Kim threatens Trump after Cuba attack",
+        "summary": "They have been described as good friends. But the relationship between Donald Trump and Kim Jong-Un appears to be frosty after the Cuba attack. – The USA is a rogue state that has set a world record in aggression against sovereign states, says Kim in a speech on Wednesday."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T22:45:46+01:00"
+      }
+    },
     {
       "id": "0a62271f3f27",
       "schema_version": 1,
@@ -5430,40 +5456,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-30T14:15:43+01:00"
-      }
-    },
-    {
-      "id": "332f2b93ba48",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/krim/familjen-efter-ovanliga-atalet-betyder-oerhort-mycket.d2fb467c-81fb-5bd4-9030-056404583601",
-      "guid": "d2fb467c-81fb-5bd4-9030-056404583601",
-      "published_at": "2026-12-30T14:01:53+01:00",
-      "fetched_at": "2026-12-30T14:30:55+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Krim",
-        "Tagg: Polisen",
-        "Tagg: Brott och straff",
-        "Tagg: Uppdatera mig - BEHOV",
-        "Tagg: breaking-GP"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/78bb7507-133e-30c0-b0d7-758acdf1ce7b",
-      "sv": {
-        "title": "Pojke dog i olycka med A-traktor vid Tjörnbron",
-        "summary": "Ägaren av den verkstad som trimmade pojkens moped i Göteborg åtalas för dödsolyckan",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Boy died in accident with A-tractor at Tjörn Bridge",
-        "summary": "The owner of the workshop that tuned the boy's moped in Göteborg is charged over the fatal accident."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-30T14:31:00+01:00"
       }
     }
   ]
