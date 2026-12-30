@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-30T05:15:48+01:00",
+  "generated_at": "2026-12-30T05:45:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8562464f8912",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=4b8b0bd0-ce15-4b21-9d17-1f192ea46d24",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=4b8b0bd0-ce15-4b21-9d17-1f192ea46d24",
+      "published_at": "2026-12-30T05:39:03+01:00",
+      "fetched_at": "2026-12-30T05:45:39+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Brand i Rinkeby",
+        "summary": "Stor insats i Rinkeby",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire in Rinkeby",
+        "summary": "Major response in Rinkeby"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T05:45:45+01:00"
+      }
+    },
     {
       "id": "7ebca4ec8e7e",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T12:15:50+01:00"
-      }
-    },
-    {
-      "id": "d1e7b1e0f9c6",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=0f3dbea5-fa42-42b8-8e30-8b14fcf6fb7d",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=0f3dbea5-fa42-42b8-8e30-8b14fcf6fb7d",
-      "published_at": "2026-12-26T11:24:53+01:00",
-      "fetched_at": "2026-12-26T11:30:45+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Finska gränsbevakningen har inlett utredning – misstänkt intrång",
-        "summary": "Ryskt plan kränkte luftrum",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Finnish border guard opens investigation – suspected airspace violation",
-        "summary": "Russian plane violated airspace"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T11:30:49+01:00"
       }
     }
   ]
