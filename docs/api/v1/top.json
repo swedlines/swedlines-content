@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:15:48+01:00",
+  "generated_at": "2026-12-30T15:31:01+01:00",
   "count": 30,
   "stories": [
     {
@@ -1918,6 +1918,68 @@
       ]
     },
     {
+      "id": "dfd6cf3bed0c",
+      "source_count": 2,
+      "sources": [
+        "svt",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-30T15:05:06+01:00",
+      "last_published_at": "2026-12-30T15:26:13+01:00",
+      "lead": {
+        "id": "dfd6cf3bed0c",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/vastmanland/manen-som-skots-vid-kungliga-slottet-doms-till-rattspsykiatrisk-vard",
+        "guid": "https://www.svt.se/nyheter/lokalt/vastmanland/manen-som-skots-vid-kungliga-slottet-doms-till-rattspsykiatrisk-vard",
+        "published_at": "2026-12-30T15:05:06+01:00",
+        "fetched_at": "2026-12-30T15:15:35+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Mannen som sköts vid Kungliga slottet döms till rättspsykiatrisk vård",
+          "summary": "Den 35-åriga man som stod åtalad för att först ha hotat högvakten och sedan polisen utanför Kungliga slottet i Stockholm dömdes under onsdagen till rättspsykiatrisk vård.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Man shot outside Royal Palace sentenced to forensic psychiatric care",
+          "summary": "The 35-year-old man who was charged with first threatening the Royal Guard and then the police outside the Royal Palace in Stockholm was sentenced on Wednesday to forensic psychiatric care."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-30T15:15:44+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6352ed4e4d8b",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R1yLB8/rattspsykiatrisk-vard-for-knivman-vid-slottet",
+          "published_at": "2026-12-30T15:26:13+01:00",
+          "sv": {
+            "title": "Rättspsykiatrisk vård för knivman vid slottet"
+          },
+          "en": {
+            "title": "Forensic psychiatric care for knife attacker at the palace"
+          }
+        },
+        {
+          "id": "dfd6cf3bed0c",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/manen-som-skots-vid-kungliga-slottet-doms-till-rattspsykiatrisk-vard",
+          "published_at": "2026-12-30T15:05:06+01:00",
+          "sv": {
+            "title": "Mannen som sköts vid Kungliga slottet döms till rättspsykiatrisk vård"
+          },
+          "en": {
+            "title": "Man shot outside Royal Palace sentenced to forensic psychiatric care"
+          }
+        }
+      ]
+    },
+    {
       "id": "20a62c02638a",
       "source_count": 2,
       "sources": [
@@ -2478,69 +2540,6 @@
           },
           "en": {
             "title": "Prosecutors seek to block Holmes's attempt to overturn verdict"
-          }
-        }
-      ]
-    },
-    {
-      "id": "84161d537c07",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-30T09:58:55+01:00",
-      "last_published_at": "2026-12-30T10:03:33+01:00",
-      "lead": {
-        "id": "84161d537c07",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/EbwG83/ny-lag-norska-polisen-ska-bara-vapen-i-tjanst",
-        "guid": "https://www.aftonbladet.se/nyheter/a/EbwG83/ny-lag-norska-polisen-ska-bara-vapen-i-tjanst?utm_medium=rss",
-        "published_at": "2026-12-30T09:58:55+01:00",
-        "fetched_at": "2026-12-30T10:01:02+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/a37aa7c3-1e75-3017-a37a-50af6649ef5e?format=auto&s=0a1b72ed54949f2f5ae245c9ce5d5b2436dda813&w=1000",
-        "sv": {
-          "title": "Ny lag: Norska polisen ska bära vapen i tjänst",
-          "summary": "De norska poliserna ska i regel vara beväpnade, enligt en ny lag som träder i kraft vid årsskiftet.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "New law: Norwegian police to carry weapons on duty",
-          "summary": "Norwegian police officers are, as a rule, to be armed under a new law that takes effect at the turn of the year."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-30T10:01:07+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e14e6a999fca",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/ny-lag-norska-polisen-ska-bara-vapen-i-tjanst",
-          "published_at": "2026-12-30T10:03:33+01:00",
-          "sv": {
-            "title": "Ny lag: Norska polisen ska bära vapen i tjänst"
-          },
-          "en": {
-            "title": "New law: Norwegian police to carry weapons on duty"
-          }
-        },
-        {
-          "id": "84161d537c07",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/EbwG83/ny-lag-norska-polisen-ska-bara-vapen-i-tjanst",
-          "published_at": "2026-12-30T09:58:55+01:00",
-          "sv": {
-            "title": "Ny lag: Norska polisen ska bära vapen i tjänst"
-          },
-          "en": {
-            "title": "New law: Norwegian police to carry weapons on duty"
           }
         }
       ]
