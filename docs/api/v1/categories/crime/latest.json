@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-30T05:45:49+01:00",
+  "generated_at": "2026-12-30T06:01:08+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ac803b8c7c0b",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/sa-vande-kroksback-har-gatt-fran-brutalt-gangvald-till-trygg-stadsdel",
+      "guid": "608c6c2c-08f8-4f20-ad06-ab819fab43ee",
+      "published_at": "2026-12-30T06:00:00+01:00",
+      "fetched_at": "2026-12-30T06:00:58+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/a1d3207c-2f1c-4659-a683-18603018908c.jpeg?width=600",
+      "sv": {
+        "title": "Så vände Kroksbäck – från brutalt gängvåld till trygg stadsdel",
+        "summary": "För tio år sedan skakades Kroksbäck av upplopp och återkommande sprängdåd och dödsskjutningar. De senaste åren har gänguppgörelserna upphört, den öppna droghandeln försvunnit och invånarna känner sig tryggare än den genomsnittlige Malmöbon. Vad är det egentligen som hänt i stadsdelen?",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "How Kroksbäck changed – from brutal gang violence to a safe district",
+        "summary": "Ten years ago Kroksbäck was shaken by riots, recurring explosive attacks and fatal shootings. In recent years the gang feuds have ceased, open drug dealing has disappeared, and residents feel safer than the average Malmö resident. What has actually happened in the district?"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T06:01:04+01:00"
+      }
+    },
     {
       "id": "946fe1781b94",
       "schema_version": 1,
@@ -5383,32 +5410,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T21:15:43+01:00"
-      }
-    },
-    {
-      "id": "5517ed71f85f",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6c719984-5eeb-4fb2-ad87-4afcaaaa6473",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6c719984-5eeb-4fb2-ad87-4afcaaaa6473",
-      "published_at": "2026-12-25T20:43:43+01:00",
-      "fetched_at": "2026-12-25T20:45:56+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Avfyrade fyrverkerier i trapphus",
-        "summary": "Polisen rycker ut",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Fireworks set off in stairwell",
-        "summary": "Police are called out"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T20:46:00+01:00"
       }
     }
   ]
