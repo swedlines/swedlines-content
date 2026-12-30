@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:01:12+01:00",
+  "generated_at": "2026-12-30T16:15:49+01:00",
   "count": 30,
   "stories": [
     {
@@ -620,6 +620,94 @@
           },
           "en": {
             "title": "Hackers attack Google – have obtained code"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b7b1cb063122",
+      "source_count": 4,
+      "sources": [
+        "svt",
+        "aftonbladet",
+        "expressen",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-30T09:45:56+01:00",
+      "last_published_at": "2026-12-30T16:10:41+01:00",
+      "lead": {
+        "id": "b7b1cb063122",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/gavleborg/politiker-i-bollnas-attackerad-vid-sitt-hem",
+        "guid": "https://www.svt.se/nyheter/lokalt/gavleborg/politiker-i-bollnas-attackerad-vid-sitt-hem",
+        "published_at": "2026-12-30T09:45:56+01:00",
+        "fetched_at": "2026-12-30T12:15:38+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Bollnäspolitiker attackerad vid sitt hem: ”Allvarligt”",
+          "summary": "Under tisdagseftermiddagen ska en politiker ha blivit attackerad i anslutning till sitt hem. Det bekräftar kommunalrådet Abdullahi Cadaani (S). Orsaken till attacken är oklar.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Bollnäs politician attacked at home: \"Serious\"",
+          "summary": "On Tuesday afternoon a politician is reported to have been attacked near their home. Municipal commissioner Abdullahi Cadaani (S) confirms this. The reason for the attack is unclear."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-30T12:15:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "87da1ac069bd",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/7ey8Pr0xRwRLNfD59qTXN2/kvinnlig-politiker-hittad-skadad-utomhus-foerhoejd-beredskap",
+          "published_at": "2026-12-30T16:10:41+01:00",
+          "sv": {
+            "title": "Kvinnlig politiker hittad skadad utomhus: ”Förhöjd beredskap”"
+          },
+          "en": {
+            "title": "Female politician found injured outdoors: \"Heightened alert\""
+          }
+        },
+        {
+          "id": "d67315cf0147",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/politiker-attackerad-vid-sitt-hem-i-bollnas",
+          "published_at": "2026-12-30T12:43:08+01:00",
+          "sv": {
+            "title": "Politiker attackerad vid sitt hem i Bollnäs"
+          },
+          "en": {
+            "title": "Politician attacked at home in Bollnäs"
+          }
+        },
+        {
+          "id": "555a0bd7cee9",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/GPQkx9/politiker-i-bollnas-attackerad-vardas-pa-sjukhus",
+          "published_at": "2026-12-30T12:40:14+01:00",
+          "sv": {
+            "title": "Politiker i Bollnäs attackerad – vårdas på sjukhus"
+          },
+          "en": {
+            "title": "Politician in Bollnäs attacked – receiving hospital care"
+          }
+        },
+        {
+          "id": "b7b1cb063122",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/gavleborg/politiker-i-bollnas-attackerad-vid-sitt-hem",
+          "published_at": "2026-12-30T09:45:56+01:00",
+          "sv": {
+            "title": "Bollnäspolitiker attackerad vid sitt hem: ”Allvarligt”"
+          },
+          "en": {
+            "title": "Bollnäs politician attacked at home: \"Serious\""
           }
         }
       ]
@@ -1604,81 +1692,6 @@
       ]
     },
     {
-      "id": "b7b1cb063122",
-      "source_count": 3,
-      "sources": [
-        "svt",
-        "aftonbladet",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-30T09:45:56+01:00",
-      "last_published_at": "2026-12-30T12:43:08+01:00",
-      "lead": {
-        "id": "b7b1cb063122",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/gavleborg/politiker-i-bollnas-attackerad-vid-sitt-hem",
-        "guid": "https://www.svt.se/nyheter/lokalt/gavleborg/politiker-i-bollnas-attackerad-vid-sitt-hem",
-        "published_at": "2026-12-30T09:45:56+01:00",
-        "fetched_at": "2026-12-30T12:15:38+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Bollnäspolitiker attackerad vid sitt hem: ”Allvarligt”",
-          "summary": "Under tisdagseftermiddagen ska en politiker ha blivit attackerad i anslutning till sitt hem. Det bekräftar kommunalrådet Abdullahi Cadaani (S). Orsaken till attacken är oklar.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Bollnäs politician attacked at home: \"Serious\"",
-          "summary": "On Tuesday afternoon a politician is reported to have been attacked near their home. Municipal commissioner Abdullahi Cadaani (S) confirms this. The reason for the attack is unclear."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-30T12:15:47+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d67315cf0147",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/politiker-attackerad-vid-sitt-hem-i-bollnas",
-          "published_at": "2026-12-30T12:43:08+01:00",
-          "sv": {
-            "title": "Politiker attackerad vid sitt hem i Bollnäs"
-          },
-          "en": {
-            "title": "Politician attacked at home in Bollnäs"
-          }
-        },
-        {
-          "id": "555a0bd7cee9",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPQkx9/politiker-i-bollnas-attackerad-vardas-pa-sjukhus",
-          "published_at": "2026-12-30T12:40:14+01:00",
-          "sv": {
-            "title": "Politiker i Bollnäs attackerad – vårdas på sjukhus"
-          },
-          "en": {
-            "title": "Politician in Bollnäs attacked – receiving hospital care"
-          }
-        },
-        {
-          "id": "b7b1cb063122",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/gavleborg/politiker-i-bollnas-attackerad-vid-sitt-hem",
-          "published_at": "2026-12-30T09:45:56+01:00",
-          "sv": {
-            "title": "Bollnäspolitiker attackerad vid sitt hem: ”Allvarligt”"
-          },
-          "en": {
-            "title": "Bollnäs politician attacked at home: \"Serious\""
-          }
-        }
-      ]
-    },
-    {
       "id": "2e4e63f70342",
       "source_count": 3,
       "sources": [
@@ -2001,6 +2014,69 @@
           },
           "en": {
             "title": "Explosions heard in Kyiv"
+          }
+        }
+      ]
+    },
+    {
+      "id": "082c04ef4407",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2026-12-30T15:48:29+01:00",
+      "last_published_at": "2026-12-30T16:05:00+01:00",
+      "lead": {
+        "id": "082c04ef4407",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/M51Kbm/kubas-president-utgor-inget-hot",
+        "guid": "https://www.aftonbladet.se/nyheter/a/M51Kbm/kubas-president-utgor-inget-hot?utm_medium=rss",
+        "published_at": "2026-12-30T15:48:29+01:00",
+        "fetched_at": "2026-12-30T16:01:04+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/033e720c-3d8c-3447-8560-d0985d0ab966?format=auto&s=8a56fdff3b0a25c59dcc742149f0dd6eb7c7cf93&w=1000",
+        "sv": {
+          "title": "Kubas president: ”Utgör inget hot”",
+          "summary": "Kubas ledare Miguel Díaz-Canel tillbakavisar återigen Washingtons påståenden att de kubanska…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Cuba's president: \"Poses no threat\"",
+          "summary": "Cuban leader Miguel Díaz-Canel once again rejects Washington's claims that the Cuban…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-30T16:01:10+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "254f9d97e4e0",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/kubas-president-utgor-inget-hot",
+          "published_at": "2026-12-30T16:05:00+01:00",
+          "sv": {
+            "title": "Kubas president: ”Utgör inget hot”"
+          },
+          "en": {
+            "title": "Cuban president: \"Poses no threat\""
+          }
+        },
+        {
+          "id": "082c04ef4407",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/M51Kbm/kubas-president-utgor-inget-hot",
+          "published_at": "2026-12-30T15:48:29+01:00",
+          "sv": {
+            "title": "Kubas president: ”Utgör inget hot”"
+          },
+          "en": {
+            "title": "Cuba's president: \"Poses no threat\""
           }
         }
       ]
@@ -2504,68 +2580,6 @@
           },
           "en": {
             "title": "Forced to cut off on SVT"
-          }
-        }
-      ]
-    },
-    {
-      "id": "09af4e663cd7",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "gp"
-      ],
-      "first_published_at": "2026-12-30T07:41:05+01:00",
-      "last_published_at": "2026-12-30T10:18:52+01:00",
-      "lead": {
-        "id": "09af4e663cd7",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/politik/gunnar-strommer-slar-tillbaka-mot-leif-gw-persson",
-        "guid": "https://www.expressen.se/nyheter/politik/gunnar-strommer-slar-tillbaka-mot-leif-gw-persson/",
-        "published_at": "2026-12-30T07:41:05+01:00",
-        "fetched_at": "2026-12-30T07:45:46+01:00",
-        "category": "politics",
-        "sv": {
-          "title": "Gunnar Strömmer slår tillbaka mot Leif GW Persson",
-          "summary": "Leif GW Persson tycker att Tidöregeringens reformer mot gängkriminaliteten varit för långtgående. Nu svarar justitieminister Gunnar Strömmer på kritiken. ”Nej, vi har inte uppnått detta genom att 'städa undan rättssäkerheten'”, skriver han på Instagram.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Gunnar Strömmer hits back at Leif GW Persson",
-          "summary": "Leif GW Persson thinks the reforms by the Tidö government against gang crime have gone too far. Now justice minister Gunnar Strömmer responds to the criticism. “No, we have not achieved this by 'sweeping legal certainty under the rug'”, he writes on Instagram."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-30T07:45:54+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "dbf11fa6dfe6",
-          "source": "gp",
-          "url": "https://www.gp.se/krim/gunnar-strommers-kritik-mot-leif-gw-persson.90f8ea11-01d4-5582-a307-2be1554d0153",
-          "published_at": "2026-12-30T10:18:52+01:00",
-          "sv": {
-            "title": "Gunnar Strömmers kritik mot Leif GW Persson"
-          },
-          "en": {
-            "title": "Gunnar Strömmer's criticism of Leif GW Persson"
-          }
-        },
-        {
-          "id": "09af4e663cd7",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/politik/gunnar-strommer-slar-tillbaka-mot-leif-gw-persson",
-          "published_at": "2026-12-30T07:41:05+01:00",
-          "sv": {
-            "title": "Gunnar Strömmer slår tillbaka mot Leif GW Persson"
-          },
-          "en": {
-            "title": "Gunnar Strömmer hits back at Leif GW Persson"
           }
         }
       ]
