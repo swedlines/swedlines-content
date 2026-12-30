@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:01:09+01:00",
+  "generated_at": "2026-12-30T20:15:47+01:00",
   "count": 30,
   "stories": [
     {
@@ -2054,6 +2054,69 @@
       ]
     },
     {
+      "id": "8c842c3ef46a",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "di"
+      ],
+      "first_published_at": "2026-12-30T19:26:54+01:00",
+      "last_published_at": "2026-12-30T19:56:17+01:00",
+      "lead": {
+        "id": "8c842c3ef46a",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/ekonomi/skarpta-krav-pa-snapchat-mindre-naket",
+        "guid": "3e54326b-deec-4b12-a65f-20edf25731fb",
+        "published_at": "2026-12-30T19:26:54+01:00",
+        "fetched_at": "2026-12-30T19:30:56+01:00",
+        "category": "science_tech",
+        "image_url": "https://static.bonniernews.se/ba/b0274786-6086-4aea-aa8b-4660f53be361.jpg?width=600",
+        "sv": {
+          "title": "Skärpta krav på Snapchat – mindre naket",
+          "summary": "Snap, moderbolaget bakom Snapchat, har ingått en förlikning som innebär man betalar 500 miljoner dollar för att öka barnsäkerheten kraftigt.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Stricter demands on Snapchat – less nudity",
+          "summary": "Snap, the parent company behind Snapchat, has entered a settlement under which it will pay USD 500 million to significantly increase child safety."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-30T19:30:59+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "03600dc393b5",
+          "source": "di",
+          "url": "https://www.di.se/live/snapchat-i-miljardforlikning-lovar-oka-barnsakerhet",
+          "published_at": "2026-12-30T19:56:17+01:00",
+          "sv": {
+            "title": "Snapchat i miljardförlikning – lovar öka barnsäkerhet"
+          },
+          "en": {
+            "title": "Snapchat in billion-dollar settlement – promises to boost child safety"
+          }
+        },
+        {
+          "id": "8c842c3ef46a",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/ekonomi/skarpta-krav-pa-snapchat-mindre-naket",
+          "published_at": "2026-12-30T19:26:54+01:00",
+          "sv": {
+            "title": "Skärpta krav på Snapchat – mindre naket"
+          },
+          "en": {
+            "title": "Stricter demands on Snapchat – less nudity"
+          }
+        }
+      ]
+    },
+    {
       "id": "d1f76cefaf57",
       "source_count": 2,
       "sources": [
@@ -2552,69 +2615,6 @@
           },
           "en": {
             "title": "Tampered A-tractor – 45-year-old charged over fatal accident"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0017af094745",
-      "source_count": 2,
-      "sources": [
-        "di",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-30T08:33:45+01:00",
-      "last_published_at": "2026-12-30T13:41:20+01:00",
-      "lead": {
-        "id": "0017af094745",
-        "schema_version": 1,
-        "source": "di",
-        "url": "https://www.di.se/live/dnb-s-dotterbolag-drabbat-av-dataintrang",
-        "guid": "7ed01163-670d-4184-8424-a037ebc0855f",
-        "published_at": "2026-12-30T08:33:45+01:00",
-        "fetched_at": "2026-12-30T08:45:45+01:00",
-        "category": "economy",
-        "image_url": "https://static.bonniernews.se/ba/1d0ca0f3-133f-4240-acb2-554380fe73b3.jpeg?width=600",
-        "sv": {
-          "title": "DNB:s dotterbolag drabbat av dataintrång",
-          "summary": "Den norska storbankens DNB:s dotterbolag DNB Finans har utsatts för ett dataintrång där uppgifter om cirka 10.000 kunder kan ha läckt.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "DNB's subsidiary hit by data breach",
-          "summary": "DNB Finans, a subsidiary of the Norwegian major bank DNB, has been subjected to a data breach in which information about around 10,000 customers may have leaked."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-30T08:45:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "44f321f63a5e",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/bkz0al/dataintranget-mot-yotpo-vaxer-var-oforberedda",
-          "published_at": "2026-12-30T13:41:20+01:00",
-          "sv": {
-            "title": "Dataintrånget mot Yotpo växer: ”Var oförberedda”"
-          },
-          "en": {
-            "title": "Data breach at Yotpo grows: \"We were unprepared\""
-          }
-        },
-        {
-          "id": "0017af094745",
-          "source": "di",
-          "url": "https://www.di.se/live/dnb-s-dotterbolag-drabbat-av-dataintrang",
-          "published_at": "2026-12-30T08:33:45+01:00",
-          "sv": {
-            "title": "DNB:s dotterbolag drabbat av dataintrång"
-          },
-          "en": {
-            "title": "DNB's subsidiary hit by data breach"
           }
         }
       ]
