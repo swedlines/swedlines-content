@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-30T01:45:46+01:00",
+  "generated_at": "2026-12-30T02:01:14+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3b0b7f0ad5f6",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=017b15b5-7e75-4028-953a-81e16d15a452",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=017b15b5-7e75-4028-953a-81e16d15a452",
+      "published_at": "2026-12-30T01:46:30+01:00",
+      "fetched_at": "2026-12-30T02:01:07+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Rubio i samtal med Kuba",
+        "summary": "Trump: ”Extremt bra”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Rubio in talks with Cuba",
+        "summary": "Trump: ”Extremely good”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T02:01:12+01:00"
+      }
+    },
     {
       "id": "bc9e3069a964",
       "schema_version": 1,
@@ -5332,32 +5358,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T14:30:54+01:00"
-      }
-    },
-    {
-      "id": "710a7ec5eca7",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/4PXwBhPkktkasgNuR5C7Bj/trump-talar-om-fred-men-startar-krig-efter-krig",
-      "guid": "4PXwBhPkktkasgNuR5C7Bj",
-      "published_at": "2026-12-28T14:20:30+01:00",
-      "fetched_at": "2026-12-28T18:45:45+01:00",
-      "category": "world",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Han talar om fred – men startar krig efter krig"
-      },
-      "en": {
-        "title": "He talks of peace – but starts war after war"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T18:45:52+01:00"
       }
     }
   ]
