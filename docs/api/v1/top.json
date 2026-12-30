@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T11:15:50+01:00",
-  "count": 24,
+  "generated_at": "2026-12-30T11:30:56+01:00",
+  "count": 27,
   "stories": [
     {
       "id": "308ee9553079",
@@ -890,6 +890,93 @@
       ]
     },
     {
+      "id": "95a7ff8baae0",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svt",
+        "tv4"
+      ],
+      "first_published_at": "2026-12-30T11:06:20+01:00",
+      "last_published_at": "2026-12-30T11:25:14+01:00",
+      "lead": {
+        "id": "95a7ff8baae0",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/j3zG8z/lurade-jagare-med-falska-polislegitimationer-flera-doms",
+        "guid": "https://www.aftonbladet.se/nyheter/a/j3zG8z/lurade-jagare-med-falska-polislegitimationer-flera-doms?utm_medium=rss",
+        "published_at": "2026-12-30T11:06:20+01:00",
+        "fetched_at": "2026-12-30T11:30:45+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Lurade jägare med falska polislegitimationer - 17 döms",
+          "summary": "17 döms i stor bedrägerihärva",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Duped hunters with fake police IDs – 17 convicted",
+          "summary": "17 convicted in major fraud scheme"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-30T11:30:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "aa2f215cce55",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Oy3vb1/17-doms-i-bedrageriharva",
+          "published_at": "2026-12-30T11:25:14+01:00",
+          "sv": {
+            "title": "17 döms i bedrägerihärva"
+          },
+          "en": {
+            "title": "17 convicted in fraud scheme"
+          }
+        },
+        {
+          "id": "c40cb16cc9a7",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/5UjmwigWk1E6ONsy8tqaTy/17-personer-doems-i-stor-bedraegerihaerva",
+          "published_at": "2026-12-30T11:24:12+01:00",
+          "sv": {
+            "title": "17 personer döms i stor bedrägerihärva"
+          },
+          "en": {
+            "title": "17 people convicted in major fraud scheme"
+          }
+        },
+        {
+          "id": "ee8fdc1090c1",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/varmland/17-doms-efter-bedrageriharvan-anvande-falska-polislegitimationer",
+          "published_at": "2026-12-30T11:17:42+01:00",
+          "sv": {
+            "title": "17 döms efter bedrägerihärvan – använde falska polislegitimationer"
+          },
+          "en": {
+            "title": "17 convicted after fraud scheme – used fake police IDs"
+          }
+        },
+        {
+          "id": "95a7ff8baae0",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/j3zG8z/lurade-jagare-med-falska-polislegitimationer-flera-doms",
+          "published_at": "2026-12-30T11:06:20+01:00",
+          "sv": {
+            "title": "Lurade jägare med falska polislegitimationer - 17 döms"
+          },
+          "en": {
+            "title": "Duped hunters with fake police IDs – 17 convicted"
+          }
+        }
+      ]
+    },
+    {
       "id": "2e4e63f70342",
       "source_count": 3,
       "sources": [
@@ -1287,6 +1374,130 @@
           },
           "en": {
             "title": "Man Received Letter With Powder – Taken to Hospital"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3febf536e922",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2026-12-30T09:13:43+01:00",
+      "last_published_at": "2026-12-30T11:25:40+01:00",
+      "lead": {
+        "id": "3febf536e922",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/noje/prisbelont-forfattare-anklagad-for-ai-fusk",
+        "guid": "516ae3cc-6a48-41aa-89a5-2c7df5a9d058",
+        "published_at": "2026-12-30T09:13:43+01:00",
+        "fetched_at": "2026-12-30T09:15:44+01:00",
+        "category": "culture",
+        "sv": {
+          "title": "Prisbelönt författare anklagad för AI-fusk",
+          "summary": "En australisk författare som tilldelats minst åtta litterära priser 2026 anklagas för att ha använt AI för att skriva sina verk, uppger The Guardian.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Prize-winning author accused of AI cheating",
+          "summary": "An Australian author who has received at least eight literary prizes in 2026 is accused of having used AI to write her works, according to The Guardian."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-30T09:15:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "8adf3db81be5",
+          "source": "dn",
+          "url": "https://www.dn.se/kultur/prisad-forfattare-anklagas-for-att-ha-ai-genererat-sina-texter",
+          "published_at": "2026-12-30T11:25:40+01:00",
+          "sv": {
+            "title": "Prisad författare anklagas för att ha AI-genererat sina texter"
+          },
+          "en": {
+            "title": "Prize-winning author accused of having AI-generated his texts"
+          }
+        },
+        {
+          "id": "3febf536e922",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/prisbelont-forfattare-anklagad-for-ai-fusk",
+          "published_at": "2026-12-30T09:13:43+01:00",
+          "sv": {
+            "title": "Prisbelönt författare anklagad för AI-fusk"
+          },
+          "en": {
+            "title": "Prize-winning author accused of AI cheating"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ddeaeca1a2c1",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-30T11:06:27+01:00",
+      "last_published_at": "2026-12-30T11:18:45+01:00",
+      "lead": {
+        "id": "ddeaeca1a2c1",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/krim/steinar-wangen-doms-for-sjalvmordsuppmaningar",
+        "guid": "https://www.expressen.se/nyheter/krim/steinar-wangen-doms-for-sjalvmordsuppmaningar/",
+        "published_at": "2026-12-30T11:06:27+01:00",
+        "fetched_at": "2026-12-30T11:15:41+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Steinar Wangen döms för självmordsuppmaningar",
+          "summary": "Steinar Wangen är en dömd självmordshjälpare i Norge och uppmanade fyra personer i Sverige att ta sina liv. I somras friades han i den svenska tingsrätten. Nu ändrar hovrätten domen – och han döms för fyra fall av uppmaning till självmord.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Steinar Wangen convicted of inciting suicide",
+          "summary": "Steinar Wangen is a convicted suicide helper in Norway who urged four people in Sweden to take their lives. Last summer he was acquitted by the Swedish district court. Now the court of appeal is overturning the ruling – and he is convicted on four counts of inciting suicide."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-30T11:15:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "18df0c87ab83",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/8PB2b1/morddomd-norrman-doms-for-uppmaning-till-sjalvmord",
+          "published_at": "2026-12-30T11:18:45+01:00",
+          "sv": {
+            "title": "Morddömd norrman döms för uppmaning till självmord"
+          },
+          "en": {
+            "title": "Previously convicted murderer from Norway convicted of inciting suicide"
+          }
+        },
+        {
+          "id": "ddeaeca1a2c1",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/krim/steinar-wangen-doms-for-sjalvmordsuppmaningar",
+          "published_at": "2026-12-30T11:06:27+01:00",
+          "sv": {
+            "title": "Steinar Wangen döms för självmordsuppmaningar"
+          },
+          "en": {
+            "title": "Steinar Wangen convicted of inciting suicide"
           }
         }
       ]

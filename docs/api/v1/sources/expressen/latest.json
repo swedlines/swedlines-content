@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-30T11:15:50+01:00",
+  "generated_at": "2026-12-30T11:30:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2673ea665424",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/krim/lakare-frias-for-mordplaner-mot-barnen",
+      "guid": "https://www.expressen.se/nyheter/krim/lakare-frias-for-mordplaner-mot-barnen/",
+      "published_at": "2026-12-30T11:23:24+01:00",
+      "fetched_at": "2026-12-30T11:30:46+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Läkare frias för mordplaner mot barnen",
+        "summary": "En kvinnlig läkare i Stockholm åtalades för att ha planerat att mörda sina två barn. Nu frias hon i tingsrätten.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Doctor cleared of plotting to murder her children",
+        "summary": "A female doctor in Stockholm was charged with planning to murder her two children. She is now acquitted by the district court."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T11:30:52+01:00"
+      }
+    },
     {
       "id": "ddeaeca1a2c1",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T19:15:41+01:00"
-      }
-    },
-    {
-      "id": "18735a85b60e",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/tv/seenthis/hemslap-eller-stelt-festkvall-pa-hemmaplan",
-      "guid": "https://www.expressen.se/tv/seenthis/hemslap-eller-stelt-festkvall-pa-hemmaplan",
-      "published_at": "2026-12-26T18:45:34+01:00",
-      "fetched_at": "2026-12-26T19:01:04+01:00",
-      "category": "culture",
-      "sv": {
-        "title": "Hemvändare festar loss: ”Älskar dig”",
-        "summary": "Svaren om gamla ragg • ”Då blir det en pissig kväll”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Homecomers party hard: \"Love you\"",
-        "summary": "Answers about old flings • \"Then it'll be a shitty evening\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T19:01:09+01:00"
       }
     }
   ]
