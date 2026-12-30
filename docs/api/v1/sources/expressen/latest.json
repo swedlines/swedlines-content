@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-30T16:45:53+01:00",
+  "generated_at": "2026-12-30T17:01:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2c904f78e474",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b2390ef9-a05d-4a35-bc29-dbae4f899775",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b2390ef9-a05d-4a35-bc29-dbae4f899775",
+      "published_at": "2026-12-30T16:43:38+01:00",
+      "fetched_at": "2026-12-30T17:00:57+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Bil har voltat på E22",
+        "summary": "Ligger i fel körfält",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Car has overturned on E22",
+        "summary": "Lies in the wrong lane"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T17:01:02+01:00"
+      }
+    },
     {
       "id": "58e39a9e2166",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-27T02:01:06+01:00"
-      }
-    },
-    {
-      "id": "c48b237bd669",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/mordades-for-56-ar-sedan-nu-har-en-man-gripits",
-      "guid": "https://www.expressen.se/nyheter/varlden/mordades-for-56-ar-sedan-nu-har-en-man-gripits/",
-      "published_at": "2026-12-27T01:23:44+01:00",
-      "fetched_at": "2026-12-27T01:30:53+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Mördades för 56 år sedan – nu har en man gripits",
-        "summary": "1970 försvann 15-åriga Marilee Burt i Colorado på väg hem från skolan. Nu har en 75-årig man gripits – misstänkt för att ha mördat henne, skriver CNN.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Murdered 56 years ago – now a man has been arrested",
-        "summary": "In 1970, 15-year-old Marilee Burt disappeared in Colorado on her way home from school. Now a 75-year-old man has been arrested – suspected of having murdered her, CNN reports."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-27T01:30:57+01:00"
       }
     }
   ]
