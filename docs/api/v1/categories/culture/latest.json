@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:00:59+01:00",
+  "generated_at": "2026-12-30T13:45:49+01:00",
   "count": 200,
   "items": [
     {
@@ -257,6 +257,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-30T11:30:52+01:00"
+      }
+    },
+    {
+      "id": "9eb8092ff06f",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/413299",
+      "guid": "https://tv.aftonbladet.se/video/413299?utm_medium=rss",
+      "published_at": "2026-12-30T10:31:56+01:00",
+      "fetched_at": "2026-12-30T13:45:42+01:00",
+      "category": "culture",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/ecef995ed6648aca3042c7feed3daed5.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Reportern avbryts mitt i sändning: ”Jag är live”",
+        "summary": "”Jag är live”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Reporter cut off mid-broadcast: \"I am live\"",
+        "summary": "\"I am live\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T13:45:47+01:00"
       }
     },
     {
@@ -5669,53 +5696,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T15:45:47+01:00"
-      }
-    },
-    {
-      "id": "1c660cec5132",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/kultur/guide-det-hander-i-goteborg-i-mellandagarna.5aa53e90-d62c-500f-9557-ab39f9e83f2e",
-      "guid": "5aa53e90-d62c-500f-9557-ab39f9e83f2e",
-      "published_at": "2026-12-25T14:59:56+01:00",
-      "fetched_at": "2026-12-25T15:30:55+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Kultur",
-        "Tagg: Flora Wiström",
-        "Tagg: Silvana Imam",
-        "Tagg: Valter Nilsson",
-        "Tagg: Parham",
-        "Tagg: Bastu",
-        "Tagg: Göteborgs stadsbibliotek",
-        "Tagg: Film",
-        "Tagg: Teater",
-        "Tagg: Barn",
-        "Tagg: Otto Knows",
-        "Tagg: Konserter",
-        "Tagg: Hagateatern",
-        "Tagg: Utställning",
-        "Tagg: Stadsbiblioteket",
-        "Tagg: Pustervik",
-        "Tagg: Anton Hellström",
-        "Tagg: Klubb"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/85885c65-e6e9-3cb2-b4a5-060aee2bec09",
-      "sv": {
-        "title": "Detta kan du göra i Göteborg i mellandagarna",
-        "summary": "Konserter, juldagsklubbar, författarsamtal och utställningar – GP guidar till allt skoj i stan.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "This is what you can do in Göteborg over the holidays",
-        "summary": "Concerts, Boxing Day club nights, author talks and exhibitions – GP guides you to all the fun in town."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T15:30:59+01:00"
       }
     }
   ]
