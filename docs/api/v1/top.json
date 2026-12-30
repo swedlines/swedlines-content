@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:45:50+01:00",
+  "generated_at": "2026-12-30T12:01:10+01:00",
   "count": 27,
   "stories": [
     {
@@ -990,6 +990,81 @@
       ]
     },
     {
+      "id": "4c4456c4c945",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "aftonbladet",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-30T08:40:00+01:00",
+      "last_published_at": "2026-12-30T11:54:14+01:00",
+      "lead": {
+        "id": "4c4456c4c945",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9373302",
+        "guid": "rss:sr.se/article/9373302",
+        "published_at": "2026-12-30T08:40:00+01:00",
+        "fetched_at": "2026-12-30T08:45:42+01:00",
+        "category": "economy",
+        "sv": {
+          "title": "Lyxkoncernens vd: ”Vi mjölkar våra toppkunder som kor”",
+          "summary": "Lyxkoncernen Kering, som äger bland annat Gucci, Saint Laurent och Balenciaga, kallar sina kunder som spenderar upp till 100 000 euro om året - för galningar. Kommentaren fälldes av Kerings vd, Luca de Meo, under ett personalmöte - då han också sade att koncernen ”mjölkar dem som kor”.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Luxury group's CEO: \"We milk our top clients like cows\"",
+          "summary": "The luxury group Kering, which owns Gucci, Saint Laurent and Balenciaga among others, calls its customers who spend up to EUR 100,000 a year lunatics. The comment was made by Kering's CEO, Luca de Meo, during a staff meeting – where he also said the group \"milks them like cows\"."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-30T08:45:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cda2ad915461",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/lyx-vdn-luca-de-meo-vara-kunder-ar-galna-vi-mjolkar-dem",
+          "published_at": "2026-12-30T11:54:14+01:00",
+          "sv": {
+            "title": "Lyx-vd:n Luca de Meo: Våra kunder är galna – vi mjölkar dem"
+          },
+          "en": {
+            "title": "Luxury CEO Luca de Meo: Our customers are crazy – we milk them"
+          }
+        },
+        {
+          "id": "7a7d9ddf3b9f",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/Pvy18z/guccis-kunder-jamfordes-med-galna-kor-rasar-mot-vd-n",
+          "published_at": "2026-12-30T11:51:05+01:00",
+          "sv": {
+            "title": "Lyx-vd:n jämförde toppkunderna med galna kor: ”Bekvämt”"
+          },
+          "en": {
+            "title": "Luxury CEO compared top customers to mad cows: \"Convenient\""
+          }
+        },
+        {
+          "id": "4c4456c4c945",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9373302",
+          "published_at": "2026-12-30T08:40:00+01:00",
+          "sv": {
+            "title": "Lyxkoncernens vd: ”Vi mjölkar våra toppkunder som kor”"
+          },
+          "en": {
+            "title": "Luxury group's CEO: \"We milk our top clients like cows\""
+          }
+        }
+      ]
+    },
+    {
       "id": "2e4e63f70342",
       "source_count": 3,
       "sources": [
@@ -1300,93 +1375,6 @@
           },
           "en": {
             "title": "Explosions heard in Kyiv"
-          }
-        }
-      ]
-    },
-    {
-      "id": "841679d4eba4",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "aftonbladet",
-        "gp"
-      ],
-      "first_published_at": "2026-12-29T20:25:24+01:00",
-      "last_published_at": "2026-12-29T23:49:27+01:00",
-      "lead": {
-        "id": "841679d4eba4",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=65ea8098-58db-422e-bb0a-2551f26d4d4d",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=65ea8098-58db-422e-bb0a-2551f26d4d4d",
-        "published_at": "2026-12-29T20:25:24+01:00",
-        "fetched_at": "2026-12-29T20:30:51+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Man fick brev med pulver – fördes till sjukhus",
-          "summary": "Fick symtom – förd till sjukhus",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Man Received Letter With Powder – Taken to Hospital",
-          "summary": "Developed symptoms – taken to hospital"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-29T20:30:58+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "93726bf3941d",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/man-oppnade-brev-flera-till-sjukhus",
-          "published_at": "2026-12-29T23:49:27+01:00",
-          "sv": {
-            "title": "Man öppnade brev – flera till sjukhus"
-          },
-          "en": {
-            "title": "Man Opened Letters – Several Taken to Hospital"
-          }
-        },
-        {
-          "id": "9858431a9c95",
-          "source": "gp",
-          "url": "https://www.gp.se/krim/tre-till-sjukhus-efter-kontakt-med-misstankt-pulverbrev-i-munkedal.375c4e70-d037-5dc7-991d-0b87c480f44e",
-          "published_at": "2026-12-29T22:20:07+01:00",
-          "sv": {
-            "title": "Tre till sjukhus efter kontakt med pulverbrev"
-          },
-          "en": {
-            "title": "Three taken to hospital after contact with powder letter"
-          }
-        },
-        {
-          "id": "679fdb9c76c5",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/WmqVPK/man-oppnade-brev-ford-till-sjukhus",
-          "published_at": "2026-12-29T20:26:49+01:00",
-          "sv": {
-            "title": "Man öppnade brev – flera till sjukhus"
-          },
-          "en": {
-            "title": "Man opened letter – several taken to hospital"
-          }
-        },
-        {
-          "id": "841679d4eba4",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=65ea8098-58db-422e-bb0a-2551f26d4d4d",
-          "published_at": "2026-12-29T20:25:24+01:00",
-          "sv": {
-            "title": "Man fick brev med pulver – fördes till sjukhus"
-          },
-          "en": {
-            "title": "Man Received Letter With Powder – Taken to Hospital"
           }
         }
       ]
