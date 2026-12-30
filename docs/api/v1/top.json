@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:45:45+01:00",
+  "generated_at": "2026-12-30T01:01:17+01:00",
   "count": 30,
   "stories": [
     {
@@ -1828,6 +1828,68 @@
       ]
     },
     {
+      "id": "5c410adddd56",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-30T00:51:55+01:00",
+      "last_published_at": "2026-12-30T00:51:56+01:00",
+      "lead": {
+        "id": "5c410adddd56",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/0v42K2/pensionar-vraks-efter-airbnb-uthyrning",
+        "guid": "https://www.aftonbladet.se/nyheter/a/0v42K2/pensionar-vraks-efter-airbnb-uthyrning?utm_medium=rss",
+        "published_at": "2026-12-30T00:51:55+01:00",
+        "fetched_at": "2026-12-30T01:01:04+01:00",
+        "category": "sweden",
+        "sv": {
+          "title": "Pensionär vräks efter Airbnb-uthyrning",
+          "summary": "En man i 70-årsåldern vräks från sitt seniorboende i centrala Stockholm efter att ha hyrt ut rum via…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Pensioner evicted after Airbnb subletting",
+          "summary": "A man in his 70s is being evicted from his senior housing in central Stockholm after renting out rooms via…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-30T01:01:15+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "25860cf73098",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wd8We1/pensionar-vraks-efter-airbnb-uthyrning",
+          "published_at": "2026-12-30T00:51:56+01:00",
+          "sv": {
+            "title": "Pensionär vräks efter Airbnb-uthyrning"
+          },
+          "en": {
+            "title": "Pensioner evicted after Airbnb subletting"
+          }
+        },
+        {
+          "id": "5c410adddd56",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/0v42K2/pensionar-vraks-efter-airbnb-uthyrning",
+          "published_at": "2026-12-30T00:51:55+01:00",
+          "sv": {
+            "title": "Pensionär vräks efter Airbnb-uthyrning"
+          },
+          "en": {
+            "title": "Pensioner evicted after Airbnb subletting"
+          }
+        }
+      ]
+    },
+    {
       "id": "944c56688cea",
       "source_count": 2,
       "sources": [
@@ -2540,69 +2602,6 @@
           },
           "en": {
             "title": "Castro's plea to the family – if Trump's plan is carried out"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ae1991b4edbf",
-      "source_count": 2,
-      "sources": [
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2026-12-29T11:25:18+01:00",
-      "last_published_at": "2026-12-29T16:04:54+01:00",
-      "lead": {
-        "id": "ae1991b4edbf",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/skane/stina-fran-angelholm-fangade-ovanliga-vaderfenomenet",
-        "guid": "ee4d0e03-790a-42f9-a4b5-bcfcf99f3384",
-        "published_at": "2026-12-29T11:25:18+01:00",
-        "fetched_at": "2026-12-29T11:30:51+01:00",
-        "category": "weather",
-        "image_url": "https://static.bonniernews.se/ba/3e865af9-7d7b-4f64-9533-da7103308929.jpeg?width=600",
-        "sv": {
-          "title": "Stina från Ängelholm fångade ovanliga väderfenomenet",
-          "summary": "Under tisdagsmorgonen bjöd himlen på ett ovanligt skådespel ovanför nordvästra Skåne: moln klädda i regnbågens färger. Fenomenet heter pärlemormoln och uppstår när solljus träffar iskristaller högt uppe i atmosfären.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Stina from Ängelholm captured unusual weather phenomenon",
-          "summary": "On Tuesday morning the sky put on an unusual display above northwestern Skåne: clouds dressed in the colours of the rainbow. The phenomenon is called nacreous clouds and forms when sunlight hits ice crystals high in the atmosphere."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-29T11:30:55+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "9c990e4d1b58",
-          "source": "dn",
-          "url": "https://www.dn.se/sverige/ovanligt-vaderfenomen-himlen-skimrar-av-farg",
-          "published_at": "2026-12-29T16:04:54+01:00",
-          "sv": {
-            "title": "Ovanligt väderfenomen – himlen skimrar av färg"
-          },
-          "en": {
-            "title": "Unusual weather phenomenon – sky shimmers with color"
-          }
-        },
-        {
-          "id": "ae1991b4edbf",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/skane/stina-fran-angelholm-fangade-ovanliga-vaderfenomenet",
-          "published_at": "2026-12-29T11:25:18+01:00",
-          "sv": {
-            "title": "Stina från Ängelholm fångade ovanliga väderfenomenet"
-          },
-          "en": {
-            "title": "Stina from Ängelholm captured unusual weather phenomenon"
           }
         }
       ]
