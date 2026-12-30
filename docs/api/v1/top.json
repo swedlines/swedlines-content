@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:45:49+01:00",
+  "generated_at": "2026-12-30T22:01:03+01:00",
   "count": 30,
   "stories": [
     {
@@ -494,6 +494,95 @@
       ]
     },
     {
+      "id": "cf8c928826d0",
+      "source_count": 4,
+      "sources": [
+        "sydsvenskan",
+        "svt",
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-30T20:56:16+01:00",
+      "last_published_at": "2026-12-30T21:45:48+01:00",
+      "lead": {
+        "id": "cf8c928826d0",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/kavlinge/radhusbrand-i-loddekopinge-vardboende-evakueras",
+        "guid": "c0d1408a-e4a2-45fd-ac47-622b7329a2af",
+        "published_at": "2026-12-30T20:56:16+01:00",
+        "fetched_at": "2026-12-30T21:01:04+01:00",
+        "category": "sweden",
+        "image_url": "https://static.bonniernews.se/ba/d7c2a256-218e-4334-9f18-2c52c9c68102.jpeg?width=600",
+        "sv": {
+          "title": "Radhusbrand i Löddeköpinge – vårdboende evakueras",
+          "summary": "Det brinner i ett radhus i Löddeköpinge, och det finns risk för spridning. Flera styrkor är på plats för att bekämpa elden och just nu evakueras ett vårdboende.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Townhouse fire in Löddeköpinge – care home evacuated",
+          "summary": "A townhouse is on fire in Löddeköpinge, and there is a risk of spread. Several units are on site to fight the fire, and a care home is currently being evacuated."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-30T21:01:08+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ce7fd6cfff96",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/aGWmG2/storbrand-i-loddekopinge-risk-for-spridning",
+          "published_at": "2026-12-30T21:45:48+01:00",
+          "sv": {
+            "title": "Storbrand i Löddeköpinge – risk för spridning"
+          },
+          "en": {
+            "title": "Major fire in Löddeköpinge – risk of spread"
+          }
+        },
+        {
+          "id": "dd8567136a0f",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d4d035b3-0e00-46c3-8ec4-47bbc9b57a27",
+          "published_at": "2026-12-30T21:09:56+01:00",
+          "sv": {
+            "title": "Radhus brinner"
+          },
+          "en": {
+            "title": "Row house on fire"
+          }
+        },
+        {
+          "id": "a64a69782e49",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/skane/brand-i-loddekopinge-aldreboende-evakueras",
+          "published_at": "2026-12-30T21:08:03+01:00",
+          "sv": {
+            "title": "Brand i Löddeköpinge – äldreboende evakueras"
+          },
+          "en": {
+            "title": "Fire in Löddeköpinge – care home evacuated"
+          }
+        },
+        {
+          "id": "cf8c928826d0",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/kavlinge/radhusbrand-i-loddekopinge-vardboende-evakueras",
+          "published_at": "2026-12-30T20:56:16+01:00",
+          "sv": {
+            "title": "Radhusbrand i Löddeköpinge – vårdboende evakueras"
+          },
+          "en": {
+            "title": "Townhouse fire in Löddeköpinge – care home evacuated"
+          }
+        }
+      ]
+    },
+    {
       "id": "b7b1cb063122",
       "source_count": 4,
       "sources": [
@@ -901,82 +990,6 @@
           },
           "en": {
             "title": "Girl charged with murder in Vårby"
-          }
-        }
-      ]
-    },
-    {
-      "id": "cf8c928826d0",
-      "source_count": 3,
-      "sources": [
-        "sydsvenskan",
-        "svt",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-30T20:56:16+01:00",
-      "last_published_at": "2026-12-30T21:09:56+01:00",
-      "lead": {
-        "id": "cf8c928826d0",
-        "schema_version": 1,
-        "source": "sydsvenskan",
-        "url": "https://www.sydsvenskan.se/kavlinge/radhusbrand-i-loddekopinge-vardboende-evakueras",
-        "guid": "c0d1408a-e4a2-45fd-ac47-622b7329a2af",
-        "published_at": "2026-12-30T20:56:16+01:00",
-        "fetched_at": "2026-12-30T21:01:04+01:00",
-        "category": "sweden",
-        "image_url": "https://static.bonniernews.se/ba/d7c2a256-218e-4334-9f18-2c52c9c68102.jpeg?width=600",
-        "sv": {
-          "title": "Radhusbrand i Löddeköpinge – vårdboende evakueras",
-          "summary": "Det brinner i ett radhus i Löddeköpinge, och det finns risk för spridning. Flera styrkor är på plats för att bekämpa elden och just nu evakueras ett vårdboende.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Townhouse fire in Löddeköpinge – care home evacuated",
-          "summary": "A townhouse is on fire in Löddeköpinge, and there is a risk of spread. Several units are on site to fight the fire, and a care home is currently being evacuated."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-30T21:01:08+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "dd8567136a0f",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d4d035b3-0e00-46c3-8ec4-47bbc9b57a27",
-          "published_at": "2026-12-30T21:09:56+01:00",
-          "sv": {
-            "title": "Radhus brinner"
-          },
-          "en": {
-            "title": "Row house on fire"
-          }
-        },
-        {
-          "id": "a64a69782e49",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/skane/brand-i-loddekopinge-aldreboende-evakueras",
-          "published_at": "2026-12-30T21:08:03+01:00",
-          "sv": {
-            "title": "Brand i Löddeköpinge – äldreboende evakueras"
-          },
-          "en": {
-            "title": "Fire in Löddeköpinge – care home evacuated"
-          }
-        },
-        {
-          "id": "cf8c928826d0",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/kavlinge/radhusbrand-i-loddekopinge-vardboende-evakueras",
-          "published_at": "2026-12-30T20:56:16+01:00",
-          "sv": {
-            "title": "Radhusbrand i Löddeköpinge – vårdboende evakueras"
-          },
-          "en": {
-            "title": "Townhouse fire in Löddeköpinge – care home evacuated"
           }
         }
       ]
