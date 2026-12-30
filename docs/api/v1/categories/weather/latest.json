@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-30T11:01:04+01:00",
+  "generated_at": "2026-12-30T11:15:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "986a25d4dc85",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/varlden/flera-doda-i-stormovader-i-usa",
+      "guid": "fc9a9789-a1bf-41da-8543-f3b442c4efb0",
+      "published_at": "2026-12-30T11:02:27+01:00",
+      "fetched_at": "2026-12-30T11:15:42+01:00",
+      "category": "weather",
+      "image_url": "https://static.bonniernews.se/ba/86fb7846-92af-4782-99fc-85470b37ca3d.jpg?width=600",
+      "sv": {
+        "title": "Flera döda i stormoväder i USA",
+        "summary": "Minst tre personer har dött i samband med det kraftiga oväder som dragit fram över USA:s östkust. Fallande träd har orsakat flera dödsfall.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Several dead in storms in the US",
+        "summary": "At least three people have died in connection with the severe storm that has swept across the US east coast. Falling trees have caused several deaths."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-30T11:15:47+01:00"
+      }
+    },
     {
       "id": "1621fcc2b151",
       "schema_version": 1,
@@ -5393,32 +5420,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-25T10:31:03+01:00"
-      }
-    },
-    {
-      "id": "10ab3556c18a",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/utrikes/oversvammade-gator-i-kalifornien-el-nino-forvarrar",
-      "guid": "https://www.svt.se/nyheter/utrikes/oversvammade-gator-i-kalifornien-el-nino-forvarrar",
-      "published_at": "2026-11-25T01:26:06+01:00",
-      "fetched_at": "2026-11-25T01:45:42+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Översvämmade gator i Kalifornien – El Niño förvärrar",
-        "summary": "Gator i San Francisco och Alameda i Kalifornien svämmade över på tisdagen – då högvatten längs Stillahavskusten försvårade resandet under Thanksgiving-veckan. Och det kan förvärras av stundande kraftiga regn.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Flooded streets in California – El Niño makes it worse",
-        "summary": "Streets in San Francisco and Alameda in California flooded on Tuesday as high water along the Pacific coast complicated travel during Thanksgiving week. And it may be made worse by heavy rain coming up."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-25T01:45:48+01:00"
       }
     }
   ]
