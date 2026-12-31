@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T15:15:50+01:00",
+  "generated_at": "2026-12-31T16:01:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b472bc47666e",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d80ca652-00c7-420f-92df-e09c8e86996a",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d80ca652-00c7-420f-92df-e09c8e86996a",
+      "published_at": "2026-12-31T15:59:20+01:00",
+      "fetched_at": "2026-12-31T16:01:44+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Putin nyårstalar",
+        "summary": "”Vi kommer vinna”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Putin gives New Year speech",
+        "summary": "”We will win”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T16:01:51+01:00"
+      }
+    },
     {
       "id": "44703a3a0228",
       "schema_version": 1,
@@ -5304,32 +5330,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T18:15:56+01:00"
-      }
-    },
-    {
-      "id": "73f7108c10f9",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9373133",
-      "guid": "rss:sr.se/article/9373133",
-      "published_at": "2026-12-29T17:44:00+01:00",
-      "fetched_at": "2026-12-29T18:00:53+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Högern får i uppdrag att bilda spansk regering",
-        "summary": "I Spanien har ledaren för det konservativa partiet Partido Popular fått i uppdrag av kung Felipe att bilda regering. Efter valet i början av december har Partido Popular tillsammans med högernationalistiska Vox majoritet i parlamentet. Det är också de två partierna som kommer att bilda regering.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Right-wing tasked with forming Spanish government",
-        "summary": "In Spain, the leader of the conservative Partido Popular has been tasked by King Felipe with forming a government. After the election in early December, Partido Popular together with the right-wing nationalist Vox has a majority in parliament. The two parties will also form the government."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T18:01:02+01:00"
       }
     }
   ]
