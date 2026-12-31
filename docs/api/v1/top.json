@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:45:43+01:00",
+  "generated_at": "2026-12-31T20:01:04+01:00",
   "count": 30,
   "stories": [
     {
@@ -852,6 +852,81 @@
       ]
     },
     {
+      "id": "15c1fb6fedfc",
+      "source_count": 3,
+      "sources": [
+        "svt",
+        "expressen",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-31T19:35:49+01:00",
+      "last_published_at": "2026-12-31T19:50:18+01:00",
+      "lead": {
+        "id": "15c1fb6fedfc",
+        "schema_version": 1,
+        "source": "svt",
+        "url": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-knivhuggen-i-upplands-vasby",
+        "guid": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-knivhuggen-i-upplands-vasby",
+        "published_at": "2026-12-31T19:35:49+01:00",
+        "fetched_at": "2026-12-31T19:45:32+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Kvinna knivhuggen i Upplands Väsby",
+          "summary": "En kvinna skadades på eftermiddagen av ett vasst föremål i Upplands Väsby norr om Stockholm, skriver polisen på sin hemsida.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Woman stabbed in Upplands Väsby",
+          "summary": "A woman was injured by a sharp object in the afternoon in Upplands Väsby, north of Stockholm, the police write on their website."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T19:45:40+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "319f17c7468c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/r8Wkj8/kvinna-huggen-i-ryggen-ingen-gripen",
+          "published_at": "2026-12-31T19:50:18+01:00",
+          "sv": {
+            "title": "Kvinna huggen i ryggen – ingen gripen"
+          },
+          "en": {
+            "title": "Woman stabbed in the back – no one arrested"
+          }
+        },
+        {
+          "id": "0b7fb5c5d3b1",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9bbc20a0-824d-40a3-857a-10dbc9d16df4",
+          "published_at": "2026-12-31T19:39:46+01:00",
+          "sv": {
+            "title": "Kvinna huggen i ryggen"
+          },
+          "en": {
+            "title": "Woman stabbed in the back"
+          }
+        },
+        {
+          "id": "15c1fb6fedfc",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-knivhuggen-i-upplands-vasby",
+          "published_at": "2026-12-31T19:35:49+01:00",
+          "sv": {
+            "title": "Kvinna knivhuggen i Upplands Väsby"
+          },
+          "en": {
+            "title": "Woman stabbed in Upplands Väsby"
+          }
+        }
+      ]
+    },
+    {
       "id": "acccfe705dae",
       "source_count": 3,
       "sources": [
@@ -1351,144 +1426,6 @@
           },
           "en": {
             "title": "The year wind blew past nuclear power"
-          }
-        }
-      ]
-    },
-    {
-      "id": "0ddeb7908f83",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2026-12-31T07:53:55+01:00",
-      "last_published_at": "2026-12-31T07:54:13+01:00",
-      "lead": {
-        "id": "0ddeb7908f83",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/AR3en5/akutanalyserar-spar-svaren-kan-radda-liv",
-        "guid": "https://www.aftonbladet.se/nyheter/a/AR3en5/akutanalyserar-spar-svaren-kan-radda-liv?utm_medium=rss",
-        "published_at": "2026-12-31T07:53:55+01:00",
-        "fetched_at": "2026-12-31T08:00:55+01:00",
-        "category": "crime",
-        "image_url": "https://akamai.vgc.no/v2/images/271e80c3-d234-3c51-8952-7d774cd25c36?format=auto&s=3ca098f69a82f15a7947bee916b535748ec2bda9&w=1000",
-        "sv": {
-          "title": "Akutanalyserar spår – svaren kan rädda liv",
-          "summary": "En blodig kniv, en spottloska eller en pistolhylsa kan bli lösningen på ett brott.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Forensic analysts work on urgent traces – the answers can save lives",
-          "summary": "A bloody knife, a saliva swab or a pistol cartridge case can be the solution to a crime."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T08:01:02+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "297ef5394073",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sverige/akutanalyserar-spar-svaren-kan-radda-liv",
-          "published_at": "2026-12-31T07:54:13+01:00",
-          "sv": {
-            "title": "Akutanalyserar spår – svaren kan rädda liv"
-          },
-          "en": {
-            "title": "Forensic analysts work on urgent traces – the answers can save lives"
-          }
-        },
-        {
-          "id": "78f28afeca24",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Xo6K0B/akutanalyserar-spar-svaren-kan-radda-liv",
-          "published_at": "2026-12-31T07:53:56+01:00",
-          "sv": {
-            "title": "Akutanalyserar spår – svaren kan rädda liv"
-          },
-          "en": {
-            "title": "Forensic analysts work on urgent traces – the answers can save lives"
-          }
-        },
-        {
-          "id": "0ddeb7908f83",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/AR3en5/akutanalyserar-spar-svaren-kan-radda-liv",
-          "published_at": "2026-12-31T07:53:55+01:00",
-          "sv": {
-            "title": "Akutanalyserar spår – svaren kan rädda liv"
-          },
-          "en": {
-            "title": "Forensic analysts work on urgent traces – the answers can save lives"
-          }
-        }
-      ]
-    },
-    {
-      "id": "15c1fb6fedfc",
-      "source_count": 2,
-      "sources": [
-        "svt",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-31T19:35:49+01:00",
-      "last_published_at": "2026-12-31T19:39:46+01:00",
-      "lead": {
-        "id": "15c1fb6fedfc",
-        "schema_version": 1,
-        "source": "svt",
-        "url": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-knivhuggen-i-upplands-vasby",
-        "guid": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-knivhuggen-i-upplands-vasby",
-        "published_at": "2026-12-31T19:35:49+01:00",
-        "fetched_at": "2026-12-31T19:45:32+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Kvinna knivhuggen i Upplands Väsby",
-          "summary": "En kvinna skadades på eftermiddagen av ett vasst föremål i Upplands Väsby norr om Stockholm, skriver polisen på sin hemsida.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Woman stabbed in Upplands Väsby",
-          "summary": "A woman was injured by a sharp object in the afternoon in Upplands Väsby, north of Stockholm, the police write on their website."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T19:45:40+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "0b7fb5c5d3b1",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9bbc20a0-824d-40a3-857a-10dbc9d16df4",
-          "published_at": "2026-12-31T19:39:46+01:00",
-          "sv": {
-            "title": "Kvinna huggen i ryggen"
-          },
-          "en": {
-            "title": "Woman stabbed in the back"
-          }
-        },
-        {
-          "id": "15c1fb6fedfc",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-knivhuggen-i-upplands-vasby",
-          "published_at": "2026-12-31T19:35:49+01:00",
-          "sv": {
-            "title": "Kvinna knivhuggen i Upplands Väsby"
-          },
-          "en": {
-            "title": "Woman stabbed in Upplands Väsby"
           }
         }
       ]
@@ -2370,6 +2307,69 @@
           },
           "en": {
             "title": "Firework sales linked to gang crime"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fd256a084834",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-31T06:39:45+01:00",
+      "last_published_at": "2026-12-31T08:24:29+01:00",
+      "lead": {
+        "id": "fd256a084834",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/vkOB9p/rantehojning-2027-sa-mycket-mer-far-du-betala",
+        "guid": "https://www.svd.se/a/vkOB9p/rantehojning-2027-sa-mycket-mer-far-du-betala?utm_medium=rss",
+        "published_at": "2026-12-31T06:39:45+01:00",
+        "fetched_at": "2026-12-31T06:45:41+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/6a782592-a284-385f-a266-de940e0749ad?format=auto&s=be9b9334a2a97e5021e959da3ed824de47dab141&w=1000",
+        "sv": {
+          "title": "20 200 kronor dyrare för villafamiljen 2027",
+          "summary": "2027 kan bli ett dyrt år. En tvåbarnsfamilj med hus och bensinbil kan vänta sig 20 200 kronor i…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "SEK 20,200 more expensive for villa family in 2027",
+          "summary": "2027 could be an expensive year. A two-child family with a house and a petrol car can expect SEK 20,200 in…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T06:45:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0e379b6ccdaf",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/sbab-sa-mycket-dyrare-blir-2027",
+          "published_at": "2026-12-31T08:24:29+01:00",
+          "sv": {
+            "title": "SBAB: Så mycket dyrare blir 2027"
+          },
+          "en": {
+            "title": "SBAB: This is how much more expensive 2027 will be"
+          }
+        },
+        {
+          "id": "fd256a084834",
+          "source": "svd",
+          "url": "https://www.svd.se/a/vkOB9p/rantehojning-2027-sa-mycket-mer-far-du-betala",
+          "published_at": "2026-12-31T06:39:45+01:00",
+          "sv": {
+            "title": "20 200 kronor dyrare för villafamiljen 2027"
+          },
+          "en": {
+            "title": "SEK 20,200 more expensive for villa family in 2027"
           }
         }
       ]
