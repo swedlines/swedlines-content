@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-31T20:15:47+01:00",
+  "generated_at": "2026-12-31T20:31:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ed6eb1d78d88",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/tt-261231-ishalka1-d46d1d8b/smhi-varnar-for-ishalka-och-kraftigt-snofall",
+      "guid": "tt-261231-ishalka1-d46d1d8b",
+      "published_at": "2026-12-31T20:26:05+01:00",
+      "fetched_at": "2026-12-31T20:30:56+01:00",
+      "category": "weather",
+      "feed_categories": [
+        "Väder"
+      ],
+      "sv": {
+        "title": "SMHI varnar för kraftigt snöfall och ishalka på nyårsdagen",
+        "summary": "På nyårsafton varnar SMHI för plötslig ishalka längs södra Norrlands kustland. Det beror på att det väntas regn som kan vara underkylt. ”Restider kan bli längre på grund av halka, dålig sikt och snörök”, skriver myndigheten på sin sajt. Längre norrut ska det snöa på nyårsdagen.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "SMHI warns of heavy snowfall and icy roads on New Year's Day",
+        "summary": "On New Year's Eve, SMHI warns of sudden icy roads along the coastal area of southern Norrland. This is because rain that may be supercooled is expected. “Travel times may be longer due to slippery roads, poor visibility and snow smoke”, the agency writes on its website. Further north, it will snow on New Year's Day."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T20:31:00+01:00"
+      }
+    },
     {
       "id": "f6035bd6189a",
       "schema_version": 1,
@@ -5386,33 +5415,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T12:15:51+01:00"
-      }
-    },
-    {
-      "id": "f1624214ae02",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/R19x8x/frosten-kommer-senare-slar-mot-skogen",
-      "guid": "https://www.aftonbladet.se/nyheter/a/R19x8x/frosten-kommer-senare-slar-mot-skogen?utm_medium=rss",
-      "published_at": "2026-11-28T12:00:13+01:00",
-      "fetched_at": "2026-11-28T12:01:15+01:00",
-      "category": "weather",
-      "image_url": "https://akamai.vgc.no/v2/images/8b6157c4-2865-3b88-8115-096ced9e96f0?format=auto&s=d9db746dd3527e1b025e642fb9231900ab9c82c7&w=1000",
-      "sv": {
-        "title": "Frosten kommer senare – slår mot skogen",
-        "summary": "Den första frosten kommer allt senare och de mildare höstarna påverkar skogs- och jordbruk.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Frost comes later – hits the forests",
-        "summary": "The first frost is arriving later and later, and the milder autumns are affecting forestry and agriculture."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T12:01:24+01:00"
       }
     }
   ]
