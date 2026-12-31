@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-31T12:01:03+01:00",
+  "generated_at": "2026-12-31T12:15:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cd00f3121555",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/GPQ4xQ/misstankt-mord-man-anhallen",
+      "guid": "https://www.aftonbladet.se/nyheter/a/GPQ4xQ/misstankt-mord-man-anhallen?utm_medium=rss",
+      "published_at": "2026-12-31T12:15:07+01:00",
+      "fetched_at": "2026-12-31T12:15:35+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/285ae6ba-5566-3e54-8934-f9471e452303?format=auto&s=b85ecba5595951dfbafa327047074921c8287086&w=1000",
+      "sv": {
+        "title": "Misstänkt mord – Man anhållen",
+        "summary": "En man är anhållen efter att en person anträffats avliden i Borlänge, skriver polisen på sin sajt.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected murder – man detained",
+        "summary": "A man has been detained after a person was found dead in Borlänge, the police say on their website."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T12:15:46+01:00"
+      }
+    },
     {
       "id": "cfee02d448d1",
       "schema_version": 1,
@@ -5308,32 +5335,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-27T18:30:53+01:00"
-      }
-    },
-    {
-      "id": "07a3ca9610bf",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/R1y7RW/grannarnas-erbjudande-medla-mellan-usa-och-kuba",
-      "guid": "https://www.aftonbladet.se/nyheter/a/R1y7RW/grannarnas-erbjudande-medla-mellan-usa-och-kuba?utm_medium=rss",
-      "published_at": "2026-12-27T18:02:40+01:00",
-      "fetched_at": "2026-12-27T18:15:36+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Grannarnas erbjudande: Medla mellan USA och Kuba",
-        "summary": "Länder och regioner i Karibien erbjuder sig att medla mellan USA och Kuba.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Neighbours offer to mediate between the US and Cuba",
-        "summary": "Countries and regions in the Caribbean offer to mediate between the US and Cuba."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-27T18:15:40+01:00"
       }
     }
   ]
