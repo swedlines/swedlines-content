@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T11:01:07+01:00",
+  "generated_at": "2026-12-31T11:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "bd20e2ad0acc",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/ost/larmintensiv-natt-vantar-polisen",
+      "guid": "https://www.svt.se/nyheter/lokalt/ost/larmintensiv-natt-vantar-polisen",
+      "published_at": "2026-12-31T11:40:59+01:00",
+      "fetched_at": "2026-12-31T11:45:36+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Larmintensiv natt väntar polisen",
+        "summary": "Nyårsnatten är en av årets mest intensiva nätter för SOS Alarm. Under timmarna efter tolvslaget kommer mer än tre gånger så många samtal in till 112, jämfört med en vanlig helgnatt. Det är framförallt en kraftig ökning gällande samtal som rör räddningstjänst och polis.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police face busy night",
+        "summary": "New Year's Eve is one of the most intensive nights of the year for SOS Alarm. In the hours after midnight, more than three times as many calls come in to 112 as on an ordinary weekend night. The sharp increase concerns mainly calls relating to the rescue service and police."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T11:45:44+01:00"
+      }
+    },
     {
       "id": "d0cb3fabcccf",
       "schema_version": 1,
@@ -5440,37 +5466,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T17:30:52+01:00"
-      }
-    },
-    {
-      "id": "736a58a7d463",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/vastsverige/larmet-patienter-i-psykiatrin-skrivs-ut-trots-att-de-behover-vard.690614fb-8725-566d-b22a-3a7579d25e57",
-      "guid": "690614fb-8725-566d-b22a-3a7579d25e57",
-      "published_at": "2026-12-24T14:28:13+01:00",
-      "fetched_at": "2026-12-24T15:01:13+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Västsverige",
-        "Tagg: breaking-GP"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/92d9b73f-9046-3c87-9401-0d8bc2b50712",
-      "sv": {
-        "title": "Larmet: Patienter skrivs ut från psykiatrin på natten",
-        "summary": "Hög beläggning och ansträngt läge på psykiatrin inom NU-sjukvården.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Alarm: Patients discharged from psychiatric care at night",
-        "summary": "High occupancy and a strained situation in psychiatric care within NU Healthcare."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T15:01:16+01:00"
       }
     }
   ]

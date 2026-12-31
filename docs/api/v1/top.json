@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:30:54+01:00",
+  "generated_at": "2026-12-31T11:45:48+01:00",
   "count": 18,
   "stories": [
     {
@@ -254,6 +254,91 @@
       ]
     },
     {
+      "id": "998cf4acb7ff",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "expressen",
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2026-12-31T10:35:13+01:00",
+      "last_published_at": "2026-12-31T11:36:33+01:00",
+      "lead": {
+        "id": "998cf4acb7ff",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81692",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81692&utm_medium=rss",
+        "published_at": "2026-12-31T10:35:13+01:00",
+        "fetched_at": "2026-12-31T10:45:48+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Kristersson: Ryska roboten färdades mot Sverige"
+        },
+        "en": {
+          "title": "Kristersson: Russian drone was heading towards Sweden"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T10:45:54+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9443d88e5b0c",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/kristersson-vi-hade-skjutit-ned-rysk-robot",
+          "published_at": "2026-12-31T11:36:33+01:00",
+          "sv": {
+            "title": "Kristersson: Vi hade skjutit ned rysk robot"
+          },
+          "en": {
+            "title": "Kristersson: We had shot down Russian missile"
+          }
+        },
+        {
+          "id": "f3e3424bfbc9",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/WmqnLr/kristersson-vi-hade-skjutit-ned-rysk-robot",
+          "published_at": "2026-12-31T10:52:16+01:00",
+          "sv": {
+            "title": "Kristersson: Vi hade skjutit ned rysk robot"
+          },
+          "en": {
+            "title": "Kristersson: We would have shot down the Russian robot"
+          }
+        },
+        {
+          "id": "fcb3bba90915",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/kristersson-ryska-roboten-var-pa-vag-i-riktning-mot-sverige",
+          "published_at": "2026-12-31T10:52:12+01:00",
+          "sv": {
+            "title": "Kristersson: Ryska roboten var på väg i riktning mot Sverige"
+          },
+          "en": {
+            "title": "Kristersson: The Russian robot was heading towards Sweden"
+          }
+        },
+        {
+          "id": "998cf4acb7ff",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81692",
+          "published_at": "2026-12-31T10:35:13+01:00",
+          "sv": {
+            "title": "Kristersson: Ryska roboten färdades mot Sverige"
+          },
+          "en": {
+            "title": "Kristersson: Russian drone was heading towards Sweden"
+          }
+        }
+      ]
+    },
+    {
       "id": "a42855773f6b",
       "source_count": 4,
       "sources": [
@@ -443,73 +528,91 @@
       ]
     },
     {
-      "id": "998cf4acb7ff",
+      "id": "7a81855812fc",
       "source_count": 3,
       "sources": [
-        "svd",
-        "expressen",
-        "aftonbladet"
+        "tv4",
+        "di",
+        "svd"
       ],
-      "first_published_at": "2026-12-31T10:35:13+01:00",
-      "last_published_at": "2026-12-31T10:52:16+01:00",
+      "first_published_at": "2026-12-31T09:27:42+01:00",
+      "last_published_at": "2026-12-31T11:42:38+01:00",
       "lead": {
-        "id": "998cf4acb7ff",
+        "id": "7a81855812fc",
         "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81692",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81692&utm_medium=rss",
-        "published_at": "2026-12-31T10:35:13+01:00",
-        "fetched_at": "2026-12-31T10:45:48+01:00",
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/5GylZIJPKPobZ5hN2jP7fd/trumps-naesta-drag-efter-kuba-oevervaeger-ny-attack-mot-iran",
+        "guid": "5GylZIJPKPobZ5hN2jP7fd",
+        "published_at": "2026-12-31T09:27:42+01:00",
+        "fetched_at": "2026-12-31T09:31:05+01:00",
         "category": "world",
+        "feed_categories": [
+          "/"
+        ],
         "sv": {
-          "title": "Kristersson: Ryska roboten färdades mot Sverige"
+          "title": "Trumps nästa drag efter Kuba – överväger ny attack mot Iran",
+          "summary": "Nya krigsmöten • Varningar om hämndangrepp",
+          "summary_origin": "feed"
         },
         "en": {
-          "title": "Kristersson: Russian drone was heading towards Sweden"
+          "title": "Trump's next move after Cuba – considering new attack on Iran",
+          "summary": "New war meetings • Warnings of retaliatory attacks"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T10:45:54+01:00"
+          "translated_at": "2026-12-31T09:31:10+01:00"
         }
       },
       "items": [
         {
-          "id": "f3e3424bfbc9",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/WmqnLr/kristersson-vi-hade-skjutit-ned-rysk-robot",
-          "published_at": "2026-12-31T10:52:16+01:00",
+          "id": "06616e3dd936",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/oljepriset-stiger-kraftigt-efter-uppgifter-om-nya-attackplaner",
+          "published_at": "2026-12-31T11:42:38+01:00",
           "sv": {
-            "title": "Kristersson: Vi hade skjutit ned rysk robot"
+            "title": "Oljepriset stiger kraftigt efter uppgifter om nya attackplaner"
           },
           "en": {
-            "title": "Kristersson: We would have shot down the Russian robot"
+            "title": "Oil price surges after reports of new attack plans"
           }
         },
         {
-          "id": "fcb3bba90915",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/kristersson-ryska-roboten-var-pa-vag-i-riktning-mot-sverige",
-          "published_at": "2026-12-31T10:52:12+01:00",
-          "sv": {
-            "title": "Kristersson: Ryska roboten var på väg i riktning mot Sverige"
-          },
-          "en": {
-            "title": "Kristersson: The Russian robot was heading towards Sweden"
-          }
-        },
-        {
-          "id": "998cf4acb7ff",
+          "id": "8ece31db26df",
           "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81692",
-          "published_at": "2026-12-31T10:35:13+01:00",
+          "url": "https://www.svd.se/a/9BE5Kq/oljepriset-rusar-efter-uppgifter-om-iranattack",
+          "published_at": "2026-12-31T11:40:17+01:00",
           "sv": {
-            "title": "Kristersson: Ryska roboten färdades mot Sverige"
+            "title": "Oljepriset rusar efter uppgifter om Iranattack"
           },
           "en": {
-            "title": "Kristersson: Russian drone was heading towards Sweden"
+            "title": "Oil price soars on reports of Iran attack"
+          }
+        },
+        {
+          "id": "39577226885d",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/oljepriset-stiger-efter-uppgifter-om-nya-attackplaner",
+          "published_at": "2026-12-31T11:03:58+01:00",
+          "sv": {
+            "title": "Oljepriset stiger efter uppgifter om nya attackplaner"
+          },
+          "en": {
+            "title": "Oil price rises after reports of new attack plans"
+          }
+        },
+        {
+          "id": "7a81855812fc",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/5GylZIJPKPobZ5hN2jP7fd/trumps-naesta-drag-efter-kuba-oevervaeger-ny-attack-mot-iran",
+          "published_at": "2026-12-31T09:27:42+01:00",
+          "sv": {
+            "title": "Trumps nästa drag efter Kuba – överväger ny attack mot Iran"
+          },
+          "en": {
+            "title": "Trump's next move after Cuba – considering new attack on Iran"
           }
         }
       ]
@@ -977,71 +1080,6 @@
           },
           "en": {
             "title": "Death toll rises in Serbia"
-          }
-        }
-      ]
-    },
-    {
-      "id": "7a81855812fc",
-      "source_count": 2,
-      "sources": [
-        "tv4",
-        "di"
-      ],
-      "first_published_at": "2026-12-31T09:27:42+01:00",
-      "last_published_at": "2026-12-31T11:03:58+01:00",
-      "lead": {
-        "id": "7a81855812fc",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/5GylZIJPKPobZ5hN2jP7fd/trumps-naesta-drag-efter-kuba-oevervaeger-ny-attack-mot-iran",
-        "guid": "5GylZIJPKPobZ5hN2jP7fd",
-        "published_at": "2026-12-31T09:27:42+01:00",
-        "fetched_at": "2026-12-31T09:31:05+01:00",
-        "category": "world",
-        "feed_categories": [
-          "/"
-        ],
-        "sv": {
-          "title": "Trumps nästa drag efter Kuba – överväger ny attack mot Iran",
-          "summary": "Nya krigsmöten • Varningar om hämndangrepp",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Trump's next move after Cuba – considering new attack on Iran",
-          "summary": "New war meetings • Warnings of retaliatory attacks"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T09:31:10+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "39577226885d",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/oljepriset-stiger-efter-uppgifter-om-nya-attackplaner",
-          "published_at": "2026-12-31T11:03:58+01:00",
-          "sv": {
-            "title": "Oljepriset stiger efter uppgifter om nya attackplaner"
-          },
-          "en": {
-            "title": "Oil price rises after reports of new attack plans"
-          }
-        },
-        {
-          "id": "7a81855812fc",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/5GylZIJPKPobZ5hN2jP7fd/trumps-naesta-drag-efter-kuba-oevervaeger-ny-attack-mot-iran",
-          "published_at": "2026-12-31T09:27:42+01:00",
-          "sv": {
-            "title": "Trumps nästa drag efter Kuba – överväger ny attack mot Iran"
-          },
-          "en": {
-            "title": "Trump's next move after Cuba – considering new attack on Iran"
           }
         }
       ]
