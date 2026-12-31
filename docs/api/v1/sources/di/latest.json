@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-31T14:45:47+01:00",
+  "generated_at": "2026-12-31T15:45:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f3c36627f337",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/wall-street-oppnar-nyarsafton-pa-rott",
+      "guid": "92d42d83-be23-4eea-866d-46b72bb95238",
+      "published_at": "2026-12-31T15:38:55+01:00",
+      "fetched_at": "2026-12-31T15:45:49+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/1ee13cd5-a2ea-48bb-b20e-51ea07def666.jpeg?width=600",
+      "sv": {
+        "title": "Wall Street öppnar nyårsafton på rött",
+        "summary": "Wall Street inleder årets sista handelsdag på rött. Oljepriset stiger kraftigt efter oro att USA ska ta återuppta de militära attackerna mot Iran.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Wall Street opens New Year's Eve in the red",
+        "summary": "Wall Street starts the year's last trading day in the red. Oil prices rise sharply amid concern that the US may resume its military attacks on Iran."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T15:45:53+01:00"
+      }
+    },
     {
       "id": "0dcaa708bc9d",
       "schema_version": 1,
@@ -5313,32 +5340,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T07:45:45+01:00"
-      }
-    },
-    {
-      "id": "f3ed33f44baa",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/live/usa-rantorna-stiger-yenen-fortsatt-svag",
-      "guid": "9f77a53d-4822-486b-bb22-95491e67fd7e",
-      "published_at": "2026-12-29T07:09:23+01:00",
-      "fetched_at": "2026-12-29T07:15:45+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "USA-räntorna stiger – yenen fortsatt svag",
-        "summary": "USA-räntorna har stigit i tisdagens asiatiska handel medan dollarn är stabil vid 1:06-nivån mot euron med dollarindex på 106,5. Yenen är fortsatt svagare samtidigt som Asienbörserna letar sig uppåt efter tre tuffa handelsdagar med flera teknikbolag i täten.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "US yields rise – yen remains weak",
-        "summary": "US yields have risen in Tuesday's Asian trade while the dollar is stable at the 1.06 level against the euro, with the dollar index at 106.5. The yen remains weaker while Asian stock markets climb after three tough trading days, with several tech companies leading."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T07:15:56+01:00"
       }
     }
   ]
