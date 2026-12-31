@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-31T11:01:07+01:00",
+  "generated_at": "2026-12-31T11:15:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ed5d630aeb63",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/sa-blir-vadret-vid-tolvslaget-i-malmo-och-lund",
+      "guid": "c387c754-9717-4ef7-85d9-9a3c1d78db8d",
+      "published_at": "2026-12-31T11:09:43+01:00",
+      "fetched_at": "2026-12-31T11:15:42+01:00",
+      "category": "weather",
+      "image_url": "https://static.bonniernews.se/ba/eb31f28a-64ff-4d3e-a363-255f9e7d7419.jpeg?width=600",
+      "sv": {
+        "title": "Så blir vädret vid tolvslaget i Malmö och Lund",
+        "summary": "Ett lättare regnstänk i Lund. I Malmö blir det uppehåll. Men ingen av städerna får klart raketväder vid tolvslaget till 2027.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "This is the weather at midnight in Malmö and Lund",
+        "summary": "A light drizzle in Lund. Malmö will be dry. But neither city gets clear fireworks weather at midnight into 2027."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T11:15:45+01:00"
+      }
+    },
     {
       "id": "cbf78faf150c",
       "schema_version": 1,
@@ -5387,33 +5414,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-28T12:01:24+01:00"
-      }
-    },
-    {
-      "id": "a96e36f7887f",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/vadret/vi-ar-pa-fel-sida-molnen",
-      "guid": "639524f6-82e6-4c05-b1a9-613914783fe8",
-      "published_at": "2026-11-27T15:00:00+01:00",
-      "fetched_at": "2026-11-27T15:01:22+01:00",
-      "category": "weather",
-      "image_url": "https://static.bonniernews.se/ba/6e2aaa11-540b-4ce5-92a7-fb259d58edb0.jpeg?width=600",
-      "sv": {
-        "title": "Så blir helgvädret: Grått, kallt och förrädiskt halt – sedan kommer regnet",
-        "summary": "Skåne går in i adventshelgen under ett grått och kallt lock, med minusgrader på morgnarna. På söndagen blir det mildare. Sen kommer regnet. Anders slaskar – ska då julen braska?",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "This weekend's weather: Grey, cold and treacherously slippery – then the rain comes",
-        "summary": "Skåne enters the Advent weekend under a grey, cold lid, with sub-zero temperatures in the mornings. On Sunday it becomes milder. Then the rain comes. Anders slaskar – will Christmas then be stormy?"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-27T15:01:36+01:00"
       }
     }
   ]
