@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T08:15:59+01:00",
+  "generated_at": "2026-12-31T08:31:05+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8a9ec2d5bbb4",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7c12c024-9a17-434b-a2e0-8604308e3d51",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7c12c024-9a17-434b-a2e0-8604308e3d51",
+      "published_at": "2026-12-31T08:26:34+01:00",
+      "fetched_at": "2026-12-31T08:30:56+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Sopbil har kanat av vägen – polisen varnar",
+        "summary": "Sopbil har kanat av vägen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Garbage truck skids off road – police warn",
+        "summary": "Garbage truck skids off road"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T08:31:02+01:00"
+      }
+    },
     {
       "id": "ea91f4bd2d7a",
       "schema_version": 1,
@@ -5443,33 +5469,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T12:15:43+01:00"
-      }
-    },
-    {
-      "id": "74abe791a722",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/skane/sa-eldar-du-sakert-hemma",
-      "guid": "3998c279-a278-4c4d-bcc4-e538f166f7fa",
-      "published_at": "2026-12-24T12:00:00+01:00",
-      "fetched_at": "2026-12-24T12:01:01+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/9f835777-fa29-4af6-b6ee-98cc188e39c6.jpeg?width=600",
-      "sv": {
-        "title": "Så eldar du säkert hemma",
-        "summary": "När höga elpriser driver upp intresset för vedeldning finns anledning att tänka på hur eldningen sker. Att elda för länge, använda fuktig ved eller hantera askan fel kan öka brandrisken. Samtidigt kan vedrök påverka både hälsan och miljön negativt.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "How to make a safe fire at home",
-        "summary": "As high electricity prices drive up interest in wood burning, there is reason to think about how burning is done. Burning for too long, using damp wood or handling the ash wrongly can increase the risk of fire. At the same time, wood smoke can affect both health and the environment negatively."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T12:01:04+01:00"
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T08:01:04+01:00",
-  "count": 15,
+  "generated_at": "2026-12-31T08:31:05+01:00",
+  "count": 16,
   "stories": [
     {
       "id": "8da61f94260d",
@@ -13,7 +13,7 @@
         "tv4"
       ],
       "first_published_at": "2026-12-31T06:20:24+01:00",
-      "last_published_at": "2026-12-31T07:13:47+01:00",
+      "last_published_at": "2026-12-31T08:27:08+01:00",
       "lead": {
         "id": "8da61f94260d",
         "schema_version": 1,
@@ -41,6 +41,18 @@
         }
       },
       "items": [
+        {
+          "id": "2d922ed23064",
+          "source": "svd",
+          "url": "https://www.svd.se/a/z0ra1b/manga-doda-i-bussolycka-i-turkiet",
+          "published_at": "2026-12-31T08:27:08+01:00",
+          "sv": {
+            "title": "Buss störtade 50 meter – över 20 döda i Turkiet"
+          },
+          "en": {
+            "title": "Bus plunges 50 metres – over 20 dead in Turkey"
+          }
+        },
         {
           "id": "f974124b7faa",
           "source": "tv4",
@@ -756,6 +768,69 @@
           },
           "en": {
             "title": "Stricter demands on Snapchat – less nudity"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fd256a084834",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-31T06:39:45+01:00",
+      "last_published_at": "2026-12-31T08:24:29+01:00",
+      "lead": {
+        "id": "fd256a084834",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/vkOB9p/rantehojning-2027-sa-mycket-mer-far-du-betala",
+        "guid": "https://www.svd.se/a/vkOB9p/rantehojning-2027-sa-mycket-mer-far-du-betala?utm_medium=rss",
+        "published_at": "2026-12-31T06:39:45+01:00",
+        "fetched_at": "2026-12-31T06:45:41+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/6a782592-a284-385f-a266-de940e0749ad?format=auto&s=be9b9334a2a97e5021e959da3ed824de47dab141&w=1000",
+        "sv": {
+          "title": "20 200 kronor dyrare för villafamiljen 2027",
+          "summary": "2027 kan bli ett dyrt år. En tvåbarnsfamilj med hus och bensinbil kan vänta sig 20 200 kronor i…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "SEK 20,200 more expensive for villa family in 2027",
+          "summary": "2027 could be an expensive year. A two-child family with a house and a petrol car can expect SEK 20,200 in…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T06:45:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0e379b6ccdaf",
+          "source": "expressen",
+          "url": "https://www.expressen.se/ekonomi/sbab-sa-mycket-dyrare-blir-2027",
+          "published_at": "2026-12-31T08:24:29+01:00",
+          "sv": {
+            "title": "SBAB: Så mycket dyrare blir 2027"
+          },
+          "en": {
+            "title": "SBAB: This is how much more expensive 2027 will be"
+          }
+        },
+        {
+          "id": "fd256a084834",
+          "source": "svd",
+          "url": "https://www.svd.se/a/vkOB9p/rantehojning-2027-sa-mycket-mer-far-du-betala",
+          "published_at": "2026-12-31T06:39:45+01:00",
+          "sv": {
+            "title": "20 200 kronor dyrare för villafamiljen 2027"
+          },
+          "en": {
+            "title": "SEK 20,200 more expensive for villa family in 2027"
           }
         }
       ]
