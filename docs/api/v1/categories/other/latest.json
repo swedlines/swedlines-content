@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:31:05+01:00",
+  "generated_at": "2026-12-31T22:45:39+01:00",
   "count": 200,
   "items": [
     {
@@ -139,6 +139,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-31T16:46:02+01:00"
+      }
+    },
+    {
+      "id": "49909e53dedf",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/413341",
+      "guid": "https://tv.aftonbladet.se/video/413341?utm_medium=rss",
+      "published_at": "2026-12-31T15:52:47+01:00",
+      "fetched_at": "2026-12-31T22:45:32+01:00",
+      "category": "other",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/ffc0700182b0664beef7e390d84a0cff.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Vad minns du från året som gått?",
+        "summary": "Testa vad du minns",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "What do you remember from the past year?",
+        "summary": "Test what you remember"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T22:45:37+01:00"
       }
     },
     {
@@ -5596,32 +5623,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T07:31:03+01:00"
-      }
-    },
-    {
-      "id": "812a9ffbc67c",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/HsmHqzPfnGWBIVKgAlrkp/chatt-hur-minns-du-clint-eastwood",
-      "guid": "HsmHqzPfnGWBIVKgAlrkp",
-      "published_at": "2026-12-23T07:11:14+01:00",
-      "fetched_at": "2026-12-23T07:15:44+01:00",
-      "category": "other",
-      "feed_categories": [
-        "Utrikesnyheter"
-      ],
-      "sv": {
-        "title": "Chatt: Hur minns du Clint Eastwood?"
-      },
-      "en": {
-        "title": "Chat: How do you remember Clint Eastwood?"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T07:15:50+01:00"
       }
     }
   ]
