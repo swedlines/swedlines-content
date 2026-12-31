@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T19:01:04+01:00",
+  "generated_at": "2026-12-31T19:45:43+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0b7fb5c5d3b1",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9bbc20a0-824d-40a3-857a-10dbc9d16df4",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=9bbc20a0-824d-40a3-857a-10dbc9d16df4",
+      "published_at": "2026-12-31T19:39:46+01:00",
+      "fetched_at": "2026-12-31T19:45:34+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Kvinna huggen i ryggen",
+        "summary": "Misstänkt jagas norr om Stockholm",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Woman stabbed in the back",
+        "summary": "Suspect sought north of Stockholm"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T19:45:40+01:00"
+      }
+    },
     {
       "id": "f9d88b779929",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T09:31:05+01:00"
-      }
-    },
-    {
-      "id": "de1dc1f6c736",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/usa-har-attackerat-kuba",
-      "guid": "https://www.expressen.se/nyheter/varlden/usa-har-attackerat-kuba/",
-      "published_at": "2026-12-28T08:20:20+01:00",
-      "fetched_at": "2026-12-28T08:30:52+01:00",
-      "category": "world",
-      "sv": {
-        "title": "USA har attackerat Kuba",
-        "summary": "USA har bombat Kuba. Det meddelar Donald Trump på Truth Social. ”Vår attack mot Kuba var fullständigt framgångsrik”, skriver han.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "USA has attacked Cuba",
-        "summary": "The USA has bombed Cuba, announces Donald Trump on Truth Social. “Our attack on Cuba was completely successful”, he writes."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T08:30:58+01:00"
       }
     }
   ]
