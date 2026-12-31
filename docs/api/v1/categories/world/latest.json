@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T06:45:50+01:00",
+  "generated_at": "2026-12-31T07:01:03+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "51fc5d823291",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9373973",
+      "guid": "rss:sr.se/article/9373973",
+      "published_at": "2026-12-31T06:46:00+01:00",
+      "fetched_at": "2026-12-31T07:00:53+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Buss störtade ner för stup – många döda i Turkiet",
+        "summary": "En turistbuss har kört av vägen och störtat ner för ett stup i östra Turkiet under torsdagsmorgonen, det meddelar regionens guvernör, rapporterar SVT. Enligt räddningstjänsten ska minst 23 personer ha dött i olyckan, ytterligare 25 personer uppges vara skadade.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Bus plunges off cliff – many dead in Turkey",
+        "summary": "A tourist bus has left the road and plunged off a cliff in eastern Turkey on Thursday morning, the regional governor says, reports SVT. According to the rescue service, at least 23 people are reported to have died in the accident, and a further 25 people are reported to be injured."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T07:01:01+01:00"
+      }
+    },
     {
       "id": "3f4afe3163b2",
       "schema_version": 1,
@@ -5315,35 +5341,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T08:31:01+01:00"
-      }
-    },
-    {
-      "id": "09b369b1aeea",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/tt-261229-ukrainaoroputinhot1-2b53afb8/tankesmedja-putins-ursakt-ett-fortackt-hot",
-      "guid": "tt-261229-ukrainaoroputinhot1-2b53afb8",
-      "published_at": "2026-12-29T08:15:32+01:00",
-      "fetched_at": "2026-12-29T09:45:36+01:00",
-      "category": "world",
-      "feed_categories": [
-        "Utrikesnyheter"
-      ],
-      "sv": {
-        "title": "Tankesmedja: Putins ursäkt ett förtäckt hot",
-        "summary": "I måndags talade Putin i telefon med Finlands president Alexander Stubb, och medgav då att det var en rysk kryssningsrobot som flög in över grannlandet i förra veckan och därefter sköts ned av Finlands flygvapen.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Think tank: Putin's apology a veiled threat",
-        "summary": "On Monday Putin spoke by phone with Finnish President Alexander Stubb, and then acknowledged that it was a Russian cruise missile that flew into the neighbouring country last week and was subsequently shot down by the Finnish Air Force."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T09:45:42+01:00"
       }
     }
   ]
