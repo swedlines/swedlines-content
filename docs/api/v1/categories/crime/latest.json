@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T12:15:48+01:00",
+  "generated_at": "2026-12-31T12:45:41+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1153d18e328f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/en-hittad-dod-i-borlange-misstankt-mord",
+      "guid": "https://www.expressen.se/nyheter/sverige/en-hittad-dod-i-borlange-misstankt-mord/",
+      "published_at": "2026-12-31T12:29:06+01:00",
+      "fetched_at": "2026-12-31T12:45:33+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "En hittad död i Borlänge – misstänkt mord",
+        "summary": "En person hittades död i en bostad i Borlänge tidigt på nyårsafton. En man är anhållen misstänkt för mord.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Person found dead in Borlänge – suspected murder",
+        "summary": "A person was found dead in a home in Borlänge early on New Year's Eve. A man has been detained on suspicion of murder."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T12:45:39+01:00"
+      }
+    },
     {
       "id": "cd00f3121555",
       "schema_version": 1,
@@ -5388,33 +5414,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T05:30:53+01:00"
-      }
-    },
-    {
-      "id": "891d8d531e17",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/misstankt-grovt-valdsbrott-pa-hotell",
-      "guid": "7450cabd-3cab-4bf9-a897-dfb1084f5cde",
-      "published_at": "2026-12-28T03:05:53+01:00",
-      "fetched_at": "2026-12-28T03:15:46+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/5c01b6c5-5468-4d68-a395-bc75603ccdda.jpeg?width=600",
-      "sv": {
-        "title": "Misstänkt grovt våldsbrott på hotell",
-        "summary": "Under natten pågick en polisinsats på ett hotell i Malmö där det misstänks ha skett ett grovt våldsbrott.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Suspected aggravated violent crime at hotel",
-        "summary": "Overnight, police carried out an operation at a hotel in Malmö where an aggravated violent crime is suspected to have taken place."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T03:15:48+01:00"
       }
     }
   ]
