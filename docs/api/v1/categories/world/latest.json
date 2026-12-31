@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T10:01:14+01:00",
+  "generated_at": "2026-12-31T10:15:45+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a42855773f6b",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=96b98a3a-91e4-4f1e-b426-8d60b15b9a23",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=96b98a3a-91e4-4f1e-b426-8d60b15b9a23",
+      "published_at": "2026-12-31T10:01:36+01:00",
+      "fetched_at": "2026-12-31T10:15:37+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trump förbjuder kinesiska bilar i 15 år",
+        "summary": "Kinas ilska efter förbudet",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Trump bans Chinese cars for 15 years",
+        "summary": "China's anger over the ban"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T10:15:43+01:00"
+      }
+    },
     {
       "id": "de06183c172a",
       "schema_version": 1,
@@ -5318,32 +5344,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T14:30:52+01:00"
-      }
-    },
-    {
-      "id": "863ef3888b79",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=14bbbd22-fa47-4a11-aa98-d1e074343f8e",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=14bbbd22-fa47-4a11-aa98-d1e074343f8e",
-      "published_at": "2026-12-29T14:00:09+01:00",
-      "fetched_at": "2026-12-29T14:15:55+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Oppositionsledare gripen",
-        "summary": "Bortförd från sitt hem på Kuba",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Opposition leader arrested",
-        "summary": "Taken from his home in Cuba"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T14:15:59+01:00"
       }
     }
   ]
