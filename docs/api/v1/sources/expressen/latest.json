@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T20:45:51+01:00",
+  "generated_at": "2026-12-31T21:45:41+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b7b5b07201f3",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/-putins-hjarna-nasta-ar-blir-dodligt",
+      "guid": "https://www.expressen.se/nyheter/varlden/-putins-hjarna-nasta-ar-blir-dodligt/",
+      "published_at": "2026-12-31T21:37:28+01:00",
+      "fetched_at": "2026-12-31T21:45:34+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Putins ”hjärna”: Nästa år blir dödligt",
+        "summary": "Han har kallats för ”Putins hjärna”. Nu spår den ryske filosofen Alexander Dugin ett ”helvetesår”. ”Nästa år kommer att bli dödligt”, skriver han på Telegram.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Putin's \"brain\": Next year will be deadly",
+        "summary": "He has been called \"Putin's brain\". Now the Russian philosopher Alexander Dugin predicts a \"hell year\". \"Next year will be deadly\", he writes on Telegram."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T21:45:39+01:00"
+      }
+    },
     {
       "id": "0e13090332ee",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T11:45:47+01:00"
-      }
-    },
-    {
-      "id": "c6ef47646738",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/kronikorer/mats-larsson/trump-valde-militarens-minst-riskabla-alternativ",
-      "guid": "https://www.expressen.se/kronikorer/mats-larsson/trump-valde-militarens-minst-riskabla-alternativ/",
-      "published_at": "2026-12-28T10:53:26+01:00",
-      "fetched_at": "2026-12-28T11:00:56+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Trump valde militärens minst riskabla alternativ",
-        "summary": "Så gav alltså Donald Trump order om ännu ett militärt anfall. Mot ännu ett land – Kuba. Men han valde det minst riskabla alternativet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Trump chose the military's least risky option",
-        "summary": "So Donald Trump ordered yet another military attack. Against yet another country – Cuba. But he chose the least risky option."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T11:01:10+01:00"
       }
     }
   ]
