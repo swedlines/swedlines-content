@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-31T14:45:47+01:00",
+  "generated_at": "2026-12-31T15:01:08+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3108e33f083d",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/oM649a/prins-carlsson-ar-dod",
+      "guid": "https://www.aftonbladet.se/nyheter/a/oM649a/prins-carlsson-ar-dod?utm_medium=rss",
+      "published_at": "2026-12-31T14:47:01+01:00",
+      "fetched_at": "2026-12-31T15:01:01+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/ecf7f483-c3bc-3e08-a143-af33cefdc0ce?format=auto&s=ad04756fb7f65e6ae4fdc296e05f6ae3929e7188&w=1000",
+      "sv": {
+        "title": "Prins Carlsson är död",
+        "summary": "Känd som ”Sveriges värsta bedragare”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Prins Carlsson is dead",
+        "summary": "Known as \"Sweden's worst fraudster\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T15:01:06+01:00"
+      }
+    },
     {
       "id": "2ffe8505ba41",
       "schema_version": 1,
@@ -5387,32 +5414,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T08:16:01+01:00"
-      }
-    },
-    {
-      "id": "bd01d79399a4",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=bd5504e1-9209-4db9-90fe-acee8041b454",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=bd5504e1-9209-4db9-90fe-acee8041b454",
-      "published_at": "2026-12-28T07:46:09+01:00",
-      "fetched_at": "2026-12-28T08:01:11+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Kvinna rånad i sitt hem",
-        "summary": "Polisen larmades",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Woman robbed in her home",
-        "summary": "Police were alerted"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T08:01:20+01:00"
       }
     }
   ]
