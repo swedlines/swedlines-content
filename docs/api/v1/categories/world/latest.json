@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T00:30:50+01:00",
+  "generated_at": "2027-01-01T00:45:42+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2ebfc46aeb1a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/harda-kritiken-mot-trump-logner",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/harda-kritiken-mot-trump-logner",
+      "published_at": "2027-01-01T00:36:47+01:00",
+      "fetched_at": "2027-01-01T00:45:36+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Attacken mot Trump: ”Lögner”",
+        "summary": "Jämförs med Putin – efter anfallet mot Kuba",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Attack on Trump: \"Liar\"",
+        "summary": "Compared with Putin – after the attack on Cuba"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T00:45:40+01:00"
+      }
+    },
     {
       "id": "b750c649d7aa",
       "schema_version": 1,
@@ -5297,35 +5323,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T22:30:58+01:00"
-      }
-    },
-    {
-      "id": "247295c34bc1",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/5Ojy2uR5TjoL3VifLQcDBF/tolv-saker-som-blivit-baettre-i-vaerlden-under-aret-enligt-fn",
-      "guid": "5Ojy2uR5TjoL3VifLQcDBF",
-      "published_at": "2026-12-29T22:12:44+01:00",
-      "fetched_at": "2026-12-29T22:15:46+01:00",
-      "category": "world",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Tolv saker som blivit bättre i världen under året – enligt FN",
-        "summary": "I samband med årsslutet publicerar nu FN en lista på 12 punkter som ska ge ”skäl till optimism om den globala hälsans framtid”. Mot alla odds har året inneburit framsteg inom hälsosektorn.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Twelve things that have improved in the world this year – according to the UN",
-        "summary": "At the end of the year, the UN publishes a list of 12 points that it says give \"reason for optimism about the future of global health\". Against all odds, the year has brought progress in the health sector."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T22:15:52+01:00"
       }
     }
   ]
