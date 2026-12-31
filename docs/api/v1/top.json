@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T11:45:48+01:00",
-  "count": 18,
+  "generated_at": "2026-12-31T12:01:03+01:00",
+  "count": 19,
   "stories": [
     {
       "id": "8da61f94260d",
@@ -536,7 +536,7 @@
         "svd"
       ],
       "first_published_at": "2026-12-31T09:27:42+01:00",
-      "last_published_at": "2026-12-31T11:42:38+01:00",
+      "last_published_at": "2026-12-31T11:49:06+01:00",
       "lead": {
         "id": "7a81855812fc",
         "schema_version": 1,
@@ -567,6 +567,18 @@
         }
       },
       "items": [
+        {
+          "id": "150681e31491",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/oljepriset-rusar-efter-uppgifter-om-nya-attackplaner",
+          "published_at": "2026-12-31T11:49:06+01:00",
+          "sv": {
+            "title": "Oljepriset rusar efter uppgifter om nya attackplaner"
+          },
+          "en": {
+            "title": "Oil price surges after reports of new attack plans"
+          }
+        },
         {
           "id": "06616e3dd936",
           "source": "di",
@@ -1080,6 +1092,69 @@
           },
           "en": {
             "title": "Death toll rises in Serbia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cfee02d448d1",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-31T11:58:29+01:00",
+      "last_published_at": "2026-12-31T11:58:30+01:00",
+      "lead": {
+        "id": "cfee02d448d1",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/EbwOQ5/ny-fangutvaxling-mellan-ryssland-och-ukraina",
+        "guid": "https://www.aftonbladet.se/nyheter/a/EbwOQ5/ny-fangutvaxling-mellan-ryssland-och-ukraina?utm_medium=rss",
+        "published_at": "2026-12-31T11:58:29+01:00",
+        "fetched_at": "2026-12-31T12:00:55+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/743aba95-0685-3417-b6ee-e30e95da4b3f?format=auto&s=87f712fdec9dd1e8a2bc8e1c388d5f3c5d832bf6&w=1000",
+        "sv": {
+          "title": "Ny fångutväxling mellan Ryssland och Ukraina",
+          "summary": "Ryssland och Ukraina har genomfört en ny fångutväxling med 350 krigsfångar från vardera sida.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New prisoner exchange between Russia and Ukraine",
+          "summary": "Russia and Ukraine have carried out a new prisoner exchange involving 350 prisoners of war from each side."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T12:01:00+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "eae03cde282d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/r8Wkl3/ny-fangutvaxling-mellan-ryssland-och-ukraina",
+          "published_at": "2026-12-31T11:58:30+01:00",
+          "sv": {
+            "title": "Ny fångutväxling mellan Ryssland och Ukraina"
+          },
+          "en": {
+            "title": "New prisoner exchange between Russia and Ukraine"
+          }
+        },
+        {
+          "id": "cfee02d448d1",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/EbwOQ5/ny-fangutvaxling-mellan-ryssland-och-ukraina",
+          "published_at": "2026-12-31T11:58:29+01:00",
+          "sv": {
+            "title": "Ny fångutväxling mellan Ryssland och Ukraina"
+          },
+          "en": {
+            "title": "New prisoner exchange between Russia and Ukraine"
           }
         }
       ]
