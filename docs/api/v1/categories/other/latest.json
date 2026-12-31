@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-31T21:01:18+01:00",
+  "generated_at": "2026-12-31T21:31:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8207127733f4",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/gp-s-nyarsfyrverkerier-2026-se-sandningen-har.ea7f8803-d122-50e3-a104-17658770d4af",
+      "guid": "ea7f8803-d122-50e3-a104-17658770d4af",
+      "published_at": "2026-12-31T21:02:01+01:00",
+      "fetched_at": "2026-12-31T21:31:04+01:00",
+      "category": "other",
+      "feed_categories": [
+        "Göteborg",
+        "Tagg: breaking-GP",
+        "Tagg: Nyårsafton",
+        "Tagg: Fyrverkerier"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/9f0edd85-3b39-35e0-b88e-9a28100e51bb",
+      "sv": {
+        "title": "Se nyårsfyrverkerierna i efterhand",
+        "summary": "Missade du fyrverkerierna? Se showen i efterhand.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Watch the New Year's fireworks in retrospect",
+        "summary": "Did you miss the fireworks? Watch the show in retrospect."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T21:31:11+01:00"
+      }
+    },
     {
       "id": "7b4eb6050775",
       "schema_version": 1,
@@ -314,6 +347,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-31T14:01:03+01:00"
+      }
+    },
+    {
+      "id": "2a7c43d0388a",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/413355/haer-smaeller-man-av-flera-ton-fyrverkerier",
+      "guid": "https://tv.aftonbladet.se/video/413355/haer-smaeller-man-av-flera-ton-fyrverkerier?utm_medium=rss",
+      "published_at": "2026-12-31T13:26:54+01:00",
+      "fetched_at": "2026-12-31T21:31:03+01:00",
+      "category": "other",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/286bed09bfd8d7f87d55125fad9595ee.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Här smäller man av flera ton fyrverkerier",
+        "summary": "Annorlunda uppvisningen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Here they set off several tonnes of fireworks",
+        "summary": "The unusual display"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T21:31:11+01:00"
       }
     },
     {
@@ -5561,59 +5621,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T07:15:50+01:00"
-      }
-    },
-    {
-      "id": "e018a8bf1610",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/kultur/chatt-hur-minns-du-clint-eastwood",
-      "guid": "https://www.svt.se/kultur/chatt-hur-minns-du-clint-eastwood",
-      "published_at": "2026-12-23T06:48:27+01:00",
-      "fetched_at": "2026-12-23T07:00:50+01:00",
-      "category": "other",
-      "sv": {
-        "title": "Chatt: Hur minns du Clint Eastwood?",
-        "summary": "En av Hollywoods legendarer är död. Vad har du för minnen av Clint Eastwood? Dela med dig i SVT:s chatt.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Live chat: How do you remember Clint Eastwood?",
-        "summary": "One of Hollywood's legends has died. What memories do you have of Clint Eastwood? Share them in SVT's chat."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T07:00:58+01:00"
-      }
-    },
-    {
-      "id": "540aefc5d75e",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sport/ensam-mellan-afrika-och-antarktis-da-forsvann-masten",
-      "guid": "https://www.dn.se/sport/ensam-mellan-afrika-och-antarktis-da-forsvann-masten/",
-      "published_at": "2026-12-23T06:42:02+01:00",
-      "fetched_at": "2026-12-23T06:45:39+01:00",
-      "category": "other",
-      "image_url": "https://static.bonniernews.se/cfcdn-screen9/img/D/K/DK-MX7h2yKkrtOPuda2ihg_image/image.jpg?io=1&width=1000",
-      "sv": {
-        "title": "Ensam mellan Afrika och Antarktis – då försvann masten",
-        "summary": "Pär Nyman, 56, skulle ensamkappsegla runt jorden, utan gps och andra elektroniska hjälpmedel. Han startade tre dagar efter sina konkurrenter men seglade i kapp och förbi flera av dem. Sedan förlorade han masten i en storm, 1 850 kilometer sydost om Kapstaden. – Jag var i mitt rätta element.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Alone between Africa and Antarctica – then the mast disappeared",
-        "summary": "Pär Nyman, 56, was set to sail solo around the world, without GPS or other electronic aids. He started three days after his rivals but caught up with and passed several of them. Then he lost his mast in a storm, 1,850 kilometres south-east of Cape Town. – I was in my element."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T06:45:47+01:00"
       }
     }
   ]
