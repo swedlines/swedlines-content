@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T23:45:46+01:00",
+  "generated_at": "2027-01-01T00:00:58+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "59cc95459bcb",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=25d2e93c-b7e4-4599-8852-7e216266393b",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=25d2e93c-b7e4-4599-8852-7e216266393b",
+      "published_at": "2026-12-31T23:48:35+01:00",
+      "fetched_at": "2027-01-01T00:00:52+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Bråk på nyårsfest – polis utreder misshandel",
+        "summary": "”Verkar som att folk har kommit oinbjudna”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fight at New Year's party – police investigate assault",
+        "summary": "“Seems like people have shown up uninvited”"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T00:00:56+01:00"
+      }
+    },
     {
       "id": "7e64c5dd7ccf",
       "schema_version": 1,
@@ -5393,32 +5419,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T17:01:02+01:00"
-      }
-    },
-    {
-      "id": "1fafea133adb",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun",
-      "guid": "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun",
-      "published_at": "2026-12-28T15:54:39+01:00",
-      "fetched_at": "2026-12-28T16:01:05+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Dataintrång hos it-leverantör till Nyköpings kommun",
-        "summary": "En första kartläggning visar att bland annat företags- och kontaktuppgifter kan ha exponerats, skriver Nyköpings kommun. Systemet är tillsvidare stängt av säkerhetsskäl.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Data breach at IT supplier to Nyköping municipality",
-        "summary": "An initial review shows that, among other things, company and contact details may have been exposed, Nyköping municipality writes. The system is closed for the time being for security reasons."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T16:01:13+01:00"
       }
     }
   ]
