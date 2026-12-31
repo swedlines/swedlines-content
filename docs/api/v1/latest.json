@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T02:31:04+01:00",
+  "generated_at": "2026-12-31T02:45:47+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "050b9dc9528b",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/GPQpqJ/al-jazeera-kameraman-dodad-i-sudan",
+      "guid": "https://www.aftonbladet.se/nyheter/a/GPQpqJ/al-jazeera-kameraman-dodad-i-sudan?utm_medium=rss",
+      "published_at": "2026-12-31T02:30:49+01:00",
+      "fetched_at": "2026-12-31T02:45:40+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Al Jazeera: Journalist dödad i Sudan",
+        "summary": "Kameramannen Al-Tayeb Hassa, som arbetade för Al Jazeera, har dödats i en drönarattack mot ett…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Al Jazeera: Journalist killed in Sudan",
+        "summary": "Cameraman Al-Tayeb Hassa, who worked for Al Jazeera, has been killed in a drone attack on a…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T02:45:44+01:00"
+      }
+    },
     {
       "id": "6a858161e689",
       "schema_version": 1,
@@ -5417,33 +5443,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-30T14:45:43+01:00"
-      }
-    },
-    {
-      "id": "858892d5ef24",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/nyheter/hemlig-forsvarsplan-flyttades-infor-afd-s-maktovertagande",
-      "guid": "1df6b128-bbfe-469a-895b-8bdb50d89ca7",
-      "published_at": "2026-12-30T14:44:58+01:00",
-      "fetched_at": "2026-12-30T15:01:05+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/5b6e6851-5a7e-4688-a0e3-3db00264c3ed.jpg?width=600",
-      "sv": {
-        "title": "Hemlig försvarsplan flyttades inför AFD:s maktövertagande",
-        "summary": "Tysklands försvarsminister Boris Pistorius lät hämta en hemlig försvarsplan från Sachsen-Anhalt inför högernationalistiska AFD:s maktövertagande, rapporterar Der Spiegel.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Secret defence plan moved ahead of AfD's takeover of power",
-        "summary": "German Defence Minister Boris Pistorius had a secret defence plan retrieved from Saxony-Anhalt ahead of the far-right nationalist AfD's takeover of power, Der Spiegel reports."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-30T15:01:10+01:00"
       }
     }
   ]

@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T02:15:48+01:00",
+  "generated_at": "2026-12-31T02:45:47+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "050b9dc9528b",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/GPQpqJ/al-jazeera-kameraman-dodad-i-sudan",
+      "guid": "https://www.aftonbladet.se/nyheter/a/GPQpqJ/al-jazeera-kameraman-dodad-i-sudan?utm_medium=rss",
+      "published_at": "2026-12-31T02:30:49+01:00",
+      "fetched_at": "2026-12-31T02:45:40+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Al Jazeera: Journalist dödad i Sudan",
+        "summary": "Kameramannen Al-Tayeb Hassa, som arbetade för Al Jazeera, har dödats i en drönarattack mot ett…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Al Jazeera: Journalist killed in Sudan",
+        "summary": "Cameraman Al-Tayeb Hassa, who worked for Al Jazeera, has been killed in a drone attack on a…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T02:45:44+01:00"
+      }
+    },
     {
       "id": "488c7d725f86",
       "schema_version": 1,
@@ -5321,33 +5347,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T06:01:00+01:00"
-      }
-    },
-    {
-      "id": "1f4e180e2ebe",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/ledare/max-hjelm-ryssland-ar-stympat-men-hybridattackerna-lar-oka",
-      "guid": "https://www.dn.se/ledare/max-hjelm-ryssland-ar-stympat-men-hybridattackerna-lar-oka/",
-      "published_at": "2026-12-29T05:31:16+01:00",
-      "fetched_at": "2026-12-29T05:35:04+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/071d5ac3-ba55-4654-a6a6-cb1b37127190.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Max Hjelm: Ryssland är stympat – men hybridattackerna lär öka",
-        "summary": "Den ryska kryssningsroboten som kränkte finskt luftrum vid jul är en del av ett större mönster. Läget kräver beredskap och allvar – men inte panik.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Max Hjelm: Russia is maimed – but hybrid attacks are likely to increase",
-        "summary": "The Russian cruise missile that violated Finnish airspace at Christmas is part of a larger pattern. The situation calls for preparedness and seriousness – but not panic."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T05:35:11+01:00"
       }
     }
   ]
