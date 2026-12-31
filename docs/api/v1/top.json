@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:31:11+01:00",
+  "generated_at": "2026-12-31T10:45:56+01:00",
   "count": 16,
   "stories": [
     {
@@ -254,6 +254,94 @@
       ]
     },
     {
+      "id": "a42855773f6b",
+      "source_count": 4,
+      "sources": [
+        "expressen",
+        "di",
+        "dn",
+        "svd"
+      ],
+      "first_published_at": "2026-12-31T10:01:36+01:00",
+      "last_published_at": "2026-12-31T10:37:59+01:00",
+      "lead": {
+        "id": "a42855773f6b",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=96b98a3a-91e4-4f1e-b426-8d60b15b9a23",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=96b98a3a-91e4-4f1e-b426-8d60b15b9a23",
+        "published_at": "2026-12-31T10:01:36+01:00",
+        "fetched_at": "2026-12-31T10:15:37+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Trump förbjuder kinesiska bilar i 15 år",
+          "summary": "Kinas ilska efter förbudet",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trump bans Chinese cars for 15 years",
+          "summary": "China's anger over the ban"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T10:15:43+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "102a988d6bea",
+          "source": "svd",
+          "url": "https://www.svd.se/a/9BEP7d/usa-infor-totalstopp-mot-bilar-fran-kina",
+          "published_at": "2026-12-31T10:37:59+01:00",
+          "sv": {
+            "title": "Trump skrev på i natt – förbud mot kinabilar"
+          },
+          "en": {
+            "title": "Trump signs ban on Chinese cars overnight"
+          }
+        },
+        {
+          "id": "bdd6562875af",
+          "source": "dn",
+          "url": "https://www.dn.se/ekonomi/trump-forbjuder-kinesiska-bilar-i-usa-fram-till-2042",
+          "published_at": "2026-12-31T10:29:30+01:00",
+          "sv": {
+            "title": "Trump förbjuder kinesiska bilar i USA fram till 2042"
+          },
+          "en": {
+            "title": "Trump bans Chinese cars in the US until 2042"
+          }
+        },
+        {
+          "id": "ae3ee2701016",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/trump-forbjuder-kinesiska-bilar-i-15-ar",
+          "published_at": "2026-12-31T10:08:12+01:00",
+          "sv": {
+            "title": "Trump förbjuder kinesiska bilar i 15 år"
+          },
+          "en": {
+            "title": "Trump bans Chinese cars for 15 years"
+          }
+        },
+        {
+          "id": "a42855773f6b",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=96b98a3a-91e4-4f1e-b426-8d60b15b9a23",
+          "published_at": "2026-12-31T10:01:36+01:00",
+          "sv": {
+            "title": "Trump förbjuder kinesiska bilar i 15 år"
+          },
+          "en": {
+            "title": "Trump bans Chinese cars for 15 years"
+          }
+        }
+      ]
+    },
+    {
       "id": "6210332cabfe",
       "source_count": 4,
       "sources": [
@@ -350,81 +438,6 @@
           },
           "en": {
             "title": "Reports: Cuban drones could not reach the US"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a42855773f6b",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "di",
-        "dn"
-      ],
-      "first_published_at": "2026-12-31T10:01:36+01:00",
-      "last_published_at": "2026-12-31T10:29:30+01:00",
-      "lead": {
-        "id": "a42855773f6b",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=96b98a3a-91e4-4f1e-b426-8d60b15b9a23",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=96b98a3a-91e4-4f1e-b426-8d60b15b9a23",
-        "published_at": "2026-12-31T10:01:36+01:00",
-        "fetched_at": "2026-12-31T10:15:37+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Trump förbjuder kinesiska bilar i 15 år",
-          "summary": "Kinas ilska efter förbudet",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Trump bans Chinese cars for 15 years",
-          "summary": "China's anger over the ban"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T10:15:43+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "bdd6562875af",
-          "source": "dn",
-          "url": "https://www.dn.se/ekonomi/trump-forbjuder-kinesiska-bilar-i-usa-fram-till-2042",
-          "published_at": "2026-12-31T10:29:30+01:00",
-          "sv": {
-            "title": "Trump förbjuder kinesiska bilar i USA fram till 2042"
-          },
-          "en": {
-            "title": "Trump bans Chinese cars in the US until 2042"
-          }
-        },
-        {
-          "id": "ae3ee2701016",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/trump-forbjuder-kinesiska-bilar-i-15-ar",
-          "published_at": "2026-12-31T10:08:12+01:00",
-          "sv": {
-            "title": "Trump förbjuder kinesiska bilar i 15 år"
-          },
-          "en": {
-            "title": "Trump bans Chinese cars for 15 years"
-          }
-        },
-        {
-          "id": "a42855773f6b",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=96b98a3a-91e4-4f1e-b426-8d60b15b9a23",
-          "published_at": "2026-12-31T10:01:36+01:00",
-          "sv": {
-            "title": "Trump förbjuder kinesiska bilar i 15 år"
-          },
-          "en": {
-            "title": "Trump bans Chinese cars for 15 years"
           }
         }
       ]
