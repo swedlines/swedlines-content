@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T16:01:58+01:00",
+  "generated_at": "2026-12-31T16:46:06+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ffe116dd375a",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/skane/direktrapport-skanska-nyarsfirandet-2027",
+      "guid": "8ceafbe0-8609-4c9f-8394-018d2acdad40",
+      "published_at": "2026-12-31T16:36:26+01:00",
+      "fetched_at": "2026-12-31T16:45:57+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Direktrapport: Skånska nyårsfirandet 2027",
+        "summary": "Här kan du följa rapporteringen från det skånska nyårsfirandet från tidig kväll och in i det nya året.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Live report: Skåne New Year's celebrations 2027",
+        "summary": "Follow our reporting from the Skåne New Year's celebrations, from early evening and into the new year."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T16:46:02+01:00"
+      }
+    },
     {
       "id": "2455999a1305",
       "schema_version": 1,
@@ -336,6 +362,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-31T11:01:03+01:00"
+      }
+    },
+    {
+      "id": "c67ff4434db6",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/6PkLp0/chatt-holl-du-dina-nyarsloften-och-har-du-nya",
+      "guid": "https://www.aftonbladet.se/nyheter/a/6PkLp0/chatt-holl-du-dina-nyarsloften-och-har-du-nya?utm_medium=rss",
+      "published_at": "2026-12-31T10:19:36+01:00",
+      "fetched_at": "2026-12-31T16:45:55+01:00",
+      "category": "other",
+      "image_url": "https://akamai.vgc.no/v2/images/92e91bc9-753c-3e90-967e-98ee02e335bb?format=auto&s=a625279c701ffcc82fe3589ccd0dd53b44cc11d2&w=1000",
+      "sv": {
+        "title": "Den stora nyårschatten",
+        "summary": "CHATT Säg hejdå till 2026",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "The big New Year's chat",
+        "summary": "CHAT Say goodbye to 2026"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T16:46:02+01:00"
       }
     },
     {
@@ -5566,64 +5619,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T06:30:52+01:00"
-      }
-    },
-    {
-      "id": "fe2e04dceb75",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/pMpXmG/tom-hollands-dominion-visar-hur-manga-av-vara-tankar-som-ar-kristna",
-      "guid": "https://www.svd.se/a/pMpXmG/tom-hollands-dominion-visar-hur-manga-av-vara-tankar-som-ar-kristna?utm_medium=rss",
-      "published_at": "2026-12-23T05:27:24+01:00",
-      "fetched_at": "2026-12-23T05:30:50+01:00",
-      "category": "other",
-      "image_url": "https://akamai.vgc.no/v2/images/bdc60a4b-2eaa-324c-95ff-8576da1f0d88?format=auto&s=9ce9346f06b307ccd71f4778fdd397a7e9bf5a5d&w=954",
-      "sv": {
-        "title": "Jesus mest radikala idé är hotad"
-      },
-      "en": {
-        "title": "Jesus' most radical idea is under threat"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T05:30:58+01:00"
-      }
-    },
-    {
-      "id": "f1ce27895bec",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/asikt-och-debatt/fria-ord/jag-fick-tillbaka-lugnet-nar-jag-flyttade-till-hyresratt.c9202b18-4c46-58ff-834d-3daef6d194ad",
-      "guid": "c9202b18-4c46-58ff-834d-3daef6d194ad",
-      "published_at": "2026-12-23T05:00:00+01:00",
-      "fetched_at": "2026-12-23T05:30:52+01:00",
-      "category": "other",
-      "feed_categories": [
-        "Fria ord",
-        "Tagg: Hyresrätt",
-        "Tagg: Tillväxt",
-        "Tagg: Lön",
-        "Tagg: Bostadsrätt"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/0f269024-c308-3599-b9d3-908c26970ec7",
-      "sv": {
-        "title": "Jag fick tillbaka lugnet när jag flyttade till hyresrätt",
-        "summary": "En lön måste stå i rimlig proportion till kostnaden för att leva. Den ska inte bara täcka räkningarna, skriver insändarskribenten.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "I regained my peace of mind when I moved to a rental flat",
-        "summary": "A salary must be in reasonable proportion to the cost of living. It should not only cover the bills, writes the letter writer."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T05:30:58+01:00"
       }
     }
   ]
