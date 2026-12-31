@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T20:45:51+01:00",
+  "generated_at": "2026-12-31T22:15:45+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3fed7f8e1c02",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/skidortens-turistlarm-spara-vatten-till-backarna",
+      "guid": "https://www.expressen.se/nyheter/varlden/skidortens-turistlarm-spara-vatten-till-backarna/",
+      "published_at": "2026-12-31T22:00:59+01:00",
+      "fetched_at": "2026-12-31T22:15:37+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Skidortens turistlarm: Spara vatten till backarna",
+        "summary": "Vattenbrist på sommaren och snöbrist på vintern. Nu uppmanas turister i den kända skidorten att spara vatten. – Bättre att åka skidor och lukta lite än att inte åka skidor alls, säger borgmästaren Karl Näpflin.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Ski resort's tourist alarm: Save water for the slopes",
+        "summary": "Water shortages in summer and snow shortages in winter. Tourists in the well-known ski resort are now urged to save water. – It's better to ski and smell a bit than not to ski at all, says mayor Karl Näpflin."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T22:15:43+01:00"
+      }
+    },
     {
       "id": "ed6eb1d78d88",
       "schema_version": 1,
@@ -5388,33 +5414,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T16:31:06+01:00"
-      }
-    },
-    {
-      "id": "c0d26682b507",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/usa-aterhamtar-sig-efter-kraftigt-ovader",
-      "guid": "d9bcb162-866c-4137-9953-49d8192eef45",
-      "published_at": "2026-11-28T13:24:54+01:00",
-      "fetched_at": "2026-11-28T13:28:12+01:00",
-      "category": "weather",
-      "image_url": "https://static.bonniernews.se/ba/5584b8e2-f542-4053-994d-40f25c229078.jpg?width=600",
-      "sv": {
-        "title": "USA återhämtar sig efter kraftigt oväder",
-        "summary": "Amerikanerna städar nu upp efter en periods kraftigt oväder. Strömmen börjar gradvis fungera igen hos de hundratusentals hushåll som blivit strömlösa.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "USA recovers after severe storms",
-        "summary": "Americans are now cleaning up after a period of severe storms. Power is gradually returning to the hundreds of thousands of households that were left without electricity."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-28T13:28:15+01:00"
       }
     }
   ]
