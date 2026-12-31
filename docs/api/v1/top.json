@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T13:01:20+01:00",
-  "count": 19,
+  "generated_at": "2026-12-31T13:15:44+01:00",
+  "count": 20,
   "stories": [
     {
       "id": "8da61f94260d",
@@ -352,6 +352,115 @@
       ]
     },
     {
+      "id": "cf4f362f2049",
+      "source_count": 4,
+      "sources": [
+        "svd",
+        "expressen",
+        "svt",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-31T12:07:42+01:00",
+      "last_published_at": "2026-12-31T12:53:47+01:00",
+      "lead": {
+        "id": "cf4f362f2049",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81695",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81695&utm_medium=rss",
+        "published_at": "2026-12-31T12:07:42+01:00",
+        "fetched_at": "2026-12-31T12:15:33+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Misstänkt mord i Borlänge – man gripen"
+        },
+        "en": {
+          "title": "Suspected murder in Borlänge – man arrested"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T12:15:46+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a6caca6c71fd",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/norrbotten/misstankt-mord-i-overtornea",
+          "published_at": "2026-12-31T12:53:47+01:00",
+          "sv": {
+            "title": "Misstänkt mord i Övertorneå – man i 35-årsåldern gripen"
+          },
+          "en": {
+            "title": "Suspected murder in Övertorneå – man in his 35s arrested"
+          }
+        },
+        {
+          "id": "1153d18e328f",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/en-hittad-dod-i-borlange-misstankt-mord",
+          "published_at": "2026-12-31T12:29:06+01:00",
+          "sv": {
+            "title": "En hittad död i Borlänge – misstänkt mord"
+          },
+          "en": {
+            "title": "Person found dead in Borlänge – suspected murder"
+          }
+        },
+        {
+          "id": "cd00f3121555",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/GPQ4xQ/misstankt-mord-man-anhallen",
+          "published_at": "2026-12-31T12:15:07+01:00",
+          "sv": {
+            "title": "Misstänkt mord – Man anhållen"
+          },
+          "en": {
+            "title": "Suspected murder – man detained"
+          }
+        },
+        {
+          "id": "a4ff5ddb8ae2",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/dalarna/misstankt-mord-i-borlange-man-gripen",
+          "published_at": "2026-12-31T12:09:21+01:00",
+          "sv": {
+            "title": "Misstänkt mord i Borlänge – man gripen"
+          },
+          "en": {
+            "title": "Suspected murder in Borlänge – man arrested"
+          }
+        },
+        {
+          "id": "5b6a8081c695",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=459b5e72-1454-44bd-87e2-8759d1583252",
+          "published_at": "2026-12-31T12:08:14+01:00",
+          "sv": {
+            "title": "Misstänkt mord"
+          },
+          "en": {
+            "title": "Suspected murder"
+          }
+        },
+        {
+          "id": "cf4f362f2049",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81695",
+          "published_at": "2026-12-31T12:07:42+01:00",
+          "sv": {
+            "title": "Misstänkt mord i Borlänge – man gripen"
+          },
+          "en": {
+            "title": "Suspected murder in Borlänge – man arrested"
+          }
+        }
+      ]
+    },
+    {
       "id": "65228e9b48cc",
       "source_count": 4,
       "sources": [
@@ -448,103 +557,6 @@
           },
           "en": {
             "title": "Sources: Trump considers new attacks on Iran"
-          }
-        }
-      ]
-    },
-    {
-      "id": "cf4f362f2049",
-      "source_count": 4,
-      "sources": [
-        "svd",
-        "expressen",
-        "svt",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-31T12:07:42+01:00",
-      "last_published_at": "2026-12-31T12:29:06+01:00",
-      "lead": {
-        "id": "cf4f362f2049",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81695",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81695&utm_medium=rss",
-        "published_at": "2026-12-31T12:07:42+01:00",
-        "fetched_at": "2026-12-31T12:15:33+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Misstänkt mord i Borlänge – man gripen"
-        },
-        "en": {
-          "title": "Suspected murder in Borlänge – man arrested"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T12:15:46+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "1153d18e328f",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/en-hittad-dod-i-borlange-misstankt-mord",
-          "published_at": "2026-12-31T12:29:06+01:00",
-          "sv": {
-            "title": "En hittad död i Borlänge – misstänkt mord"
-          },
-          "en": {
-            "title": "Person found dead in Borlänge – suspected murder"
-          }
-        },
-        {
-          "id": "cd00f3121555",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/GPQ4xQ/misstankt-mord-man-anhallen",
-          "published_at": "2026-12-31T12:15:07+01:00",
-          "sv": {
-            "title": "Misstänkt mord – Man anhållen"
-          },
-          "en": {
-            "title": "Suspected murder – man detained"
-          }
-        },
-        {
-          "id": "a4ff5ddb8ae2",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/dalarna/misstankt-mord-i-borlange-man-gripen",
-          "published_at": "2026-12-31T12:09:21+01:00",
-          "sv": {
-            "title": "Misstänkt mord i Borlänge – man gripen"
-          },
-          "en": {
-            "title": "Suspected murder in Borlänge – man arrested"
-          }
-        },
-        {
-          "id": "5b6a8081c695",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=459b5e72-1454-44bd-87e2-8759d1583252",
-          "published_at": "2026-12-31T12:08:14+01:00",
-          "sv": {
-            "title": "Misstänkt mord"
-          },
-          "en": {
-            "title": "Suspected murder"
-          }
-        },
-        {
-          "id": "cf4f362f2049",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81695",
-          "published_at": "2026-12-31T12:07:42+01:00",
-          "sv": {
-            "title": "Misstänkt mord i Borlänge – man gripen"
-          },
-          "en": {
-            "title": "Suspected murder in Borlänge – man arrested"
           }
         }
       ]
@@ -1215,6 +1227,65 @@
           },
           "en": {
             "title": "Death toll rises in Serbia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "240c540a2ab3",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "aftonbladet"
+      ],
+      "first_published_at": "2026-12-31T12:57:32+01:00",
+      "last_published_at": "2026-12-31T13:04:02+01:00",
+      "lead": {
+        "id": "240c540a2ab3",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81697",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81697&utm_medium=rss",
+        "published_at": "2026-12-31T12:57:32+01:00",
+        "fetched_at": "2026-12-31T13:01:11+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Man gripen misstänkt för mord i Övertorneå"
+        },
+        "en": {
+          "title": "Man arrested on suspicion of murder in Övertorneå"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T13:01:18+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f2e2baf6eb03",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/r8WkzA/misstankt-mord-aldre-man-hittad-dod",
+          "published_at": "2026-12-31T13:04:02+01:00",
+          "sv": {
+            "title": "Misstänkt mord – äldre man hittad död"
+          },
+          "en": {
+            "title": "Suspected murder – elderly man found dead"
+          }
+        },
+        {
+          "id": "240c540a2ab3",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81697",
+          "published_at": "2026-12-31T12:57:32+01:00",
+          "sv": {
+            "title": "Man gripen misstänkt för mord i Övertorneå"
+          },
+          "en": {
+            "title": "Man arrested on suspicion of murder in Övertorneå"
           }
         }
       ]
