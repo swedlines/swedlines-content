@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T20:31:02+01:00",
+  "generated_at": "2026-12-31T20:45:51+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0e13090332ee",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
+      "published_at": "2026-12-31T20:38:53+01:00",
+      "fetched_at": "2026-12-31T20:45:42+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Polisbil beskjuten med raketer",
+        "summary": "Insats i Lund",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police car hit by rockets",
+        "summary": "Operation in Lund"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T20:45:49+01:00"
+      }
+    },
     {
       "id": "6bcd0450a487",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T11:01:10+01:00"
-      }
-    },
-    {
-      "id": "4ffb2ac4051c",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/expressens-lasare-samlade-in-750-000",
-      "guid": "https://www.expressen.se/nyheter/varlden/expressens-lasare-samlade-in-750-000/",
-      "published_at": "2026-12-28T10:27:04+01:00",
-      "fetched_at": "2026-12-28T10:30:47+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Expressens läsare samlade in 750 000",
-        "summary": "Expressens läsare samlade in 758 626 kronor till barnen i Ukraina. För barnen och deras familjer kan gåvan vara skillnaden mellan värme och kyla, ljus och mörker eller trygghet och rädsla, säger Pernilla Baralt, generalsekreterare på Unicef.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Expressen readers raise SEK 750,000",
-        "summary": "Expressen's readers raised SEK 758,626 for children in Ukraine. For the children and their families, the gift can be the difference between warmth and cold, light and darkness, or security and fear, says Pernilla Baralt, Secretary General of Unicef."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T10:30:53+01:00"
       }
     }
   ]
