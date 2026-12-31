@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T17:46:05+01:00",
+  "generated_at": "2026-12-31T18:15:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "83f9cf7c48ac",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6b9bd141-5c38-4253-839f-7e3a4af7f7fe",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6b9bd141-5c38-4253-839f-7e3a4af7f7fe",
+      "published_at": "2026-12-31T18:07:13+01:00",
+      "fetched_at": "2026-12-31T18:15:38+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Testar för ebola efter dödsfall",
+        "summary": "Danska myndigheter agerar",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Tested for Ebola after death",
+        "summary": "Danish authorities take action"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T18:15:42+01:00"
+      }
+    },
     {
       "id": "73c6e5abbef8",
       "schema_version": 1,
@@ -5290,35 +5316,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T19:15:48+01:00"
-      }
-    },
-    {
-      "id": "d40e2bde6165",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/54VEw5bbyAFJwxayUvcK5d/nato-skickar-foerstaerkning-till-finland-en-strategisk-signalering",
-      "guid": "54VEw5bbyAFJwxayUvcK5d",
-      "published_at": "2026-12-29T18:53:19+01:00",
-      "fetched_at": "2026-12-29T19:01:18+01:00",
-      "category": "world",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Nato skickar förstärkning till Finland: ”En strategisk signalering”",
-        "summary": "Militärexperten om ryska ursäkten: Kan en kryssningsrobot åka 180 grader fel?",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "NATO sends reinforcements to Finland: \"A strategic signal\"",
-        "summary": "Military expert on the Russian apology: Can a cruise missile turn 180 degrees the wrong way?"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T19:01:26+01:00"
       }
     }
   ]
