@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T13:15:44+01:00",
+  "generated_at": "2026-12-31T13:31:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "17b084c6fb7a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/misstankt-mord-i-overtornea",
+      "guid": "https://www.expressen.se/nyheter/sverige/misstankt-mord-i-overtornea/",
+      "published_at": "2026-12-31T13:27:04+01:00",
+      "fetched_at": "2026-12-31T13:30:51+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Misstänkt mord i Övertorneå",
+        "summary": "En äldre man har hittats död i Övertorneå i Norrbottens län. En man i 35-årsåldern är gripen misstänkt för mord.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected murder in Övertorneå",
+        "summary": "An elderly man has been found dead in Övertorneå in Norrbotten County. A man in his 35s has been arrested on suspicion of murder."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T13:30:56+01:00"
+      }
+    },
     {
       "id": "00ea0aba5bd8",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T01:45:50+01:00"
-      }
-    },
-    {
-      "id": "58f8f415d3d3",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=7170b52d-7051-4c28-b8b6-552b0fe78d9d",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=7170b52d-7051-4c28-b8b6-552b0fe78d9d",
-      "published_at": "2026-12-28T00:09:49+01:00",
-      "fetched_at": "2026-12-28T00:15:43+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Mopedman körde in i polisbil",
-        "summary": "Var berusad och utan hjälm",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Moped rider crashes into police car",
-        "summary": "Was intoxicated and without a helmet"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T00:15:48+01:00"
       }
     }
   ]

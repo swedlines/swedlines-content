@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T13:15:44+01:00",
+  "generated_at": "2026-12-31T13:31:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "17b084c6fb7a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/misstankt-mord-i-overtornea",
+      "guid": "https://www.expressen.se/nyheter/sverige/misstankt-mord-i-overtornea/",
+      "published_at": "2026-12-31T13:27:04+01:00",
+      "fetched_at": "2026-12-31T13:30:51+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Misstänkt mord i Övertorneå",
+        "summary": "En äldre man har hittats död i Övertorneå i Norrbottens län. En man i 35-årsåldern är gripen misstänkt för mord.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected murder in Övertorneå",
+        "summary": "An elderly man has been found dead in Övertorneå in Norrbotten County. A man in his 35s has been arrested on suspicion of murder."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T13:30:56+01:00"
+      }
+    },
     {
       "id": "be088cb1ffe3",
       "schema_version": 1,
@@ -635,6 +661,33 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-31T12:01:00+01:00"
+      }
+    },
+    {
+      "id": "a86364ab2b8e",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://tv.aftonbladet.se/video/412977/svenskarna-om-sina-nyarsloeften-dansa-mer",
+      "guid": "https://tv.aftonbladet.se/video/412977/svenskarna-om-sina-nyarsloeften-dansa-mer?utm_medium=rss",
+      "published_at": "2026-12-31T11:50:33+01:00",
+      "fetched_at": "2026-12-31T13:30:51+01:00",
+      "category": "other",
+      "image_url": "https://images.stream.schibsted.media/users/ab_/images/4e083473cf24a5070982abb0f2438266.jpg?t%5B%5D=1000x563q80",
+      "sv": {
+        "title": "Svenskarna om sina nyårslöften: ”Dansa mer”",
+        "summary": "Så ser svenskarnas nyårslöften ut",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Swedes on their New Year's resolutions: \"Dance more\"",
+        "summary": "This is what Swedes' New Year's resolutions look like"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T13:30:56+01:00"
       }
     },
     {
@@ -5362,60 +5415,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-30T22:01:01+01:00"
-      }
-    },
-    {
-      "id": "ce7fd6cfff96",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/aGWmG2/storbrand-i-loddekopinge-risk-for-spridning",
-      "guid": "https://www.aftonbladet.se/nyheter/a/aGWmG2/storbrand-i-loddekopinge-risk-for-spridning?utm_medium=rss",
-      "published_at": "2026-12-30T21:45:48+01:00",
-      "fetched_at": "2026-12-30T22:00:57+01:00",
-      "category": "sweden",
-      "image_url": "https://akamai.vgc.no/v2/images/c570d3a0-2187-322d-b2e2-46a2320d2ff2?format=auto&s=84f206888de017b5ea2ee32f4cfdabef8b7a35c5&w=1000",
-      "sv": {
-        "title": "Storbrand i Löddeköpinge – risk för spridning",
-        "summary": "Det brinner i en radhuslänga i Löddeköpinge. Ett äldreboende som är i hopbyggt med radhuset har…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Major fire in Löddeköpinge – risk of spread",
-        "summary": "A fire is burning in a terraced house row in Löddeköpinge. A care home that is built together with the terraced house has…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-30T22:01:01+01:00"
-      }
-    },
-    {
-      "id": "80f72705f99b",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/brasiliens-expresident-nekas-strafflindring",
-      "guid": "fb857394-d128-4f19-9c99-a8fbb9077431",
-      "published_at": "2026-12-30T21:44:10+01:00",
-      "fetched_at": "2026-12-30T21:45:43+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/557cde05-8628-4b8e-974b-0148b2dfe9e7.jpg?width=600",
-      "sv": {
-        "title": "Brasiliens expresident nekas strafflindring",
-        "summary": "En domare i Brasiliens högsta domstol har avslagit en ansökan om strafflindring för den tidigare presidenten Jair Bolsonaro.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Brazil's former president denied sentence reduction",
-        "summary": "A judge at Brazil's Supreme Court has rejected an application for a sentence reduction for former president Jair Bolsonaro."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-30T21:45:47+01:00"
       }
     }
   ]
