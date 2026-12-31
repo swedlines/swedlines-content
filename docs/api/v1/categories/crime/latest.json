@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-31T12:45:41+01:00",
+  "generated_at": "2026-12-31T13:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "240c540a2ab3",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81697",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81697&utm_medium=rss",
+      "published_at": "2026-12-31T12:57:32+01:00",
+      "fetched_at": "2026-12-31T13:01:11+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man gripen misstänkt för mord i Övertorneå"
+      },
+      "en": {
+        "title": "Man arrested on suspicion of murder in Övertorneå"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T13:01:18+01:00"
+      }
+    },
     {
       "id": "1153d18e328f",
       "schema_version": 1,
@@ -5387,33 +5410,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T05:45:49+01:00"
-      }
-    },
-    {
-      "id": "2b9d3be55980",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/bk54lB/stefan-blev-misshandlad-av-sin-sambo",
-      "guid": "https://www.aftonbladet.se/nyheter/a/bk54lB/stefan-blev-misshandlad-av-sin-sambo?utm_medium=rss",
-      "published_at": "2026-12-28T05:30:00+01:00",
-      "fetched_at": "2026-12-28T05:30:48+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/14e72579-315f-317c-b4cc-688a2b031a46?format=auto&s=c644da21ecf78b557b6e9716ab2d90e373e2d828&w=1000",
-      "sv": {
-        "title": "Stefan blev misshandlad av sin sambo: ”Ständig hjärtklappning”",
-        "summary": "Är en av 400 000 män ✓ ”Ständig ångest”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Stefan was assaulted by his partner: \"Constant palpitations\"",
-        "summary": "One of 400,000 men ✓ \"Constant anxiety\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T05:30:53+01:00"
       }
     }
   ]

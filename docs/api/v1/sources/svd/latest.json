@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-31T12:15:48+01:00",
+  "generated_at": "2026-12-31T13:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "240c540a2ab3",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81697",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81697&utm_medium=rss",
+      "published_at": "2026-12-31T12:57:32+01:00",
+      "fetched_at": "2026-12-31T13:01:11+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man gripen misstänkt för mord i Övertorneå"
+      },
+      "en": {
+        "title": "Man arrested on suspicion of murder in Övertorneå"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T13:01:18+01:00"
+      }
+    },
     {
       "id": "cf4f362f2049",
       "schema_version": 1,
@@ -5237,33 +5260,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-27T06:30:47+01:00"
-      }
-    },
-    {
-      "id": "d42dc026e8fc",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/qORa3w/vittnar-om-blodningar-efter-targas-en-grazon",
-      "guid": "https://www.svd.se/a/qORa3w/vittnar-om-blodningar-efter-targas-en-grazon?utm_medium=rss",
-      "published_at": "2026-12-27T06:00:12+01:00",
-      "fetched_at": "2026-12-27T06:01:15+01:00",
-      "category": "science_tech",
-      "image_url": "https://akamai.vgc.no/v2/images/927f8cbd-56ff-3567-8751-b0b147661ba3?format=auto&s=54488b6f371dc8ff9d2dacb5dcf75542928664f3&w=1000",
-      "sv": {
-        "title": "Vittnar om blödningar efter tårgas: ”En gråzon”",
-        "summary": "Kvinnor som utsatts för tårgas vittnar om blödningar som inte slutar, mens som uteblir och missfall.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Witnesses describe bleeding after tear gas: “A grey zone”",
-        "summary": "Women exposed to tear gas describe bleeding that does not stop, missed periods and miscarriages."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-27T06:01:27+01:00"
       }
     }
   ]

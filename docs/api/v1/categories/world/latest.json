@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T12:15:48+01:00",
+  "generated_at": "2026-12-31T13:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "53577cd2364b",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/krigshotar-trump-efter-nya-attackuppgifterna-",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/krigshotar-trump-efter-nya-attackuppgifterna-",
+      "published_at": "2026-12-31T12:50:46+01:00",
+      "fetched_at": "2026-12-31T13:01:13+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Krigshotar Trump",
+        "summary": "Svaret till USA efter nya attackplanerna: ”Vi är redo”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Threatens Trump with war",
+        "summary": "The response to the USA after new attack plans: \"We are ready\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2026-12-31T13:01:18+01:00"
+      }
+    },
     {
       "id": "df932e80efa3",
       "schema_version": 1,
@@ -5311,33 +5337,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T17:01:06+01:00"
-      }
-    },
-    {
-      "id": "ca1c89fcebef",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/EbwVK2/fn-chefen-fordomer-attacket-pa-blixtmotet",
-      "guid": "https://www.aftonbladet.se/nyheter/a/EbwVK2/fn-chefen-fordomer-attacket-pa-blixtmotet?utm_medium=rss",
-      "published_at": "2026-12-29T16:37:29+01:00",
-      "fetched_at": "2026-12-29T17:30:51+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/fb1f90a5-118b-3e49-b7d1-4d7bab6237bf?format=auto&s=3d1e2f9f7a7f00b141d150855e9eca69b50a324b&w=1000",
-      "sv": {
-        "title": "FN-chefen fördömer attacken på blixtmötet",
-        "summary": "Fördöms i blixtmöte",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "UN chief condemns attack at emergency meeting",
-        "summary": "Condemned at emergency meeting"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T17:31:05+01:00"
       }
     }
   ]
