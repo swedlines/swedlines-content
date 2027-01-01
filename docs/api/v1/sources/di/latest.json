@@ -1,7 +1,34 @@
 {
-  "generated_at": "2027-01-01T09:45:43+01:00",
+  "generated_at": "2027-01-01T10:15:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "06be76fc9d10",
+      "schema_version": 1,
+      "source": "di",
+      "url": "https://www.di.se/nyheter/forlorat-ar-for-spelmetropolen",
+      "guid": "2cfef5c4-691a-42d2-9850-c0a8b4f9e634",
+      "published_at": "2027-01-01T10:01:55+01:00",
+      "fetched_at": "2027-01-01T10:15:40+01:00",
+      "category": "economy",
+      "image_url": "https://static.bonniernews.se/ba/d8839d1d-1ee0-4015-ab20-6c207235c149.jpg?width=600",
+      "sv": {
+        "title": "Förlorat år för spelmetropolen",
+        "summary": "Världens gamblinghuvudstad har ännu inte återhämtat sig efter pandemin. Spelintäkterna i kinesiska Macao stod och stampade förra året, med en minimal uppgång om 0,1 procent till 247,6 miljarder pataca (motsvarande 324 miljarder kronor).",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "A lost year for the gambling capital",
+        "summary": "The world's gambling capital has not yet recovered from the pandemic. Gaming revenue in Chinese Macao stagnated last year, with a minimal rise of 0.1 percent to 247.6 billion patacas (equivalent to SEK 324 billion)."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T10:15:45+01:00"
+      }
+    },
     {
       "id": "3afe4cb86336",
       "schema_version": 1,
@@ -5321,29 +5348,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T08:45:49+01:00"
-      }
-    },
-    {
-      "id": "abbaa6c9f447",
-      "schema_version": 1,
-      "source": "di",
-      "url": "https://www.di.se/ditv/borsmorgon/live-borsmorgon-29-december",
-      "guid": "593d0e51-4fdf-578b-9d7e-b91010d3f7ae",
-      "published_at": "2026-12-29T08:30:00+01:00",
-      "fetched_at": "2026-12-29T08:30:55+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "LIVE: Börsmorgon 29 december"
-      },
-      "en": {
-        "title": "LIVE: Stock market morning 29 December"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T08:31:01+01:00"
       }
     }
   ]

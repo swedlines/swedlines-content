@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-31T22:31:05+01:00",
+  "generated_at": "2027-01-01T10:15:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3c01984e4ea3",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/53nPjm/smhi-utfardar-gul-varning-upp-till-15-centimeter-sno",
+      "guid": "https://www.aftonbladet.se/nyheter/a/53nPjm/smhi-utfardar-gul-varning-upp-till-15-centimeter-sno?utm_medium=rss",
+      "published_at": "2027-01-01T10:11:54+01:00",
+      "fetched_at": "2027-01-01T10:15:39+01:00",
+      "category": "weather",
+      "image_url": "https://akamai.vgc.no/v2/images/a6784c8e-e1ec-38d9-9e6b-28dd381f3661?format=auto&s=1e252a95ec643d12333c1bbbdccc7992cae1226f&w=1000",
+      "sv": {
+        "title": "SMHI varnar för snöfall – kan skapa problem i trafiken",
+        "summary": "Kommer in från söder",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SMHI warns of snowfall – may cause problems on the roads",
+        "summary": "Coming in from the south"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T10:15:45+01:00"
+      }
+    },
     {
       "id": "c98b10f031ff",
       "schema_version": 1,
@@ -5387,32 +5414,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-29T22:15:46+01:00"
-      }
-    },
-    {
-      "id": "4183fe3a5d9f",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/norrbotten/smhi-varnar-for-plotslig-ishalka-i-norrbotten",
-      "guid": "https://www.svt.se/nyheter/lokalt/norrbotten/smhi-varnar-for-plotslig-ishalka-i-norrbotten",
-      "published_at": "2026-11-29T19:15:21+01:00",
-      "fetched_at": "2026-11-29T19:15:42+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "SMHI varnar för plötslig ishalka i Norrbotten",
-        "summary": "Det kommer att bli riktigt halt i den norra delen av Norrbottens kustland under måndagen. SMHI har utfärdat en gul varning för plötslig ishalka.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SMHI warns of sudden black ice in Norrbotten",
-        "summary": "It will become very slippery in the northern part of the Norrbotten coastal region on Monday. SMHI has issued a yellow warning for sudden black ice."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T19:15:54+01:00"
       }
     }
   ]

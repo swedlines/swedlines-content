@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:45:43+01:00",
+  "generated_at": "2027-01-01T10:15:49+01:00",
   "count": 21,
   "stories": [
     {
@@ -152,7 +152,7 @@
         "expressen"
       ],
       "first_published_at": "2026-12-31T09:35:00+01:00",
-      "last_published_at": "2026-12-31T22:13:04+01:00",
+      "last_published_at": "2027-01-01T10:11:54+01:00",
       "lead": {
         "id": "c6c5a3ebb00f",
         "schema_version": 1,
@@ -180,6 +180,18 @@
         }
       },
       "items": [
+        {
+          "id": "3c01984e4ea3",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/53nPjm/smhi-utfardar-gul-varning-upp-till-15-centimeter-sno",
+          "published_at": "2027-01-01T10:11:54+01:00",
+          "sv": {
+            "title": "SMHI varnar för snöfall – kan skapa problem i trafiken"
+          },
+          "en": {
+            "title": "SMHI warns of snowfall – may cause problems on the roads"
+          }
+        },
         {
           "id": "c98b10f031ff",
           "source": "expressen",
@@ -250,6 +262,95 @@
           },
           "en": {
             "title": "Yellow warning for black ice along the E4 – from Gävleborg to Härnösand"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2f7d0c75c3e8",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2027-01-01T06:44:01+01:00",
+      "last_published_at": "2027-01-01T10:13:49+01:00",
+      "lead": {
+        "id": "2f7d0c75c3e8",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/2v3LVq/sju-positiva-miljonyheter-du-kan-ha-missat",
+        "guid": "https://www.aftonbladet.se/nyheter/a/2v3LVq/sju-positiva-miljonyheter-du-kan-ha-missat?utm_medium=rss",
+        "published_at": "2027-01-01T06:44:01+01:00",
+        "fetched_at": "2027-01-01T06:45:37+01:00",
+        "category": "science_tech",
+        "image_url": "https://akamai.vgc.no/v2/images/7e57ae25-f360-399b-933b-06e06deb7f6e?format=auto&s=1167b8e3ccdb575a79fa52ed2ea0a16e525f6553&w=1000",
+        "sv": {
+          "title": "Sju positiva miljönyheter du kan ha missat",
+          "summary": "Rekordstora områden återskapas, tigern är på väg tillbaka och solenergin går fortsatt starkt.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Seven positive environmental stories you may have missed",
+          "summary": "Record-large areas are being restored, the tiger is on its way back and solar energy continues to grow strongly."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-01T06:45:44+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c653bc17c437",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/sju-positiva-miljonyheter-du-kan-ha-missat",
+          "published_at": "2027-01-01T10:13:49+01:00",
+          "sv": {
+            "title": "Sju positiva miljönyheter du kan ha missat"
+          },
+          "en": {
+            "title": "Seven positive environmental news stories you may have missed"
+          }
+        },
+        {
+          "id": "b4c446882b83",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/sju-positiva-miljonyheter-du-kan-ha-missat",
+          "published_at": "2027-01-01T08:35:44+01:00",
+          "sv": {
+            "title": "Sju positiva miljönyheter du kan ha missat"
+          },
+          "en": {
+            "title": "Seven positive environmental news stories you may have missed"
+          }
+        },
+        {
+          "id": "54631a0b2fd1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Br3AMw/sju-positiva-miljonyheter-du-kan-ha-missat",
+          "published_at": "2027-01-01T06:44:01+01:00",
+          "sv": {
+            "title": "Sju positiva miljönyheter du kan ha missat"
+          },
+          "en": {
+            "title": "Seven positive environmental stories you may have missed"
+          }
+        },
+        {
+          "id": "2f7d0c75c3e8",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/2v3LVq/sju-positiva-miljonyheter-du-kan-ha-missat",
+          "published_at": "2027-01-01T06:44:01+01:00",
+          "sv": {
+            "title": "Sju positiva miljönyheter du kan ha missat"
+          },
+          "en": {
+            "title": "Seven positive environmental stories you may have missed"
           }
         }
       ]
@@ -676,82 +777,6 @@
           },
           "en": {
             "title": "Man shot dead nine-year-old girl – suspected of threatening family"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2f7d0c75c3e8",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2027-01-01T06:44:01+01:00",
-      "last_published_at": "2027-01-01T08:35:44+01:00",
-      "lead": {
-        "id": "2f7d0c75c3e8",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/2v3LVq/sju-positiva-miljonyheter-du-kan-ha-missat",
-        "guid": "https://www.aftonbladet.se/nyheter/a/2v3LVq/sju-positiva-miljonyheter-du-kan-ha-missat?utm_medium=rss",
-        "published_at": "2027-01-01T06:44:01+01:00",
-        "fetched_at": "2027-01-01T06:45:37+01:00",
-        "category": "science_tech",
-        "image_url": "https://akamai.vgc.no/v2/images/7e57ae25-f360-399b-933b-06e06deb7f6e?format=auto&s=1167b8e3ccdb575a79fa52ed2ea0a16e525f6553&w=1000",
-        "sv": {
-          "title": "Sju positiva miljönyheter du kan ha missat",
-          "summary": "Rekordstora områden återskapas, tigern är på väg tillbaka och solenergin går fortsatt starkt.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Seven positive environmental stories you may have missed",
-          "summary": "Record-large areas are being restored, the tiger is on its way back and solar energy continues to grow strongly."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-01T06:45:44+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "b4c446882b83",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/sju-positiva-miljonyheter-du-kan-ha-missat",
-          "published_at": "2027-01-01T08:35:44+01:00",
-          "sv": {
-            "title": "Sju positiva miljönyheter du kan ha missat"
-          },
-          "en": {
-            "title": "Seven positive environmental news stories you may have missed"
-          }
-        },
-        {
-          "id": "54631a0b2fd1",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Br3AMw/sju-positiva-miljonyheter-du-kan-ha-missat",
-          "published_at": "2027-01-01T06:44:01+01:00",
-          "sv": {
-            "title": "Sju positiva miljönyheter du kan ha missat"
-          },
-          "en": {
-            "title": "Seven positive environmental stories you may have missed"
-          }
-        },
-        {
-          "id": "2f7d0c75c3e8",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/2v3LVq/sju-positiva-miljonyheter-du-kan-ha-missat",
-          "published_at": "2027-01-01T06:44:01+01:00",
-          "sv": {
-            "title": "Sju positiva miljönyheter du kan ha missat"
-          },
-          "en": {
-            "title": "Seven positive environmental stories you may have missed"
           }
         }
       ]

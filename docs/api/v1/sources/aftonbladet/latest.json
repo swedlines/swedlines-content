@@ -1,7 +1,34 @@
 {
-  "generated_at": "2027-01-01T09:45:43+01:00",
+  "generated_at": "2027-01-01T10:15:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "3c01984e4ea3",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/53nPjm/smhi-utfardar-gul-varning-upp-till-15-centimeter-sno",
+      "guid": "https://www.aftonbladet.se/nyheter/a/53nPjm/smhi-utfardar-gul-varning-upp-till-15-centimeter-sno?utm_medium=rss",
+      "published_at": "2027-01-01T10:11:54+01:00",
+      "fetched_at": "2027-01-01T10:15:39+01:00",
+      "category": "weather",
+      "image_url": "https://akamai.vgc.no/v2/images/a6784c8e-e1ec-38d9-9e6b-28dd381f3661?format=auto&s=1e252a95ec643d12333c1bbbdccc7992cae1226f&w=1000",
+      "sv": {
+        "title": "SMHI varnar för snöfall – kan skapa problem i trafiken",
+        "summary": "Kommer in från söder",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "SMHI warns of snowfall – may cause problems on the roads",
+        "summary": "Coming in from the south"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T10:15:45+01:00"
+      }
+    },
     {
       "id": "001661fb3849",
       "schema_version": 1,
@@ -5328,32 +5355,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T19:30:56+01:00"
-      }
-    },
-    {
-      "id": "30c4d7cd0424",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/z0roV1/expert-om-vapenbilderna-militart-experimenterande",
-      "guid": "https://www.aftonbladet.se/nyheter/a/z0roV1/expert-om-vapenbilderna-militart-experimenterande?utm_medium=rss",
-      "published_at": "2026-12-28T19:15:07+01:00",
-      "fetched_at": "2026-12-28T19:15:39+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Expert om vapenbilderna: Militärt experimenterande",
-        "summary": "USA har attackerat Kuba. I ett inlägg på Truth Social har president Donald Trump delat bilder på vad…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Expert on the weapon images: Military experimentation",
-        "summary": "The USA has attacked Cuba. In a post on Truth Social, President Donald Trump has shared images of what…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T19:15:45+01:00"
       }
     }
   ]
