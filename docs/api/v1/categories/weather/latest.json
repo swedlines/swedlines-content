@@ -1,7 +1,36 @@
 {
-  "generated_at": "2027-01-01T14:01:02+01:00",
+  "generated_at": "2027-01-01T15:15:43+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1fbd40b1047e",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/tt-270101-vader1-0577fadf/smhi-varnar-for-sno-och-ishalka-pa-vagarna",
+      "guid": "tt-270101-vader1-0577fadf",
+      "published_at": "2027-01-01T15:09:48+01:00",
+      "fetched_at": "2027-01-01T15:15:36+01:00",
+      "category": "weather",
+      "feed_categories": [
+        "Väder"
+      ],
+      "sv": {
+        "title": "Varnar för snö och ishalka",
+        "summary": "SMHI har utfärdat en gul varning för snöfall i delar av Gästrikland, Svealand och norra Östergötland under fredagseftermiddagen. Enligt SMHI har det kommit upp till 13 centimeter snö.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Warns of snow and icy roads",
+        "summary": "SMHI has issued a yellow warning for snowfall in parts of Gästrikland, Svealand and northern Östergötland during Friday afternoon. According to SMHI, up to 13 centimeters of snow has fallen."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T15:15:41+01:00"
+      }
+    },
     {
       "id": "4d71839ce0a5",
       "schema_version": 1,
@@ -5379,33 +5408,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T17:31:09+01:00"
-      }
-    },
-    {
-      "id": "f23c8ae4c205",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/dJln8q/smhi-varnar-for-plotslig-ishalka",
-      "guid": "https://www.aftonbladet.se/nyheter/a/dJln8q/smhi-varnar-for-plotslig-ishalka?utm_medium=rss",
-      "published_at": "2026-11-30T11:02:23+01:00",
-      "fetched_at": "2026-11-30T11:15:46+01:00",
-      "category": "weather",
-      "image_url": "https://akamai.vgc.no/v2/images/b71669d2-ae7c-30de-9f1f-e5e46e6378e0?format=auto&s=4a92c3a5247e00271198ea2f73d5333f51e99834&w=1000",
-      "sv": {
-        "title": "SMHI varnar för plötslig ishalka",
-        "summary": "En gul varning för plötslig ishalka har utfärdats för Västerbottens och Norrbottens…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "SMHI warns of sudden black ice",
-        "summary": "A yellow warning for sudden black ice has been issued for Västerbotten and Norrbotten…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-30T11:15:53+01:00"
       }
     }
   ]
