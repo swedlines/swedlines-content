@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T00:30:50+01:00",
+  "generated_at": "2027-01-01T04:45:43+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b5fac0dee8b4",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/noje/ny-studie-de-ar-tio-vackraste-kvinnorna",
+      "guid": "https://www.expressen.se/noje/ny-studie-de-ar-tio-vackraste-kvinnorna/",
+      "published_at": "2027-01-01T04:31:32+01:00",
+      "fetched_at": "2027-01-01T04:45:33+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Ny studie: De är tio vackraste kvinnorna",
+        "summary": "En ny studie listar vilka som är världens tio vackraste kvinnor baserat på gyllene snittet. Anne Hathaway, Zendaya och Lucy Liu toppar listan.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "New study: They are the ten most beautiful women",
+        "summary": "A new study lists the world's ten most beautiful women based on the golden ratio. Anne Hathaway, Zendaya and Lucy Liu top the list."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T04:45:37+01:00"
+      }
+    },
     {
       "id": "a383832ff8ba",
       "schema_version": 1,
@@ -5698,33 +5724,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T17:45:49+01:00"
-      }
-    },
-    {
-      "id": "e4bbd108cc16",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/PvRVRX/text-ar-inte-information-utan-ett-verktyg-for-att-utveckla-tankandet",
-      "guid": "https://www.svd.se/a/PvRVRX/text-ar-inte-information-utan-ett-verktyg-for-att-utveckla-tankandet?utm_medium=rss",
-      "published_at": "2026-12-26T17:00:00+01:00",
-      "fetched_at": "2026-12-26T17:15:44+01:00",
-      "category": "culture",
-      "image_url": "https://akamai.vgc.no/v2/images/164dceb7-6faf-3ab5-af75-b3fb202ab278?format=auto&s=2135fc3d3701d382b284fc0bd8463d1deef9b391&w=1000",
-      "sv": {
-        "title": "Text är inte information",
-        "summary": "När du läser en främmande persons text ger du liv åt författarens ord med din egen inre röst.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Text is not information",
-        "summary": "When you read a stranger's text, you bring the author's words to life with your own inner voice."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T17:15:50+01:00"
       }
     }
   ]

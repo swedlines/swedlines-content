@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T04:30:55+01:00",
+  "generated_at": "2027-01-01T04:45:43+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0acb400df061",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1c4b2062-8b74-456a-8754-dbf4174e20b8",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1c4b2062-8b74-456a-8754-dbf4174e20b8",
+      "published_at": "2027-01-01T04:34:05+01:00",
+      "fetched_at": "2027-01-01T04:45:33+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Kraftig brand i radhuslänga i Trollhättan",
+        "summary": "”Vi har inte kontroll över branden”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Major fire in terraced housing block in Trollhättan",
+        "summary": "\"We do not have control over the fire\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T04:45:37+01:00"
+      }
+    },
     {
       "id": "022d19872670",
       "schema_version": 1,
@@ -27,6 +53,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2027-01-01T04:30:52+01:00"
+      }
+    },
+    {
+      "id": "27ec7f6b641e",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/wd878A/kraftig-brand-i-radhuslanga-i-trollhattan",
+      "guid": "https://www.aftonbladet.se/nyheter/a/wd878A/kraftig-brand-i-radhuslanga-i-trollhattan?utm_medium=rss",
+      "published_at": "2027-01-01T03:45:38+01:00",
+      "fetched_at": "2027-01-01T04:45:33+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Kraftig brand i radhuslänga – boende har evakuerats",
+        "summary": "Boende har evakuerats",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Major fire in terraced housing block – residents have been evacuated",
+        "summary": "Residents have been evacuated"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T04:45:37+01:00"
       }
     },
     {
@@ -5396,61 +5448,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T07:31:00+01:00"
-      }
-    },
-    {
-      "id": "41ae5fc20e96",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/ftlqE3Ru7eEUddkN6K4v9/william-11-nekas-skolskjuts-tvingas-pendla-i-fyra-timmar",
-      "guid": "ftlqE3Ru7eEUddkN6K4v9",
-      "published_at": "2026-12-25T06:22:11+01:00",
-      "fetched_at": "2026-12-25T06:30:46+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "William, 11, nekas skolskjuts – tvingas pendla i fyra timmar",
-        "summary": "Elvaårige William Lennon bytte i höstas till en hörselanpassad skola i Hässleholm, fem mil från familjens hem i Åstorp. Åstorps kommun godkände bytet men nekade skolskjuts med hänvisning till ekonomiska och organisatoriska skäl.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "William, 11, denied school transport – forced to commute for four hours",
-        "summary": "Eleven-year-old William Lennon last autumn switched to a hearing-adapted school in Hässleholm, five mil from the family's home in Åstorp. Åstorp Municipality approved the switch but denied school transport, citing financial and organisational reasons."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T06:30:53+01:00"
-      }
-    },
-    {
-      "id": "72e9d5e306a0",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/staffanstorp/god-morgon",
-      "guid": "db59b0b3-bb66-4846-8187-72b71733e239",
-      "published_at": "2026-12-25T06:09:27+01:00",
-      "fetched_at": "2026-12-25T06:15:37+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Bilbrand i Staffanstorp",
-        "summary": "Under tidiga juldagsmorgonen kallades räddningstjänsten till en adress i Staffanstorp efter larm om bilbrand.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Car fire in Staffanstorp",
-        "summary": "In the early hours of Christmas Day, the rescue service was called to an address in Staffanstorp following an alarm about a car fire."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T06:15:40+01:00"
       }
     }
   ]
