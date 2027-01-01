@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:31:02+01:00",
+  "generated_at": "2027-01-01T06:45:46+01:00",
   "count": 17,
   "stories": [
     {
@@ -469,6 +469,105 @@
       ]
     },
     {
+      "id": "0e13090332ee",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-31T20:38:53+01:00",
+      "last_published_at": "2027-01-01T06:38:46+01:00",
+      "lead": {
+        "id": "0e13090332ee",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
+        "published_at": "2026-12-31T20:38:53+01:00",
+        "fetched_at": "2026-12-31T20:45:42+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Polisbil beskjuten med raketer",
+          "summary": "Insats i Lund",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Police car hit by rockets",
+          "summary": "Operation in Lund"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T20:45:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6f660f584049",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=54396ad5-6a4f-4606-ba4c-6a91caf535d3",
+          "published_at": "2027-01-01T06:38:46+01:00",
+          "sv": {
+            "title": "Polis beskjuten"
+          },
+          "en": {
+            "title": "Police shot at"
+          }
+        },
+        {
+          "id": "cab3da7597b0",
+          "source": "svd",
+          "url": "https://www.svd.se/a/7P5Env/raketer-riktades-mot-polis",
+          "published_at": "2027-01-01T01:47:04+01:00",
+          "sv": {
+            "title": "Raketer riktades mot polis"
+          },
+          "en": {
+            "title": "Rockets fired at police"
+          }
+        },
+        {
+          "id": "7f8dd20a2459",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/8PBrlA/raketer-riktades-mot-polis",
+          "published_at": "2027-01-01T01:47:03+01:00",
+          "sv": {
+            "title": "Raketer riktades mot polis"
+          },
+          "en": {
+            "title": "Rockets fired at police"
+          }
+        },
+        {
+          "id": "44826fcc8af4",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/flera-brott-med-raketer-synnerligen-allvarligt",
+          "published_at": "2026-12-31T22:28:27+01:00",
+          "sv": {
+            "title": "Flera brott med raketer: ”Synnerligen allvarligt”"
+          },
+          "en": {
+            "title": "Several crimes involving rockets: \"Extremely serious\""
+          }
+        },
+        {
+          "id": "0e13090332ee",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
+          "published_at": "2026-12-31T20:38:53+01:00",
+          "sv": {
+            "title": "Polisbil beskjuten med raketer"
+          },
+          "en": {
+            "title": "Police car hit by rockets"
+          }
+        }
+      ]
+    },
+    {
       "id": "6b92a307bf30",
       "source_count": 3,
       "sources": [
@@ -784,93 +883,6 @@
       ]
     },
     {
-      "id": "0e13090332ee",
-      "source_count": 3,
-      "sources": [
-        "expressen",
-        "aftonbladet",
-        "svd"
-      ],
-      "first_published_at": "2026-12-31T20:38:53+01:00",
-      "last_published_at": "2027-01-01T01:47:04+01:00",
-      "lead": {
-        "id": "0e13090332ee",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
-        "published_at": "2026-12-31T20:38:53+01:00",
-        "fetched_at": "2026-12-31T20:45:42+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Polisbil beskjuten med raketer",
-          "summary": "Insats i Lund",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Police car hit by rockets",
-          "summary": "Operation in Lund"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T20:45:49+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "cab3da7597b0",
-          "source": "svd",
-          "url": "https://www.svd.se/a/7P5Env/raketer-riktades-mot-polis",
-          "published_at": "2027-01-01T01:47:04+01:00",
-          "sv": {
-            "title": "Raketer riktades mot polis"
-          },
-          "en": {
-            "title": "Rockets fired at police"
-          }
-        },
-        {
-          "id": "7f8dd20a2459",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/8PBrlA/raketer-riktades-mot-polis",
-          "published_at": "2027-01-01T01:47:03+01:00",
-          "sv": {
-            "title": "Raketer riktades mot polis"
-          },
-          "en": {
-            "title": "Rockets fired at police"
-          }
-        },
-        {
-          "id": "44826fcc8af4",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/flera-brott-med-raketer-synnerligen-allvarligt",
-          "published_at": "2026-12-31T22:28:27+01:00",
-          "sv": {
-            "title": "Flera brott med raketer: ”Synnerligen allvarligt”"
-          },
-          "en": {
-            "title": "Several crimes involving rockets: \"Extremely serious\""
-          }
-        },
-        {
-          "id": "0e13090332ee",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
-          "published_at": "2026-12-31T20:38:53+01:00",
-          "sv": {
-            "title": "Polisbil beskjuten med raketer"
-          },
-          "en": {
-            "title": "Police car hit by rockets"
-          }
-        }
-      ]
-    },
-    {
       "id": "a0f7d69da364",
       "source_count": 3,
       "sources": [
@@ -1017,6 +1029,69 @@
           },
           "en": {
             "title": "Woman stabbed in Upplands Väsby"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2f7d0c75c3e8",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2027-01-01T06:44:01+01:00",
+      "last_published_at": "2027-01-01T06:44:01+01:00",
+      "lead": {
+        "id": "2f7d0c75c3e8",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/2v3LVq/sju-positiva-miljonyheter-du-kan-ha-missat",
+        "guid": "https://www.aftonbladet.se/nyheter/a/2v3LVq/sju-positiva-miljonyheter-du-kan-ha-missat?utm_medium=rss",
+        "published_at": "2027-01-01T06:44:01+01:00",
+        "fetched_at": "2027-01-01T06:45:37+01:00",
+        "category": "science_tech",
+        "image_url": "https://akamai.vgc.no/v2/images/7e57ae25-f360-399b-933b-06e06deb7f6e?format=auto&s=1167b8e3ccdb575a79fa52ed2ea0a16e525f6553&w=1000",
+        "sv": {
+          "title": "Sju positiva miljönyheter du kan ha missat",
+          "summary": "Rekordstora områden återskapas, tigern är på väg tillbaka och solenergin går fortsatt starkt.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Seven positive environmental stories you may have missed",
+          "summary": "Record-large areas are being restored, the tiger is on its way back and solar energy continues to grow strongly."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-01T06:45:44+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "54631a0b2fd1",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Br3AMw/sju-positiva-miljonyheter-du-kan-ha-missat",
+          "published_at": "2027-01-01T06:44:01+01:00",
+          "sv": {
+            "title": "Sju positiva miljönyheter du kan ha missat"
+          },
+          "en": {
+            "title": "Seven positive environmental stories you may have missed"
+          }
+        },
+        {
+          "id": "2f7d0c75c3e8",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/2v3LVq/sju-positiva-miljonyheter-du-kan-ha-missat",
+          "published_at": "2027-01-01T06:44:01+01:00",
+          "sv": {
+            "title": "Sju positiva miljönyheter du kan ha missat"
+          },
+          "en": {
+            "title": "Seven positive environmental stories you may have missed"
           }
         }
       ]
@@ -1343,68 +1418,6 @@
           },
           "en": {
             "title": "PHOTO EXTRA: Here's how the world is celebrating the New Year"
-          }
-        }
-      ]
-    },
-    {
-      "id": "83f9cf7c48ac",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "aftonbladet"
-      ],
-      "first_published_at": "2026-12-31T18:07:13+01:00",
-      "last_published_at": "2026-12-31T18:44:18+01:00",
-      "lead": {
-        "id": "83f9cf7c48ac",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6b9bd141-5c38-4253-839f-7e3a4af7f7fe",
-        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=6b9bd141-5c38-4253-839f-7e3a4af7f7fe",
-        "published_at": "2026-12-31T18:07:13+01:00",
-        "fetched_at": "2026-12-31T18:15:38+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Testar för ebola efter dödsfall",
-          "summary": "Danska myndigheter agerar",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Tested for Ebola after death",
-          "summary": "Danish authorities take action"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T18:15:42+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ed1aa60c3ebf",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/j3zo79/danska-myndigheter-testar-for-ebola-efter-dodsfall",
-          "published_at": "2026-12-31T18:44:18+01:00",
-          "sv": {
-            "title": "Danska myndigheter testar för ebola efter dödsfall"
-          },
-          "en": {
-            "title": "Danish authorities test for Ebola after death"
-          }
-        },
-        {
-          "id": "83f9cf7c48ac",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=6b9bd141-5c38-4253-839f-7e3a4af7f7fe",
-          "published_at": "2026-12-31T18:07:13+01:00",
-          "sv": {
-            "title": "Testar för ebola efter dödsfall"
-          },
-          "en": {
-            "title": "Tested for Ebola after death"
           }
         }
       ]
