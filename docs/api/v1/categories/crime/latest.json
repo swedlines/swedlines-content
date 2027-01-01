@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T15:45:44+01:00",
+  "generated_at": "2027-01-01T16:15:42+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8d3fefb9f1d5",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/hon-jagas-efter-frys--attackerna",
+      "guid": "https://www.expressen.se/nyheter/varlden/hon-jagas-efter-frys--attackerna/",
+      "published_at": "2027-01-01T16:06:46+01:00",
+      "fetched_at": "2027-01-01T16:15:35+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Hon jagas – efter frys- attackerna",
+        "summary": "I november hackades kylar och frysar i Europa, bland annat i Sverige. Ica- och Coop-butiker fick slänga mat för miljoner efter att frysarnas temperaturer höjts till uppemot 80 grader. Nu jagas Olga Evstratova, 23, i hela Europa.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "She is being hunted – after the freezer attacks",
+        "summary": "In November, refrigerators and freezers were hacked across Europe, including in Sweden. Ica and Coop stores had to throw away food worth millions after the freezers' temperatures were raised to as high as 80 degrees. Now Olga Evstratova, 23, is being hunted across Europe."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T16:15:40+01:00"
+      }
+    },
     {
       "id": "a2d53f8936b4",
       "schema_version": 1,
@@ -5362,32 +5388,6 @@
       "en": {
         "title": "Two men to be remanded in custody over Tallkrogen double murder",
         "summary": "Two men are to be remanded in custody on suspicion of the double murder in Tallkrogen in Stockholm, according to documents at the Södertörn District Court. A third person is also suspected in the case, which SVT News was first to report."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T08:45:49+01:00"
-      }
-    },
-    {
-      "id": "80e5e6002b25",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/1v7lvX/tva-begars-haktade-efter-dubbelmordet-i-tallkrogen",
-      "guid": "https://www.svd.se/a/1v7lvX/tva-begars-haktade-efter-dubbelmordet-i-tallkrogen?utm_medium=rss",
-      "published_at": "2026-12-29T08:41:58+01:00",
-      "fetched_at": "2026-12-29T08:45:42+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Två begärs häktade efter dubbelmordet i Tallkrogen",
-        "summary": "Två män begärs häktade misstänkta för dubbelmordet i Tallkrogen i Stockholm, enligt handlingar hos…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Two men to be remanded in custody over Tallkrogen double murder",
-        "summary": "Two men are to be remanded in custody on suspicion of the double murder in Tallkrogen in Stockholm, according to documents at…"
       },
       "translation": {
         "status": "done",
