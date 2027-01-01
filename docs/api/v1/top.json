@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:31:00+01:00",
+  "generated_at": "2027-01-01T05:45:40+01:00",
   "count": 18,
   "stories": [
     {
@@ -363,6 +363,94 @@
           },
           "en": {
             "title": "Child killed in Russian drone attack – despite ceasefire"
+          }
+        }
+      ]
+    },
+    {
+      "id": "022d19872670",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "expressen",
+        "svt"
+      ],
+      "first_published_at": "2027-01-01T04:15:33+01:00",
+      "last_published_at": "2027-01-01T05:31:04+01:00",
+      "lead": {
+        "id": "022d19872670",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/2v3L3a/kraftig-brand-i-radhuslanga-i-trollhattan",
+        "guid": "https://www.aftonbladet.se/nyheter/a/2v3L3a/kraftig-brand-i-radhuslanga-i-trollhattan?utm_medium=rss",
+        "published_at": "2027-01-01T04:15:33+01:00",
+        "fetched_at": "2027-01-01T04:30:48+01:00",
+        "category": "sweden",
+        "image_url": "https://akamai.vgc.no/v2/images/7948ac44-3397-304f-ac03-2f04417d9897?format=auto&s=185f523ebef91df5fb32dffeb2ed50d6ce82bc15&w=1000",
+        "sv": {
+          "title": "Kraftig brand i radhuslänga i Trollhättan",
+          "summary": "Det brinner kraftigt i en radhuslänga i Trollhättan, rapporterar TTELA.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Heavy fire in terraced house block in Trollhättan",
+          "summary": "A terraced house block in Trollhättan is on fire, TTELA reports."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-01T04:30:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "c13d00c401e5",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/vast/kraftig-brand-i-radhuslanga-i-trollhattan",
+          "published_at": "2027-01-01T05:31:04+01:00",
+          "sv": {
+            "title": "Kraftig brand i radhuslänga i Trollhättan"
+          },
+          "en": {
+            "title": "Major fire in terraced house block in Trollhättan"
+          }
+        },
+        {
+          "id": "1d6f8327f115",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/kraftig-brand-i-radhuslanga-i-trollhattan-r6mgr",
+          "published_at": "2027-01-01T05:19:16+01:00",
+          "sv": {
+            "title": "Kraftig brand i radhuslänga i Trollhättan"
+          },
+          "en": {
+            "title": "Major fire in terraced houses in Trollhättan"
+          }
+        },
+        {
+          "id": "0acb400df061",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1c4b2062-8b74-456a-8754-dbf4174e20b8",
+          "published_at": "2027-01-01T04:34:05+01:00",
+          "sv": {
+            "title": "Kraftig brand i radhuslänga i Trollhättan"
+          },
+          "en": {
+            "title": "Major fire in terraced housing block in Trollhättan"
+          }
+        },
+        {
+          "id": "022d19872670",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/2v3L3a/kraftig-brand-i-radhuslanga-i-trollhattan",
+          "published_at": "2027-01-01T04:15:33+01:00",
+          "sv": {
+            "title": "Kraftig brand i radhuslänga i Trollhättan"
+          },
+          "en": {
+            "title": "Heavy fire in terraced house block in Trollhättan"
           }
         }
       ]
@@ -846,152 +934,63 @@
       ]
     },
     {
-      "id": "1f8d53ae5c29",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "dn"
-      ],
-      "first_published_at": "2026-12-31T17:16:29+01:00",
-      "last_published_at": "2026-12-31T17:31:26+01:00",
-      "lead": {
-        "id": "1f8d53ae5c29",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/j3zoMe/israeliska-officerare-forhorda-om-manskliga-skoldar",
-        "guid": "https://www.svd.se/a/j3zoMe/israeliska-officerare-forhorda-om-manskliga-skoldar?utm_medium=rss",
-        "published_at": "2026-12-31T17:16:29+01:00",
-        "fetched_at": "2026-12-31T17:30:51+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/e673d74c-1b9c-3b03-8c37-85ed2cb9716a?format=auto&s=8584d10bd15e801fe38fb547146bd77b2f3dc047&w=1000",
-        "sv": {
-          "title": "Israeliska officerare förhörda om mänskliga sköldar",
-          "summary": "Tre officerare i Israels armé som misstänks ha utnyttjat palestinier som mänskliga sköldar i Gaza…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Israeli officers questioned over human shields",
-          "summary": "Three officers in the Israeli army suspected of having used Palestinians as human shields in Gaza…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T17:30:57+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c1369a3e7469",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/israeliska-officerare-forhorda-om-manskliga-skoldar",
-          "published_at": "2026-12-31T17:31:26+01:00",
-          "sv": {
-            "title": "Israeliska officerare förhörda om mänskliga sköldar"
-          },
-          "en": {
-            "title": "Israeli officers questioned over human shields"
-          }
-        },
-        {
-          "id": "5414b3ab7ef9",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/3B6r70/israeliska-officerare-forhorda-om-manskliga-skoldar",
-          "published_at": "2026-12-31T17:16:29+01:00",
-          "sv": {
-            "title": "Israeliska officerare förhörda om mänskliga sköldar"
-          },
-          "en": {
-            "title": "Israeli officers questioned over human shields"
-          }
-        },
-        {
-          "id": "1f8d53ae5c29",
-          "source": "svd",
-          "url": "https://www.svd.se/a/j3zoMe/israeliska-officerare-forhorda-om-manskliga-skoldar",
-          "published_at": "2026-12-31T17:16:29+01:00",
-          "sv": {
-            "title": "Israeliska officerare förhörda om mänskliga sköldar"
-          },
-          "en": {
-            "title": "Israeli officers questioned over human shields"
-          }
-        }
-      ]
-    },
-    {
-      "id": "022d19872670",
+      "id": "6b92a307bf30",
       "source_count": 2,
       "sources": [
         "aftonbladet",
-        "expressen"
+        "svt"
       ],
-      "first_published_at": "2027-01-01T04:15:33+01:00",
-      "last_published_at": "2027-01-01T05:19:16+01:00",
+      "first_published_at": "2027-01-01T04:59:48+01:00",
+      "last_published_at": "2027-01-01T05:29:44+01:00",
       "lead": {
-        "id": "022d19872670",
+        "id": "6b92a307bf30",
         "schema_version": 1,
         "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/2v3L3a/kraftig-brand-i-radhuslanga-i-trollhattan",
-        "guid": "https://www.aftonbladet.se/nyheter/a/2v3L3a/kraftig-brand-i-radhuslanga-i-trollhattan?utm_medium=rss",
-        "published_at": "2027-01-01T04:15:33+01:00",
-        "fetched_at": "2027-01-01T04:30:48+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/7948ac44-3397-304f-ac03-2f04417d9897?format=auto&s=185f523ebef91df5fb32dffeb2ed50d6ce82bc15&w=1000",
+        "url": "https://www.aftonbladet.se/nyheter/a/R1yJrW/flera-skadade-i-explosion-vid-nyarsfirande",
+        "guid": "https://www.aftonbladet.se/nyheter/a/R1yJrW/flera-skadade-i-explosion-vid-nyarsfirande?utm_medium=rss",
+        "published_at": "2027-01-01T04:59:48+01:00",
+        "fetched_at": "2027-01-01T05:00:49+01:00",
+        "category": "world",
         "sv": {
-          "title": "Kraftig brand i radhuslänga i Trollhättan",
-          "summary": "Det brinner kraftigt i en radhuslänga i Trollhättan, rapporterar TTELA.",
+          "title": "Flera skadade i explosion vid nyårsfirande",
+          "summary": "20 personer har skadats, varav sex allvarligt, i en explosion vid en nyårsbrasa i Frankrike.",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Heavy fire in terraced house block in Trollhättan",
-          "summary": "A terraced house block in Trollhättan is on fire, TTELA reports."
+          "title": "Several injured in explosion at New Year's celebration",
+          "summary": "20 people have been injured, six of them seriously, in an explosion at a New Year's bonfire in France."
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-01T04:30:52+01:00"
+          "translated_at": "2027-01-01T05:00:55+01:00"
         }
       },
       "items": [
         {
-          "id": "1d6f8327f115",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/kraftig-brand-i-radhuslanga-i-trollhattan-r6mgr",
-          "published_at": "2027-01-01T05:19:16+01:00",
+          "id": "f65cdf34e0ff",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/flera-skadade-i-explosion-vid-nyarsfirande-i-frankrike",
+          "published_at": "2027-01-01T05:29:44+01:00",
           "sv": {
-            "title": "Kraftig brand i radhuslänga i Trollhättan"
+            "title": "Flera skadade i explosion vid nyårsfirande i Frankrike"
           },
           "en": {
-            "title": "Major fire in terraced houses in Trollhättan"
+            "title": "Several injured in explosion at New Year's celebration in France"
           }
         },
         {
-          "id": "0acb400df061",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1c4b2062-8b74-456a-8754-dbf4174e20b8",
-          "published_at": "2027-01-01T04:34:05+01:00",
-          "sv": {
-            "title": "Kraftig brand i radhuslänga i Trollhättan"
-          },
-          "en": {
-            "title": "Major fire in terraced housing block in Trollhättan"
-          }
-        },
-        {
-          "id": "022d19872670",
+          "id": "6b92a307bf30",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/2v3L3a/kraftig-brand-i-radhuslanga-i-trollhattan",
-          "published_at": "2027-01-01T04:15:33+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/R1yJrW/flera-skadade-i-explosion-vid-nyarsfirande",
+          "published_at": "2027-01-01T04:59:48+01:00",
           "sv": {
-            "title": "Kraftig brand i radhuslänga i Trollhättan"
+            "title": "Flera skadade i explosion vid nyårsfirande"
           },
           "en": {
-            "title": "Heavy fire in terraced house block in Trollhättan"
+            "title": "Several injured in explosion at New Year's celebration"
           }
         }
       ]
