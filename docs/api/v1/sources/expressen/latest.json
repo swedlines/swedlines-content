@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T09:15:48+01:00",
+  "generated_at": "2027-01-01T09:31:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "de9ca49b929b",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/kvinna-i-20-arsaldern-forsvunnen-i-karlstad",
+      "guid": "https://www.expressen.se/nyheter/sverige/kvinna-i-20-arsaldern-forsvunnen-i-karlstad/",
+      "published_at": "2027-01-01T09:28:46+01:00",
+      "fetched_at": "2027-01-01T09:30:53+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Kvinna i 20-årsåldern försvunnen i Karlstad",
+        "summary": "En kvinna i 20-årsåldern har försvunnit i Karlstad. Kvinnan klev av bussen i natt och sedan dess har ingen hört av henne, enligt polisen. Nu vädjar polisen om tips.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Woman in her 20s missing in Karlstad",
+        "summary": "A woman in her 20s has disappeared in Karlstad. The woman got off the bus last night and since then no one has heard from her, according to police. Police are now appealing for tips."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T09:30:58+01:00"
+      }
+    },
     {
       "id": "348332d0bc22",
       "schema_version": 1,
@@ -26,6 +52,32 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2027-01-01T09:15:45+01:00"
+      }
+    },
+    {
+      "id": "28c01298db2f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/nioarig-romsk-flicka-mordad-rasistiskt-motiv-utreds",
+      "guid": "https://www.expressen.se/nyheter/varlden/nioarig-romsk-flicka-mordad-rasistiskt-motiv-utreds/",
+      "published_at": "2027-01-01T08:59:47+01:00",
+      "fetched_at": "2027-01-01T09:30:53+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Nioårig romsk flicka mördad – rasistiskt motiv utreds",
+        "summary": "En nioårig romsk flicka sköts till döds i sitt hem i Ungern. Polisen har gripit en 56-årig man – som familjen tidigare polisanmält för rasistiska hot. Nu utreds hans motiv, enligt AP.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Nine-year-old Romani girl murdered – racist motive under investigation",
+        "summary": "A nine-year-old Romani girl was shot dead in her home in Hungary. Police have arrested a 56-year-old man whom the family had previously reported to the police for racist threats. His motive is now under investigation, according to AP."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T09:30:58+01:00"
       }
     },
     {
@@ -5144,58 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T21:01:04+01:00"
-      }
-    },
-    {
-      "id": "6de0275213d7",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=93bd7ec4-c2e2-42da-9f15-5236df474b82",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=93bd7ec4-c2e2-42da-9f15-5236df474b82",
-      "published_at": "2026-12-28T20:20:40+01:00",
-      "fetched_at": "2026-12-28T20:30:49+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Försvunnen skidåkare i Sälen",
-        "summary": "Inte kommit tillbaka efter turen",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Missing skier in Sälen",
-        "summary": "Has not returned after the trip"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T20:30:54+01:00"
-      }
-    },
-    {
-      "id": "0473b48b89c0",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/melissa-28-trodde-hon-vantade-ett-barn-fick-trillingar",
-      "guid": "https://www.expressen.se/nyheter/sverige/melissa-28-trodde-hon-vantade-ett-barn-fick-trillingar/",
-      "published_at": "2026-12-28T20:10:25+01:00",
-      "fetched_at": "2026-12-28T20:16:02+01:00",
-      "category": "culture",
-      "sv": {
-        "title": "Melissa, 28, trodde hon väntade ett barn – fick trillingar",
-        "summary": "Melissa Darwich, 28, trodde att hon väntade ett barn. I vecka 15 fick hon besked att det var tvillingar. Vid nästa ultraljud kom ännu ett chockbesked – det var tre barn i magen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Melissa, 28, thought she was expecting one child – got triplets",
-        "summary": "Melissa Darwich, 28, believed she was expecting one child. At week 15 she was told it was twins. At the next ultrasound came another shock – there were three babies in her womb."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T20:16:09+01:00"
       }
     }
   ]
