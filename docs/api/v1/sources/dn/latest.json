@@ -1,7 +1,34 @@
 {
-  "generated_at": "2027-01-01T13:31:01+01:00",
+  "generated_at": "2027-01-01T13:45:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "055caa5ddbb7",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/sverige/polisen-stanna-hemma-trafiklaget-ar-anstrangt",
+      "guid": "https://www.dn.se/sverige/polisen-stanna-hemma-trafiklaget-ar-anstrangt/",
+      "published_at": "2027-01-01T13:44:54+01:00",
+      "fetched_at": "2027-01-01T13:45:37+01:00",
+      "category": "weather",
+      "image_url": "https://static.bonniernews.se/ba/7da3d5cc-41a7-4167-95ea-fba2d4e24115.jpeg?io=1&width=1000",
+      "sv": {
+        "title": "Polisen: ”Stanna hemma – trafikläget är ansträngt”",
+        "summary": "SMHI har utfärdat en varning för tidvis kraftigt snöfall i delar av Gästrikland och Svealand. Trafikläget är ansträngt. – Stanna hellre hemma och titta på backhoppning än att ge dig ut i trafiken, säger Mats Pettersson, polisens presstalesperson i region Öst.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police: ”Stay home – traffic conditions are strained”",
+        "summary": "SMHI has issued a warning for intermittent heavy snowfall in parts of Gästrikland and Svealand. Traffic conditions are strained. – Better to stay home and watch ski jumping than venture out into traffic, says Mats Pettersson, the police press spokesperson in region Öst."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T13:45:48+01:00"
+      }
+    },
     {
       "id": "c164c343781f",
       "schema_version": 1,
@@ -5370,33 +5397,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T08:15:54+01:00"
-      }
-    },
-    {
-      "id": "866daf5f5bad",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/ekonomi/globala-bostadspriserna-har-sjunkit-i-fyra-ar",
-      "guid": "https://www.dn.se/ekonomi/globala-bostadspriserna-har-sjunkit-i-fyra-ar/",
-      "published_at": "2026-12-27T21:26:51+01:00",
-      "fetched_at": "2026-12-27T21:30:50+01:00",
-      "category": "economy",
-      "image_url": "https://static.bonniernews.se/ba/b5ee1b43-736d-4ab8-8e6f-f2920679ae64.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Globala bostadspriserna har sjunkit – i fyra år",
-        "summary": "Bostadsmarknaden är pressad runt om i världen, rapporterar Financial Times. De globala bostadspriserna, justerade efter inflation, har haft den längsta nedgångsperioden sedan mätningarna började 2008. Flera krig pekas ut som orsaken.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Global house prices have fallen – for four years",
-        "summary": "The housing market is under pressure around the world, reports the Financial Times. Global house prices, adjusted for inflation, have had the longest downturn since measurements began in 2008. Several wars are named as the cause."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-27T21:30:56+01:00"
       }
     }
   ]
