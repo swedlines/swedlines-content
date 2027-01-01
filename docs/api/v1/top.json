@@ -1,19 +1,20 @@
 {
-  "generated_at": "2027-01-01T04:45:43+01:00",
-  "count": 20,
+  "generated_at": "2027-01-01T05:00:58+01:00",
+  "count": 19,
   "stories": [
     {
       "id": "cd65707ec1c5",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         "dn",
         "aftonbladet",
         "tv4",
         "expressen",
-        "sr"
+        "sr",
+        "svd"
       ],
       "first_published_at": "2026-12-31T10:55:34+01:00",
-      "last_published_at": "2026-12-31T22:54:00+01:00",
+      "last_published_at": "2027-01-01T04:56:37+01:00",
       "lead": {
         "id": "cd65707ec1c5",
         "schema_version": 1,
@@ -42,6 +43,30 @@
         }
       },
       "items": [
+        {
+          "id": "e25a27a58320",
+          "source": "svd",
+          "url": "https://www.svd.se/a/9BEyKw/varlden-ringer-in-det-nya-aret",
+          "published_at": "2027-01-01T04:56:37+01:00",
+          "sv": {
+            "title": "Världen ringer in det nya året"
+          },
+          "en": {
+            "title": "The world rings in the new year"
+          }
+        },
+        {
+          "id": "b85e884f3500",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/r8WBER/varlden-ringer-in-det-nya-aret",
+          "published_at": "2027-01-01T04:56:36+01:00",
+          "sv": {
+            "title": "Världen ringer in det nya året"
+          },
+          "en": {
+            "title": "The world rings in the new year"
+          }
+        },
         {
           "id": "ad8a99aed059",
           "source": "sr",
@@ -1468,69 +1493,6 @@
           },
           "en": {
             "title": "Meta's glasses banned after SvD's exposé"
-          }
-        }
-      ]
-    },
-    {
-      "id": "690d59faa91f",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "di"
-      ],
-      "first_published_at": "2026-12-31T16:05:09+01:00",
-      "last_published_at": "2026-12-31T16:45:57+01:00",
-      "lead": {
-        "id": "690d59faa91f",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/GPQ4n9/gucciagare-slangde-lyxvaror-for-hundratals-miljoner",
-        "guid": "https://www.svd.se/a/GPQ4n9/gucciagare-slangde-lyxvaror-for-hundratals-miljoner?utm_medium=rss",
-        "published_at": "2026-12-31T16:05:09+01:00",
-        "fetched_at": "2026-12-31T16:15:39+01:00",
-        "category": "economy",
-        "image_url": "https://akamai.vgc.no/v2/images/f4bad744-5d04-3314-8dfb-769feef595a7?format=auto&s=a752b958c75b01e4fbe565d3c162679de49f61d7&w=1000",
-        "sv": {
-          "title": "Gucciägare slängde lyxvaror för hundratals miljoner",
-          "summary": "Kering, ägarbolag till lyxmärken som Gucci, kasserade 157 000 handväskor, skor och andra lyxvaror…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Gucci owner threw away luxury goods worth hundreds of millions",
-          "summary": "Kering, parent company of luxury brands such as Gucci, discarded 157,000 handbags, shoes and other luxury goods…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T16:15:45+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "430f771c2759",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/gucciagare-slangde-lyxvaror-for-hundratals-miljoner",
-          "published_at": "2026-12-31T16:45:57+01:00",
-          "sv": {
-            "title": "Gucciägare slängde lyxvaror för hundratals miljoner"
-          },
-          "en": {
-            "title": "Gucci owner threw away luxury goods worth hundreds of millions"
-          }
-        },
-        {
-          "id": "690d59faa91f",
-          "source": "svd",
-          "url": "https://www.svd.se/a/GPQ4n9/gucciagare-slangde-lyxvaror-for-hundratals-miljoner",
-          "published_at": "2026-12-31T16:05:09+01:00",
-          "sv": {
-            "title": "Gucciägare slängde lyxvaror för hundratals miljoner"
-          },
-          "en": {
-            "title": "Gucci owner threw away luxury goods worth hundreds of millions"
           }
         }
       ]
