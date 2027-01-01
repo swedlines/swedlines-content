@@ -1,7 +1,83 @@
 {
-  "generated_at": "2027-01-01T14:45:47+01:00",
+  "generated_at": "2027-01-01T15:45:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a2d53f8936b4",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81775",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81775&utm_medium=rss",
+      "published_at": "2027-01-01T15:33:04+01:00",
+      "fetched_at": "2027-01-01T15:45:37+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Misstänkt mord i Vänersborg – man anhållen"
+      },
+      "en": {
+        "title": "Suspected murder in Vänersborg – man detained"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T15:45:42+01:00"
+      }
+    },
+    {
+      "id": "cd6f239737d6",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/6PkmRL/misstankt-mord-i-vanersborg-man-gripen",
+      "guid": "https://www.aftonbladet.se/nyheter/a/6PkmRL/misstankt-mord-i-vanersborg-man-gripen?utm_medium=rss",
+      "published_at": "2027-01-01T15:31:30+01:00",
+      "fetched_at": "2027-01-01T15:45:38+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/9fc87527-885b-3d4b-a632-d2afb892702e?format=auto&s=f9c5801ced7ec4dac4351a51aca9f8a15367aaa9&w=1000",
+      "sv": {
+        "title": "Misstänkt mord i Vänersborg – man gripen",
+        "summary": "En man i 65-årsåldern har anhållits, misstänkt för mord, sedan en person hittats död i en bostad i…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected murder in Vänersborg – man arrested",
+        "summary": "A man in his 65s has been detained on suspicion of murder after a person was found dead in a residence in…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T15:45:42+01:00"
+      }
+    },
+    {
+      "id": "2e5d9c2f7b6a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f18b40df-4701-4218-aeee-21159a107a35",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f18b40df-4701-4218-aeee-21159a107a35",
+      "published_at": "2027-01-01T15:29:36+01:00",
+      "fetched_at": "2027-01-01T15:45:38+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Person hittad död",
+        "summary": "Misstänkt mord – man anhållen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Person found dead",
+        "summary": "Suspected murder – man detained"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T15:45:42+01:00"
+      }
+    },
     {
       "id": "acbe078be557",
       "schema_version": 1,
@@ -5312,81 +5388,6 @@
       "en": {
         "title": "Two men to be remanded in custody over Tallkrogen double murder",
         "summary": "Two men are to be remanded in custody on suspicion of the double murder in Tallkrogen in Stockholm, according to documents at…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T08:45:49+01:00"
-      }
-    },
-    {
-      "id": "066375cdfeea",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/M51y5m/tva-begars-haktade-efter-dubbelmordet-i-tallkrogen",
-      "guid": "https://www.aftonbladet.se/nyheter/a/M51y5m/tva-begars-haktade-efter-dubbelmordet-i-tallkrogen?utm_medium=rss",
-      "published_at": "2026-12-29T08:41:57+01:00",
-      "fetched_at": "2026-12-29T08:45:42+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Två begärs häktade efter dubbelmordet i Tallkrogen",
-        "summary": "Två män begärs häktade misstänkta för dubbelmordet i Tallkrogen i Stockholm, enligt handlingar hos…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Two men to be remanded in custody over Tallkrogen double murder",
-        "summary": "Two men are to be remanded in custody on suspicion of the double murder in Tallkrogen in Stockholm, according to documents at…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T08:45:49+01:00"
-      }
-    },
-    {
-      "id": "d825e783e9a6",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81638",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81638&utm_medium=rss",
-      "published_at": "2026-12-29T08:36:26+01:00",
-      "fetched_at": "2026-12-29T08:45:42+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Ny misstänkt efter mordet i Tallkrogen"
-      },
-      "en": {
-        "title": "New suspect in Tallkrogen murder"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T08:45:49+01:00"
-      }
-    },
-    {
-      "id": "4201aa3ee658",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29a7a3be-833e-4524-a07a-e75b47a0ed44",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=29a7a3be-833e-4524-a07a-e75b47a0ed44",
-      "published_at": "2026-12-29T08:34:56+01:00",
-      "fetched_at": "2026-12-29T08:45:43+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Ännu en misstänkt för dubbelmordet i Tallkrogen",
-        "summary": "Efter dubbelmordet, enligt SVT",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Another suspect in Tallkrogen double murder",
-        "summary": "After the double murder, according to SVT"
       },
       "translation": {
         "status": "done",

@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T14:45:47+01:00",
+  "generated_at": "2027-01-01T15:45:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2e5d9c2f7b6a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=f18b40df-4701-4218-aeee-21159a107a35",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=f18b40df-4701-4218-aeee-21159a107a35",
+      "published_at": "2027-01-01T15:29:36+01:00",
+      "fetched_at": "2027-01-01T15:45:38+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Person hittad död",
+        "summary": "Misstänkt mord – man anhållen",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Person found dead",
+        "summary": "Suspected murder – man detained"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T15:45:42+01:00"
+      }
+    },
     {
       "id": "437a5975e518",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T06:31:16+01:00"
-      }
-    },
-    {
-      "id": "96e532e6e342",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=d557176f-413e-43ac-81c0-c9db4dc45ef7",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=d557176f-413e-43ac-81c0-c9db4dc45ef7",
-      "published_at": "2026-12-29T05:26:45+01:00",
-      "fetched_at": "2026-12-29T05:30:53+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Flera döda i rysk attack",
-        "summary": "Fast under rasmassorna",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Several dead in Russian attack",
-        "summary": "Still under the rubble"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T05:31:07+01:00"
       }
     }
   ]
