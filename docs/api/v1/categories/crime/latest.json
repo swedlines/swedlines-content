@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T22:00:56+01:00",
+  "generated_at": "2027-01-01T22:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ac25910ea996",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/mary-bells-brott-chockade-hela-landet-hon-ar-nu-dod",
+      "guid": "https://www.expressen.se/nyheter/varlden/mary-bells-brott-chockade-hela-landet-hon-ar-nu-dod/",
+      "published_at": "2027-01-01T22:40:50+01:00",
+      "fetched_at": "2027-01-01T22:45:41+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Mary Bells brott chockade hela landet – hon är nu död",
+        "summary": "Mary Bells brott ”chockade hela landet”, enligt The Standard. Nu har hon dött vid 69 års ålder. – Mary Bell var som min värsta mardröm i hela mitt liv, säger systern till ett av Bells offer.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Mary Bell's crimes shocked the entire country – she is now dead",
+        "summary": "Mary Bell's crimes \"shocked the entire country\", according to The Standard. She has now died at the age of 69. – Mary Bell was like my worst nightmare my entire life, says the sister of one of Bell's victims."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T22:45:46+01:00"
+      }
+    },
     {
       "id": "0e9dcf6f9c2b",
       "schema_version": 1,
@@ -5383,33 +5409,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T12:45:46+01:00"
-      }
-    },
-    {
-      "id": "4017bc266fb0",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/Wmqpe2/ville-hakta-tonarspojken-dagar-innan-mordet",
-      "guid": "https://www.svd.se/a/Wmqpe2/ville-hakta-tonarspojken-dagar-innan-mordet?utm_medium=rss",
-      "published_at": "2026-12-29T12:25:25+01:00",
-      "fetched_at": "2026-12-29T12:30:49+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/bd2998b2-a773-3c11-b119-ca159bef09d3?format=auto&s=2b46d8bc06f4ed3c9a869c2cfcbcb5dd5d37789e&w=1000",
-      "sv": {
-        "title": "Ville häkta tonårspojken – dagar innan mordet",
-        "summary": "Två tonårspojkar begärs häktade misstänkta för dubbelmordet i Tallkrogen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Wanted to remand teenage boy – days before murder",
-        "summary": "Two teenage boys are sought remanded in custody, suspected of the double murder in Tallkrogen."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T12:31:04+01:00"
       }
     }
   ]
