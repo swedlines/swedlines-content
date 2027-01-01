@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T20:45:42+01:00",
+  "generated_at": "2027-01-01T22:00:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0e9dcf6f9c2b",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/mysteriet-vem-ar-kvinnan-pa-bilden",
+      "guid": "https://www.expressen.se/nyheter/varlden/mysteriet-vem-ar-kvinnan-pa-bilden/",
+      "published_at": "2027-01-01T21:53:44+01:00",
+      "fetched_at": "2027-01-01T22:00:49+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Mysteriet: Vem är kvinnan på bilden?",
+        "summary": "För fyra år sedan hittades en död kvinna i Colorado. Än i dag vet polisen inte vem hon är. Nu offentliggörs flera bilder på hur kvinnan kan ha sett ut – i hopp om att lösa mysteriet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Mystery: Who is the woman in the picture?",
+        "summary": "Four years ago, a dead woman was found in Colorado. To this day, the police do not know who she is. Now several images showing what the woman may have looked like are being released in the hope of solving the mystery."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T22:00:54+01:00"
+      }
+    },
     {
       "id": "c51555e27274",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T12:15:53+01:00"
-      }
-    },
-    {
-      "id": "251e608dfd32",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=9ae3a5b0-357d-440b-badb-7fe91eaf9147",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=9ae3a5b0-357d-440b-badb-7fe91eaf9147",
-      "published_at": "2026-12-29T10:40:19+01:00",
-      "fetched_at": "2026-12-29T10:45:46+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Förseningar – överallt",
-        "summary": "Elfel ställer till det i tågtrafiken",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Delays – everywhere",
-        "summary": "Electrical fault causes disruption in train traffic"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T10:45:53+01:00"
       }
     }
   ]
