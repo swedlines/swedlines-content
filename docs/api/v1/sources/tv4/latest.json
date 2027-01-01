@@ -1,7 +1,36 @@
 {
-  "generated_at": "2027-01-01T08:15:41+01:00",
+  "generated_at": "2027-01-01T11:15:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ef797cd3f57d",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/7H7xzhp7NV9SxuEdSYQC7W/maxad-kycklingmacka-med-extra-allt",
+      "guid": "7H7xzhp7NV9SxuEdSYQC7W",
+      "published_at": "2027-01-01T11:10:30+01:00",
+      "fetched_at": "2027-01-01T11:15:41+01:00",
+      "category": "culture",
+      "feed_categories": [
+        "Mat"
+      ],
+      "sv": {
+        "title": "Maxad kycklingmacka med extra allt",
+        "summary": "Med färdiggrillad kyckling, saltgurka, isbergssallad och majonnäs visar Albin Edberg hur du enkelt fixar en riktigt god och matig toast. Stek mackorna gyllene i panna och servera med salta lantchips. Se Albin Edbergs recept",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Maxed-out chicken sandwich with extra everything",
+        "summary": "With ready-grilled chicken, salted gherkin, iceberg lettuce and mayonnaise, Albin Edberg shows how to easily make a really good and hearty toast. Fry the sandwiches golden in a pan and serve with salted village-shop crisps. See Albin Edberg's recipe"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T11:15:48+01:00"
+      }
+    },
     {
       "id": "08adb37e796f",
       "schema_version": 1,
@@ -5744,35 +5773,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T12:16:00+01:00"
-      }
-    },
-    {
-      "id": "83edcacd2ed0",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1hNemerGQfnWReDc08jciR/antikexperten-laemnar-tv4-s-langkoerare-det-var-lagom-nu",
-      "guid": "1hNemerGQfnWReDc08jciR",
-      "published_at": "2026-12-22T10:17:58+01:00",
-      "fetched_at": "2026-12-22T10:30:57+01:00",
-      "category": "culture",
-      "feed_categories": [
-        "Nöje"
-      ],
-      "sv": {
-        "title": "Experten lämnar TV4:s långkörare: ”Det var lagom nu”",
-        "summary": "Li Pamp tog över som antikexpert i ”Bytt är bytt” hösten 2020 efter Karin Laserow. Sex år senare väljer hon alltså att lämna över stafettpinnen. ”Jag har haft jätteroliga år med BÄB.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Expert leaves TV4's long-runner: \"It was enough now\"",
-        "summary": "Li Pamp took over as antiques expert on \"Bytt är bytt\" in autumn 2020 after Karin Laserow. Six years later, she is thus choosing to hand over the baton. \"I've had really fun years with BÄB."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T10:31:05+01:00"
       }
     }
   ]
