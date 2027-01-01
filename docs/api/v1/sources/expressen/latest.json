@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T19:00:58+01:00",
+  "generated_at": "2027-01-01T19:30:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d6d37769c347",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2d59e3cc-4119-4d71-b186-55f841435b44",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=2d59e3cc-4119-4d71-b186-55f841435b44",
+      "published_at": "2027-01-01T19:16:25+01:00",
+      "fetched_at": "2027-01-01T19:30:42+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Frederiksen: Ryssland kommer angripa Europa igen",
+        "summary": "Danska statsministerns varning om Putin",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Frederiksen: Russia will attack Europe again",
+        "summary": "Danish prime minister's warning about Putin"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T19:30:51+01:00"
+      }
+    },
     {
       "id": "eb774e4709d2",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T09:01:03+01:00"
-      }
-    },
-    {
-      "id": "4201aa3ee658",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=29a7a3be-833e-4524-a07a-e75b47a0ed44",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=29a7a3be-833e-4524-a07a-e75b47a0ed44",
-      "published_at": "2026-12-29T08:34:56+01:00",
-      "fetched_at": "2026-12-29T08:45:43+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Ännu en misstänkt för dubbelmordet i Tallkrogen",
-        "summary": "Efter dubbelmordet, enligt SVT",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Another suspect in Tallkrogen double murder",
-        "summary": "After the double murder, according to SVT"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T08:45:49+01:00"
       }
     }
   ]
