@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T20:01:08+01:00",
+  "generated_at": "2027-01-01T20:30:56+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5bd66660e95f",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9370953",
+      "guid": "rss:sr.se/article/9370953",
+      "published_at": "2027-01-01T20:25:00+01:00",
+      "fetched_at": "2027-01-01T20:30:45+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Många klockor på gator och torg går fel",
+        "summary": "Många litar inte längre på klockorna i det offentliga rummet Bland annat är det svårt för cyklister att ha koll på tiden eftersom de inte kan ta fram mobiltelefonen under färd Brist på kunskap hos fastighetsägarna och kostnaden för att laga klockor bidrar till problemet",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Many clocks on streets and squares are wrong",
+        "summary": "Many people no longer trust the clocks in public spaces. Among other things, it is hard for cyclists to keep track of the time because they cannot take out their mobile phones while riding. A lack of knowledge among property owners and the cost of repairing clocks contribute to the problem."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T20:30:53+01:00"
+      }
+    },
     {
       "id": "2318eb1faa58",
       "schema_version": 1,
@@ -5386,33 +5412,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T19:01:09+01:00"
-      }
-    },
-    {
-      "id": "8541d5bf4c9b",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/motor/nya-hot-staller-om-kraven-pa-infrastrukturen",
-      "guid": "https://www.dn.se/motor/nya-hot-staller-om-kraven-pa-infrastrukturen/",
-      "published_at": "2026-12-26T18:13:14+01:00",
-      "fetched_at": "2026-12-26T18:15:34+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/1e995733-7f35-4f56-8d10-fc0b89e7b6af.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Nya hot ställer om kraven på infrastrukturen",
-        "summary": "Cyberhot, hybridkrig, sabotage och extremväder. Trafikverket målar upp en mörk bild i sin nya omvärldsanalys – och ser en utveckling som kommer att ställa helt nya krav på svensk infrastruktur.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "New threats change the demands on infrastructure",
-        "summary": "Cyber threats, hybrid warfare, sabotage and extreme weather. The Transport Administration paints a dark picture in its new environmental analysis and sees a development that will place entirely new demands on Swedish infrastructure."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T18:15:44+01:00"
       }
     }
   ]
