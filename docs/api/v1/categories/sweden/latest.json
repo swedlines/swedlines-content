@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T02:30:54+01:00",
+  "generated_at": "2027-01-01T04:00:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2bc1ce005e4d",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1517045",
+      "guid": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1517045&utm_medium=rss",
+      "published_at": "2027-01-01T03:45:38+01:00",
+      "fetched_at": "2027-01-01T04:00:52+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Kraftig brand i radhuslänga",
+        "summary": "Tio bostäder drabbade",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Heavy fire in row of terraced houses",
+        "summary": "Ten homes affected"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T04:00:57+01:00"
+      }
+    },
     {
       "id": "d324bf806f57",
       "schema_version": 1,
@@ -5433,32 +5459,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T06:30:53+01:00"
-      }
-    },
-    {
-      "id": "f5a9f859315e",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/jamtland/blinda-ida-i-stromsund-far-fri-ledsagning-kande-mig-inte-valkommen",
-      "guid": "https://www.svt.se/nyheter/lokalt/jamtland/blinda-ida-i-stromsund-far-fri-ledsagning-kande-mig-inte-valkommen",
-      "published_at": "2026-12-25T05:30:03+01:00",
-      "fetched_at": "2026-12-25T05:45:33+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Blinda Ida i Strömsund får fri ledsagning: ”Kände mig inte välkommen”",
-        "summary": "Från årsskiftet blir ledsagning avgiftsfritt i Strömsunds kommun. Beslutet välkomnas av blinda Ida Östlund, som tidigare valde bort ledsagning när hon flyttade hem till Strömsund efter några år i Stockholm då hon inte hade råd.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Blind Ida in Strömsund gets free escort service: \"I didn't feel welcome\"",
-        "summary": "From the turn of the year, escort services become free of charge in Strömsund municipality. The decision is welcomed by blind Ida Östlund, who previously opted out of escort services when she moved back to Strömsund after a few years in Stockholm because she could not afford it."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T05:45:41+01:00"
       }
     }
   ]

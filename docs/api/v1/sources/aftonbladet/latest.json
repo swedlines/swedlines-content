@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T03:15:43+01:00",
+  "generated_at": "2027-01-01T04:00:59+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2bc1ce005e4d",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1517045",
+      "guid": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1517045&utm_medium=rss",
+      "published_at": "2027-01-01T03:45:38+01:00",
+      "fetched_at": "2027-01-01T04:00:52+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Kraftig brand i radhuslänga",
+        "summary": "Tio bostäder drabbade",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Heavy fire in row of terraced houses",
+        "summary": "Ten homes affected"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T04:00:57+01:00"
+      }
+    },
     {
       "id": "166f49e49770",
       "schema_version": 1,
@@ -5324,32 +5350,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T16:01:13+01:00"
-      }
-    },
-    {
-      "id": "86a1e236c9e3",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/KLpxE5/sex-man-far-fangelse-for-amfetaminfabrik-i-villa",
-      "guid": "https://www.aftonbladet.se/nyheter/a/KLpxE5/sex-man-far-fangelse-for-amfetaminfabrik-i-villa?utm_medium=rss",
-      "published_at": "2026-12-28T15:32:47+01:00",
-      "fetched_at": "2026-12-28T15:45:50+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Sex män får fängelse för amfetaminfabrik i villa",
-        "summary": "Sex män får långa fängelsestraff efter att ha producerat stora mängder amfetamin i en bostad i…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Six men sentenced to prison for amphetamine factory in villa",
-        "summary": "Six men receive long prison sentences after producing large amounts of amphetamine in a residence in…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T15:45:59+01:00"
       }
     }
   ]
