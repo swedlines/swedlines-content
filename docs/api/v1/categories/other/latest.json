@@ -1,7 +1,67 @@
 {
-  "generated_at": "2027-01-01T20:15:41+01:00",
+  "generated_at": "2027-01-01T21:01:01+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a62689d49265",
+      "schema_version": 1,
+      "source": "dn",
+      "url": "https://www.dn.se/varlden/1-januari-har-ar-dagens-nyheter",
+      "guid": "https://www.dn.se/varlden/1-januari-har-ar-dagens-nyheter/",
+      "published_at": "2027-01-01T20:57:39+01:00",
+      "fetched_at": "2027-01-01T21:00:50+01:00",
+      "category": "other",
+      "sv": {
+        "title": "1 januari: Här är dagens nyheter",
+        "summary": "Hundratals påverkades när hvb-hemmen stängde, så var nyårsnatten och Sveriges äldsta väktare – missa inte dagens nyheter.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "1 January: Here are today's news",
+        "summary": "Hundreds were affected when the hvb homes closed, plus New Year's night and Sweden's oldest security guard – don't miss today's news."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T21:00:59+01:00"
+      }
+    },
+    {
+      "id": "475bf5062216",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/ekonomi/toppchefernas-misstag-under-2026.99aa54bf-a22b-5941-b408-6d8545b8f164",
+      "guid": "99aa54bf-a22b-5941-b408-6d8545b8f164",
+      "published_at": "2027-01-01T20:33:03+01:00",
+      "fetched_at": "2027-01-01T21:00:53+01:00",
+      "category": "other",
+      "feed_categories": [
+        "Ekonomi",
+        "Tagg: Håkan Samuelsson",
+        "Tagg: Volvo Cars",
+        "Tagg: Nvidia",
+        "Tagg: Jensen Huang"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/c96f8efa-fb97-3e71-891a-d08bffe03d50",
+      "sv": {
+        "title": "Toppchefernas misstag vi minns",
+        "summary": "Fem minnesvärda vurpor från maktens män, skriver GP:s Alexander Piauger.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Top executives' mistakes we remember",
+        "summary": "Five memorable slip-ups from the powerful men, writes GP's Alexander Piauger."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T21:00:59+01:00"
+      }
+    },
     {
       "id": "d7a9cf7e754f",
       "schema_version": 1,
@@ -5548,71 +5608,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T09:30:54+01:00"
-      }
-    },
-    {
-      "id": "69386798263f",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/parkering-pa-julafton-det-galler",
-      "guid": "https://www.expressen.se/nyheter/sverige/parkering-pa-julafton-det-galler/",
-      "published_at": "2026-12-24T08:16:19+01:00",
-      "fetched_at": "2026-12-24T08:30:49+01:00",
-      "category": "other",
-      "sv": {
-        "title": "Parkering på julafton – det gäller",
-        "summary": "En parkeringsbot i julklapp – nej tack. Här är de parkeringsregler som gäller över jul.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Parking on Christmas Eve – the rules",
-        "summary": "A parking fine in your Christmas stocking – no thanks. Here are the parking rules that apply over Christmas."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T08:30:53+01:00"
-      }
-    },
-    {
-      "id": "0337018c5839",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/sverige/dagens-julfraga-hur-kom-tomten-till-sverige.5867294b-8085-5f37-9c49-d2258f5b5aef",
-      "guid": "5867294b-8085-5f37-9c49-d2258f5b5aef",
-      "published_at": "2026-12-24T06:08:39+01:00",
-      "fetched_at": "2026-12-24T06:30:50+01:00",
-      "category": "other",
-      "feed_categories": [
-        "Sverige",
-        "Tagg: Jenny Nyström",
-        "Tagg: John Bauer",
-        "Tagg: Carl Larsson",
-        "Tagg: Jultomten",
-        "Tagg: Institutet för språk och folkminnen",
-        "Tagg: Historia",
-        "Tagg: Norden",
-        "Tagg: Viktor Rydberg",
-        "Tagg: breaking-GP"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/55be6a44-abda-3d90-94cc-036dcd38f208",
-      "sv": {
-        "title": "Dagens julfråga: Hur kom tomten till Sverige?",
-        "summary": "Därför bankar tomten på dörren i stället för att ta skorstenen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Today's Christmas question: How did the Christmas elf come to Sweden?",
-        "summary": "That is why the elf knocks on the door instead of taking the chimney."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T06:30:56+01:00"
       }
     }
   ]
