@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T10:15:49+01:00",
+  "generated_at": "2027-01-01T13:01:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "b2f86299015c",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/vader/risk-for-snokaos-i-trafikenstalsatt-dig",
+      "guid": "https://www.expressen.se/nyheter/vader/risk-for-snokaos-i-trafikenstalsatt-dig/",
+      "published_at": "2027-01-01T12:44:21+01:00",
+      "fetched_at": "2027-01-01T13:00:54+01:00",
+      "category": "weather",
+      "sv": {
+        "title": "Risk för snökaos i trafiken: ”Stålsätt dig”",
+        "summary": "Ett kraftigt snöfall har dragit in över Mellansverige. SMHI och polisen varnar för dåligt väglag. – Stålsätt dig och ha mycket framförhållning om du ska ge dig ut i trafiken, säger meteorologen Erik Höjgård-Olsen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Risk of snow chaos on the roads: \"Brace yourself\"",
+        "summary": "A heavy snowfall has moved in over central Sweden. SMHI and the police warn of poor road conditions. – Brace yourself and plan well ahead if you are going out on the roads, says meteorologist Erik Höjgård-Olsen."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T13:00:59+01:00"
+      }
+    },
     {
       "id": "3c01984e4ea3",
       "schema_version": 1,
@@ -5380,40 +5406,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-11-30T06:45:51+01:00"
-      }
-    },
-    {
-      "id": "4b36e0b1f4c9",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/goteborg/forsta-snon-lagger-sig-i-goteborg.ba0249c9-1d99-55ec-b123-162633b132e1",
-      "guid": "ba0249c9-1d99-55ec-b123-162633b132e1",
-      "published_at": "2026-11-29T22:05:04+01:00",
-      "fetched_at": "2026-11-29T22:15:42+01:00",
-      "category": "weather",
-      "feed_categories": [
-        "Göteborg",
-        "Tagg: Väder",
-        "Tagg: Göteborg",
-        "Tagg: SMHI",
-        "Tagg: breaking-GP"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/5857843d-5803-3258-b630-578925b4c862",
-      "sv": {
-        "title": "Första snön lägger sig i Göteborg",
-        "summary": "Men imorgon blir det slask.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "First snow settles in Göteborg",
-        "summary": "But tomorrow it will be slush."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-11-29T22:15:46+01:00"
       }
     }
   ]

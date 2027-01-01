@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T12:31:07+01:00",
-  "count": 21,
+  "generated_at": "2027-01-01T13:01:02+01:00",
+  "count": 22,
   "stories": [
     {
       "id": "cd65707ec1c5",
@@ -149,6 +149,143 @@
           },
           "en": {
             "title": "The new year begins – celebrations around the world"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c6c5a3ebb00f",
+      "source_count": 5,
+      "sources": [
+        "sr",
+        "svd",
+        "aftonbladet",
+        "tv4",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-31T09:35:00+01:00",
+      "last_published_at": "2027-01-01T12:44:21+01:00",
+      "lead": {
+        "id": "c6c5a3ebb00f",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9374014",
+        "guid": "rss:sr.se/article/9374014",
+        "published_at": "2026-12-31T09:35:00+01:00",
+        "fetched_at": "2026-12-31T09:45:41+01:00",
+        "category": "weather",
+        "sv": {
+          "title": "Gul varning för ishalka längs E4 – från Gävleborg till Härnösand",
+          "summary": "SMHI varnar för plötslig ishalka på nyårsafton. Varningen gäller från norra Gävleborg längs kusten hela vägen upp till Härnösand. Bilister uppmanas ta det lugnt, men även busstrafikanter, cyklister och fotgängare uppmärksammas på hala vägar.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Yellow warning for black ice along the E4 – from Gävleborg to Härnösand",
+          "summary": "SMHI warns of sudden black ice on New Year's Eve. The warning applies from northern Gävleborg along the coast all the way up to Härnösand. Motorists are urged to take it easy, but bus passengers, cyclists and pedestrians are also alerted to slippery roads."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T09:45:50+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "b2f86299015c",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/vader/risk-for-snokaos-i-trafikenstalsatt-dig",
+          "published_at": "2027-01-01T12:44:21+01:00",
+          "sv": {
+            "title": "Risk för snökaos i trafiken: ”Stålsätt dig”"
+          },
+          "en": {
+            "title": "Risk of snow chaos on the roads: \"Brace yourself\""
+          }
+        },
+        {
+          "id": "3c01984e4ea3",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/53nPjm/smhi-utfardar-gul-varning-upp-till-15-centimeter-sno",
+          "published_at": "2027-01-01T10:11:54+01:00",
+          "sv": {
+            "title": "SMHI varnar för snöfall – kan skapa problem i trafiken"
+          },
+          "en": {
+            "title": "SMHI warns of snowfall – may cause problems on the roads"
+          }
+        },
+        {
+          "id": "c98b10f031ff",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/vader/smhi-varnar-kraftigt-snofall-och-ishalka-",
+          "published_at": "2026-12-31T22:13:04+01:00",
+          "sv": {
+            "title": "SMHI varnar för kraftigt snöfall och ishalka"
+          },
+          "en": {
+            "title": "SMHI warns of heavy snowfall and icy roads"
+          }
+        },
+        {
+          "id": "ed6eb1d78d88",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-261231-ishalka1-d46d1d8b/smhi-varnar-for-ishalka-och-kraftigt-snofall",
+          "published_at": "2026-12-31T20:26:05+01:00",
+          "sv": {
+            "title": "SMHI varnar för kraftigt snöfall och ishalka på nyårsdagen"
+          },
+          "en": {
+            "title": "SMHI warns of heavy snowfall and icy roads on New Year's Day"
+          }
+        },
+        {
+          "id": "bcca906c2ec6",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/aGWgWE/ishalka-i-nyarstrafiken-ta-det-lugnt",
+          "published_at": "2026-12-31T13:40:04+01:00",
+          "sv": {
+            "title": "Ishalka i nyårstrafiken: ”Ta det lugnt”"
+          },
+          "en": {
+            "title": "Icy roads in New Year's traffic: \"Take it easy\""
+          }
+        },
+        {
+          "id": "83bdb412544e",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/r8Wo0e/smhi-vadervarnar-ishalka-och-sno",
+          "published_at": "2026-12-31T10:08:32+01:00",
+          "sv": {
+            "title": "SMHI vädervarnar – ishalka och snö"
+          },
+          "en": {
+            "title": "SMHI weather warnings – ice and snow"
+          }
+        },
+        {
+          "id": "f591d10f3864",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81690",
+          "published_at": "2026-12-31T09:35:57+01:00",
+          "sv": {
+            "title": "SMHI varnar för plötslig ishalka"
+          },
+          "en": {
+            "title": "SMHI warns of sudden black ice"
+          }
+        },
+        {
+          "id": "c6c5a3ebb00f",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9374014",
+          "published_at": "2026-12-31T09:35:00+01:00",
+          "sv": {
+            "title": "Gul varning för ishalka längs E4 – från Gävleborg till Härnösand"
+          },
+          "en": {
+            "title": "Yellow warning for black ice along the E4 – from Gävleborg to Härnösand"
           }
         }
       ]
@@ -412,131 +549,6 @@
           },
           "en": {
             "title": "Super-election year 2027 – they will decide Europe's future"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c6c5a3ebb00f",
-      "source_count": 5,
-      "sources": [
-        "sr",
-        "svd",
-        "aftonbladet",
-        "tv4",
-        "expressen"
-      ],
-      "first_published_at": "2026-12-31T09:35:00+01:00",
-      "last_published_at": "2027-01-01T10:11:54+01:00",
-      "lead": {
-        "id": "c6c5a3ebb00f",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9374014",
-        "guid": "rss:sr.se/article/9374014",
-        "published_at": "2026-12-31T09:35:00+01:00",
-        "fetched_at": "2026-12-31T09:45:41+01:00",
-        "category": "weather",
-        "sv": {
-          "title": "Gul varning för ishalka längs E4 – från Gävleborg till Härnösand",
-          "summary": "SMHI varnar för plötslig ishalka på nyårsafton. Varningen gäller från norra Gävleborg längs kusten hela vägen upp till Härnösand. Bilister uppmanas ta det lugnt, men även busstrafikanter, cyklister och fotgängare uppmärksammas på hala vägar.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Yellow warning for black ice along the E4 – from Gävleborg to Härnösand",
-          "summary": "SMHI warns of sudden black ice on New Year's Eve. The warning applies from northern Gävleborg along the coast all the way up to Härnösand. Motorists are urged to take it easy, but bus passengers, cyclists and pedestrians are also alerted to slippery roads."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T09:45:50+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "3c01984e4ea3",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/53nPjm/smhi-utfardar-gul-varning-upp-till-15-centimeter-sno",
-          "published_at": "2027-01-01T10:11:54+01:00",
-          "sv": {
-            "title": "SMHI varnar för snöfall – kan skapa problem i trafiken"
-          },
-          "en": {
-            "title": "SMHI warns of snowfall – may cause problems on the roads"
-          }
-        },
-        {
-          "id": "c98b10f031ff",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/vader/smhi-varnar-kraftigt-snofall-och-ishalka-",
-          "published_at": "2026-12-31T22:13:04+01:00",
-          "sv": {
-            "title": "SMHI varnar för kraftigt snöfall och ishalka"
-          },
-          "en": {
-            "title": "SMHI warns of heavy snowfall and icy roads"
-          }
-        },
-        {
-          "id": "ed6eb1d78d88",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/tt-261231-ishalka1-d46d1d8b/smhi-varnar-for-ishalka-och-kraftigt-snofall",
-          "published_at": "2026-12-31T20:26:05+01:00",
-          "sv": {
-            "title": "SMHI varnar för kraftigt snöfall och ishalka på nyårsdagen"
-          },
-          "en": {
-            "title": "SMHI warns of heavy snowfall and icy roads on New Year's Day"
-          }
-        },
-        {
-          "id": "bcca906c2ec6",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/aGWgWE/ishalka-i-nyarstrafiken-ta-det-lugnt",
-          "published_at": "2026-12-31T13:40:04+01:00",
-          "sv": {
-            "title": "Ishalka i nyårstrafiken: ”Ta det lugnt”"
-          },
-          "en": {
-            "title": "Icy roads in New Year's traffic: \"Take it easy\""
-          }
-        },
-        {
-          "id": "83bdb412544e",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/r8Wo0e/smhi-vadervarnar-ishalka-och-sno",
-          "published_at": "2026-12-31T10:08:32+01:00",
-          "sv": {
-            "title": "SMHI vädervarnar – ishalka och snö"
-          },
-          "en": {
-            "title": "SMHI weather warnings – ice and snow"
-          }
-        },
-        {
-          "id": "f591d10f3864",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81690",
-          "published_at": "2026-12-31T09:35:57+01:00",
-          "sv": {
-            "title": "SMHI varnar för plötslig ishalka"
-          },
-          "en": {
-            "title": "SMHI warns of sudden black ice"
-          }
-        },
-        {
-          "id": "c6c5a3ebb00f",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9374014",
-          "published_at": "2026-12-31T09:35:00+01:00",
-          "sv": {
-            "title": "Gul varning för ishalka längs E4 – från Gävleborg till Härnösand"
-          },
-          "en": {
-            "title": "Yellow warning for black ice along the E4 – from Gävleborg to Härnösand"
           }
         }
       ]
@@ -1067,6 +1079,68 @@
           },
           "en": {
             "title": "Analysis: Front Nearly Unchanged"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a0daf25c501d",
+      "source_count": 2,
+      "sources": [
+        "expressen",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2027-01-01T11:56:00+01:00",
+      "last_published_at": "2027-01-01T13:00:47+01:00",
+      "lead": {
+        "id": "a0daf25c501d",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/sverige/forsta-bebisarna-2027-grattis",
+        "guid": "https://www.expressen.se/nyheter/sverige/forsta-bebisarna-2027-grattis/",
+        "published_at": "2027-01-01T11:56:00+01:00",
+        "fetched_at": "2027-01-01T12:01:09+01:00",
+        "category": "other",
+        "sv": {
+          "title": "Första bebisarna 2027: ”Grattis”",
+          "summary": "Vid tolvslaget ringdes det nya året in. Fyra minuter senare föddes Lam Phams och Torbjörn Karlssons son. Han blev en av de första att få 2027 som födelseår.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "First babies of 2027: \"Congratulations\"",
+          "summary": "At midnight the new year was rung in. Four minutes later Lam Pham and Torbjörn Karlsson's son was born. He became one of the first to have 2027 as his birth year."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-01T12:01:15+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "a53409455ef4",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/malmo/arets-forsta-bebis-i-malmo-blev-kinda",
+          "published_at": "2027-01-01T13:00:47+01:00",
+          "sv": {
+            "title": "Årets första bebis i Malmö blev Kinda"
+          },
+          "en": {
+            "title": "First baby of the year in Malmö is named Kinda"
+          }
+        },
+        {
+          "id": "a0daf25c501d",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/forsta-bebisarna-2027-grattis",
+          "published_at": "2027-01-01T11:56:00+01:00",
+          "sv": {
+            "title": "Första bebisarna 2027: ”Grattis”"
+          },
+          "en": {
+            "title": "First babies of 2027: \"Congratulations\""
           }
         }
       ]

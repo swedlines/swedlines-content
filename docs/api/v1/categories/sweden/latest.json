@@ -1,7 +1,57 @@
 {
-  "generated_at": "2027-01-01T12:45:40+01:00",
+  "generated_at": "2027-01-01T13:01:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a53409455ef4",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/arets-forsta-bebis-i-malmo-blev-kinda",
+      "guid": "f385404a-5d73-416e-b7d1-2b8aa9858a12",
+      "published_at": "2027-01-01T13:00:47+01:00",
+      "fetched_at": "2027-01-01T13:00:55+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/d257499f-a40f-44d7-a2dd-70c0d4e8a83c.jpeg?width=600",
+      "sv": {
+        "title": "Årets första bebis i Malmö blev Kinda",
+        "summary": "Klockan 01.05 på nyårsdagen föddes årets första bebis i Malmö – en flicka som fått namnet Kinda. För mamma Sara El Jashi var det en överraskning att hon blev först eftersom hon var beräknad som en av de allra sista.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "First baby of the year in Malmö is named Kinda",
+        "summary": "At 01:05 on New Year's Day, the first baby of the year in Malmö was born – a girl named Kinda. For mother Sara El Jashi, it was a surprise that she was first, since she had been expected to be one of the very last."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T13:00:59+01:00"
+      }
+    },
+    {
+      "id": "1fa3187548cf",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81764",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81764&utm_medium=rss",
+      "published_at": "2027-01-01T12:47:37+01:00",
+      "fetched_at": "2027-01-01T13:00:53+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Tågstopp efter elfel – saknas prognos"
+      },
+      "en": {
+        "title": "Train stoppages after electrical fault – no forecast available"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T13:00:59+01:00"
+      }
+    },
     {
       "id": "46f200b2566b",
       "schema_version": 1,
@@ -5380,58 +5430,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T06:45:46+01:00"
-      }
-    },
-    {
-      "id": "be43d28d02c2",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/ost/kolmardens-djurpark-vill-vacka-liv-i-pausad-viltrehabilitering",
-      "guid": "https://www.svt.se/nyheter/lokalt/ost/kolmardens-djurpark-vill-vacka-liv-i-pausad-viltrehabilitering",
-      "published_at": "2026-12-26T05:30:04+01:00",
-      "fetched_at": "2026-12-26T05:45:36+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Kolmårdens djurpark vill väcka liv i pausad viltrehabilitering",
-        "summary": "Efter att i flera decennier haft en rehabilitering för skadade rovfåglar och mindre däggdjur på Kolmårdens djurpark så pausades verksamheten för ett par år sedan. Men nu vill djurparken väcka liv i den delen igen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Kolmården Zoo wants to revive paused wildlife rehabilitation",
-        "summary": "For several decades Kolmården Zoo ran a rehabilitation programme for injured birds of prey and smaller mammals, but the activity was paused a couple of years ago. Now the zoo wants to bring that part back to life."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T05:45:45+01:00"
-      }
-    },
-    {
-      "id": "6a41cee31c33",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/6PkR9O/manga-doda-i-brand-pa-alderdomshem",
-      "guid": "https://www.aftonbladet.se/nyheter/a/6PkR9O/manga-doda-i-brand-pa-alderdomshem?utm_medium=rss",
-      "published_at": "2026-12-26T03:46:15+01:00",
-      "fetched_at": "2026-12-26T04:01:01+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Många döda i brand på ålderdomshem",
-        "summary": "Minst 13 personer har omkommit i en brand på ett ålderdomshem i Porto Belo i södra…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Many dead in fire at care home",
-        "summary": "At least 13 people have died in a fire at a care home in Porto Belo in southern…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T04:01:05+01:00"
       }
     }
   ]
