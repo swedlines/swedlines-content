@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T11:15:50+01:00",
+  "generated_at": "2027-01-01T12:01:17+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a0daf25c501d",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/forsta-bebisarna-2027-grattis",
+      "guid": "https://www.expressen.se/nyheter/sverige/forsta-bebisarna-2027-grattis/",
+      "published_at": "2027-01-01T11:56:00+01:00",
+      "fetched_at": "2027-01-01T12:01:09+01:00",
+      "category": "other",
+      "sv": {
+        "title": "Första bebisarna 2027: ”Grattis”",
+        "summary": "Vid tolvslaget ringdes det nya året in. Fyra minuter senare föddes Lam Phams och Torbjörn Karlssons son. Han blev en av de första att få 2027 som födelseår.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "First babies of 2027: \"Congratulations\"",
+        "summary": "At midnight the new year was rung in. Four minutes later Lam Pham and Torbjörn Karlsson's son was born. He became one of the first to have 2027 as his birth year."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T12:01:15+01:00"
+      }
+    },
     {
       "id": "128d4a703678",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T02:00:58+01:00"
-      }
-    },
-    {
-      "id": "b29ad4705ea3",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/interna-ilskan-mot-trump-han-ljog-for-oss",
-      "guid": "https://www.expressen.se/nyheter/varlden/interna-ilskan-mot-trump-han-ljog-for-oss/",
-      "published_at": "2026-12-29T00:46:17+01:00",
-      "fetched_at": "2026-12-29T01:00:58+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Interna ilskan mot Trump: Han ljög för oss",
-        "summary": "Donald Trumps attack mot Kuba väcker intern ilska. Inom Maga-rörelsen höjs flera kritiker rösten. ”Han ljög för oss”, skriver republikanen Marjorie Taylor Green.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Internal anger at Trump: He lied to us",
-        "summary": "Donald Trump's attack on Cuba is sparking internal anger. Within the Maga movement, several critics are raising their voices. \"He lied to us,\" writes Republican Marjorie Taylor Green."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T01:01:03+01:00"
       }
     }
   ]
