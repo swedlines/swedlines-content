@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T21:15:50+01:00",
+  "generated_at": "2027-01-01T22:30:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5e9e32db94db",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/varlden/vapenvilan-over-flyglarm-i-kiev",
+      "guid": "e78ac74f-be73-45d9-9d92-74a8a355d371",
+      "published_at": "2027-01-01T22:25:22+01:00",
+      "fetched_at": "2027-01-01T22:30:44+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Vapenvilan över – flyglarm i Kiev",
+        "summary": "Den 48 timmar långa vapenvilan mellan Ryssland och Ukraina är över. I samma stund utlystes flyglarm i Kiev.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Ceasefire over – air raid alarm in Kiev",
+        "summary": "The 48-hour ceasefire between Russia and Ukraine is over. At the same moment, an air raid alarm was sounded in Kiev."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T22:30:47+01:00"
+      }
+    },
     {
       "id": "a40dbaed5806",
       "schema_version": 1,
@@ -5201,29 +5227,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T05:31:07+01:00"
-      }
-    },
-    {
-      "id": "c15c27a024e0",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/usa-s-grannar-manar-till-lugn",
-      "guid": "ea8f781f-2592-421c-84be-fb5fcd46220d",
-      "published_at": "2026-12-29T01:37:41+01:00",
-      "fetched_at": "2026-12-29T01:45:43+01:00",
-      "category": "world",
-      "sv": {
-        "title": "USA:s grannar manar till lugn"
-      },
-      "en": {
-        "title": "USA's neighbours urge calm"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T01:45:45+01:00"
       }
     }
   ]
