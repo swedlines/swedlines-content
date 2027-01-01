@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:30:56+01:00",
+  "generated_at": "2027-01-01T20:45:42+01:00",
   "count": 27,
   "stories": [
     {
@@ -1086,6 +1086,82 @@
       ]
     },
     {
+      "id": "e7b0bbf38b1c",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "expressen",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2027-01-01T18:46:37+01:00",
+      "last_published_at": "2027-01-01T20:36:30+01:00",
+      "lead": {
+        "id": "e7b0bbf38b1c",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/vkO4ap/frederiksen-ryssland-kommer-angripa-europa-igen",
+        "guid": "https://www.aftonbladet.se/nyheter/a/vkO4ap/frederiksen-ryssland-kommer-angripa-europa-igen?utm_medium=rss",
+        "published_at": "2027-01-01T18:46:37+01:00",
+        "fetched_at": "2027-01-01T19:00:49+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/4288a58d-12dc-385a-8c0a-72089461ab3c?format=auto&s=be471f184002748ed7e7a5b124f930907e3e124f&w=1000",
+        "sv": {
+          "title": "Frederiksen: Ryssland kommer angripa Europa igen",
+          "summary": "Danmarks statsminister Mette Frederiksen varnar i sitt nyårstal för att fler ryska angrepp mot…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Frederiksen: Russia will attack Europe again",
+          "summary": "Danish Prime Minister Mette Frederiksen warns in her New Year's speech that more Russian attacks against..."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-01T19:00:56+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f6a10d73365c",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/frederiksen-ryssland-kommer-angripa-europa-igen",
+          "published_at": "2027-01-01T20:36:30+01:00",
+          "sv": {
+            "title": "Frederiksen: Ryssland kommer angripa Europa igen"
+          },
+          "en": {
+            "title": "Frederiksen: Russia will attack Europe again"
+          }
+        },
+        {
+          "id": "d6d37769c347",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2d59e3cc-4119-4d71-b186-55f841435b44",
+          "published_at": "2027-01-01T19:16:25+01:00",
+          "sv": {
+            "title": "Frederiksen: Ryssland kommer angripa Europa igen"
+          },
+          "en": {
+            "title": "Frederiksen: Russia will attack Europe again"
+          }
+        },
+        {
+          "id": "e7b0bbf38b1c",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/vkO4ap/frederiksen-ryssland-kommer-angripa-europa-igen",
+          "published_at": "2027-01-01T18:46:37+01:00",
+          "sv": {
+            "title": "Frederiksen: Ryssland kommer angripa Europa igen"
+          },
+          "en": {
+            "title": "Frederiksen: Russia will attack Europe again"
+          }
+        }
+      ]
+    },
+    {
       "id": "bbe913e1c40b",
       "source_count": 3,
       "sources": [
@@ -1678,69 +1754,6 @@
           },
           "en": {
             "title": "Pokémon league on the run – suspected of million-kronor theft"
-          }
-        }
-      ]
-    },
-    {
-      "id": "e7b0bbf38b1c",
-      "source_count": 2,
-      "sources": [
-        "aftonbladet",
-        "expressen"
-      ],
-      "first_published_at": "2027-01-01T18:46:37+01:00",
-      "last_published_at": "2027-01-01T19:16:25+01:00",
-      "lead": {
-        "id": "e7b0bbf38b1c",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/vkO4ap/frederiksen-ryssland-kommer-angripa-europa-igen",
-        "guid": "https://www.aftonbladet.se/nyheter/a/vkO4ap/frederiksen-ryssland-kommer-angripa-europa-igen?utm_medium=rss",
-        "published_at": "2027-01-01T18:46:37+01:00",
-        "fetched_at": "2027-01-01T19:00:49+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/4288a58d-12dc-385a-8c0a-72089461ab3c?format=auto&s=be471f184002748ed7e7a5b124f930907e3e124f&w=1000",
-        "sv": {
-          "title": "Frederiksen: Ryssland kommer angripa Europa igen",
-          "summary": "Danmarks statsminister Mette Frederiksen varnar i sitt nyårstal för att fler ryska angrepp mot…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Frederiksen: Russia will attack Europe again",
-          "summary": "Danish Prime Minister Mette Frederiksen warns in her New Year's speech that more Russian attacks against..."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-01T19:00:56+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "d6d37769c347",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=2d59e3cc-4119-4d71-b186-55f841435b44",
-          "published_at": "2027-01-01T19:16:25+01:00",
-          "sv": {
-            "title": "Frederiksen: Ryssland kommer angripa Europa igen"
-          },
-          "en": {
-            "title": "Frederiksen: Russia will attack Europe again"
-          }
-        },
-        {
-          "id": "e7b0bbf38b1c",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/vkO4ap/frederiksen-ryssland-kommer-angripa-europa-igen",
-          "published_at": "2027-01-01T18:46:37+01:00",
-          "sv": {
-            "title": "Frederiksen: Ryssland kommer angripa Europa igen"
-          },
-          "en": {
-            "title": "Frederiksen: Russia will attack Europe again"
           }
         }
       ]
