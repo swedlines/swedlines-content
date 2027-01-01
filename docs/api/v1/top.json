@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T06:01:05+01:00",
-  "count": 16,
+  "generated_at": "2027-01-01T06:15:52+01:00",
+  "count": 17,
   "stories": [
     {
       "id": "cd65707ec1c5",
@@ -363,6 +363,81 @@
           },
           "en": {
             "title": "Child killed in Russian drone attack – despite ceasefire"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6b92a307bf30",
+      "source_count": 3,
+      "sources": [
+        "aftonbladet",
+        "svt",
+        "sr"
+      ],
+      "first_published_at": "2027-01-01T04:59:48+01:00",
+      "last_published_at": "2027-01-01T06:08:00+01:00",
+      "lead": {
+        "id": "6b92a307bf30",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/R1yJrW/flera-skadade-i-explosion-vid-nyarsfirande",
+        "guid": "https://www.aftonbladet.se/nyheter/a/R1yJrW/flera-skadade-i-explosion-vid-nyarsfirande?utm_medium=rss",
+        "published_at": "2027-01-01T04:59:48+01:00",
+        "fetched_at": "2027-01-01T05:00:49+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Flera skadade i explosion vid nyårsfirande",
+          "summary": "20 personer har skadats, varav sex allvarligt, i en explosion vid en nyårsbrasa i Frankrike.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Several injured in explosion at New Year's celebration",
+          "summary": "20 people have been injured, six of them seriously, in an explosion at a New Year's bonfire in France."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-01T05:00:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "546e1508d437",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9374209",
+          "published_at": "2027-01-01T06:08:00+01:00",
+          "sv": {
+            "title": "20 skadade i Frankrike efter explosion vid nyårsbrasa"
+          },
+          "en": {
+            "title": "20 injured in France after explosion at New Year's bonfire"
+          }
+        },
+        {
+          "id": "f65cdf34e0ff",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/utrikes/flera-skadade-i-explosion-vid-nyarsfirande-i-frankrike",
+          "published_at": "2027-01-01T05:29:44+01:00",
+          "sv": {
+            "title": "Flera skadade i explosion vid nyårsfirande i Frankrike"
+          },
+          "en": {
+            "title": "Several injured in explosion at New Year's celebration in France"
+          }
+        },
+        {
+          "id": "6b92a307bf30",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/R1yJrW/flera-skadade-i-explosion-vid-nyarsfirande",
+          "published_at": "2027-01-01T04:59:48+01:00",
+          "sv": {
+            "title": "Flera skadade i explosion vid nyårsfirande"
+          },
+          "en": {
+            "title": "Several injured in explosion at New Year's celebration"
           }
         }
       ]
@@ -858,63 +933,64 @@
       ]
     },
     {
-      "id": "6b92a307bf30",
+      "id": "b0f83396a66b",
       "source_count": 2,
       "sources": [
         "aftonbladet",
-        "svt"
+        "svd"
       ],
-      "first_published_at": "2027-01-01T04:59:48+01:00",
-      "last_published_at": "2027-01-01T05:29:44+01:00",
+      "first_published_at": "2027-01-01T06:00:11+01:00",
+      "last_published_at": "2027-01-01T06:00:12+01:00",
       "lead": {
-        "id": "6b92a307bf30",
+        "id": "b0f83396a66b",
         "schema_version": 1,
         "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/R1yJrW/flera-skadade-i-explosion-vid-nyarsfirande",
-        "guid": "https://www.aftonbladet.se/nyheter/a/R1yJrW/flera-skadade-i-explosion-vid-nyarsfirande?utm_medium=rss",
-        "published_at": "2027-01-01T04:59:48+01:00",
-        "fetched_at": "2027-01-01T05:00:49+01:00",
+        "url": "https://www.aftonbladet.se/nyheter/a/pMpoB1/supervalaret-2027-de-avgor-europas-framtid",
+        "guid": "https://www.aftonbladet.se/nyheter/a/pMpoB1/supervalaret-2027-de-avgor-europas-framtid?utm_medium=rss",
+        "published_at": "2027-01-01T06:00:11+01:00",
+        "fetched_at": "2027-01-01T06:00:54+01:00",
         "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/deb0d754-817e-3956-8ef6-3e82eba8123a?format=auto&s=7ceefc1897481b1ac2f27a2489b8bc6052119841&w=1000",
         "sv": {
-          "title": "Flera skadade i explosion vid nyårsfirande",
-          "summary": "20 personer har skadats, varav sex allvarligt, i en explosion vid en nyårsbrasa i Frankrike.",
+          "title": "Supervalåret 2027 – de avgör Europas framtid",
+          "summary": "2027 kan bli ytterkanternas stora år i den europeiska politiken, när mittenpartierna får allt…",
           "summary_origin": "feed"
         },
         "en": {
-          "title": "Several injured in explosion at New Year's celebration",
-          "summary": "20 people have been injured, six of them seriously, in an explosion at a New Year's bonfire in France."
+          "title": "Super-election year 2027 – they will decide Europe's future",
+          "summary": "2027 could become a big year for the political fringes in European politics, as the centre parties gain more and more…"
         },
         "translation": {
           "status": "done",
           "provider": "anthropic",
           "model": "claude-haiku-5-5",
           "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-01T05:00:55+01:00"
+          "translated_at": "2027-01-01T06:01:03+01:00"
         }
       },
       "items": [
         {
-          "id": "f65cdf34e0ff",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/utrikes/flera-skadade-i-explosion-vid-nyarsfirande-i-frankrike",
-          "published_at": "2027-01-01T05:29:44+01:00",
+          "id": "0c7136754c7e",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Xo6vMo/supervalaret-2027-de-avgor-europas-framtid",
+          "published_at": "2027-01-01T06:00:12+01:00",
           "sv": {
-            "title": "Flera skadade i explosion vid nyårsfirande i Frankrike"
+            "title": "Supervalåret 2027 – de avgör Europas framtid"
           },
           "en": {
-            "title": "Several injured in explosion at New Year's celebration in France"
+            "title": "Super election year 2027 – they will decide Europe's future"
           }
         },
         {
-          "id": "6b92a307bf30",
+          "id": "b0f83396a66b",
           "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/R1yJrW/flera-skadade-i-explosion-vid-nyarsfirande",
-          "published_at": "2027-01-01T04:59:48+01:00",
+          "url": "https://www.aftonbladet.se/nyheter/a/pMpoB1/supervalaret-2027-de-avgor-europas-framtid",
+          "published_at": "2027-01-01T06:00:11+01:00",
           "sv": {
-            "title": "Flera skadade i explosion vid nyårsfirande"
+            "title": "Supervalåret 2027 – de avgör Europas framtid"
           },
           "en": {
-            "title": "Several injured in explosion at New Year's celebration"
+            "title": "Super-election year 2027 – they will decide Europe's future"
           }
         }
       ]
