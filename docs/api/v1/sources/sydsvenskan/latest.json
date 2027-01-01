@@ -1,7 +1,34 @@
 {
-  "generated_at": "2027-01-01T07:01:11+01:00",
+  "generated_at": "2027-01-01T07:31:13+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9f9a242261cf",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/familj/dodsfall/la-bamba-stjarna-dod",
+      "guid": "9aef7ec6-ce32-4d02-8f96-2d7ec04b3c04",
+      "published_at": "2027-01-01T07:26:18+01:00",
+      "fetched_at": "2027-01-01T07:31:08+01:00",
+      "category": "culture",
+      "image_url": "https://static.bonniernews.se/ba/46ed4cb3-ca4e-48dd-a408-4083f0857172.jpg?width=600",
+      "sv": {
+        "title": "”La Bamba”-stjärna död",
+        "summary": "Musikern Louie Pérez har avlidit 73 år gammal, skriver Variety.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "\"La Bamba\" star dead",
+        "summary": "Musician Louie Pérez has died at the age of 73, Variety reports."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T07:31:11+01:00"
+      }
+    },
     {
       "id": "53e573ac6f32",
       "schema_version": 1,
@@ -5199,33 +5226,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T14:01:05+01:00"
-      }
-    },
-    {
-      "id": "b752a2998c48",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/varlden/professor-usa-s-attack-utan-tvekan-olaglig",
-      "guid": "9fb0a56d-0b4b-47f5-93e0-8cc1b6f84c0a",
-      "published_at": "2026-12-28T13:34:23+01:00",
-      "fetched_at": "2026-12-28T13:45:41+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/a92bada2-997d-440c-8270-4ad171a92363.jpeg?width=600",
-      "sv": {
-        "title": "Lundaprofessor: ”USA:s attack utan tvekan olaglig”",
-        "summary": "Donald Trumps attack mot Kuba är utan tvekan ett brott mot folkrätten. Det säger Valentin Jeutner, professor i internationell rätt vid Lunds universitet.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Lund professor: \"USA's attack is undoubtedly illegal\"",
-        "summary": "Donald Trump's attack on Cuba is undoubtedly a violation of international law. So says Valentin Jeutner, professor of international law at Lund University."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T13:45:45+01:00"
       }
     }
   ]
