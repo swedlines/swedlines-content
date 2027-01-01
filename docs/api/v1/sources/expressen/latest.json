@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T23:01:00+01:00",
+  "generated_at": "2027-01-01T23:30:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a7a2b967f7a9",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/explosioner-i-iran",
+      "guid": "https://www.expressen.se/nyheter/varlden/explosioner-i-iran/",
+      "published_at": "2027-01-01T23:22:51+01:00",
+      "fetched_at": "2027-01-01T23:30:42+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Explosioner i Iran",
+        "summary": "Flera explosioner ska ha hörts i staden Mashhad i nordöstra Iran. Iranska statliga nyhetsbyrån Fars uppger att omständigheterna kring smällarna är oklara i nuläget, skriver Times of Israel.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Explosions in Iran",
+        "summary": "Several explosions are reported to have been heard in the city of Mashhad in north-eastern Iran. Iran's state news agency Fars says the circumstances behind the blasts are unclear at present, writes Times of Israel."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T23:30:46+01:00"
+      }
+    },
     {
       "id": "bfaf09720c6d",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T12:45:46+01:00"
-      }
-    },
-    {
-      "id": "bde5d935f783",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/skot-mot-bostad-och-fraktade-bomb-18-aring-doms",
-      "guid": "https://www.expressen.se/nyheter/sverige/skot-mot-bostad-och-fraktade-bomb-18-aring-doms/",
-      "published_at": "2026-12-29T12:18:27+01:00",
-      "fetched_at": "2026-12-29T12:30:50+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Sköt mot bostad och fraktade bomb – 18-åring döms",
-        "summary": "En 18-årig man döms till fängelse i 16 år för att ha skjutit mot en familjs bostad. Han döms även för att ha fraktat en bomb i Stockholms kollektivtrafik.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Shot at home and transported bomb – 18-year-old sentenced",
-        "summary": "An 18-year-old man is sentenced to 16 years in prison for shooting at a family's home. He is also convicted of transporting a bomb on Stockholm's public transport."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T12:31:04+01:00"
       }
     }
   ]

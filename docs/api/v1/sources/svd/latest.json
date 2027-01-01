@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T22:45:48+01:00",
+  "generated_at": "2027-01-01T23:30:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "66988cc98a07",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/2v3RBv/explosioner-i-iran",
+      "guid": "https://www.svd.se/a/2v3RBv/explosioner-i-iran?utm_medium=rss",
+      "published_at": "2027-01-01T23:22:45+01:00",
+      "fetched_at": "2027-01-01T23:30:41+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Explosioner i Iran",
+        "summary": "Explosioner hörs i Mashhad i nordöstra Iran, rapporterar statskontrollerade nyhetsbyrån Mehr.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Explosions in Iran",
+        "summary": "Explosions are heard in Mashhad in north-eastern Iran, reports the state-controlled news agency Mehr."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T23:30:46+01:00"
+      }
+    },
     {
       "id": "2a0130b86c95",
       "schema_version": 1,
@@ -5242,32 +5268,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T18:01:04+01:00"
-      }
-    },
-    {
-      "id": "9a6d0054270c",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/kM3opa/forsiktig-uppgang-pa-stockholmsborsen",
-      "guid": "https://www.svd.se/a/kM3opa/forsiktig-uppgang-pa-stockholmsborsen?utm_medium=rss",
-      "published_at": "2026-12-28T17:40:49+01:00",
-      "fetched_at": "2026-12-28T17:45:37+01:00",
-      "category": "economy",
-      "sv": {
-        "title": "Försiktig uppgång på Stockholmsbörsen",
-        "summary": "Stockholmsbörsen inledde handelsveckan svagt upp. Börsens breda OMXS-index steg 0,3 procent.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Stockholm stock exchange cautiously rises",
-        "summary": "The Stockholm stock exchange started the trading week slightly higher. The broad OMXS index rose 0.3 percent."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T17:45:45+01:00"
       }
     }
   ]
