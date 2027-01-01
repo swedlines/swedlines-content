@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:30:47+01:00",
-  "count": 21,
+  "generated_at": "2027-01-01T02:01:30+01:00",
+  "count": 22,
   "stories": [
     {
       "id": "cd65707ec1c5",
@@ -338,6 +338,93 @@
           },
           "en": {
             "title": "Child killed in Russian drone attack – despite ceasefire"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0e13090332ee",
+      "source_count": 3,
+      "sources": [
+        "expressen",
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2026-12-31T20:38:53+01:00",
+      "last_published_at": "2027-01-01T01:47:04+01:00",
+      "lead": {
+        "id": "0e13090332ee",
+        "schema_version": 1,
+        "source": "expressen",
+        "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
+        "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
+        "published_at": "2026-12-31T20:38:53+01:00",
+        "fetched_at": "2026-12-31T20:45:42+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Polisbil beskjuten med raketer",
+          "summary": "Insats i Lund",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Police car hit by rockets",
+          "summary": "Operation in Lund"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T20:45:49+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "cab3da7597b0",
+          "source": "svd",
+          "url": "https://www.svd.se/a/7P5Env/raketer-riktades-mot-polis",
+          "published_at": "2027-01-01T01:47:04+01:00",
+          "sv": {
+            "title": "Raketer riktades mot polis"
+          },
+          "en": {
+            "title": "Rockets fired at police"
+          }
+        },
+        {
+          "id": "7f8dd20a2459",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/8PBrlA/raketer-riktades-mot-polis",
+          "published_at": "2027-01-01T01:47:03+01:00",
+          "sv": {
+            "title": "Raketer riktades mot polis"
+          },
+          "en": {
+            "title": "Rockets fired at police"
+          }
+        },
+        {
+          "id": "44826fcc8af4",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/sverige/flera-brott-med-raketer-synnerligen-allvarligt",
+          "published_at": "2026-12-31T22:28:27+01:00",
+          "sv": {
+            "title": "Flera brott med raketer: ”Synnerligen allvarligt”"
+          },
+          "en": {
+            "title": "Several crimes involving rockets: \"Extremely serious\""
+          }
+        },
+        {
+          "id": "0e13090332ee",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=b4a9846d-0dfa-416c-bb78-930e1e9ac83b",
+          "published_at": "2026-12-31T20:38:53+01:00",
+          "sv": {
+            "title": "Polisbil beskjuten med raketer"
+          },
+          "en": {
+            "title": "Police car hit by rockets"
           }
         }
       ]
