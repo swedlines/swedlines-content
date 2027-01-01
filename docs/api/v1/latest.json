@@ -1,7 +1,34 @@
 {
-  "generated_at": "2027-01-01T03:00:57+01:00",
+  "generated_at": "2027-01-01T03:15:43+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "166f49e49770",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/WmqQOk/taiwan-starka-relationer-med-usa",
+      "guid": "https://www.aftonbladet.se/nyheter/a/WmqQOk/taiwan-starka-relationer-med-usa?utm_medium=rss",
+      "published_at": "2027-01-01T03:07:38+01:00",
+      "fetched_at": "2027-01-01T03:15:37+01:00",
+      "category": "world",
+      "image_url": "https://akamai.vgc.no/v2/images/e68fc294-355e-3d48-88bc-402bb7ec235a?format=auto&s=8126abf925e8fa7a9f8ece90b611fcf2e30a81d6&w=1000",
+      "sv": {
+        "title": "Taiwan: ”Starka” relationer med USA",
+        "summary": "Taiwans ledare Lai Ching-Te uppger i sitt nyårstal att relationerna med USA fortsatt är ”starka och…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Taiwan: “Strong” relations with the US",
+        "summary": "In his New Year's address, Taiwan's leader Lai Ching-te says relations with the US remain “strong and…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T03:15:41+01:00"
+      }
+    },
     {
       "id": "4f5b48df4754",
       "schema_version": 1,
@@ -5406,33 +5433,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-31T11:30:52+01:00"
-      }
-    },
-    {
-      "id": "ed5d630aeb63",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/malmo/sa-blir-vadret-vid-tolvslaget-i-malmo-och-lund",
-      "guid": "c387c754-9717-4ef7-85d9-9a3c1d78db8d",
-      "published_at": "2026-12-31T11:09:43+01:00",
-      "fetched_at": "2026-12-31T11:15:42+01:00",
-      "category": "weather",
-      "image_url": "https://static.bonniernews.se/ba/eb31f28a-64ff-4d3e-a363-255f9e7d7419.jpeg?width=600",
-      "sv": {
-        "title": "Så blir vädret vid tolvslaget i Malmö och Lund",
-        "summary": "Ett lättare regnstänk i Lund. I Malmö blir det uppehåll. Men ingen av städerna får klart raketväder vid tolvslaget till 2027.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "This is the weather at midnight in Malmö and Lund",
-        "summary": "A light drizzle in Lund. Malmö will be dry. But neither city gets clear fireworks weather at midnight into 2027."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-31T11:15:45+01:00"
       }
     }
   ]
