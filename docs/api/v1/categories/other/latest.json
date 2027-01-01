@@ -1,7 +1,36 @@
 {
-  "generated_at": "2027-01-01T11:15:50+01:00",
+  "generated_at": "2027-01-01T11:30:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7c569f6ffc6a",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4rQtHKX3ovrPHzUoezbTvZ/fem-positiva-nyheter-fran-aret-som-gatt",
+      "guid": "4rQtHKX3ovrPHzUoezbTvZ",
+      "published_at": "2027-01-01T11:24:41+01:00",
+      "fetched_at": "2027-01-01T11:30:42+01:00",
+      "category": "other",
+      "feed_categories": [
+        "Nyhetsmorgon"
+      ],
+      "sv": {
+        "title": "Fem positiva nyheter från året som gått",
+        "summary": "Året som gått har präglats av flera stora händelser i vår omvärld och det kan kännas som att det är mest hemska saker som präglar nyhetsflödet. Men det finns såklart även positiva nyheter och händelser.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Five positive news stories from the past year",
+        "summary": "The past year has been marked by several major events in the world around us, and it can feel as if mostly terrible things define the news flow. But there are of course also positive news stories and events."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T11:30:47+01:00"
+      }
+    },
     {
       "id": "128d4a703678",
       "schema_version": 1,
@@ -5591,33 +5620,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-23T20:15:42+01:00"
-      }
-    },
-    {
-      "id": "873647d41dd6",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/JnE2jj/alexandra-karlsson-ar-det-dags-att-sluta-handla-online-efter-hackerattackerna",
-      "guid": "https://www.svd.se/a/JnE2jj/alexandra-karlsson-ar-det-dags-att-sluta-handla-online-efter-hackerattackerna?utm_medium=rss",
-      "published_at": "2026-12-23T17:00:19+01:00",
-      "fetched_at": "2026-12-23T17:01:00+01:00",
-      "category": "other",
-      "image_url": "https://akamai.vgc.no/v2/images/f5aafa92-0ea9-315b-a81a-a5e8974250ca?format=auto&s=ce0aab98873a31f68f1608ad64cd99617aee9af5&w=1000",
-      "sv": {
-        "title": "Då inser jag: det är en omöjlig uppgift",
-        "summary": "Den senaste vågen av hackerattacker ger mig panik. Går det ens att handla online längre?",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Then I realise: it is an impossible task",
-        "summary": "The latest wave of hacker attacks scares me. Is it even possible to shop online anymore?"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-23T17:01:09+01:00"
       }
     }
   ]

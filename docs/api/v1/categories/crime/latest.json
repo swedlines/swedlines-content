@@ -1,7 +1,41 @@
 {
-  "generated_at": "2027-01-01T09:45:43+01:00",
+  "generated_at": "2027-01-01T11:30:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a70b13ed9280",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/krim/forgoring-och-sjalvtakt-brott-du-inte-visste-fanns.edcaf9f5-a4d8-56ba-bf32-83484c772a0c",
+      "guid": "edcaf9f5-a4d8-56ba-bf32-83484c772a0c",
+      "published_at": "2027-01-01T11:15:55+01:00",
+      "fetched_at": "2027-01-01T11:30:43+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Krim",
+        "Tagg: Brottet",
+        "Tagg: Göteborgs Universitet",
+        "Tagg: Lagstiftning",
+        "Tagg: Språk"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/5217989d-e60e-35fa-b225-f0eb5fc5bbdf",
+      "sv": {
+        "title": "Lista: Brott du inte visste fanns",
+        "summary": "Lista: Ovanliga rubriceringar • Expert: ”Finns åtskilliga brott som ingen dömts för”.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "List: Crimes you didn't know existed",
+        "summary": "List: Unusual classifications • Expert: \"There are countless crimes that no one has been convicted for\"."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T11:30:47+01:00"
+      }
+    },
     {
       "id": "de9ca49b929b",
       "schema_version": 1,
@@ -5364,33 +5398,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T07:15:56+01:00"
-      }
-    },
-    {
-      "id": "d2a1515b1d82",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Ebw82o/misstankta-tonaringarna-erbjods-en-kvarts-miljon-for-dubbelmordet",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Ebw82o/misstankta-tonaringarna-erbjods-en-kvarts-miljon-for-dubbelmordet?utm_medium=rss",
-      "published_at": "2026-12-29T06:43:53+01:00",
-      "fetched_at": "2026-12-29T06:45:48+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/c3c0087e-73bf-3f9c-a1b0-d5daec850831?format=auto&s=3c9c3f9d08653e675e4419dbf9f57f2a14d44154&w=1000",
-      "sv": {
-        "title": "Uppgift: Erbjöds en kvarts miljon för mordet",
-        "summary": "Kontakt med Foxtrot-nätverket",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Tip: Offered a quarter million to commit the murder",
-        "summary": "Contact with the Foxtrot network"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T06:45:56+01:00"
       }
     }
   ]
