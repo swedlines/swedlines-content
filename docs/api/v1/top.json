@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:01:02+01:00",
+  "generated_at": "2027-01-01T13:31:01+01:00",
   "count": 22,
   "stories": [
     {
@@ -845,6 +845,90 @@
       ]
     },
     {
+      "id": "ae10d36f6e5c",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "sydsvenskan",
+        "dn"
+      ],
+      "first_published_at": "2027-01-01T11:39:29+01:00",
+      "last_published_at": "2027-01-01T13:22:16+01:00",
+      "lead": {
+        "id": "ae10d36f6e5c",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81758",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81758&utm_medium=rss",
+        "published_at": "2027-01-01T11:39:29+01:00",
+        "fetched_at": "2027-01-01T11:45:43+01:00",
+        "category": "sports",
+        "sv": {
+          "title": "Maja Dahlqvist skrällseger i Tour de ski"
+        },
+        "en": {
+          "title": "Maja Dahlqvist upset win in Tour de Ski"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-01T11:45:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "5da724e57a3d",
+          "source": "svd",
+          "url": "https://www.svd.se/a/53nPQW/dahlqvist-knacker-svahn-i-vaderkaoset-forvanad",
+          "published_at": "2027-01-01T13:22:16+01:00",
+          "sv": {
+            "title": "”Jag är väldigt förvånad att jag vann”"
+          },
+          "en": {
+            "title": "\"I'm very surprised that I won\""
+          }
+        },
+        {
+          "id": "12b5b644f9b2",
+          "source": "dn",
+          "url": "https://www.dn.se/sport/dahlqvist-knacker-svahn-i-vaderkaoset-forvanad",
+          "published_at": "2027-01-01T13:18:58+01:00",
+          "sv": {
+            "title": "Dahlqvist knäcker Svahn i väderkaoset: ”Förvånad”"
+          },
+          "en": {
+            "title": "Dahlqvist beats Svahn in the weather chaos: \"Surprised\""
+          }
+        },
+        {
+          "id": "7f008113c44c",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/sport/dahlqvist-vinner-sprinten-i-vaderkaoset",
+          "published_at": "2027-01-01T11:45:03+01:00",
+          "sv": {
+            "title": "Dahlqvist vinner sprinten i väderkaoset: ”Förvånad”"
+          },
+          "en": {
+            "title": "Dahlqvist wins sprint in weather chaos: \"Surprised\""
+          }
+        },
+        {
+          "id": "ae10d36f6e5c",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81758",
+          "published_at": "2027-01-01T11:39:29+01:00",
+          "sv": {
+            "title": "Maja Dahlqvist skrällseger i Tour de ski"
+          },
+          "en": {
+            "title": "Maja Dahlqvist upset win in Tour de Ski"
+          }
+        }
+      ]
+    },
+    {
       "id": "6b92a307bf30",
       "source_count": 3,
       "sources": [
@@ -1204,65 +1288,6 @@
           },
           "en": {
             "title": "Stubb on the Russian drone: Handled the Finnish way"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ae10d36f6e5c",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2027-01-01T11:39:29+01:00",
-      "last_published_at": "2027-01-01T11:45:03+01:00",
-      "lead": {
-        "id": "ae10d36f6e5c",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81758",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81758&utm_medium=rss",
-        "published_at": "2027-01-01T11:39:29+01:00",
-        "fetched_at": "2027-01-01T11:45:43+01:00",
-        "category": "sports",
-        "sv": {
-          "title": "Maja Dahlqvist skrällseger i Tour de ski"
-        },
-        "en": {
-          "title": "Maja Dahlqvist upset win in Tour de Ski"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-01T11:45:47+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "7f008113c44c",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/dahlqvist-vinner-sprinten-i-vaderkaoset",
-          "published_at": "2027-01-01T11:45:03+01:00",
-          "sv": {
-            "title": "Dahlqvist vinner sprinten i väderkaoset: ”Förvånad”"
-          },
-          "en": {
-            "title": "Dahlqvist wins sprint in weather chaos: \"Surprised\""
-          }
-        },
-        {
-          "id": "ae10d36f6e5c",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81758",
-          "published_at": "2027-01-01T11:39:29+01:00",
-          "sv": {
-            "title": "Maja Dahlqvist skrällseger i Tour de ski"
-          },
-          "en": {
-            "title": "Maja Dahlqvist upset win in Tour de Ski"
           }
         }
       ]
