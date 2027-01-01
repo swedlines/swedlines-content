@@ -1,7 +1,36 @@
 {
-  "generated_at": "2027-01-01T22:45:48+01:00",
+  "generated_at": "2027-01-02T00:30:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "2cdbd429131f",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
+      "guid": "tt-270101-iranoro1-3ab74cb7",
+      "published_at": "2027-01-01T23:22:42+01:00",
+      "fetched_at": "2027-01-02T00:30:45+01:00",
+      "category": "world",
+      "feed_categories": [
+        "Irankriget"
+      ],
+      "sv": {
+        "title": "Trump: USA har attackerat Iran",
+        "summary": "Explosioner har hörts i Irans huvudstad Teheran, rapporterar flera medier med reportrar på plats i staden. Enligt uppgifter till Axios har USA och Israel riktat attacker mot flera platser i Iran.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Trump: USA has attacked Iran",
+        "summary": "Explosions have been heard in Iran's capital, Tehran, media outlets report, with reporters on the ground in the city. According to Axios, the USA and Israel have launched strikes on several locations in Iran."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T00:30:48+01:00"
+      }
+    },
     {
       "id": "803d4b4650cb",
       "schema_version": 1,
@@ -5747,35 +5776,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T20:45:46+01:00"
-      }
-    },
-    {
-      "id": "a8cb40c3fd2d",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/mnJhL1sgzjekrRplfoHBm/maradonas-doed-hade-kunnat-undvikas-sex-doems-till-faengelse",
-      "guid": "mnJhL1sgzjekrRplfoHBm",
-      "published_at": "2026-12-22T19:34:09+01:00",
-      "fetched_at": "2026-12-22T20:01:04+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Efter fem"
-      ],
-      "sv": {
-        "title": "Maradonas död hade kunnat undvikas – sex döms till fängelse",
-        "summary": "Sex år efter Diego Maradonas död faller domen mot det medicinska team som ansvarade för hans vård under de sista dagarna i livet. Maradonas personliga läkare och neurokirurg Leopoldo Luque får det hårdaste straffet – tio års fängelse.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Maradona's death could have been avoided – six sentenced to prison",
-        "summary": "Six years after Diego Maradona's death, the verdict falls against the medical team responsible for his care in his final days of life. Maradona's personal doctor and neurosurgeon Leopoldo Luque receives the harshest sentence – ten years in prison."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T20:01:12+01:00"
       }
     }
   ]
