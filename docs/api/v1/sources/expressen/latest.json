@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T05:15:42+01:00",
+  "generated_at": "2027-01-01T05:31:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1d6f8327f115",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/kraftig-brand-i-radhuslanga-i-trollhattan-r6mgr",
+      "guid": "https://www.expressen.se/nyheter/sverige/kraftig-brand-i-radhuslanga-i-trollhattan-r6mgr/",
+      "published_at": "2027-01-01T05:19:16+01:00",
+      "fetched_at": "2027-01-01T05:30:52+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Kraftig brand i radhuslänga i Trollhättan",
+        "summary": "Under nyårsnatten har en kraftig brand brutit ut i en radhuslänga i Trollhättan. – Vi har fått utrymma människor, säger Ulrik Olsson på räddningstjänsten till TTELA.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Major fire in terraced houses in Trollhättan",
+        "summary": "On New Year's Eve a major fire broke out in a row of terraced houses in Trollhättan. – We have had to evacuate people, says Ulrik Olsson of the rescue service to TTELA."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T05:30:57+01:00"
+      }
+    },
     {
       "id": "e94b32fce0d9",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T16:30:58+01:00"
-      }
-    },
-    {
-      "id": "a8da47a2f3f3",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=32635029-2c42-4493-9156-d907aeb50ab9",
-      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=32635029-2c42-4493-9156-d907aeb50ab9",
-      "published_at": "2026-12-28T16:10:25+01:00",
-      "fetched_at": "2026-12-28T16:15:43+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Putin: Roboten i Finland var rysk",
-        "summary": "Bekräftar efter robotkaoset i Finland",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Putin: The drone in Finland was Russian",
-        "summary": "Confirms after the drone chaos in Finland"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T16:15:48+01:00"
       }
     }
   ]
