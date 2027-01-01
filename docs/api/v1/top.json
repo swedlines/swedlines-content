@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T09:01:02+01:00",
-  "count": 19,
+  "generated_at": "2027-01-01T09:15:48+01:00",
+  "count": 21,
   "stories": [
     {
       "id": "cd65707ec1c5",
@@ -617,6 +617,82 @@
       ]
     },
     {
+      "id": "60029bcc6b64",
+      "source_count": 3,
+      "sources": [
+        "dn",
+        "sr",
+        "expressen"
+      ],
+      "first_published_at": "2026-12-31T19:01:26+01:00",
+      "last_published_at": "2027-01-01T08:59:47+01:00",
+      "lead": {
+        "id": "60029bcc6b64",
+        "schema_version": 1,
+        "source": "dn",
+        "url": "https://www.dn.se/varlden/man-skot-ihjal-nioarig-flicka-misstanks-ha-hotat-familjen",
+        "guid": "https://www.dn.se/varlden/man-skot-ihjal-nioarig-flicka-misstanks-ha-hotat-familjen/",
+        "published_at": "2026-12-31T19:01:26+01:00",
+        "fetched_at": "2026-12-31T19:15:38+01:00",
+        "category": "crime",
+        "image_url": "https://static.bonniernews.se/ba/044dd6f2-7e00-49be-bed5-c0f5a1d8d8df.jpeg?io=1&width=1000",
+        "sv": {
+          "title": "Man sköt ihjäl nioårig flicka – misstänks ha hotat familjen",
+          "summary": "En man som redan misstänktes för att ha postat rasistiska hot mot romer i sociala medier – har gripits efter att en nioårig flicka skjutits till döds i sitt hem i Ungern. – Ett fruktansvärt brott som är omöjligt att förstå eller förklara, säger landets premiärminister Peter Magyar enligt Reuters.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Man shot dead nine-year-old girl – suspected of threatening family",
+          "summary": "A man who was already suspected of posting racist threats against Roma on social media has been arrested after a nine-year-old girl was shot dead in her home in Hungary. – A horrific crime that is impossible to understand or explain, says the country's prime minister Péter Magyar according to Reuters."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2026-12-31T19:15:47+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ec253ac9e9b9",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/nioarig-romersk-flicka-mordad-rasistiskt-motiv-utreds",
+          "published_at": "2027-01-01T08:59:47+01:00",
+          "sv": {
+            "title": "Nioårig romersk flicka mördad – rasistiskt motiv utreds"
+          },
+          "en": {
+            "title": "Nine-year-old Roma girl murdered – racist motive being investigated"
+          }
+        },
+        {
+          "id": "7e64c5dd7ccf",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9374186",
+          "published_at": "2026-12-31T23:35:00+01:00",
+          "sv": {
+            "title": "Nioårig romsk flicka skjuten till döds i Ungern"
+          },
+          "en": {
+            "title": "Nine-year-old Romani girl shot dead in Hungary"
+          }
+        },
+        {
+          "id": "60029bcc6b64",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/man-skot-ihjal-nioarig-flicka-misstanks-ha-hotat-familjen",
+          "published_at": "2026-12-31T19:01:26+01:00",
+          "sv": {
+            "title": "Man sköt ihjäl nioårig flicka – misstänks ha hotat familjen"
+          },
+          "en": {
+            "title": "Man shot dead nine-year-old girl – suspected of threatening family"
+          }
+        }
+      ]
+    },
+    {
       "id": "2f7d0c75c3e8",
       "source_count": 3,
       "sources": [
@@ -1008,6 +1084,132 @@
       ]
     },
     {
+      "id": "62a15851fd74",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "di"
+      ],
+      "first_published_at": "2027-01-01T00:05:09+01:00",
+      "last_published_at": "2027-01-01T09:11:34+01:00",
+      "lead": {
+        "id": "62a15851fd74",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/z0rvv4/trumps-biltullar-mot-kanada-hojs",
+        "guid": "https://www.svd.se/a/z0rvv4/trumps-biltullar-mot-kanada-hojs?utm_medium=rss",
+        "published_at": "2027-01-01T00:05:09+01:00",
+        "fetched_at": "2027-01-01T00:15:57+01:00",
+        "category": "economy",
+        "image_url": "https://akamai.vgc.no/v2/images/fc8a698d-0519-3fb9-a95a-9aca6c4f052f?format=auto&s=5ecc94d915fbbf1eb556c10191eff6b5dd6182ba&w=1000",
+        "sv": {
+          "title": "Trumps biltullar mot Kanada höjs",
+          "summary": "USA planerar att höja tullarna på bilar och bildelar från Kanada från 25 till 35 procent, enligt ett…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Trump's car tariffs on Canada to be raised",
+          "summary": "The US plans to raise tariffs on cars and car parts from Canada from 25 to 35 percent, according to a…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-01T00:16:02+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "d8acdc017567",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/trumps-biltullar-mot-kanada-hojs",
+          "published_at": "2027-01-01T09:11:34+01:00",
+          "sv": {
+            "title": "Trumps biltullar mot Kanada höjs"
+          },
+          "en": {
+            "title": "Trump's car tariffs on Canada to be raised"
+          }
+        },
+        {
+          "id": "62a15851fd74",
+          "source": "svd",
+          "url": "https://www.svd.se/a/z0rvv4/trumps-biltullar-mot-kanada-hojs",
+          "published_at": "2027-01-01T00:05:09+01:00",
+          "sv": {
+            "title": "Trumps biltullar mot Kanada höjs"
+          },
+          "en": {
+            "title": "Trump's car tariffs on Canada to be raised"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2fe985c50e03",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "di"
+      ],
+      "first_published_at": "2027-01-01T04:25:08+01:00",
+      "last_published_at": "2027-01-01T09:04:38+01:00",
+      "lead": {
+        "id": "2fe985c50e03",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/JnEVxJ/nya-attacker-mot-iran-inte-nara-forestaende",
+        "guid": "https://www.aftonbladet.se/nyheter/a/JnEVxJ/nya-attacker-mot-iran-inte-nara-forestaende?utm_medium=rss",
+        "published_at": "2027-01-01T04:25:08+01:00",
+        "fetched_at": "2027-01-01T04:30:48+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/4ad0a3ff-bb9c-3c87-b14b-eff0cd10b4dc?format=auto&s=da826672e6b8d95350f1ec353b9f7b8fb18616ac&w=1000",
+        "sv": {
+          "title": "Nya attacker mot Iran inte ”nära förestående”",
+          "summary": "Det är för närvarande inte nära förestående med nya amerikanska attacker mot Iran, uppger USA:s…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "New attacks on Iran not \"imminent\"",
+          "summary": "There are currently no imminent plans for new American attacks on Iran, according to the US…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-01T04:30:52+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "f9359fabc282",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/trump-nekar-till-nya-attackplaner-mot-iran",
+          "published_at": "2027-01-01T09:04:38+01:00",
+          "sv": {
+            "title": "Trump nekar till nya attackplaner mot Iran"
+          },
+          "en": {
+            "title": "Trump denies new attack plans against Iran"
+          }
+        },
+        {
+          "id": "2fe985c50e03",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/JnEVxJ/nya-attacker-mot-iran-inte-nara-forestaende",
+          "published_at": "2027-01-01T04:25:08+01:00",
+          "sv": {
+            "title": "Nya attacker mot Iran inte ”nära förestående”"
+          },
+          "en": {
+            "title": "New attacks on Iran not \"imminent\""
+          }
+        }
+      ]
+    },
+    {
       "id": "d34e3060c20a",
       "source_count": 2,
       "sources": [
@@ -1384,69 +1586,6 @@
           },
           "en": {
             "title": "Putin gives New Year speech"
-          }
-        }
-      ]
-    },
-    {
-      "id": "60029bcc6b64",
-      "source_count": 2,
-      "sources": [
-        "dn",
-        "sr"
-      ],
-      "first_published_at": "2026-12-31T19:01:26+01:00",
-      "last_published_at": "2026-12-31T23:35:00+01:00",
-      "lead": {
-        "id": "60029bcc6b64",
-        "schema_version": 1,
-        "source": "dn",
-        "url": "https://www.dn.se/varlden/man-skot-ihjal-nioarig-flicka-misstanks-ha-hotat-familjen",
-        "guid": "https://www.dn.se/varlden/man-skot-ihjal-nioarig-flicka-misstanks-ha-hotat-familjen/",
-        "published_at": "2026-12-31T19:01:26+01:00",
-        "fetched_at": "2026-12-31T19:15:38+01:00",
-        "category": "crime",
-        "image_url": "https://static.bonniernews.se/ba/044dd6f2-7e00-49be-bed5-c0f5a1d8d8df.jpeg?io=1&width=1000",
-        "sv": {
-          "title": "Man sköt ihjäl nioårig flicka – misstänks ha hotat familjen",
-          "summary": "En man som redan misstänktes för att ha postat rasistiska hot mot romer i sociala medier – har gripits efter att en nioårig flicka skjutits till döds i sitt hem i Ungern. – Ett fruktansvärt brott som är omöjligt att förstå eller förklara, säger landets premiärminister Peter Magyar enligt Reuters.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Man shot dead nine-year-old girl – suspected of threatening family",
-          "summary": "A man who was already suspected of posting racist threats against Roma on social media has been arrested after a nine-year-old girl was shot dead in her home in Hungary. – A horrific crime that is impossible to understand or explain, says the country's prime minister Péter Magyar according to Reuters."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2026-12-31T19:15:47+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "7e64c5dd7ccf",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9374186",
-          "published_at": "2026-12-31T23:35:00+01:00",
-          "sv": {
-            "title": "Nioårig romsk flicka skjuten till döds i Ungern"
-          },
-          "en": {
-            "title": "Nine-year-old Romani girl shot dead in Hungary"
-          }
-        },
-        {
-          "id": "60029bcc6b64",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/man-skot-ihjal-nioarig-flicka-misstanks-ha-hotat-familjen",
-          "published_at": "2026-12-31T19:01:26+01:00",
-          "sv": {
-            "title": "Man sköt ihjäl nioårig flicka – misstänks ha hotat familjen"
-          },
-          "en": {
-            "title": "Man shot dead nine-year-old girl – suspected of threatening family"
           }
         }
       ]
