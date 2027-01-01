@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T12:45:40+01:00",
+  "generated_at": "2027-01-01T15:30:50+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6778d0de0071",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9374037",
+      "guid": "rss:sr.se/article/9374037",
+      "published_at": "2027-01-01T15:14:00+01:00",
+      "fetched_at": "2027-01-01T15:30:41+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Pizzakrögaren om nyårsdagen: ”Brukar bli fest”",
+        "summary": "Nyårsdagen är den stora pizzadagen och kebabpizzan är en klar favorit. Under nyårsdagen går ofta pizzabagarnas ugnar varma, och så också på krögaren, kokboksförfattaren och pizzakonnäsören Oskar Montanos krogar.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "The pizza restaurateur on New Year's Day: \"It usually turns into a party\"",
+        "summary": "New Year's Day is the big pizza day and the kebab pizza is a clear favourite. On New Year's Day the pizzerias' ovens often run hot, and so do those at restaurateur, cookbook author and pizza connoisseur Oskar Montano's restaurants."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T15:30:48+01:00"
+      }
+    },
     {
       "id": "ad4d32437079",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T12:30:54+01:00"
-      }
-    },
-    {
-      "id": "03c434c68c0a",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9365416",
-      "guid": "rss:sr.se/article/9365416",
-      "published_at": "2026-12-24T10:06:00+01:00",
-      "fetched_at": "2026-12-24T10:15:41+01:00",
-      "category": "other",
-      "sv": {
-        "title": "NORAD följer tomtens färd – med hjälp av Rudolfs röda mule",
-        "summary": "NORAD följer för 71:a året i rad jultomtens resa runt jorden på julafton. Vanligtvis bevakar luftförsvaret flygplan och robotar, men nu riktas uppmärksamheten mot tomtens släde. Enligt NORAD kan både radar och satelliter användas för att följa tomtens färd.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "NORAD tracks Santa's journey – with help from Rudolph's red nose",
-        "summary": "NORAD is tracking Santa Claus's journey around the earth on Christmas Eve for the 71st year in a row. Normally the air defence monitors aircraft and missiles, but now attention is turned to Santa's sleigh. According to NORAD, both radar and satellites can be used to track Santa's journey."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T10:15:49+01:00"
       }
     }
   ]
