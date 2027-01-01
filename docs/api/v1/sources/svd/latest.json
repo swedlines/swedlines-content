@@ -1,7 +1,30 @@
 {
-  "generated_at": "2027-01-01T14:16:02+01:00",
+  "generated_at": "2027-01-01T14:45:47+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "acbe078be557",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81773",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81773&utm_medium=rss",
+      "published_at": "2027-01-01T14:37:59+01:00",
+      "fetched_at": "2027-01-01T14:45:36+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Man begärs häktad för politikerattack"
+      },
+      "en": {
+        "title": "Man requested remanded in custody over attack on politician"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T14:45:45+01:00"
+      }
+    },
     {
       "id": "659fbf6e4280",
       "schema_version": 1,
@@ -5258,33 +5281,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T12:16:07+01:00"
-      }
-    },
-    {
-      "id": "a7a1d4c65258",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/z0rKW4/expert-usa-s-attack-mot-kuba-kan-fa-konsekvenser-for-trumps-popularitet",
-      "guid": "https://www.svd.se/a/z0rKW4/expert-usa-s-attack-mot-kuba-kan-fa-konsekvenser-for-trumps-popularitet?utm_medium=rss",
-      "published_at": "2026-12-28T11:07:12+01:00",
-      "fetched_at": "2026-12-28T11:15:47+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/64a2d647-eceb-3259-b7d4-958adaf9b8ea?format=auto&s=27f89cb74f7a0bb18301bb140a7f5311ea53c428&w=1000",
-      "sv": {
-        "title": "”Kan få konsekvenser för Trumps popularitet”",
-        "summary": "USA:s attack mot Kuba var väntad – men tajmingen förvånar. USA-experten Jan Hallenberg ser Trumps…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "\"Could have consequences for Trump's popularity\"",
-        "summary": "The US attack on Cuba was expected – but the timing surprises. US expert Jan Hallenberg sees Trump's…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T11:15:54+01:00"
       }
     }
   ]
