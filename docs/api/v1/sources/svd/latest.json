@@ -1,7 +1,30 @@
 {
-  "generated_at": "2027-01-01T06:45:46+01:00",
+  "generated_at": "2027-01-01T07:01:11+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "6b3321132540",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81747",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81747&utm_medium=rss",
+      "published_at": "2027-01-01T06:54:15+01:00",
+      "fetched_at": "2027-01-01T07:00:55+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Polispatrull beskjuten av fyrverkerier"
+      },
+      "en": {
+        "title": "Police patrol shot at with fireworks"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T07:01:05+01:00"
+      }
+    },
     {
       "id": "54631a0b2fd1",
       "schema_version": 1,
@@ -5255,33 +5278,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-27T21:30:56+01:00"
-      }
-    },
-    {
-      "id": "ab445df9d70a",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/EbWM63/varfor-har-bostadspriserna-statt-still-i-uppsala",
-      "guid": "https://www.svd.se/a/EbWM63/varfor-har-bostadspriserna-statt-still-i-uppsala?utm_medium=rss",
-      "published_at": "2026-12-27T20:06:39+01:00",
-      "fetched_at": "2026-12-27T20:15:40+01:00",
-      "category": "economy",
-      "image_url": "https://akamai.vgc.no/v2/images/dc560dac-ea49-3a77-8fcd-a1ddb3d2b378?format=auto&s=2afe24b66682d543d9fe55fa16e978acfc3c3538&w=1000",
-      "sv": {
-        "title": "Varför står Uppsalas bostadspriser still?",
-        "summary": "Bostadsrättspriserna står still – trots tio år av tillväxt. Mysteriet i Uppsala är kanske snarare…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Why are Uppsala's housing prices standing still?",
-        "summary": "Prices for housing cooperative apartments are standing still – despite ten years of growth. The mystery in Uppsala is perhaps rather…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-27T20:15:48+01:00"
       }
     }
   ]
