@@ -1,7 +1,30 @@
 {
-  "generated_at": "2027-01-01T08:15:41+01:00",
+  "generated_at": "2027-01-01T08:30:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1c4f5d6edd25",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81750",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81750&utm_medium=rss",
+      "published_at": "2027-01-01T08:24:26+01:00",
+      "fetched_at": "2027-01-01T08:30:44+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Kvinna våldtagen utomhus"
+      },
+      "en": {
+        "title": "Woman raped outdoors"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T08:30:50+01:00"
+      }
+    },
     {
       "id": "a4131bf38bf7",
       "schema_version": 1,
@@ -5252,33 +5275,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T01:31:06+01:00"
-      }
-    },
-    {
-      "id": "2047f4556ae0",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wd8zOG/ryssland-misstanks-ha-mixtrat-med-flygs-gps",
-      "guid": "https://www.svd.se/a/wd8zOG/ryssland-misstanks-ha-mixtrat-med-flygs-gps?utm_medium=rss",
-      "published_at": "2026-12-27T21:32:36+01:00",
-      "fetched_at": "2026-12-27T21:45:40+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/8dbff9a1-9828-3213-81ff-ba60e76069fd?format=auto&s=f33b6b25416e8f9696d12d808c81595e7360fcd1&w=1000",
-      "sv": {
-        "title": "Ryssland misstänks ha hackat flygplans GPS",
-        "summary": "Ryssland misstänks ligga bakom omfattande GPS-störningar på brittiska passagerarflygplan.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Russia suspected of hacking aircraft GPS",
-        "summary": "Russia is suspected of being behind widespread GPS interference affecting British passenger aircraft."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-27T21:45:46+01:00"
       }
     }
   ]

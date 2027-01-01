@@ -1,7 +1,90 @@
 {
-  "generated_at": "2027-01-01T08:15:41+01:00",
+  "generated_at": "2027-01-01T08:30:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d4309ac7e480",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/stokig-nyarsnatt-i-goteborg-man-skot-i-luften-med-pistol.a89e4232-941a-5328-97cc-1ee7b63f723a",
+      "guid": "a89e4232-941a-5328-97cc-1ee7b63f723a",
+      "published_at": "2027-01-01T08:25:58+01:00",
+      "fetched_at": "2027-01-01T08:30:46+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Göteborg",
+        "Tagg: Göteborg",
+        "Tagg: Polisen",
+        "Tagg: Vapenbrott"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/eb515baa-d6e9-3b4a-a7e5-5b121bcc9538",
+      "sv": {
+        "title": "Stökig nyårsnatt i Göteborg – man sköt i luften med pistol",
+        "summary": "Polisen: ”Det har varit mycket att göra, helt klart”.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Chaotic New Year's Eve in Göteborg – man fired pistol into the air",
+        "summary": "Police: \"It has been a lot to deal with, that's for sure\"."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T08:30:50+01:00"
+      }
+    },
+    {
+      "id": "1c4f5d6edd25",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81750",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81750&utm_medium=rss",
+      "published_at": "2027-01-01T08:24:26+01:00",
+      "fetched_at": "2027-01-01T08:30:44+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Kvinna våldtagen utomhus"
+      },
+      "en": {
+        "title": "Woman raped outdoors"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T08:30:50+01:00"
+      }
+    },
+    {
+      "id": "d34e3060c20a",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/2v3LPr/kvinna-valdtagen-utomhus-ford-till-sjukhus",
+      "guid": "https://www.aftonbladet.se/nyheter/a/2v3LPr/kvinna-valdtagen-utomhus-ford-till-sjukhus?utm_medium=rss",
+      "published_at": "2027-01-01T08:22:28+01:00",
+      "fetched_at": "2027-01-01T08:30:45+01:00",
+      "category": "crime",
+      "image_url": "https://akamai.vgc.no/v2/images/9f1ec837-334b-384d-bd58-8441428aa83f?format=auto&s=eb93a54893868376f1d4f5798e1d98fd023c9a4b&w=1000",
+      "sv": {
+        "title": "Kvinna våldtagen utomhus – förd till sjukhus",
+        "summary": "En kvinna i 30-årsåldern har förts till sjukhus efter att ha blivit våldtagen utomhus i Karlstad…",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Woman raped outdoors – taken to hospital",
+        "summary": "A woman in her 30s has been taken to hospital after being raped outdoors in Karlstad…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T08:30:50+01:00"
+      }
+    },
     {
       "id": "22f8bbcc95ce",
       "schema_version": 1,
@@ -5319,94 +5402,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T21:30:55+01:00"
-      }
-    },
-    {
-      "id": "7c5a4d2942be",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/qORoeg/mordet-i-tallkrogen-polisen-visste-att-nagot-var-pa-gang",
-      "guid": "https://www.aftonbladet.se/nyheter/a/qORoeg/mordet-i-tallkrogen-polisen-visste-att-nagot-var-pa-gang?utm_medium=rss",
-      "published_at": "2026-12-28T20:44:19+01:00",
-      "fetched_at": "2026-12-28T20:45:54+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/4eccbee2-8fa0-3d58-900f-4fc79135d892?format=auto&s=4421795cf37bf0e2858761a00671f06294cc7da5&w=1000",
-      "sv": {
-        "title": "Uppgifter: Polisen visste att något var på gång",
-        "summary": "Polisen visste att något var på gång innan dubbelmordet i Tallkrogen, erfar Aftonbladet. Men inte när eller mot vem. Informationen ledde till att man hade utökad bevakning – men på fel adresser.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Reports: Police knew something was about to happen",
-        "summary": "Police knew something was about to happen before the double murder in Tallkrogen, Aftonbladet has learned. But not when or against whom. The information led to increased surveillance – but at the wrong addresses."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T20:46:00+01:00"
-      }
-    },
-    {
-      "id": "17685adf9743",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/en-avskedad-och-fyra-avstangda-i-hemtjansten-efter-misstankt-sexbrott",
-      "guid": "https://www.dn.se/sverige/en-avskedad-och-fyra-avstangda-i-hemtjansten-efter-misstankt-sexbrott/",
-      "published_at": "2026-12-28T20:26:38+01:00",
-      "fetched_at": "2026-12-28T20:30:48+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/aee7f13c-6331-44e5-a0f2-fbed9a417b37.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "En avskedad och fyra avstängda i hemtjänsten efter misstänkt sexbrott",
-        "summary": "En fast anställd har avskedats och fyra har stängts av från ett hemtjänstbolag i Kungsbacka. Den avskedade är anmäld för att ha tagit bilder eller en film av sexuell natur på en brukare och visat dem för kollegorna utan att de slagit larm.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "One dismissed and four suspended at home-care service after suspected sex crime",
-        "summary": "A permanent employee has been dismissed and four have been suspended from a home-care company in Kungsbacka. The dismissed employee is reported for allegedly taking images or a film of a sexual nature of a care recipient and showing them to colleagues without the colleagues raising the alarm."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T20:30:54+01:00"
-      }
-    },
-    {
-      "id": "7e4708bf1026",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/nyheter/gp-granskar/avslojar-rundade-regler-for-misstankta-mutaffaren.a763fbf6-1b26-5f10-b889-a15aca31974b",
-      "guid": "a763fbf6-1b26-5f10-b889-a15aca31974b",
-      "published_at": "2026-12-28T20:09:44+01:00",
-      "fetched_at": "2026-12-28T20:16:03+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "GP Granskar",
-        "Tagg: Kungälv",
-        "Tagg: GP Granskar",
-        "Tagg: Korruption",
-        "Tagg: Storgöteborg"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/677a5fae-092b-3f33-8e03-f08939448736",
-      "sv": {
-        "title": "Mejlen avslöjar: Så rundades reglerna i Kungälvs muthärva",
-        "summary": "Tidigare okända mejl kastar nytt ljus över den misstänkta muthärvan i Kungälv. GP kan avslöja hur regler sattes åt sidan i samband med markaffären.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Emails reveal: How rules were bent in the Kungälv bribery affair",
-        "summary": "Previously unknown emails shed new light on the suspected bribery affair in Kungälv. GP can reveal how rules were set aside in connection with the land deal."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T20:16:09+01:00"
       }
     }
   ]
