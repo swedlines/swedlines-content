@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-02T00:01:15+01:00",
+  "generated_at": "2027-01-02T00:45:43+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8c4cd40521af",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9374443",
+      "guid": "rss:sr.se/article/9374443",
+      "published_at": "2027-01-02T00:41:00+01:00",
+      "fetched_at": "2027-01-02T00:45:34+01:00",
+      "category": "world",
+      "sv": {
+        "title": "”Presidenten bekräftar att kriget är igång igen”",
+        "summary": "USA:s president Donald Trump bekräftar att USA återigen har anfallit Iran. Explosioner rapporteras på flera håll i landet. ”Det fanns tecken på att det rörde sig mot nya attacker”, säger vår USA-korrespondent Simon Isaksson. Hör Isaksson om vad vi vet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "”The president confirms the war is on again”",
+        "summary": "US President Donald Trump confirms that the US has again attacked Iran. Explosions are reported in several parts of the country. ”There were signs that it was moving toward new attacks”, says our US correspondent Simon Isaksson. Listen to Isaksson on what we know."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T00:45:40+01:00"
+      }
+    },
     {
       "id": "a92a4b56c3ee",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T18:45:44+01:00"
-      }
-    },
-    {
-      "id": "7a8a343e1bc2",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9365327",
-      "guid": "rss:sr.se/article/9365327",
-      "published_at": "2026-12-24T18:08:00+01:00",
-      "fetched_at": "2026-12-24T18:15:54+01:00",
-      "category": "culture",
-      "sv": {
-        "title": "Därför firas julen i januari i Ryssland och Egypten",
-        "summary": "I Sverige firas jul den 24 december, medan i Ryssland, Armenien och bland kristna i Egypten firas jul den 6 eller 7 januari. Traditionsexperten Mattias Axelsson förklarar att olika kalendrar ligger bakom skillnaden och att fram till 1753 firades jul även i Sverige i januari.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "This is why Christmas is celebrated in January in Russia and Egypt",
-        "summary": "In Sweden Christmas is celebrated on 24 December, while in Russia, Armenia and among Christians in Egypt it is celebrated on 6 or 7 January. Tradition expert Mattias Axelsson explains that different calendars account for the difference and that until 1753 Christmas was also celebrated in January in Sweden."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T18:16:00+01:00"
       }
     }
   ]

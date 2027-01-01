@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T00:15:35+01:00",
-  "count": 24,
+  "generated_at": "2027-01-02T00:45:43+01:00",
+  "count": 25,
   "stories": [
     {
       "id": "0e13090332ee",
@@ -1671,6 +1671,71 @@
           },
           "en": {
             "title": "Maja Dahlqvist upset win in Tour de Ski"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2cdbd429131f",
+      "source_count": 2,
+      "sources": [
+        "tv4",
+        "dn"
+      ],
+      "first_published_at": "2027-01-01T23:22:42+01:00",
+      "last_published_at": "2027-01-02T00:39:35+01:00",
+      "lead": {
+        "id": "2cdbd429131f",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
+        "guid": "tt-270101-iranoro1-3ab74cb7",
+        "published_at": "2027-01-01T23:22:42+01:00",
+        "fetched_at": "2027-01-02T00:30:45+01:00",
+        "category": "world",
+        "feed_categories": [
+          "Irankriget"
+        ],
+        "sv": {
+          "title": "Trump: USA har attackerat Iran",
+          "summary": "Explosioner har hörts i Irans huvudstad Teheran, rapporterar flera medier med reportrar på plats i staden. Enligt uppgifter till Axios har USA och Israel riktat attacker mot flera platser i Iran.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Trump: USA has attacked Iran",
+          "summary": "Explosions have been heard in Iran's capital, Tehran, media outlets report, with reporters on the ground in the city. According to Axios, the USA and Israel have launched strikes on several locations in Iran."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T00:30:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "7f2fbda40409",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/usa-och-israel-attackerar-mal-i-iran",
+          "published_at": "2027-01-02T00:39:35+01:00",
+          "sv": {
+            "title": "USA och Israel har attackerat mål i Iran"
+          },
+          "en": {
+            "title": "US and Israel have attacked targets in Iran"
+          }
+        },
+        {
+          "id": "2cdbd429131f",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
+          "published_at": "2027-01-01T23:22:42+01:00",
+          "sv": {
+            "title": "Trump: USA har attackerat Iran"
+          },
+          "en": {
+            "title": "Trump: USA has attacked Iran"
           }
         }
       ]
