@@ -1,7 +1,30 @@
 {
-  "generated_at": "2027-01-01T06:15:52+01:00",
+  "generated_at": "2027-01-01T06:31:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "179593f932fa",
+      "schema_version": 1,
+      "source": "svd",
+      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81744",
+      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81744&utm_medium=rss",
+      "published_at": "2027-01-01T06:25:34+01:00",
+      "fetched_at": "2027-01-01T06:30:49+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Kraftig brand i radhuslänga"
+      },
+      "en": {
+        "title": "Heavy fire in terraced house block"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T06:30:56+01:00"
+      }
+    },
     {
       "id": "e72b079b2c1a",
       "schema_version": 1,
@@ -27,6 +50,39 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2027-01-01T06:15:50+01:00"
+      }
+    },
+    {
+      "id": "89c6539c9fba",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/livsstil/amanda-var-trott-i-tio-ar-sa-fick-hon-hjalp-till-slut.f7bc4521-d7b0-530a-827e-300a0886c03a",
+      "guid": "f7bc4521-d7b0-530a-827e-300a0886c03a",
+      "published_at": "2027-01-01T06:05:41+01:00",
+      "fetched_at": "2027-01-01T06:30:51+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Livsstil",
+        "Tagg: Kost",
+        "Tagg: Medicin",
+        "Tagg: Utmattningssyndrom"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/b28d9192-83a2-3232-8dc7-6dbefcc8a6ca",
+      "sv": {
+        "title": "Amanda var trött i tio år – ignorerades av vården",
+        "summary": "Amanda Sandberg fick livet förstört av järnbrist, men ignorerades av vården.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Amanda was tired for ten years – ignored by health care",
+        "summary": "Amanda Sandberg had her life ruined by iron deficiency, but was ignored by health care."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T06:30:56+01:00"
       }
     },
     {
@@ -5395,55 +5451,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T11:01:04+01:00"
-      }
-    },
-    {
-      "id": "5629f5e8d0ef",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81530",
-      "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81530&utm_medium=rss",
-      "published_at": "2026-12-25T10:57:04+01:00",
-      "fetched_at": "2026-12-25T11:00:57+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Stor vattenläcka i Uppsala"
-      },
-      "en": {
-        "title": "Major water leak in Uppsala"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T11:01:04+01:00"
-      }
-    },
-    {
-      "id": "a9ab7dc5fba5",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/z0rje5/stor-vattenlacka-i-uppsala-tusentals-drabbade",
-      "guid": "https://www.aftonbladet.se/nyheter/a/z0rje5/stor-vattenlacka-i-uppsala-tusentals-drabbade?utm_medium=rss",
-      "published_at": "2026-12-25T10:25:21+01:00",
-      "fetched_at": "2026-12-25T10:30:51+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Stor vattenläcka i Uppsala – tusentals drabbade",
-        "summary": "En stor vattenläcka har drabbat Uppsala på juldagen efter att en vattenledning gått sönder.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Major water leak in Uppsala – thousands affected",
-        "summary": "A major water leak has hit Uppsala on Christmas Day after a water main broke."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T10:30:59+01:00"
       }
     }
   ]

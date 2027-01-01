@@ -1,7 +1,36 @@
 {
-  "generated_at": "2027-01-01T02:01:30+01:00",
+  "generated_at": "2027-01-01T06:31:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "396a4887984a",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/4mhPu414yW9zPMudMyeWRL/sa-var-nyarsnatten",
+      "guid": "4mhPu414yW9zPMudMyeWRL",
+      "published_at": "2027-01-01T06:17:51+01:00",
+      "fetched_at": "2027-01-01T06:30:50+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Inrikes"
+      ],
+      "sv": {
+        "title": "Så var nyårsnatten",
+        "summary": "Nyårsnatten var stökig på flera håll i landet. I Malmö har en man gripits misstänkt för våld mot tjänsteman efter att han skjutit raketer mot polisen, rapporterar Sydsvenskan. Även i Lund har raketer skjutits mot poliser i en polisbil, uppger polisen. Händelsen utreds som blåljussabotage.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "This is how New Year's Eve went",
+        "summary": "New Year's Eve was rowdy in several places across the country. In Malmö, a man has been arrested on suspicion of assaulting an official after he fired rockets at police, reports Sydsvenskan. In Lund, rockets have also been fired at police officers in a police car, the police say. The incident is being investigated as sabotage of emergency services."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T06:30:56+01:00"
+      }
+    },
     {
       "id": "6e528bc2b234",
       "schema_version": 1,
@@ -5393,33 +5422,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T09:15:48+01:00"
-      }
-    },
-    {
-      "id": "6ed43e0d2bb8",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/j3zevq/buss-attackerad-av-ursinnig-bilist-efter-mindre-kollision",
-      "guid": "https://www.aftonbladet.se/nyheter/a/j3zevq/buss-attackerad-av-ursinnig-bilist-efter-mindre-kollision?utm_medium=rss",
-      "published_at": "2026-12-28T18:02:35+01:00",
-      "fetched_at": "2026-12-28T18:15:41+01:00",
-      "category": "crime",
-      "image_url": "https://akamai.vgc.no/v2/images/3cbb9f70-3ba2-3d4d-bb04-787a86d13c83?format=auto&s=b48597d5059add4c8eeffc90f350ea40cdf85679&w=1000",
-      "sv": {
-        "title": "Man attackerade buss: ”Exploderade inom mig”",
-        "summary": "Bilistens vrede ✓ Chauffören till sjukhus",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Man attacked bus: \"Exploded inside me\"",
-        "summary": "Motorist's rage ✓ Driver taken to hospital"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T18:15:48+01:00"
       }
     }
   ]
