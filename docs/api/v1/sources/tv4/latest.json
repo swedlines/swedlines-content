@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:15:43+01:00",
+  "generated_at": "2027-01-01T16:31:00+01:00",
   "count": 200,
   "items": [
     {
@@ -29,6 +29,35 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2027-01-01T15:15:41+01:00"
+      }
+    },
+    {
+      "id": "7ddb2c094f7f",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/tt-270101-vader1-0577fadf/sno-och-ishalka-skapar-problem-i-trafiken",
+      "guid": "tt-270101-vader1-0577fadf",
+      "published_at": "2027-01-01T15:09:48+01:00",
+      "fetched_at": "2027-01-01T16:30:53+01:00",
+      "category": "weather",
+      "feed_categories": [
+        "Trafikverket"
+      ],
+      "sv": {
+        "title": "Varnar för snö och ishalka",
+        "summary": "SMHI har utfärdat en gul varning för snöfall i delar av Gästrikland, Svealand och norra Östergötland under fredagseftermiddagen. Enligt SMHI har det kommit upp till 13 centimeter snö.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Warns of snow and black ice",
+        "summary": "SMHI has issued a yellow warning for snowfall in parts of Gästrikland, Svealand and northern Östergötland during Friday afternoon. According to SMHI, up to 13 centimetres of snow has fallen."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T16:30:57+01:00"
       }
     },
     {
@@ -5744,35 +5773,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-22T13:01:18+01:00"
-      }
-    },
-    {
-      "id": "bacb836937ea",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/5wsULPCpkkVSEHlyKFZYyb/mattias-48-misshandlades-till-doeds-tva-maen-far-faengelse",
-      "guid": "5wsULPCpkkVSEHlyKFZYyb",
-      "published_at": "2026-12-22T12:23:08+01:00",
-      "fetched_at": "2026-12-22T12:30:57+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Mattias, 48, misshandlades till döds – två män får fängelse",
-        "summary": "Två män i 20-årsåldern döms till fängelse efter dödsmisshandeln av 48-årige Mattias i Karlstad i slutet av augusti. De döms för grov misshandel och vållande till annans död, efter att tidigare åtalats för dråp. – Det var ju inte menat riktigt att han skulle dö, sade en av männen i förhör.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Mattias, 48, beaten to death – two men sentenced to prison",
-        "summary": "Two men in their 20s are sentenced to prison for the fatal assault on 48-year-old Mattias in Karlstad at the end of August. They are convicted of aggravated assault and manslaughter through negligence (vållande till annans död), after previously being charged with manslaughter. – It was not really meant that he would die, one of the men said in an interrogation."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-22T12:31:03+01:00"
       }
     }
   ]

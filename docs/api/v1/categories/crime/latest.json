@@ -1,7 +1,38 @@
 {
-  "generated_at": "2027-01-01T16:15:42+01:00",
+  "generated_at": "2027-01-01T16:31:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "f09fbf55c8a7",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/krim/misstankt-mord-utanfor-vanersborg-man-anhallen.e64e3937-6d18-5cd4-b87f-9c11056169c8",
+      "guid": "e64e3937-6d18-5cd4-b87f-9c11056169c8",
+      "published_at": "2027-01-01T16:11:43+01:00",
+      "fetched_at": "2027-01-01T16:30:53+01:00",
+      "category": "crime",
+      "feed_categories": [
+        "Krim",
+        "Tagg: breaking-GP"
+      ],
+      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+      "sv": {
+        "title": "Misstänkt mord utanför Vänersborg",
+        "summary": "Man anhållen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Suspected murder outside Vänersborg",
+        "summary": "Man detained."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T16:30:57+01:00"
+      }
+    },
     {
       "id": "8d3fefb9f1d5",
       "schema_version": 1,
@@ -5368,33 +5399,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T09:01:03+01:00"
-      }
-    },
-    {
-      "id": "3e431f413051",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/sverige/tva-begars-haktade-efter-dubbelmordet-i-tallkrogen",
-      "guid": "4f2197dd-31f5-49e0-b05b-8c5f1b486b75",
-      "published_at": "2026-12-29T08:44:09+01:00",
-      "fetched_at": "2026-12-29T08:45:45+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/2b867115-4932-4391-b11b-5431fd2744ad.jpg?width=600",
-      "sv": {
-        "title": "Två begärs häktade efter dubbelmordet i Tallkrogen",
-        "summary": "Två män begärs häktade misstänkta för dubbelmordet i Tallkrogen i Stockholm, enligt handlingar hos Södertörns tingsrätt. En tredje person är också misstänkt i fallet, vilket SVT Nyheter var först att rapportera om.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Two men to be remanded in custody over Tallkrogen double murder",
-        "summary": "Two men are to be remanded in custody on suspicion of the double murder in Tallkrogen in Stockholm, according to documents at the Södertörn District Court. A third person is also suspected in the case, which SVT News was first to report."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T08:45:49+01:00"
       }
     }
   ]
