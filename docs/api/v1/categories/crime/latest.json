@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T22:45:48+01:00",
+  "generated_at": "2027-01-02T00:01:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d034218af6b0",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/noje/making-a-murderer-mannen-brendan-dasseys-straff-minskas",
+      "guid": "https://www.expressen.se/noje/making-a-murderer-mannen-brendan-dasseys-straff-minskas/",
+      "published_at": "2027-01-01T23:43:24+01:00",
+      "fetched_at": "2027-01-02T00:01:05+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "”Making a Murderer”-mannen Brendan Dasseys straff minskas",
+        "summary": "Brendan Dassey blev känd över hela världen via Netflix-dokumentären ”Making a murderer”. Nu minskas hans straff, skriver PBS.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "”Making a Murderer” Man Brendan Dassey's Sentence Reduced",
+        "summary": "Brendan Dassey became known around the world through the Netflix documentary ”Making a Murderer”. His sentence is now being reduced, reports PBS."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T00:01:13+01:00"
+      }
+    },
     {
       "id": "ac25910ea996",
       "schema_version": 1,
@@ -5383,32 +5409,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T15:30:55+01:00"
-      }
-    },
-    {
-      "id": "cb8e655ad343",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/misstankt-tallkrogen-mordare-anklagad-for-flera-barnvaldtakter-",
-      "guid": "https://www.expressen.se/nyheter/sverige/misstankt-tallkrogen-mordare-anklagad-for-flera-barnvaldtakter-/",
-      "published_at": "2026-12-29T12:29:12+01:00",
-      "fetched_at": "2026-12-29T12:45:41+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Misstänkt Tallkrogen-mördare anklagad för flera barnvåldtäkter",
-        "summary": "En av de misstänkta tonårspojkarna släpptes efter en häktningsförhandling en dryg vecka innan han misstänks ha skjutit ihjäl en polisanställd mamma och hennes son. Han misstänks för flera barnvåldtäkter.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Suspected Tallkrogen murderer charged with several child rapes",
-        "summary": "One of the suspected teenage boys was released after a remand hearing just over a week before he is suspected of having shot dead a police employee mother and her son. He is suspected of several child rapes."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T12:45:46+01:00"
       }
     }
   ]

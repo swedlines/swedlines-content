@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T22:30:49+01:00",
+  "generated_at": "2027-01-02T00:01:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a92a4b56c3ee",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9374438",
+      "guid": "rss:sr.se/article/9374438",
+      "published_at": "2027-01-01T23:55:00+01:00",
+      "fetched_at": "2027-01-02T00:01:01+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Explosioner i Teheran och Mashad",
+        "summary": "Israel och USA bombar Iran, enligt Axios. Explosioner har hörts i Irans huvudstad Teheran och landets näst största stad Mahsad, rapporterar statliga medier. Tidigare under fredagen meddelade Storbritannien att man evakuerar all diplomatisk personal i Iran tillfälligt på grund av säkerhetsläget.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Explosions in Tehran and Mashad",
+        "summary": "Israel and the USA are bombing Iran, according to Axios. Explosions have been heard in Iran's capital Tehran and the country's second-largest city Mashad, reports state media. Earlier on Friday, the UK announced that it is temporarily evacuating all diplomatic staff in Iran due to the security situation."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T00:01:13+01:00"
+      }
+    },
     {
       "id": "3c43bc1a5232",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T18:16:00+01:00"
-      }
-    },
-    {
-      "id": "d7bb900f235e",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9371402",
-      "guid": "rss:sr.se/article/9371402",
-      "published_at": "2026-12-24T17:17:00+01:00",
-      "fetched_at": "2026-12-24T17:30:44+01:00",
-      "category": "world",
-      "sv": {
-        "title": "SOFF ser ökad hotbild mot försvarsindustrin: Vill försvåra Ukrainastöd",
-        "summary": "De misstänkta sabotageplanerna som Säpo utreder i Karlskoga, ska ha varit riktade mot ett industriområde där flera svenska försvarsföretag är verksamma, rapporterar Omni. Här tillverkas till exempel artillerigranater som exporteras till Ukraina.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "SOFF sees increased threat to the defence industry: Wants to make Ukraine aid harder",
-        "summary": "The suspected sabotage plans that Säpo is investigating in Karlskoga were reportedly aimed at an industrial area where several Swedish defence companies operate, Omni reports. Artillery shells that are exported to Ukraine are made there, for example."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T17:30:52+01:00"
       }
     }
   ]

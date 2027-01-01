@@ -1,7 +1,64 @@
 {
-  "generated_at": "2027-01-01T23:45:44+01:00",
+  "generated_at": "2027-01-02T00:01:15+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "a92a4b56c3ee",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9374438",
+      "guid": "rss:sr.se/article/9374438",
+      "published_at": "2027-01-01T23:55:00+01:00",
+      "fetched_at": "2027-01-02T00:01:01+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Explosioner i Teheran och Mashad",
+        "summary": "Israel och USA bombar Iran, enligt Axios. Explosioner har hörts i Irans huvudstad Teheran och landets näst största stad Mahsad, rapporterar statliga medier. Tidigare under fredagen meddelade Storbritannien att man evakuerar all diplomatisk personal i Iran tillfälligt på grund av säkerhetsläget.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Explosions in Tehran and Mashad",
+        "summary": "Israel and the USA are bombing Iran, according to Axios. Explosions have been heard in Iran's capital Tehran and the country's second-largest city Mashad, reports state media. Earlier on Friday, the UK announced that it is temporarily evacuating all diplomatic staff in Iran due to the security situation."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T00:01:13+01:00"
+      }
+    },
+    {
+      "id": "774390a437bb",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/varlden/explosioner-i-iran.bec8b63b-4131-5939-b548-0c17f3102b63",
+      "guid": "bec8b63b-4131-5939-b548-0c17f3102b63",
+      "published_at": "2027-01-01T23:51:37+01:00",
+      "fetched_at": "2027-01-02T00:01:06+01:00",
+      "category": "world",
+      "feed_categories": [
+        "Världen",
+        "Tagg: breaking-GP"
+      ],
+      "image_url": "https://www.gp.se/images/slm/gp/fallback-og-image.png",
+      "sv": {
+        "title": "Explosioner i Iran",
+        "summary": "USA och Israel bombar Iran, enligt Axios.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Explosions in Iran",
+        "summary": "The USA and Israel are bombing Iran, according to Axios."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T00:01:13+01:00"
+      }
+    },
     {
       "id": "138f9dc37e8b",
       "schema_version": 1,
@@ -5305,62 +5362,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-30T18:31:03+01:00"
-      }
-    },
-    {
-      "id": "abed089fc6b2",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Br3PVQ/ryssland-storde-gps-pa-planet-fran-teneriffa-anmarkningsvart",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Br3PVQ/ryssland-storde-gps-pa-planet-fran-teneriffa-anmarkningsvart?utm_medium=rss",
-      "published_at": "2026-12-30T18:22:14+01:00",
-      "fetched_at": "2026-12-30T18:30:56+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/12f9385c-0937-35a9-aa57-b01af9f8ab0d?format=auto&s=d315164be67dda61cfa10bfb70e2fbe74cf50901&w=1000",
-      "sv": {
-        "title": "Ryssland störde GPS på planet från Teneriffa: ”Anmärkningsvärt”",
-        "summary": "Planet blev troligen utsatt för rysk ”spoofing”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Russia disrupted GPS on plane from Tenerife: \"Remarkable\"",
-        "summary": "The plane was probably subjected to Russian \"spoofing\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-30T18:31:03+01:00"
-      }
-    },
-    {
-      "id": "71ce4764cfae",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/1VUxcqhkUm6XuHn5iDtP6w/finske-militaertoppen-doemer-ut-putins-ord-till-stubb-roekrida",
-      "guid": "1VUxcqhkUm6XuHn5iDtP6w",
-      "published_at": "2026-12-30T17:56:04+01:00",
-      "fetched_at": "2026-12-30T18:01:02+01:00",
-      "category": "world",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Finske militärtoppen dömer ut Putins ord till Stubb: ”Rökridå”",
-        "summary": "”Förtäckt kärnvapenhot”",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Finnish military top dismisses Putin's words to Stubb: \"Smokescreen\"",
-        "summary": "\"Veiled nuclear threat\""
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-30T18:01:12+01:00"
       }
     }
   ]
