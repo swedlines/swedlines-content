@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T07:15:51+01:00",
+  "generated_at": "2027-01-01T08:01:23+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cf5d351ce63a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1c2ee464-a0cb-46ea-8db4-94582444b31b",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1c2ee464-a0cb-46ea-8db4-94582444b31b",
+      "published_at": "2027-01-01T07:51:44+01:00",
+      "fetched_at": "2027-01-01T08:01:18+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Överfallsvåldtäkt",
+        "summary": "Skett i skogsparti i natt enligt larmet • Polisen söker tips",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Assault rape",
+        "summary": "Occurred in a wooded area overnight according to the alarm • Police seek tips"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T08:01:22+01:00"
+      }
+    },
     {
       "id": "c76ed7c53049",
       "schema_version": 1,
@@ -5381,40 +5407,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T20:01:03+01:00"
-      }
-    },
-    {
-      "id": "a9d176ff9650",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/krim/man-attackerade-sin-bror-med-kokskniv-far-sankt-straff.23d95c5d-2e10-5d6d-b880-6f08c2140055",
-      "guid": "23d95c5d-2e10-5d6d-b880-6f08c2140055",
-      "published_at": "2026-12-28T19:52:54+01:00",
-      "fetched_at": "2026-12-28T20:16:03+01:00",
-      "category": "crime",
-      "feed_categories": [
-        "Krim",
-        "Tagg: breaking-GP",
-        "Tagg: Polisen",
-        "Tagg: Uppdatera mig - BEHOV",
-        "Tagg: Brott och straff"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/717995d0-ea1e-35c2-97a9-825a5517114d",
-      "sv": {
-        "title": "Man i Göteborg attackerade sin bror med kökskniv",
-        "summary": "Var på väg hem från baren när han blev attackerad.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Man in Göteborg attacked his brother with kitchen knife",
-        "summary": "Was on his way home from the bar when he was attacked."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T20:16:09+01:00"
       }
     }
   ]

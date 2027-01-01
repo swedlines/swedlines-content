@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T07:45:45+01:00",
+  "generated_at": "2027-01-01T08:01:23+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cf5d351ce63a",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1c2ee464-a0cb-46ea-8db4-94582444b31b",
+      "guid": "https://www.expressen.se/nyheter/expressen-direkt/?post=1c2ee464-a0cb-46ea-8db4-94582444b31b",
+      "published_at": "2027-01-01T07:51:44+01:00",
+      "fetched_at": "2027-01-01T08:01:18+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Överfallsvåldtäkt",
+        "summary": "Skett i skogsparti i natt enligt larmet • Polisen söker tips",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Assault rape",
+        "summary": "Occurred in a wooded area overnight according to the alarm • Police seek tips"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T08:01:22+01:00"
+      }
+    },
     {
       "id": "10232b8d0267",
       "schema_version": 1,
@@ -5170,32 +5196,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-28T19:15:45+01:00"
-      }
-    },
-    {
-      "id": "94bdee6de14b",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/tonaring-foll-tio-meter-nedfor-bergvagg-i-are",
-      "guid": "https://www.expressen.se/nyheter/sverige/tonaring-foll-tio-meter-nedfor-bergvagg-i-are/",
-      "published_at": "2026-12-28T18:56:03+01:00",
-      "fetched_at": "2026-12-28T19:01:23+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Tonåring föll tio meter nedför bergvägg i Åre",
-        "summary": "En tonåring föll under måndagen handlöst nerför en bergvägg i anslutning till skidsystemet i Åre. – Hur han hade kommit dit eller vad han gjorde där vet vi inte, säger Anders Aspholm, säkerhetsansvarig på Skistar, till Östersunds-Posten",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Teenager falls ten metres down mountain face in Åre",
-        "summary": "A teenager fell uncontrollably down a mountain face near the ski system in Åre on Monday. – How he got there or what he was doing there we don't know, says Anders Aspholm, safety manager at Skistar, to Östersunds-Posten"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-28T19:01:29+01:00"
       }
     }
   ]
