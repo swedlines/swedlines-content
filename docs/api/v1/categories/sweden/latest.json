@@ -1,7 +1,67 @@
 {
-  "generated_at": "2027-01-01T14:01:02+01:00",
+  "generated_at": "2027-01-01T15:01:20+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "ba4dc7ec413b",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/kavlinge/de-vardboende-fortfarande-evakuerade-efter-storbranden",
+      "guid": "615fbdd3-604f-4070-b591-d6f80bb64fe8",
+      "published_at": "2027-01-01T15:00:00+01:00",
+      "fetched_at": "2027-01-01T15:01:15+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/6f866ddd-0291-47b4-9c9d-73e68f9e01ef.jpeg?width=600",
+      "sv": {
+        "title": "De vårdboende fortfarande evakuerade efter storbranden",
+        "summary": "Nästan två dygn efter storbranden i Löddeköpinge är 16 vårdboende fortfarande evakuerade från sina hem. – Jag hoppas att de kan flytta tillbaka under helgen, säger Anna Elmvik (M), ordförande i omsorgsnämnden.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Care home residents still evacuated after major fire",
+        "summary": "Almost two days after the major fire in Löddeköpinge, 16 care home residents are still evacuated from their homes. \"I hope they can move back over the weekend,\" says Anna Elmvik (M), chair of the elderly care board."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T15:01:18+01:00"
+      }
+    },
+    {
+      "id": "15d3e0da1511",
+      "schema_version": 1,
+      "source": "gp",
+      "url": "https://www.gp.se/nyheter/goteborg/liv-blev-arets-forsta-goteborgare.a3bde919-d20c-5412-a7ef-eec9a3760b47",
+      "guid": "a3bde919-d20c-5412-a7ef-eec9a3760b47",
+      "published_at": "2027-01-01T14:36:09+01:00",
+      "fetched_at": "2027-01-01T15:01:14+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Göteborg",
+        "Tagg: Nyårsafton",
+        "Tagg: Göteborg",
+        "Tagg: Förlossning"
+      ],
+      "image_url": "https://vcdn.polarismedia.no/684b77f1-5d3e-3144-a0a2-507f251cd4fc",
+      "sv": {
+        "title": "Liv blev årets första göteborgare",
+        "summary": "Kom tre veckor för tidigt: ”Ville verkligen bli först”",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Liv becomes Göteborg's first baby of the year",
+        "summary": "Born three weeks early: \"Really wanted to be first\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T15:01:18+01:00"
+      }
+    },
     {
       "id": "08e20e1730f3",
       "schema_version": 1,
@@ -5371,59 +5431,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T08:30:48+01:00"
-      }
-    },
-    {
-      "id": "50fb4b77d9dc",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/lund/dominoeffekt-nar-lunds-nya-skola-far-mellanstadium",
-      "guid": "32f0b6ba-1bcb-4db8-a6c7-26d87a62d0c6",
-      "published_at": "2026-12-26T08:00:00+01:00",
-      "fetched_at": "2026-12-26T08:00:55+01:00",
-      "category": "sweden",
-      "image_url": "https://static.bonniernews.se/ba/e9186242-25f9-47ba-9864-e9520b35f440.jpeg?width=600",
-      "sv": {
-        "title": "Dominoeffekt när Lunds nya skola får mellanstadium",
-        "summary": "Råbylundskolan, som planerades bli en F-3-skola, kommer att få klasser ända upp till årskurs 6. Förändringen beror på minskat barnafödande och ger förändringar på flera andra skolor i östra Lund.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Domino effect as Lund's new school gets middle grades",
-        "summary": "Råbylundskolan, which was planned to become an F-3 school, will have classes up to year 6. The change is due to falling birth rates and will bring changes to several other schools in eastern Lund."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T08:00:59+01:00"
-      }
-    },
-    {
-      "id": "12e26adcf81d",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/stokig-hemvandarnatt--70-omhandertagna-for-fylla",
-      "guid": "https://www.expressen.se/nyheter/sverige/stokig-hemvandarnatt--70-omhandertagna-for-fylla/",
-      "published_at": "2026-12-26T07:43:03+01:00",
-      "fetched_at": "2026-12-26T07:45:52+01:00",
-      "category": "sweden",
-      "sv": {
-        "title": "Stökig hemvändarnatt – 70 omhändertagna för fylla",
-        "summary": "Hemvändarfirandet blev stökigt på flera håll i landet. Och polisen har haft att göra. I region Väst har över 70 personer omhändertagits för fylleri.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Rowdy homecoming night – 70 taken into custody for drunkenness",
-        "summary": "Homecoming celebrations turned rowdy in several places across the country, and the police have had their hands full. In the Västra Götaland region, over 70 people have been taken into custody for drunkenness."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T07:45:57+01:00"
       }
     }
   ]
