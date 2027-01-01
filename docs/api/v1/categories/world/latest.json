@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T01:15:52+01:00",
+  "generated_at": "2027-01-01T01:46:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "fed09e31afea",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/vilda-utspelet-infor-aret-trump-avgar",
+      "guid": "https://www.expressen.se/nyheter/varlden/vilda-utspelet-infor-aret-trump-avgar/",
+      "published_at": "2027-01-01T01:30:53+01:00",
+      "fetched_at": "2027-01-01T01:45:53+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Vilda utspelet inför året: ”Trump avgår”",
+        "summary": "Trump avgår som president under 2027. Så lyder en ”vild förutsägelse” av Saxo Bank. – Han har faktiskt antytt det, säger ekonomen Jan Ludvig Andreassen till norska Dagbladet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Wild prediction for the year ahead: ”Trump resigns”",
+        "summary": "Trump resigns as president during 2027. That is the ”wild prediction” from Saxo Bank. – He has actually hinted at it, economist Jan Ludvig Andreassen tells Norway's Dagbladet."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T01:45:58+01:00"
+      }
+    },
     {
       "id": "2fd84340a0a2",
       "schema_version": 1,
@@ -5294,35 +5320,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T23:00:58+01:00"
-      }
-    },
-    {
-      "id": "cf22330bf50b",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/2vaCTbZ8XnmUGouHBgrq8R/techtoppen-uppges-bygga-domedagsbunker-foer-250-miljoner",
-      "guid": "2vaCTbZ8XnmUGouHBgrq8R",
-      "published_at": "2026-12-29T22:27:52+01:00",
-      "fetched_at": "2026-12-29T22:30:51+01:00",
-      "category": "world",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Techtopp uppges bygga ”domedagsbunker”",
-        "summary": "Den avskilda egendomen på 360 hektar ligger mitt i norra Kaliforniens vindistrikt. Här finns fem bostadshus med sammanlagt 14 sovrum, en vingård, sjöar och bäckar där floduttrar simmar. När fastigheten lades ut till försäljning beskrev mäklarfirman den som ”himlen på jorden”.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Tech boss reportedly building a \"doomsday bunker\"",
-        "summary": "The secluded 360-hectare property lies in the middle of northern California's wine district. It has five houses with 14 bedrooms in total, a vineyard, lakes and streams where river otters swim. When the property was put up for sale, the estate agency described it as \"heaven on earth\"."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T22:30:58+01:00"
       }
     }
   ]
