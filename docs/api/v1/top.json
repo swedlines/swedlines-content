@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:31:00+01:00",
+  "generated_at": "2027-01-01T17:45:53+01:00",
   "count": 29,
   "stories": [
     {
@@ -1458,94 +1458,6 @@
       ]
     },
     {
-      "id": "022d19872670",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "expressen",
-        "svt"
-      ],
-      "first_published_at": "2027-01-01T04:15:33+01:00",
-      "last_published_at": "2027-01-01T05:31:04+01:00",
-      "lead": {
-        "id": "022d19872670",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/2v3L3a/kraftig-brand-i-radhuslanga-i-trollhattan",
-        "guid": "https://www.aftonbladet.se/nyheter/a/2v3L3a/kraftig-brand-i-radhuslanga-i-trollhattan?utm_medium=rss",
-        "published_at": "2027-01-01T04:15:33+01:00",
-        "fetched_at": "2027-01-01T04:30:48+01:00",
-        "category": "sweden",
-        "image_url": "https://akamai.vgc.no/v2/images/7948ac44-3397-304f-ac03-2f04417d9897?format=auto&s=185f523ebef91df5fb32dffeb2ed50d6ce82bc15&w=1000",
-        "sv": {
-          "title": "Kraftig brand i radhuslänga i Trollhättan",
-          "summary": "Det brinner kraftigt i en radhuslänga i Trollhättan, rapporterar TTELA.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Heavy fire in terraced house block in Trollhättan",
-          "summary": "A terraced house block in Trollhättan is on fire, TTELA reports."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-01T04:30:52+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "c13d00c401e5",
-          "source": "svt",
-          "url": "https://www.svt.se/nyheter/lokalt/vast/kraftig-brand-i-radhuslanga-i-trollhattan",
-          "published_at": "2027-01-01T05:31:04+01:00",
-          "sv": {
-            "title": "Kraftig brand i radhuslänga i Trollhättan"
-          },
-          "en": {
-            "title": "Major fire in terraced house block in Trollhättan"
-          }
-        },
-        {
-          "id": "1d6f8327f115",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/sverige/kraftig-brand-i-radhuslanga-i-trollhattan-r6mgr",
-          "published_at": "2027-01-01T05:19:16+01:00",
-          "sv": {
-            "title": "Kraftig brand i radhuslänga i Trollhättan"
-          },
-          "en": {
-            "title": "Major fire in terraced houses in Trollhättan"
-          }
-        },
-        {
-          "id": "0acb400df061",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/expressen-direkt?post=1c4b2062-8b74-456a-8754-dbf4174e20b8",
-          "published_at": "2027-01-01T04:34:05+01:00",
-          "sv": {
-            "title": "Kraftig brand i radhuslänga i Trollhättan"
-          },
-          "en": {
-            "title": "Major fire in terraced housing block in Trollhättan"
-          }
-        },
-        {
-          "id": "022d19872670",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/2v3L3a/kraftig-brand-i-radhuslanga-i-trollhattan",
-          "published_at": "2027-01-01T04:15:33+01:00",
-          "sv": {
-            "title": "Kraftig brand i radhuslänga i Trollhättan"
-          },
-          "en": {
-            "title": "Heavy fire in terraced house block in Trollhättan"
-          }
-        }
-      ]
-    },
-    {
       "id": "fb12149b4388",
       "source_count": 2,
       "sources": [
@@ -1603,6 +1515,65 @@
           },
           "en": {
             "title": "Nearly 300 people stuck on ferry"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9dc55f3e1141",
+      "source_count": 2,
+      "sources": [
+        "svd",
+        "svt"
+      ],
+      "first_published_at": "2027-01-01T16:31:35+01:00",
+      "last_published_at": "2027-01-01T16:38:52+01:00",
+      "lead": {
+        "id": "9dc55f3e1141",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81777",
+        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81777&utm_medium=rss",
+        "published_at": "2027-01-01T16:31:35+01:00",
+        "fetched_at": "2027-01-01T16:45:38+01:00",
+        "category": "crime",
+        "sv": {
+          "title": "Misstänkt skottlossning i Svedala"
+        },
+        "en": {
+          "title": "Suspected shooting in Svedala"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-01T16:45:43+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "59776ff8aa34",
+          "source": "svt",
+          "url": "https://www.svt.se/nyheter/lokalt/skane/polis-utreder-misstankt-skottlossning-mot-villa-i-svedala",
+          "published_at": "2027-01-01T16:38:52+01:00",
+          "sv": {
+            "title": "Polis utreder misstänkt skottlossning mot villa i Svedala"
+          },
+          "en": {
+            "title": "Police investigate suspected shooting at villa in Svedala"
+          }
+        },
+        {
+          "id": "9dc55f3e1141",
+          "source": "svd",
+          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81777",
+          "published_at": "2027-01-01T16:31:35+01:00",
+          "sv": {
+            "title": "Misstänkt skottlossning i Svedala"
+          },
+          "en": {
+            "title": "Suspected shooting in Svedala"
           }
         }
       ]

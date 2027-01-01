@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T16:45:45+01:00",
+  "generated_at": "2027-01-01T17:45:53+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "59776ff8aa34",
+      "schema_version": 1,
+      "source": "svt",
+      "url": "https://www.svt.se/nyheter/lokalt/skane/polis-utreder-misstankt-skottlossning-mot-villa-i-svedala",
+      "guid": "https://www.svt.se/nyheter/lokalt/skane/polis-utreder-misstankt-skottlossning-mot-villa-i-svedala",
+      "published_at": "2027-01-01T16:38:52+01:00",
+      "fetched_at": "2027-01-01T17:45:45+01:00",
+      "category": "crime",
+      "sv": {
+        "title": "Polis utreder misstänkt skottlossning mot villa i Svedala",
+        "summary": "Polis utreder en misstänkt skottlossning i Svedala efter att vad som misstänks vara skotthål upptäckts på fasaden till en villa. – Ingen person var på plats i huset när detta ska ha hänt, säger Patric Fors, presstalesperson i polisregion Syd.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Police investigate suspected shooting at villa in Svedala",
+        "summary": "Police are investigating a suspected shooting in Svedala after what are believed to be bullet holes were discovered on the facade of a villa. – No one was in the house when this reportedly happened, says Patric Fors, press spokesperson for the Police Region South."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T17:45:51+01:00"
+      }
+    },
     {
       "id": "9dc55f3e1141",
       "schema_version": 1,
@@ -5369,33 +5395,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T10:45:53+01:00"
-      }
-    },
-    {
-      "id": "74c05c7590eb",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/sverige/tonaringar-begars-haktade-efter-dubbelmordet-en-till-misstankt",
-      "guid": "https://www.dn.se/sverige/tonaringar-begars-haktade-efter-dubbelmordet-en-till-misstankt/",
-      "published_at": "2026-12-29T09:42:33+01:00",
-      "fetched_at": "2026-12-29T09:45:35+01:00",
-      "category": "crime",
-      "image_url": "https://static.bonniernews.se/ba/3b4f3e18-ea87-4694-a2ec-753d3a484949.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Tonåringar begärs häktade efter dubbelmordet – en till misstänkt",
-        "summary": "Två minderåriga tonårspojkar begärs häktade efter dubbelmordet i Tallkrogen, och ytterligare en person misstänks efter dådet. Enligt uppgifter till DN miste en mamma och hennes son livet i skjutningen.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Teenagers remanded in custody after double murder – one more suspect",
-        "summary": "Two underage teenage boys are to be remanded in custody over the double murder in Tallkrogen, and another person is suspected after the killing. According to DN, a mother and her son lost their lives in the shooting."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T09:45:42+01:00"
       }
     }
   ]
