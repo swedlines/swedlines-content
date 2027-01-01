@@ -1,7 +1,36 @@
 {
-  "generated_at": "2027-01-01T17:31:00+01:00",
+  "generated_at": "2027-01-01T18:01:14+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "8e54e6867081",
+      "schema_version": 1,
+      "source": "tv4",
+      "url": "https://www.tv4.se/artikel/6vCs2clYBdAa3wQwQZJerA/haer-blir-gammal-silo-bostaeder",
+      "guid": "6vCs2clYBdAa3wQwQZJerA",
+      "published_at": "2027-01-01T17:49:48+01:00",
+      "fetched_at": "2027-01-01T18:01:07+01:00",
+      "category": "sweden",
+      "feed_categories": [
+        "Inrikes"
+      ],
+      "sv": {
+        "title": "Här blir gammal silo bostäder",
+        "summary": "Docklands i London och Speicherstadt i Hamburg. Berömda, internationella exempel på hamn- och industriområden som omvandlats. Men ambitionen att ta vara på byggnader som tjänat ut sina gamla syften, inte minst av klimatskäl, finns även i Sölvesborg. – Det är fantastiskt stora vinster.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Old Silo Becomes Housing",
+        "summary": "Docklands in London and Speicherstadt in Hamburg. Famous, international examples of harbour and industrial areas that have been transformed. But the ambition to make use of buildings that have outlived their original purposes, not least for climate reasons, also exists in Sölvesborg. \"It's fantastic, the gains are huge.\""
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T18:01:13+01:00"
+      }
+    },
     {
       "id": "8392b04556ed",
       "schema_version": 1,
@@ -5385,42 +5414,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-26T15:45:45+01:00"
-      }
-    },
-    {
-      "id": "aad26dce57b7",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/politik/15-procent-av-cheferna-pa-sahlgrenska-har-bisysslor-kontrollerna-brister.c6bc3763-3298-5af7-8e0e-4418092ba4ed",
-      "guid": "c6bc3763-3298-5af7-8e0e-4418092ba4ed",
-      "published_at": "2026-12-26T14:15:44+01:00",
-      "fetched_at": "2026-12-26T14:45:37+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Politik",
-        "Tagg: Västra Götalandsregionen",
-        "Tagg: Cecilia Dalman Eek",
-        "Tagg: Sahlgrenska",
-        "Tagg: Sahlgrenska universitetssjukhuset",
-        "Tagg: Sjukvård",
-        "Tagg: Vård"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/0938f967-47eb-3bc7-a795-5abf75bfb8a5",
-      "sv": {
-        "title": "15 procent av cheferna på Sahlgrenska har bisysslor",
-        "summary": "Kontrollerna brister, enligt ny granskning.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "15 percent of managers at Sahlgrenska have side jobs",
-        "summary": "The controls are lacking, according to a new review."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-26T14:45:40+01:00"
       }
     }
   ]
