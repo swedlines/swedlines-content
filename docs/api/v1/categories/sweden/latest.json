@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-31T22:15:45+01:00",
+  "generated_at": "2027-01-01T02:30:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "d324bf806f57",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/vellinge/bilbrand-spred-sig-till-garage",
+      "guid": "8783b53f-d73d-4673-a406-96ecdd2b8242",
+      "published_at": "2027-01-01T02:18:45+01:00",
+      "fetched_at": "2027-01-01T02:30:51+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Bilbrand spred sig till garage",
+        "summary": "Räddningstjänsten larmades under natten mot nyårsdagen till en adress i Vellinge. En bil hade fattat eld, och branden spred sig till ett garage.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Car fire spreads to garage",
+        "summary": "The rescue service was alerted during the night toward New Year's Day to an address in Vellinge. A car had caught fire, and the fire spread to a garage."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-01T02:30:52+01:00"
+      }
+    },
     {
       "id": "20d3248c24dc",
       "schema_version": 1,
@@ -5433,39 +5459,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T05:45:41+01:00"
-      }
-    },
-    {
-      "id": "ec70eb144a7c",
-      "schema_version": 1,
-      "source": "gp",
-      "url": "https://www.gp.se/asikt-och-debatt/debatt/patienter-med-psykisk-ohalsa-ska-fortsatt-fa-en-tydlig-kontakt-i-varden.9400534c-e4b4-54c3-8f0e-cb86de54ade2",
-      "guid": "9400534c-e4b4-54c3-8f0e-cb86de54ade2",
-      "published_at": "2026-12-25T05:00:00+01:00",
-      "fetched_at": "2026-12-25T05:30:45+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "Debatt",
-        "Tagg: Psykisk ohälsa",
-        "Tagg: Vård",
-        "Tagg: Psykisk hälsa"
-      ],
-      "image_url": "https://vcdn.polarismedia.no/c501666c-397a-3271-8756-6251e1aa5be8",
-      "sv": {
-        "title": "Patienter med psykisk ohälsa ska fortsatt få en tydlig kontakt i vården",
-        "summary": "Pengarna försvinner alltså inte, utan ligger kvar i vårdvalet, skriver Ann-Sofi Isaksson, avdelningschef.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Patients with mental ill-health should continue to have clear contact in healthcare",
-        "summary": "The money is therefore not disappearing, but remains in the healthcare choice system, writes Ann-Sofi Isaksson, department head."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T05:30:48+01:00"
       }
     }
   ]
