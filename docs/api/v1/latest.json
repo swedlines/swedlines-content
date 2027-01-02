@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-02T03:15:41+01:00",
+  "generated_at": "2027-01-02T03:30:55+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "5bca3ef67940",
+      "schema_version": 1,
+      "source": "aftonbladet",
+      "url": "https://www.aftonbladet.se/nyheter/a/AR34Jq/brand-pa-tankfartyg-utanfor-danmark",
+      "guid": "https://www.aftonbladet.se/nyheter/a/AR34Jq/brand-pa-tankfartyg-utanfor-danmark?utm_medium=rss",
+      "published_at": "2027-01-02T03:15:33+01:00",
+      "fetched_at": "2027-01-02T03:30:48+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Brand på tankfartyg utanför Danmark",
+        "summary": "Det brinner på ett tankfartyg utanför danska Hirtshals, rapporterar TV2 Nord.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fire on tanker ship off Denmark",
+        "summary": "A tanker ship is on fire off the Danish town of Hirtshals, TV2 Nord reports."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T03:30:53+01:00"
+      }
+    },
     {
       "id": "68fe609d968e",
       "schema_version": 1,
@@ -5405,32 +5431,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2027-01-01T11:30:47+01:00"
-      }
-    },
-    {
-      "id": "128d4a703678",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/sverige/vilken-pizza-ater-du-i-dag-skicka-in-din-bild-",
-      "guid": "https://www.expressen.se/nyheter/sverige/vilken-pizza-ater-du-i-dag-skicka-in-din-bild-/",
-      "published_at": "2027-01-01T11:12:12+01:00",
-      "fetched_at": "2027-01-01T11:15:41+01:00",
-      "category": "other",
-      "sv": {
-        "title": "Vilken pizza äter du i dag? Skicka in din bild!",
-        "summary": "Pizza är ett populärt val under nyårsdagen. Vad äter du i dag? Skicka in en bild och dela med dig av din bakismat.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "What pizza are you eating today? Send in your picture!",
-        "summary": "Pizza is a popular choice on New Year's Day. What are you eating today? Send in a picture and share your hangover food."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2027-01-01T11:15:48+01:00"
       }
     }
   ]
