@@ -1,7 +1,34 @@
 {
-  "generated_at": "2027-01-02T06:45:44+01:00",
+  "generated_at": "2027-01-02T07:01:04+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "beca3ddbb250",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/lund/rattorna-trivs-i-lundagard-tror-manga-tycker-det-ar-obehagligt",
+      "guid": "f056583e-1b29-4e9a-b80d-6f485b53295d",
+      "published_at": "2027-01-02T07:00:00+01:00",
+      "fetched_at": "2027-01-02T07:00:57+01:00",
+      "category": "sweden",
+      "image_url": "https://static.bonniernews.se/ba/6be34d5b-ab02-47e9-b446-1592d0ae2045.jpeg?width=600",
+      "sv": {
+        "title": "Råttorna trivs i Lundagård: “Tror många tycker det är obehagligt”",
+        "summary": "Under en låda med råttgift vid Universitetsplatsen tittar en hel råttfamilj fram. På en bänk vid Palaestra springer ytterligare en råtta. – Vissa morgnar kan det vara uppemot tio råttor, säger Amelie Bosson, som brukar promenera i Lundagård med sina hundar.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Rats thrive in Lundagård: \"I think many find it unpleasant\"",
+        "summary": "Under a box of rat poison at Universitetsplatsen, an entire rat family peeks out. On a bench by Palaestra, another rat runs past. \"Some mornings there can be as many as ten rats,\" says Amelie Bosson, who often walks her dogs in Lundagård."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T07:01:01+01:00"
+      }
+    },
     {
       "id": "cb696ca6af7a",
       "schema_version": 1,
@@ -5369,35 +5396,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-27T11:30:59+01:00"
-      }
-    },
-    {
-      "id": "4f1c71a34d2b",
-      "schema_version": 1,
-      "source": "tv4",
-      "url": "https://www.tv4.se/artikel/3CH55B4orcnFgW0SB11Aru/oeland-rustar-foer-kris-men-faerjor-saknas-da-ligger-vi-risigt-till",
-      "guid": "3CH55B4orcnFgW0SB11Aru",
-      "published_at": "2026-12-27T11:13:40+01:00",
-      "fetched_at": "2026-12-27T11:15:40+01:00",
-      "category": "sweden",
-      "feed_categories": [
-        "/"
-      ],
-      "sv": {
-        "title": "Öland rustar för kris – men färjor saknas: ”Då ligger vi risigt till”",
-        "summary": "Trots år av påtryckningar saknas fortfarande beredskapsfärjor om Ölandsbron skulle vara ur funktion under en längre tid. Frågan saknar i dag ett tydligt svar, vilket irriterar både politiker och allmänhet.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Öland prepares for crisis – but ferries are lacking: \"Then we're in a bad spot\"",
-        "summary": "Despite years of pressure, standby ferries are still lacking should the Ölandsbron bridge be out of service for an extended period. The question currently has no clear answer, which irritates both politicians and the public."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-27T11:15:44+01:00"
       }
     }
   ]
