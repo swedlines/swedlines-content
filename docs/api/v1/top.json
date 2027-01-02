@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:31:05+01:00",
+  "generated_at": "2027-01-02T10:46:08+01:00",
   "count": 16,
   "stories": [
     {
@@ -950,6 +950,82 @@
       ]
     },
     {
+      "id": "c6a3d93a5809",
+      "source_count": 3,
+      "sources": [
+        "svd",
+        "di",
+        "sr"
+      ],
+      "first_published_at": "2027-01-02T08:23:10+01:00",
+      "last_published_at": "2027-01-02T10:39:00+01:00",
+      "lead": {
+        "id": "c6a3d93a5809",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/PvyWGb/efter-attackerna-flygtrafiken-paverkas",
+        "guid": "https://www.svd.se/a/PvyWGb/efter-attackerna-flygtrafiken-paverkas?utm_medium=rss",
+        "published_at": "2027-01-02T08:23:10+01:00",
+        "fetched_at": "2027-01-02T08:30:59+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/dc53e76a-5629-3063-9809-ecba5b8b79bd?format=auto&s=c11938bf197261aa62aa5de96774aa529e0d919a&w=1000",
+        "sv": {
+          "title": "Efter attackerna: Flygtrafiken påverkas",
+          "summary": "Flygtrafiken till och från länder i närheten av Persiska viken påverkas till följd av det nya…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "After the attacks: Air traffic affected",
+          "summary": "Air traffic to and from countries near the Persian Gulf is affected as a result of the new…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T08:31:05+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "0751d829b68c",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9374490",
+          "published_at": "2027-01-02T10:39:00+01:00",
+          "sv": {
+            "title": "Attacken mot Iran var väntad enligt statsvetaren"
+          },
+          "en": {
+            "title": "Attack on Iran was expected, says political scientist"
+          }
+        },
+        {
+          "id": "ea0bfd9455c2",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/efter-attackerna-flygtrafiken-paverkas",
+          "published_at": "2027-01-02T08:41:59+01:00",
+          "sv": {
+            "title": "Efter attackerna: Flygtrafiken påverkas"
+          },
+          "en": {
+            "title": "After the attacks: Air traffic affected"
+          }
+        },
+        {
+          "id": "c6a3d93a5809",
+          "source": "svd",
+          "url": "https://www.svd.se/a/PvyWGb/efter-attackerna-flygtrafiken-paverkas",
+          "published_at": "2027-01-02T08:23:10+01:00",
+          "sv": {
+            "title": "Efter attackerna: Flygtrafiken påverkas"
+          },
+          "en": {
+            "title": "After the attacks: Air traffic affected"
+          }
+        }
+      ]
+    },
+    {
       "id": "dc4330ec2c53",
       "source_count": 3,
       "sources": [
@@ -1368,69 +1444,6 @@
           },
           "en": {
             "title": "Airlines after Iran strikes: Do not come to the airport"
-          }
-        }
-      ]
-    },
-    {
-      "id": "c6a3d93a5809",
-      "source_count": 2,
-      "sources": [
-        "svd",
-        "di"
-      ],
-      "first_published_at": "2027-01-02T08:23:10+01:00",
-      "last_published_at": "2027-01-02T08:41:59+01:00",
-      "lead": {
-        "id": "c6a3d93a5809",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/PvyWGb/efter-attackerna-flygtrafiken-paverkas",
-        "guid": "https://www.svd.se/a/PvyWGb/efter-attackerna-flygtrafiken-paverkas?utm_medium=rss",
-        "published_at": "2027-01-02T08:23:10+01:00",
-        "fetched_at": "2027-01-02T08:30:59+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/dc53e76a-5629-3063-9809-ecba5b8b79bd?format=auto&s=c11938bf197261aa62aa5de96774aa529e0d919a&w=1000",
-        "sv": {
-          "title": "Efter attackerna: Flygtrafiken påverkas",
-          "summary": "Flygtrafiken till och från länder i närheten av Persiska viken påverkas till följd av det nya…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "After the attacks: Air traffic affected",
-          "summary": "Air traffic to and from countries near the Persian Gulf is affected as a result of the new…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-02T08:31:05+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ea0bfd9455c2",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/efter-attackerna-flygtrafiken-paverkas",
-          "published_at": "2027-01-02T08:41:59+01:00",
-          "sv": {
-            "title": "Efter attackerna: Flygtrafiken påverkas"
-          },
-          "en": {
-            "title": "After the attacks: Air traffic affected"
-          }
-        },
-        {
-          "id": "c6a3d93a5809",
-          "source": "svd",
-          "url": "https://www.svd.se/a/PvyWGb/efter-attackerna-flygtrafiken-paverkas",
-          "published_at": "2027-01-02T08:23:10+01:00",
-          "sv": {
-            "title": "Efter attackerna: Flygtrafiken påverkas"
-          },
-          "en": {
-            "title": "After the attacks: Air traffic affected"
           }
         }
       ]
