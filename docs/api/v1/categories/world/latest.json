@@ -1,7 +1,59 @@
 {
-  "generated_at": "2027-01-02T06:31:02+01:00",
+  "generated_at": "2027-01-02T06:45:44+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "7d518f747c91",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/detta-har-hant-usas-attack-mot-iran",
+      "guid": "https://www.expressen.se/nyheter/varlden/detta-har-hant-usas-attack-mot-iran/",
+      "published_at": "2027-01-02T06:42:40+01:00",
+      "fetched_at": "2027-01-02T06:45:36+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Detta har hänt – USA:s attack mot Iran",
+        "summary": "USA och Israel har genomfört en attack av ”ett slag som sällan har skådats” mot Iran, enligt Donald Trump. Här är fyra saker att hålla koll på.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "What we know so far – the US attack on Iran",
+        "summary": "The US and Israel have carried out an attack of \"a blow rarely seen\" against Iran, according to Donald Trump. Here are four things to keep an eye on."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T06:45:42+01:00"
+      }
+    },
+    {
+      "id": "2d8576ffbc61",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9374440",
+      "guid": "rss:sr.se/article/9374440",
+      "published_at": "2027-01-02T06:35:00+01:00",
+      "fetched_at": "2027-01-02T06:45:34+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Uppgifter om dödade civila i Ukraina under vapenvilan",
+        "summary": "Sent på nyårsdagen avslutades den senaste två dygn långa vapenvilan mellan Ryssland och Ukraina. Även om stora drönar- och robotattackerna verkar ha uteblivit så har det liksom under julhelgens vapenvila kommit tusentals anklagelser om brott mot överenskommelsen, både från ryskt och ukrainskt…",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Reports of civilians killed in Ukraine during the ceasefire",
+        "summary": "The latest two-day ceasefire between Russia and Ukraine ended late on New Year's Day. Although large drone and missile attacks appear to have been absent, as during the Christmas holiday ceasefire, thousands of accusations of violations of the agreement have been made, from both Russian and Ukrainian sides…"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T06:45:42+01:00"
+      }
+    },
     {
       "id": "e5d992d77590",
       "schema_version": 1,
@@ -5299,60 +5351,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-31T02:45:44+01:00"
-      }
-    },
-    {
-      "id": "488c7d725f86",
-      "schema_version": 1,
-      "source": "svd",
-      "url": "https://www.svd.se/a/6PkL8L/kallor-trump-overvager-nya-attacker-mot-iran",
-      "guid": "https://www.svd.se/a/6PkL8L/kallor-trump-overvager-nya-attacker-mot-iran?utm_medium=rss",
-      "published_at": "2026-12-31T02:11:59+01:00",
-      "fetched_at": "2026-12-31T02:15:41+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/e5c6e05f-d421-35e4-876c-7f4dc2fa1986?format=auto&s=40f48cb88906ac93ba8c29ce56c40908fda8b93b&w=1000",
-      "sv": {
-        "title": "Källor: Trump överväger nya attacker mot Iran",
-        "summary": "USA:s president Donald Trump överväger allvarligt nya, storskaliga attacker mot Iran, uppger flera…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Sources: Trump considers new attacks on Iran",
-        "summary": "US President Donald Trump is seriously considering new, large-scale attacks on Iran, several sources say…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-31T02:15:45+01:00"
-      }
-    },
-    {
-      "id": "65228e9b48cc",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/lMz6lG/kallor-trump-overvager-nya-attacker-mot-iran",
-      "guid": "https://www.aftonbladet.se/nyheter/a/lMz6lG/kallor-trump-overvager-nya-attacker-mot-iran?utm_medium=rss",
-      "published_at": "2026-12-31T02:11:58+01:00",
-      "fetched_at": "2026-12-31T02:15:41+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/e5c6e05f-d421-35e4-876c-7f4dc2fa1986?format=auto&s=40f48cb88906ac93ba8c29ce56c40908fda8b93b&w=1000",
-      "sv": {
-        "title": "Källor: Trump överväger nya attacker mot Iran",
-        "summary": "USA:s president Donald Trump överväger allvarligt nya, storskaliga attacker mot Iran, uppger flera…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Sources: Trump considers new attacks on Iran",
-        "summary": "US President Donald Trump is seriously considering new, large-scale attacks on Iran, several sources say…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-31T02:15:45+01:00"
       }
     }
   ]
