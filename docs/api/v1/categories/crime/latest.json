@@ -1,7 +1,34 @@
 {
-  "generated_at": "2027-01-02T05:30:55+01:00",
+  "generated_at": "2027-01-02T06:01:00+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "89d98874a454",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/malmo/lindangens-vandning-sa-gick-omradet-fran-knarkcentrum-till-trygghet",
+      "guid": "294c8d7f-9af0-4571-bbea-86ad9c1afde4",
+      "published_at": "2027-01-02T06:00:00+01:00",
+      "fetched_at": "2027-01-02T06:00:54+01:00",
+      "category": "crime",
+      "image_url": "https://static.bonniernews.se/ba/47593009-2195-4e97-b41e-428360b1460e.jpeg?width=600",
+      "sv": {
+        "title": "Lindängens vändning – så blev området av med knarket",
+        "summary": "På torget i Lindängen centrum säljs vindruvor och hembakat. Här stod gängkillar i guldkedjor och skyddsvästar och krängde knark öppet på 10-talet. I polisens lägesbild pekar nu en pil uppåt, även om stämpeln ”särskilt utsatt” sitter kvar till 2027. Polisen har en förklaring till vändningen.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Lindängen's turnaround – how the area got rid of drugs",
+        "summary": "On the square in Lindängen centre, grapes and homemade baked goods are sold. Here, gang members in gold chains and bulletproof vests openly peddled drugs in the 2010s. In the police situation report, an arrow now points upward, although the 'particularly vulnerable' label remains until 2027. The police have an explanation for the turnaround."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T06:00:57+01:00"
+      }
+    },
     {
       "id": "709401599d45",
       "schema_version": 1,
@@ -5381,32 +5408,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T14:01:04+01:00"
-      }
-    },
-    {
-      "id": "c51f154110a3",
-      "schema_version": 1,
-      "source": "svt",
-      "url": "https://www.svt.se/nyheter/lokalt/sodertalje/forfalskad-honung-saldes-trots-saluforbud",
-      "guid": "https://www.svt.se/nyheter/lokalt/sodertalje/forfalskad-honung-saldes-trots-saluforbud",
-      "published_at": "2026-12-29T13:44:04+01:00",
-      "fetched_at": "2026-12-29T13:45:41+01:00",
-      "category": "crime",
-      "sv": {
-        "title": "Förfalskad honung såldes trots saluförbud",
-        "summary": "En grossist i Södertälje förbjöds i våras att sälja honung med otillåtet innehåll. Ett halvår senare gjordes en ny kontroll – och då fanns produkten fortsatt ute till försäljning.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Falsified honey sold despite sales ban",
-        "summary": "A wholesaler in Södertälje was banned earlier this year from selling honey with unauthorised content. Six months later a new inspection was carried out – and the product was still on sale."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T13:45:54+01:00"
       }
     }
   ]
