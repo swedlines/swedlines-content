@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:15:46+01:00",
+  "generated_at": "2027-01-02T11:30:57+01:00",
   "count": 16,
   "stories": [
     {
@@ -963,94 +963,6 @@
       ]
     },
     {
-      "id": "66988cc98a07",
-      "source_count": 4,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "expressen",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2027-01-01T23:22:45+01:00",
-      "last_published_at": "2027-01-01T23:26:55+01:00",
-      "lead": {
-        "id": "66988cc98a07",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/2v3RBv/explosioner-i-iran",
-        "guid": "https://www.svd.se/a/2v3RBv/explosioner-i-iran?utm_medium=rss",
-        "published_at": "2027-01-01T23:22:45+01:00",
-        "fetched_at": "2027-01-01T23:30:41+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Explosioner i Iran",
-          "summary": "Explosioner hörs i Mashhad i nordöstra Iran, rapporterar statskontrollerade nyhetsbyrån Mehr.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Explosions in Iran",
-          "summary": "Explosions are heard in Mashhad in north-eastern Iran, reports the state-controlled news agency Mehr."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-01T23:30:46+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "322924999d83",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/explosioner-i-iran",
-          "published_at": "2027-01-01T23:26:55+01:00",
-          "sv": {
-            "title": "Explosioner i Iran"
-          },
-          "en": {
-            "title": "Explosions in Iran"
-          }
-        },
-        {
-          "id": "a7a2b967f7a9",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/explosioner-i-iran",
-          "published_at": "2027-01-01T23:22:51+01:00",
-          "sv": {
-            "title": "Explosioner i Iran"
-          },
-          "en": {
-            "title": "Explosions in Iran"
-          }
-        },
-        {
-          "id": "6acbb1a67ef3",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/oM6dnK/explosioner-i-iran",
-          "published_at": "2027-01-01T23:22:45+01:00",
-          "sv": {
-            "title": "Explosioner i Iran"
-          },
-          "en": {
-            "title": "Explosions in Iran"
-          }
-        },
-        {
-          "id": "66988cc98a07",
-          "source": "svd",
-          "url": "https://www.svd.se/a/2v3RBv/explosioner-i-iran",
-          "published_at": "2027-01-01T23:22:45+01:00",
-          "sv": {
-            "title": "Explosioner i Iran"
-          },
-          "en": {
-            "title": "Explosions in Iran"
-          }
-        }
-      ]
-    },
-    {
       "id": "dc4330ec2c53",
       "source_count": 3,
       "sources": [
@@ -1344,6 +1256,69 @@
           },
           "en": {
             "title": "Explosions in Iran"
+          }
+        }
+      ]
+    },
+    {
+      "id": "13df21c50079",
+      "source_count": 2,
+      "sources": [
+        "aftonbladet",
+        "svd"
+      ],
+      "first_published_at": "2027-01-02T11:17:56+01:00",
+      "last_published_at": "2027-01-02T11:17:57+01:00",
+      "lead": {
+        "id": "13df21c50079",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/mM1GX0/expert-vill-stalla-kongressen-infor-fullbordat-faktum",
+        "guid": "https://www.aftonbladet.se/nyheter/a/mM1GX0/expert-vill-stalla-kongressen-infor-fullbordat-faktum?utm_medium=rss",
+        "published_at": "2027-01-02T11:17:56+01:00",
+        "fetched_at": "2027-01-02T11:30:47+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/0f1d1a0d-6f77-31cb-98f6-f7c227b7334b?format=auto&s=c030e265d136b300836484d59666bdf757ea2e80&w=1000",
+        "sv": {
+          "title": "Expert: Vill ställa kongressen inför fullbordat faktum",
+          "summary": "Med de nya attackerna mot Iran vill Donald Trump visa vem som bestämmer i utrikespolitiken – innan…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Expert: Wants to present Congress with a fait accompli",
+          "summary": "With the new attacks on Iran, Donald Trump wants to show who decides foreign policy – before…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T11:30:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9e67d9cd36da",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Ebwd3l/expert-vill-stalla-kongressen-infor-fullbordat-faktum",
+          "published_at": "2027-01-02T11:17:57+01:00",
+          "sv": {
+            "title": "Expert: Vill ställa kongressen inför fullbordat faktum"
+          },
+          "en": {
+            "title": "Expert: Wants to present Congress with a fait accompli"
+          }
+        },
+        {
+          "id": "13df21c50079",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/mM1GX0/expert-vill-stalla-kongressen-infor-fullbordat-faktum",
+          "published_at": "2027-01-02T11:17:56+01:00",
+          "sv": {
+            "title": "Expert: Vill ställa kongressen inför fullbordat faktum"
+          },
+          "en": {
+            "title": "Expert: Wants to present Congress with a fait accompli"
           }
         }
       ]
