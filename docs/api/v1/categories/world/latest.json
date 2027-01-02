@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-02T07:01:04+01:00",
+  "generated_at": "2027-01-02T07:45:54+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "e15c5f5ecf0f",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/tv/nyheter/varlden/turisternas-skrack-nar-vagorna-slar-in",
+      "guid": "https://www.expressen.se/tv/nyheter/varlden/turisternas-skrack-nar-vagorna-slar-in",
+      "published_at": "2027-01-02T07:31:22+01:00",
+      "fetched_at": "2027-01-02T07:45:46+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trotsar larmen – ångrar sig direkt",
+        "summary": "Turisternas skräck i svenskparadiset – kan bara se på",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Defying the alarms – immediately regrets it",
+        "summary": "Tourists' terror in the Swedish paradise – can only watch"
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T07:45:52+01:00"
+      }
+    },
     {
       "id": "e18e9f1900b3",
       "schema_version": 1,
@@ -5326,32 +5352,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-31T04:01:00+01:00"
-      }
-    },
-    {
-      "id": "812e8d8139b2",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9373962",
-      "guid": "rss:sr.se/article/9373962",
-      "published_at": "2026-12-31T03:00:00+01:00",
-      "fetched_at": "2026-12-31T03:15:35+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Dödssiffran efter explosionen i Belgrad stiger",
-        "summary": "I Serbien fortsätter dödstalet stiga efter de kraftiga explosionerna i en sprängämnesfabrik utanför Belgrad i mitten av december. Efter att ytterligare en person dött på sjukhus - har nu 21 personer bekräftats döda. Nästan 1 800 skadades också i explosionerna.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Death toll rises after explosion in Belgrade",
-        "summary": "In Serbia, the death toll continues to rise after the powerful explosions at an explosives factory outside Belgrade in mid-December. After another person died in hospital, 21 people have now been confirmed dead. Nearly 1,800 were also injured in the explosions."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-31T03:15:41+01:00"
       }
     }
   ]
