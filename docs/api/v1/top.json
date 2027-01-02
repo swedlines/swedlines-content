@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T12:31:17+01:00",
-  "count": 18,
+  "generated_at": "2027-01-02T12:45:51+01:00",
+  "count": 19,
   "stories": [
     {
       "id": "2cdbd429131f",
@@ -725,6 +725,94 @@
       ]
     },
     {
+      "id": "dc4330ec2c53",
+      "source_count": 4,
+      "sources": [
+        "sr",
+        "expressen",
+        "di",
+        "svd"
+      ],
+      "first_published_at": "2027-01-02T02:29:00+01:00",
+      "last_published_at": "2027-01-02T12:42:32+01:00",
+      "lead": {
+        "id": "dc4330ec2c53",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9374447",
+        "guid": "rss:sr.se/article/9374447",
+        "published_at": "2027-01-02T02:29:00+01:00",
+        "fetched_at": "2027-01-02T02:30:42+01:00",
+        "category": "world",
+        "sv": {
+          "title": "CNN: USA har använt ”Mother of all Bombs” i Iran",
+          "summary": "USA ska ha använt en MOAB, en så kallad ”Mother of all Bombs” när man anföll Iran under fredagskvällen, uppger en amerikansk myndighetskälla för CNN. Bomben är den kraftfullaste i USA:s arsenal som inte är ett kärnvapen och något som USA inte tidigare använt i Iran.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "CNN: USA has used \"Mother of all Bombs\" in Iran",
+          "summary": "The USA reportedly used a MOAB, a so-called \"Mother of all Bombs\", when it attacked Iran on Friday evening, according to an American government source speaking to CNN. The bomb is the most powerful in the USA's arsenal that is not a nuclear weapon, and something the USA has not previously used in Iran."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T02:30:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "035a640d4200",
+          "source": "svd",
+          "url": "https://www.svd.se/a/1v7g9J/usa-har-anvant-moab-i-iran-kallas-alla-bombers-moder",
+          "published_at": "2027-01-02T12:42:32+01:00",
+          "sv": {
+            "title": "Kallas ”alla bombers moder” – släpptes i natt"
+          },
+          "en": {
+            "title": "Kallas \"the mother of all bombs\" – released overnight"
+          }
+        },
+        {
+          "id": "6d0b3ac7e3ab",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/usa-har-anfallit-iran-med-alla-bombers-moder",
+          "published_at": "2027-01-02T10:07:08+01:00",
+          "sv": {
+            "title": "USA har anfallit Iran med ”alla bombers moder”"
+          },
+          "en": {
+            "title": "USA has attacked Iran with \"the mother of all bombs\""
+          }
+        },
+        {
+          "id": "68fe609d968e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/uppgifter-usa-anvande-alla-bombers-moder-mot-iran",
+          "published_at": "2027-01-02T03:05:11+01:00",
+          "sv": {
+            "title": "Uppgifter: USA använde ”alla bombers moder” mot Iran"
+          },
+          "en": {
+            "title": "Reports: US used \"mother of all bombs\" against Iran"
+          }
+        },
+        {
+          "id": "dc4330ec2c53",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9374447",
+          "published_at": "2027-01-02T02:29:00+01:00",
+          "sv": {
+            "title": "CNN: USA har använt ”Mother of all Bombs” i Iran"
+          },
+          "en": {
+            "title": "CNN: USA has used \"Mother of all Bombs\" in Iran"
+          }
+        }
+      ]
+    },
+    {
       "id": "5bca3ef67940",
       "source_count": 4,
       "sources": [
@@ -1064,81 +1152,6 @@
       ]
     },
     {
-      "id": "dc4330ec2c53",
-      "source_count": 3,
-      "sources": [
-        "sr",
-        "expressen",
-        "di"
-      ],
-      "first_published_at": "2027-01-02T02:29:00+01:00",
-      "last_published_at": "2027-01-02T10:07:08+01:00",
-      "lead": {
-        "id": "dc4330ec2c53",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9374447",
-        "guid": "rss:sr.se/article/9374447",
-        "published_at": "2027-01-02T02:29:00+01:00",
-        "fetched_at": "2027-01-02T02:30:42+01:00",
-        "category": "world",
-        "sv": {
-          "title": "CNN: USA har använt ”Mother of all Bombs” i Iran",
-          "summary": "USA ska ha använt en MOAB, en så kallad ”Mother of all Bombs” när man anföll Iran under fredagskvällen, uppger en amerikansk myndighetskälla för CNN. Bomben är den kraftfullaste i USA:s arsenal som inte är ett kärnvapen och något som USA inte tidigare använt i Iran.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "CNN: USA has used \"Mother of all Bombs\" in Iran",
-          "summary": "The USA reportedly used a MOAB, a so-called \"Mother of all Bombs\", when it attacked Iran on Friday evening, according to an American government source speaking to CNN. The bomb is the most powerful in the USA's arsenal that is not a nuclear weapon, and something the USA has not previously used in Iran."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-02T02:30:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "6d0b3ac7e3ab",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/usa-har-anfallit-iran-med-alla-bombers-moder",
-          "published_at": "2027-01-02T10:07:08+01:00",
-          "sv": {
-            "title": "USA har anfallit Iran med ”alla bombers moder”"
-          },
-          "en": {
-            "title": "USA has attacked Iran with \"the mother of all bombs\""
-          }
-        },
-        {
-          "id": "68fe609d968e",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/uppgifter-usa-anvande-alla-bombers-moder-mot-iran",
-          "published_at": "2027-01-02T03:05:11+01:00",
-          "sv": {
-            "title": "Uppgifter: USA använde ”alla bombers moder” mot Iran"
-          },
-          "en": {
-            "title": "Reports: US used \"mother of all bombs\" against Iran"
-          }
-        },
-        {
-          "id": "dc4330ec2c53",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9374447",
-          "published_at": "2027-01-02T02:29:00+01:00",
-          "sv": {
-            "title": "CNN: USA har använt ”Mother of all Bombs” i Iran"
-          },
-          "en": {
-            "title": "CNN: USA has used \"Mother of all Bombs\" in Iran"
-          }
-        }
-      ]
-    },
-    {
       "id": "5169a9719da8",
       "source_count": 3,
       "sources": [
@@ -1285,6 +1298,69 @@
           },
           "en": {
             "title": "Strömmer: Serious situation in an already tense region"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b191adb86c9b",
+      "source_count": 2,
+      "sources": [
+        "sydsvenskan",
+        "svd"
+      ],
+      "first_published_at": "2027-01-02T11:30:01+01:00",
+      "last_published_at": "2027-01-02T12:29:28+01:00",
+      "lead": {
+        "id": "b191adb86c9b",
+        "schema_version": 1,
+        "source": "sydsvenskan",
+        "url": "https://www.sydsvenskan.se/noje/van-gogh-tavla-attackerad-med-rodfarg",
+        "guid": "255d6525-5a46-41bd-97af-83c3040b8c4a",
+        "published_at": "2027-01-02T11:30:01+01:00",
+        "fetched_at": "2027-01-02T11:30:50+01:00",
+        "category": "culture",
+        "image_url": "https://static.bonniernews.se/ba/8eb6c52d-4ebb-4a27-93c9-d79a77a62294.jpg?width=600",
+        "sv": {
+          "title": "Van Gogh-tavla attackerad med rödfärg",
+          "summary": "Vincent van Goghs klassiska målning ”Stjärnenatt” har attackerats med röd färg på Museum of Modern Art (Moma) i New York, rapporterar Art News.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Van Gogh painting attacked with red paint",
+          "summary": "Vincent van Gogh's classic painting \"Starry Night\" has been attacked with red paint at the Museum of Modern Art (Moma) in New York, reports Art News."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T11:30:55+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "ce2f4bda8cde",
+          "source": "svd",
+          "url": "https://www.svd.se/a/0v4wK0/van-gogh-tavla-attackerad-med-rodfarg",
+          "published_at": "2027-01-02T12:29:28+01:00",
+          "sv": {
+            "title": "Van Gogh-tavla attackerad med rödfärg"
+          },
+          "en": {
+            "title": "Van Gogh painting attacked with red paint"
+          }
+        },
+        {
+          "id": "b191adb86c9b",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/noje/van-gogh-tavla-attackerad-med-rodfarg",
+          "published_at": "2027-01-02T11:30:01+01:00",
+          "sv": {
+            "title": "Van Gogh-tavla attackerad med rödfärg"
+          },
+          "en": {
+            "title": "Van Gogh painting attacked with red paint"
           }
         }
       ]
