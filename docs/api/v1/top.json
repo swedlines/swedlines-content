@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:45:54+01:00",
+  "generated_at": "2027-01-02T08:01:18+01:00",
   "count": 12,
   "stories": [
     {
@@ -170,7 +170,7 @@
         "di"
       ],
       "first_published_at": "2027-01-02T04:51:51+01:00",
-      "last_published_at": "2027-01-02T07:21:43+01:00",
+      "last_published_at": "2027-01-02T07:54:58+01:00",
       "lead": {
         "id": "3541079adc72",
         "schema_version": 1,
@@ -199,6 +199,42 @@
         }
       },
       "items": [
+        {
+          "id": "bead2fc01081",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/oM6dma/trump-om-khamenei-50-50-att-han-ar-dod",
+          "published_at": "2027-01-02T07:54:58+01:00",
+          "sv": {
+            "title": "Trump om Khamenei: ”50–50” att han är död"
+          },
+          "en": {
+            "title": "Trump on Khamenei: \"50–50\" that he is dead"
+          }
+        },
+        {
+          "id": "60e9f7e12478",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/stor-ilska-mot-trump-efter-attacken-forlorat-kontrollen",
+          "published_at": "2027-01-02T07:52:59+01:00",
+          "sv": {
+            "title": "Stor ilska mot Trump efter attacken: ”Tappat greppet”"
+          },
+          "en": {
+            "title": "Great anger at Trump after the attack: \"Lost his grip\""
+          }
+        },
+        {
+          "id": "9a5b2831e9a3",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/har-ar-irans-ledarskikt-maltavlorna-for-attacken",
+          "published_at": "2027-01-02T07:52:19+01:00",
+          "sv": {
+            "title": "Här är Irans ledarskikt – måltavlorna för attacken"
+          },
+          "en": {
+            "title": "Here is Iran's leadership – the targets of the attack"
+          }
+        },
         {
           "id": "8655aea443ae",
           "source": "di",
@@ -431,6 +467,94 @@
           },
           "en": {
             "title": "Democrats: Want to stop Iran war"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5bca3ef67940",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "sr",
+        "di",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2027-01-02T03:15:33+01:00",
+      "last_published_at": "2027-01-02T07:50:24+01:00",
+      "lead": {
+        "id": "5bca3ef67940",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/AR34Jq/brand-pa-tankfartyg-utanfor-danmark",
+        "guid": "https://www.aftonbladet.se/nyheter/a/AR34Jq/brand-pa-tankfartyg-utanfor-danmark?utm_medium=rss",
+        "published_at": "2027-01-02T03:15:33+01:00",
+        "fetched_at": "2027-01-02T03:30:48+01:00",
+        "category": "world",
+        "sv": {
+          "title": "Brand på tankfartyg utanför Danmark",
+          "summary": "Det brinner på ett tankfartyg utanför danska Hirtshals, rapporterar TV2 Nord.",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Fire on tanker ship off Denmark",
+          "summary": "A tanker ship is on fire off the Danish town of Hirtshals, TV2 Nord reports."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T03:30:53+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "00d4a1c2aaef",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/danmark/brand-pa-tankfartyg-utanfor-danmark",
+          "published_at": "2027-01-02T07:50:24+01:00",
+          "sv": {
+            "title": "Brand på tankfartyg utanför Danmark"
+          },
+          "en": {
+            "title": "Fire on tanker off Denmark"
+          }
+        },
+        {
+          "id": "ef2b72fa8b0c",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/brand-pa-tankfartyg-utanfor-danmark",
+          "published_at": "2027-01-02T07:31:11+01:00",
+          "sv": {
+            "title": "Brand på tankfartyg utanför Danmark"
+          },
+          "en": {
+            "title": "Fire on tanker off Denmark"
+          }
+        },
+        {
+          "id": "c133ae6c55c8",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9374449",
+          "published_at": "2027-01-02T05:07:00+01:00",
+          "sv": {
+            "title": "Ett tankfartyg brinner i Nordsjön – stor insats"
+          },
+          "en": {
+            "title": "Tanker on fire in the North Sea – major operation underway"
+          }
+        },
+        {
+          "id": "5bca3ef67940",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/AR34Jq/brand-pa-tankfartyg-utanfor-danmark",
+          "published_at": "2027-01-02T03:15:33+01:00",
+          "sv": {
+            "title": "Brand på tankfartyg utanför Danmark"
+          },
+          "en": {
+            "title": "Fire on tanker ship off Denmark"
           }
         }
       ]
@@ -796,81 +920,6 @@
           },
           "en": {
             "title": "Death toll rises after avalanche in Kashmir"
-          }
-        }
-      ]
-    },
-    {
-      "id": "5bca3ef67940",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "sr",
-        "di"
-      ],
-      "first_published_at": "2027-01-02T03:15:33+01:00",
-      "last_published_at": "2027-01-02T07:31:11+01:00",
-      "lead": {
-        "id": "5bca3ef67940",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/AR34Jq/brand-pa-tankfartyg-utanfor-danmark",
-        "guid": "https://www.aftonbladet.se/nyheter/a/AR34Jq/brand-pa-tankfartyg-utanfor-danmark?utm_medium=rss",
-        "published_at": "2027-01-02T03:15:33+01:00",
-        "fetched_at": "2027-01-02T03:30:48+01:00",
-        "category": "world",
-        "sv": {
-          "title": "Brand på tankfartyg utanför Danmark",
-          "summary": "Det brinner på ett tankfartyg utanför danska Hirtshals, rapporterar TV2 Nord.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Fire on tanker ship off Denmark",
-          "summary": "A tanker ship is on fire off the Danish town of Hirtshals, TV2 Nord reports."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-02T03:30:53+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "ef2b72fa8b0c",
-          "source": "di",
-          "url": "https://www.di.se/nyheter/brand-pa-tankfartyg-utanfor-danmark",
-          "published_at": "2027-01-02T07:31:11+01:00",
-          "sv": {
-            "title": "Brand på tankfartyg utanför Danmark"
-          },
-          "en": {
-            "title": "Fire on tanker off Denmark"
-          }
-        },
-        {
-          "id": "c133ae6c55c8",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9374449",
-          "published_at": "2027-01-02T05:07:00+01:00",
-          "sv": {
-            "title": "Ett tankfartyg brinner i Nordsjön – stor insats"
-          },
-          "en": {
-            "title": "Tanker on fire in the North Sea – major operation underway"
-          }
-        },
-        {
-          "id": "5bca3ef67940",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/AR34Jq/brand-pa-tankfartyg-utanfor-danmark",
-          "published_at": "2027-01-02T03:15:33+01:00",
-          "sv": {
-            "title": "Brand på tankfartyg utanför Danmark"
-          },
-          "en": {
-            "title": "Fire on tanker ship off Denmark"
           }
         }
       ]
