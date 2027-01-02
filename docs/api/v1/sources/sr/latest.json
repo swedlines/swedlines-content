@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-02T02:30:49+01:00",
+  "generated_at": "2027-01-02T05:15:42+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "c133ae6c55c8",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9374449",
+      "guid": "rss:sr.se/article/9374449",
+      "published_at": "2027-01-02T05:07:00+01:00",
+      "fetched_at": "2027-01-02T05:15:32+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Ett tankfartyg brinner i Nordsjön – stor insats",
+        "summary": "I Nordsjön brinner det på ett tankfartyg som befinner sig utanför den danska västkusten, det rapporterar TV2 Nord. Insatsen vid fartyget beskrivs som stor och pågående. I natt fördes flera personer i land från fartyget, men vissa var fortfarande var kvar ombord.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Tanker on fire in the North Sea – major operation underway",
+        "summary": "A tanker is on fire in the North Sea, off the Danish west coast, TV2 Nord reports. The operation at the vessel is described as large and ongoing. Overnight, several people were brought ashore from the ship, but some were still on board."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T05:15:40+01:00"
+      }
+    },
     {
       "id": "dc4330ec2c53",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T04:01:03+01:00"
-      }
-    },
-    {
-      "id": "5c398551ac10",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9371420",
-      "guid": "rss:sr.se/article/9371420",
-      "published_at": "2026-12-25T03:28:00+01:00",
-      "fetched_at": "2026-12-25T03:30:57+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Allt färre äktenskap i Kina – Wang letar make åt dottern",
-        "summary": "Oron växer hos kommunistpartiet som styr Kina för att unga väljer bort äktenskap - och därmed kanske också att skaffa barn. I en park i storstaden Shanghai letar föräldrar efter partners åt sina barn. \"Allt jag kräver är fyra saker\", säger pappan Wang som letar efter en make åt sin dotter.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Fewer and Fewer Marriages in China – Wang Looks for a Husband for His Daughter",
-        "summary": "Concern is growing in the Communist Party, which rules China, that young people are opting out of marriage – and therefore possibly also out of having children. In a park in the metropolis of Shanghai, parents look for partners for their children. \"All I require is four things\", says father Wang, who is looking for a husband for his daughter."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T03:31:02+01:00"
       }
     }
   ]
