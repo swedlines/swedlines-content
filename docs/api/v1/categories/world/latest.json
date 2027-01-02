@@ -1,7 +1,59 @@
 {
-  "generated_at": "2027-01-02T01:30:52+01:00",
+  "generated_at": "2027-01-02T01:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1072b65eaa50",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9374445",
+      "guid": "rss:sr.se/article/9374445",
+      "published_at": "2027-01-02T01:40:00+01:00",
+      "fetched_at": "2027-01-02T01:45:35+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Direktrapport om USA och Israels nya anfall mot Iran",
+        "summary": "1 januari 2027 bombar USA och Israel Iran igen. Irans högsta ledare Mojtaba Khamenei uppges ha varit en måltavlorna i attacken. Detta är Ekots direktrapport om händelseutvecklingen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Live report on the USA and Israel's new attack on Iran",
+        "summary": "On 1 January 2027, the USA and Israel bomb Iran again. Iran's supreme leader Mojtaba Khamenei is reportedly one of the targets in the attack. This is Ekot's live report on the developments."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T01:45:44+01:00"
+      }
+    },
+    {
+      "id": "2262a9f5c132",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/skracken-i-skyddsrummet-i-israel-jag-ar-radd",
+      "guid": "https://www.expressen.se/nyheter/varlden/skracken-i-skyddsrummet-i-israel-jag-ar-radd/",
+      "published_at": "2027-01-02T01:30:22+01:00",
+      "fetched_at": "2027-01-02T01:45:38+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Skräcken i skyddsrummet i Israel: ”Jag är rädd”",
+        "summary": "TEL AVIV. Robotlarmet går över hela Israel natten till lördagen. Kraftiga smällar hörs i Tel Aviv utanför skyddsrummet där Expressens utsände befinner sig. – Jag är rädd, det var fruktansvärt under kriget förra året, säger Danielle Naiberg, 28.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Fear in the shelter in Israel: \"I am scared\"",
+        "summary": "TEL AVIV. Missile alarms sound across all of Israel through the night to Saturday. Loud bangs are heard in Tel Aviv outside the shelter where Expressen's correspondent is. – I am scared, it was terrible during the war last year, says Danielle Naiberg, 28."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T01:45:44+01:00"
+      }
+    },
     {
       "id": "9566c06061b4",
       "schema_version": 1,
@@ -5300,59 +5352,6 @@
       "en": {
         "title": "Major power outages in Ukraine ahead of ceasefire",
         "summary": "Only hours remain until the temporary ceasefire between Russia and Ukraine is due to take effect…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-30T20:01:04+01:00"
-      }
-    },
-    {
-      "id": "d1f76cefaf57",
-      "schema_version": 1,
-      "source": "aftonbladet",
-      "url": "https://www.aftonbladet.se/nyheter/a/Lo1wy1/stora-stromavbrott-i-ukraina-infor-vapenvilan",
-      "guid": "https://www.aftonbladet.se/nyheter/a/Lo1wy1/stora-stromavbrott-i-ukraina-infor-vapenvilan?utm_medium=rss",
-      "published_at": "2026-12-30T19:48:39+01:00",
-      "fetched_at": "2026-12-30T20:00:57+01:00",
-      "category": "world",
-      "image_url": "https://akamai.vgc.no/v2/images/3d9b81eb-426b-3a00-9d8b-407bce5d3c93?format=auto&s=eb44ddde54335f2d1d986c35d472bb2fb2805555&w=1000",
-      "sv": {
-        "title": "Stora strömavbrott i Ukraina inför vapenvilan",
-        "summary": "Det är bara timmar kvar till att den tillfälliga vapenvilan mellan Ryssland och Ukraina ska träda i…",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Major power outages in Ukraine ahead of ceasefire",
-        "summary": "Only hours remain until the temporary ceasefire between Russia and Ukraine is due to take effect…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-30T20:01:04+01:00"
-      }
-    },
-    {
-      "id": "1308fb4d2c82",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9373082",
-      "guid": "rss:sr.se/article/9373082",
-      "published_at": "2026-12-30T19:46:00+01:00",
-      "fetched_at": "2026-12-30T20:00:55+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Trumps middag efter Kubaattacken lockade bara sex av 14 presidenter",
-        "summary": "Mindre än 48 timmar efter attacken mot Kuba i måndags höll Donald Trump en middag på sitt privata residens Mara-a-Lago i Florida med några av sina nära allierade i Latinamerika.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Trump's dinner after Cuba attack attracted only six of 14 presidents",
-        "summary": "Less than 48 hours after the attack on Cuba on Monday, Donald Trump held a dinner at his private residence Mar-a-Lago in Florida with some of his close allies in Latin America."
       },
       "translation": {
         "status": "done",

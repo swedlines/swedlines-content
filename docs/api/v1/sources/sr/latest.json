@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-02T00:45:43+01:00",
+  "generated_at": "2027-01-02T01:45:48+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "1072b65eaa50",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9374445",
+      "guid": "rss:sr.se/article/9374445",
+      "published_at": "2027-01-02T01:40:00+01:00",
+      "fetched_at": "2027-01-02T01:45:35+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Direktrapport om USA och Israels nya anfall mot Iran",
+        "summary": "1 januari 2027 bombar USA och Israel Iran igen. Irans högsta ledare Mojtaba Khamenei uppges ha varit en måltavlorna i attacken. Detta är Ekots direktrapport om händelseutvecklingen.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Live report on the USA and Israel's new attack on Iran",
+        "summary": "On 1 January 2027, the USA and Israel bomb Iran again. Iran's supreme leader Mojtaba Khamenei is reportedly one of the targets in the attack. This is Ekot's live report on the developments."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T01:45:44+01:00"
+      }
+    },
     {
       "id": "8c4cd40521af",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-24T20:15:41+01:00"
-      }
-    },
-    {
-      "id": "c78063772b26",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9371409",
-      "guid": "rss:sr.se/article/9371409",
-      "published_at": "2026-12-24T18:42:00+01:00",
-      "fetched_at": "2026-12-24T18:45:38+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "Oväder runt om i USA – hundratals flygavgångar inställda",
-        "summary": "Hårda vindar och kraftig nederbörd ställer till det för miljontals människor runtom i USA som väntas resa under och efter julhelgen. Stormvädret har drabbat stora delar av östra och mellanvästra USA och väntas tillta under eftermiddagen på julafton lokal tid och strax norr om New York och i…",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "Storms across the US – hundreds of flights cancelled",
-        "summary": "Strong winds and heavy precipitation are causing problems for millions of people across the US who are due to travel during and after the Christmas holiday. The storm has hit large parts of eastern and central US and is expected to intensify during the afternoon of Christmas Eve local time and just north of New York and in…"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-24T18:45:44+01:00"
       }
     }
   ]
