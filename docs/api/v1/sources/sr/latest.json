@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-02T05:30:55+01:00",
+  "generated_at": "2027-01-02T06:31:02+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "cbb1ce9405d1",
+      "schema_version": 1,
+      "source": "sr",
+      "url": "https://www.sverigesradio.se/artikel/9374453",
+      "guid": "rss:sr.se/article/9374453",
+      "published_at": "2027-01-02T06:22:00+01:00",
+      "fetched_at": "2027-01-02T06:30:48+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Trump efter nya attackerna mot Iran: Vill ha seger",
+        "summary": "USA och Israel gick till förnyat angrepp mot Iran sent på fredagskvällen. Båda de anfallande länderna beskriver det som en stor attack som kan hålla på länge. Ekots utrikesreporter Trygve Ulriksen Skogseth rapporterar från Washington.",
+        "summary_origin": "truncated"
+      },
+      "en": {
+        "title": "Trump after new attacks on Iran: Wants victory",
+        "summary": "USA and Israel launched a renewed offensive against Iran late on Friday evening. Both attacking countries describe it as a major attack that could last a long time. Ekot's foreign correspondent Trygve Ulriksen Skogseth reports from Washington."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T06:30:58+01:00"
+      }
+    },
     {
       "id": "5169a9719da8",
       "schema_version": 1,
@@ -5174,32 +5200,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-25T08:01:04+01:00"
-      }
-    },
-    {
-      "id": "8a76eaece8a6",
-      "schema_version": 1,
-      "source": "sr",
-      "url": "https://www.sverigesradio.se/artikel/9371448",
-      "guid": "rss:sr.se/article/9371448",
-      "published_at": "2026-12-25T06:57:00+01:00",
-      "fetched_at": "2026-12-25T07:00:50+01:00",
-      "category": "weather",
-      "sv": {
-        "title": "SMHI varnar för ishalka längs Norrlandskusten",
-        "summary": "SMHI har utfärdat en gul varning för plötslig ishalka längs stora delar av Norrlandskusten. Varningen gäller från klockan 18 till klockan 23 i kväll. Det beror på att blöta vägar snabbt kan frysa till under fredag kväll.",
-        "summary_origin": "truncated"
-      },
-      "en": {
-        "title": "SMHI warns of black ice along the Norrland coast",
-        "summary": "SMHI has issued a yellow warning for sudden black ice along large parts of the Norrland coast. The warning applies from 6 pm to 11 pm tonight. The reason is that wet roads can quickly freeze over on Friday evening."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-25T07:00:56+01:00"
       }
     }
   ]
