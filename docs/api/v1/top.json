@@ -1,7 +1,159 @@
 {
-  "generated_at": "2027-01-02T07:01:04+01:00",
-  "count": 16,
+  "generated_at": "2027-01-02T07:15:45+01:00",
+  "count": 15,
   "stories": [
+    {
+      "id": "3541079adc72",
+      "source_count": 7,
+      "sources": [
+        "svd",
+        "aftonbladet",
+        "sydsvenskan",
+        "expressen",
+        "dn",
+        "sr",
+        "di"
+      ],
+      "first_published_at": "2027-01-02T04:51:51+01:00",
+      "last_published_at": "2027-01-02T07:13:56+01:00",
+      "lead": {
+        "id": "3541079adc72",
+        "schema_version": 1,
+        "source": "svd",
+        "url": "https://www.svd.se/a/Oy3LPE/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
+        "guid": "https://www.svd.se/a/Oy3LPE/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig?utm_medium=rss",
+        "published_at": "2027-01-02T04:51:51+01:00",
+        "fetched_at": "2027-01-02T05:01:10+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/010dac60-c264-3948-b686-72c269541bea?format=auto&s=313bab4399297dafeaf01731fda3ffbc4d387ec9&w=1000",
+        "sv": {
+          "title": "Expert: Attacker ser ut att vara start på nytt krig",
+          "summary": "USA:s och Israels attacker ser ut att bli starten på ett nytt Irankrig, enligt Mellanösternexperten…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Expert: Attack appears to be start of new war",
+          "summary": "US and Israeli attacks appear set to become the start of a new Iran war, according to Middle East expert…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T05:01:16+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9c714955e9a9",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/usa-och-israel-riktar-nya-attacker-mot-iran",
+          "published_at": "2027-01-02T07:13:56+01:00",
+          "sv": {
+            "title": "USA och Israel riktar nya attacker mot Iran"
+          },
+          "en": {
+            "title": "USA and Israel launch new attacks on Iran"
+          }
+        },
+        {
+          "id": "e5d992d77590",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Br35ev/usa-och-israel-i-nya-attacker-mot-iran",
+          "published_at": "2027-01-02T06:22:12+01:00",
+          "sv": {
+            "title": "USA och Israel i nya attacker mot Iran"
+          },
+          "en": {
+            "title": "USA and Israel launch new attacks on Iran"
+          }
+        },
+        {
+          "id": "cbb1ce9405d1",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9374453",
+          "published_at": "2027-01-02T06:22:00+01:00",
+          "sv": {
+            "title": "Trump efter nya attackerna mot Iran: Vill ha seger"
+          },
+          "en": {
+            "title": "Trump after new attacks on Iran: Wants victory"
+          }
+        },
+        {
+          "id": "9fe349e29e09",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/direktrapport-trumps-attack-mot-iran",
+          "published_at": "2027-01-02T06:18:07+01:00",
+          "sv": {
+            "title": "Direktrapport: Trumps attack mot Iran"
+          },
+          "en": {
+            "title": "Live report: Trump's attack on Iran"
+          }
+        },
+        {
+          "id": "69f3d0021438",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
+          "published_at": "2027-01-02T06:11:36+01:00",
+          "sv": {
+            "title": "Expert: Attacker ser ut att vara start på nytt krig"
+          },
+          "en": {
+            "title": "Expert: Attack looks set to start new war"
+          }
+        },
+        {
+          "id": "16597add0c70",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/experten-darfor-attackerar-trump-iran-nu",
+          "published_at": "2027-01-02T05:50:32+01:00",
+          "sv": {
+            "title": "Experten: Därför attackerar Trump Iran nu"
+          },
+          "en": {
+            "title": "Expert: This is why Trump is attacking Iran now"
+          }
+        },
+        {
+          "id": "db195727aa99",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
+          "published_at": "2027-01-02T04:52:14+01:00",
+          "sv": {
+            "title": "Expert: Attacker ser ut att vara start på nytt krig"
+          },
+          "en": {
+            "title": "Expert: Attack appears to be start of new war"
+          }
+        },
+        {
+          "id": "ead3552267a3",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/53nAMb/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
+          "published_at": "2027-01-02T04:51:51+01:00",
+          "sv": {
+            "title": "Expert: Attacker ser ut att vara start på nytt krig"
+          },
+          "en": {
+            "title": "Expert: Attack appears to be start of new war"
+          }
+        },
+        {
+          "id": "3541079adc72",
+          "source": "svd",
+          "url": "https://www.svd.se/a/Oy3LPE/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
+          "published_at": "2027-01-02T04:51:51+01:00",
+          "sv": {
+            "title": "Expert: Attacker ser ut att vara start på nytt krig"
+          },
+          "en": {
+            "title": "Expert: Attack appears to be start of new war"
+          }
+        }
+      ]
+    },
     {
       "id": "2cdbd429131f",
       "source_count": 7,
@@ -140,145 +292,6 @@
           },
           "en": {
             "title": "Trump: USA has attacked Iran"
-          }
-        }
-      ]
-    },
-    {
-      "id": "3541079adc72",
-      "source_count": 6,
-      "sources": [
-        "svd",
-        "aftonbladet",
-        "sydsvenskan",
-        "expressen",
-        "dn",
-        "sr"
-      ],
-      "first_published_at": "2027-01-02T04:51:51+01:00",
-      "last_published_at": "2027-01-02T06:22:12+01:00",
-      "lead": {
-        "id": "3541079adc72",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/Oy3LPE/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
-        "guid": "https://www.svd.se/a/Oy3LPE/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig?utm_medium=rss",
-        "published_at": "2027-01-02T04:51:51+01:00",
-        "fetched_at": "2027-01-02T05:01:10+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/010dac60-c264-3948-b686-72c269541bea?format=auto&s=313bab4399297dafeaf01731fda3ffbc4d387ec9&w=1000",
-        "sv": {
-          "title": "Expert: Attacker ser ut att vara start på nytt krig",
-          "summary": "USA:s och Israels attacker ser ut att bli starten på ett nytt Irankrig, enligt Mellanösternexperten…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Expert: Attack appears to be start of new war",
-          "summary": "US and Israeli attacks appear set to become the start of a new Iran war, according to Middle East expert…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-02T05:01:16+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "e5d992d77590",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Br35ev/usa-och-israel-i-nya-attacker-mot-iran",
-          "published_at": "2027-01-02T06:22:12+01:00",
-          "sv": {
-            "title": "USA och Israel i nya attacker mot Iran"
-          },
-          "en": {
-            "title": "USA and Israel launch new attacks on Iran"
-          }
-        },
-        {
-          "id": "cbb1ce9405d1",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9374453",
-          "published_at": "2027-01-02T06:22:00+01:00",
-          "sv": {
-            "title": "Trump efter nya attackerna mot Iran: Vill ha seger"
-          },
-          "en": {
-            "title": "Trump after new attacks on Iran: Wants victory"
-          }
-        },
-        {
-          "id": "9fe349e29e09",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/direktrapport-trumps-attack-mot-iran",
-          "published_at": "2027-01-02T06:18:07+01:00",
-          "sv": {
-            "title": "Direktrapport: Trumps attack mot Iran"
-          },
-          "en": {
-            "title": "Live report: Trump's attack on Iran"
-          }
-        },
-        {
-          "id": "69f3d0021438",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
-          "published_at": "2027-01-02T06:11:36+01:00",
-          "sv": {
-            "title": "Expert: Attacker ser ut att vara start på nytt krig"
-          },
-          "en": {
-            "title": "Expert: Attack looks set to start new war"
-          }
-        },
-        {
-          "id": "16597add0c70",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/experten-darfor-attackerar-trump-iran-nu",
-          "published_at": "2027-01-02T05:50:32+01:00",
-          "sv": {
-            "title": "Experten: Därför attackerar Trump Iran nu"
-          },
-          "en": {
-            "title": "Expert: This is why Trump is attacking Iran now"
-          }
-        },
-        {
-          "id": "db195727aa99",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
-          "published_at": "2027-01-02T04:52:14+01:00",
-          "sv": {
-            "title": "Expert: Attacker ser ut att vara start på nytt krig"
-          },
-          "en": {
-            "title": "Expert: Attack appears to be start of new war"
-          }
-        },
-        {
-          "id": "ead3552267a3",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/53nAMb/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
-          "published_at": "2027-01-02T04:51:51+01:00",
-          "sv": {
-            "title": "Expert: Attacker ser ut att vara start på nytt krig"
-          },
-          "en": {
-            "title": "Expert: Attack appears to be start of new war"
-          }
-        },
-        {
-          "id": "3541079adc72",
-          "source": "svd",
-          "url": "https://www.svd.se/a/Oy3LPE/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
-          "published_at": "2027-01-02T04:51:51+01:00",
-          "sv": {
-            "title": "Expert: Attacker ser ut att vara start på nytt krig"
-          },
-          "en": {
-            "title": "Expert: Attack appears to be start of new war"
           }
         }
       ]
@@ -1252,68 +1265,6 @@
           },
           "en": {
             "title": "Pokémon league on the run – suspected of million-kronor theft"
-          }
-        }
-      ]
-    },
-    {
-      "id": "8d3fefb9f1d5",
-      "source_count": 2,
-      "sources": [
-        "expressen",
-        "gp"
-      ],
-      "first_published_at": "2027-01-01T16:06:46+01:00",
-      "last_published_at": "2027-01-01T19:01:35+01:00",
-      "lead": {
-        "id": "8d3fefb9f1d5",
-        "schema_version": 1,
-        "source": "expressen",
-        "url": "https://www.expressen.se/nyheter/varlden/hon-jagas-efter-frys--attackerna",
-        "guid": "https://www.expressen.se/nyheter/varlden/hon-jagas-efter-frys--attackerna/",
-        "published_at": "2027-01-01T16:06:46+01:00",
-        "fetched_at": "2027-01-01T16:15:35+01:00",
-        "category": "crime",
-        "sv": {
-          "title": "Hon jagas – efter frys- attackerna",
-          "summary": "I november hackades kylar och frysar i Europa, bland annat i Sverige. Ica- och Coop-butiker fick slänga mat för miljoner efter att frysarnas temperaturer höjts till uppemot 80 grader. Nu jagas Olga Evstratova, 23, i hela Europa.",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "She is being hunted – after the freezer attacks",
-          "summary": "In November, refrigerators and freezers were hacked across Europe, including in Sweden. Ica and Coop stores had to throw away food worth millions after the freezers' temperatures were raised to as high as 80 degrees. Now Olga Evstratova, 23, is being hunted across Europe."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-01T16:15:40+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "94939b4d354e",
-          "source": "gp",
-          "url": "https://www.gp.se/krim/olga-23-jagas-efter-kyl-och-frysattackerna-runt-om-i-europa.291915cb-25e3-5382-bad1-b0cf84b91cad",
-          "published_at": "2027-01-01T19:01:35+01:00",
-          "sv": {
-            "title": "Olga, 23, jagas av polis – efter frysattackerna"
-          },
-          "en": {
-            "title": "Olga, 23, hunted by police – after the freeze attacks"
-          }
-        },
-        {
-          "id": "8d3fefb9f1d5",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/hon-jagas-efter-frys--attackerna",
-          "published_at": "2027-01-01T16:06:46+01:00",
-          "sv": {
-            "title": "Hon jagas – efter frys- attackerna"
-          },
-          "en": {
-            "title": "She is being hunted – after the freezer attacks"
           }
         }
       ]
