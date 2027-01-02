@@ -1,7 +1,149 @@
 {
-  "generated_at": "2027-01-02T01:45:48+01:00",
+  "generated_at": "2027-01-02T02:15:46+01:00",
   "count": 22,
   "stories": [
+    {
+      "id": "2cdbd429131f",
+      "source_count": 7,
+      "sources": [
+        "tv4",
+        "dn",
+        "expressen",
+        "sr",
+        "svd",
+        "aftonbladet",
+        "sydsvenskan"
+      ],
+      "first_published_at": "2027-01-01T23:22:42+01:00",
+      "last_published_at": "2027-01-02T02:06:19+01:00",
+      "lead": {
+        "id": "2cdbd429131f",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
+        "guid": "tt-270101-iranoro1-3ab74cb7",
+        "published_at": "2027-01-01T23:22:42+01:00",
+        "fetched_at": "2027-01-02T00:30:45+01:00",
+        "category": "world",
+        "feed_categories": [
+          "Irankriget"
+        ],
+        "sv": {
+          "title": "Trump: USA har attackerat Iran",
+          "summary": "Explosioner har hörts i Irans huvudstad Teheran, rapporterar flera medier med reportrar på plats i staden. Enligt uppgifter till Axios har USA och Israel riktat attacker mot flera platser i Iran.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Trump: USA has attacked Iran",
+          "summary": "Explosions have been heard in Iran's capital, Tehran, media outlets report, with reporters on the ground in the city. According to Axios, the USA and Israel have launched strikes on several locations in Iran."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T00:30:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "fdf0fa0b3854",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/attacker-runt-om-i-mellanostern",
+          "published_at": "2027-01-02T02:06:19+01:00",
+          "sv": {
+            "title": "Attacker runt om i Mellanöstern"
+          },
+          "en": {
+            "title": "Attacks across the Middle East"
+          }
+        },
+        {
+          "id": "aad0b7c49df4",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/kM34mL/attacker-runt-om-i-mellanostern",
+          "published_at": "2027-01-02T02:05:51+01:00",
+          "sv": {
+            "title": "Attacker runt om i Mellanöstern"
+          },
+          "en": {
+            "title": "Attacks across the Middle East"
+          }
+        },
+        {
+          "id": "4b580438a127",
+          "source": "svd",
+          "url": "https://www.svd.se/a/dJmoqB/attacker-runt-om-i-mellanostern",
+          "published_at": "2027-01-02T02:05:51+01:00",
+          "sv": {
+            "title": "Attacker runt om i Mellanöstern"
+          },
+          "en": {
+            "title": "Attacks across the Middle East"
+          }
+        },
+        {
+          "id": "1072b65eaa50",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9374445",
+          "published_at": "2027-01-02T01:40:00+01:00",
+          "sv": {
+            "title": "Direktrapport om USA och Israels nya anfall mot Iran"
+          },
+          "en": {
+            "title": "Live report on the USA and Israel's new attack on Iran"
+          }
+        },
+        {
+          "id": "2262a9f5c132",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/skracken-i-skyddsrummet-i-israel-jag-ar-radd",
+          "published_at": "2027-01-02T01:30:22+01:00",
+          "sv": {
+            "title": "Skräcken i skyddsrummet i Israel: ”Jag är rädd”"
+          },
+          "en": {
+            "title": "Fear in the shelter in Israel: \"I am scared\""
+          }
+        },
+        {
+          "id": "9566c06061b4",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/iran-utlovar-forkrossande-svar-pa-attackerna",
+          "published_at": "2027-01-02T01:18:12+01:00",
+          "sv": {
+            "title": "Iran utlovar ”förkrossande” svar på attackerna"
+          },
+          "en": {
+            "title": "Iran promises “crushing” response to attacks"
+          }
+        },
+        {
+          "id": "7f2fbda40409",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/usa-och-israel-attackerar-mal-i-iran",
+          "published_at": "2027-01-02T00:39:35+01:00",
+          "sv": {
+            "title": "USA och Israel har attackerat mål i Iran"
+          },
+          "en": {
+            "title": "US and Israel have attacked targets in Iran"
+          }
+        },
+        {
+          "id": "2cdbd429131f",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
+          "published_at": "2027-01-01T23:22:42+01:00",
+          "sv": {
+            "title": "Trump: USA har attackerat Iran"
+          },
+          "en": {
+            "title": "Trump: USA has attacked Iran"
+          }
+        }
+      ]
+    },
     {
       "id": "0e13090332ee",
       "source_count": 6,
@@ -286,109 +428,6 @@
           },
           "en": {
             "title": "Man shot dead nine-year-old girl – suspected of threatening family"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2cdbd429131f",
-      "source_count": 4,
-      "sources": [
-        "tv4",
-        "dn",
-        "expressen",
-        "sr"
-      ],
-      "first_published_at": "2027-01-01T23:22:42+01:00",
-      "last_published_at": "2027-01-02T01:40:00+01:00",
-      "lead": {
-        "id": "2cdbd429131f",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
-        "guid": "tt-270101-iranoro1-3ab74cb7",
-        "published_at": "2027-01-01T23:22:42+01:00",
-        "fetched_at": "2027-01-02T00:30:45+01:00",
-        "category": "world",
-        "feed_categories": [
-          "Irankriget"
-        ],
-        "sv": {
-          "title": "Trump: USA har attackerat Iran",
-          "summary": "Explosioner har hörts i Irans huvudstad Teheran, rapporterar flera medier med reportrar på plats i staden. Enligt uppgifter till Axios har USA och Israel riktat attacker mot flera platser i Iran.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Trump: USA has attacked Iran",
-          "summary": "Explosions have been heard in Iran's capital, Tehran, media outlets report, with reporters on the ground in the city. According to Axios, the USA and Israel have launched strikes on several locations in Iran."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-02T00:30:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "1072b65eaa50",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9374445",
-          "published_at": "2027-01-02T01:40:00+01:00",
-          "sv": {
-            "title": "Direktrapport om USA och Israels nya anfall mot Iran"
-          },
-          "en": {
-            "title": "Live report on the USA and Israel's new attack on Iran"
-          }
-        },
-        {
-          "id": "2262a9f5c132",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/skracken-i-skyddsrummet-i-israel-jag-ar-radd",
-          "published_at": "2027-01-02T01:30:22+01:00",
-          "sv": {
-            "title": "Skräcken i skyddsrummet i Israel: ”Jag är rädd”"
-          },
-          "en": {
-            "title": "Fear in the shelter in Israel: \"I am scared\""
-          }
-        },
-        {
-          "id": "9566c06061b4",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/iran-utlovar-forkrossande-svar-pa-attackerna",
-          "published_at": "2027-01-02T01:18:12+01:00",
-          "sv": {
-            "title": "Iran utlovar ”förkrossande” svar på attackerna"
-          },
-          "en": {
-            "title": "Iran promises “crushing” response to attacks"
-          }
-        },
-        {
-          "id": "7f2fbda40409",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/usa-och-israel-attackerar-mal-i-iran",
-          "published_at": "2027-01-02T00:39:35+01:00",
-          "sv": {
-            "title": "USA och Israel har attackerat mål i Iran"
-          },
-          "en": {
-            "title": "US and Israel have attacked targets in Iran"
-          }
-        },
-        {
-          "id": "2cdbd429131f",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
-          "published_at": "2027-01-01T23:22:42+01:00",
-          "sv": {
-            "title": "Trump: USA har attackerat Iran"
-          },
-          "en": {
-            "title": "Trump: USA has attacked Iran"
           }
         }
       ]
