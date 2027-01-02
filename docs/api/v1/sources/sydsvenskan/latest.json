@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-02T02:15:46+01:00",
+  "generated_at": "2027-01-02T02:30:49+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "0fc1727e0339",
+      "schema_version": 1,
+      "source": "sydsvenskan",
+      "url": "https://www.sydsvenskan.se/staffanstorp/bil-voltat-utanfor-staffanstorp-oklart-skadelage",
+      "guid": "ee84e951-9552-4bac-9eb7-eb7c00211ba6",
+      "published_at": "2027-01-02T02:20:18+01:00",
+      "fetched_at": "2027-01-02T02:30:45+01:00",
+      "category": "sweden",
+      "sv": {
+        "title": "Bil voltat utanför Staffanstorp – oklart skadeläge",
+        "summary": "En personbil har voltat i Esarp utanför Staffanstorp. Kongsmarksvägen är avstängd under räddningsarbetet.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Car overturns outside Staffanstorp – extent of injuries unclear",
+        "summary": "A passenger car has overturned in Esarp outside Staffanstorp. Kongsmarksvägen is closed during the rescue operation."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T02:30:48+01:00"
+      }
+    },
     {
       "id": "fdf0fa0b3854",
       "schema_version": 1,
@@ -5193,30 +5219,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-29T06:15:46+01:00"
-      }
-    },
-    {
-      "id": "42a26bacdda0",
-      "schema_version": 1,
-      "source": "sydsvenskan",
-      "url": "https://www.sydsvenskan.se/opinion/kolumnen/ryssland-passerar-gransen-sa-agerar-en-brutal-fiendestat",
-      "guid": "0cbce93e-b432-4e77-83b5-7181e6e8e4e4",
-      "published_at": "2026-12-29T06:00:00+01:00",
-      "fetched_at": "2026-12-29T06:00:57+01:00",
-      "category": "world",
-      "image_url": "https://static.bonniernews.se/ba/5b12607e-dfae-4e86-bb81-1254966d51d1.jpeg?width=600",
-      "sv": {
-        "title": "Ryssland passerar gränsen – så agerar en brutal fiendestat"
-      },
-      "en": {
-        "title": "Russia crosses the line – how a brutal enemy state acts"
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-29T06:01:00+01:00"
       }
     }
   ]
