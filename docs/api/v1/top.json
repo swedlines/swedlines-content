@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:30:56+01:00",
+  "generated_at": "2027-01-02T10:15:47+01:00",
   "count": 17,
   "stories": [
     {
@@ -1051,6 +1051,81 @@
       ]
     },
     {
+      "id": "dc4330ec2c53",
+      "source_count": 3,
+      "sources": [
+        "sr",
+        "expressen",
+        "di"
+      ],
+      "first_published_at": "2027-01-02T02:29:00+01:00",
+      "last_published_at": "2027-01-02T10:07:08+01:00",
+      "lead": {
+        "id": "dc4330ec2c53",
+        "schema_version": 1,
+        "source": "sr",
+        "url": "https://www.sverigesradio.se/artikel/9374447",
+        "guid": "rss:sr.se/article/9374447",
+        "published_at": "2027-01-02T02:29:00+01:00",
+        "fetched_at": "2027-01-02T02:30:42+01:00",
+        "category": "world",
+        "sv": {
+          "title": "CNN: USA har använt ”Mother of all Bombs” i Iran",
+          "summary": "USA ska ha använt en MOAB, en så kallad ”Mother of all Bombs” när man anföll Iran under fredagskvällen, uppger en amerikansk myndighetskälla för CNN. Bomben är den kraftfullaste i USA:s arsenal som inte är ett kärnvapen och något som USA inte tidigare använt i Iran.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "CNN: USA has used \"Mother of all Bombs\" in Iran",
+          "summary": "The USA reportedly used a MOAB, a so-called \"Mother of all Bombs\", when it attacked Iran on Friday evening, according to an American government source speaking to CNN. The bomb is the most powerful in the USA's arsenal that is not a nuclear weapon, and something the USA has not previously used in Iran."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T02:30:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "6d0b3ac7e3ab",
+          "source": "di",
+          "url": "https://www.di.se/nyheter/usa-har-anfallit-iran-med-alla-bombers-moder",
+          "published_at": "2027-01-02T10:07:08+01:00",
+          "sv": {
+            "title": "USA har anfallit Iran med ”alla bombers moder”"
+          },
+          "en": {
+            "title": "USA has attacked Iran with \"the mother of all bombs\""
+          }
+        },
+        {
+          "id": "68fe609d968e",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/uppgifter-usa-anvande-alla-bombers-moder-mot-iran",
+          "published_at": "2027-01-02T03:05:11+01:00",
+          "sv": {
+            "title": "Uppgifter: USA använde ”alla bombers moder” mot Iran"
+          },
+          "en": {
+            "title": "Reports: US used \"mother of all bombs\" against Iran"
+          }
+        },
+        {
+          "id": "dc4330ec2c53",
+          "source": "sr",
+          "url": "https://www.sverigesradio.se/artikel/9374447",
+          "published_at": "2027-01-02T02:29:00+01:00",
+          "sv": {
+            "title": "CNN: USA har använt ”Mother of all Bombs” i Iran"
+          },
+          "en": {
+            "title": "CNN: USA has used \"Mother of all Bombs\" in Iran"
+          }
+        }
+      ]
+    },
+    {
       "id": "5169a9719da8",
       "source_count": 3,
       "sources": [
@@ -1519,68 +1594,6 @@
           },
           "en": {
             "title": "What we know so far – the US attack on Iran"
-          }
-        }
-      ]
-    },
-    {
-      "id": "dc4330ec2c53",
-      "source_count": 2,
-      "sources": [
-        "sr",
-        "expressen"
-      ],
-      "first_published_at": "2027-01-02T02:29:00+01:00",
-      "last_published_at": "2027-01-02T03:05:11+01:00",
-      "lead": {
-        "id": "dc4330ec2c53",
-        "schema_version": 1,
-        "source": "sr",
-        "url": "https://www.sverigesradio.se/artikel/9374447",
-        "guid": "rss:sr.se/article/9374447",
-        "published_at": "2027-01-02T02:29:00+01:00",
-        "fetched_at": "2027-01-02T02:30:42+01:00",
-        "category": "world",
-        "sv": {
-          "title": "CNN: USA har använt ”Mother of all Bombs” i Iran",
-          "summary": "USA ska ha använt en MOAB, en så kallad ”Mother of all Bombs” när man anföll Iran under fredagskvällen, uppger en amerikansk myndighetskälla för CNN. Bomben är den kraftfullaste i USA:s arsenal som inte är ett kärnvapen och något som USA inte tidigare använt i Iran.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "CNN: USA has used \"Mother of all Bombs\" in Iran",
-          "summary": "The USA reportedly used a MOAB, a so-called \"Mother of all Bombs\", when it attacked Iran on Friday evening, according to an American government source speaking to CNN. The bomb is the most powerful in the USA's arsenal that is not a nuclear weapon, and something the USA has not previously used in Iran."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-02T02:30:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "68fe609d968e",
-          "source": "expressen",
-          "url": "https://www.expressen.se/nyheter/varlden/uppgifter-usa-anvande-alla-bombers-moder-mot-iran",
-          "published_at": "2027-01-02T03:05:11+01:00",
-          "sv": {
-            "title": "Uppgifter: USA använde ”alla bombers moder” mot Iran"
-          },
-          "en": {
-            "title": "Reports: US used \"mother of all bombs\" against Iran"
-          }
-        },
-        {
-          "id": "dc4330ec2c53",
-          "source": "sr",
-          "url": "https://www.sverigesradio.se/artikel/9374447",
-          "published_at": "2027-01-02T02:29:00+01:00",
-          "sv": {
-            "title": "CNN: USA har använt ”Mother of all Bombs” i Iran"
-          },
-          "en": {
-            "title": "CNN: USA has used \"Mother of all Bombs\" in Iran"
           }
         }
       ]
