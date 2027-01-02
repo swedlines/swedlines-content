@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T01:15:43+01:00",
-  "count": 25,
+  "generated_at": "2027-01-02T01:30:52+01:00",
+  "count": 24,
   "stories": [
     {
       "id": "0e13090332ee",
@@ -844,6 +844,84 @@
       ]
     },
     {
+      "id": "2cdbd429131f",
+      "source_count": 3,
+      "sources": [
+        "tv4",
+        "dn",
+        "expressen"
+      ],
+      "first_published_at": "2027-01-01T23:22:42+01:00",
+      "last_published_at": "2027-01-02T01:18:12+01:00",
+      "lead": {
+        "id": "2cdbd429131f",
+        "schema_version": 1,
+        "source": "tv4",
+        "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
+        "guid": "tt-270101-iranoro1-3ab74cb7",
+        "published_at": "2027-01-01T23:22:42+01:00",
+        "fetched_at": "2027-01-02T00:30:45+01:00",
+        "category": "world",
+        "feed_categories": [
+          "Irankriget"
+        ],
+        "sv": {
+          "title": "Trump: USA har attackerat Iran",
+          "summary": "Explosioner har hörts i Irans huvudstad Teheran, rapporterar flera medier med reportrar på plats i staden. Enligt uppgifter till Axios har USA och Israel riktat attacker mot flera platser i Iran.",
+          "summary_origin": "truncated"
+        },
+        "en": {
+          "title": "Trump: USA has attacked Iran",
+          "summary": "Explosions have been heard in Iran's capital, Tehran, media outlets report, with reporters on the ground in the city. According to Axios, the USA and Israel have launched strikes on several locations in Iran."
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T00:30:48+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "9566c06061b4",
+          "source": "expressen",
+          "url": "https://www.expressen.se/nyheter/varlden/iran-utlovar-forkrossande-svar-pa-attackerna",
+          "published_at": "2027-01-02T01:18:12+01:00",
+          "sv": {
+            "title": "Iran utlovar ”förkrossande” svar på attackerna"
+          },
+          "en": {
+            "title": "Iran promises “crushing” response to attacks"
+          }
+        },
+        {
+          "id": "7f2fbda40409",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/usa-och-israel-attackerar-mal-i-iran",
+          "published_at": "2027-01-02T00:39:35+01:00",
+          "sv": {
+            "title": "USA och Israel har attackerat mål i Iran"
+          },
+          "en": {
+            "title": "US and Israel have attacked targets in Iran"
+          }
+        },
+        {
+          "id": "2cdbd429131f",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
+          "published_at": "2027-01-01T23:22:42+01:00",
+          "sv": {
+            "title": "Trump: USA har attackerat Iran"
+          },
+          "en": {
+            "title": "Trump: USA has attacked Iran"
+          }
+        }
+      ]
+    },
+    {
       "id": "a79861e0e7eb",
       "source_count": 3,
       "sources": [
@@ -1663,155 +1741,6 @@
           },
           "en": {
             "title": "Man requested remanded in custody for attack on politician in Bollnäs"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ae10d36f6e5c",
-      "source_count": 3,
-      "sources": [
-        "svd",
-        "sydsvenskan",
-        "dn"
-      ],
-      "first_published_at": "2027-01-01T11:39:29+01:00",
-      "last_published_at": "2027-01-01T13:22:16+01:00",
-      "lead": {
-        "id": "ae10d36f6e5c",
-        "schema_version": 1,
-        "source": "svd",
-        "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81758",
-        "guid": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81758&utm_medium=rss",
-        "published_at": "2027-01-01T11:39:29+01:00",
-        "fetched_at": "2027-01-01T11:45:43+01:00",
-        "category": "sports",
-        "sv": {
-          "title": "Maja Dahlqvist skrällseger i Tour de ski"
-        },
-        "en": {
-          "title": "Maja Dahlqvist upset win in Tour de Ski"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-01T11:45:47+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "5da724e57a3d",
-          "source": "svd",
-          "url": "https://www.svd.se/a/53nPQW/dahlqvist-knacker-svahn-i-vaderkaoset-forvanad",
-          "published_at": "2027-01-01T13:22:16+01:00",
-          "sv": {
-            "title": "”Jag är väldigt förvånad att jag vann”"
-          },
-          "en": {
-            "title": "\"I'm very surprised that I won\""
-          }
-        },
-        {
-          "id": "12b5b644f9b2",
-          "source": "dn",
-          "url": "https://www.dn.se/sport/dahlqvist-knacker-svahn-i-vaderkaoset-forvanad",
-          "published_at": "2027-01-01T13:18:58+01:00",
-          "sv": {
-            "title": "Dahlqvist knäcker Svahn i väderkaoset: ”Förvånad”"
-          },
-          "en": {
-            "title": "Dahlqvist beats Svahn in the weather chaos: \"Surprised\""
-          }
-        },
-        {
-          "id": "7f008113c44c",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/sport/dahlqvist-vinner-sprinten-i-vaderkaoset",
-          "published_at": "2027-01-01T11:45:03+01:00",
-          "sv": {
-            "title": "Dahlqvist vinner sprinten i väderkaoset: ”Förvånad”"
-          },
-          "en": {
-            "title": "Dahlqvist wins sprint in weather chaos: \"Surprised\""
-          }
-        },
-        {
-          "id": "ae10d36f6e5c",
-          "source": "svd",
-          "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81758",
-          "published_at": "2027-01-01T11:39:29+01:00",
-          "sv": {
-            "title": "Maja Dahlqvist skrällseger i Tour de ski"
-          },
-          "en": {
-            "title": "Maja Dahlqvist upset win in Tour de Ski"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2cdbd429131f",
-      "source_count": 2,
-      "sources": [
-        "tv4",
-        "dn"
-      ],
-      "first_published_at": "2027-01-01T23:22:42+01:00",
-      "last_published_at": "2027-01-02T00:39:35+01:00",
-      "lead": {
-        "id": "2cdbd429131f",
-        "schema_version": 1,
-        "source": "tv4",
-        "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
-        "guid": "tt-270101-iranoro1-3ab74cb7",
-        "published_at": "2027-01-01T23:22:42+01:00",
-        "fetched_at": "2027-01-02T00:30:45+01:00",
-        "category": "world",
-        "feed_categories": [
-          "Irankriget"
-        ],
-        "sv": {
-          "title": "Trump: USA har attackerat Iran",
-          "summary": "Explosioner har hörts i Irans huvudstad Teheran, rapporterar flera medier med reportrar på plats i staden. Enligt uppgifter till Axios har USA och Israel riktat attacker mot flera platser i Iran.",
-          "summary_origin": "truncated"
-        },
-        "en": {
-          "title": "Trump: USA has attacked Iran",
-          "summary": "Explosions have been heard in Iran's capital, Tehran, media outlets report, with reporters on the ground in the city. According to Axios, the USA and Israel have launched strikes on several locations in Iran."
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-02T00:30:48+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "7f2fbda40409",
-          "source": "dn",
-          "url": "https://www.dn.se/varlden/usa-och-israel-attackerar-mal-i-iran",
-          "published_at": "2027-01-02T00:39:35+01:00",
-          "sv": {
-            "title": "USA och Israel har attackerat mål i Iran"
-          },
-          "en": {
-            "title": "US and Israel have attacked targets in Iran"
-          }
-        },
-        {
-          "id": "2cdbd429131f",
-          "source": "tv4",
-          "url": "https://www.tv4.se/artikel/tt-270101-iranoro1-3ab74cb7/explosioner-i-teheran",
-          "published_at": "2027-01-01T23:22:42+01:00",
-          "sv": {
-            "title": "Trump: USA har attackerat Iran"
-          },
-          "en": {
-            "title": "Trump: USA has attacked Iran"
           }
         }
       ]

@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-02T01:15:43+01:00",
+  "generated_at": "2027-01-02T01:30:52+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "9566c06061b4",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/varlden/iran-utlovar-forkrossande-svar-pa-attackerna",
+      "guid": "https://www.expressen.se/nyheter/varlden/iran-utlovar-forkrossande-svar-pa-attackerna/",
+      "published_at": "2027-01-02T01:18:12+01:00",
+      "fetched_at": "2027-01-02T01:30:47+01:00",
+      "category": "world",
+      "sv": {
+        "title": "Iran utlovar ”förkrossande” svar på attackerna",
+        "summary": "Irans militär utlovar ett ”förkrossande och beslutsamt” svar på attackerna. Man varnar USA och Israel för att ”inte ha lärt sig läxan av det förflutna”, skriver Telegraph.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Iran promises “crushing” response to attacks",
+        "summary": "Iran’s military promises a “crushing and determined” response to the attacks. It warns the US and Israel that they have “not learned the lesson of the past”, writes the Telegraph."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T01:30:50+01:00"
+      }
+    },
     {
       "id": "a4bab5777a5f",
       "schema_version": 1,
@@ -5334,32 +5360,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-30T20:01:04+01:00"
-      }
-    },
-    {
-      "id": "1421b5a1edde",
-      "schema_version": 1,
-      "source": "expressen",
-      "url": "https://www.expressen.se/nyheter/varlden/putins-drag-timmar-innan-vapenvilan",
-      "guid": "https://www.expressen.se/nyheter/varlden/putins-drag-timmar-innan-vapenvilan/",
-      "published_at": "2026-12-30T19:35:28+01:00",
-      "fetched_at": "2026-12-30T19:45:39+01:00",
-      "category": "world",
-      "sv": {
-        "title": "Putins drag – timmar innan vapenvilan",
-        "summary": "Klockan 22.00 träder nyårsvapenvilan mellan Ryssland och Ukraina i kraft. På onsdagen passade Putin på att bombardera Ukraina genom att skicka 55 robotar och 350 drönare. – Putin får en kick av förödelse, säger Zelenskyj.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Putin's move – hours before the ceasefire",
-        "summary": "At 22.00 the New Year's ceasefire between Russia and Ukraine takes effect. On Wednesday Putin took the opportunity to bomb Ukraine by sending 55 missiles and 350 drones. – Putin gets a kick out of destruction, says Zelenskyy."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-30T19:45:45+01:00"
       }
     }
   ]
