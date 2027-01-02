@@ -1,7 +1,33 @@
 {
-  "generated_at": "2027-01-01T22:15:58+01:00",
+  "generated_at": "2027-01-02T06:15:41+01:00",
   "count": 200,
   "items": [
+    {
+      "id": "71fcf50646ea",
+      "schema_version": 1,
+      "source": "expressen",
+      "url": "https://www.expressen.se/nyheter/sverige/cecilia-udden-sorjer-sin-doda-alskarinna",
+      "guid": "https://www.expressen.se/nyheter/sverige/cecilia-udden-sorjer-sin-doda-alskarinna/",
+      "published_at": "2027-01-02T06:00:00+01:00",
+      "fetched_at": "2027-01-02T06:15:32+01:00",
+      "category": "culture",
+      "sv": {
+        "title": "Cecilia Uddén sörjer sin döda älskarinna",
+        "summary": "Cecilia Uddén ber vännerna hålla käften och bedövar sig med jobb. Saknaden efter älskarinnan Elisabeth Ohlson är svår. – Det var många saker vi pratade om som aldrig blev av.",
+        "summary_origin": "feed"
+      },
+      "en": {
+        "title": "Cecilia Uddén mourns her late lover",
+        "summary": "Cecilia Uddén tells her friends to shut up and numbs herself with work. The loss of lover Elisabeth Ohlson is hard. – There were many things we talked about that never happened."
+      },
+      "translation": {
+        "status": "done",
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "prompt_version": "2026-11-14b",
+        "translated_at": "2027-01-02T06:15:39+01:00"
+      }
+    },
     {
       "id": "0e86572e3fe7",
       "schema_version": 1,
@@ -5632,33 +5658,6 @@
         "model": "claude-haiku-5-5",
         "prompt_version": "2026-11-14b",
         "translated_at": "2026-12-27T17:01:09+01:00"
-      }
-    },
-    {
-      "id": "6c60d69f1b40",
-      "schema_version": 1,
-      "source": "dn",
-      "url": "https://www.dn.se/kultur/frida-soderqvist-kommer-vi-nagonsin-vaga-lita-pa-en-artist-igen",
-      "guid": "https://www.dn.se/kultur/frida-soderqvist-kommer-vi-nagonsin-vaga-lita-pa-en-artist-igen/",
-      "published_at": "2026-12-27T16:10:08+01:00",
-      "fetched_at": "2026-12-27T16:15:37+01:00",
-      "category": "culture",
-      "image_url": "https://static.bonniernews.se/ba/a1dd1286-d866-4cd9-b9e3-0e9781898338.jpeg?io=1&width=1000",
-      "sv": {
-        "title": "Frida Söderqvist: Kommer vi någonsin våga lita på en artist igen?",
-        "summary": "Bakom flera omtalade artister gömmer sig välsmorda pr-kampanjer och manipulerade algoritmer. Det väcker frågan om det går att lita på en hajpad artist, eller om allt bara är fejk, skriver Frida Söderqvist.",
-        "summary_origin": "feed"
-      },
-      "en": {
-        "title": "Frida Söderqvist: Will we ever be able to trust an artist again?",
-        "summary": "Behind several much-discussed artists lie slick PR campaigns and manipulated algorithms. That raises the question of whether a hyped artist can be trusted, or whether it is all just fake, writes Frida Söderqvist."
-      },
-      "translation": {
-        "status": "done",
-        "provider": "anthropic",
-        "model": "claude-haiku-5-5",
-        "prompt_version": "2026-11-14b",
-        "translated_at": "2026-12-27T16:15:43+01:00"
       }
     }
   ]

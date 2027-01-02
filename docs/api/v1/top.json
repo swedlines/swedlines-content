@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:01:00+01:00",
+  "generated_at": "2027-01-02T06:15:41+01:00",
   "count": 15,
   "stories": [
     {
@@ -146,15 +146,16 @@
     },
     {
       "id": "3541079adc72",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         "svd",
         "aftonbladet",
         "sydsvenskan",
-        "expressen"
+        "expressen",
+        "dn"
       ],
       "first_published_at": "2027-01-02T04:51:51+01:00",
-      "last_published_at": "2027-01-02T05:50:32+01:00",
+      "last_published_at": "2027-01-02T06:11:36+01:00",
       "lead": {
         "id": "3541079adc72",
         "schema_version": 1,
@@ -183,6 +184,18 @@
         }
       },
       "items": [
+        {
+          "id": "69f3d0021438",
+          "source": "dn",
+          "url": "https://www.dn.se/varlden/expert-attacker-ser-ut-att-vara-start-pa-nytt-krig",
+          "published_at": "2027-01-02T06:11:36+01:00",
+          "sv": {
+            "title": "Expert: Attacker ser ut att vara start på nytt krig"
+          },
+          "en": {
+            "title": "Expert: Attack looks set to start new war"
+          }
+        },
         {
           "id": "16597add0c70",
           "source": "expressen",
@@ -229,6 +242,95 @@
           },
           "en": {
             "title": "Expert: Attack appears to be start of new war"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a79861e0e7eb",
+      "source_count": 4,
+      "sources": [
+        "aftonbladet",
+        "svd",
+        "sydsvenskan",
+        "tv4"
+      ],
+      "first_published_at": "2027-01-02T01:06:32+01:00",
+      "last_published_at": "2027-01-02T06:10:06+01:00",
+      "lead": {
+        "id": "a79861e0e7eb",
+        "schema_version": 1,
+        "source": "aftonbladet",
+        "url": "https://www.aftonbladet.se/nyheter/a/6PkpoL/demokraterna-vill-stoppa-irankrig",
+        "guid": "https://www.aftonbladet.se/nyheter/a/6PkpoL/demokraterna-vill-stoppa-irankrig?utm_medium=rss",
+        "published_at": "2027-01-02T01:06:32+01:00",
+        "fetched_at": "2027-01-02T01:15:35+01:00",
+        "category": "world",
+        "image_url": "https://akamai.vgc.no/v2/images/12c78fcd-a630-3c5b-9e8d-bbd0e7952f30?format=auto&s=eaecae987e173c4462a139a030b4b631b569d9b9&w=1000",
+        "sv": {
+          "title": "Demokraterna: Vill stoppa Irankrig",
+          "summary": "Demokraten Hakeem Jeffries, som väntas väljas till representanthusets talman, lovar att demokraterna…",
+          "summary_origin": "feed"
+        },
+        "en": {
+          "title": "Democrats: Want to stop Iran war",
+          "summary": "Democrat Hakeem Jeffries, who is expected to be elected Speaker of the House of Representatives, pledges that the Democrats…"
+        },
+        "translation": {
+          "status": "done",
+          "provider": "anthropic",
+          "model": "claude-haiku-5-5",
+          "prompt_version": "2026-11-14b",
+          "translated_at": "2027-01-02T01:15:40+01:00"
+        }
+      },
+      "items": [
+        {
+          "id": "01d2ea20edb1",
+          "source": "tv4",
+          "url": "https://www.tv4.se/artikel/7jNj5WcjMyqp2zC63lSRiZ/demokraterna-ska-foersoeka-stoppa-irankriget",
+          "published_at": "2027-01-02T06:10:06+01:00",
+          "sv": {
+            "title": "Demokraterna: Ska försöka stoppa Irankriget"
+          },
+          "en": {
+            "title": "Democrats: Will try to stop the Iran war"
+          }
+        },
+        {
+          "id": "a4bab5777a5f",
+          "source": "sydsvenskan",
+          "url": "https://www.sydsvenskan.se/varlden/demokraterna-vill-stoppa-irankrig",
+          "published_at": "2027-01-02T01:06:53+01:00",
+          "sv": {
+            "title": "Demokraterna: Vill stoppa Irankrig"
+          },
+          "en": {
+            "title": "Democrats: Want to stop Iran war"
+          }
+        },
+        {
+          "id": "87a408736c6b",
+          "source": "svd",
+          "url": "https://www.svd.se/a/pMpJdo/demokraterna-vill-stoppa-irankrig",
+          "published_at": "2027-01-02T01:06:33+01:00",
+          "sv": {
+            "title": "Demokraterna: Vill stoppa Irankrig"
+          },
+          "en": {
+            "title": "Democrats: Want to stop Iran war"
+          }
+        },
+        {
+          "id": "a79861e0e7eb",
+          "source": "aftonbladet",
+          "url": "https://www.aftonbladet.se/nyheter/a/6PkpoL/demokraterna-vill-stoppa-irankrig",
+          "published_at": "2027-01-02T01:06:32+01:00",
+          "sv": {
+            "title": "Demokraterna: Vill stoppa Irankrig"
+          },
+          "en": {
+            "title": "Democrats: Want to stop Iran war"
           }
         }
       ]
@@ -418,82 +520,6 @@
           },
           "en": {
             "title": "Death toll rises after avalanche in Kashmir"
-          }
-        }
-      ]
-    },
-    {
-      "id": "a79861e0e7eb",
-      "source_count": 3,
-      "sources": [
-        "aftonbladet",
-        "svd",
-        "sydsvenskan"
-      ],
-      "first_published_at": "2027-01-02T01:06:32+01:00",
-      "last_published_at": "2027-01-02T01:06:53+01:00",
-      "lead": {
-        "id": "a79861e0e7eb",
-        "schema_version": 1,
-        "source": "aftonbladet",
-        "url": "https://www.aftonbladet.se/nyheter/a/6PkpoL/demokraterna-vill-stoppa-irankrig",
-        "guid": "https://www.aftonbladet.se/nyheter/a/6PkpoL/demokraterna-vill-stoppa-irankrig?utm_medium=rss",
-        "published_at": "2027-01-02T01:06:32+01:00",
-        "fetched_at": "2027-01-02T01:15:35+01:00",
-        "category": "world",
-        "image_url": "https://akamai.vgc.no/v2/images/12c78fcd-a630-3c5b-9e8d-bbd0e7952f30?format=auto&s=eaecae987e173c4462a139a030b4b631b569d9b9&w=1000",
-        "sv": {
-          "title": "Demokraterna: Vill stoppa Irankrig",
-          "summary": "Demokraten Hakeem Jeffries, som väntas väljas till representanthusets talman, lovar att demokraterna…",
-          "summary_origin": "feed"
-        },
-        "en": {
-          "title": "Democrats: Want to stop Iran war",
-          "summary": "Democrat Hakeem Jeffries, who is expected to be elected Speaker of the House of Representatives, pledges that the Democrats…"
-        },
-        "translation": {
-          "status": "done",
-          "provider": "anthropic",
-          "model": "claude-haiku-5-5",
-          "prompt_version": "2026-11-14b",
-          "translated_at": "2027-01-02T01:15:40+01:00"
-        }
-      },
-      "items": [
-        {
-          "id": "a4bab5777a5f",
-          "source": "sydsvenskan",
-          "url": "https://www.sydsvenskan.se/varlden/demokraterna-vill-stoppa-irankrig",
-          "published_at": "2027-01-02T01:06:53+01:00",
-          "sv": {
-            "title": "Demokraterna: Vill stoppa Irankrig"
-          },
-          "en": {
-            "title": "Democrats: Want to stop Iran war"
-          }
-        },
-        {
-          "id": "87a408736c6b",
-          "source": "svd",
-          "url": "https://www.svd.se/a/pMpJdo/demokraterna-vill-stoppa-irankrig",
-          "published_at": "2027-01-02T01:06:33+01:00",
-          "sv": {
-            "title": "Demokraterna: Vill stoppa Irankrig"
-          },
-          "en": {
-            "title": "Democrats: Want to stop Iran war"
-          }
-        },
-        {
-          "id": "a79861e0e7eb",
-          "source": "aftonbladet",
-          "url": "https://www.aftonbladet.se/nyheter/a/6PkpoL/demokraterna-vill-stoppa-irankrig",
-          "published_at": "2027-01-02T01:06:32+01:00",
-          "sv": {
-            "title": "Demokraterna: Vill stoppa Irankrig"
-          },
-          "en": {
-            "title": "Democrats: Want to stop Iran war"
           }
         }
       ]
